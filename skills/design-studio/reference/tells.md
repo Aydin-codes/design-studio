@@ -1,6 +1,6 @@
 # Common tells (starting set)
 
-Each user's own tells come from their taste profile and take priority. A tell is a look **used by default, with no reason from the subject.** The same look chosen for a reason (a serif because the subject is a printed menu) is fine.
+Each user's own tells come from their taste profile and take priority. If the default-atlas skill is installed, its catalog and scanner (`check.mjs tells` runs it) are a much larger list; use its hits alongside this one. A tell is a look **used by default, with no reason from the subject.** The same look chosen for a reason (a serif because the subject is a printed menu) is fine.
 
 - A slight tilt (rotating a card or image by a degree or two) used as decoration: fake personality on a template
 - Second-tier default fonts, the ones Claude picks when told "not Inter": Outfit, Plus Jakarta Sans, DM Sans, Manrope, Bricolage Grotesque, Space Grotesk, Sora, Urbanist

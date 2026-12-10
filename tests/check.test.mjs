@@ -21,10 +21,31 @@ function project(state, files = {}) {
   }
   return dir;
 }
-function run(cmd, dir, input) {
-  const r = spawnSync(process.execPath, [CHECK, cmd], { cwd: dir, input: input ? JSON.stringify(input) : "", encoding: "utf8" });
+// The atlas is off unless a test passes one, so a default-atlas installed on this machine never changes results.
+function run(cmd, dir, input, { atlas = "none", args = [] } = {}) {
+  const r = spawnSync(process.execPath, [CHECK, cmd, ...args], { cwd: dir, input: input ? JSON.stringify(input) : "", encoding: "utf8",
+    env: { ...process.env, DESIGN_STUDIO_ATLAS: atlas } });
   return { code: r.status, out: r.stdout, err: r.stderr };
 }
+// A stand-in default-atlas: scripts that print fixed JSON, and a tells.json with fonts.
+function fakeAtlas({ scan, picks } = {}) {
+  const dir = path.join(fs.mkdtempSync(path.join(os.tmpdir(), "ds-atlas-")), "default-atlas");
+  fs.mkdirSync(path.join(dir, "scripts"), { recursive: true });
+  fs.mkdirSync(path.join(dir, "data"));
+  fs.writeFileSync(path.join(dir, "data", "tells.json"), JSON.stringify([
+    { id: "F1", detect: { kind: "fontsOnly", fonts: ["Inter", "Roboto"] } },
+    { id: "F2", detect: { fonts: ["Space Grotesk", "Inter"] } },
+    { id: "C1", detect: { kind: "regex" } },
+  ]));
+  fs.writeFileSync(path.join(dir, "scripts", "scan.mjs"), scan ?? `console.log(JSON.stringify({ verdict: "some defaults", hits: [
+    { id: "C1", name: "Purple gradient", strength: "P1", fix: "Use a flat accent.", detail: "1x in index.html" },
+    { id: "F1", name: "Inter as the only face", strength: "P0", fix: "Pick a display face.", detail: "Inter" } ] }));`);
+  fs.writeFileSync(path.join(dir, "scripts", "pick-fonts.mjs"), picks ?? `console.log(JSON.stringify({ seed: process.argv[process.argv.indexOf("--seed") + 1], picks: [
+    { family: "Libertinus Serif", category: "serif" }, { family: "Koh Santepheap", category: "serif" } ] }));`);
+  return dir;
+}
+const state = d => JSON.parse(fs.readFileSync(path.join(d, ".studio", "state.json"), "utf8"));
+const refs = list => JSON.stringify(list);
 const edit = (dir, file) => ({ cwd: dir, tool_name: "Edit", tool_input: { file_path: path.join(dir, file) } });
 const READY = { active: true, step: 8, job: "new", output: "landing", depth: "moderate", frozen_confirmed: true, references: ["linear.app: the type"], direction: "A", built: false, critique_done: false };
 
@@ -104,8 +125,8 @@ test("stop respects stop_hook_active", () => {
   assert.equal(run("hook-stop", d, { cwd: d, stop_hook_active: true }).code, 0);
 });
 
-test("done passes with a critique and a clean page", () => {
-  const d = project({ ...READY, built: true, critique_done: true }, { "DESIGN.md": "# Plan", ".studio/critique.md": "ok", "site/index.html": "<h1>Spoke &amp; Chain</h1>" });
+test("done passes with a critique, checked moments and a clean page", () => {
+  const d = project({ ...READY, built: true, critique_done: true, moments: [] }, { "DESIGN.md": "# Plan", ".studio/critique.md": "ok", "site/index.html": "<h1>Spoke &amp; Chain</h1>" });
   assert.equal(run("done", d).code, 0);
 });
 
@@ -149,4 +170,126 @@ test("ci: checks DESIGN.md sections", () => {
   assert.equal(run("ci", project(undefined, { "DESIGN.md": full })).code, 0);
   assert.equal(run("ci", project(undefined, { "DESIGN.md": "## Job" })).code, 1);
   assert.equal(run("ci", project()).code, 0);
+});
+
+// ---- v0.14: genre, sections, references.json, moments, placeholder images, default-atlas ----
+
+test("genre: required when the state has the key, except for polish and fix-a-part", () => {
+  const d = project({ ...READY, genre: "" }, { "DESIGN.md": "# Plan" });
+  const r = run("build", d);
+  assert.equal(r.code, 1);
+  assert.match(r.err, /genre/);
+  assert.equal(run("build", project({ ...READY, genre: "editorial" }, { "DESIGN.md": "# Plan" })).code, 0);
+  assert.equal(run("build", project({ ...READY, genre: "", job: "polish" }, { "DESIGN.md": "# Plan" })).code, 0);
+  assert.equal(run("build", project({ ...READY, genre: "", job: "fix-part", references: [] }, { "DESIGN.md": "# Plan" })).code, 0);
+  // state files from before v0.14 have no genre key and aren't blocked by it
+  assert.equal(run("build", project(READY, { "DESIGN.md": "# Plan" })).code, 0);
+});
+
+test("references.json: only kept entries for the current section count", () => {
+  const base = { ...READY, references: [], section: "hero" };
+  const kept = project(base, { "DESIGN.md": "# Plan", ".studio/references.json": refs([{ section: "hero", url: "https://example.com", kept: true, take: ["layout"] }]) });
+  assert.equal(run("build", kept).code, 0);
+  const skipped = project(base, { "DESIGN.md": "# Plan", ".studio/references.json": refs([{ section: "hero", url: "https://example.com", kept: false }]) });
+  assert.match(run("build", skipped).err, /No kept reference for the "hero" section/);
+  const other = project(base, { "DESIGN.md": "# Plan", ".studio/references.json": refs([{ section: "pricing", kept: true }]) });
+  assert.equal(run("build", other).code, 1);
+  // { references: [...] } works too, and a same-as-hero entry counts for its section
+  const wrapped = project({ ...base, section: "features" }, { "DESIGN.md": "# Plan", ".studio/references.json": JSON.stringify({ references: [{ section: "features", kept: true, same_as: "hero" }] }) });
+  assert.equal(run("build", wrapped).code, 0);
+});
+
+test("references.json replaces the old references list once it exists", () => {
+  const d = project({ ...READY, references: ["linear.app: the type"] }, { "DESIGN.md": "# Plan", ".studio/references.json": "[]" });
+  assert.equal(run("build", d).code, 1);
+});
+
+test("locking a section blocks UI edits again until the next direction is picked", () => {
+  const files = { "DESIGN.md": "# Plan", ".studio/references.json": refs([{ section: "hero", kept: true }, { section: "features", kept: true }]) };
+  const next = project({ ...READY, built: true, section: "features", sections_locked: ["hero"], direction: "" }, files);
+  const r = run("hook-pre", next, edit(next, "src/App.tsx"));
+  assert.equal(r.code, 2);
+  assert.match(r.err, /direction for the "features" section/);
+  // the prompt hook points at the missing direction, not at locking the unbuilt section
+  const hint = run("hook-prompt", next, { cwd: next }).out;
+  assert.match(hint, /direction for the "features" section/);
+  assert.doesNotMatch(hint, /lock the "features"/);
+  const picked = project({ ...READY, built: true, section: "features", sections_locked: ["hero"], direction: "B: big type" }, files);
+  assert.equal(run("hook-pre", picked, edit(picked, "src/App.tsx")).code, 0);
+});
+
+test("stop hook stays quiet while a built section waits to be locked", () => {
+  const files = { "DESIGN.md": "# Plan" };
+  const waiting = project({ ...READY, built: true, section: "hero", sections_locked: [] }, files);
+  assert.equal(run("hook-stop", waiting, { cwd: waiting }).code, 0);
+  assert.notEqual(state(waiting).stop_reminded, true);
+  assert.match(run("hook-prompt", waiting, { cwd: waiting }).out, /lock the "hero" section/);
+  const lockedAll = project({ ...READY, built: true, section: "hero", sections_locked: ["hero"] }, files);
+  assert.equal(run("hook-stop", lockedAll, { cwd: lockedAll }).code, 2);
+});
+
+test("moments: required at done except for report and print; each state done or n/a", () => {
+  const files = { "DESIGN.md": "# Plan", ".studio/critique.md": "ok" };
+  const base = { ...READY, output: "app", built: true, critique_done: true };
+  const missing = run("done", project(base, files));
+  assert.equal(missing.code, 1);
+  assert.match(missing.err, /moment check/);
+  const open = run("done", project({ ...base, moments: [{ screen: "Inbox", empty: "done", error: "todo", success: "n/a" }] }, files));
+  assert.equal(open.code, 1);
+  assert.match(open.err, /Inbox/);
+  assert.equal(run("done", project({ ...base, moments: [{ screen: "Inbox", empty: "done", error: "Done", success: "n/a" }] }, files)).code, 0);
+  assert.equal(run("done", project({ ...base, output: "report" }, files)).code, 0);
+  assert.equal(run("done", project({ ...base, output: "print" }, files)).code, 0);
+});
+
+test("tell scan: placeholder images must be fixed", () => {
+  const d = project(READY, { "site/index.html": '<img src="https://placehold.co/600x400" alt="">\n<img src="https://picsum.photos/200">' });
+  const r = run("tells", d);
+  assert.equal(r.code, 1);
+  assert.match(r.err, /placeholder image/);
+});
+
+test("default-atlas: its hits replace the style list, P0 first; content checks still block", () => {
+  const atlas = fakeAtlas();
+  const d = project(READY, { "site/index.html": "<p>Lorem ipsum</p>", "site/style.css": "h1{font-family:Inter}" });
+  const r = run("tells", d, null, { atlas });
+  assert.equal(r.code, 1);
+  assert.match(r.out, /default-atlas/);
+  assert.match(r.out, /P0 F1 Inter as the only face[\s\S]*P1 C1 Purple gradient/);
+  assert.doesNotMatch(r.out, /default AI font/);
+  assert.match(r.err, /placeholder text/);
+  const saved = JSON.parse(fs.readFileSync(path.join(d, ".studio", "atlas-hits.json"), "utf8"));
+  assert.equal(saved.hits[0].id, "F1");
+});
+
+test("default-atlas: the state's atlas path works, and a broken atlas falls back to the built-in scan", () => {
+  const atlas = fakeAtlas();
+  const viaState = project({ ...READY, atlas }, { "site/style.css": "h1{font-family:Inter}" });
+  assert.match(run("tells", viaState).out, /P0 F1/);
+  const broken = fakeAtlas({ scan: "process.exit(3)" });
+  const d = project(READY, { "site/style.css": "h1{font-family:Inter}" });
+  const r = run("tells", d, null, { atlas: broken });
+  assert.equal(r.code, 0);
+  assert.match(r.out, /default AI font/);
+});
+
+test("fonts: exclude list and outside picks from default-atlas, built-in fallback without it", () => {
+  const atlas = fakeAtlas();
+  const d = project(READY);
+  const f = JSON.parse(run("fonts", d, null, { atlas, args: ["seed-1"] }).out);
+  assert.equal(f.source, "default-atlas");
+  assert.deepEqual(f.exclude.sort(), ["Inter", "Roboto", "Space Grotesk"]);
+  assert.deepEqual(f.outside.map(x => x.family), ["Libertinus Serif", "Koh Santepheap"]);
+  assert.equal(f.seed, "seed-1");
+  const none = JSON.parse(run("fonts", d).out);
+  assert.equal(none.source, "built-in");
+  assert.deepEqual(none.exclude, []);
+});
+
+test("hooks never call the atlas: a hanging atlas can't slow or block a stop", () => {
+  const atlas = fakeAtlas({ scan: "setTimeout(() => {}, 600000)" });
+  const d = project({ ...READY, built: true, critique_done: true, moments: [] }, { "DESIGN.md": "# Plan", ".studio/critique.md": "ok" });
+  const t = Date.now();
+  assert.equal(run("hook-stop", d, { cwd: d }, { atlas }).code, 0);
+  assert.ok(Date.now() - t < 10000);
 });

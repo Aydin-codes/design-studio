@@ -12,6 +12,8 @@ You were given:
 - the tells list (`reference/tells.md` in the design-studio skill) and the user's taste profile, whose own tells come first
 - the job's keep list: things that must not have changed
 - the reference(s) the user picked, with what to take from each
+- if present, `.studio/atlas-hits.json`: tells the default-atlas scanner found in the built files, strongest (P0) first
+- the list of screens and their moments (empty, error, success or win)
 
 Do not ask for or read the builder's conversation, notes or code. Judge the result.
 
@@ -28,5 +30,7 @@ Check, in this order:
 8. The keep list: did anything frozen change?
 9. References: does it reach the level and take what the user asked from them, or did it slide back to defaults?
 10. Signature element: is there one thing only this site has, built and visible, or is it all boxes, pills and lines?
+11. Moments: for each screen that has them, are the empty, error and success (or win) states designed, with real words and a next step? A blank area or a raw error message fails.
+12. Atlas hits, if given: confirm each P0 and P1 hit on the screenshots, and name the ones that really show.
 
-Return at most 10 findings, most important first. For each: where it is (which screenshot, which part), what's wrong in one plain sentence, the rule or tell it breaks, and a specific fix. Then one line: the single change that would most improve it. No praise, no summary of what's good.
+Return at most 12 findings, most important first. For each: where it is (which screenshot, which part), what's wrong in one plain sentence, the rule or tell it breaks, and a specific fix. Then one line: the single change that would most improve it. No praise, no summary of what's good.

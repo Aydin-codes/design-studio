@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>References</title>
+<!--
+  design-studio reference board (step 5). Works in any browser; images load from their source.
+  Fill in the JSON: the section being designed and 6-9 real screens (Mobbin, the user's
+  sites, or human-made galleries; never AI-made galleries). "image" is a screenshot URL or
+  a local file; "url" is where it lives. The user taps Keep or Skip on each, then picks what
+  to take or leave from each kept one. "Copy choices" returns entries for
+  .studio/references.json. Set "same_as" (e.g. "hero") to offer a one-tap "same as" button.
+-->
+<script id="board" type="application/json">
+{
+  "project": "Project name",
+  "section": "hero",
+  "genre": "quiet",
+  "same_as": "",
+  "refs": [
+    { "title": "Site or app name, screen", "source": "Mobbin", "url": "https://example.com", "image": "screen-1.png" }
+  ]
+}
+</script>
+<style>
+  :root { --bg:#f6f6f4; --panel:#fff; --ink:#111; --muted:#666; --line:#ddd; --sel:#111; --selink:#fff; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#111; --panel:#1a1a1a; --ink:#eee; --muted:#999; --line:#333; --sel:#eee; --selink:#111; } }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--ink); padding:16px 16px 110px; }
+  h1 { font-size:20px; margin:0 0 4px; }
+  .lead { color:var(--muted); margin:0 0 16px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(280px, 1fr)); gap:14px; }
+  .card { background:var(--panel); border:2px solid var(--line); border-radius:10px; overflow:hidden; display:flex; flex-direction:column; }
+  .card.kept { border-color:var(--sel); }
+  .card.skipped { opacity:.45; }
+  .shot { display:block; width:100%; aspect-ratio:4/3; object-fit:cover; object-position:top; background:var(--bg); }
+  .body { padding:10px; display:grid; gap:8px; }
+  .meta { font-size:13px; color:var(--muted); }
+  .meta a { color:var(--ink); }
+  .vote { display:flex; gap:6px; }
+  button { font:inherit; border:1px solid var(--line); background:var(--panel); color:var(--ink); padding:6px 12px; border-radius:6px; cursor:pointer; }
+  .vote button { flex:1; }
+  button[aria-pressed="true"] { background:var(--sel); color:var(--selink); border-color:var(--sel); }
+  .chips { display:flex; flex-wrap:wrap; gap:6px; align-items:center; }
+  .chips small { width:100%; color:var(--muted); }
+  .chip { border-radius:999px; padding:4px 11px; font-size:13px; }
+  .chip[data-s="take"] { background:var(--sel); color:var(--selink); border-color:var(--sel); }
+  .chip[data-s="skip"] { text-decoration:line-through; color:var(--muted); }
+  input[type=text] { font:inherit; padding:6px 8px; border:1px solid var(--line); border-radius:6px; background:var(--bg); color:var(--ink); width:100%; }
+  footer { position:fixed; left:0; right:0; bottom:0; background:var(--panel); border-top:1px solid var(--line); padding:10px 16px; display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+  .act { background:var(--sel); color:var(--selink); border-color:var(--sel); }
+  #status { font-size:13px; color:var(--muted); }
+</style>
+</head>
+<body>
+<h1 id="title"></h1>
+<p class="lead">Keep the ones you like, skip the rest. On each one you keep, tap what to take from it. Tap again to mark it "not this", and once more to clear.</p>
+<div class="grid" id="grid"></div>
+<footer>
+  <b id="count"></b>
+  <button id="same" hidden></button>
+  <button class="act" id="copy">Copy choices</button>
+  <span id="status" aria-live="polite"></span>
+</footer>
+<script>
+const PARTS = ["photos", "type", "layout", "colors", "motion", "copy"];
+const LABEL = { photos:"Photos", type:"Lettering", layout:"Layout", colors:"Colors", motion:"Movement", copy:"Wording" };
+const board = JSON.parse(document.getElementById("board").textContent);
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;" }[c]));
+const KEY = "ds-refs:" + board.project + ":" + board.section;
+let st = { votes:{}, parts:{}, notes:{}, same:false };
+try { Object.assign(st, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch {} };
+$("title").textContent = `${board.project}: references for the ${board.section}`;
+if (board.same_as) { $("same").hidden = false; $("same").textContent = `Same as the ${board.same_as}`; }
+function render() {
+  $("grid").innerHTML = board.refs.map((x, i) => {
+    const v = st.votes[i] || "", p = st.parts[i] || {};
+    const chips = v === "keep" ? `<div class="chips"><small>What to take from it?</small>` +
+      PARTS.map(k => `<button class="chip" data-i="${i}" data-part="${k}" data-s="${p[k] || ""}">${LABEL[k]}</button>`).join("") +
+      `</div><input type="text" data-note="${i}" placeholder="Optional: anything specific? (e.g. the way the photo bleeds off the edge)" value="${esc(st.notes[i] || "")}">` : "";
+    return `<div class="card ${v === "keep" ? "kept" : v === "skip" ? "skipped" : ""}">
+      <img class="shot" src="${esc(x.image)}" alt="${esc(x.title)}" loading="lazy">
+      <div class="body"><div class="meta"><b>${esc(x.title)}</b> · ${esc(x.source)}${x.url ? ` · <a href="${esc(x.url)}" target="_blank" rel="noopener">open</a>` : ""}</div>
+      <div class="vote"><button data-i="${i}" data-v="keep" aria-pressed="${v === "keep"}">Keep</button><button data-i="${i}" data-v="skip" aria-pressed="${v === "skip"}">Skip</button></div>
+      ${chips}</div></div>`;
+  }).join("");
+  const kept = Object.values(st.votes).filter(v => v === "keep").length;
+  $("count").textContent = st.same ? `Same as the ${board.same_as}` : `${kept} kept`;
+  $("same").setAttribute("aria-pressed", !!st.same);
+}
+document.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  if (b.dataset.v) { const i = b.dataset.i; st.votes[i] = st.votes[i] === b.dataset.v ? "" : b.dataset.v; st.same = false; }
+  else if (b.dataset.part) { const p = st.parts[b.dataset.i] ||= {}; const k = b.dataset.part; p[k] = p[k] === "take" ? "skip" : p[k] === "skip" ? "" : "take"; }
+  else if (b.id === "same") st.same = !st.same;
+  else return;
+  save(); render();
+});
+document.addEventListener("input", e => { if (e.target.dataset.note !== undefined) { st.notes[e.target.dataset.note] = e.target.value; save(); } });
+function entries() {
+  if (st.same) return [{ section: board.section, same_as: board.same_as, kept: true }];
+  return board.refs.map((x, i) => {
+    const v = st.votes[i]; if (!v) return null;
+    const p = st.parts[i] || {};
+    return { section: board.section, source: x.source, url: x.url, image: x.image, title: x.title, kept: v === "keep",
+      take: PARTS.filter(k => p[k] === "take"), skip: PARTS.filter(k => p[k] === "skip"), note: (st.notes[i] || "").trim() };
+  }).filter(Boolean);
+}
+$("copy").onclick = async () => {
+  const list = entries();
+  if (!list.some(x => x.kept)) { $("status").textContent = "Keep at least one first (or tap Same as)."; return; }
+  const t = `References for the ${board.section} (add to .studio/references.json):\n\`\`\`json\n${JSON.stringify(list, null, 2)}\n\`\`\``;
+  try { await navigator.clipboard.writeText(t); } catch { const a = document.createElement("textarea"); a.value = t; document.body.appendChild(a); a.select(); document.execCommand("copy"); a.remove(); }
+  $("status").textContent = "Copied. Paste it into the chat.";
+};
+render();
+</script>
+</body>
+</html>

@@ -11,4 +11,6 @@ Motion follows how often people see it (from Emil Kowalski's `animate` skill):
 - **Dashboards and reports:** motion only to show change.
 - **Print:** none.
 
+The person picks motion from three previewed presets (slide up, soft fade, none) in step 6 (`moves.md`); build what they picked.
+
 Take durations and easing from the emil pack, not from habit. Tools by need: CSS or Motion for UI transitions; GSAP + ScrollTrigger for scroll; Three.js, React Three Fiber or Spline only when 3D is earned; Rive or Lottie for product animations.

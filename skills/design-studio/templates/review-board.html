@@ -7,7 +7,8 @@
 <!--
   design-studio review board. Works offline in any browser, with any AI tool.
   Fill in the JSON below (one entry per direction), save next to the direction files, open it.
-  "src" is an .html file (shown live) or an image (.png/.jpg/.webp).
+  "src" is an .html file (shown live, with a Replay button) or an image (.png/.jpg/.webp).
+  Optional "label" names the options ("Direction" by default; "Move" or "Motion" for preview moves).
   The user's notes autosave in this browser and come back to the AI by
   "Copy feedback" (paste into the chat) or "Download feedback.md" (save in .studio/).
 -->
@@ -57,6 +58,7 @@
   <aside>
     <h2 id="optName"></h2>
     <p class="meta" id="optMeta"></p>
+    <button class="tab" id="replay" hidden>Replay</button>
     <div class="verdict" role="group" aria-label="Verdict">
       <button class="tab" data-v="pick">Pick</button>
       <button class="tab" data-v="mix">Take parts</button>
@@ -91,11 +93,14 @@ function show(i) {
   const isImg = /\.(png|jpe?g|webp|gif|avif)$/i.test(o.src);
   $("stage").innerHTML = isImg ? `<img alt="${o.name}">` : `<iframe title="${o.name}"></iframe>`;
   $("stage").firstChild.src = o.src;
-  $("optName").textContent = "Direction " + o.name;
+  $("replay").hidden = isImg;
+  $("optName").textContent = (board.label || "Direction") + " " + o.name;
   $("optMeta").innerHTML = ["idea", "cost", "asset", "reference"].filter(k => o[k]).map(k => `<b>${k[0].toUpperCase() + k.slice(1)}:</b> ${o[k]}`).join("<br>");
   $("note").value = n.note || "";
   document.querySelectorAll("[data-v]").forEach(b => b.setAttribute("aria-selected", b.dataset.v === n.verdict));
 }
+// Replay reloads a live option so its motion plays again (used for motion presets and moves).
+$("replay").onclick = () => { const f = $("stage").querySelector("iframe"); if (f) f.src = board.options[cur].src; };
 $("note").oninput = e => { const k = board.options[cur].name; notes[k] = { ...(notes[k] || {}), note: e.target.value }; save(); };
 $("general").value = notes._general || "";
 $("general").oninput = e => { notes._general = e.target.value; save(); };

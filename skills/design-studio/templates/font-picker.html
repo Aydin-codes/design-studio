@@ -11,6 +11,9 @@
   suggested pairings (heading font, body font, one line on why). The user can pick a
   suggestion or search the full library (every Google Font plus Fontshare), then
   "Copy choice" pastes it back into the chat.
+  Optional, from `node check.mjs fonts` (filled when default-atlas is installed):
+  "exclude": fonts to hide (AI defaults; still shown, flagged, if the user types the exact name),
+  "outside": [{ "family", "category" }] picks from outside the usual pool, shown in their own view.
 -->
 <script id="board" type="application/json">
 {
@@ -21,7 +24,9 @@
     { "heading": "Fraunces", "body": "IBM Plex Sans", "why": "One line on why this fits the product" },
     { "heading": "Archivo", "body": "Newsreader", "why": "" },
     { "heading": "Satoshi", "body": "Satoshi", "why": "" }
-  ]
+  ],
+  "exclude": [],
+  "outside": []
 }
 </script>
 <style>
@@ -63,6 +68,7 @@
   </div>
   <div class="row" role="group" aria-label="View">
     <button data-view="suggested" aria-pressed="true">Suggested</button>
+    <button data-view="outside" aria-pressed="false" hidden>Outside the usual pool</button>
     <button data-view="library" aria-pressed="false">Full library</button>
   </div>
   <div class="row" id="filters" hidden>
@@ -99,6 +105,13 @@ const fonts = [
   ...FONTSHARE.map(([f,c]) => ({ f, c, src:"Fontshare", pw:400, hw:700 }))
 ].sort((a,b) => a.f.localeCompare(b.f));
 const byName = new Map(fonts.map(x => [x.f.toLowerCase(), x]));
+const EXCL = new Set((board.exclude || []).map(n => String(n).toLowerCase()));
+const isAi = n => AI_PICKS.has(n) || EXCL.has(String(n).toLowerCase());
+const CATOF = { "sans-serif":"s", sans:"s", serif:"r", display:"d", handwriting:"h", monospace:"m", mono:"m" };
+const OUTSIDE = (board.outside || []).map(o => byName.get(String(o.family).toLowerCase())
+  || { f:String(o.family), c:CATOF[String(o.category).toLowerCase()] || "s", src:"Google", pw:400, hw:700 });
+OUTSIDE.forEach(x => { if (!byName.has(x.f.toLowerCase())) byName.set(x.f.toLowerCase(), x); });
+if (OUTSIDE.length) document.querySelector('[data-view="outside"]').hidden = false;
 const KEY = "ds-fonts:" + board.project;
 let st = { heading:"", body:"", notes:"", h:board.headline, b:board.body };
 try { Object.assign(st, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch {}
@@ -134,7 +147,8 @@ function choose(role, name) { st[role] = name; save(); tray(); }
 let view = "suggested", cat = "", src = "", shown = 60;
 const io = "IntersectionObserver" in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { load(e.target.dataset.font); io.unobserve(e.target); } }), { rootMargin:"400px" }) : null;
 function row(x, extra) {
-  const ai = AI_PICKS.has(x.f) ? `<span class="flag" title="One of the fonts AI tools pick by default">common AI pick</span>` : "";
+  const ai = EXCL.has(x.f.toLowerCase()) ? `<span class="flag" title="Listed as an AI default by default-atlas">AI default (hidden unless searched)</span>`
+    : AI_PICKS.has(x.f) ? `<span class="flag" title="One of the fonts AI tools pick by default">common AI pick</span>` : "";
   return `<div class="item" data-font="${esc(x.f)}">
     <div class="meta"><b>${esc(x.f)}</b><span>${CAT[x.c]}</span><span>${x.src}</span>${ai}${extra||""}
       <span class="actions"><button data-role="heading" data-f="${esc(x.f)}">Headings</button><button data-role="body" data-f="${esc(x.f)}">Body</button></span></div>
@@ -143,7 +157,9 @@ function row(x, extra) {
 }
 function filtered() {
   const q = $("q").value.trim().toLowerCase(), hide = $("hideAi").checked;
-  return fonts.filter(x => (!cat || x.c === cat) && (!src || x.src === src) && (!q || x.f.toLowerCase().includes(q)) && !(hide && AI_PICKS.has(x.f)));
+  // Excluded fonts only appear when the search is their exact name.
+  return fonts.filter(x => (!cat || x.c === cat) && (!src || x.src === src) && (!q || x.f.toLowerCase().includes(q))
+    && !(hide && AI_PICKS.has(x.f)) && !(EXCL.has(x.f.toLowerCase()) && q !== x.f.toLowerCase()));
 }
 function render(keep) {
   const L = $("list");
@@ -152,11 +168,18 @@ function render(keep) {
     L.innerHTML = board.suggestions.map((s, i) => {
       [s.heading, s.body].forEach(load);
       const h = byName.get(String(s.heading).toLowerCase()) || { hw:700 }, b = byName.get(String(s.body).toLowerCase()) || { pw:400 };
-      return `<div class="item"><div class="meta"><b>${i+1}. ${esc(s.heading)} + ${esc(s.body)}</b><span>${esc(s.why||"")}</span>
+      const flag = [s.heading, s.body].some(isAi) ? `<span class="flag">uses a common AI pick</span>` : "";
+      return `<div class="item"><div class="meta"><b>${i+1}. ${esc(s.heading)} + ${esc(s.body)}</b><span>${esc(s.why||"")}</span>${flag}
         <span class="actions"><button data-pair="${i}">Use this pair</button></span></div>
         <p class="prev-h" style="font-family:${esc(fam(s.heading))};font-weight:${h.hw}">${esc(st.h)}</p>
         <p class="prev-b" style="font-family:${esc(fam(s.body))};font-weight:${b.pw}">${esc(st.b)}</p></div>`;
     }).join("") + `<p class="count">Not it? Open the full library: every Google Font and the Fontshare collection.</p>`;
+    return;
+  }
+  if (view === "outside") {
+    $("more").hidden = true;
+    L.innerHTML = `<p class="count">Fonts AI tools rarely use, drawn at random. Ask for another set if none fit.</p>` + OUTSIDE.map(x => row(x)).join("");
+    OUTSIDE.forEach(x => load(x.f));
     return;
   }
   if (!keep) shown = 60;

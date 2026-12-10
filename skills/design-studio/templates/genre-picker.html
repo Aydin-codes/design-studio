@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What should it feel like?</title>
+<!--
+  design-studio genre picker (step 3, first question). Works offline in any browser.
+  Fill in the JSON: the project name and which row to show ("sites", "apps" or "both").
+  "examples" can replace any default example link with one closer to the project
+  ({ "sites:quiet": { "name": "...", "url": "..." } }); only use real, human-made work.
+  The user taps one card, then "Copy choice" pastes it back into the chat.
+  Save the answer to .studio/state.json as "genre" (e.g. "quiet").
+-->
+<script id="board" type="application/json">
+{
+  "project": "Project name",
+  "show": "both",
+  "examples": {}
+}
+</script>
+<style>
+  :root { --bg:#f6f6f4; --panel:#fff; --ink:#111; --muted:#666; --line:#ddd; --sel:#111; --selink:#fff; --a:#c8c8c4; --b:#9a9a96; --c:#5a5a56; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#111; --panel:#1a1a1a; --ink:#eee; --muted:#999; --line:#333; --sel:#eee; --selink:#111; --a:#3a3a38; --b:#5c5c58; --c:#9a9a96; } }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--ink); padding:16px 16px 120px; }
+  h1 { font-size:20px; margin:0 0 4px; }
+  .lead { color:var(--muted); margin:0 0 18px; }
+  h2 { font-size:14px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin:22px 0 8px; font-weight:600; }
+  .row { display:grid; grid-template-columns:repeat(auto-fill, minmax(200px, 1fr)); gap:12px; }
+  .card { background:var(--panel); border:2px solid var(--line); border-radius:10px; padding:10px; cursor:pointer; text-align:left; font:inherit; color:inherit; display:flex; flex-direction:column; gap:6px; }
+  .card[aria-pressed="true"] { border-color:var(--sel); box-shadow:0 0 0 2px var(--sel); }
+  .card svg { width:100%; height:auto; border-radius:6px; background:var(--bg); }
+  .card b { font-size:15px; }
+  .card span { font-size:13px; color:var(--muted); }
+  .card a { font-size:13px; color:var(--ink); }
+  footer { position:fixed; left:0; right:0; bottom:0; background:var(--panel); border-top:1px solid var(--line); padding:10px 16px; display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+  footer input { flex:1; min-width:200px; font:inherit; padding:7px 9px; border:1px solid var(--line); border-radius:6px; background:var(--bg); color:var(--ink); }
+  button.act { font:inherit; border:1px solid var(--sel); background:var(--sel); color:var(--selink); padding:7px 14px; border-radius:6px; cursor:pointer; }
+  #status { font-size:13px; color:var(--muted); }
+</style>
+</head>
+<body>
+<h1 id="title"></h1>
+<p class="lead">Tap the one that feels closest. No wrong answers, and you can change it later.</p>
+<div id="rows"></div>
+<footer>
+  <b id="picked">Nothing picked yet</b>
+  <input id="note" placeholder="Optional: in between two? Say which (e.g. quiet, but a bit editorial)" aria-label="Note">
+  <button class="act" id="copy">Copy choice</button>
+  <span id="status" aria-live="polite"></span>
+</footer>
+<script>
+// Thumbnails are schematic on purpose: they show the feel, not colors or fonts to copy.
+const S = (body) => `<svg viewBox="0 0 240 150" aria-hidden="true">${body}</svg>`;
+const r = (x,y,w,h,f,rx=2) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="var(--${f})"/>`;
+const phone = (inner) => `<rect x="84" y="6" width="72" height="138" rx="12" fill="var(--panel)" stroke="var(--b)"/>${inner}`;
+const ROWS = {
+  sites: { title: "Websites", items: [
+    ["quiet", "Quiet", "Lots of empty space, few words, nothing shouts.", { name:"Muji", url:"https://www.muji.com" },
+      S(r(100,60,40,4,"c") + r(108,70,24,3,"a") + r(112,82,16,6,"b",3))],
+    ["editorial", "Editorial", "Reads like a magazine: big headlines, columns, photos.", { name:"The New Yorker", url:"https://www.newyorker.com" },
+      S(r(16,14,208,16,"c") + r(16,38,120,74,"a") + [0,1,2].map(i => r(146,40+i*24,78,3,"b") + r(146,47+i*24,70,3,"a") + r(146,54+i*24,74,3,"a")).join("") + r(16,120,208,3,"a"))],
+    ["product", "Product", "Shows the thing, what it does and what it costs.", { name:"Stripe", url:"https://stripe.com" },
+      S(r(16,12,208,6,"a") + r(16,36,90,8,"c") + r(16,50,76,4,"b") + r(16,62,36,10,"c",5) + r(122,30,102,62,"a",6) + [0,1,2].map(i => r(16+i*72,106,64,30,"a",5)).join(""))],
+    ["portfolio", "Portfolio", "The work up front, the words small.", { name:"Pentagram", url:"https://www.pentagram.com" },
+      S(r(16,12,40,5,"c") + [0,1,2].map(c => [0,1].map(k => r(16+c*72,28+k*58,64,50,k===c%2?"b":"a",3)).join("")).join(""))],
+    ["loud", "Loud", "Bold color, huge words, things moving. Hard to ignore.", { name:"Gumroad", url:"https://gumroad.com" },
+      S(`<rect width="240" height="150" fill="var(--c)"/>` + r(16,22,200,26,"panel",3) + r(16,54,150,26,"panel",3) + `<g transform="rotate(-12 190 110)">${r(160,94,62,30,"a",15)}</g>` + r(16,110,60,16,"ink",8))],
+  ]},
+  apps: { title: "Apps", items: [
+    ["quiet", "Quiet", "Calm and plain. Gets out of the way so you can work.", { name:"Things", url:"https://culturedcode.com/things/" },
+      S(phone(r(94,22,30,5,"c") + [0,1,2,3,4].map(i => r(94,38+i*16,6,6,"a",3) + r(104,39+i*16,42,4,"a")).join("") + r(136,124,12,12,"b",6)))],
+    ["character", "Character", "Has a personality: friendly shapes, maybe a mascot.", { name:"Duolingo", url:"https://www.duolingo.com" },
+      S(phone(`<circle cx="120" cy="58" r="22" fill="var(--b)"/><circle cx="112" cy="54" r="3" fill="var(--panel)"/><circle cx="128" cy="54" r="3" fill="var(--panel)"/>` + r(98,92,44,5,"c") + r(94,112,52,16,"c",8)))],
+    ["atmosphere", "Atmosphere", "A mood you step into: full-screen images, soft light.", { name:"Calm", url:"https://www.calm.com" },
+      S(`<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--a)"/><stop offset="1" stop-color="var(--c)"/></linearGradient></defs>` + `<rect x="84" y="6" width="72" height="138" rx="12" fill="url(#g)"/>` + `<circle cx="120" cy="60" r="12" fill="var(--panel)" opacity=".5"/>` + r(100,98,40,5,"panel") + r(106,108,28,3,"panel"))],
+    ["data", "Data", "Numbers first: charts, tables, lots on one screen.", { name:"Grafana (live demo)", url:"https://play.grafana.org" },
+      S(r(12,12,216,126,"panel",6) + [0,1,2].map(i => r(22+i*68,22,60,22,"a",3)).join("") + `<polyline points="22,110 50,92 78,98 106,70 134,80 162,58 190,64 218,48" fill="none" stroke="var(--c)" stroke-width="2"/>` + r(22,120,196,2,"a") + r(22,126,150,2,"a"))],
+    ["loud", "Loud", "Big numbers, strong color, every tap feels like a win.", { name:"Cash App", url:"https://cash.app" },
+      S(phone(`<rect x="84" y="6" width="72" height="138" rx="12" fill="var(--c)"/>` + r(96,40,48,22,"panel",3) + r(102,70,36,4,"panel") + [0,1,2].map(i => r(94+i*18,96,14,14,"panel",7)).join("") + r(94,120,52,14,"ink",7)))],
+  ]},
+};
+const board = JSON.parse(document.getElementById("board").textContent);
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;" }[c]));
+const KEY = "ds-genre:" + board.project;
+let st = { kind:"", genre:"", note:"" };
+try { Object.assign(st, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch {} };
+$("title").textContent = board.project + ": what should it feel like?";
+const kinds = board.show === "sites" ? ["sites"] : board.show === "apps" ? ["apps"] : ["sites", "apps"];
+$("rows").innerHTML = kinds.map(k => `<h2>${ROWS[k].title}</h2><div class="row">` + ROWS[k].items.map(([id, name, line, ex, svg]) => {
+  const e = (board.examples || {})[k + ":" + id] || ex;
+  return `<div class="card" role="button" tabindex="0" data-k="${k}" data-g="${id}" aria-pressed="false">${svg}<b>${name}</b><span>${line}</span>
+    <a href="${esc(e.url)}" target="_blank" rel="noopener">See a real one: ${esc(e.name)}</a></div>`;
+}).join("") + `</div>`).join("");
+function show() {
+  document.querySelectorAll(".card").forEach(c => c.setAttribute("aria-pressed", c.dataset.k === st.kind && c.dataset.g === st.genre));
+  $("picked").textContent = st.genre ? "Picked: " + st.genre + " (" + (st.kind === "sites" ? "website" : "app") + ")" : "Nothing picked yet";
+  $("note").value = st.note;
+}
+function pick(c) { st.kind = c.dataset.k; st.genre = c.dataset.g; save(); show(); }
+document.addEventListener("click", e => { if (e.target.closest("a")) return; const c = e.target.closest(".card"); if (c) pick(c); });
+document.addEventListener("keydown", e => { const c = e.target.closest && e.target.closest(".card"); if (c && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); pick(c); } });
+$("note").oninput = e => { st.note = e.target.value; save(); };
+$("copy").onclick = async () => {
+  if (!st.genre) { $("status").textContent = "Tap a card first."; return; }
+  const t = `Genre: ${st.genre} (${st.kind === "sites" ? "website" : "app"})${st.note.trim() ? "\nNote: " + st.note.trim() : ""}`;
+  try { await navigator.clipboard.writeText(t); } catch { const a = document.createElement("textarea"); a.value = t; document.body.appendChild(a); a.select(); document.execCommand("copy"); a.remove(); }
+  $("status").textContent = "Copied. Paste it into the chat.";
+};
+show();
+</script>
+</body>
+</html>

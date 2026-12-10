@@ -10,7 +10,14 @@ Every direction names its hero asset and where it comes from, in this order:
 4. **Generated, labeled as generated:** 3D from Meshy or Tripo, images from an image model. Check the license for commercial use.
 5. **Hand-coded illustration or type-only**, only when the user picked that direction on purpose.
 
-If you can't download (no network, sign-in needed), stop and tell the user exactly what to get: the link, the file, and where to put it. Don't fall back to drawing it yourself without saying so. A finished page with a marked "asset goes here" slot beats a hand-drawn stand-in.
+If you can't download (no network, sign-in needed), stop and tell the user exactly what to get: the link, the file, and where to put it. Don't fall back to drawing it yourself without saying so. While building, a marked "asset goes here" slot beats a hand-drawn stand-in, but nothing is done with a slot in it.
+
+## Real images
+The person was asked at step 4: "Have photos? Upload them, or I'll find free real ones."
+- **Their own** come first. Use them as given; crop and size, don't restyle.
+- **Free real ones:** Unsplash or Pexels (credit the photographer by name, with a link, in the asset sheet and wherever the site credits), or public-domain art and photos (Wikimedia Commons, museum open-access collections such as the Met, the Rijksmuseum and the Art Institute of Chicago; NASA). Download the file into the project; don't hotlink.
+- **No placeholders at done.** Placeholder services (placehold.co, picsum.photos, dummyimage.com, `source.unsplash.com/random` and the like), gray boxes and "image here" slots are fine for a minute mid-build, never at the end. `check.mjs done` blocks the placeholder services; the critique catches the rest.
+- Never fake people: no generated faces as customers or team.
 
 What makes a 3D or photo hero look premium: good lighting (HDRI, soft shadows), real materials, one confident camera angle, and restraint (one object, lots of space).
 
@@ -27,7 +34,7 @@ What makes a 3D or photo hero look premium: good lighting (HDRI, soft shadows), 
 | Charts | Recharts, Chart.js (web); victory-native (Expo) | the chart that fits the data |
 | Maps | MapLibre | only when location is real data |
 | Motion | LottieFiles, Rive | product moments only |
-| Photos | Unsplash, Pexels, Wikimedia Commons, NASA | placeholders; real photos ship; never fake people |
+| Photos | the user's own; Unsplash, Pexels (credit), Wikimedia Commons, museum open access, NASA | real photos only; never placeholders or fake people |
 | Video | Pexels Videos, Mixkit | only when it shows something real |
 | Sound | Freesound, Pixabay Music | check each license |
 | 3D | Sketchfab (CC, downloadable), Poly Pizza, Spline community, Kenney, Quaternius; Poly Haven HDRIs and materials; Mixamo for animation | real models, never hand-built shapes |

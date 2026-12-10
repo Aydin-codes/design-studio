@@ -1,5 +1,16 @@
 # Changelog
 
+## v0.14.0
+You only pick; you never need a design word.
+- **Genre first.** Step 3 opens with "what should it feel like?", shown as small pictures with a real example each. Websites: quiet, editorial, product, portfolio, loud. Apps: quiet, character, atmosphere, data, loud. Polish and fix-a-part say which genre the existing design is instead of asking. Saved as `genre`.
+- **Reference pull.** 6-9 real screens for the genre and section, from Mobbin if it's connected, otherwise from human-made galleries (Godly, SiteInspire, Land-book, Httpster); never AI galleries. You tap Keep or Skip on each, then what to take or leave: photos, lettering, layout, colors, movement, wording. Saved to `.studio/references.json` and summed up in DESIGN.md.
+- **One section at a time,** hero first. The next section starts only after you lock the current one; locked sections stay frozen. Light does the full loop for the hero only; Moderate offers "same as the hero" for later sections; Deep does every section.
+- **Directions from your references:** one per kept reference, at most three. On new and redesign jobs, fonts and colors are settled first and stay fixed, so the directions differ only in layout.
+- **Preview moves.** After a pick: three named "push further" moves and three motion presets (slide up, soft fade, none), each a small preview you tap. Claude writes the art-director prompt itself. The review board has a Replay button.
+- **Real images.** "Have photos? Upload them, or I'll find free real ones" (Unsplash or Pexels with credit, public-domain art). Placeholder image services now block `done`.
+- **Moment check.** The critic and the `done` check require designed empty, error and success (or win) states for every screen that has them (`moments` in the state file; reports and print are exempt). Projects started on an older version need `moments` set before `done` passes.
+- **default-atlas link.** If the default-atlas skill is installed, `check.mjs tells` runs its scanner (hits strongest first, saved to `.studio/atlas-hits.json` for the critic), and the new `check.mjs fonts` hides every font it lists as an AI default from the font picker and adds a view of fonts from outside the usual pool. Without it, the built-in scan and picker work as before. Hooks never call it.
+
 ## v0.13.1
 - The toolkit now has its own repo, github.com/Aydin-codes/toolkit. `skills/toolkit/` is a copy of its 0.1.0 draft, so one install still gets both. Pages that aren't written yet are marked "coming soon" instead of linking to missing files.
 - README rebuilt: the nine steps at a glance, five kinds of AI slop it checks for, the checks shown working, and a how-it-works diagram.

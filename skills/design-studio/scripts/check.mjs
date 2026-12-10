@@ -1,15 +1,20 @@
 #!/usr/bin/env node
 // design-studio checks. No dependencies; Node 18+.
-// Manual / any AI tool:   node check.mjs build | done | tells | status | ci
+// Manual / any AI tool:   node check.mjs build | done | tells | fonts [seed] | status | ci
 // Claude Code hooks:      node check.mjs hook-pre | hook-post | hook-stop | hook-prompt   (JSON on stdin)
 import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
+import { spawnSync } from "node:child_process";
+import { fileURLToPath } from "node:url";
+
+const HERE = path.dirname(fileURLToPath(import.meta.url));
 
 const UI_EXT = new Set([".html", ".htm", ".css", ".scss", ".sass", ".less", ".js", ".jsx", ".ts", ".tsx", ".vue", ".svelte", ".astro", ".mdx"]);
 // Always UI. Plain .js/.ts count as UI only inside UI folders, so logic and API edits are never blocked.
 const ALWAYS_UI = new Set([".html", ".htm", ".css", ".scss", ".sass", ".less", ".jsx", ".tsx", ".vue", ".svelte", ".astro", ".mdx"]);
 const UI_DIRS = new Set(["components", "component", "pages", "app", "views", "screens", "ui", "styles", "layouts", "sections", "site", "public", "theme"]);
-const STEPS = ["", "find the project", "setup", "job, output, depth", "interview", "references", "directions", "spec", "build", "critique and check-in"];
+const STEPS = ["", "find the project", "setup", "genre, job, output, depth", "interview and photos", "references", "directions and moves", "spec", "build and lock", "critique, moments and check-in"];
 
 function readStdin() {
   try { const t = fs.readFileSync(0, "utf8"); return t.trim() ? JSON.parse(t) : {}; } catch { return {}; }
@@ -29,24 +34,59 @@ function load(root) {
 function save(root, s) {
   fs.writeFileSync(path.join(root, ".studio", "state.json"), JSON.stringify(s, null, 2) + "\n");
 }
+const lower = v => String(v || "").trim().toLowerCase();
+const isPartJob = s => ["polish", "fix-part", "fix a part"].includes(lower(s.job));
+const locked = s => (Array.isArray(s.sections_locked) ? s.sections_locked : []).map(lower);
+// .studio/references.json (an array, or { references: [...] }) is the source of truth once it exists.
+function readRefs(root) {
+  try {
+    const r = JSON.parse(fs.readFileSync(path.join(root, ".studio", "references.json"), "utf8"));
+    return Array.isArray(r) ? r : (r && Array.isArray(r.references) ? r.references : []);
+  } catch { return null; }
+}
+function hasReference(root, s) {
+  const refs = readRefs(root);
+  if (!refs) return Array.isArray(s.references) && s.references.length > 0;
+  const sec = lower(s.section);
+  return refs.some(r => r && typeof r === "object" && r.kept !== false && (sec ? lower(r.section) === sec : true));
+}
 function buildProblems(root, s) {
   const p = [];
   if (!s.frozen_confirmed) p.push("The user hasn't confirmed the job's keep/change lists (step 3b). Show them and wait for confirmation.");
-  if (s.job !== "polish" && s.job !== "fix-part" && s.job !== "fix a part" && !(Array.isArray(s.references) && s.references.length)) p.push("No human-made reference recorded yet (step 5, rule 8). Ask the user for one, or show two or three real ones, and record what to take from each in references.");
-  if (!String(s.direction || "").trim()) p.push(s.job === "polish"
+  // Projects started before v0.14 have no "genre" key; only ask for one when the state file has it.
+  if ("genre" in s && !isPartJob(s) && !lower(s.genre)) p.push("No genre picked yet (step 3). Show the genre pictures (templates/genre-picker.html) and save the pick to genre.");
+  if (!isPartJob(s) && !hasReference(root, s)) p.push(s.section
+    ? `No kept reference for the "${s.section}" section yet (step 5, rule 8). Pull real screens for this genre and section, let the user keep or skip each, and save .studio/references.json.`
+    : "No human-made reference recorded yet (step 5, rule 8). Ask the user for one, or show two or three real ones, and record what to take from each in references.");
+  if (!String(s.direction || "").trim()) p.push(lower(s.job) === "polish"
     ? "The user hasn't approved which fixes to apply (step 6, polish list)."
-    : "The user hasn't picked a direction yet (step 6). Show the three directions and wait for their pick.");
+    : s.section && locked(s).length
+      ? `The user hasn't picked a direction for the "${s.section}" section yet (step 6). Show its directions and wait for their pick.`
+      : "The user hasn't picked a direction yet (step 6). Show the directions and wait for their pick.");
   if (!fs.existsSync(path.join(root, "DESIGN.md"))) p.push("DESIGN.md doesn't exist yet (step 7). Write the spec first.");
   return p;
+}
+// Outputs with no interactive screens, so no empty, error or success states to design.
+const NO_MOMENTS = new Set(["report", "print", "print/pdf", "pdf"]);
+const MOMENT_OK = new Set(["done", "n/a"]);
+function momentProblems(s) {
+  if (NO_MOMENTS.has(lower(s.output))) return [];
+  if (!Array.isArray(s.moments)) return ["Empty, error and success states aren't checked yet (step 9, moment check). List each screen that has them in moments, e.g. { \"screen\": \"Sign-up form\", \"empty\": \"n/a\", \"error\": \"done\", \"success\": \"done\" }, or set moments: [] if no screen has any."];
+  const open = s.moments.filter(m => !m || typeof m !== "object" || ["empty", "error", "success"].some(k => !MOMENT_OK.has(lower(m[k]))));
+  return open.length ? ["These screens still have empty, error or success states that aren't designed: " + open.map(m => (m && m.screen) || "?").join(", ") + ". Design each one (or mark it n/a), then set it to done."] : [];
 }
 function doneProblems(root, s) {
   const p = [];
   const t = tellScan(root);
   if (t.hard.length) p.push("The tell scan found problems (run: node check.mjs tells):\n  " + t.hard.slice(0, 10).join("\n  "));
+  p.push(...momentProblems(s));
   if (!s.critique_done || !fs.existsSync(path.join(root, ".studio", "critique.md")))
     p.push("The critique isn't done (step 9). Run the checks in reference/critique.md, fix what fails, write .studio/critique.md, set critique_done: true, then do the check-in.");
   return p;
 }
+// A section is built and shown, and the AI is waiting for the user to lock it.
+const awaitingLock = s => !!(s.section && s.built && !locked(s).includes(lower(s.section)));
+const sectionNote = s => (s.genre ? `, genre ${s.genre}` : "") + (s.section ? `; section ${s.section} (locked: ${locked(s).length ? s.sections_locked.join(", ") : "none"})` : "");
 function isUiFile(root, file) {
   if (!file) return false;
   const abs = path.resolve(root, file);
@@ -67,6 +107,7 @@ const SKIP_DIRS = new Set(["node_modules", ".git", ".studio", ".next", "dist", "
 const HARD = [
   [/lorem ipsum|\bTODO\b|group colou?r \d|\bItem \d\b|\bFeature \d\b|John Doe|Jane Doe|\bAcme\b/i, "placeholder text left in"],
   [/trusted by [\d,]+|[\d,]{2,}\+ (users|customers|teams|happy)|★★★★★|\b4\.\d\/5\b/i, "social proof or numbers the user didn't give (check they're real)"],
+  [/\b(placehold\.co|placehold\.it|via\.placeholder\.com|placeholder\.com|dummyimage\.com|picsum\.photos|placekitten\.com|placeimg\.com|fakeimg\.pl|loremflickr\.com)\b|source\.unsplash\.com\/random/i, "placeholder image left in (use the user's photos or a real free one, credited)"],
 ];
 const SOFT = [
   [/font-family[^;}]*\b(Inter|Geist|Space Grotesk|Instrument Serif)\b|family=(Inter|Geist|Space\+Grotesk|Instrument\+Serif)\b|@fontsource\/(inter|geist|space-grotesk|instrument-serif)\b/i, "default AI font"],
@@ -111,6 +152,64 @@ function tellScan(root) {
   return { hard, soft };
 }
 
+// ---- default-atlas: used for the tell scan and the font picker when it's installed ----
+// Lookup: state "atlas", then $DESIGN_STUDIO_ATLAS ("none" turns the rest off), then next to this skill,
+// ~/.claude/skills/default-atlas, ~/.agents/skills/default-atlas, then a shallow search of
+// ~/.claude/skills and ~/.claude/plugins (synced and cached installs sit a few folders down).
+const isAtlas = d => { try { return fs.existsSync(path.join(d, "scripts", "scan.mjs")) && fs.existsSync(path.join(d, "data", "tells.json")); } catch { return false; } };
+function shallowFind(base, depth) {
+  let level = [base];
+  for (let i = 0; i <= depth && level.length; i++) {
+    const next = [];
+    for (const dir of level) {
+      if (path.basename(dir) === "default-atlas" && isAtlas(dir)) return dir;
+      if (i === depth) continue;
+      let ents = []; try { ents = fs.readdirSync(dir, { withFileTypes: true }); } catch { continue; }
+      for (const e of ents) if (e.isDirectory() && !SKIP_DIRS.has(e.name) && e.name !== ".git") next.push(path.join(dir, e.name));
+    }
+    level = next;
+  }
+  return null;
+}
+function findAtlas(s) {
+  if (s && s.atlas && isAtlas(path.resolve(String(s.atlas)))) return path.resolve(String(s.atlas));
+  const env = process.env.DESIGN_STUDIO_ATLAS;
+  if (lower(env) === "none") return null;
+  const home = os.homedir();
+  const direct = [env, path.join(HERE, "..", "..", "default-atlas"),
+    path.join(home, ".claude", "skills", "default-atlas"), path.join(home, ".agents", "skills", "default-atlas")];
+  for (const d of direct) if (d && isAtlas(path.resolve(String(d)))) return path.resolve(String(d));
+  for (const base of [path.join(home, ".claude", "skills"), path.join(home, ".claude", "plugins")]) {
+    const hit = shallowFind(base, 6);
+    if (hit) return hit;
+  }
+  return null;
+}
+function runNode(script, args) {
+  const r = spawnSync(process.execPath, [script, ...args], { encoding: "utf8", timeout: 60000, maxBuffer: 64 * 1024 * 1024 });
+  if (r.error || !r.stdout) return null;
+  try { return JSON.parse(r.stdout); } catch { return null; }
+}
+const SEV = { P0: 0, P1: 1, P2: 2 };
+function atlasScan(root, s) {
+  const dir = findAtlas(s);
+  if (!dir) return null;
+  const j = runNode(path.join(dir, "scripts", "scan.mjs"), [root, "--json"]);
+  if (!j || !Array.isArray(j.hits)) return null;
+  const hits = [...j.hits].sort((a, b) => (SEV[a.strength] ?? 3) - (SEV[b.strength] ?? 3));
+  return { dir, verdict: j.verdict || "", hits };
+}
+function atlasFonts(s, seed) {
+  const dir = findAtlas(s);
+  if (!dir) return null;
+  let tells = []; try { tells = JSON.parse(fs.readFileSync(path.join(dir, "data", "tells.json"), "utf8")); } catch { return null; }
+  const exclude = [...new Set(tells.flatMap(t => (t && t.detect && Array.isArray(t.detect.fonts)) ? t.detect.fonts : []))];
+  const picks = fs.existsSync(path.join(dir, "scripts", "pick-fonts.mjs"))
+    ? runNode(path.join(dir, "scripts", "pick-fonts.mjs"), ["--n", "12", "--seed", seed, "--json"]) : null;
+  const outside = picks && Array.isArray(picks.picks) ? picks.picks.map(p => ({ family: p.family, category: p.category })) : [];
+  return { source: "default-atlas", atlas: dir, seed, exclude, outside };
+}
+
 function out(msg) { process.stdout.write(msg + "\n"); }
 function fail(msg, code) { process.stderr.write(msg + "\n"); process.exit(code); }
 
@@ -126,7 +225,7 @@ const active = !!(state && state.active);
 switch (cmd) {
   case "status": {
     if (!active) { out("design-studio: not active in this project (no .studio/state.json with active: true)."); break; }
-    out(`design-studio: step ${state.step} (${STEPS[state.step] || "?"}); job ${state.job || "?"}, output ${state.output || "?"}, depth ${state.depth || "?"}.`);
+    out(`design-studio: step ${state.step} (${STEPS[state.step] || "?"}); job ${state.job || "?"}, output ${state.output || "?"}, depth ${state.depth || "?"}${sectionNote(state)}.`);
     const b = buildProblems(root, state), d = doneProblems(root, state);
     out(b.length ? "Not ready to build:\n- " + b.join("\n- ") : "Ready to build.");
     if (state.built) out(d.length ? "Not done:\n- " + d.join("\n- ") : "Critique done.");
@@ -149,9 +248,27 @@ switch (cmd) {
   case "tells": {
     const r = root || process.cwd();
     const t = tellScan(r);
-    if (!t.hard.length && !t.soft.length) { out("No known tells found. That's the floor, not the ceiling: still run the critique."); break; }
-    if (t.soft.length) out("Possible tells (check each; fine if the user chose it):\n  " + t.soft.join("\n  "));
+    // With default-atlas installed, its hits replace the built-in style list. The content checks
+    // (placeholders, invented proof, design notes on the page, placeholder images) always run.
+    const a = atlasScan(r, state);
+    let soft = t.soft;
+    if (a) {
+      soft = a.hits.map(h => `${h.strength || "?"} ${h.id || ""} ${h.name || ""}${h.detail ? " (" + h.detail + ")" : ""}${h.fix ? ". Fix: " + h.fix : ""}`.replace(/\s+/g, " ").trim());
+      out(`Tell scan by default-atlas (${a.dir})${a.verdict ? ": " + a.verdict : ""}.`);
+      if (fs.existsSync(path.join(r, ".studio"))) {
+        try { fs.writeFileSync(path.join(r, ".studio", "atlas-hits.json"), JSON.stringify({ atlas: a.dir, verdict: a.verdict, hits: a.hits }, null, 2) + "\n"); } catch {}
+      }
+    }
+    if (!t.hard.length && !soft.length) { out("No known tells found. That's the floor, not the ceiling: still run the critique."); break; }
+    if (soft.length) out("Possible tells (check each; fine if the user chose it):\n  " + soft.join("\n  "));
     if (t.hard.length) fail("Must fix:\n  " + t.hard.join("\n  "), 1);
+    break;
+  }
+  case "fonts": {
+    // JSON for templates/font-picker.html: fonts to leave out, and picks from outside the usual AI pool.
+    const seed = process.argv[3] || String(Date.now());
+    const f = atlasFonts(state, seed);
+    out(JSON.stringify(f || { source: "built-in", exclude: [], outside: [], note: "default-atlas isn't installed: the picker flags common AI picks itself." }, null, 2));
     break;
   }
   case "ci": {
@@ -181,18 +298,23 @@ switch (cmd) {
     process.exit(0);
   }
   case "hook-stop": {
-    if (!active || !state.built || input.stop_hook_active || state.stop_reminded) process.exit(0);
+    // Quiet while a built section waits for the user to lock it: that stop is the AI asking.
+    if (!active || !state.built || input.stop_hook_active || state.stop_reminded || awaitingLock(state)) process.exit(0);
     const d = doneProblems(root, state);
     if (d.length) { state.stop_reminded = true; save(root, state); fail("design-studio: before finishing: " + d.join(" ") + " If you're stopping to ask the user something, ask it now.", 2); }
     process.exit(0);
   }
   case "hook-prompt": {
     if (!active) process.exit(0);
-    const next = state.built ? (doneProblems(root, state).length ? "critique (step 9)" : "check-in, then set active: false")
-      : (buildProblems(root, state)[0] || "build (step 8)");
-    out(`[design-studio is active] Step ${state.step} (${STEPS[state.step] || "?"}); job ${state.job || "?"}, output ${state.output || "?"}, depth ${state.depth || "?"}. Next: ${next} Re-open the branch file for the current step before continuing. Start your reply with the step line.`);
+    const b = buildProblems(root, state);
+    // Build problems first: right after a lock the next section has no reference or direction yet.
+    const next = b.length ? b[0]
+      : awaitingLock(state) ? `ask the user to lock the "${state.section}" section, or change it`
+      : state.built ? (doneProblems(root, state).length ? "critique (step 9)" : "check-in, then set active: false")
+      : "build (step 8)";
+    out(`[design-studio is active] Step ${state.step} (${STEPS[state.step] || "?"}); job ${state.job || "?"}, output ${state.output || "?"}, depth ${state.depth || "?"}${sectionNote(state)}. Next: ${next} Re-open the branch file for the current step before continuing. Start your reply with the step line.`);
     process.exit(0);
   }
   default:
-    fail("Unknown command. Use: status | build | done | tells | ci | hook-pre | hook-post | hook-stop | hook-prompt", 1);
+    fail("Unknown command. Use: status | build | done | tells | fonts | ci | hook-pre | hook-post | hook-stop | hook-prompt", 1);
 }
