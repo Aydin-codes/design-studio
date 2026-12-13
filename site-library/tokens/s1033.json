@@ -1,0 +1,135 @@
+{
+ "id": "s1033",
+ "url": "http://athfieldarchitects.co.nz",
+ "capturedAt": "2026-12-11T05:50:07.751Z",
+ "finalUrl": "https://athfieldarchitects.co.nz/",
+ "tokens": {
+  "title": "Athfield Architects",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    82
+   ]
+  ],
+  "backgrounds": [],
+  "fonts": [
+   [
+    "GT-Sectra-Book 400",
+    35
+   ],
+   [
+    "Verlag A 700",
+    19
+   ],
+   [
+    "Verlag A 300",
+    15
+   ],
+   [
+    "sans-serif 400",
+    9
+   ],
+   [
+    "Verlag A 200",
+    2
+   ],
+   [
+    "Verlag A 400",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13.5px",
+    27
+   ],
+   [
+    "13px",
+    14
+   ],
+   [
+    "13.2px",
+    9
+   ],
+   [
+    "30px",
+    6
+   ],
+   [
+    "18px",
+    6
+   ],
+   [
+    "195px",
+    4
+   ],
+   [
+    "55px",
+    4
+   ],
+   [
+    "90px",
+    4
+   ],
+   [
+    "22px",
+    3
+   ],
+   [
+    "49px",
+    2
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": [
+   "https://cloud.typography.com/6514252/6494952/css/fonts.css"
+  ]
+ },
+ "meta": {
+  "title": "Athfield Architects",
+  "lang": "",
+  "description": "For over half a century Athfield Architects have reshaped New Zealand architecture.\n",
+  "h1": [
+   "ARCHITECTURE\nHAS A SOCIAL\nRESPONSIBILITY\nBEYOND THE\nBUILDING, CLIENT\n& ARCHITECT"
+  ],
+  "nav": [
+   "Civic & Community",
+   "Commercial",
+   "Education",
+   "Interior Architecture",
+   "Residential",
+   "Workplace",
+   "about us",
+   "careers",
+   "INDEX",
+   "CONTACT",
+   "about us",
+   "careers"
+  ]
+ },
+ "fontsLoaded": [
+  "Verlag A 200 italic",
+  "Verlag B 200 italic",
+  "Verlag A 300",
+  "Verlag B 300",
+  "Verlag A 300 italic",
+  "Verlag B 300 italic",
+  "Verlag A 700",
+  "Verlag B 700",
+  "Verlag A 700 italic",
+  "Verlag B 700 italic",
+  "GT-Sectra-Book normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 9635,
+ "mobilePageHeight": 6906,
+ "mobileOverflowX": false
+}

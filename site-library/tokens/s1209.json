@@ -1,0 +1,502 @@
+{
+ "id": "s1209",
+ "url": "https://jorgobe.com",
+ "capturedAt": "2026-12-11T05:54:29.932Z",
+ "finalUrl": "https://www.jorgobe.com/",
+ "tokens": {
+  "title": "Jorgobé | Danish Skincare, Precision Skin Health",
+  "body": "rgb(233, 233, 233)",
+  "cssVars": {
+   "--scrollbar-width": "0px",
+   "--COLOR-VIDEO-BG": "#dcdcdc",
+   "--COLOR-BG-BRIGHTER": "#dcdcdc",
+   "--COLOR-BG": "#e9e9e9",
+   "--COLOR-BG-ALPHA-25": "rgba(233, 233, 233, 0.25)",
+   "--COLOR-BG-TRANSPARENT": "rgba(233, 233, 233, 0)",
+   "--COLOR-BG-SECONDARY": "#F7F9FA",
+   "--COLOR-BG-SECONDARY-LIGHTEN": "#ffffff",
+   "--COLOR-BG-RGB": "233, 233, 233",
+   "--COLOR-TEXT-DARK": "#000000",
+   "--COLOR-TEXT": "#151515",
+   "--COLOR-TEXT-LIGHT": "#555555",
+   "--COLOR-A5": "rgba(21, 21, 21, 0.05)",
+   "--COLOR-A10": "rgba(21, 21, 21, 0.1)",
+   "--COLOR-A15": "rgba(21, 21, 21, 0.15)",
+   "--COLOR-A20": "rgba(21, 21, 21, 0.2)",
+   "--COLOR-A25": "rgba(21, 21, 21, 0.25)",
+   "--COLOR-A30": "rgba(21, 21, 21, 0.3)",
+   "--COLOR-A35": "rgba(21, 21, 21, 0.35)",
+   "--COLOR-A40": "rgba(21, 21, 21, 0.4)",
+   "--COLOR-A45": "rgba(21, 21, 21, 0.45)",
+   "--COLOR-A50": "rgba(21, 21, 21, 0.5)",
+   "--COLOR-A55": "rgba(21, 21, 21, 0.55)",
+   "--COLOR-A60": "rgba(21, 21, 21, 0.6)",
+   "--COLOR-A65": "rgba(21, 21, 21, 0.65)",
+   "--COLOR-A70": "rgba(21, 21, 21, 0.7)",
+   "--COLOR-A75": "rgba(21, 21, 21, 0.75)",
+   "--COLOR-A80": "rgba(21, 21, 21, 0.8)",
+   "--COLOR-A85": "rgba(21, 21, 21, 0.85)",
+   "--COLOR-A90": "rgba(21, 21, 21, 0.9)",
+   "--COLOR-A95": "rgba(21, 21, 21, 0.95)",
+   "--COLOR-BORDER": "rgb(233, 233, 233)",
+   "--COLOR-BORDER-LIGHT": "#e9e9e9",
+   "--COLOR-BORDER-HAIRLINE": "#e1e1e1",
+   "--COLOR-BORDER-DARK": "#b6b6b6",
+   "--COLOR-PRIMARY": "#151515",
+   "--COLOR-PRIMARY-HOVER": "#000000",
+   "--COLOR-PRIMARY-FADE": "rgba(21, 21, 21, 0.05)",
+   "--COLOR-PRIMARY-FADE-HOVER": "rgba(21, 21, 21, 0.1)",
+   "--COLOR-PRIMARY-LIGHT": "#744f4f",
+   "--COLOR-PRIMARY-OPPOSITE": "#ffffff",
+   "--COLOR-LINK": "#212121",
+   "--COLOR-LINK-HOVER": "rgba(33, 33, 33, 0.7)",
+   "--COLOR-LINK-FADE": "rgba(33, 33, 33, 0.05)",
+   "--COLOR-LINK-FADE-HOVER": "rgba(33, 33, 33, 0.1)",
+   "--COLOR-LINK-OPPOSITE": "#ffffff",
+   "--COLOR-SALE-BG": "#f9dee5",
+   "--COLOR-SALE-TEXT": "#af7b88",
+   "--COLOR-SALE-TEXT-SECONDARY": "#f9dee5",
+   "--COLOR-BADGE-BG": "#ffffff",
+   "--COLOR-BADGE-TEXT": "#212121",
+   "--COLOR-SALE": "#151515",
+   "--filter-bg": "1.0",
+   "--COLOR-ERROR": "#721C24",
+   "--COLOR-ERROR-BG": "#F8D7DA",
+   "--COLOR-ERROR-BORDER": "#F5C6CB",
+   "--RADIUS": "0px",
+   "--RADIUS-SELECT": "0px",
+   "--COLOR-HEADER-BG": "#ffffff",
+   "--COLOR-HEADER-BG-TRANSPARENT": "rgba(255, 255, 255, 0)",
+   "--COLOR-HEADER-LINK": "#151515",
+   "--COLOR-HEADER-LINK-HOVER": "rgba(21, 21, 21, 0.7)",
+   "--COLOR-MENU-BG": "#e9e9e9",
+   "--COLOR-MENU-LINK": "#151515",
+   "--COLOR-MENU-LINK-HOVER": "rgba(21, 21, 21, 0.7)",
+   "--COLOR-SUBMENU-BG": "#ffffff",
+   "--COLOR-SUBMENU-LINK": "#151515",
+   "--COLOR-SUBMENU-LINK-HOVER": "rgba(21, 21, 21, 0.7)",
+   "--COLOR-SUBMENU-TEXT-LIGHT": "#5b5b5b",
+   "--COLOR-MENU-TRANSPARENT": "#ffffff",
+   "--COLOR-MENU-TRANSPARENT-HOVER": "rgba(255, 255, 255, 0.7)",
+   "--COLOR-FOOTER-BG": "#ffffff",
+   "--COLOR-FOOTER-BG-HAIRLINE": "#f7f7f7",
+   "--COLOR-FOOTER-TEXT": "#5e5e5e",
+   "--COLOR-FOOTER-TEXT-A35": "rgba(94, 94, 94, 0.35)",
+   "--COLOR-FOOTER-TEXT-A75": "rgba(94, 94, 94, 0.75)",
+   "--COLOR-FOOTER-LINK": "#151515",
+   "--COLOR-FOOTER-LINK-HOVER": "rgba(21, 21, 21, 0.7)",
+   "--COLOR-FOOTER-BORDER": "#151515",
+   "--TRANSPARENT": "rgba(255, 255, 255, 0)",
+   "--overlay-opacity": "0",
+   "--underlay-opacity": "1",
+   "--underlay-bg": "rgba(0,0,0,0.4)",
+   "--ICON-ZOOM-IN": "url( \"//www.jorgobe.com/cdn/shop/t/52/assets/icon-zoom-in.svg?v=182473373117644429561739351046\" )",
+   "--ICON-ZOOM-OUT": "url( \"//www.jorgobe.com/cdn/shop/t/52/assets/icon-zoom-out.svg?v=101497157853986683871739351047\" )",
+   "--ICON-ADD-BAG": "url( \"//www.jorgobe.com/cdn/shop/t/52/assets/icon-add-bag.svg?v=23763382405227654651739351046\" )",
+   "--ICON-ADD-CART": "url( \"//www.jorgobe.com/cdn/shop/t/52/assets/icon-add-cart.svg?v=3962293684743587821739351046\" )",
+   "--ICON-ARROW-LEFT": "url( \"//www.jorgobe.com/cdn/shop/t/52/assets/icon-arrow-left-jb.svg?v=153973112071908942301739351047\" )",
+   "--ICON-ARROW-RIGHT": "url( \"//www.jorgobe.com/cdn/shop/t/52/assets/icon-arrow-right-jb.svg?v=13772136649843943801739351046\" )",
+   "--ICON-SELECT": "url(\"//www.jorgobe.com/cdn/shop/t/52/assets/icon-select.svg?v=167170173659852274001739351046\")",
+   "--PRODUCT-GRID-ASPECT-RATIO": "100%",
+   "--FONT-WEIGHT-BODY": "400",
+   "--FONT-WEIGHT-BODY-BOLD": "500",
+   "--FONT-STACK-BODY": "\"Saans\", Figtree, sans-serif",
+   "--FONT-STYLE-BODY": "normal",
+   "--FONT-STYLE-BODY-ITALIC": "italic",
+   "--FONT-ADJUST-BODY": "1.0",
+   "--LETTER-SPACING-BODY": "0.0em",
+   "--FONT-WEIGHT-HEADING": "400",
+   "--FONT-WEIGHT-HEADING-BOLD": "700",
+   "--FONT-UPPERCASE-HEADING": "none",
+   "--LETTER-SPACING-HEADING": "0.0em",
+   "--FONT-STACK-HEADING": "\"Lector\", Cardo, serif",
+   "--FONT-STYLE-HEADING": "normal",
+   "--FONT-STYLE-HEADING-ITALIC": "italic",
+   "--FONT-ADJUST-HEADING": "1.0",
+   "--FONT-WEIGHT-SUBHEADING": "400",
+   "--FONT-WEIGHT-SUBHEADING-BOLD": "500",
+   "--FONT-STACK-SUBHEADING": "\"Lector\", Figtree, sans-serif",
+   "--FONT-STYLE-SUBHEADING": "normal",
+   "--FONT-STYLE-SUBHEADING-ITALIC": "italic",
+   "--FONT-ADJUST-SUBHEADING": "1.0",
+   "--FONT-UPPERCASE-SUBHEADING": "uppercase",
+   "--LETTER-SPACING-SUBHEADING": "0.1em",
+   "--FONT-STACK-NAV": "Figtree, sans-serif",
+   "--FONT-STYLE-NAV": "normal",
+   "--FONT-STYLE-NAV-ITALIC": "italic",
+   "--FONT-ADJUST-NAV": "1.0",
+   "--FONT-WEIGHT-NAV": "400",
+   "--FONT-WEIGHT-NAV-BOLD": "500",
+   "--LETTER-SPACING-NAV": "0.0em",
+   "--FONT-SIZE-BASE": "1.0rem",
+   "--FONT-SIZE-BASE-PERCENT": "1.0",
+   "--PARALLAX-STRENGTH-MIN": "120.0%",
+   "--PARALLAX-STRENGTH-MAX": "130.0%",
+   "--COLUMNS": "4",
+   "--COLUMNS-MEDIUM": "3",
+   "--COLUMNS-SMALL": "2",
+   "--COLUMNS-MOBILE": "1",
+   "--LAYOUT-OUTER": "20px",
+   "--LAYOUT-GUTTER": "20px",
+   "--LAYOUT-OUTER-MEDIUM": "20px",
+   "--LAYOUT-GUTTER-MEDIUM": "20px",
+   "--LAYOUT-OUTER-SMALL": "20px",
+   "--LAYOUT-GUTTER-SMALL": "20px",
+   "--base-animation-delay": "0ms",
+   "--line-height-normal": "1.375",
+   "--SIDEBAR-WIDTH": "270px",
+   "--SIDEBAR-WIDTH-MEDIUM": "258px",
+   "--DRAWER-WIDTH": "360px",
+   "--ICON-STROKE-WIDTH": "1px",
+   "--BTN-FONT-STACK": "\"Saans\", Figtree, sans-serif",
+   "--BTN-FONT-WEIGHT": "400",
+   "--BTN-FONT-STYLE": "normal",
+   "--BTN-FONT-SIZE": "12px",
+   "--BTN-LETTER-SPACING": "0.1em",
+   "--BTN-UPPERCASE": "uppercase",
+   "--BTN-TEXT-ARROW-OFFSET": "-1px",
+   "--BTN-PRIMARY-BORDER-COLOR": "#212121",
+   "--BTN-PRIMARY-BG-COLOR": "#212121",
+   "--BTN-PRIMARY-TEXT-COLOR": "#ffffff",
+   "--BTN-PRIMARY-BG-COLOR-BRIGHTER": "#3b3b3b",
+   "--BTN-SECONDARY-BORDER-COLOR": "#e9e9e9",
+   "--BTN-SECONDARY-BG-COLOR": "#e9e9e9",
+   "--BTN-SECONDARY-TEXT-COLOR": "#212121",
+   "--BTN-SECONDARY-BG-COLOR-BRIGHTER": "#dcdcdc",
+   "--TEXT-BTN-BORDER-WHITE": "#fff",
+   "--TEXT-BTN-BG-WHITE": "#fff",
+   "--TEXT-BTN-WHITE": "#000",
+   "--TEXT-BTN-BG-WHITE-BRIGHTER": "#f2f2f2",
+   "--TEXT-BTN-BG-BLACK": "#000",
+   "--TEXT-BTN-BORDER-BLACK": "#000",
+   "--TEXT-BTN-BLACK": "#fff",
+   "--TEXT-BTN-BG-BLACK-BRIGHTER": "#1a1a1a",
+   "--FREE-SHIPPING-GRADIENT": "linear-gradient(to right, var(--COLOR-PRIMARY-LIGHT) 0%, var(--COLOR-PRIMARY) 100%)",
+   "--swatch-size-filters": "calc(1.5rem * var(--FONT-ADJUST-BODY))",
+   "--swatch-size-product": "calc(3.0rem * var(--FONT-ADJUST-BODY))",
+   "--bg": "var(--COLOR-BG)",
+   "--bg-accent": "var(--COLOR-BG-SECONDARY)",
+   "--bg-accent-lighten": "var(--COLOR-BG-SECONDARY-LIGHTEN)",
+   "--text-dark": "var(--COLOR-TEXT-DARK)",
+   "--text": "var(--COLOR-TEXT)",
+   "--text-light": "var(--COLOR-TEXT-LIGHT)",
+   "--text-a35": "var(--COLOR-A35)",
+   "--text-a70": "var(--COLOR-A70)",
+   "--text-a75": "var(--COLOR-A75)",
+   "--text-black": "#000",
+   "--text-white": "#FFF",
+   "--link": "var(--COLOR-LINK)",
+   "--link-hover": "var(--COLOR-LINK-HOVER)",
+   "--border": "var(--COLOR-BORDER)",
+   "--hairline": "var(--COLOR-BORDER-HAIRLINE)",
+   "--sale-bg": "var(--COLOR-SALE-BG)",
+   "--sale-text": "var(--COLOR-SALE-TEXT)",
+   "--sale-text-secondary": "var(--COLOR-SALE-TEXT-SECONDARY)",
+   "--contrast": "#000",
+   "--primary": "var(--COLOR-PRIMARY)",
+   "--primary-hover": "var(--COLOR-PRIMARY-HOVER)",
+   "--primary-fade": "var(--COLOR-PRIMARY-FADE)",
+   "--primary-light": "var(--COLOR-PRIMARY-LIGHT)",
+   "--primary-opposite": "var(--COLOR-PRIMARY-OPPOSITE)",
+   "--success": "#56AD6A",
+   "--success-bg": "rgba(86, 173, 106, 0.2)",
+   "--error": "var(--COLOR-ERROR)",
+   "--error-bg": "var(--COLOR-ERROR-BG)",
+   "--header-overlay-color": "transparent",
+   "--jorgobe-white": "#F8F8F6",
+   "--jorgobe-black": "#151515",
+   "--jorgobe-grey-1": "#E9E9E9",
+   "--jorgobe-grey-2": "#DCDCDC",
+   "--jorgobe-grey-3": "#A1A1A1",
+   "--jorgobe-grey-4": "#5E5E5E",
+   "--jorgobe-dark-grey": "#606060",
+   "--full-height": "100vh",
+   "--full-screen": "var(--full-height)",
+   "--three-quarters": "75vh",
+   "--two-thirds": "66vh",
+   "--one-half": "50vh",
+   "--one-third": "33vh",
+   "--header-height": "80px",
+   "--header-sticky-height": "0px",
+   "--footer-height": "500px",
+   "--announcement-height": "0px",
+   "--content-full": "90vh",
+   "--content-min": "calc(100vh - var(--header-height) - var(--announcement-height))",
+   "--outer": "var(--LAYOUT-OUTER)",
+   "--gutter": "var(--LAYOUT-GUTTER)",
+   "--gap": "var(--gutter)",
+   "--outer-offset": "calc(var(--outer) * -1)",
+   "--gutter-offset": "calc(var(--gutter) * -1)",
+   "--inner": "20px",
+   "--base": "16px",
+   "--line": "1rem",
+   "--line-offset": "calc(var(--line) * -1)",
+   "--content-max": "1100px",
+   "--sidebar-width": "var(--SIDEBAR-WIDTH)",
+   "--font-15": "72px",
+   "--font-14": "66px",
+   "--font-13": "60px",
+   "--font-12": "54px",
+   "--font-11": "48px",
+   "--font-10": "42px",
+   "--font-9": "36px",
+   "--font-8": "32px",
+   "--font-7": "28px",
+   "--font-6": "22px",
+   "--font-5": "18px",
+   "--font-4": "15px",
+   "--font-3": "14px",
+   "--font-2": "12px",
+   "--font-1": "9px",
+   "--radius": "var(--RADIUS)",
+   "--btn-radius": "var(--RADIUS)",
+   "--btn-top": "10px",
+   "--btn-left": "18px",
+   "--form-top": "10px",
+   "--form-left": "12px",
+   "--form-margin": "32px",
+   "--btn-height": "calc(var(--btn-top) * 2 + var(--BTN-FONT-SIZE) * var(--line-height-normal) + 2px)",
+   "--jdgm-primary-color": "#A1A1A1",
+   "--jdgm-secondary-color": "rgba(161,161,161,0.1)",
+   "--jdgm-star-color": "#5E5E5E",
+   "--jdgm-write-review-text-color": "white",
+   "--jdgm-write-review-bg-color": "#A1A1A1",
+   "--jdgm-paginate-color": "#5E5E5E",
+   "--jdgm-border-radius": "0",
+   "--jdgm-reviewer-name-color": "#A1A1A1",
+   "--kl-reviews-color-light-gray": "#e9e9eb",
+   "--ANNOUNCEMENT-HEIGHT-DESKTOP": "max(calc(var(--font-2) * var(--FONT-ADJUST-BODY) * var(--line-height-normal)), 30px)",
+   "--ANNOUNCEMENT-HEIGHT-MOBILE": "max(calc(var(--font-2) * var(--FONT-ADJUST-BODY) * var(--line-height-normal)), 30px)",
+   "--HEADER-HEIGHT": "77px",
+   "--HEADER-HEIGHT-MEDIUM": "66.0px",
+   "--HEADER-HEIGHT-MOBILE": "60.0px",
+   "--icon-add-cart": "var(--ICON-ADD-CART)"
+  },
+  "textColors": [
+   [
+    "rgb(21, 21, 21)",
+    156
+   ],
+   [
+    "rgb(94, 94, 94)",
+    52
+   ],
+   [
+    "rgb(255, 255, 255)",
+    50
+   ],
+   [
+    "rgb(247, 249, 250)",
+    49
+   ],
+   [
+    "rgb(248, 248, 246)",
+    18
+   ],
+   [
+    "rgb(33, 33, 33)",
+    11
+   ],
+   [
+    "rgb(161, 161, 161)",
+    5
+   ],
+   [
+    "rgb(114, 28, 36)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(233, 233, 233)",
+    67
+   ],
+   [
+    "rgb(248, 248, 246)",
+    28
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    20
+   ],
+   [
+    "rgb(255, 255, 255)",
+    14
+   ],
+   [
+    "rgb(33, 33, 33)",
+    6
+   ],
+   [
+    "rgb(21, 21, 21)",
+    4
+   ],
+   [
+    "rgb(247, 249, 250)",
+    4
+   ],
+   [
+    "rgb(236, 236, 236)",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "Saans 600",
+    135
+   ],
+   [
+    "Saans 400",
+    119
+   ],
+   [
+    "Lector 400",
+    62
+   ],
+   [
+    "Saans 500",
+    10
+   ],
+   [
+    "Figtree 600",
+    10
+   ],
+   [
+    "Figtree 400",
+    10
+   ],
+   [
+    "Lector 700",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "9px",
+    105
+   ],
+   [
+    "12px",
+    75
+   ],
+   [
+    "14px",
+    53
+   ],
+   [
+    "11px",
+    48
+   ],
+   [
+    "18px",
+    38
+   ],
+   [
+    "16px",
+    13
+   ],
+   [
+    "36px",
+    4
+   ],
+   [
+    "42px",
+    4
+   ],
+   [
+    "0px",
+    2
+   ],
+   [
+    "40px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "9999px",
+    15
+   ],
+   [
+    "100px",
+    5
+   ],
+   [
+    "50%",
+    3
+   ],
+   [
+    "2px",
+    2
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "5px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.05) 0px 2px 10px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.shopifycdn.com/",
+   "https://www.jorgobe.com/cdn/shop/t/52/assets/font-settings.css?v=148707496019003989581771516520",
+   "https://code.tidio.co/widget-v4/fonts/inter_UcCo3FwrK3iLTcviYwYZ8UA3.woff2",
+   "https://cdn.rebuyengine.com/onsite/css/fontawesome-embed.3422a4cc844b1c79fe87.min.css"
+  ]
+ },
+ "meta": {
+  "title": "Jorgobé | Danish Skincare, Precision Skin Health",
+  "lang": "en",
+  "description": "The Jorgobé 3 + 1 Skincare System is simple and effective: three daily essentials morning and evening, and one targeted booster. Because that’s precisely what your skin needs. Nothing more, nothing less.",
+  "h1": [
+   "Jorgobé — Precision Skin Health"
+  ],
+  "nav": [
+   "SHOP",
+   "BRAND",
+   "SKIN CONSULTATION",
+   "CART\n0",
+   "SKIN CONSULTATION",
+   "All Products",
+   "3 + 1 Regimens",
+   "Balanced Skin",
+   "Blemishes",
+   "Dryness & Dehydration",
+   "Dullness",
+   "Fine Lines & Wrinkles",
+   "Oily Skin",
+   "Pigmentation"
+  ]
+ },
+ "fontsLoaded": [
+  "Figtree 400",
+  "Figtree 500",
+  "Lector 400",
+  "Saans 400",
+  "Saans 500",
+  "Saans 600",
+  "JudgemeStar normal",
+  "Lector 400 italic",
+  "Lector 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 39,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 7116,
+ "mobilePageHeight": 6516,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,122 @@
+{
+ "id": "s0439",
+ "url": "https://www.easound.no",
+ "capturedAt": "2026-12-11T05:36:46.961Z",
+ "finalUrl": "https://www.easound.no/",
+ "tokens": {
+  "title": "Espen Andersen • Music Producer and Sound Designer",
+  "body": "rgb(23, 29, 56)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    10
+   ],
+   [
+    "rgb(240, 72, 76)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    4
+   ],
+   [
+    "rgb(240, 72, 76)",
+    3
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Roboto 300",
+    9
+   ],
+   [
+    "Roboto Mono 400",
+    1
+   ],
+   [
+    "Roboto Mono 300",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "24px",
+    4
+   ],
+   [
+    "36px",
+    3
+   ],
+   [
+    "20px",
+    2
+   ],
+   [
+    "72px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    5
+   ],
+   [
+    "28px",
+    3
+   ],
+   [
+    "50px",
+    1
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/css?family=Roboto+Mono:300,400|Roboto:300"
+  ]
+ },
+ "meta": {
+  "title": "Espen Andersen • Music Producer and Sound Designer",
+  "lang": "",
+  "description": "I'm Espen Andersen, a music producer and sound designer based in Norway. My services include music production, recording, mixing, mastering, sound design and voiceover. I capture identity through sound.",
+  "h1": [
+   "Capturing identity\nthrough sound."
+  ],
+  "nav": [
+   "Work",
+   "Services",
+   "Contact",
+   "Play"
+  ]
+ },
+ "fontsLoaded": [
+  "Roboto 300",
+  "Roboto Mono 300",
+  "Roboto Mono 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

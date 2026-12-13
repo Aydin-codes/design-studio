@@ -1,0 +1,179 @@
+{
+ "id": "s0702",
+ "url": "https://juneshine.com",
+ "capturedAt": "2026-12-11T05:42:23.948Z",
+ "finalUrl": "https://juneshine.com/",
+ "tokens": {
+  "title": "JuneShine Canned Cocktails + Hard Kombucha -- A lighter, brighter buzz",
+  "body": "rgb(252, 247, 245)",
+  "cssVars": {
+   "--swiper-theme-color": "#007aff",
+   "--swiper-navigation-size": "44px"
+  },
+  "textColors": [
+   [
+    "rgb(5, 5, 6)",
+    81
+   ],
+   [
+    "rgb(255, 255, 255)",
+    32
+   ],
+   [
+    "rgb(219, 75, 70)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    31
+   ],
+   [
+    "rgb(252, 238, 228)",
+    19
+   ],
+   [
+    "rgb(5, 5, 6)",
+    18
+   ],
+   [
+    "rgba(5, 5, 6, 0.5)",
+    10
+   ],
+   [
+    "rgb(135, 188, 160)",
+    4
+   ],
+   [
+    "rgb(115, 182, 168)",
+    3
+   ],
+   [
+    "rgb(91, 168, 151)",
+    3
+   ],
+   [
+    "rgb(252, 247, 245)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Lato Black 900",
+    50
+   ],
+   [
+    "Lato Black 400",
+    29
+   ],
+   [
+    "Beatrice Bold 900",
+    16
+   ],
+   [
+    "Lato Regular 400",
+    14
+   ],
+   [
+    "Beatrice Bold 400",
+    6
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    81
+   ],
+   [
+    "40px",
+    10
+   ],
+   [
+    "12px",
+    6
+   ],
+   [
+    "18px",
+    6
+   ],
+   [
+    "24px",
+    6
+   ],
+   [
+    "56px",
+    3
+   ],
+   [
+    "28px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    10
+   ],
+   [
+    "8px",
+    10
+   ],
+   [
+    "100%",
+    5
+   ],
+   [
+    "4px",
+    2
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "JuneShine Canned Cocktails + Hard Kombucha -- A lighter, brighter buzz",
+  "lang": "en",
+  "description": "JuneShine makes insanely delicious, better-for-you beverages—canned cocktails and hard kombucha. They're sustainably brewed, made with real ingredients, and range from 6-10% ABV. Real. Refreshing.",
+  "h1": [],
+  "nav": [
+   "HARD KOMBUCHA",
+   "SPIRITS",
+   "SOFT GOODS",
+   "LEARN",
+   "STORE LOCATOR",
+   "EVENTS",
+   "Hard Kombucha",
+   "Spirits",
+   "Soft Goods",
+   "Learn",
+   "Store Locator",
+   "EVENTS",
+   "Login"
+  ]
+ },
+ "fontsLoaded": [
+  "Beatrice Bold 400",
+  "Beatrice Regular 400",
+  "Lato Black 400",
+  "Lato Regular 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 29,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 6208,
+ "mobilePageHeight": 8314,
+ "mobileOverflowX": false
+}

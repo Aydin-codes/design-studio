@@ -1,0 +1,255 @@
+{
+ "id": "s1090",
+ "url": "https://caladan.bio",
+ "capturedAt": "2026-12-11T05:51:37.461Z",
+ "finalUrl": "https://www.caladan.bio/",
+ "tokens": {
+  "title": "Caladan Bio",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--theme--background": "var(--_primitives---colors--white)",
+   "--_typography---font-styles--font-family": "var(--_primitives---font-styles--body)",
+   "--theme--text": "var(--_primitives---colors--dark)",
+   "--_typography---font-styles--font-size": "var(--_responsiveness---text-size--text-size-regular)",
+   "--_typography---font-styles--line-height": "var(--_responsiveness---line-height--line-height-xlarge)",
+   "--_typography---font-styles--font-weight": "var(--_responsiveness---font-weight--font-weight-regular)",
+   "--_typography---font-styles--letter-spacing": "var(--_responsiveness---letter-spacing--letter-spacing-small)",
+   "--_primitives---colors--dark": "#062502",
+   "--_responsiveness---font-weight--font-weight-semi": "600",
+   "--_primitives---colors--brand-4": "#ebf2e7",
+   "--_responsiveness---font-weight--font-weight-medium": "500",
+   "--_primitives---font-styles--tag": "Area,Arial,sans-serif",
+   "--_primitives---colors--white": "white",
+   "--_primitives---stroke--border-regular": "1.5px",
+   "--_primitives---stroke--border-small": "1px",
+   "--_primitives---colors--brand-2": "#cce8ba",
+   "--_responsiveness---text-size--text-size-xsmall": ".75rem",
+   "--_responsiveness---font-weight--font-weight-xbold": "800",
+   "--_responsiveness---letter-spacing--letter-spacing-normal": "0px",
+   "--text-color--text-alternate<deleted|relume-variable-text-color-3>": "var(--base-color-neutral--white\\<deleted\\|relume-variable-color-neutral-2\\>)",
+   "--theme--button-border": "var(--_primitives---colors--brand-1)",
+   "--_primitives---radius--circular": "1000rem",
+   "--theme--button-background": "var(--_primitives---opacity--transparent)",
+   "--theme--button-text": "var(--_primitives---colors--brand-1)",
+   "--theme--brand": "var(--_primitives---colors--brand-1)",
+   "--_primitives---colors--brand-1": "#062502",
+   "--_primitives---opacity--transparent": "transparent",
+   "--theme--foreground": "var(--_primitives---colors--brand-3)",
+   "--_responsiveness---font-weight--font-weight-regular": "400",
+   "--_responsiveness---font-weight--font-weight-light": "300",
+   "--_primitives---font-styles--body": "\"IBM Plex Sans\",Arial,sans-serif",
+   "--_responsiveness---font-weight--font-weight-bold": "700",
+   "--theme--accent": "var(--_primitives---colors--brand-2)",
+   "--_primitives---opacity--neutral-darkest-60": "#0009",
+   "--_primitives---opacity--white-60": "#fff9",
+   "--_primitives---radius--tiny": ".5rem",
+   "--_primitives---font-styles--heading": "Area,Arial,sans-serif",
+   "--_responsiveness---line-height--line-height-xlarge": "1.5",
+   "--_responsiveness---text-size--text-size-regular": "1rem",
+   "--_primitives---stroke--border-large": "2px",
+   "--_primitives---radius--regular": "1.5rem",
+   "--_responsiveness---spacing--padding-small": "3rem",
+   "--_primitives---colors--light": "#cbe7e6",
+   "--border-color--border-primary<deleted|relume-variable-border-color-1>": "var(--base-color-neutral--black\\<deleted\\|relume-variable-color-neutral-1\\>)",
+   "--_responsiveness---spacing--padding-medium": "4rem",
+   "--_responsiveness---spacing--padding-large": "5rem",
+   "--background-color--background-secondary<deleted|relume-variable-background-color-2>": "var(--base-color-neutral--neutral-lightest\\<deleted\\|relume-variable-color-neutral-3\\>)",
+   "--_primitives---opacity--neutral-darkest-5": "#0000000d",
+   "--_responsiveness---line-height--line-height-100": "1",
+   "--_primitives---opacity--white-5": "#ffffff0d",
+   "--theme--border": "var(--_primitives---colors--brand-1)",
+   "--_primitives---radius--large": "4.5rem",
+   "--_primitives---radius--medium": "3rem",
+   "--_primitives---radius--small": ".75rem",
+   "--_primitives---stroke--divider-small": "1px",
+   "--_primitives---colors--brand-3": "#cbe7e6",
+   "--_responsiveness---line-height--line-height-small": "1.1",
+   "--_responsiveness---line-height--line-height-regular": "1.2",
+   "--_primitives---font-styles--display": "Area,Arial,sans-serif",
+   "--_responsiveness---line-height--line-height-medium": "1.3",
+   "--_responsiveness---heading-size--h4": "1.25rem",
+   "--_responsiveness---heading-size--h5": "1.125rem",
+   "--_responsiveness---heading-size--d1": "6.25rem",
+   "--_responsiveness---heading-size--h1": "4.75rem",
+   "--_responsiveness---heading-size--h2": "3rem",
+   "--_responsiveness---heading-size--h3": "1.5rem",
+   "--_responsiveness---heading-size--h6": "1rem",
+   "--_responsiveness---text-size--text-size-xxlarge": "1.75rem",
+   "--_responsiveness---text-size--text-size-xlarge": "1.5rem",
+   "--_responsiveness---text-size--text-size-large": "1.25rem",
+   "--_responsiveness---text-size--text-size-medium": "1.125rem",
+   "--_responsiveness---text-size--text-size-small": ".875rem",
+   "--_responsiveness---line-height--line-height-large": "1.4",
+   "--_responsiveness---letter-spacing--letter-spacing-xxxsmall": "-.1rem",
+   "--_responsiveness---letter-spacing--letter-spacing-xxsmall": "-.075rem",
+   "--_responsiveness---letter-spacing--letter-spacing-xsmall": "-.05rem",
+   "--_responsiveness---letter-spacing--letter-spacing-small": "-.025rem",
+   "--_primitives---opacity--white-10": "#ffffff1a",
+   "--_primitives---opacity--white-15": "#ffffff26",
+   "--_primitives---opacity--white-20": "#fff3",
+   "--_primitives---opacity--white-30": "#ffffff4d",
+   "--_primitives---opacity--white-40": "#fff6",
+   "--_primitives---opacity--white-50": "#ffffff80",
+   "--_primitives---opacity--neutral-darkest-10": "#0000001a",
+   "--_primitives---opacity--neutral-darkest-15": "#00000026",
+   "--_primitives---opacity--neutral-darkest-20": "#0003",
+   "--_primitives---opacity--neutral-darkest-30": "#0000004d",
+   "--_primitives---opacity--neutral-darkest-40": "#0006",
+   "--_primitives---opacity--neutral-darkest-50": "#00000080",
+   "--_primitives---radius--none": "0px",
+   "--_primitives---stroke--divider-large": "2px",
+   "--_primitives---stroke--divider-regular": "1.5px",
+   "--accessible-components--dark-grey": "#9b9b9b",
+   "--base-color-neutral--white<deleted|relume-variable-color-neutral-2>": "white",
+   "--base-color-neutral--black<deleted|relume-variable-color-neutral-1>": "black",
+   "--base-color-neutral--neutral-lightest<deleted|relume-variable-color-neutral-3>": "#eee"
+  },
+  "textColors": [
+   [
+    "rgb(6, 37, 2)",
+    19
+   ],
+   [
+    "rgb(204, 232, 186)",
+    19
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(204, 232, 186)",
+    8
+   ],
+   [
+    "rgb(235, 242, 231)",
+    5
+   ],
+   [
+    "rgb(6, 37, 2)",
+    4
+   ],
+   [
+    "rgb(16, 36, 4)",
+    3
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "rgb(17, 36, 6)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Area 400",
+    22
+   ],
+   [
+    "IBM Plex Sans 400",
+    12
+   ],
+   [
+    "Area 800",
+    6
+   ]
+  ],
+  "fontSizes": [
+   [
+    "24px",
+    14
+   ],
+   [
+    "12px",
+    9
+   ],
+   [
+    "18px",
+    6
+   ],
+   [
+    "16px",
+    5
+   ],
+   [
+    "76px",
+    2
+   ],
+   [
+    "14px",
+    1
+   ],
+   [
+    "20px",
+    1
+   ],
+   [
+    "108px",
+    1
+   ],
+   [
+    "48px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "16000px",
+    7
+   ],
+   [
+    "12px",
+    3
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "24px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    2
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Caladan Bio",
+  "lang": "en",
+  "description": "Caladan Bio delivers automated high-throughput benchtop bioreactor systems for fermentation and cell culture teams.",
+  "h1": [
+   "Pushing the boundaries of biomanufacturing"
+  ],
+  "nav": [
+   "Product",
+   "About",
+   "Careers",
+   "CONTACT",
+   "LEARN MORE",
+   "SCHEDULE A MEETING"
+  ]
+ },
+ "fontsLoaded": [
+  "IBM Plex Sans 400",
+  "Area 400",
+  "Area 800"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 5980,
+ "mobilePageHeight": 5177,
+ "mobileOverflowX": false
+}

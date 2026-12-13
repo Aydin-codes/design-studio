@@ -1,0 +1,118 @@
+{
+ "id": "s0276",
+ "url": "https://corentinbernadou.com",
+ "capturedAt": "2026-12-11T05:32:41.472Z",
+ "finalUrl": "https://corentinbernadou.com/",
+ "tokens": {
+  "title": "Corentin Bernadou · Freelance Developer",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--vh": "100vh",
+   "--vw": "100vw",
+   "--gutter": "3rem",
+   "--document-background-color": "#070304",
+   "--cross-color": "#CACACA",
+   "--canvas-z-index": "1",
+   "--fs-mobile": "2.5vw",
+   "--fs-tablet": "calc(100vw / 768 * 10)",
+   "--fs-laptop": "calc(100vw / 1512 * 10)"
+  },
+  "textColors": [
+   [
+    "rgb(118, 118, 118)",
+    184
+   ],
+   [
+    "rgb(109, 109, 109)",
+    30
+   ],
+   [
+    "rgb(255, 68, 1)",
+    1
+   ],
+   [
+    "rgb(133, 133, 133)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(255, 0, 0, 0.1)",
+    12
+   ],
+   [
+    "rgb(255, 68, 1)",
+    1
+   ],
+   [
+    "rgba(133, 133, 133, 0.1)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "H 600",
+    192
+   ],
+   [
+    "H 700",
+    24
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13.3333px",
+    180
+   ],
+   [
+    "6.66667px",
+    24
+   ],
+   [
+    "11.4286px",
+    10
+   ],
+   [
+    "15.2381px",
+    1
+   ],
+   [
+    "10.4762px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "3.80952px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Corentin Bernadou · Freelance Developer",
+  "lang": "en",
+  "description": "Freelance creative developer Corentin Bernadou crafts expressive, animation-driven interactive experiences with clean visuals and precise motion.",
+  "h1": [
+   "Corentin Bernadou"
+  ],
+  "nav": [
+   "Featured Works,",
+   "Archive,",
+   "About"
+  ]
+ },
+ "fontsLoaded": [
+  "H 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 3057,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

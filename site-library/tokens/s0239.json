@@ -1,0 +1,174 @@
+{
+ "id": "s0239",
+ "url": "https://andmade.jp",
+ "capturedAt": "2026-12-11T05:31:40.118Z",
+ "finalUrl": "https://andmade.jp/",
+ "tokens": {
+  "title": "ANDMADE Inc.",
+  "body": "rgb(246, 246, 244)",
+  "cssVars": {
+   "--background": "#f6f6f4",
+   "--foreground": "#fff",
+   "--content-width": "1218px",
+   "--scale-breakpoint": "1440px",
+   "--scale-margin": "calc(var(--scale-breakpoint) - var(--content-width))",
+   "--scale-raw": "1",
+   "--scale-damping": ".7",
+   "--scale": "calc(1 + (var(--scale-raw) - 1) * var(--scale-damping))",
+   "--grid-scale": "1",
+   "--content-width-fluid": "max(var(--content-width), calc(var(--content-width) * var(--grid-scale)))",
+   "--edge-right-inset": "calc(198px * var(--grid-scale) + var(--content-width-fluid) - 100vw + 24px)",
+   "--status-bar-mask": "var(--background)",
+   "--font-ad-half": ".27em",
+   "--font-cap": ".72em",
+   "--font-gen-interface-jp": "\"Gen Interface JP\"",
+   "--sp-grid-margin": "8px",
+   "--sp-grid-columns": "12",
+   "--sp-grid-column-width": "calc((100vw - var(--sp-grid-margin) * 2) / var(--sp-grid-columns))"
+  },
+  "textColors": [
+   [
+    "oklab(0 0 0 / 0.5)",
+    165
+   ],
+   [
+    "rgb(0, 0, 0)",
+    85
+   ],
+   [
+    "rgb(255, 255, 255)",
+    28
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.5)",
+    7
+   ],
+   [
+    "rgb(0, 34, 255)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(246, 246, 244)",
+    190
+   ],
+   [
+    "rgb(0, 0, 0)",
+    28
+   ],
+   [
+    "rgba(0, 0, 0, 0.5)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "akzidenz-grotesk-next-pro 400",
+    116
+   ],
+   [
+    "akzidenz-grotesk-next-pro 500",
+    114
+   ],
+   [
+    "Courier Prime 400",
+    58
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    107
+   ],
+   [
+    "13px",
+    85
+   ],
+   [
+    "14px",
+    43
+   ],
+   [
+    "15px",
+    29
+   ],
+   [
+    "20px",
+    7
+   ],
+   [
+    "18px",
+    4
+   ],
+   [
+    "22px",
+    4
+   ],
+   [
+    "33px",
+    4
+   ],
+   [
+    "28px",
+    3
+   ],
+   [
+    "30px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "30px",
+    3
+   ],
+   [
+    "15px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "ANDMADE Inc.",
+  "lang": "en",
+  "description": "ANDMADE Inc.は、クライアントと共にモノづくりをする共創のスタンスで、ウェブ、CI・VI、ビジュアルに関わるグラフィックまで、包括的にアートディレクションとデザインを手掛けるデザインスタジオです。",
+  "h1": [
+   "We uncover what truly matters and give purpose a clear form.\nBy making every design decision intentional, we believe each thoughtful\nchoice contributes to work that holds value over time.",
+   "We uncover what truly matters and give purpose a clear form.By making every design decision intentional, we believe each thoughtful choice contributes to work that holds value over time."
+  ],
+  "nav": [
+   "ANDMADE Inc.",
+   "About",
+   "Studies",
+   "Contact",
+   "ANDMADE Inc.",
+   "About",
+   "Studies",
+   "Contact",
+   "About",
+   "Studies",
+   "Contact"
+  ]
+ },
+ "fontsLoaded": [
+  "Courier Prime 400",
+  "akzidenz-grotesk-next-pro 400",
+  "akzidenz-grotesk-next-pro 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 2091,
+ "mobilePageHeight": 3958,
+ "mobileOverflowX": false
+}

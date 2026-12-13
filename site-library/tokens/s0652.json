@@ -1,0 +1,396 @@
+{
+ "id": "s0652",
+ "url": "http://www.charitywater.org",
+ "capturedAt": "2026-12-11T05:41:09.797Z",
+ "finalUrl": "https://www.charitywater.org/",
+ "tokens": {
+  "title": "charity: water | Help Bring Clean and Safe Water to Communities",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--iti-hover-color": "rgba(0, 0, 0, .05)",
+   "--iti-border-color": "#ccc",
+   "--iti-dialcode-color": "#999",
+   "--iti-dropdown-bg": "white",
+   "--iti-spacer-horizontal": "8px",
+   "--iti-flag-height": "12px",
+   "--iti-flag-width": "16px",
+   "--iti-border-width": "1px",
+   "--iti-arrow-height": "4px",
+   "--iti-arrow-width": "6px",
+   "--iti-triangle-border": "calc(var(--iti-arrow-width) / 2)",
+   "--iti-arrow-padding": "6px",
+   "--iti-arrow-color": "#555",
+   "--iti-path-flags-1x": "url(/vite/assets/flags-a2kmUSbF.webp)",
+   "--iti-path-flags-2x": "url(/vite/assets/flags@2x-gR6KPp3x.webp)",
+   "--iti-path-globe-1x": "url(data:image/webp;base64,UklGRvoBAABXRUJQVlA4TO4BAAAvE8AEENXIkiRZtZu7H33ql07cqTlilvbz9i4tosSMZma27zWzHRGyIEk2bcu2bdvGn23btm3btm3btm0/m5PqAEkLTYYwxTPAW84Tl6wNgmvIqptKKH9nYAr4xle+TML/BDI2LSg6QHKT/nngE4+ZMIUePUGeTvly+YoV8F1DtkGUzlfst2LUKTX6PaWZeMWiDqN6PgcciGa2boYPmxlR5bIIL5l6RVyDYMXmY1f10pGb7PmAN6sRTBTN3N9C9Zi/LbVhlL+Oo2M7RxoE/a4+/nDjeBrSVwtGYXGGMIrUbJzCU1LgFftP9K1hkpOXmBim30cIJ1hgOkSwMhYCMgmaw7rXcfT5/wQcFhrcuaOEBuq5ytYblLPBEhV0Aq/ZqcDn/6RUDgrUL0/0UZgK/p+rR8/4nZAqFfuXA6TbtFQyJSe4gpj6T19a5q+HLEkox0mlWXvbIGbuJw28fkozjybhT5oXHNY4py5rH1CflcyeB1fId9wXDAvFmz/8m6AE/8TgYzEVGoRMCKUhND7PQho7jGo1utkdV559cm3llGFs3sxBZrmGbEExop91jyfg5G7BmCCi6evNaSDFBrG3vyaRNzt+HJ9kQpVbgj+xFUoNgr3abxqGfH3WfQq9lp5UZPRW74ZbFgpq+EGo67dUAQ==)",
+   "--iti-path-globe-2x": "url(data:image/webp;base64,UklGRlwFAABXRUJQVlA4TE8FAAAvJ8AJEEfHKJIkKdmcgvjj3wwill7QwKhtJEnOnIDmv/zJLAdGbSNJcuYENP/lT2Y5OGwjSZHmtL3wTFl9tp8SM/9xz47Ctm2b7mnwDggKFNd77jgHyxhIYVvLQBDEHEBKRQBIOXzQpAhiBQCIAMaIAACHhAQHIMFhhRkSRt1hlRIYDAZDhiE3CVrBS2gFkZGRYdA6mjQQBYAv6yOZSVAQCoPWMCWBIBQKwtCCUBANFARBlChBfPCG/dZUjxJECYJQECU+KGFQEC1YdN/NSUNRTDm4osQBGUwFjDFCBOYRo9QWxAmPlKQECRERMbVLCZapZ0owSrnz3hb6/P8auL9vAwr7/xeS5EV9q2sWU2vbtjla27Zt28akprq6a3bPtm2np87eJIvePUzd9fvoXkT0fwK4Vwdo8t6qyQW+O7Tn4k7NAdvi/jMR0fGpwhglhZBKm3B0pzvg3JcDrUuMEn7SDaUIRTLhhqb/AbDvw+bbJToMEq5QflFfv+QhJVPxcmkm/Ih9TzZfFxk/CJUnP7zMykJqnhsqQ51M6tTv2Pdgc/GKCuKmaI96HlhVAJy4vWVWWgRSfYJ9l4jv+4aB0F15Td3kH1YW4DiMnEJHGSaFOoOdw4LxOhCqPTf0JvLys6I8Wv/9BeeuhEkZfE+UZfNSOumqT+CArgHwbBHZw+ZB00AGeiYxIKKudH2zDxg97VK7FxdO6+9Pmt3l4J/bZR58rtyEOY6dtdhcMbPh2jsyNKr3mNnDy+c8Pig0od5wGXakg7DYgYgfU5648s0fC0Ljv9SigQVrHwUafXVgmNE92zBBBeYjsHn5L6Emz/6776EnxwJUsqKADMDmq8fG/T16fujr7lhknhheLG4PPwFD15IXs2xWFWBZVj4ndDW+fDItPRncssi75Fxv/iHQQL2PDbkg4k/zP/BfgfR1axxy59PM/IYdsypZWUCUiTlck2/zTz4fm3LzqkNlxxnzW+A4fK4vkbNrIbn7bgVoKn3djQu90krrllynQ1g7v2rpjUYsfeR6tdLSaqV5w5fR6E5+k8BVT/0aqqSXDAdV4wvpCplTCJnbFTLb9dTEHjoQQiTMC7Ah3PPuwbffOfD+xP4d3s7uMGDC+wcOvrs7kVKTZ6m4EMIVfn1O61JyrnuU3EM3A3znefrp142f5cnmnDXNyXecPFYUYNt2pVUlvot//qWFDszz9aTrCuGpQVX4Wn+KAw6rCrAgw/eqLZXQVQfmXZ5QnnCF2wrwdlJ5F8DhC1MP/itRnhv+wmHji7hpT+x0tekziRw7jxUF2LZznX3xOydH3e5fVhYWO5QOlClPzYFX9EMD65P9bBHZ16fLq7dHfrlal5vO2LxuKkTcfABvjZDxwsWvf9hs7pCv2ry5cowvB2/8iosq5YraWHw7JCxLyaAWZPoUrilMaRMKo8WwpQv0z2AXqnLzLA42H5gKEVcTuM76RfDtpVrzh9b5oTp0e5SI+Topy78hAzFm6QqRMN2gugNYLH0EoHF6Pyw3vm+OYQMRlwPpCd+sAep/WQ1OPGZZ13lO0ugpE0+m1xGRbdNKe67wzTN3Nouw3yfw03WH+nrnqUAnEul5YOXA5o20L4SnAiXjoX6f7Pm6RIeBl14EGe4a8VLad4UnvZTwysxR2DtOumEiUOpliLi7FWNb2vOEK4QQnnyoIav+Ko9XhGbUF1gZ7tWKcVBLX+T05HkOGmn0iA4WjsW9Ww6ny3WiTAjhyd41WWfGrv4sAof7t/l+ppGJlFeR7oBVr4kF2BYP0oYjDxsZpjuTsQDHsXjAUYxrrwwe9gGWRRRZ3CcA)",
+   "--iti-flag-sprite-width": "3904px",
+   "--iti-flag-sprite-height": "12px",
+   "--iti-mobile-popup-margin": "30px",
+   "--font-heading": "\"Kazimir\"",
+   "--font-sans": "\"Proxima Nova\"",
+   "--font-mono": "\"Anonymous Pro\"",
+   "--ds-v1-global-text-default": "#222520",
+   "--ds-v1-global-text-inverted": "#FFFFFF",
+   "--ds-v1-nav-bg": "#FFFFFF",
+   "--ds-v1-nav-border": "#c1c1ba",
+   "--ds-v1-nav-button-primary": "#003366",
+   "--ds-v1-nav-button-primary-text": "#FFFFFF",
+   "--ds-v1-nav-button-primary-border": "#003366",
+   "--ds-v1-nav-button-secondary": "transparent",
+   "--ds-v1-nav-button-secondary-text": "#003366",
+   "--ds-v1-nav-button-secondary-border": "#003366",
+   "--ds-v1-nav-dropdown-border": "#dfdfd7",
+   "--ds-v1-cw-primary": "#FFCA0A",
+   "--ds-v1-cw-white": "#FFFFFF",
+   "--ds-v1-cw-black": "#000000",
+   "--ds-v1-background-light-primary": "#FAF7F0",
+   "--ds-v1-background-light-primary-with-opacity": "rgba(#{*cwYellow100}, #{*cwBgDefaultOpacity})",
+   "--ds-v1-background-light-secondary": "#F8EED3",
+   "--ds-v1-background-dark": "#222520",
+   "--ds-v1-button-primary-bg": "#FFCA0A",
+   "--ds-v1-button-primary-bg-hover": "#FFD53B",
+   "--ds-v1-button-primary-text": "#222520",
+   "--ds-v1-link-primary-text": "#222520",
+   "--ds-v1-link-primary-text-hover": "#383B36",
+   "--ds-v1-link-primary-underline": "#FFCA0A",
+   "--ds-v1-link-primary-underline-hover": "#FFD53B",
+   "--ds-v1-link-primary-underline-spacing": "3px",
+   "--ds-v1-link-primary-underline-height": "2px",
+   "--ds-v1-text-default": "#222520",
+   "--ds-v1-text-inverted": "#FFFFFF",
+   "--ds-v1-text-accent": "#5493D3",
+   "--ds-v1-social-facebook": "#3b5998",
+   "--ds-v1-social-twitter": "#50a5e1",
+   "--ds-v1-social-google": "#4285f4",
+   "--ds-v1-social-pay-pal": "#2f6eb4",
+   "--ds-v1-social-apple": "#000000",
+   "--ds-v1-spacing-0": "0px",
+   "--ds-v1-spacing-05": "2px",
+   "--ds-v1-spacing-1": "4px",
+   "--ds-v1-spacing-2": "8px",
+   "--ds-v1-spacing-3": "12px",
+   "--ds-v1-spacing-4": "16px",
+   "--ds-v1-spacing-5": "20px",
+   "--ds-v1-spacing-6": "24px",
+   "--ds-v1-spacing-7": "28px",
+   "--ds-v1-spacing-8": "32px",
+   "--ds-v1-spacing-9": "36px",
+   "--ds-v1-spacing-10": "40px",
+   "--ds-v1-spacing-11": "44px",
+   "--ds-v1-spacing-12": "48px",
+   "--ds-v1-spacing-13": "52px",
+   "--ds-v1-spacing-14": "56px",
+   "--ds-v1-spacing-15": "60px",
+   "--ds-v1-spacing-16": "64px",
+   "--ds-v1-spacing-17": "68px",
+   "--ds-v1-spacing-18": "72px",
+   "--ds-v1-spacing-19": "76px",
+   "--ds-v1-spacing-20": "80px",
+   "--ds-v1-spacing-21": "84px",
+   "--ds-v1-spacing-22": "88px",
+   "--ds-v1-spacing-23": "92px",
+   "--ds-v1-spacing-24": "96px",
+   "--ds-v1-spacing-25": "100px",
+   "--ds-v1-spacing-26": "104px",
+   "--ds-v1-spacing-27": "108px",
+   "--ds-v1-spacing-28": "112px",
+   "--ds-v1-spacing-29": "116px",
+   "--ds-v1-spacing-30": "120px",
+   "--ds-v1-spacing-31": "124px",
+   "--ds-v1-spacing-32": "128px",
+   "--ds-v1-spacing-33": "132px",
+   "--ds-v1-spacing-34": "136px",
+   "--ds-v1-spacing-35": "140px",
+   "--ds-v1-spacing-36": "144px",
+   "--ds-v1-spacing-37": "148px",
+   "--ds-v1-spacing-38": "152px",
+   "--ds-v1-spacing-39": "156px",
+   "--ds-v1-spacing-40": "160px",
+   "--ds-v1-spacing-41": "164px",
+   "--ds-v1-spacing-42": "168px",
+   "--ds-v1-spacing-43": "172px",
+   "--ds-v1-spacing-44": "176px",
+   "--ds-v1-spacing-45": "180px",
+   "--ds-v1-spacing-46": "184px",
+   "--ds-v1-spacing-47": "188px",
+   "--ds-v1-spacing-48": "192px",
+   "--ds-v1-spacing-49": "196px",
+   "--ds-v1-spacing-50": "200px",
+   "--ds-v1-component-padding-0": "0px",
+   "--ds-v1-component-padding-xxs": "8px",
+   "--ds-v1-component-padding-xs": "16px",
+   "--ds-v1-component-padding-sm": "24px",
+   "--ds-v1-component-padding-md": "48px",
+   "--ds-v1-component-padding-lg": "60px",
+   "--ds-v1-component-padding-xl": "104px",
+   "--ds-v1-component-padding-xxl": "124px",
+   "--ds-v1-maxwidth-xxs": "240px",
+   "--ds-v1-maxwidth-xs": "320px",
+   "--ds-v1-maxwidth-sm": "400px",
+   "--ds-v1-maxwidth-md": "640px",
+   "--ds-v1-maxwidth-lg": "800px",
+   "--ds-v1-maxwidth-xl": "960px",
+   "--ds-v1-maxwidth-xxl": "1200px",
+   "--ds-v1-text-3xs": "0.5rem",
+   "--ds-v1-text-2xs": "0.6rem",
+   "--ds-v1-text-xs": "0.7rem",
+   "--ds-v1-text-sm": "0.8rem",
+   "--ds-v1-text-base": "0.8rem",
+   "--ds-v1-text-md": "0.9rem",
+   "--ds-v1-text-lg": "1.05rem",
+   "--ds-v1-heading-xs": "0.7rem",
+   "--ds-v1-heading-sm": "0.9rem",
+   "--ds-v1-heading-md": "1.05rem",
+   "--ds-v1-heading-lg": "1.4rem",
+   "--ds-v1-heading-xl": "1.75rem",
+   "--ds-v1-heading-2xl": "2.3rem",
+   "--ds-v1-heading-3xl": "2.8rem",
+   "--ds-v1-font-heading": "Kazimir Text",
+   "--ds-v1-font-sans": "Proxima Nova",
+   "--ds-v1-font-mono": "Anonymous Pro",
+   "--ds-v1-text-leading-3xs": "0.8rem",
+   "--ds-v1-text-leading-2xs": "0.8rem",
+   "--ds-v1-text-leading-xs": "1rem",
+   "--ds-v1-text-leading-sm": "1rem",
+   "--ds-v1-text-leading-base": "1rem",
+   "--ds-v1-text-leading-md": "1.2rem",
+   "--ds-v1-text-leading-lg": "1.4rem",
+   "--ds-v1-text-leading-heading-xs": "0.8rem",
+   "--ds-v1-text-leading-heading-sm": "1rem",
+   "--ds-v1-text-leading-heading-md": "1.2rem",
+   "--ds-v1-text-leading-heading-lg": "1.6rem",
+   "--ds-v1-text-leading-heading-xl": "2rem",
+   "--ds-v1-text-leading-heading-2xl": "2.6rem",
+   "--ds-v1-text-leading-heading-3xl": "3.2rem",
+   "--swiper-theme-color": "#007aff",
+   "--swiper-navigation-size": "44px"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    35
+   ],
+   [
+    "rgb(113, 113, 108)",
+    32
+   ],
+   [
+    "rgb(255, 255, 255)",
+    19
+   ],
+   [
+    "rgb(34, 37, 32)",
+    14
+   ],
+   [
+    "rgb(51, 50, 50)",
+    9
+   ],
+   [
+    "rgb(45, 45, 45)",
+    9
+   ],
+   [
+    "rgb(0, 51, 102)",
+    5
+   ],
+   [
+    "rgb(155, 155, 148)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    12
+   ],
+   [
+    "rgb(248, 238, 211)",
+    11
+   ],
+   [
+    "rgb(0, 51, 102)",
+    8
+   ],
+   [
+    "",
+    3
+   ],
+   [
+    "rgb(255, 202, 10)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.38)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.44)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Proxima Nova 500",
+    46
+   ],
+   [
+    "Proxima Nova 400",
+    43
+   ],
+   [
+    "specter 400",
+    6
+   ],
+   [
+    "cw-icons 400",
+    6
+   ],
+   [
+    "Open Sans 600",
+    6
+   ],
+   [
+    "specter 500",
+    5
+   ],
+   [
+    "specter 700",
+    3
+   ],
+   [
+    "the-seasons 700",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15px",
+    29
+   ],
+   [
+    "18px",
+    21
+   ],
+   [
+    "16px",
+    20
+   ],
+   [
+    "14px",
+    14
+   ],
+   [
+    "21px",
+    11
+   ],
+   [
+    "12px",
+    11
+   ],
+   [
+    "20px",
+    9
+   ],
+   [
+    "42px",
+    3
+   ],
+   [
+    "13px",
+    3
+   ],
+   [
+    "82px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    17
+   ],
+   [
+    "8px",
+    16
+   ],
+   [
+    "9999px",
+    6
+   ],
+   [
+    "1px",
+    3
+   ],
+   [
+    "",
+    3
+   ],
+   [
+    "4px 0px 0px 4px",
+    1
+   ],
+   [
+    "0px 4px 4px 0px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.15) 0px 2px 2px 0px",
+    11
+   ],
+   [
+    "",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.35) 1px 2px 8px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "charity: water | Help Bring Clean and Safe Water to Communities",
+  "lang": "en",
+  "description": "charity: water is a global nonprofit organization on a mission to end the water crisis by bringing clean and safe water to communities in need.",
+  "h1": [
+   "THE PERFECT GIFT"
+  ],
+  "nav": [
+   "Why Water?",
+   "Sign in",
+   "TAKE ACTION",
+   "ABOUT US",
+   "WHY WATER?",
+   "SIGN IN",
+   "GIVE"
+  ]
+ },
+ "fontsLoaded": [
+  "Proxima Nova 400",
+  "Proxima Nova 500",
+  "cw-icons normal",
+  "freight-neo-pro 500",
+  "specter 700",
+  "specter 400",
+  "specter 500",
+  "specter 500 italic",
+  "the-seasons 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 3,
+  "libs": []
+ },
+ "pageHeight": 4410,
+ "mobilePageHeight": 4461,
+ "mobileOverflowX": false
+}

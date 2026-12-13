@@ -1,0 +1,61 @@
+{
+ "id": "s0467",
+ "url": "http://tomaszbartosz.com",
+ "capturedAt": "2026-12-11T05:37:26.041Z",
+ "finalUrl": "https://www.tomaszbartosz.com/",
+ "tokens": {
+  "title": "TOMASZ BARTOSZ",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    9
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(0, 0, 0, 0.8)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "NeueMontreal 500",
+    9
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15px",
+    9
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": [
+   "https://www.tomaszbartosz.com/fonts/RadioGrotesk-Regular.woff"
+  ]
+ },
+ "meta": {
+  "title": "TOMASZ BARTOSZ",
+  "lang": "",
+  "description": "Design director and designer. Founder of London based digital product design studio Ok Deploy.",
+  "h1": [
+   "TOMASZ BARTOSZ"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "NeueMontreal 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

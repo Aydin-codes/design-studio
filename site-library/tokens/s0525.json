@@ -1,0 +1,136 @@
+{
+ "id": "s0525",
+ "url": "https://developments.media",
+ "capturedAt": "2026-12-11T05:38:50.878Z",
+ "finalUrl": "https://developments.media/",
+ "tokens": {
+  "title": "Developments",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--viewport-height": "100vh",
+   "--viewport-height-init": "100vh",
+   "--menu-width": "6rem",
+   "--space-above": "0.6rem",
+   "--padding": "0.5rem",
+   "--padding-menu": "0.4rem",
+   "--padding-drawer": "0.2rem",
+   "--padding-container": "5rem",
+   "--padding-blocks": "9rem",
+   "--padding-button": "0.6em",
+   "--grid-gutter": "0.5rem",
+   "--grid-padding": "6rem",
+   "--caption-padding": "0.7em",
+   "--content-space": "1rem",
+   "--border-width": "1px"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    311
+   ],
+   [
+    "rgb(255, 255, 255)",
+    97
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    7
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "FolioBT-Book 400",
+    188
+   ],
+   [
+    "FolioBT-Light 400",
+    176
+   ],
+   [
+    "FolioLtBTWXX-LightItalic 400",
+    44
+   ]
+  ],
+  "fontSizes": [
+   [
+    "53.28px",
+    176
+   ],
+   [
+    "17.5824px",
+    95
+   ],
+   [
+    "12px",
+    94
+   ],
+   [
+    "247.186px",
+    2
+   ],
+   [
+    "215.017px",
+    1
+   ],
+   [
+    "189.882px",
+    1
+   ],
+   [
+    "113.639px",
+    1
+   ],
+   [
+    "151.608px",
+    1
+   ],
+   [
+    "155.636px",
+    1
+   ],
+   [
+    "245.929px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "19.2px",
+    8
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://developments.media/assets/fonts.css?v=1618395708"
+  ]
+ },
+ "meta": {
+  "title": "Developments",
+  "lang": "en",
+  "description": "Developments is a slow paced online media offering in depth interviews with strategic minds amongst the independent creative talents, whether they are emerging or world famous.",
+  "h1": [
+   "Developments"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "FolioBT-Book normal",
+  "FolioBT-Light normal",
+  "FolioLtBTWXX-LightItalic normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

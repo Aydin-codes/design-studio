@@ -1,0 +1,111 @@
+{
+ "id": "s0415",
+ "url": "http://www.sophiehustin.com",
+ "capturedAt": "2026-12-11T05:36:16.627Z",
+ "finalUrl": "http://sophiehustin.com/",
+ "tokens": {
+  "title": "Sophie Hustin",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {
+   "--wp--preset--font-size--normal": "16px",
+   "--wp--preset--font-size--huge": "42px"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    39
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(179, 179, 179)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "portrait 400",
+    19
+   ],
+   [
+    "apercu 700",
+    12
+   ],
+   [
+    "apercu 400",
+    10
+   ]
+  ],
+  "fontSizes": [
+   [
+    "62px",
+    19
+   ],
+   [
+    "12.25px",
+    12
+   ],
+   [
+    "14px",
+    6
+   ],
+   [
+    "35px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Sophie Hustin",
+  "lang": "fr-FR",
+  "description": "Sophie Hustin est une artiste peintre et sculpteur contemporaine.",
+  "h1": [
+   "SOPHIE HUSTIN"
+  ],
+  "nav": [
+   "Accueil",
+   "À propos",
+   "Actualités",
+   "Contact",
+   "Accueil",
+   "À propos",
+   "Actualités",
+   "Contact",
+   "P\ne i n t u r e s",
+   "S\nc u l p t u r e s"
+  ]
+ },
+ "fontsLoaded": [
+  "portrait 400",
+  "apercu 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

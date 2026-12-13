@@ -1,0 +1,297 @@
+{
+ "id": "s0787",
+ "url": "http://www.aeyde.com",
+ "capturedAt": "2026-12-11T05:44:25.224Z",
+ "finalUrl": "https://www.aeyde.com/",
+ "tokens": {
+  "title": "Aeyde — Berlin based footwear and accessories house",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--svg-checkbox": "url(\"data:image/svg+xml, %3Csvg%20viewBox=%270%200%2016%2016%27%20fill=%27%23fff%27%20xmlns=%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%3E%3Cpath%20d=%27M12.207%204.793a1%201%200%200%201%200%201.414l-5%205a1%201%200%200%201-1.414%200l-2-2a1%201%200%200%201%201.414-1.414L6.5%209.086l4.293-4.293a1%201%200%200%201%201.414%200z%27%2F%3E%3C%2Fsvg%3E\")",
+   "--svg-radio": "url(\"data:image/svg+xml, %3Csvg%20viewBox=%270%200%2016%2016%27%20fill=%27%23fff%27%20xmlns=%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%3E%3Ccircle%20cx=%278%27%20cy=%278%27%20r=%273%27%2F%3E%3C%2Fsvg%3E\")",
+   "--font-body--family": "'AeydeGrotesk', 'AeydeGrotesk-fallback', sans-serif",
+   "--font-body--style": "normal",
+   "--font-body--weight": "400",
+   "--font-primary--family": "var(--font-body--family)",
+   "--font-heading--family": "'AeydeGrotesk', 'AeydeGrotesk-fallback-heading', sans-serif",
+   "--font-heading--style": "normal",
+   "--font-heading--weight": "400",
+   "--page-max-width": "none",
+   "--page-margin": "0",
+   "--page-gutter": "0.69vw",
+   "--duration-fast": "0.15s",
+   "--duration-base": "0.2s",
+   "--duration-slow": "0.3s",
+   "--font-size-2xs": "0.625rem",
+   "--font-size-xs": "0.75rem",
+   "--font-size-sm": "0.875rem",
+   "--font-size-base": "1rem",
+   "--font-size-lg": "1.25rem",
+   "--overlay-background": "rgb(0 0 0 / 0.5)",
+   "--color-sale": "#d0021b",
+   "--color-sale-compare": "#959595",
+   "--color-sale-archive": "#000000",
+   "--color-sale-archive-compare": "#a6a6a6",
+   "--color-nav-highlight": "#dd1c33",
+   "--z-sticky": "50",
+   "--z-header": "100",
+   "--z-dropdown": "100",
+   "--z-overlay-backdrop": "150",
+   "--z-overlay": "200",
+   "--z-modal": "300",
+   "--z-skip-link": "9999",
+   "--breakpoint-mobile": "750px",
+   "--breakpoint-desktop": "990px",
+   "--style-border-radius-inputs": "4px",
+   "--image-placeholder-bg": "#f5f5f5",
+   "--header-height": "0px",
+   "--viewport-height": "calc(100vh - var(--header-stack-height, var(--header-height, 0px)))",
+   "--spacing-2": "2px",
+   "--spacing-4": "4px",
+   "--spacing-8": "8px",
+   "--spacing-16": "16px",
+   "--spacing-24": "24px",
+   "--spacing-32": "32px",
+   "--spacing-40": "40px",
+   "--spacing-48": "48px",
+   "--spacing-64": "64px",
+   "--spacing-96": "96px",
+   "--spacing-128": "128px",
+   "--padding-2xs": "0.25rem",
+   "--padding-xs": "0.5rem",
+   "--line-height--display-tight": "1",
+   "--line-height--display-normal": "1.1",
+   "--line-height--display-loose": "1.2",
+   "--line-height--heading-tight": "1.15",
+   "--line-height--heading-normal": "1.25",
+   "--line-height--heading-loose": "1.35",
+   "--line-height--body-tight": "1.2",
+   "--line-height--body-normal": "1.4",
+   "--line-height--body-loose": "1.6",
+   "--letter-spacing--display-tight": "-0.03em",
+   "--letter-spacing--display-normal": "0em",
+   "--letter-spacing--display-loose": "0.03em",
+   "--letter-spacing--heading-tight": "-0.03em",
+   "--letter-spacing--heading-normal": "0em",
+   "--letter-spacing--heading-loose": "0.03em",
+   "--letter-spacing--body-tight": "-0.03em",
+   "--letter-spacing--body-normal": "0em",
+   "--letter-spacing--body-loose": "0.03em",
+   "--max-width--body-normal": "50ch",
+   "--max-width--body-narrow": "35ch",
+   "--max-width--body-none": "none",
+   "--max-width--heading-normal": "50ch",
+   "--max-width--heading-narrow": "30ch",
+   "--max-width--heading-none": "none",
+   "--max-width--display-normal": "20ch",
+   "--max-width--display-narrow": "15ch",
+   "--max-width--display-none": "none",
+   "--vw": "1vw",
+   "--font-size-nav-body": "15px",
+   "--font-size-nav-title": "20px",
+   "--font-size-nav-large": "35px",
+   "--home-spacing-unit": "calc(4 * var(--vw, 1vw) * .69)",
+   "--home-half-spacing-unit": "calc(2 * var(--vw, 1vw) * .69)",
+   "--home-quarter-spacing-unit": "calc(var(--vw, 1vw) * .69)",
+   "--home-eighth-spacing-unit": "calc(var(--vw, 1vw) * .69 / 2)",
+   "--editorial-spacing-section": "40px",
+   "--editorial-spacing-qna": "20px",
+   "--editorial-spacing-tight": "5px",
+   "--editorial-first-section-top": "72px",
+   "--wk-color-solid-button-label": "255, 255, 255",
+   "--wk-color-accent-1": "0, 0, 0",
+   "--wk-color-accent-2": "0, 0, 0",
+   "--wk-color-outline-button-label": "0, 0, 0",
+   "--wk-color-background-1": "255, 255, 255",
+   "--wk-color-background-2": "255, 255, 255",
+   "--wk-color-text": "0, 0, 0",
+   "--wk-button-min-height": "35px",
+   "--wk-button-border-width": "1px",
+   "--wk-button-border-radius": "0px",
+   "--wk-input-min-height": "35px",
+   "--wk-input-border-width": "1px",
+   "--wk-input-border-radius": "0px",
+   "--wk-shadow-opacity": "15%",
+   "--wk-shadow-horizontal-offset": "0px",
+   "--wk-shadow-vertical-offset": "2px",
+   "--wk-shadow-blur": "4px",
+   "--wk-font-text-scale": "1.0"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    332
+   ],
+   [
+    "rgb(255, 255, 255)",
+    60
+   ],
+   [
+    "rgba(0, 0, 0, 0.29)",
+    2
+   ],
+   [
+    "rgb(102, 102, 102)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.65)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(245, 245, 245)",
+    71
+   ],
+   [
+    "rgb(255, 255, 255)",
+    18
+   ],
+   [
+    "rgb(0, 0, 0)",
+    4
+   ],
+   [
+    "",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0.5)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "AeydeGrotesk 400",
+    393
+   ],
+   [
+    "AeydeGrotesk 500",
+    2
+   ],
+   [
+    "AeydeGrotesk 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    224
+   ],
+   [
+    "16px",
+    72
+   ],
+   [
+    "20px",
+    32
+   ],
+   [
+    "15px",
+    30
+   ],
+   [
+    "35px",
+    28
+   ],
+   [
+    "10.4px",
+    3
+   ],
+   [
+    "10.0002px",
+    2
+   ],
+   [
+    "12px",
+    1
+   ],
+   [
+    "10px",
+    1
+   ],
+   [
+    "17.5px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    4
+   ],
+   [
+    "4px",
+    2
+   ],
+   [
+    "3.5px",
+    1
+   ],
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0.2) 0px 26px 80px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.25) 0px 0px 5px -2px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.15) 0px 0px 0px 1px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/css2?family=Questrial:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600;1,700;1,800&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Aeyde — Berlin based footwear and accessories house",
+  "lang": "en",
+  "description": "Contemporary luxury goods handmade in Italy and designed in Berlin. Enjoy free shipping worldwide.",
+  "h1": [
+   "Aeyde"
+  ],
+  "nav": [
+   "Out Now | Winter 2026",
+   "Shop Now",
+   "The Opera CollectionNEW",
+   "FW26",
+   "PF26",
+   "New In",
+   "All New In",
+   "The Opera CollectionNEW",
+   "FW26 Collection",
+   "PF26 Collection",
+   "All Footwear",
+   "Ankle Boots",
+   "Knee-High Boots",
+   "Outdoor Boots"
+  ]
+ },
+ "fontsLoaded": [
+  "AeydeGrotesk 400",
+  "AeydeGrotesk-fallback 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 2,
+  "libs": []
+ },
+ "pageHeight": 4453,
+ "mobilePageHeight": 4491,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,181 @@
+{
+ "id": "s0253",
+ "url": "https://littlewebsite.co",
+ "capturedAt": "2026-12-11T05:32:05.903Z",
+ "finalUrl": "https://littlewebsite.co/",
+ "tokens": {
+  "title": "Web Design & Development, Essex — Little Website Co.",
+  "body": "rgb(17, 17, 17)",
+  "cssVars": {
+   "--font-base": "\"Geist\", \"Segoe UI\", sans-serif",
+   "--font-heading": "\"Saans\", \"Segoe UI\", sans-serif",
+   "--bg": "#111",
+   "--text": "#f3f3f3",
+   "--line": "rgba(255, 255, 255, .09)",
+   "--text-muted": "color-mix(in srgb, var(--text) 62%, var(--bg))",
+   "--surface": "color-mix(in srgb, var(--text) 5%, transparent)",
+   "--accent-srgb": "#f9290e",
+   "--accent": "var(--accent-srgb)",
+   "--content-padding": "clamp(1rem, 5vw, 5rem)",
+   "--container-max": "100%",
+   "--content-width": "calc( min(100vw, var(--container-max)) - 2 * var(--content-padding) )",
+   "--site-header-height": "3.4rem",
+   "--header-padding": "clamp(1rem, 5vw, 2rem)"
+  },
+  "textColors": [
+   [
+    "rgb(243, 243, 243)",
+    33
+   ],
+   [
+    "color(display-p3 0.7913 0.1792 0.1148)",
+    20
+   ],
+   [
+    "rgb(17, 17, 17)",
+    6
+   ],
+   [
+    "color(srgb 0.616157 0.616157 0.616157)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "color(srgb 0.952941 0.952941 0.952941 / 0.05)",
+    7
+   ],
+   [
+    "rgb(17, 17, 17)",
+    4
+   ],
+   [
+    "rgba(255, 255, 255, 0.09)",
+    4
+   ],
+   [
+    "color(srgb 0.616157 0.616157 0.616157)",
+    4
+   ],
+   [
+    "color(display-p3 0.7913 0.1792 0.1148)",
+    3
+   ],
+   [
+    "color(srgb 0.952941 0.952941 0.952941 / 0.2)",
+    2
+   ],
+   [
+    "rgb(243, 243, 243)",
+    1
+   ],
+   [
+    "rgb(242, 242, 242)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Saans 400",
+    27
+   ],
+   [
+    "Geist 400",
+    25
+   ],
+   [
+    "Saans 500",
+    11
+   ]
+  ],
+  "fontSizes": [
+   [
+    "28px",
+    20
+   ],
+   [
+    "20px",
+    17
+   ],
+   [
+    "44.8px",
+    4
+   ],
+   [
+    "24px",
+    4
+   ],
+   [
+    "17.6px",
+    4
+   ],
+   [
+    "16px",
+    4
+   ],
+   [
+    "14.4px",
+    3
+   ],
+   [
+    "28.8px",
+    3
+   ],
+   [
+    "30px",
+    2
+   ],
+   [
+    "64.8px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    5
+   ],
+   [
+    "12px",
+    3
+   ],
+   [
+    "999px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://littlewebsite.co/fonts/SaansMedium.woff2",
+   "https://littlewebsite.co/fonts/GeistVariable.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Web Design & Development, Essex — Little Website Co.",
+  "lang": "en",
+  "description": "A small web design and development studio in Essex, UK, building websites that are fast, accessible and built to last, often in Craft CMS or Sanity.",
+  "h1": [
+   "Design +\nTechnology."
+  ],
+  "nav": [
+   "Little Website Co.",
+   "Home",
+   "About",
+   "Work",
+   "Contact"
+  ]
+ },
+ "fontsLoaded": [
+  "Saans 500",
+  "Geist 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 5114,
+ "mobilePageHeight": 5136,
+ "mobileOverflowX": false
+}

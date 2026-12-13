@@ -1,0 +1,100 @@
+{
+ "id": "s1054",
+ "url": "https://www.faulknerarchitects.com",
+ "capturedAt": "2026-12-11T05:50:42.097Z",
+ "finalUrl": "https://www.faulknerarchitects.com/",
+ "tokens": {
+  "title": "Faulkner Architects",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--swiper-theme-color": "#007aff"
+  },
+  "textColors": [
+   [
+    "rgb(122, 114, 106)",
+    22
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(0, 0, 0, 0.3)",
+    9
+   ],
+   [
+    "rgb(153, 128, 81)",
+    1
+   ],
+   [
+    "rgb(168, 108, 120)",
+    1
+   ],
+   [
+    "rgb(142, 109, 75)",
+    1
+   ],
+   [
+    "rgb(162, 120, 94)",
+    1
+   ],
+   [
+    "rgb(167, 139, 87)",
+    1
+   ],
+   [
+    "rgb(167, 129, 96)",
+    1
+   ],
+   [
+    "rgb(111, 133, 150)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Soehne 400",
+    21
+   ],
+   [
+    "Soehne 300",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    20
+   ],
+   [
+    "22px",
+    1
+   ],
+   [
+    "10px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Faulkner Architects",
+  "lang": "en",
+  "description": "With offices in Truckee, San Francisco, and Denver, Faulkner Architects creates tactile, highly crafted built environments that are in intimate conversation with their surroundings.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Soehne 300",
+  "Soehne 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 8,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 2932,
+ "mobilePageHeight": 2446,
+ "mobileOverflowX": false
+}

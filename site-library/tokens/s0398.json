@@ -1,0 +1,141 @@
+{
+ "id": "s0398",
+ "url": "http://jackywinter.com",
+ "capturedAt": "2026-12-11T05:35:56.380Z",
+ "finalUrl": "https://www.jackywinter.com/",
+ "tokens": {
+  "title": "Jacky Winter",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    68
+   ],
+   [
+    "rgb(0, 0, 0)",
+    9
+   ],
+   [
+    "rgb(238, 152, 215)",
+    5
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    17
+   ],
+   [
+    "rgb(219, 81, 68)",
+    3
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.9)",
+    1
+   ],
+   [
+    "rgb(149, 123, 215)",
+    1
+   ],
+   [
+    "rgb(108, 158, 106)",
+    1
+   ],
+   [
+    "rgb(39, 64, 191)",
+    1
+   ],
+   [
+    "rgb(148, 68, 93)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Rebond Grotesque 400",
+    72
+   ],
+   [
+    "Rebond Grotesque 700",
+    10
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    37
+   ],
+   [
+    "16px",
+    30
+   ],
+   [
+    "32px",
+    11
+   ],
+   [
+    "22px",
+    3
+   ],
+   [
+    "136.08px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    2
+   ],
+   [
+    "18px",
+    2
+   ],
+   [
+    "20px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    2
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Jacky Winter",
+  "lang": "en",
+  "description": "An illustration and animation agency representing world-class artists across Australia, the US, and the UK. Trusted since 2007.",
+  "h1": [],
+  "nav": [
+   "Artists",
+   "Companion",
+   "Places",
+   "Spaces",
+   "Ventures",
+   "Dear Jacky",
+   "About",
+   "Contact"
+  ]
+ },
+ "fontsLoaded": [
+  "Rebond Grotesque 400",
+  "Rebond Grotesque 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 3,
+  "libs": []
+ },
+ "pageHeight": 11494,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

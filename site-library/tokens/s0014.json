@@ -1,0 +1,228 @@
+{
+ "id": "s0014",
+ "url": "https://www.contentarchitecture.dev",
+ "capturedAt": "2026-12-11T05:24:03.765Z",
+ "finalUrl": "https://www.contentarchitecture.dev/",
+ "tokens": {
+  "title": "Agent-Ready Sanity Kit for Next.js & Astro | The Content Architecture",
+  "body": "rgb(241, 238, 231)",
+  "cssVars": {
+   "--ascii-transition-bg": "#000",
+   "--ascii-transition-color": "#fff",
+   "--seam": "calc(var(--spacing) * 360)",
+   "--dive-distance": "200svh",
+   "--dive-hold": "calc(var(--dive-distance) * .6)"
+  },
+  "textColors": [
+   [
+    "rgb(222, 222, 222)",
+    304
+   ],
+   [
+    "rgb(255, 255, 255)",
+    166
+   ],
+   [
+    "rgb(214, 168, 120)",
+    123
+   ],
+   [
+    "rgb(35, 35, 35)",
+    67
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.35)",
+    61
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.4)",
+    58
+   ],
+   [
+    "rgb(91, 90, 86)",
+    48
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.55)",
+    45
+   ]
+  ],
+  "backgrounds": [
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.2)",
+    188
+   ],
+   [
+    "rgb(255, 255, 255)",
+    44
+   ],
+   [
+    "rgb(35, 35, 35)",
+    34
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.1)",
+    26
+   ],
+   [
+    "rgb(222, 222, 222)",
+    23
+   ],
+   [
+    "rgb(255, 145, 0)",
+    15
+   ],
+   [
+    "rgb(241, 238, 231)",
+    7
+   ],
+   [
+    "rgb(0, 0, 0)",
+    5
+   ]
+  ],
+  "fonts": [
+   [
+    "GeistMono 400",
+    789
+   ],
+   [
+    "GeistSans 400",
+    131
+   ],
+   [
+    "GeistSans 500",
+    78
+   ],
+   [
+    "GeistMono 500",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13.7388px",
+    633
+   ],
+   [
+    "15.7388px",
+    170
+   ],
+   [
+    "265.371px",
+    63
+   ],
+   [
+    "17.4776px",
+    46
+   ],
+   [
+    "13.5714px",
+    45
+   ],
+   [
+    "45.9102px",
+    19
+   ],
+   [
+    "22.9551px",
+    14
+   ],
+   [
+    "12px",
+    6
+   ],
+   [
+    "43.0769px",
+    2
+   ],
+   [
+    "11px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "9999px",
+    214
+   ],
+   [
+    "4px",
+    26
+   ],
+   [
+    "2px",
+    22
+   ],
+   [
+    "8px",
+    20
+   ],
+   [
+    "12px 0px 0px 12px",
+    1
+   ],
+   [
+    "0px 12px 12px 0px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.999994 0.0000455678 0.0000200868 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(0, 0, 0) 0px 0px 0px 1px, rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.1) 0px 4px 6px -4px",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(241, 238, 231) 0px 0px 0px 2px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.999994 0.0000455678 0.0000200868 / 0.15) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.999994 0.0000455678 0.0000200868 / 0.15) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    2
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Agent-Ready Sanity Kit for Next.js & Astro | The Content Architecture",
+  "lang": "en",
+  "description": "The agent-ready Sanity kit for Next.js and Astro. Six years of decisions committed: page builder, fetch layer, AGENTS.md, skills, agent-browser, llms.txt. Buy once, own it forever.",
+  "h1": [
+   "The stack agents\ndon't reinvent."
+  ],
+  "nav": [
+   "FEATURES",
+   "THE REPO",
+   "SHOWCASE",
+   "PRICING",
+   "FAQ",
+   "BLOG",
+   "GET-ACCESS.MD",
+   "BLOG",
+   "ROADMAP",
+   "PRIVACY POLICY",
+   "TERMS OF SERVICE"
+  ]
+ },
+ "fontsLoaded": [
+  "GeistMono 100 900",
+  "GeistSans 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 45,
+  "canvas": 26,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 21314,
+ "mobilePageHeight": 16872,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,136 @@
+{
+ "id": "s0230",
+ "url": "https://reboot.studio",
+ "capturedAt": "2026-12-11T05:31:31.270Z",
+ "finalUrl": "https://reboot.studio/",
+ "tokens": {
+  "title": "reboot",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(35, 35, 35)",
+    88
+   ],
+   [
+    "rgb(255, 255, 255)",
+    10
+   ],
+   [
+    "rgb(200, 200, 200)",
+    7
+   ],
+   [
+    "rgba(35, 35, 35, 0.4)",
+    6
+   ],
+   [
+    "rgb(0, 0, 0)",
+    3
+   ],
+   [
+    "rgba(255, 255, 255, 0.9)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    3
+   ],
+   [
+    "rgb(245, 245, 245)",
+    3
+   ],
+   [
+    "rgb(43, 51, 255)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgb(34, 35, 38)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.85)",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.1)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "__inter_d4f92f 500",
+    104
+   ],
+   [
+    "__inter_d4f92f 600",
+    11
+   ]
+  ],
+  "fontSizes": [
+   [
+    "40px",
+    95
+   ],
+   [
+    "14px",
+    13
+   ],
+   [
+    "16px",
+    7
+   ]
+  ],
+  "radii": [
+   [
+    "9999px",
+    9
+   ],
+   [
+    "16px",
+    9
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.06) 0px 1px 1px -0.5px, rgba(0, 0, 0, 0.06) 0px 3px 3px -1.5px, rgba(0, 0, 0, 0.06) 0px 6px 6px -3px, rgba(0, 0, 0, 0.06) 0px 12px 12px -6px, rgba(0, 0, 0, 0.06) 0px 24px 24px -12px",
+    7
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.1) 0px 4px 6px -4px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 0px 0px 1px, rgba(0, 0, 0, 0.05) 0px 1px 1px -0.5px, rgba(0, 0, 0, 0.05) 0px 3px 3px -1.5px, rgba(0, 0, 0, 0.05) 0px 6px 6px -3px, rgba(0, 0, 0, 0.05) 0px 12px 12px -6px, rgba(0, 0, 0, 0.05) 0px 24px 24px -12px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "reboot",
+  "lang": "en",
+  "description": "We build world-class marketing sites for software startups. We are a senior product team helping founders showcase how good their products really are.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "__inter_d4f92f 500",
+  "__inter_d4f92f 600"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 11,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 2312,
+ "mobilePageHeight": 2680,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,89 @@
+{
+ "id": "s0637",
+ "url": "http://www.anarieldesign.com/demos/?theme=Maisha",
+ "capturedAt": "2026-12-11T05:40:52.317Z",
+ "finalUrl": "https://www.anarieldesign.com/demos/?theme=Maisha",
+ "tokens": {
+  "title": "Anariel Design | Item : Maisha",
+  "body": "rgb(53, 53, 53)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    18
+   ],
+   [
+    "rgb(255, 255, 255)",
+    17
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(239, 239, 239)",
+    17
+   ],
+   [
+    "rgb(103, 103, 103)",
+    16
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgb(255, 113, 5)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Open Sans 700",
+    35
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13px",
+    18
+   ],
+   [
+    "11px",
+    16
+   ],
+   [
+    "14px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    17
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/css?family=Open+Sans:400,300,700"
+  ]
+ },
+ "meta": {
+  "title": "Anariel Design | Item : Maisha",
+  "lang": "en",
+  "description": "",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Open Sans 400",
+  "Open Sans 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 901,
+ "mobilePageHeight": 845,
+ "mobileOverflowX": false
+}

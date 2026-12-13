@@ -1,0 +1,248 @@
+{
+ "id": "s0079",
+ "url": "https://www.diffusion.studio",
+ "capturedAt": "2026-12-11T05:26:58.203Z",
+ "finalUrl": "https://www.diffusion.studio/",
+ "tokens": {
+  "title": "Diffusion Studio: AI Video Editor for Agents",
+  "body": "oklch(0 0 0)",
+  "cssVars": {
+   "--font-geist-sans": "\"Geist Variable-0cf583679a4981ad\",\"Geist Variable-0cf583679a4981ad fallback: Arial\",sans-serif",
+   "--font-geist-mono": "\"Geist Mono Variable-7d878cbffeba6d60\",\"Geist Mono Variable-7d878cbffeba6d60 fallback: Courier New\",ui-monospace,monospace",
+   "--background": "oklch(100% 0 0)",
+   "--foreground": "oklch(20.5% 0 0)",
+   "--card": "oklch(97% 0 0)",
+   "--card-foreground": "oklch(20.5% 0 0)",
+   "--popover": "oklch(100% 0 0)",
+   "--popover-foreground": "oklch(20.5% 0 0)",
+   "--primary": "oklch(20.5% 0 0)",
+   "--primary-foreground": "oklch(94.6% 0 0)",
+   "--secondary": "oklch(94% 0 0)",
+   "--secondary-hover": "oklch(90% 0 0)",
+   "--secondary-foreground": "oklch(20.5% 0 0)",
+   "--muted": "oklch(97% 0 0)",
+   "--muted-foreground": "oklch(48% 0 0)",
+   "--accent": "oklch(97% 0 0)",
+   "--accent-foreground": "oklch(20.5% 0 0)",
+   "--destructive": "oklch(57.7% .245 27.325)",
+   "--border": "oklch(93% 0 0/.6)",
+   "--input": "oklch(93% 0 0)",
+   "--ring": "oklch(70.8% 0 0)",
+   "--brand": "oklch(65% .224 25.72)",
+   "--product": "oklch(64.1% .181 247.31)",
+   "--highlight": "oklch(20.5% 0 0/.1)",
+   "--highlight-foreground": "oklch(20.5% 0 0)",
+   "--gradient-orange": "linear-gradient(180deg, #242424 35%, #432a14 80%, #d8854a 100%)",
+   "--gradient-blue": "linear-gradient(180deg, #242424 30%, #275d94 78%, #4a85d8 100%)",
+   "--gradient-bloom": "linear-gradient(180deg, #161616 20%, #3f3f63 78%, #c577bd 100%)",
+   "--gradient-nightbloom": "linear-gradient(180deg, #100e17 3%, #241e3a 32%, #3e3068 45%, #6a4888 65%, #9a5a90 80%, #8a5080 90%, #5a3868 100%)",
+   "--gradient-dusk": "linear-gradient(180deg, #1a1a2e 30%, #4a3f6b 75%, #c4829a 100%)",
+   "--gradient-ember": "linear-gradient(180deg, #1c1c1c 25%, #6b2d3e 70%, #c75a3a 100%)",
+   "--gradient-golden": "linear-gradient(180deg, #1c1c1c 30%, #7a6235 75%, #c9a256 100%)",
+   "--gradient-arctic": "linear-gradient(180deg, #1c1c2a 30%, #4a5a72 75%, #8ba5be 100%)",
+   "--gradient-aurora": "linear-gradient(180deg, #1c1c1c 20%, #356368 50%, #dce2d8 72%, #c4977e 100%)",
+   "--gradient-horizon": "radial-gradient(478.81% 100% at 50% 100%, #3a4a4e 0%, #5e4440 16.01%, #6e4d42 23.18%, #724f3e 29.09%, #685753 39%, #636059 47.4%, #5a5e5e 69%, #3a5558 80%, #0a4350 100%)",
+   "--gradient-coast": "radial-gradient(351.21% 86.34% at 50% 21.67%, #4a6a70 9.95%, #4b6870 27.24%, #556468 37.01%, #5e5c55 47.75%, #8a5a48 68.27%, #7a5850 73.8%, #5a5250 83.35%, #3a4a4e 100%)",
+   "--gradient-solstice": "radial-gradient(478.81% 100% at 50% 100%, #3e4344 0%, #5e4d3e 16.01%, #6e5540 23.18%, #725a3e 29.09%, #6a5f4e 39%, #665f56 47.4%, #6a6560 59.99%, #686862 68.5%, #646661 72.16%, #5e6260 75.18%, #565d5c 78.28%, #4a5454 81.66%, #102e34 100%)",
+   "--gradient-daylight": "radial-gradient(478.81% 100% at 50% 100%, #606568 0%, #6a7072 14.28%, #707472 24.53%, #757470 32.68%, #706f62 56.68%, #3a6878 100%)",
+   "--gradient-warmday": "radial-gradient(991.32% 100% at 50% 100%, #6a5a48 0%, #6a5038 9.58%, #724528 18.14%, #714226 21.98%, #714226 28.7%, #725640 59.54%, #646460 77.28%, #5e6464 81.64%, #3a6878 100%)",
+   "--gradient-warm-daylight": "radial-gradient(478.8% 100% at 50% 100%, #ff841f 0%, #ca9558 12%, #ad8358 24%, #3f5b5f 50%, #124e5e 60%, #1f1f1f 100%)",
+   "--gradient-sunset": "linear-gradient(180deg, #1a0a0a 0%, #4a1520 30%, #a03820 55%, #d46830 75%, #e8a060 100%)",
+   "--gradient-indigo": "linear-gradient(180deg, #1c1c1c 30%, #2e3568 78%, #5b6abf 100%)",
+   "--gradient-steel": "linear-gradient(180deg, #1c1c1c 30%, #3e4f60 75%, #7a90a4 100%)",
+   "--gradient-midnight": "linear-gradient(180deg, #0c1230 0%, #1a2250 30%, #3a3568 55%, #6a5578 72%, #b08a9a 88%, #e4b8c4 100%)",
+   "--gradient-prism": "linear-gradient(180deg, oklch(20% 0 0) 12%, oklch(32% .03 285) 40%, oklch(47% .08 264.6) 70%, oklch(55% .105 285) 80%, oklch(74% .16 330.15) 100%)",
+   "--radius": ".625rem"
+  },
+  "textColors": [
+   [
+    "oklch(1 0 0)",
+    81
+   ],
+   [
+    "oklch(0.66 0 0)",
+    43
+   ],
+   [
+    "oklch(0.205 0 0)",
+    20
+   ],
+   [
+    "oklab(1 0 0 / 0.45)",
+    11
+   ],
+   [
+    "oklch(0.65 0.224 25.72)",
+    5
+   ],
+   [
+    "oklab(1 0 0 / 0.3)",
+    3
+   ],
+   [
+    "oklab(0.66 0 0 / 0.8)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "oklch(0.21 0 0)",
+    13
+   ],
+   [
+    "oklch(0.284 0 0.27)",
+    5
+   ],
+   [
+    "oklch(0.946 0 0)",
+    5
+   ],
+   [
+    "oklch(0 0 0)",
+    4
+   ],
+   [
+    "oklab(1 0 0 / 0.3)",
+    4
+   ],
+   [
+    "oklab(0.284 0 0 / 0.8)",
+    4
+   ],
+   [
+    "oklab(0 0 0 / 0.96)",
+    1
+   ],
+   [
+    "oklab(0 0 0 / 0.3)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Geist Variable-0cf583679a4981ad 400",
+    66
+   ],
+   [
+    "Geist Variable-0cf583679a4981ad 470",
+    56
+   ],
+   [
+    "Geist Variable-0cf583679a4981ad 520",
+    21
+   ],
+   [
+    "Geist Mono Variable-7d878cbffeba6d60 400",
+    18
+   ],
+   [
+    "Geist Mono Variable-7d878cbffeba6d60 470",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    87
+   ],
+   [
+    "16px",
+    27
+   ],
+   [
+    "12px",
+    21
+   ],
+   [
+    "36px",
+    15
+   ],
+   [
+    "10.4px",
+    5
+   ],
+   [
+    "11.9px",
+    4
+   ],
+   [
+    "18px",
+    3
+   ],
+   [
+    "52px",
+    1
+   ],
+   [
+    "30px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    21
+   ],
+   [
+    "8px",
+    12
+   ],
+   [
+    "3.35544e+07px",
+    8
+   ],
+   [
+    "25.6px",
+    1
+   ],
+   [
+    "10px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "oklch(0.21 0 0) 0px 0px 0px 9999px inset",
+    3
+   ],
+   [
+    "oklab(0.21 0 0 / 0.106656) 0px 0px 0px 9999px inset",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://www.diffusion.studio/_astro/fonts/a0f29e6d8c2adfb5.woff2",
+   "https://www.diffusion.studio/_astro/fonts/d0b724146d0d5ab9.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Diffusion Studio: AI Video Editor for Agents",
+  "lang": "en",
+  "description": "Edit videos with Claude Code, Codex, or Cursor. Agents can analyze footage, cut clips, transcribe, generate media, and turn your edits into reusable skills. Every edit stays in code.",
+  "h1": [
+   "Turn your agent into a video editor."
+  ],
+  "nav": [
+   "Diffusion Studio",
+   "Pricing",
+   "Changelog",
+   "GitHub",
+   "Download"
+  ]
+ },
+ "fontsLoaded": [
+  "Geist Variable-0cf583679a4981ad 100 900",
+  "Geist Variable-0cf583679a4981ad fallback: Arial 100 900",
+  "Geist Mono Variable-7d878cbffeba6d60 100 900",
+  "Geist Mono Variable-7d878cbffeba6d60 fallback: Courier New 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 6,
+  "canvas": 0,
+  "video": 3,
+  "libs": []
+ },
+ "pageHeight": 9788,
+ "mobilePageHeight": 9788,
+ "mobileOverflowX": false
+}

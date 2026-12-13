@@ -1,0 +1,416 @@
+{
+ "id": "s0677",
+ "url": "https://deltacafes.com/en",
+ "capturedAt": "2026-12-11T05:41:48.047Z",
+ "finalUrl": "https://deltacafes.com/en",
+ "tokens": {
+  "title": "Delta, coffee with heart | Delta Cafés — The coffee of your life",
+  "body": "rgb(43, 27, 20)",
+  "cssVars": {
+   "--initial-100vh": "100vh",
+   "--native-scrollbar-width": "0px",
+   "--computed-100vh": "100vh",
+   "--computed-100vw": "calc(100vw - var(--native-scrollbar-width))",
+   "--grid-columns": "32",
+   "--grid-gap": "clamp(12px, 8.412px + 100vw * .0092, 24px)",
+   "--grid-half-gap": "calc(var(--grid-gap)*.5)",
+   "--grid-margin": "clamp(12px, 8.412px + 100vw * .0092, 24px)",
+   "--grid-padding": "calc(var(--grid-margin) - var(--grid-gap)*.5)",
+   "--grid-width": "calc(var(--100vw) - var(--grid-margin)*2)",
+   "--modal-row-width": "calc((var(--100vw) - 2*var(--grid-padding))*18/var(--grid-columns) - var(--grid-gap) + var(--grid-gap) + var(--grid-padding))",
+   "--modal-width": "calc(var(--modal-row-width) + var(--grid-half-gap))",
+   "--color-black": "#000",
+   "--color-white": "#fff",
+   "--color-geral-black": "#000",
+   "--color-geral-white": "#fff",
+   "--color-geral-delta-yellow": "#ffd300",
+   "--color-geral-delta-darkRed": "#9e0212",
+   "--color-geral-delta-brightRed": "#e70025",
+   "--color-aged-oak-200": "#aca59e",
+   "--color-aged-oak-300": "#90877e",
+   "--color-aged-oak-400": "#74695e",
+   "--color-aged-oak-500": "#594b3e",
+   "--color-aged-oak-600": "#4a3e33",
+   "--color-aged-oak-700": "#3b3229",
+   "--color-aged-oak-800": "#342923",
+   "--color-aged-oak-900": "#2c251f",
+   "--color-aged-oak-950": "#231b16",
+   "--color-aged-oak-1000": "#181818",
+   "--color-creme-50": "#fcf3ed",
+   "--color-creme-100": "#f8eae0",
+   "--color-creme-200": "#f2dece",
+   "--color-creme-300": "#edd1bd",
+   "--color-creme-400": "#e3c1ad",
+   "--color-creme-500": "#deb89f",
+   "--color-creme-600": "#cca68e",
+   "--color-creme-700": "#be9a83",
+   "--color-creme-800": "#a9836d",
+   "--color-creme-900": "#8c6550",
+   "--color-brown-50": "#c4aea4",
+   "--color-brown-100": "#9c867c",
+   "--color-brown-200": "#8e6857",
+   "--color-brown-300": "#784d3b",
+   "--color-brown-400": "#56372a",
+   "--color-brown-500": "#35221a",
+   "--color-brown-600": "#2b1b14",
+   "--color-brown-700": "#221611",
+   "--color-brown-800": "#1a100c",
+   "--color-brown-900": "#110b08",
+   "--color-leaf-green-25": "#f0ffdf",
+   "--color-leaf-green-50": "#d9f6d5",
+   "--color-leaf-green-100": "#e3ffc4",
+   "--color-leaf-green-200": "#cfebb0",
+   "--color-leaf-green-500": "#9db186",
+   "--color-leaf-green-700": "#62765f",
+   "--color-leaf-green-800": "#3a4e37",
+   "--color-moss-green-100": "#d7d9d7",
+   "--color-moss-green-200": "#b0b5b1",
+   "--color-moss-green-300": "#89908a",
+   "--color-moss-green-400": "#657063",
+   "--color-moss-green-500": "#3b463c",
+   "--color-moss-green-600": "#23301e",
+   "--color-moss-green-700": "#142115",
+   "--color-moss-green-800": "#0d160e",
+   "--color-moss-green-900": "#0a100a",
+   "--color-moss-green-1000": "#060b07",
+   "--color-orange-500": "#f17900",
+   "--color-orange-600": "#e86225",
+   "--color-product-brasil-50": "#e3ffdd",
+   "--color-product-brasil-100": "#b1dbab",
+   "--color-product-brasil-200": "#93cb8c",
+   "--color-product-brasil-300": "#68ac5e",
+   "--color-product-brasil-400": "#4d9341",
+   "--color-product-brasil-500": "#2b7b1e",
+   "--color-product-brasil-600": "#226218",
+   "--color-product-brasil-700": "#1a4a12",
+   "--color-product-brasil-800": "#104008",
+   "--color-product-brasil-900": "#022400",
+   "--color-product-portugal-50": "#b3d0cb",
+   "--color-product-portugal-100": "#81b1a9",
+   "--color-product-portugal-400": "#16695b",
+   "--color-product-portugal-500": "#004438",
+   "--color-product-portugal-600": "#00362d",
+   "--color-product-portugal-800": "#10201c",
+   "--color-product-portugal-accent-500": "#d18300",
+   "--color-product-timor-50": "#e1aff8",
+   "--color-product-timor-100": "#b584cd",
+   "--color-product-timor-200": "#9665b3",
+   "--color-product-timor-400": "#5a2275",
+   "--color-product-timor-500": "#3c0755",
+   "--color-product-timor-600": "#300644",
+   "--color-product-timor-700": "#240433",
+   "--color-product-indonesia-500": "#d30058",
+   "--color-product-indonesia-800": "#790040",
+   "--color-product-bio-500": "#296d10",
+   "--color-product-bio-accent-500": "#e0d1b7",
+   "--color-product-cuba-500": "#0762a3",
+   "--color-product-cuba-900": "#001c3f",
+   "--color-product-colombia-200": "#0187db",
+   "--color-product-colombia-500": "#002988",
+   "--color-product-angola-300": "#ffa464",
+   "--color-product-angola-500": "#ce5e16",
+   "--color-product-angola-900": "#8e100a",
+   "--color-product-superior-100": "#cfd8d7",
+   "--color-product-superior-500": "#113e35",
+   "--color-product-superior-accent-500": "#f7a200",
+   "--color-product-superior-accent-700": "#ed5c10",
+   "--color-product-decaf-500": "#0894d8",
+   "--color-product-decaf-600": "#007cbd",
+   "--color-product-vietnam-500": "#940047",
+   "--color-product-vietnam-accent-blue-500": "#092d50",
+   "--color-product-ethiopia-500": "#f5a800",
+   "--color-product-ethiopia-700": "#c48a0d",
+   "--color-product-ethiopia-accent-500": "#cd3905",
+   "--color-product-cevada-500": "#c25131",
+   "--color-product-cevada-900": "#692015",
+   "--color-product-mistura-iberica-500": "#b8782a",
+   "--color-product-mistura-iberica-800": "#5f4616",
+   "--color-product-mistura-peninsular-500": "#7d2728",
+   "--color-product-mistura-peninsular-800": "#501002",
+   "--color-product-chocolate-quente-500": "#ce5e16",
+   "--color-product-chocolate-quente-800": "#b2292e",
+   "--color-product-classic-500": "#e71824",
+   "--color-product-classic-800": "#570400",
+   "--color-product-gold-500": "#ffb719",
+   "--color-product-gold-800": "#cb9622",
+   "--color-product-cereais-e-fibra-200": "#b6899c",
+   "--color-product-cereais-e-fibra-500": "#7c2c71",
+   "--color-product-cevada-soluvel-300": "#acb85a",
+   "--color-product-cevada-soluvel-500": "#195a3a",
+   "--color-product-cevada-chicoria-e-centeio-500": "#e56a12",
+   "--color-product-cevada-chicoria-e-centeio-accent-500": "#694323",
+   "--color-product-cereais-chicoria-e-cafe-500": "#56372a",
+   "--color-product-cereais-chicoria-e-cafe-accent-500": "#ee2d35",
+   "--color-product-chicoria-e-cafe-500": "#edb13d",
+   "--color-product-chicoria-e-cafe-accent-600": "#482c20",
+   "--color-product-ritual-100": "#fffeeb",
+   "--color-product-creme-500": "#ebbc7d",
+   "--color-product-creme-700": "#bf8558",
+   "--color-product-platinum-50": "#fafafa",
+   "--color-product-platinum-100": "#f0f0f0",
+   "--color-product-platinum-200": "#e6e6e6",
+   "--color-product-platinum-300": "#dadada",
+   "--color-product-platinum-400": "#bfbfbf",
+   "--color-product-platinum-500": "#a6a6a6",
+   "--color-product-platinum-600": "#8c8c8c",
+   "--color-product-platinum-700": "#6e6e6e",
+   "--color-product-platinum-800": "#4a4a4a",
+   "--color-product-platinum-900": "#1f1f1f",
+   "--color-semantic-error-red": "#e00000",
+   "--100vw": "calc(100vw - var(--native-scrollbar-width))",
+   "--lvh": "1lvh",
+   "--dvh": "1dvh",
+   "--svh": "1svh",
+   "--iti-hover-color": "rgba(0,0,0,.05)",
+   "--iti-border-color": "#ccc",
+   "--iti-dialcode-color": "#999",
+   "--iti-dropdown-bg": "#fff",
+   "--iti-spacer-horizontal": "8px",
+   "--iti-flag-height": "12px",
+   "--iti-flag-width": "16px",
+   "--iti-border-width": "1px",
+   "--iti-arrow-height": "4px",
+   "--iti-arrow-width": "6px",
+   "--iti-triangle-border": "calc(var(--iti-arrow-width)/2)",
+   "--iti-arrow-padding": "6px",
+   "--iti-arrow-color": "#555",
+   "--iti-path-flags-1x": "url(./flags.a2kmUSbF.webp)",
+   "--iti-path-flags-2x": "url(./flags_2x.gR6KPp3x.webp)",
+   "--iti-path-globe-1x": "url(data:image/webp;base64,UklGRvoBAABXRUJQVlA4TO4BAAAvE8AEENXIkiRZtZu7H33ql07cqTlilvbz9i4tosSMZma27zWzHRGyIEk2bcu2bdvGn23btm3btm3btm0/m5PqAEkLTYYwxTPAW84Tl6wNgmvIqptKKH9nYAr4xle+TML/BDI2LSg6QHKT/nngE4+ZMIUePUGeTvly+YoV8F1DtkGUzlfst2LUKTX6PaWZeMWiDqN6PgcciGa2boYPmxlR5bIIL5l6RVyDYMXmY1f10pGb7PmAN6sRTBTN3N9C9Zi/LbVhlL+Oo2M7RxoE/a4+/nDjeBrSVwtGYXGGMIrUbJzCU1LgFftP9K1hkpOXmBim30cIJ1hgOkSwMhYCMgmaw7rXcfT5/wQcFhrcuaOEBuq5ytYblLPBEhV0Aq/ZqcDn/6RUDgrUL0/0UZgK/p+rR8/4nZAqFfuXA6TbtFQyJSe4gpj6T19a5q+HLEkox0mlWXvbIGbuJw28fkozjybhT5oXHNY4py5rH1CflcyeB1fId9wXDAvFmz/8m6AE/8TgYzEVGoRMCKUhND7PQho7jGo1utkdV559cm3llGFs3sxBZrmGbEExop91jyfg5G7BmCCi6evNaSDFBrG3vyaRNzt+HJ9kQpVbgj+xFUoNgr3abxqGfH3WfQq9lp5UZPRW74ZbFgpq+EGo67dUAQ==)",
+   "--iti-path-globe-2x": "url(data:image/webp;base64,UklGRlwFAABXRUJQVlA4TE8FAAAvJ8AJEEfHKJIkKdmcgvjj3wwill7QwKhtJEnOnIDmv/zJLAdGbSNJcuYENP/lT2Y5OGwjSZHmtL3wTFl9tp8SM/9xz47Ctm2b7mnwDggKFNd77jgHyxhIYVvLQBDEHEBKRQBIOXzQpAhiBQCIAMaIAACHhAQHIMFhhRkSRt1hlRIYDAZDhiE3CVrBS2gFkZGRYdA6mjQQBYAv6yOZSVAQCoPWMCWBIBQKwtCCUBANFARBlChBfPCG/dZUjxJECYJQECU+KGFQEC1YdN/NSUNRTDm4osQBGUwFjDFCBOYRo9QWxAmPlKQECRERMbVLCZapZ0owSrnz3hb6/P8auL9vAwr7/xeS5EV9q2sWU2vbtjla27Zt28akprq6a3bPtm2np87eJIvePUzd9fvoXkT0fwK4Vwdo8t6qyQW+O7Tn4k7NAdvi/jMR0fGpwhglhZBKm3B0pzvg3JcDrUuMEn7SDaUIRTLhhqb/AbDvw+bbJToMEq5QflFfv+QhJVPxcmkm/Ih9TzZfFxk/CJUnP7zMykJqnhsqQ51M6tTv2Pdgc/GKCuKmaI96HlhVAJy4vWVWWgRSfYJ9l4jv+4aB0F15Td3kH1YW4DiMnEJHGSaFOoOdw4LxOhCqPTf0JvLys6I8Wv/9BeeuhEkZfE+UZfNSOumqT+CArgHwbBHZw+ZB00AGeiYxIKKudH2zDxg97VK7FxdO6+9Pmt3l4J/bZR58rtyEOY6dtdhcMbPh2jsyNKr3mNnDy+c8Pig0od5wGXakg7DYgYgfU5648s0fC0Ljv9SigQVrHwUafXVgmNE92zBBBeYjsHn5L6Emz/6776EnxwJUsqKADMDmq8fG/T16fujr7lhknhheLG4PPwFD15IXs2xWFWBZVj4ndDW+fDItPRncssi75Fxv/iHQQL2PDbkg4k/zP/BfgfR1axxy59PM/IYdsypZWUCUiTlck2/zTz4fm3LzqkNlxxnzW+A4fK4vkbNrIbn7bgVoKn3djQu90krrllynQ1g7v2rpjUYsfeR6tdLSaqV5w5fR6E5+k8BVT/0aqqSXDAdV4wvpCplTCJnbFTLb9dTEHjoQQiTMC7Ah3PPuwbffOfD+xP4d3s7uMGDC+wcOvrs7kVKTZ6m4EMIVfn1O61JyrnuU3EM3A3znefrp142f5cnmnDXNyXecPFYUYNt2pVUlvot//qWFDszz9aTrCuGpQVX4Wn+KAw6rCrAgw/eqLZXQVQfmXZ5QnnCF2wrwdlJ5F8DhC1MP/itRnhv+wmHji7hpT+x0tekziRw7jxUF2LZznX3xOydH3e5fVhYWO5QOlClPzYFX9EMD65P9bBHZ16fLq7dHfrlal5vO2LxuKkTcfABvjZDxwsWvf9hs7pCv2ry5cowvB2/8iosq5YraWHw7JCxLyaAWZPoUrilMaRMKo8WwpQv0z2AXqnLzLA42H5gKEVcTuM76RfDtpVrzh9b5oTp0e5SI+Topy78hAzFm6QqRMN2gugNYLH0EoHF6Pyw3vm+OYQMRlwPpCd+sAep/WQ1OPGZZ13lO0ugpE0+m1xGRbdNKe67wzTN3Nouw3yfw03WH+nrnqUAnEul5YOXA5o20L4SnAiXjoX6f7Pm6RIeBl14EGe4a8VLad4UnvZTwysxR2DtOumEiUOpliLi7FWNb2vOEK4QQnnyoIav+Ko9XhGbUF1gZ7tWKcVBLX+T05HkOGmn0iA4WjsW9Ww6ny3WiTAjhyd41WWfGrv4sAof7t/l+ppGJlFeR7oBVr4kF2BYP0oYjDxsZpjuTsQDHsXjAUYxrrwwe9gGWRRRZ3CcA)",
+   "--iti-flag-sprite-width": "3904px",
+   "--iti-flag-sprite-height": "12px",
+   "--iti-mobile-popup-margin": "30px"
+  },
+  "textColors": [
+   [
+    "rgb(20, 20, 20)",
+    135
+   ],
+   [
+    "rgb(248, 234, 224)",
+    54
+   ],
+   [
+    "rgb(237, 209, 189)",
+    38
+   ],
+   [
+    "rgb(53, 34, 26)",
+    27
+   ],
+   [
+    "rgb(242, 222, 206)",
+    24
+   ],
+   [
+    "rgb(227, 193, 173)",
+    12
+   ],
+   [
+    "rgb(252, 243, 237)",
+    9
+   ],
+   [
+    "rgb(240, 255, 223)",
+    7
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(53, 34, 26)",
+    35
+   ],
+   [
+    "rgba(90, 90, 90, 0.2)",
+    14
+   ],
+   [
+    "rgb(214, 214, 214)",
+    12
+   ],
+   [
+    "rgba(0, 0, 0, 0.05)",
+    12
+   ],
+   [
+    "rgb(20, 20, 20)",
+    7
+   ],
+   [
+    "rgb(237, 209, 189)",
+    7
+   ],
+   [
+    "rgb(255, 255, 255)",
+    6
+   ],
+   [
+    "rgba(110, 110, 110, 0.65)",
+    6
+   ]
+  ],
+  "fonts": [
+   [
+    "sans-serif 400",
+    89
+   ],
+   [
+    "delta-season 550",
+    73
+   ],
+   [
+    "trade-gothic 700",
+    63
+   ],
+   [
+    "sans-serif 700",
+    37
+   ],
+   [
+    "delta-season 420",
+    20
+   ],
+   [
+    "sans-serif 600",
+    19
+   ],
+   [
+    "trade-gothic 500",
+    9
+   ],
+   [
+    "delta-season 300",
+    8
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15px",
+    130
+   ],
+   [
+    "14px",
+    42
+   ],
+   [
+    "12px",
+    30
+   ],
+   [
+    "31.255px",
+    22
+   ],
+   [
+    "11.84px",
+    17
+   ],
+   [
+    "109.685px",
+    12
+   ],
+   [
+    "22.83px",
+    11
+   ],
+   [
+    "16px",
+    11
+   ],
+   [
+    "15.575px",
+    9
+   ],
+   [
+    "50.81px",
+    9
+   ]
+  ],
+  "radii": [
+   [
+    "10.83px",
+    48
+   ],
+   [
+    "8px",
+    30
+   ],
+   [
+    "60px",
+    24
+   ],
+   [
+    "16px",
+    24
+   ],
+   [
+    "12px",
+    15
+   ],
+   [
+    "32px",
+    13
+   ],
+   [
+    "4px",
+    13
+   ],
+   [
+    "15px",
+    12
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.3) 0px 30px 70px 0px",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.3) 1px 1px 0px 0px inset",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://deltacafes.com/fonts/delta-season-vf.woff2",
+   "https://deltacafes.com/fonts/trade-gothic-condenced.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Delta, coffee with heart | Delta Cafés — The coffee of your life",
+  "lang": "en",
+  "description": "Discover Delta Cafés: Portuguese coffee heritage, culture, sustainability, and experiences from bean to cup for every coffee lover.",
+  "h1": [
+   "Delta, coffee\nwith heart."
+  ],
+  "nav": [
+   "About Delta",
+   "The Azores Coffee",
+   "Products",
+   "The Azores coffee",
+   "LOTE CHÁVENA",
+   "ROAST PORTUGAL",
+   "COLOMBIA",
+   "TIMOR",
+   "CUBA",
+   "VIETNAM",
+   "BRAZIL",
+   "ANGOLA",
+   "ETHIOPIA",
+   "BIO"
+  ]
+ },
+ "fontsLoaded": [
+  "trade-gothic 500",
+  "trade-gothic 700",
+  "delta-season normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 5,
+  "video": 11,
+  "libs": []
+ },
+ "pageHeight": 11140,
+ "mobilePageHeight": 10760,
+ "mobileOverflowX": false
+}

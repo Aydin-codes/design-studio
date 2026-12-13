@@ -1,0 +1,254 @@
+{
+ "id": "s0039",
+ "url": "https://www.deepjudge.ai",
+ "capturedAt": "2026-12-11T05:25:15.299Z",
+ "finalUrl": "https://www.deepjudge.ai/",
+ "tokens": {
+  "title": "DeepJudge - Precision AI Search for legal teams",
+  "body": "rgb(237, 233, 229)",
+  "cssVars": {
+   "--_colors---beige": "#ede9e5",
+   "--_colors---black": "#1a1a1a",
+   "--_colors---surface-accent": "#18132b",
+   "--_colors---deep-purple": "#1e1933",
+   "--_size---padding-lr": "16rem",
+   "--_colors---white": "white",
+   "--_size---padding": "80rem",
+   "--_colors---black-2": "#242422",
+   "--_colors---grey": "#e0dbd6",
+   "--_colors---blue-light": "#cbc1f1",
+   "--_colors---blue-lighter": "#dbd2f4",
+   "--_colors---orange": "#f28954",
+   "--_colors---blue": "#9478fc",
+   "--_colors---grey-8080": "grey",
+   "--_size---richtext-size": "652rem",
+   "--_colors---black-50": "#00000080",
+   "--typography-font-size-title-large": "14px",
+   "--typography-font-size-body-large": "14px",
+   "--typography-font-size-body-medium": "24px",
+   "--typography-font-size-body-standard": "16px"
+  },
+  "textColors": [
+   [
+    "rgb(36, 36, 34)",
+    274
+   ],
+   [
+    "rgb(26, 26, 26)",
+    85
+   ],
+   [
+    "rgb(255, 255, 255)",
+    25
+   ],
+   [
+    "rgba(26, 26, 26, 0.5)",
+    12
+   ],
+   [
+    "rgb(128, 128, 128)",
+    9
+   ],
+   [
+    "rgb(237, 233, 229)",
+    3
+   ],
+   [
+    "rgba(36, 36, 34, 0.8)",
+    3
+   ],
+   [
+    "rgb(148, 120, 252)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(36, 36, 34)",
+    83
+   ],
+   [
+    "rgb(26, 26, 26)",
+    19
+   ],
+   [
+    "rgb(255, 255, 255)",
+    13
+   ],
+   [
+    "rgb(148, 120, 252)",
+    12
+   ],
+   [
+    "rgb(230, 224, 219)",
+    7
+   ],
+   [
+    "rgb(228, 222, 216)",
+    7
+   ],
+   [
+    "rgb(244, 242, 239)",
+    7
+   ],
+   [
+    "rgb(237, 233, 229)",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "Suisse intl 400",
+    370
+   ],
+   [
+    "Suisse works 400",
+    21
+   ],
+   [
+    "Suisse intl mono 400",
+    19
+   ],
+   [
+    "Suisse intl 700",
+    2
+   ],
+   [
+    "Suisse intl 500",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    272
+   ],
+   [
+    "12px",
+    73
+   ],
+   [
+    "11px",
+    24
+   ],
+   [
+    "22px",
+    11
+   ],
+   [
+    "14px",
+    9
+   ],
+   [
+    "64px",
+    9
+   ],
+   [
+    "80px",
+    7
+   ],
+   [
+    "18px",
+    3
+   ],
+   [
+    "20px",
+    2
+   ],
+   [
+    "96px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    37
+   ],
+   [
+    "8px",
+    31
+   ],
+   [
+    "7px",
+    7
+   ],
+   [
+    "600px",
+    6
+   ],
+   [
+    "2px",
+    1
+   ],
+   [
+    "300px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(220, 218, 215) 0px 0px 0px 1px",
+    7
+   ],
+   [
+    "rgb(244, 242, 239) 0px 0px 0px 10px",
+    5
+   ],
+   [
+    "rgba(172, 171, 171, 0.3) 0px -1px 10px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.05) 0px 4px 4px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "DeepJudge - Precision AI Search for legal teams",
+  "lang": "en",
+  "description": "Powered by world-class enterprise search that serves up immediate access to all of the institutional knowledge in your firm, DeepJudge enables you to build entire AI applications, encapsulate multi-step workflows, and implement LLM agents.",
+  "h1": [
+   "Legal AI that starts with everything you know"
+  ],
+  "nav": [
+   "learn more here",
+   "Product",
+   "Security",
+   "Ecosystem",
+   "Customer Stories",
+   "DeepTalks",
+   "About",
+   "Careers",
+   "Blog",
+   "News",
+   "Learn",
+   "Customer Stories",
+   "DeepTalks",
+   "About"
+  ]
+ },
+ "fontsLoaded": [
+  "Suisse intl mono 400",
+  "Suisse works 400",
+  "Suisse intl 400",
+  "Suisse intl 500",
+  "Suisse intl 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": [
+   "gsap",
+   "lottie",
+   "ScrollTrigger",
+   "Swiper"
+  ]
+ },
+ "pageHeight": 12203,
+ "mobilePageHeight": 11099,
+ "mobileOverflowX": false
+}

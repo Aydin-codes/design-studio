@@ -1,0 +1,108 @@
+{
+ "id": "s0465",
+ "url": "http://omontagnese.com",
+ "capturedAt": "2026-12-11T05:37:24.179Z",
+ "finalUrl": "https://omontagnese.com/lander",
+ "tokens": {
+  "title": "",
+  "body": "rgb(29, 42, 51)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    9
+   ],
+   [
+    "rgb(17, 17, 17)",
+    2
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgb(0, 0, 238)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(184, 228, 252)",
+    6
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(17, 17, 17)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "GD Sherpa 400",
+    6
+   ],
+   [
+    "GD Sherpa 700",
+    6
+   ],
+   [
+    "GD Sherpa 600",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "23px",
+    6
+   ],
+   [
+    "16px",
+    4
+   ],
+   [
+    "13px",
+    2
+   ],
+   [
+    "35px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "5px",
+    6
+   ],
+   [
+    "14px",
+    1
+   ],
+   [
+    "6px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "",
+  "lang": "en",
+  "description": "",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 1230,
+ "mobilePageHeight": 1224,
+ "mobileOverflowX": false
+}

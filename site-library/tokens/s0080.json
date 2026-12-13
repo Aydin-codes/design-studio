@@ -1,0 +1,246 @@
+{
+ "id": "s0080",
+ "url": "https://liveblocks.io",
+ "capturedAt": "2026-12-11T05:26:58.667Z",
+ "finalUrl": "https://liveblocks.io/",
+ "tokens": {
+  "title": "Liveblocks | Realtime and sync for the agentic web",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {
+   "--lightningcss-light": "initial",
+   "--lightningcss-dark": "",
+   "--font-sans-fallback": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+   "--font-mono-fallback": "\"Roboto Mono\", Menlo, Monaco, Lucida Console, Liberation Mono, DejaVu Sans Mono, Bitstream Vera Sans Mono, Courier New, monospace",
+   "--z-index-high": "99999",
+   "--z-index-higher": "999999",
+   "--z-index-highest": "10000000",
+   "--spacing-inner-gutter": "calc(var(--spacing) * 4)",
+   "--spacing-outer-gutter": "calc(var(--spacing) * 4)"
+  },
+  "textColors": [
+   [
+    "rgb(145, 141, 141)",
+    152
+   ],
+   [
+    "rgb(255, 255, 255)",
+    116
+   ],
+   [
+    "rgb(0, 0, 0)",
+    32
+   ],
+   [
+    "color(display-p3 0.388235 0.388235 0.388235)",
+    10
+   ],
+   [
+    "rgb(99, 95, 95)",
+    6
+   ],
+   [
+    "color(display-p3 0.994741 0.445201 0.573499)",
+    4
+   ],
+   [
+    "rgb(183, 180, 180)",
+    3
+   ],
+   [
+    "color(display-p3 0.327292 0.790977 0.99566)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    13
+   ],
+   [
+    "rgb(255, 255, 255)",
+    7
+   ],
+   [
+    "rgba(253, 252, 252, 0.16)",
+    6
+   ],
+   [
+    "rgb(236, 101, 114)",
+    5
+   ],
+   [
+    "rgb(249, 251, 253)",
+    3
+   ],
+   [
+    "color(srgb 0.203608 0.0871373 0.098353)",
+    2
+   ],
+   [
+    "rgb(254, 254, 254)",
+    2
+   ],
+   [
+    "rgb(16, 15, 15)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "suisse 400",
+    159
+   ],
+   [
+    "suisse 500",
+    150
+   ],
+   [
+    "berkeleyMono 400",
+    23
+   ],
+   [
+    "ui-sans-serif 500",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    174
+   ],
+   [
+    "12px",
+    52
+   ],
+   [
+    "16px",
+    50
+   ],
+   [
+    "20px",
+    39
+   ],
+   [
+    "60px",
+    7
+   ],
+   [
+    "24px",
+    4
+   ],
+   [
+    "11px",
+    3
+   ],
+   [
+    "52px",
+    3
+   ],
+   [
+    "32px",
+    1
+   ],
+   [
+    "48px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    75
+   ],
+   [
+    "4px",
+    75
+   ],
+   [
+    "8px",
+    33
+   ],
+   [
+    "3.35544e+07px",
+    13
+   ],
+   [
+    "4px 1.2px 4px 4px",
+    2
+   ],
+   [
+    "4px 4px 4px 0px",
+    2
+   ],
+   [
+    "12px",
+    1
+   ],
+   [
+    "9999px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(255, 255, 255) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    45
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(39, 38, 38) 0px 0px 0px 1px",
+    20
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(39, 38, 38) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(3, 4, 4, 0.36) 0px 8px 12px 0px, rgba(3, 3, 4, 0.5) 0px 0px 1px 0px",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.6) 0px 0px 86.4px 0px inset",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Liveblocks | Realtime and sync for the agentic web",
+  "lang": "en",
+  "description": "Liveblocks provides the infrastructure to handle concurrent edits on shared data, so people and AI agents can collaborate without breaking your app.",
+  "h1": [
+   "Realtime sync for\ncollaborative\nAlicia\n apps",
+   "Realtime sync for\ncollaborative\nAlicia\n apps"
+  ],
+  "nav": [
+   "Docs",
+   "Docs",
+   "Pricing",
+   "Pricing",
+   "Sign in",
+   "Get started",
+   "Sign in",
+   "Get started",
+   "Docs",
+   "Pricing",
+   "Sync",
+   "Comments",
+   "Notifications",
+   "Realtime Infrastructure"
+  ]
+ },
+ "fontsLoaded": [
+  "suisse 400",
+  "suisse 500",
+  "suisse Fallback normal",
+  "berkeleyMono 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 4,
+  "canvas": 2,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 9304,
+ "mobilePageHeight": 8059,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,151 @@
+{
+ "id": "s0665",
+ "url": "https://www.mathieu-crepel.com",
+ "capturedAt": "2026-12-11T05:41:28.631Z",
+ "finalUrl": "https://www.mathieu-crepel.com/",
+ "tokens": {
+  "title": "Mathieu Crepel | Snowboarder, surfer and Adventurer",
+  "body": "rgb(2, 7, 21)",
+  "cssVars": {
+   "--color--dark": "#020715",
+   "--color--light": "#e8efff",
+   "--color--light-secondary": "#e8efff66",
+   "--color--support-color": "#8197e8",
+   "--color--light-tertiary": "#e8efff33",
+   "--color--dark-secondary": "#02071566",
+   "--color--dark-tertiary": "#02071533",
+   "--color--support-color-secondary": "#8197e866",
+   "--color--support-color-tertiary": "#8197e833",
+   "--color--border_radius": ".3rem"
+  },
+  "textColors": [
+   [
+    "rgb(232, 239, 255)",
+    35
+   ],
+   [
+    "rgb(2, 7, 21)",
+    28
+   ],
+   [
+    "rgb(255, 0, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(2, 7, 21)",
+    27
+   ],
+   [
+    "rgb(232, 239, 255)",
+    26
+   ],
+   [
+    "",
+    3
+   ],
+   [
+    "rgba(56, 152, 236, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Vcrosdmono 400",
+    33
+   ],
+   [
+    "Otneuemontreal 400",
+    16
+   ],
+   [
+    "Neuemontreal 400",
+    15
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    35
+   ],
+   [
+    "158.4px",
+    16
+   ],
+   [
+    "46.4px",
+    3
+   ],
+   [
+    "27.2px",
+    3
+   ],
+   [
+    "8px",
+    3
+   ],
+   [
+    "12.8px",
+    2
+   ],
+   [
+    "11.2px",
+    1
+   ],
+   [
+    "27px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "4.8px",
+    15
+   ],
+   [
+    "",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    3
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Mathieu Crepel | Snowboarder, surfer and Adventurer",
+  "lang": "en",
+  "description": "Discover the world of Mathieu Crepel, a renowned snowboarder and adventurer. Explore his journey, projects, partners, and passion for environmental causes. Join his adventures today.",
+  "h1": [
+   "BORN\nIN\nTHE\nMOUNTAIN"
+  ],
+  "nav": [
+   "{SHAKA MODE}",
+   "Cause",
+   "Projects",
+   "Timeline",
+   "Partners",
+   "Contact"
+  ]
+ },
+ "fontsLoaded": [
+  "Otneuemontreal 400",
+  "Vcrosdmono 400",
+  "Neuemontreal 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 2,
+  "libs": [
+   "Lenis"
+  ]
+ },
+ "pageHeight": 10129,
+ "mobilePageHeight": 7941,
+ "mobileOverflowX": false
+}

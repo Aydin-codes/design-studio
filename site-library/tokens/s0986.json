@@ -1,0 +1,70 @@
+{
+ "id": "s0986",
+ "url": "http://museumatlarge.com",
+ "capturedAt": "2026-12-11T05:49:07.201Z",
+ "finalUrl": "https://museumatlarge.com/",
+ "tokens": {
+  "title": "Museum At Large",
+  "body": "rgb(255, 224, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 224, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Relative-Bold 300",
+    5
+   ],
+   [
+    "Relative-Book 300",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "90px",
+    5
+   ],
+   [
+    "25px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Museum At Large",
+  "lang": "",
+  "description": "A new museum, without any walls, without a collection, to shine a light on our 2,600 existing museums, to unleash the deep knowledge held by our curators and within our collections.",
+  "h1": [
+   "a new museum",
+   "without any walls",
+   "without a collection"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Relative-Book normal",
+  "Relative-Bold normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

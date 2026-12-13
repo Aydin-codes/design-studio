@@ -1,0 +1,198 @@
+{
+ "id": "s0819",
+ "url": "https://www.iandmecoffee.com",
+ "capturedAt": "2026-12-11T05:45:13.832Z",
+ "finalUrl": "https://www.iandmecoffee.com/",
+ "tokens": {
+  "title": "I & Me Coffee | Cold Brew made with premium beans",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--font_primary": "\"Moldin Condensed\", sans-serif",
+   "--font_secondary": "\"Saira Condensed\", sans-serif",
+   "--color_primary": "#5fbfaa",
+   "--color_secondary": "#161616",
+   "--color_light_gray": "#dcdcdc",
+   "--color_very_light_gray": "#f2f2f2",
+   "--color_black": "#000",
+   "--color_white": "#fff",
+   "--container_width": "100%",
+   "--container_left_space": "calc((100% - var(--container_width)) / 2)",
+   "--transition": "ease all .3s",
+   "--swiper-theme-color": "#007aff",
+   "--swiper-navigation-size": "44px"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    23
+   ],
+   [
+    "rgb(242, 242, 242)",
+    7
+   ],
+   [
+    "rgb(0, 0, 0)",
+    5
+   ],
+   [
+    "rgb(22, 22, 22)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(22, 22, 22)",
+    8
+   ],
+   [
+    "rgb(95, 191, 170)",
+    7
+   ],
+   [
+    "rgb(0, 0, 0)",
+    3
+   ],
+   [
+    "rgb(28, 28, 28)",
+    3
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgb(37, 166, 142)",
+    1
+   ],
+   [
+    "",
+    1
+   ],
+   [
+    "rgb(17, 17, 17)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Saira Condensed 500",
+    14
+   ],
+   [
+    "Saira Condensed 400",
+    7
+   ],
+   [
+    "Moldin Condensed 400",
+    6
+   ],
+   [
+    "Saira Condensed 600",
+    5
+   ],
+   [
+    "Saira Condensed 700",
+    4
+   ],
+   [
+    "Saira Condensed 300",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "20px",
+    15
+   ],
+   [
+    "36px",
+    5
+   ],
+   [
+    "28px",
+    3
+   ],
+   [
+    "90px",
+    2
+   ],
+   [
+    "247px",
+    2
+   ],
+   [
+    "159px",
+    2
+   ],
+   [
+    "24px",
+    2
+   ],
+   [
+    "70px",
+    1
+   ],
+   [
+    "18px",
+    1
+   ],
+   [
+    "30px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "20px",
+    20
+   ],
+   [
+    "50px",
+    2
+   ],
+   [
+    "100%",
+    1
+   ],
+   [
+    "",
+    1
+   ],
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "I & Me Coffee | Cold Brew made with premium beans",
+  "lang": "en",
+  "description": "Try I & Me cold brew coffee with no added sugar, packed in a recyclable aluminium bottle, and crafted using premium beans.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Saira Condensed 300",
+  "Saira Condensed 400",
+  "Saira Condensed 500",
+  "Saira Condensed 600",
+  "Saira Condensed 700",
+  "Moldin Condensed 100"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 19274,
+ "mobilePageHeight": 13028,
+ "mobileOverflowX": false
+}

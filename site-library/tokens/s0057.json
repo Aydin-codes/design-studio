@@ -1,0 +1,173 @@
+{
+ "id": "s0057",
+ "url": "https://netcraft.solutions",
+ "capturedAt": "2026-12-11T05:26:33.136Z",
+ "finalUrl": "https://netcraft.solutions/",
+ "tokens": {
+  "title": "Netcraft Solutions / Cybersecurity & Network Architecture That Outsmarts Complexity",
+  "body": "rgb(26, 31, 71)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(20, 63, 153)",
+    64
+   ],
+   [
+    "rgb(252, 255, 218)",
+    49
+   ],
+   [
+    "rgb(97, 112, 187)",
+    6
+   ],
+   [
+    "rgb(0, 0, 0)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(97, 112, 187)",
+    242
+   ],
+   [
+    "rgb(20, 63, 153)",
+    135
+   ],
+   [
+    "rgb(26, 31, 71)",
+    98
+   ],
+   [
+    "rgb(252, 255, 218)",
+    69
+   ],
+   [
+    "rgb(255, 89, 74)",
+    16
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Modern Gothic Mono Regular 400",
+    31
+   ],
+   [
+    "Modern Gothic Regular 400",
+    21
+   ],
+   [
+    "Modern Gothic Mono Light 300",
+    18
+   ],
+   [
+    "Modern Gothic Bold 700",
+    16
+   ],
+   [
+    "Modern Gothic Medium 500",
+    15
+   ],
+   [
+    "Modern Gothic Light 300",
+    11
+   ],
+   [
+    "Modern Gothic Bold 400",
+    6
+   ],
+   [
+    "sans-serif 400",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    28
+   ],
+   [
+    "12.8px",
+    23
+   ],
+   [
+    "8px",
+    18
+   ],
+   [
+    "12px",
+    12
+   ],
+   [
+    "28.8px",
+    10
+   ],
+   [
+    "20px",
+    10
+   ],
+   [
+    "48px",
+    7
+   ],
+   [
+    "25.6px",
+    6
+   ],
+   [
+    "9.6px",
+    6
+   ],
+   [
+    "14px",
+    2
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.gstatic.com/"
+  ]
+ },
+ "meta": {
+  "title": "Netcraft Solutions / Cybersecurity & Network Architecture That Outsmarts Complexity",
+  "lang": "en",
+  "description": "Netcraft Solutions builds secure, scalable network infrastructure with AI-driven insight and business-first cybersecurity strategies. Book a consultation to protect and future-proof your IT environment.\n",
+  "h1": [
+   "CYBERSECURITY & NETWORK ARCHITECTURE THAT OUTSMARTS COMPLEXITY"
+  ],
+  "nav": [
+   "BOOK A CONSULTATION",
+   "BOOK A CONSULTATION"
+  ]
+ },
+ "fontsLoaded": [
+  "Modern Gothic Mono Regular 400",
+  "Modern Gothic Mono Light 300",
+  "Modern Gothic Regular 400",
+  "Modern Gothic Bold 700",
+  "Modern Gothic Medium 500",
+  "Modern Gothic Light 300",
+  "Inter 400",
+  "Modern Gothic Mono Regular Placeholder normal",
+  "Modern Gothic Mono Light Placeholder normal",
+  "Modern Gothic Regular Placeholder normal",
+  "Modern Gothic Bold Placeholder normal",
+  "Modern Gothic Medium Placeholder normal",
+  "Modern Gothic Light Placeholder normal",
+  "Inter Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 4,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 6876,
+ "mobilePageHeight": 7150,
+ "mobileOverflowX": false
+}

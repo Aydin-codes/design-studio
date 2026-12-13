@@ -1,0 +1,138 @@
+{
+ "id": "s0619",
+ "url": "https://vol.co",
+ "capturedAt": "2026-12-11T05:40:31.518Z",
+ "finalUrl": "https://vol.co/",
+ "tokens": {
+  "title": "Volume",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(205, 204, 204)",
+    81
+   ],
+   [
+    "rgb(255, 255, 255)",
+    24
+   ],
+   [
+    "rgb(39, 39, 39)",
+    11
+   ],
+   [
+    "rgb(148, 148, 148)",
+    5
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(39, 39, 39)",
+    3
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(173, 164, 139)",
+    2
+   ],
+   [
+    "rgb(192, 109, 152)",
+    2
+   ],
+   [
+    "rgb(189, 148, 59)",
+    2
+   ],
+   [
+    "rgb(148, 148, 148)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Messina Sans 400",
+    80
+   ],
+   [
+    "Messina Sans 300",
+    35
+   ],
+   [
+    "Messina Sans 350",
+    6
+   ]
+  ],
+  "fontSizes": [
+   [
+    "20px",
+    99
+   ],
+   [
+    "14px",
+    9
+   ],
+   [
+    "18px",
+    8
+   ],
+   [
+    "50px",
+    3
+   ],
+   [
+    "0px",
+    1
+   ],
+   [
+    "80px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "50px",
+    6
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Volume",
+  "lang": "en",
+  "description": "A publishing platform for books on visual culture",
+  "h1": [],
+  "nav": [
+   "EXPLORE",
+   "ABOUT",
+   "Account",
+   "Newsletter",
+   "ACCOUNT",
+   "CART",
+   "Your account",
+   "Submissions",
+   "Shipping",
+   "Returns",
+   "Christmas Shipping",
+   "Terms and conditions",
+   "Privacy",
+   "hello@vol.co"
+  ]
+ },
+ "fontsLoaded": [
+  "Messina Sans 300",
+  "Messina Sans 350"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 3240,
+ "mobilePageHeight": 2614,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,358 @@
+{
+ "id": "s0011",
+ "url": "https://www.wist.chat",
+ "capturedAt": "2026-12-11T05:23:51.364Z",
+ "finalUrl": "https://www.wist.chat/",
+ "tokens": {
+  "title": "Wist: AI Live Chat Agents for Customer Support",
+  "body": "oklch(1 0 0)",
+  "cssVars": {
+   "--tw-translate-x": "0",
+   "--tw-translate-y": "0",
+   "--tw-translate-z": "0",
+   "--tw-scale-x": "1",
+   "--tw-scale-y": "1",
+   "--tw-scale-z": "1",
+   "--tw-rotate-x": "0",
+   "--tw-rotate-y": "0",
+   "--tw-rotate-z": "0",
+   "--tw-skew-x": "0",
+   "--tw-skew-y": "0",
+   "--tw-space-y-reverse": "0",
+   "--tw-space-x-reverse": "0",
+   "--tw-divide-x-reverse": "0",
+   "--tw-divide-y-reverse": "0",
+   "--tw-border-style": "solid",
+   "--tw-gradient-from": "transparent",
+   "--tw-gradient-via": "transparent",
+   "--tw-gradient-to": "transparent",
+   "--tw-gradient-from-position": "0%",
+   "--tw-gradient-via-position": "50%",
+   "--tw-gradient-to-position": "100%",
+   "--tw-shadow": "0 0 transparent",
+   "--tw-shadow-color": "transparent",
+   "--tw-shadow-alpha": "100%",
+   "--tw-inset-shadow": "0 0 transparent",
+   "--tw-inset-shadow-color": "transparent",
+   "--tw-inset-shadow-alpha": "100%",
+   "--tw-ring-color": "currentColor",
+   "--tw-ring-shadow": "0 0 transparent",
+   "--tw-inset-ring-color": "currentColor",
+   "--tw-inset-ring-shadow": "0 0 transparent",
+   "--tw-ring-inset": "",
+   "--tw-ring-offset-width": "0px",
+   "--tw-ring-offset-color": "#fff",
+   "--tw-ring-offset-shadow": "0 0 transparent",
+   "--tw-outline-style": "solid",
+   "--tw-blur": "",
+   "--tw-brightness": "",
+   "--tw-contrast": "",
+   "--tw-grayscale": "",
+   "--tw-hue-rotate": "",
+   "--tw-invert": "",
+   "--tw-saturate": "",
+   "--tw-sepia": "",
+   "--tw-drop-shadow": "",
+   "--tw-drop-shadow-color": "transparent",
+   "--tw-drop-shadow-alpha": "100%",
+   "--tw-backdrop-blur": "",
+   "--tw-backdrop-brightness": "",
+   "--tw-backdrop-contrast": "",
+   "--tw-backdrop-grayscale": "",
+   "--tw-backdrop-hue-rotate": "",
+   "--tw-backdrop-invert": "",
+   "--tw-backdrop-opacity": "",
+   "--tw-backdrop-saturate": "",
+   "--tw-backdrop-sepia": "",
+   "--tw-duration": "0s",
+   "--tw-ease": "ease",
+   "--tw-pan-x": "",
+   "--tw-pan-y": "",
+   "--tw-pinch-zoom": "",
+   "--tw-font-weight": "400",
+   "--tw-leading": "normal",
+   "--tw-tracking": "0",
+   "--tw-enter-opacity": "1",
+   "--tw-enter-scale": "1",
+   "--tw-enter-translate-x": "0",
+   "--tw-enter-translate-y": "0",
+   "--tw-exit-opacity": "1",
+   "--tw-exit-scale": "1",
+   "--tw-exit-translate-x": "0",
+   "--tw-exit-translate-y": "0",
+   "--font-weight-normal": "400",
+   "--font-weight-medium": "500",
+   "--font-weight-semibold": "600",
+   "--font-weight-bold": "700",
+   "--radius": ".625rem",
+   "--background": "#fff",
+   "--foreground": "#0f0f0f",
+   "--card": "#fff",
+   "--card-foreground": "#0f0f0f",
+   "--popover": "#fff",
+   "--popover-foreground": "#0f0f0f",
+   "--primary": "#0a4bff",
+   "--primary-foreground": "#f9fafb",
+   "--secondary": "#f5f5f5",
+   "--secondary-foreground": "#1f1f1f",
+   "--muted": "#f5f5f5",
+   "--muted-foreground": "#737373",
+   "--chat-logo": "#0006",
+   "--accent": "#f5f5f5",
+   "--accent-foreground": "#1f1f1f",
+   "--destructive": "#ef4444",
+   "--border": "#e5e5e5",
+   "--input": "#e5e5e5",
+   "--ring": "#bdbdbd",
+   "--chart-1": "#f97316",
+   "--chart-2": "#22d3ee",
+   "--chart-3": "#0ea5e9",
+   "--chart-4": "#facc15",
+   "--chart-5": "#a855f7",
+   "--sidebar": "#fcfcfc",
+   "--sidebar-foreground": "#0f0f0f",
+   "--sidebar-primary": "#1f1f1f",
+   "--sidebar-primary-foreground": "#f9fafb",
+   "--sidebar-accent": "#f5f5f5",
+   "--sidebar-accent-foreground": "#1f1f1f",
+   "--sidebar-border": "#e5e5e5",
+   "--sidebar-ring": "#bdbdbd",
+   "--minh": "calc(100vh - 144px)"
+  },
+  "textColors": [
+   [
+    "oklch(0.145 0 0)",
+    183
+   ],
+   [
+    "oklch(0.373 0.034 259.733)",
+    26
+   ],
+   [
+    "oklch(0.551 0.027 264.364)",
+    23
+   ],
+   [
+    "oklch(0.556 0 0)",
+    22
+   ],
+   [
+    "oklch(0.269 0 0)",
+    17
+   ],
+   [
+    "rgb(255, 255, 255)",
+    16
+   ],
+   [
+    "oklch(0.205 0 0)",
+    14
+   ],
+   [
+    "oklch(0.21 0.034 264.665)",
+    11
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    56
+   ],
+   [
+    "oklab(0.967 -0.000285348 -0.0029864 / 0.8)",
+    24
+   ],
+   [
+    "rgb(0, 0, 0)",
+    15
+   ],
+   [
+    "rgb(10, 75, 255)",
+    7
+   ],
+   [
+    "oklch(0.967 0.003 264.542)",
+    6
+   ],
+   [
+    "oklch(1 0 0)",
+    6
+   ],
+   [
+    "oklch(0.985 0.002 247.839)",
+    5
+   ],
+   [
+    "oklch(0.97 0 0)",
+    5
+   ]
+  ],
+  "fonts": [
+   [
+    "InterVariable 500",
+    160
+   ],
+   [
+    "InterVariable 400",
+    159
+   ],
+   [
+    "LyonText 400",
+    15
+   ],
+   [
+    "InterVariable 600",
+    12
+   ],
+   [
+    "Courier 400",
+    7
+   ],
+   [
+    "ui-monospace 400",
+    2
+   ],
+   [
+    "-apple-system 500",
+    2
+   ],
+   [
+    "LidoSTFCond 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    70
+   ],
+   [
+    "10px",
+    56
+   ],
+   [
+    "12px",
+    53
+   ],
+   [
+    "11px",
+    51
+   ],
+   [
+    "17px",
+    32
+   ],
+   [
+    "16px",
+    29
+   ],
+   [
+    "18px",
+    16
+   ],
+   [
+    "38px",
+    12
+   ],
+   [
+    "11.5px",
+    9
+   ],
+   [
+    "22px",
+    8
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    69
+   ],
+   [
+    "10px",
+    13
+   ],
+   [
+    "16px",
+    13
+   ],
+   [
+    "8px",
+    11
+   ],
+   [
+    "14px",
+    8
+   ],
+   [
+    "12px",
+    5
+   ],
+   [
+    "24px",
+    3
+   ],
+   [
+    "16px 16px 0px 0px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.1) 0px 1px 2px -1px",
+    17
+   ],
+   [
+    "rgba(3, 7, 18, 0.06) 0px 1px 3px 0px, rgba(3, 7, 18, 0.06) 0px 6px 13px 0px, rgba(3, 7, 18, 0.06) 0px 13px 29px 0px",
+    10
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 1px 2px 0px",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklch(0.145 0 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    6
+   ],
+   [
+    "rgb(0, 0, 0) 0px 20px 160px 0px",
+    5
+   ]
+  ],
+  "fontLinks": [
+   "https://www.wist.chat/fonts/InterVariable.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Wist: AI Live Chat Agents for Customer Support",
+  "lang": "en",
+  "description": "Wist is the best and most affordable way to embed an AI live chat experience on your website. Endlessly customizable, with AI models from all providers (OpenAI, Google, Anthropic, etc) and agentic reporting capabilities that will transform your business.",
+  "h1": [
+   "AI Live Chat\nWith a Brain."
+  ],
+  "nav": [
+   "How it works",
+   "Platform",
+   "Insights",
+   "Use cases",
+   "Integration",
+   "Pricing",
+   "Login",
+   "Try it free"
+  ]
+ },
+ "fontsLoaded": [
+  "InterVariable 100 900",
+  "LidoSTFCond 400",
+  "LyonText 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 46,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 12038,
+ "mobilePageHeight": 17610,
+ "mobileOverflowX": false
+}

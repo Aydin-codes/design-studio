@@ -1,0 +1,125 @@
+{
+ "id": "s0284",
+ "url": "http://dmcg.co",
+ "capturedAt": "2026-12-11T05:32:49.554Z",
+ "finalUrl": "https://dmcg.co/",
+ "tokens": {
+  "title": "The Design Office of David McGillivray",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--site-edge": "2.2222vw",
+   "--site-edge-top": "1.8519vw",
+   "--dock-centre": "2.338vw",
+   "--lightningcss-light": "",
+   "--lightningcss-dark": "initial",
+   "--page-background": "#FFFFFF",
+   "--page-foreground": "#000000",
+   "--page-navigation-color": "#f6f6f6",
+   "--squircle-radius": "1",
+   "--archive-ease": "cubic-bezier(.22, 1, .36, 1)",
+   "--type-navigation-size": "14px",
+   "--type-navigation-leading": "16px",
+   "--type-navigation-tracking": "0.04em",
+   "--type-office-size": "14px",
+   "--type-office-leading": "16px",
+   "--type-office-tracking": "0.04em",
+   "--type-body-size": "14px",
+   "--type-body-leading": "22px",
+   "--type-body-tracking": "0.04em",
+   "--type-caption-size": "11.2px",
+   "--type-caption-leading": "16px",
+   "--type-caption-tracking": "0.045em",
+   "--type-footer-size": "14px",
+   "--type-footer-leading": "22px",
+   "--type-footer-tracking": "0.04em",
+   "--type-footerName-size": "14px",
+   "--type-footerName-leading": "16px",
+   "--type-footerName-tracking": "0.04em",
+   "--type-corner-size": "14px",
+   "--type-corner-leading": "16px",
+   "--type-corner-tracking": "0.04em",
+   "--type-catalog-size": "max(11px, 0.578947vw)",
+   "--type-catalog-leading": "max(14px, 0.736842vw)",
+   "--type-catalog-tracking": "0.04em",
+   "--type-incubatorIntroduction-size": "17.1px",
+   "--type-incubatorIntroduction-leading": "21.1px",
+   "--type-incubatorIntroduction-tracking": "0.02em",
+   "--type-incubatorName-size": "25px",
+   "--type-incubatorName-leading": "16px",
+   "--type-incubatorName-tracking": "0em",
+   "--type-incubatorText-size": "15px",
+   "--type-incubatorText-leading": "18px",
+   "--type-incubatorText-tracking": "0.02em",
+   "--type-incubatorDetails-size": "12px",
+   "--type-incubatorDetails-leading": "16px",
+   "--type-incubatorDetails-tracking": "0.04em"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    9
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "color(srgb 1 1 1 / 0.00400001)",
+    6
+   ],
+   [
+    "rgb(0, 0, 0)",
+    5
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "neueMontreal 500",
+    10
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    9
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "8.00064px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "The Design Office of David McGillivray",
+  "lang": "en",
+  "description": "Brand and software design by David McGillivray.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "neueMontreal 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 8,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 2832,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,88 @@
+{
+ "id": "s0275",
+ "url": "https://www.felixpeault.com",
+ "capturedAt": "2026-12-11T05:32:39.036Z",
+ "finalUrl": "https://felixpeault.com/",
+ "tokens": {
+  "title": "Félix Péault • Photographer uncovering the unordinary",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--color-dark": "#222",
+   "--color-gray": "#f7eeec",
+   "--color-primary": "#007cba",
+   "--color-secondary": "#00ba82",
+   "--font-title": "\"Suisse Intl Cond\", helvetica, arial, sans-serif",
+   "--font-text": "\"Archivo\", helvetica, arial, sans-serif",
+   "--screen": "var(--vh)",
+   "--container-width": "2560px",
+   "--margin-side": "8px",
+   "--header-letter-height": "clamp(64px, 21vw, 128px)",
+   "--header-letter-height-small": "clamp(44px, 8.5vw, 64px)",
+   "--columns": "8",
+   "--column": "calc(min(100vw, var(--container-width)) / var(--columns))",
+   "--gap": "8px",
+   "--ease-quart": "cubic-bezier(.165, .84, .44, 1)",
+   "--ease-quart-inout": "cubic-bezier(.76, 0, .24, 1)",
+   "--ease-cubic": "cubic-bezier(.33, 1, .68, 1)",
+   "--ease-cubic-inout": "cubic-bezier(.785, .135, .15, .86)"
+  },
+  "textColors": [
+   [
+    "rgb(34, 34, 34)",
+    7
+   ]
+  ],
+  "backgrounds": [],
+  "fonts": [
+   [
+    "Suisse Intl Cond 700",
+    4
+   ],
+   [
+    "Suisse Intl Cond 400",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "50.4px",
+    4
+   ],
+   [
+    "25.6px",
+    3
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": [
+   "https://felixpeault.com/fonts/Archivo-Variable.woff2",
+   "https://felixpeault.com/fonts/SuisseIntlCond-Bold-WebS.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Félix Péault • Photographer uncovering the unordinary",
+  "lang": "en",
+  "description": "Observations of a world in motion and a quest for unordinary moments within the ordinary.",
+  "h1": [
+   "Observations of a world in motion and a quest for unordinary moments within the ordinary, captured by Félix Péault.\nObservations of a world in motion and a quest\nfor unordinary moments within the ordinary,\ncaptured by Félix Péault."
+  ],
+  "nav": [
+   "Series",
+   "Elsewhere",
+   "Info"
+  ]
+ },
+ "fontsLoaded": [
+  "Suisse Intl Cond 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 3,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

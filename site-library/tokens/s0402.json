@@ -1,0 +1,116 @@
+{
+ "id": "s0402",
+ "url": "http://karalevich.com",
+ "capturedAt": "2026-12-11T05:35:58.929Z",
+ "finalUrl": "https://karalevich.com/",
+ "tokens": {
+  "title": "Maksim Karalevich · Product Design & Direction",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--bg-primary": "#fff",
+   "--bg-light": "#f4f4f6",
+   "--bg-strong": "#e3e3e8",
+   "--fg-primary": "rgba(0,0,0,.9)",
+   "--fg-secondary": "rgba(0,0,0,.6)",
+   "--fg-tertiary": "rgba(0,0,0,.4)",
+   "--border-regular": "rgba(0,0,0,.12)",
+   "--border-strong": "rgba(0,0,0,.16)",
+   "--border-light": "rgba(0,0,0,.08)"
+  },
+  "textColors": [
+   [
+    "rgba(0, 0, 0, 0.4)",
+    30
+   ],
+   [
+    "rgba(0, 0, 0, 0.9)",
+    28
+   ],
+   [
+    "rgba(0, 0, 0, 0.6)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(244, 244, 246)",
+    11
+   ],
+   [
+    "rgb(227, 227, 232)",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0.9)",
+    2
+   ],
+   [
+    "rgb(247, 244, 244)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "__Inter_aaf875 500",
+    50
+   ],
+   [
+    "__Inter_aaf875 700",
+    7
+   ],
+   [
+    "__Inter_aaf875 600",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    43
+   ],
+   [
+    "48px",
+    11
+   ],
+   [
+    "16px",
+    6
+   ]
+  ],
+  "radii": [
+   [
+    "20px",
+    26
+   ],
+   [
+    "999px",
+    4
+   ],
+   [
+    "4px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Maksim Karalevich · Product Design & Direction",
+  "lang": "en",
+  "description": "Systems and interactions for products and teams",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "__Inter_aaf875 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 7,
+  "libs": []
+ },
+ "pageHeight": 13923,
+ "mobilePageHeight": 9412,
+ "mobileOverflowX": false
+}

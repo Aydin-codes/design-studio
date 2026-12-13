@@ -1,0 +1,184 @@
+{
+ "id": "s0559",
+ "url": "https://www.grafik.net",
+ "capturedAt": "2026-12-11T05:39:25.918Z",
+ "finalUrl": "https://www.grafik.net/",
+ "tokens": {
+  "title": "Grafik.",
+  "body": "rgb(17, 19, 29)",
+  "cssVars": {
+   "--height-logo-header": "40px",
+   "--height-logo-footer": "40px",
+   "--height-logo-mobile-header": "34px",
+   "--height-logo-mobile-footer": "34px",
+   "--grid-gap": "4vw",
+   "--site-gap": "5vw",
+   "--radius": "10px",
+   "--switch-size": "48px",
+   "--opacity-cover": "40%",
+   "--site-width": "1730px",
+   "--wide-width": "1100px",
+   "--regular-width": "800px",
+   "--full": "minmax(var(--site-gap), 1fr)",
+   "--site": "minmax(0, calc((var(--site-width) - var(--wide-width)) / 2))",
+   "--wide": "minmax(0, calc((var(--wide-width) - var(--regular-width)) / 2))",
+   "--regular": "min(var(--regular-width), 100% - var(--site-gap) * 2)",
+   "--grid-template-columns": "[full-start] var(--full) [site-start] var(--site) [wide-start] var(--wide) [regular-start] var(--regular) [regular-end] var(--wide) [wide-end] var(--site) [site-end] var(--full) [full-end]",
+   "--font-family-general": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif",
+   "--font-weight-general-regular": "400",
+   "--font-weight-general-bold": "700",
+   "--font-family-one": "'Epilogue', sans-serif",
+   "--font-weight-one-regular": "400",
+   "--font-weight-one-bold": "700",
+   "--font-family-two": "var(--font-family-general)",
+   "--font-weight-two-regular": "var(--font-weight-general-regular)",
+   "--font-weight-two-bold": "var(--font-weight-general-bold)",
+   "--font-family-three": "var(--font-family-general)",
+   "--font-weight-three-regular": "var(--font-weight-general-regular)",
+   "--font-weight-three-bold": "var(--font-weight-general-bold)",
+   "--font-family-post-content": "var(--font-family-general)",
+   "--font-weight-post-content-regular": "var(--font-weight-general-regular)",
+   "--font-weight-post-content-bold": "var(--font-weight-general-bold)",
+   "--font-size-xxl": "clamp(10rem var(--font-scale, + 0rem), 4.9vw + 7.7rem var(--font-scale, + 0rem), 17rem var(--font-scale, + 0rem))",
+   "--font-size-xl": "clamp(3.8rem var(--font-scale, + 0rem), 3.6vw + 2.1rem var(--font-scale, + 0rem), 9rem var(--font-scale, + 0rem))",
+   "--font-size-l": "clamp(3rem var(--font-scale, + 0rem), 2.1vw + 2rem var(--font-scale, + 0rem), 6rem var(--font-scale, + 0rem))",
+   "--font-size-m": "clamp(2.2rem, 1.3vw + 1.6rem, 4rem)",
+   "--font-size-s": "clamp(1.8rem, .8vw + 1.4rem, 3rem)",
+   "--font-size-xs": "clamp(1.8rem, .6vw + 1.5rem, 2.6rem)",
+   "--font-size-xxs": "clamp(1.8rem, .3vw + 1.7rem, 2.2rem)",
+   "--font-size-xxxs": "clamp(1.8rem, .1vw + 1.7rem, 2rem)",
+   "--font-size-button": "clamp(2rem, 1.4vw + 1.3rem, 4rem)",
+   "--font-size-logo": "clamp(3.2rem var(--font-scale, + 0rem), .4vw + 3rem var(--font-scale, + 0rem), 3.8rem var(--font-scale, + 0rem))",
+   "--font-size-post": "clamp(1.8rem, .4vw + 1.6rem, 2.4rem)",
+   "--color-font-one": "#120b14",
+   "--color-font-two": "#f8f6f5",
+   "--color-font-black": "#120b14",
+   "--color-font-white": "#fff",
+   "--color-one": "#120b14",
+   "--color-two": "#f1efef",
+   "--color-three": "#f8f6f5",
+   "--color-four": "#120b14",
+   "--color-five": "#f1efef",
+   "--color-body": "#fff",
+   "--color-white": "#f8f6f5",
+   "--color-black": "#120b14",
+   "--color-border": "#ededed",
+   "--ghost-accent-color": "#0ac3b3",
+   "--letter-spacing": "-.02em",
+   "--font-weight": "700",
+   "--ghost-bg-color": "#0cead9"
+  },
+  "textColors": [
+   [
+    "rgb(250, 250, 250)",
+    41
+   ],
+   [
+    "rgb(17, 19, 29)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(250, 250, 250)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "-apple-system 400",
+    40
+   ],
+   [
+    "Epilogue 400",
+    3
+   ],
+   [
+    "Epilogue 700",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "21.32px",
+    20
+   ],
+   [
+    "34.72px",
+    6
+   ],
+   [
+    "25.52px",
+    5
+   ],
+   [
+    "72.84px",
+    3
+   ],
+   [
+    "33.16px",
+    3
+   ],
+   [
+    "14px",
+    3
+   ],
+   [
+    "50.24px",
+    2
+   ],
+   [
+    "18px",
+    1
+   ],
+   [
+    "24px",
+    1
+   ],
+   [
+    "23.64px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "100px",
+    6
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,400;0,700;1,400;1,700&display=swap",
+   "https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Grafik.",
+  "lang": "en",
+  "description": "The home of visual culture",
+  "h1": [
+   "Become a Grafik.Member today"
+  ],
+  "nav": [
+   "Home",
+   "Shop",
+   "About",
+   "Join"
+  ]
+ },
+ "fontsLoaded": [
+  "Epilogue 400",
+  "Epilogue 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 3980,
+ "mobilePageHeight": 4708,
+ "mobileOverflowX": false
+}

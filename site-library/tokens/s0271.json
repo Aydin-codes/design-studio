@@ -1,0 +1,178 @@
+{
+ "id": "s0271",
+ "url": "https://artemiilebedev.com",
+ "capturedAt": "2026-12-11T05:32:30.988Z",
+ "finalUrl": "https://artemiilebedev.com/",
+ "tokens": {
+  "title": "Artemii Lebedev. Art Director & Designer Portfolio",
+  "body": "rgb(10, 10, 10)",
+  "cssVars": {
+   "--black": "#010101",
+   "--white": "#f1f1f1"
+  },
+  "textColors": [
+   [
+    "rgb(1, 1, 1)",
+    84
+   ],
+   [
+    "rgb(241, 241, 241)",
+    34
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgba(1, 1, 1, 0.65)",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.92)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(241, 241, 241)",
+    9
+   ],
+   [
+    "",
+    7
+   ],
+   [
+    "rgba(255, 255, 255, 0.9)",
+    3
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(1, 1, 1)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgba(10, 10, 10, 0.35)",
+    1
+   ],
+   [
+    "rgb(10, 10, 10)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Fragment Mono 400",
+    106
+   ],
+   [
+    "Fragment Mono 700",
+    15
+   ]
+  ],
+  "fontSizes": [
+   [
+    "11.2px",
+    72
+   ],
+   [
+    "10.88px",
+    24
+   ],
+   [
+    "31px",
+    15
+   ],
+   [
+    "10.4px",
+    6
+   ],
+   [
+    "10.24px",
+    2
+   ],
+   [
+    "12px",
+    1
+   ],
+   [
+    "21.28px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "2.016px",
+    12
+   ],
+   [
+    "2.1px",
+    11
+   ],
+   [
+    "",
+    7
+   ],
+   [
+    "50%",
+    3
+   ],
+   [
+    "1.95px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    7
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css?family=Fragment+Mono:400"
+  ]
+ },
+ "meta": {
+  "title": "Artemii Lebedev. Art Director & Designer Portfolio",
+  "lang": "en-US",
+  "description": "Art director and designer creating meaningful brand experiences. View recent launches including Ponder AI, Cantor8, and more. Based in Belgrade & New York.",
+  "h1": [
+   "ARTEMII LEBEDEV, ART DIRECTOR, DESIGNER & DEVELOPER"
+  ],
+  "nav": [
+   "ARTEMII LEBEDEV",
+   "Menu",
+   "WORK",
+   "ALTER-EGO",
+   "JOURNAL",
+   "INFORMATION",
+   "ARCHIVE",
+   "CONTACT"
+  ]
+ },
+ "fontsLoaded": [
+  "Fragment Mono 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 16,
+  "libs": [
+   "gsap",
+   "THREE",
+   "Lenis",
+   "ScrollTrigger"
+  ]
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

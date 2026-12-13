@@ -1,0 +1,320 @@
+{
+ "id": "s0022",
+ "url": "https://family.co",
+ "capturedAt": "2026-12-11T05:24:28.358Z",
+ "finalUrl": "https://family.co/",
+ "tokens": {
+  "title": "Family",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--scrollbar-width": "var(--ck-scrollbar-width)",
+   "--app-green": "#34C759",
+   "--app-gray": "#747484",
+   "--app-blue": "#018DFF",
+   "--app-pink": "#F966AC",
+   "--graphic-green": "#44C67F",
+   "--graphic-blue": "#7DC4FF",
+   "--graphic-blue-alt": "#4DAFFF",
+   "--graphic-blue-pale": "#8ECCFF",
+   "--graphic-blue-pale-alt": "#6DBDFF",
+   "--graphic-purple": "#5F5DE7",
+   "--graphic-yellow": "#FFCF7B",
+   "--graphic-gold": "#F5B442",
+   "--graphic-gold-alt": "#FFA620",
+   "--graphic-yellow-pale": "#F6F4EF",
+   "--graphic-black": "#343433",
+   "--graphic-gray": "#E2D6C5",
+   "--graphic-stone": "#F2EBE0",
+   "--graphic-orange": "#FF5310",
+   "--graphic-outline": "#B2A79A",
+   "--pocket": "#52CB58",
+   "--heading": "#343433",
+   "--body": "#494440",
+   "--body-muted": "#848281",
+   "--gray": "#747484",
+   "--gray-light": "#f2f0ed",
+   "--beige": "#FBFAF9",
+   "--beige-dark": "#EAEAEA",
+   "--focus": "#848281",
+   "--white": "#FFFFFF",
+   "--blue": "#3784F4",
+   "--blue-light": "#EEFBFD",
+   "--green": "#44C67F",
+   "--yellow": "#FFBE4C",
+   "--gold": "#CA9230",
+   "--orange": "#FF5310",
+   "--orange-dark": "#ff2b00",
+   "--red": "#EF4444",
+   "--purple": "#9553F9",
+   "--twitter-blue": "#343433",
+   "--color-anchor": "#6187FE",
+   "--color-primary": "#343433",
+   "--color-text": "#343433",
+   "--color-border": "#E8E8E8",
+   "--color-valid": "#00C454",
+   "--background-valid": "rgba(0,196,84,0.1)",
+   "--color-invalid": "#FF4E4E",
+   "--background-invalid": "#fff0f0",
+   "--color-warning": "#F6C30F",
+   "--background-warning": "#fefae6"
+  },
+  "textColors": [
+   [
+    "rgb(71, 70, 69)",
+    115
+   ],
+   [
+    "rgb(18, 18, 18)",
+    38
+   ],
+   [
+    "color(display-p3 0.517647 0.509804 0.505882)",
+    32
+   ],
+   [
+    "color(display-p3 0.215686 0.517647 0.956863)",
+    17
+   ],
+   [
+    "rgba(34, 34, 34, 0.4)",
+    11
+   ],
+   [
+    "color(display-p3 0.203922 0.203922 0.2)",
+    9
+   ],
+   [
+    "color(display-p3 0.792157 0.572549 0.188235)",
+    7
+   ],
+   [
+    "color(display-p3 0.286275 0.266667 0.25098)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "color(display-p3 1 1 1)",
+    30
+   ],
+   [
+    "color(display-p3 0.984314 0.980392 0.976471)",
+    20
+   ],
+   [
+    "color(display-p3 0.94902 0.941176 0.929412)",
+    11
+   ],
+   [
+    "rgb(255, 255, 255)",
+    9
+   ],
+   [
+    "color(display-p3 0.00392157 0.552941 1)",
+    9
+   ],
+   [
+    "color(display-p3 1 0.32549 0.0627451)",
+    7
+   ],
+   [
+    "color(display-p3 0.203922 0.780392 0.34902)",
+    4
+   ],
+   [
+    "color(display-p3 1 0.745098 0.298039)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 400",
+    103
+   ],
+   [
+    "Inter 500",
+    57
+   ],
+   [
+    "Inter 600",
+    49
+   ],
+   [
+    "Family 500",
+    22
+   ],
+   [
+    "LFE Sans 500",
+    16
+   ],
+   [
+    "LFE Sans 400",
+    10
+   ],
+   [
+    "LFE Sans 600",
+    9
+   ]
+  ],
+  "fontSizes": [
+   [
+    "17px",
+    74
+   ],
+   [
+    "15px",
+    69
+   ],
+   [
+    "14px",
+    52
+   ],
+   [
+    "13px",
+    19
+   ],
+   [
+    "44px",
+    18
+   ],
+   [
+    "19px",
+    17
+   ],
+   [
+    "16px",
+    6
+   ],
+   [
+    "68px",
+    4
+   ],
+   [
+    "20px",
+    3
+   ],
+   [
+    "12px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "10px",
+    30
+   ],
+   [
+    "40px",
+    30
+   ],
+   [
+    "72px",
+    27
+   ],
+   [
+    "12px",
+    25
+   ],
+   [
+    "6px",
+    10
+   ],
+   [
+    "7.5%",
+    9
+   ],
+   [
+    "8px",
+    7
+   ],
+   [
+    "50%",
+    6
+   ]
+  ],
+  "shadows": [
+   [
+    "color(display-p3 0.94902 0.941176 0.929412) 0px 0px 0px 1px inset",
+    30
+   ],
+   [
+    "color(display-p3 0.94902 0.941176 0.929412) 0px 0px 0px 0px inset",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 3px 16px 0px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.04) 0px 0px 0px 1px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.8) 0px 0px 6px 0px, rgba(0, 0, 0, 0.8) 0px 0px 6px 0px inset",
+    2
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://family.co/fonts/Family-Regular.woff2",
+   "https://family.co/fonts/Family-Regular.woff",
+   "https://family.co/fonts/Family-Medium.woff2",
+   "https://family.co/fonts/Family-Medium.woff",
+   "https://family.co/fonts/Family-SemiBold.woff2",
+   "https://family.co/fonts/Family-SemiBold.woff",
+   "https://family.co/fonts/LFESans-Regular.woff2",
+   "https://family.co/fonts/LFESans-Regular.woff",
+   "https://family.co/fonts/LFESans-Medium.woff2",
+   "https://family.co/fonts/LFESans-Medium.woff",
+   "https://family.co/fonts/LFESans-SemiBold.woff2",
+   "https://family.co/fonts/LFESans-SemiBold.woff",
+   "https://family.co/fonts/LFESans-Bold.woff2",
+   "https://family.co/fonts/LFESans-Bold.woff",
+   "https://fonts.gstatic.com/"
+  ]
+ },
+ "meta": {
+  "title": "Family",
+  "lang": "",
+  "description": "Your favorite crypto wallet.",
+  "h1": [
+   "Your favorite\ncrypto wallet.",
+   "Explore Ethereum in a whole new way.",
+   "Send, receive, swap.\nAll in one place."
+  ],
+  "nav": [
+   "Developers",
+   "Resources",
+   "Blog",
+   "Changelog",
+   "Help & Support",
+   "FAQs",
+   "X (Twitter)",
+   "Log In",
+   "Documentation",
+   "ConnectKit",
+   "GitHub",
+   "Audit Report",
+   "Changelog",
+   "Blog"
+  ]
+ },
+ "fontsLoaded": [
+  "Family 500",
+  "LFE Sans 400",
+  "LFE Sans 600",
+  "Inter 400",
+  "Inter 500",
+  "Inter 600"
+ ],
+ "motionHints": {
+  "runningAnimations": 59,
+  "canvas": 0,
+  "video": 9,
+  "libs": []
+ },
+ "pageHeight": 11315,
+ "mobilePageHeight": 14802,
+ "mobileOverflowX": false
+}

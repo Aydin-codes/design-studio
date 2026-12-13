@@ -1,0 +1,102 @@
+{
+ "id": "s0268",
+ "url": "https://ogon.es",
+ "capturedAt": "2026-12-11T05:32:23.853Z",
+ "finalUrl": "https://ogon.es/",
+ "tokens": {
+  "title": "OGON.ES",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {
+   "--font-inter": "Inter-bd4cb0f20c55a107,\"Inter-bd4cb0f20c55a107 fallback: Arial\",\"Inter-bd4cb0f20c55a107 fallback: Arial Bold\",sans-serif",
+   "--p-h": "12px",
+   "--sp-2": "8px",
+   "--sp-4": "16px",
+   "--fs-h5": "1.75rem",
+   "--z-menu": "1000"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    23
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    5
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter-bd4cb0f20c55a107 400",
+    21
+   ],
+   [
+    "Inter-bd4cb0f20c55a107 600",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    19
+   ],
+   [
+    "16px",
+    3
+   ],
+   [
+    "28px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://ogon.es/_astro/fonts/e868cdf4720e9ea5.woff2"
+  ]
+ },
+ "meta": {
+  "title": "OGON.ES",
+  "lang": "en",
+  "description": "OGON.ES is a creative production company led by a team of directors, working across Spain. We bring together film, sound and visual language into a single, cohesive experience — where every frame feels intentional and every detail serves the idea.",
+  "h1": [
+   "OGON.ES — creative production studio"
+  ],
+  "nav": [
+   "Main",
+   "Works",
+   "Contact",
+   "FACEBOOK",
+   "INSTA",
+   "VIMEO",
+   "Main",
+   "Works",
+   "Contact"
+  ]
+ },
+ "fontsLoaded": [
+  "Inter-bd4cb0f20c55a107 400",
+  "Inter-bd4cb0f20c55a107 600",
+  "Inter-bd4cb0f20c55a107 fallback: Arial 400",
+  "Inter-bd4cb0f20c55a107 fallback: Arial Bold 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

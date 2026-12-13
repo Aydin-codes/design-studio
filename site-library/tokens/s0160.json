@@ -1,0 +1,189 @@
+{
+ "id": "s0160",
+ "url": "https://www.tapdaa.com",
+ "capturedAt": "2026-12-11T05:29:03.196Z",
+ "finalUrl": "https://www.tapdaa.com/",
+ "tokens": {
+  "title": "Tapdaa ( ͡❛ ͜ʖ ͡❛) NFC Labels & HoReCa solutions",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(30, 44, 15)",
+    59
+   ],
+   [
+    "rgba(30, 44, 15, 0.8)",
+    21
+   ],
+   [
+    "rgb(119, 122, 116)",
+    9
+   ],
+   [
+    "rgb(62, 71, 52)",
+    5
+   ],
+   [
+    "rgb(194, 194, 194)",
+    3
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(51, 56, 45)",
+    1
+   ],
+   [
+    "rgb(250, 254, 247)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    16
+   ],
+   [
+    "rgb(254, 255, 252)",
+    9
+   ],
+   [
+    "rgb(255, 255, 255)",
+    8
+   ],
+   [
+    "rgb(247, 250, 244)",
+    7
+   ],
+   [
+    "rgb(30, 44, 15)",
+    4
+   ],
+   [
+    "rgb(238, 248, 228)",
+    4
+   ],
+   [
+    "rgb(193, 244, 143)",
+    3
+   ],
+   [
+    "rgb(239, 242, 237)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "FH Oscar  Medium 400",
+    76
+   ],
+   [
+    "FH Oscar  Bold 400",
+    10
+   ],
+   [
+    "FH Oscar  Black 400",
+    9
+   ],
+   [
+    "FH Oscar  Medium 500",
+    3
+   ],
+   [
+    "Inter 400",
+    3
+   ],
+   [
+    "FH Oscar  Bold 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18px",
+    31
+   ],
+   [
+    "20px",
+    29
+   ],
+   [
+    "16px",
+    11
+   ],
+   [
+    "48px",
+    7
+   ],
+   [
+    "14px",
+    7
+   ],
+   [
+    "13px",
+    3
+   ],
+   [
+    "36px",
+    3
+   ],
+   [
+    "32px",
+    3
+   ],
+   [
+    "64px",
+    3
+   ],
+   [
+    "15px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "100%",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.05) 0px 4px 10px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Tapdaa ( ͡❛ ͜ʖ ͡❛) NFC Labels & HoReCa solutions",
+  "lang": "en",
+  "description": "A subtle touch with a significant impact. Delighting your customers is as quick and simple as a tap. Impressing your customers and strengthening your communication is easier and simpler than you think. We've crafted an effective solution just for you.\n",
+  "h1": [
+   "Delighting your customers is as quick and simple as a tap."
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "FH Oscar  Medium 500",
+  "FH Oscar  Bold 700",
+  "FH Oscar  Medium normal",
+  "FH Oscar  Bold normal",
+  "FH Oscar  Black normal",
+  "Inter 400",
+  "FH Oscar  Medium Placeholder normal",
+  "FH Oscar  Bold Placeholder normal",
+  "FH Oscar  Black Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 3,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 5751,
+ "mobilePageHeight": 9110,
+ "mobileOverflowX": false
+}

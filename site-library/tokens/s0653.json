@@ -1,0 +1,278 @@
+{
+ "id": "s0653",
+ "url": "https://displace.agency",
+ "capturedAt": "2026-12-11T05:41:10.457Z",
+ "finalUrl": "https://displace.agency/",
+ "tokens": {
+  "title": "Displace Agency | Websites, stores and platforms",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--swiper-theme-color": "#007aff",
+   "--anim-duration-sm": ".3s",
+   "--anim-duration-md": ".8s",
+   "--anim-duration-lg": "1.2s",
+   "--anim-easing": "cubic-bezier(.22, 1, .36, 1)",
+   "--anim-sm": "var(--anim-duration-sm) var(--anim-easing)",
+   "--anim-md": "var(--anim-duration-md) var(--anim-easing)",
+   "--anim-lg": "var(--anim-duration-lg) var(--anim-easing)",
+   "--space-3xs": "max(2px, calc((2 / var(--viewport-desktop)) * 100vw))",
+   "--space-2xs": "max(5px, calc((5 / var(--viewport-desktop)) * 100vw))",
+   "--space-xs": "max(10px, calc((10 / var(--viewport-desktop)) * 100vw))",
+   "--space-sm": "max(15px, calc((15 / var(--viewport-desktop)) * 100vw))",
+   "--space-md": "max(20px, calc((20 / var(--viewport-desktop)) * 100vw))",
+   "--space-lg": "max(25px, calc((30 / var(--viewport-desktop)) * 100vw))",
+   "--space-xl": "max(30px, calc((40 / var(--viewport-desktop)) * 100vw))",
+   "--space-2xl": "max(40px, calc((60 / var(--viewport-desktop)) * 100vw))",
+   "--space-3xl": "max(60px, calc((80 / var(--viewport-desktop)) * 100vw))",
+   "--space-4xl": "max(80px, calc((120 / var(--viewport-desktop)) * 100vw))",
+   "--radius-none": "0px",
+   "--radius-sm": "3px",
+   "--radius-md": "6px",
+   "--radius-lg": "12px",
+   "--radius-rounded": "100vw",
+   "--page-margin": "clamp(20px, 2vw, 60px)",
+   "--content-margin": "1440px",
+   "--button-height": "40px",
+   "--grid-gap": "var(--space-md)",
+   "--grid-template-default": "1fr 2fr",
+   "--grid-template-extreme-1": "1fr 1.5fr 2fr",
+   "--grid-template-extreme-2": ".5fr 1.5fr 2.5fr",
+   "--grid-template-extreme-3": ".25fr 1.5fr 2.75fr",
+   "--header-padding-block": "var(--space-sm)",
+   "--header-element-height": "clamp(40px, 2rem, 100px)",
+   "--header-height": "calc(var(--header-element-height) + var(--header-padding-block) * 2)",
+   "--notification-menu-width": "28rem",
+   "--icon-sm": "12px",
+   "--icon-md": "16px",
+   "--icon-lg": "20px",
+   "--input-height": "calc(1em + var(--form-padding-block) * 2 + 1em * var(--active-label-scale) + var(--input-label-gap))",
+   "--viewport-desktop": "1440",
+   "--font-family-code": "\"Suisse Intl Mono\", monospace",
+   "--form-label-min-size": "10",
+   "--form-label-base-size": "12",
+   "--form-input-min-size": "16",
+   "--form-input-base-size": "16",
+   "--font-family-primary": "\"Suisse Intl\", Helvetica, Arial, system-ui, sans-serif",
+   "--font-family-secondary": "\"Suisse Intl Mono\", Menlo, Monaco, Lucida Console, Liberation Mono, DejaVu Sans Mono, Bitstream Vera Sans Mono, Courier New, monospace",
+   "--color-ink": "#1c1c1c",
+   "--color-subdued": "#3a3a3a",
+   "--color-reverse": "#fff",
+   "--color-darkest": "#000",
+   "--color-darker": "#484a4c",
+   "--color-dark": "#686c6d",
+   "--color-neutral": "#a5a7a8",
+   "--color-light": "#dbdbdb",
+   "--color-lighter": "#ededed",
+   "--color-lightest": "#fff",
+   "--color-blue": "#2749ff",
+   "--color-blue-light": "color-mix(in srgb, var(--color-lightest) 10%, var(--color-blue))",
+   "--color-blue-lighter": "color-mix(in srgb, var(--color-lightest) 25%, var(--color-blue))",
+   "--color-blue-contrast-subdued": "color-mix(in srgb, var(--color-lightest) 70%, var(--color-blue))",
+   "--color-orange": "#ff5831",
+   "--color-orange-light": "#ffe7b6",
+   "--color-success": "#00ff7b",
+   "--color-error": "red",
+   "--color-focus": "#3c00ff",
+   "--background-blur": "blur(30px)",
+   "--color-glass-dark": "color-mix(in srgb, var(--color-darkest) 50%, transparent)",
+   "--color-glass-light": "color-mix(in srgb, var(--color-lightest) 50%, transparent)",
+   "--background-blur-backdrop": "blur(2px)",
+   "--background-color-backdrop": "color-mix(in srgb, var(--color-darkest) 10%, transparent)",
+   "--color-video-player-accent": "var(--color-blue)",
+   "--button-padding-block": "var(--space-xs)",
+   "--button-padding-inline": "var(--space-sm)",
+   "--button-border-radius": "var(--radius-sm)",
+   "--form-padding-block": ".25rem",
+   "--form-padding-inline": ".6rem",
+   "--form-gap-block": "var(--space-xs)",
+   "--form-gap-inline": "var(--space-xs)",
+   "--form-toggle-size": "1rem",
+   "--form-accent-color": "var(--color-brand)",
+   "--form-border-radius": "var(--radius-sm)",
+   "--active-label-scale": ".8",
+   "--input-label-gap": "var(--space-xs)"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    69
+   ],
+   [
+    "rgb(0, 0, 0)",
+    41
+   ],
+   [
+    "rgb(163, 166, 167)",
+    11
+   ],
+   [
+    "rgb(104, 108, 109)",
+    6
+   ],
+   [
+    "rgb(72, 74, 76)",
+    4
+   ],
+   [
+    "rgb(219, 219, 219)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.7)",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.85)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    13
+   ],
+   [
+    "rgb(237, 237, 237)",
+    11
+   ],
+   [
+    "rgb(0, 0, 0)",
+    7
+   ],
+   [
+    "",
+    4
+   ],
+   [
+    "rgba(255, 255, 255, 0.16)",
+    4
+   ],
+   [
+    "color(srgb 0 0 0 / 0.79)",
+    2
+   ],
+   [
+    "rgb(149, 191, 70)",
+    1
+   ],
+   [
+    "rgb(20, 110, 245)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Suisse Intl 400",
+    135
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    55
+   ],
+   [
+    "16px",
+    38
+   ],
+   [
+    "12px",
+    18
+   ],
+   [
+    "13px",
+    5
+   ],
+   [
+    "48px",
+    5
+   ],
+   [
+    "24px",
+    4
+   ],
+   [
+    "18px",
+    3
+   ],
+   [
+    "44px",
+    3
+   ],
+   [
+    "62px",
+    1
+   ],
+   [
+    "13.3333px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "3px",
+    58
+   ],
+   [
+    "",
+    4
+   ],
+   [
+    "3px 3px 0px 0px",
+    1
+   ],
+   [
+    "2px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    4
+   ],
+   [
+    "rgb(255, 255, 255) 2px 0px 0px 0px inset",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Displace Agency | Websites, stores and platforms",
+  "lang": "en-US",
+  "description": "We design, build and run websites, online stores and custom platforms for brands, companies and nonprofits, from Madrid and Miami. Live on a date we write down.",
+  "h1": [
+   "Websites that work,\nand keep working."
+  ],
+  "nav": [
+   "Displace Agency",
+   "Work",
+   "Services",
+   "Apps",
+   "About",
+   "Features",
+   "Stack",
+   "Skills",
+   "Research",
+   "Contact",
+   "Talk to Santiago",
+   "Europe · EUR · Madrid",
+   "All services",
+   "Build a new store"
+  ]
+ },
+ "fontsLoaded": [
+  "Suisse Intl 400",
+  "Suisse Intl Mono 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 1,
+  "video": 4,
+  "libs": []
+ },
+ "pageHeight": 4619,
+ "mobilePageHeight": 7442,
+ "mobileOverflowX": false
+}

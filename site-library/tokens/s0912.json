@@ -1,0 +1,229 @@
+{
+ "id": "s0912",
+ "url": "https://www.shopify.com/editions/winter2026",
+ "capturedAt": "2026-12-11T05:47:17.715Z",
+ "finalUrl": "https://www.shopify.com/editions/winter2026",
+ "tokens": {
+  "title": "Shopify Editions | Winter '26",
+  "body": "rgb(17, 17, 16)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    178
+   ],
+   [
+    "rgb(144, 144, 131)",
+    137
+   ],
+   [
+    "rgb(41, 41, 25)",
+    119
+   ],
+   [
+    "rgb(247, 247, 238)",
+    108
+   ],
+   [
+    "rgb(92, 92, 78)",
+    103
+   ],
+   [
+    "rgb(255, 255, 255)",
+    36
+   ],
+   [
+    "rgb(220, 220, 208)",
+    20
+   ],
+   [
+    "rgb(48, 48, 48)",
+    10
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(247, 247, 238)",
+    132
+   ],
+   [
+    "rgb(41, 41, 25)",
+    87
+   ],
+   [
+    "rgb(220, 220, 208)",
+    30
+   ],
+   [
+    "rgb(255, 255, 255)",
+    19
+   ],
+   [
+    "oklab(0 0 0 / 0.05)",
+    11
+   ],
+   [
+    "rgb(128, 81, 255)",
+    6
+   ],
+   [
+    "rgba(41, 41, 25, 0.3)",
+    5
+   ],
+   [
+    "rgb(236, 236, 236)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "NeueMontreal 700",
+    596
+   ],
+   [
+    "HWCigars 400",
+    58
+   ],
+   [
+    "Inter-Variable 500",
+    21
+   ],
+   [
+    "ui-sans-serif 400",
+    14
+   ],
+   [
+    "PP Neue Montreal 700",
+    12
+   ],
+   [
+    "NeueMontreal 500",
+    12
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    483
+   ],
+   [
+    "11px",
+    79
+   ],
+   [
+    "18px",
+    37
+   ],
+   [
+    "43.7895px",
+    36
+   ],
+   [
+    "32px",
+    16
+   ],
+   [
+    "24px",
+    12
+   ],
+   [
+    "193.684px",
+    12
+   ],
+   [
+    "13px",
+    10
+   ],
+   [
+    "20px",
+    9
+   ],
+   [
+    "27.9474px",
+    6
+   ]
+  ],
+  "radii": [
+   [
+    "3px",
+    124
+   ],
+   [
+    "2px",
+    60
+   ],
+   [
+    "12px",
+    24
+   ],
+   [
+    "8px",
+    14
+   ],
+   [
+    "3.35544e+07px",
+    13
+   ],
+   [
+    "4px",
+    11
+   ],
+   [
+    "6px",
+    6
+   ],
+   [
+    "14px",
+    5
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.13) 3px 6px 12px 0px",
+    12
+   ]
+  ],
+  "fontLinks": [
+   "https://cdn.shopify.com/oxygen-v2/47215/49013/102837/5373932/assets/fonts-latin-CzfLCQn_.css"
+  ]
+ },
+ "meta": {
+  "title": "Shopify Editions | Winter '26",
+  "lang": "en",
+  "description": "The commerce renaissance is here. Explore 150+ product updates across AI, retail, and more.",
+  "h1": [
+   "Shopify Editions\nWinter ’26"
+  ],
+  "nav": [
+   "Skip to main content",
+   "Shopify.com",
+   "Start for free",
+   "Sidekick",
+   "Agentic",
+   "Online",
+   "Retail",
+   "Marketing",
+   "Checkout",
+   "Operations",
+   "Shop app",
+   "B2B",
+   "Finance",
+   "Shipping"
+  ]
+ },
+ "fontsLoaded": [
+  "Inter-Variable normal",
+  "NeueMontreal 700",
+  "HWCigars 400",
+  "ImperialScript 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 46,
+  "canvas": 2,
+  "video": 12,
+  "libs": []
+ },
+ "pageHeight": 54129,
+ "mobilePageHeight": 55399,
+ "mobileOverflowX": false
+}

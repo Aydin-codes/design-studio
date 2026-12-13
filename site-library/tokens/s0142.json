@@ -1,0 +1,224 @@
+{
+ "id": "s0142",
+ "url": "https://www.luffu.com",
+ "capturedAt": "2026-12-11T05:28:35.280Z",
+ "finalUrl": "https://luffu.com/",
+ "tokens": {
+  "title": "Luffu",
+  "body": "rgb(215, 215, 203)",
+  "cssVars": {
+   "--font-family-sans": "'ABCArizonaSans', sans-serif",
+   "--font-family-display": "'ABCArizonaFlare', Georgia, serif",
+   "--font-h1": "var(--font-family-display)",
+   "--font-h2": "var(--font-family-display)",
+   "--font-h3": "var(--font-family-display)",
+   "--font-h4": "var(--font-family-display)",
+   "--font-h5": "var(--font-family-display)",
+   "--font-body-1": "var(--font-family-sans)",
+   "--font-body-2": "var(--font-family-sans)",
+   "--font-body-3": "var(--font-family-sans)",
+   "--font-md-trimmed": "var(--font-family-sans)",
+   "--font-cta": "var(--font-family-sans)",
+   "--font-legal": "var(--font-family-sans)",
+   "--gutter-inline": "16px",
+   "--header-height": "7.2rem",
+   "--container-radius": "8px",
+   "--pagination-dot-size": "1.2rem",
+   "--pagination-dot-gap": "1.6rem",
+   "--pagination-dot-active-width": "4.8rem",
+   "--color-white": "#ffffff",
+   "--color-background": "#d7d7cb",
+   "--color-tan": "#e4e7da",
+   "--color-tan-2": "#f5f5ee",
+   "--color-police-blue": "#395666",
+   "--color-inverted-text": "#f6f7f0",
+   "--color-darker-tan": "#cdd3bb",
+   "--color-text-body": "#2f3136",
+   "--color-text": "#192830",
+   "--color-dim": "color-mix(in srgb, var(--color-text) 40%, transparent)",
+   "--easing-sharp": "cubic-bezier(0.4, 0, 0.6, 1)"
+  },
+  "textColors": [
+   [
+    "rgb(246, 247, 240)",
+    19
+   ],
+   [
+    "rgb(25, 40, 48)",
+    17
+   ],
+   [
+    "rgb(47, 49, 54)",
+    14
+   ],
+   [
+    "rgb(255, 255, 255)",
+    6
+   ],
+   [
+    "color(srgb 0.964706 0.968627 0.941176)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "",
+    29
+   ],
+   [
+    "rgb(255, 255, 255)",
+    9
+   ],
+   [
+    "rgb(205, 211, 187)",
+    6
+   ],
+   [
+    "rgb(25, 40, 48)",
+    4
+   ],
+   [
+    "rgb(228, 231, 218)",
+    3
+   ],
+   [
+    "rgb(47, 49, 54)",
+    3
+   ],
+   [
+    "rgba(244, 231, 220, 0.3)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.3)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "ABCArizonaSans 400",
+    42
+   ],
+   [
+    "ABCArizonaFlare 400",
+    13
+   ],
+   [
+    "Arial 400",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    23
+   ],
+   [
+    "20px",
+    13
+   ],
+   [
+    "14px",
+    9
+   ],
+   [
+    "48px",
+    6
+   ],
+   [
+    "28px",
+    3
+   ],
+   [
+    "24px",
+    2
+   ],
+   [
+    "44px",
+    1
+   ],
+   [
+    "64px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    29
+   ],
+   [
+    "50%",
+    9
+   ],
+   [
+    "8px",
+    8
+   ],
+   [
+    "6px",
+    8
+   ],
+   [
+    "12px",
+    4
+   ],
+   [
+    "17px",
+    4
+   ],
+   [
+    "24px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    29
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Luffu",
+  "lang": "en",
+  "description": "Luffu gathers your family's information from anywhere you can think of and delivers insights and alerts you can act on.",
+  "h1": [
+   "When the whole family relies on you, rely on Luffu",
+   "Tech that lightens your mental load, from the founders of Fitbit"
+  ],
+  "nav": [
+   "Luffu Link",
+   "Life with Luffu",
+   "What's Next",
+   "Our Story",
+   "Luffu Link",
+   "Life With Luffu",
+   "What's Next",
+   "Our Story",
+   "Your Privacy Choices",
+   "Contact",
+   "Instagram",
+   "X",
+   "Facebook",
+   "LinkedIn"
+  ]
+ },
+ "fontsLoaded": [
+  "ABCArizonaSans 400",
+  "ABCArizonaFlare 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 26,
+  "libs": [
+   "gsap",
+   "lottie"
+  ]
+ },
+ "pageHeight": 4586,
+ "mobilePageHeight": 8538,
+ "mobileOverflowX": false
+}

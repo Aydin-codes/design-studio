@@ -1,0 +1,254 @@
+{
+ "id": "s0541",
+ "url": "https://mirror.xyz",
+ "capturedAt": "2026-12-11T05:39:09.308Z",
+ "finalUrl": "https://paragraph.com/",
+ "tokens": {
+  "title": "A media engine for your company | Paragraph",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(15, 17, 21)",
+    73
+   ],
+   [
+    "oklch(0.705 0.015 286.067)",
+    45
+   ],
+   [
+    "oklch(0.552 0.016 285.938)",
+    43
+   ],
+   [
+    "rgb(255, 255, 255)",
+    38
+   ],
+   [
+    "rgb(113, 113, 122)",
+    35
+   ],
+   [
+    "rgb(74, 74, 74)",
+    19
+   ],
+   [
+    "oklch(0.551 0.027 264.364)",
+    18
+   ],
+   [
+    "oklch(0.596 0.145 163.225)",
+    12
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    77
+   ],
+   [
+    "rgb(250, 248, 245)",
+    64
+   ],
+   [
+    "rgb(15, 17, 21)",
+    25
+   ],
+   [
+    "oklab(0.177273 -0.000870474 -0.00882566 / 0.15)",
+    14
+   ],
+   [
+    "rgb(247, 246, 243)",
+    10
+   ],
+   [
+    "oklab(0 0 0 / 0.04)",
+    10
+   ],
+   [
+    "rgb(167, 243, 208)",
+    7
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.1)",
+    5
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter Variable 500",
+    162
+   ],
+   [
+    "Inter Variable 400",
+    116
+   ],
+   [
+    "Inter Variable 600",
+    31
+   ],
+   [
+    "Inter 400",
+    12
+   ],
+   [
+    "Inter 500",
+    11
+   ],
+   [
+    "ui-monospace 400",
+    11
+   ],
+   [
+    "ABCArizonaFlare 400",
+    3
+   ],
+   [
+    "ui-monospace 600",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    93
+   ],
+   [
+    "12px",
+    79
+   ],
+   [
+    "16px",
+    47
+   ],
+   [
+    "11px",
+    34
+   ],
+   [
+    "18px",
+    24
+   ],
+   [
+    "10px",
+    20
+   ],
+   [
+    "11.5px",
+    13
+   ],
+   [
+    "13px",
+    9
+   ],
+   [
+    "40px",
+    8
+   ],
+   [
+    "15px",
+    7
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    75
+   ],
+   [
+    "6px",
+    67
+   ],
+   [
+    "3.35544e+07px",
+    58
+   ],
+   [
+    "8px",
+    36
+   ],
+   [
+    "16px",
+    21
+   ],
+   [
+    "5px",
+    14
+   ],
+   [
+    "4px",
+    8
+   ],
+   [
+    "9999px",
+    6
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0 0 0 / 0.08) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    15
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0 0 0 / 0.05) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    13
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0 0 0 / 0.06) 0px 0px 0px 1px, rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.1) 0px 1px 2px -1px",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.177273 -0.000870474 -0.00882566 / 0.065) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.1) 0px 1px 2px -1px",
+    4
+   ]
+  ],
+  "fontLinks": [
+   "https://paragraph.com/assets/fonts/arizona-flare-regular.woff2",
+   "https://paragraph.com/assets/fonts/inter-variable-2.woff2"
+  ]
+ },
+ "meta": {
+  "title": "A media engine for your company | Paragraph",
+  "lang": "en",
+  "description": "Paragraph turns your company context into posts, newsletters, social campaigns, and landing pages, then ships the work you approve.",
+  "h1": [
+   "A media engine for your company"
+  ],
+  "nav": [
+   "Paragraph",
+   "Pricing",
+   "Start for free",
+   "Book a demo",
+   "Start for free",
+   "Paragraph",
+   "Pricing",
+   "Changelog",
+   "SEO/AEO",
+   "Thought Leadership",
+   "All agents →",
+   "Draft",
+   "Distribute",
+   "Get found"
+  ]
+ },
+ "fontsLoaded": [
+  "ABCArizonaFlare normal",
+  "Arizona Flare Fallback normal",
+  "Inter Variable 100 900",
+  "Inter Fallback 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 25,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 8778,
+ "mobilePageHeight": 11480,
+ "mobileOverflowX": false
+}

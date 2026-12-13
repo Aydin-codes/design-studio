@@ -1,0 +1,132 @@
+{
+ "id": "s0320",
+ "url": "https://jacksonalexander.com.au",
+ "capturedAt": "2026-12-11T05:33:44.466Z",
+ "finalUrl": "https://jacksonalexander.com.au/",
+ "tokens": {
+  "title": "Brand and Digital Design Partner | Jackson Todd",
+  "body": "rgb(248, 248, 248)",
+  "cssVars": {
+   "--swiper-theme-color": "#007aff"
+  },
+  "textColors": [
+   [
+    "rgb(79, 79, 79)",
+    106
+   ],
+   [
+    "rgb(255, 255, 255)",
+    31
+   ],
+   [
+    "rgb(248, 248, 248)",
+    13
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(255, 255, 255, 0.2)",
+    25
+   ],
+   [
+    "rgba(0, 0, 0, 0.1)",
+    18
+   ],
+   [
+    "rgba(83, 83, 83, 0.5)",
+    4
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.4)",
+    1
+   ],
+   [
+    "rgb(248, 248, 248)",
+    1
+   ],
+   [
+    "rgb(21, 21, 21)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Suisse Intl 400",
+    95
+   ],
+   [
+    "SuisseIntl-Book 500",
+    31
+   ],
+   [
+    "Suisse Intl 500",
+    24
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    68
+   ],
+   [
+    "20px",
+    41
+   ],
+   [
+    "13px",
+    28
+   ],
+   [
+    "30px",
+    11
+   ],
+   [
+    "38px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "15px",
+    29
+   ],
+   [
+    "5px",
+    10
+   ],
+   [
+    "18px",
+    3
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Brand and Digital Design Partner | Jackson Todd",
+  "lang": "en",
+  "description": "Jackson Alexander is a brand and digital design partner helping founders, teams, and creatives create brands that evolve, scale, and connect.",
+  "h1": [],
+  "nav": [
+   "Jackson Alexander"
+  ]
+ },
+ "fontsLoaded": [
+  "Suisse Intl 400",
+  "Suisse Intl 500",
+  "SuisseIntl-Book 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 2,
+  "libs": []
+ },
+ "pageHeight": 6888,
+ "mobilePageHeight": 9280,
+ "mobileOverflowX": false
+}

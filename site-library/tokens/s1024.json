@@ -1,0 +1,190 @@
+{
+ "id": "s1024",
+ "url": "https://archiebolden.com",
+ "capturedAt": "2026-12-11T05:49:55.925Z",
+ "finalUrl": "https://www.archiebolden.com/",
+ "tokens": {
+  "title": "Archie Bolden | Commercial Architecture & Interior Design",
+  "body": "rgb(220, 212, 204)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(60, 75, 45)",
+    61
+   ],
+   [
+    "rgb(255, 255, 255)",
+    31
+   ],
+   [
+    "rgb(74, 63, 45)",
+    20
+   ],
+   [
+    "rgb(28, 28, 28)",
+    5
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    6
+   ],
+   [
+    "rgb(220, 212, 204)",
+    5
+   ],
+   [
+    "rgba(220, 212, 204, 0)",
+    4
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    2
+   ],
+   [
+    "rgb(39, 51, 28)",
+    2
+   ],
+   [
+    "rgba(69, 205, 255, 0)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.25)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Mona Sans 500",
+    58
+   ],
+   [
+    "Mona Sans 200",
+    25
+   ],
+   [
+    "Taviraj 200",
+    15
+   ],
+   [
+    "Mona Sans 300",
+    6
+   ],
+   [
+    "Inter 500",
+    6
+   ],
+   [
+    "Mona Sans 600",
+    3
+   ],
+   [
+    "Taviraj 100",
+    2
+   ],
+   [
+    "Figtree 300",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    48
+   ],
+   [
+    "20px",
+    27
+   ],
+   [
+    "16px",
+    14
+   ],
+   [
+    "32px",
+    11
+   ],
+   [
+    "18px",
+    4
+   ],
+   [
+    "84px",
+    3
+   ],
+   [
+    "12px",
+    3
+   ],
+   [
+    "80px",
+    2
+   ],
+   [
+    "64px",
+    2
+   ],
+   [
+    "70px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    6
+   ],
+   [
+    "2000px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.gstatic.com/",
+   "https://fonts.gstatic.com/"
+  ]
+ },
+ "meta": {
+  "title": "Archie Bolden | Commercial Architecture & Interior Design",
+  "lang": "en",
+  "description": "Archie Bolden is a commercial architecture and interior design studio. From adaptive reuse and build-to-rent to hospitality, co-working and retail. Studios in Atlanta, West Palm Beach, Panama and Bogotá. archiebolden.com",
+  "h1": [
+   "Architecture & Interiors that don't just look good,",
+   "but feel good too,",
+   "and we're bloody good at it."
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Figtree 300",
+  "Mona Sans 600",
+  "Taviraj 100",
+  "Mona Sans 500",
+  "Mona Sans 300",
+  "Mona Sans 200 italic",
+  "Taviraj 300 italic",
+  "Mona Sans 200",
+  "Taviraj 200",
+  "Inter 500",
+  "Taviraj Placeholder normal",
+  "Mona Sans Placeholder normal",
+  "Figtree Placeholder normal",
+  "Inter Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 6430,
+ "mobilePageHeight": 9188,
+ "mobileOverflowX": false
+}

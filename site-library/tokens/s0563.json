@@ -1,0 +1,247 @@
+{
+ "id": "s0563",
+ "url": "https://interfaces.dev",
+ "capturedAt": "2026-12-11T05:39:31.337Z",
+ "finalUrl": "https://interfaces.dev/",
+ "tokens": {
+  "title": "Interfaces › Design Engineering Magazine",
+  "body": "rgb(252, 252, 252)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "lab(12.304 -0.00000745058 0)",
+    166
+   ],
+   [
+    "lab(46.64 0 0)",
+    83
+   ],
+   [
+    "lab(54.76 0 0)",
+    63
+   ],
+   [
+    "lab(28.08 0 -0.00000596046)",
+    59
+   ],
+   [
+    "lab(58.588 0 0)",
+    42
+   ],
+   [
+    "lab(75.872 0 0)",
+    42
+   ],
+   [
+    "lab(98.956 0.0000298023 -0.0000119209)",
+    20
+   ],
+   [
+    "rgb(255, 255, 255)",
+    12
+   ]
+  ],
+  "backgrounds": [
+   [
+    "oklch(0.8789 0.1617 90.94)",
+    210
+   ],
+   [
+    "lab(100 0 0)",
+    118
+   ],
+   [
+    "oklch(0.7546 0.1831 346.81)",
+    104
+   ],
+   [
+    "oklch(0.4881 0.22788 277.203)",
+    102
+   ],
+   [
+    "oklch(0.53264 0.23579 274.437)",
+    96
+   ],
+   [
+    "oklch(0.601 0.20118 26.808)",
+    88
+   ],
+   [
+    "lab(94.78 0 0)",
+    54
+   ],
+   [
+    "rgb(252, 252, 252)",
+    42
+   ]
+  ],
+  "fonts": [
+   [
+    "berkeleyMono 400",
+    213
+   ],
+   [
+    "interVariable 500",
+    139
+   ],
+   [
+    "interVariable 400",
+    96
+   ],
+   [
+    "interVariable 450",
+    47
+   ],
+   [
+    "redaction 400",
+    40
+   ],
+   [
+    "heldane 400",
+    24
+   ],
+   [
+    "berkeleyMono 500",
+    7
+   ],
+   [
+    "libreBaskerville 400",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    165
+   ],
+   [
+    "18px",
+    116
+   ],
+   [
+    "12px",
+    86
+   ],
+   [
+    "13px",
+    60
+   ],
+   [
+    "16px",
+    51
+   ],
+   [
+    "29.88px",
+    40
+   ],
+   [
+    "20px",
+    24
+   ],
+   [
+    "24px",
+    12
+   ],
+   [
+    "9px",
+    8
+   ],
+   [
+    "60px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "12%",
+    600
+   ],
+   [
+    "3.35544e+07px",
+    160
+   ],
+   [
+    "12px",
+    50
+   ],
+   [
+    "16px",
+    47
+   ],
+   [
+    "8px",
+    25
+   ],
+   [
+    "6px",
+    18
+   ],
+   [
+    "9999px",
+    18
+   ],
+   [
+    "4px",
+    13
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.06) 0px 0px 0px 1px, rgba(0, 0, 0, 0.06) 0px 1px 2px -1px, rgba(0, 0, 0, 0.04) 0px 2px 4px 0px",
+    125
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, lab(86.66 0 0) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    28
+   ],
+   [
+    "rgba(0, 0, 0, 0.06) 0px 0px 0px 1px, rgba(0, 0, 0, 0.06) 0px 1px 2px -1px, rgba(0, 0, 0, 0.04) 0px 2px 4px 0px",
+    20
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, lab(64.5597 64.3615 -12.7988) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.06) 0px 0px 1px 1px inset, rgba(0, 0, 0, 0.1) 0px 1.5px 2px 0px, lab(63.3038 -18.433 -51.0407) 0px 0px 0px 1px",
+    4
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Interfaces › Design Engineering Magazine",
+  "lang": "en",
+  "description": "Interfaces is a design engineering magazine about building great interfaces that covers topics such as animation, typography, layout and color.",
+  "h1": [
+   "Interfaces"
+  ],
+  "nav": [
+   "Skills",
+   "Lint rules",
+   "Log in",
+   "Subscribe"
+  ]
+ },
+ "fontsLoaded": [
+  "interVariable 100 900",
+  "interVariable Fallback normal",
+  "libreBaskerville 400 italic",
+  "berkeleyMono 400",
+  "mondwest 400",
+  "mondwest Fallback normal",
+  "heldane 400",
+  "heldane Fallback normal",
+  "redaction 400 italic",
+  "redaction Fallback normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 13902,
+ "mobilePageHeight": 20990,
+ "mobileOverflowX": false
+}

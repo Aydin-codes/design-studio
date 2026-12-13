@@ -1,0 +1,187 @@
+{
+ "id": "s0474",
+ "url": "https://petesena.com",
+ "capturedAt": "2026-12-11T05:37:40.198Z",
+ "finalUrl": "https://petesena.com/",
+ "tokens": {
+  "title": "Pete Sena | Creative firestarter and thought partner to CEOs",
+  "body": "rgb(10, 10, 10)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(242, 240, 235)",
+    68
+   ],
+   [
+    "rgb(255, 255, 255)",
+    28
+   ],
+   [
+    "rgb(21, 21, 21)",
+    17
+   ],
+   [
+    "rgba(242, 240, 235, 0.6)",
+    11
+   ],
+   [
+    "rgb(52, 51, 47)",
+    4
+   ],
+   [
+    "rgba(255, 255, 255, 0.72)",
+    3
+   ],
+   [
+    "rgba(242, 240, 235, 0.72)",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(22, 22, 22)",
+    15
+   ],
+   [
+    "rgb(10, 10, 10)",
+    5
+   ],
+   [
+    "rgb(242, 240, 235)",
+    5
+   ],
+   [
+    "rgba(127, 127, 127, 0.15)",
+    5
+   ],
+   [
+    "rgba(255, 255, 255, 0.08)",
+    2
+   ],
+   [
+    "rgb(21, 21, 21)",
+    2
+   ],
+   [
+    "rgb(20, 50, 255)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter Tight 400",
+    80
+   ],
+   [
+    "Inter Tight 500",
+    50
+   ],
+   [
+    "Inter Tight 700",
+    6
+   ]
+  ],
+  "fontSizes": [
+   [
+    "61.92px",
+    38
+   ],
+   [
+    "18px",
+    21
+   ],
+   [
+    "17px",
+    16
+   ],
+   [
+    "14px",
+    14
+   ],
+   [
+    "51.84px",
+    13
+   ],
+   [
+    "0px",
+    6
+   ],
+   [
+    "13px",
+    6
+   ],
+   [
+    "15px",
+    5
+   ],
+   [
+    "28.8px",
+    5
+   ],
+   [
+    "72px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "999px",
+    10
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.12) 0px -24px 60px 0px",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0.35) 0px 8px 32px 0px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.25) 0px 8px 32px 0px, rgba(255, 255, 255, 0.18) 0px 0px 0px 1px inset",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Pete Sena | Creative firestarter and thought partner to CEOs",
+  "lang": "en",
+  "description": "Pete Sena helps founders and brand leaders design demand with creativity and AI. Founder of Digital Surgeons and The Resonance. Keynotes and AI workshops.",
+  "h1": [
+   "Creative firestarter.\nThought partner to CEOs."
+  ],
+  "nav": [
+   "Pete Sena",
+   "About",
+   "Newsletter",
+   "Contact"
+  ]
+ },
+ "fontsLoaded": [
+  "Inter Tight 400 600"
+ ],
+ "motionHints": {
+  "runningAnimations": 3,
+  "canvas": 3,
+  "video": 22,
+  "libs": [
+   "gsap",
+   "THREE",
+   "Lenis",
+   "ScrollTrigger"
+  ]
+ },
+ "pageHeight": 21195,
+ "mobilePageHeight": 18151,
+ "mobileOverflowX": false
+}

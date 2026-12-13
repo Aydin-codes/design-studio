@@ -1,0 +1,173 @@
+{
+ "id": "s0580",
+ "url": "https://www.todayin.design",
+ "capturedAt": "2026-12-11T05:39:48.338Z",
+ "finalUrl": "https://www.todayin.design/",
+ "tokens": {
+  "title": "Today in Design",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--lightningcss-light": "",
+   "--lightningcss-dark": "initial"
+  },
+  "textColors": [
+   [
+    "rgb(17, 17, 17)",
+    12
+   ],
+   [
+    "rgb(250, 250, 250)",
+    9
+   ],
+   [
+    "rgb(255, 255, 255)",
+    6
+   ],
+   [
+    "rgb(85, 85, 85)",
+    4
+   ],
+   [
+    "rgb(170, 170, 170)",
+    3
+   ],
+   [
+    "rgb(151, 151, 151)",
+    1
+   ],
+   [
+    "rgb(181, 181, 181)",
+    1
+   ],
+   [
+    "rgb(136, 136, 136)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    3
+   ],
+   [
+    "rgb(23, 23, 23)",
+    3
+   ],
+   [
+    "rgb(238, 238, 238)",
+    3
+   ],
+   [
+    "rgb(17, 17, 17)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Arial 400",
+    15
+   ],
+   [
+    "Inter 700",
+    13
+   ],
+   [
+    "Arial 600",
+    9
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    9
+   ],
+   [
+    "15px",
+    6
+   ],
+   [
+    "23px",
+    6
+   ],
+   [
+    "13px",
+    5
+   ],
+   [
+    "103.68px",
+    2
+   ],
+   [
+    "145px",
+    2
+   ],
+   [
+    "16px",
+    1
+   ],
+   [
+    "64px",
+    1
+   ],
+   [
+    "22px",
+    1
+   ],
+   [
+    "44px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "26px",
+    6
+   ],
+   [
+    "999px",
+    3
+   ],
+   [
+    "4px",
+    1
+   ],
+   [
+    "18px",
+    1
+   ],
+   [
+    "40px 40px 0px 0px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Today in Design",
+  "lang": "en",
+  "description": "Exploring where design, craft, and technology meet to create wonderful design-driven businesses.",
+  "h1": [
+   "Today in Design"
+  ],
+  "nav": [
+   "Today in Design",
+   "Newsletter ↗",
+   "Privacy",
+   "Terms",
+   "Cookies"
+  ]
+ },
+ "fontsLoaded": [
+  "Inter 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 2464,
+ "mobilePageHeight": 4001,
+ "mobileOverflowX": false
+}

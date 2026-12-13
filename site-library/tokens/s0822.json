@@ -1,0 +1,168 @@
+{
+ "id": "s0822",
+ "url": "https://vision-naire.com",
+ "capturedAt": "2026-12-11T05:45:19.434Z",
+ "finalUrl": "https://vision-naire.com/",
+ "tokens": {
+  "title": "VISIONNAIRE",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--gutter": "30px",
+   "--blue": "#DAEDFF",
+   "--pink": "#FF92C4",
+   "--yellow": "#FFE36C"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    179
+   ],
+   [
+    "rgb(255, 255, 255)",
+    32
+   ],
+   [
+    "rgb(247, 245, 232)",
+    8
+   ],
+   [
+    "rgb(136, 136, 136)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    6
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "PP Neue Montreal 500",
+    217
+   ],
+   [
+    "PP Neue Montreal 700",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "10px",
+    85
+   ],
+   [
+    "11px",
+    41
+   ],
+   [
+    "15px",
+    30
+   ],
+   [
+    "14px",
+    24
+   ],
+   [
+    "18px",
+    19
+   ],
+   [
+    "12px",
+    8
+   ],
+   [
+    "21px",
+    4
+   ],
+   [
+    "33px",
+    4
+   ],
+   [
+    "24px",
+    2
+   ],
+   [
+    "45px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "50px",
+    21
+   ],
+   [
+    "15px",
+    3
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "15px 15px 0px 0px",
+    1
+   ],
+   [
+    "40px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    2
+   ]
+  ],
+  "fontLinks": [
+   "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.0.3/css/font-awesome.css"
+  ]
+ },
+ "meta": {
+  "title": "VISIONNAIRE",
+  "lang": "",
+  "description": "Site officiel - MUSIC THERAPY",
+  "h1": [],
+  "nav": [
+   "NOUVEAUTÉS",
+   "SHOP",
+   "Tout voir",
+   "SOLDES",
+   "Nouveautés",
+   "T-shirt",
+   "HOODIE / KNIT",
+   "CHEMISES/POLOS",
+   "SHORTS",
+   "ENSEMBLES Classics 500G",
+   "VESTES",
+   "Pantalons",
+   "CASQUETTES",
+   "ACCESSOIRES"
+  ]
+ },
+ "fontsLoaded": [
+  "PP Neue Montreal 500",
+  "PP Neue Montreal 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 4,
+  "canvas": 0,
+  "video": 1,
+  "libs": [
+   "gsap"
+  ]
+ },
+ "pageHeight": 11860,
+ "mobilePageHeight": 17022,
+ "mobileOverflowX": false
+}

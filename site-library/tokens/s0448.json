@@ -1,0 +1,232 @@
+{
+ "id": "s0448",
+ "url": "https://mute.design/jetson",
+ "capturedAt": "2026-12-11T05:36:58.807Z",
+ "finalUrl": "https://www.mute.design/jetson/",
+ "tokens": {
+  "title": "Jetson Pod by Mute – The first office pod that fits any workspace.",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--swiper-theme-color": "#007aff",
+   "--swiper-navigation-size": "44px",
+   "--vs-colors--lightest": "rgba(60,60,60,.26)",
+   "--vs-colors--light": "rgba(60,60,60,.5)",
+   "--vs-colors--dark": "#333",
+   "--vs-colors--darkest": "rgba(0,0,0,.15)",
+   "--vs-search-input-color": "inherit",
+   "--vs-search-input-placeholder-color": "inherit",
+   "--vs-font-size": "1rem",
+   "--vs-line-height": "1.4",
+   "--vs-state-disabled-bg": "#f8f8f8",
+   "--vs-state-disabled-color": "var(--vs-colors--light)",
+   "--vs-state-disabled-controls-color": "var(--vs-colors--light)",
+   "--vs-state-disabled-cursor": "not-allowed",
+   "--vs-border-color": "var(--vs-colors--lightest)",
+   "--vs-border-width": "1px",
+   "--vs-border-style": "solid",
+   "--vs-border-radius": "4px",
+   "--vs-actions-padding": "4px 6px 0 3px",
+   "--vs-controls-color": "var(--vs-colors--light)",
+   "--vs-controls-size": "1",
+   "--vs-controls--deselect-text-shadow": "0 1px 0 #fff",
+   "--vs-selected-bg": "#f0f0f0",
+   "--vs-selected-color": "var(--vs-colors--dark)",
+   "--vs-selected-border-color": "var(--vs-border-color)",
+   "--vs-selected-border-style": "var(--vs-border-style)",
+   "--vs-selected-border-width": "var(--vs-border-width)",
+   "--vs-dropdown-bg": "#fff",
+   "--vs-dropdown-color": "inherit",
+   "--vs-dropdown-z-index": "1000",
+   "--vs-dropdown-min-width": "160px",
+   "--vs-dropdown-max-height": "350px",
+   "--vs-dropdown-box-shadow": "0px 3px 6px 0px var(--vs-colors--darkest)",
+   "--vs-dropdown-option-bg": "#000",
+   "--vs-dropdown-option-color": "var(--vs-dropdown-color)",
+   "--vs-dropdown-option-padding": "3px 20px",
+   "--vs-dropdown-option--active-bg": "#5897fb",
+   "--vs-dropdown-option--active-color": "#fff",
+   "--vs-dropdown-option--deselect-bg": "#fb5858",
+   "--vs-dropdown-option--deselect-color": "#fff",
+   "--vs-transition-timing-function": "cubic-bezier(1,.5,.8,1)",
+   "--vs-transition-duration": ".15s",
+   "--vs-disabled-bg": "var(--vs-state-disabled-bg)",
+   "--vs-disabled-color": "var(--vs-state-disabled-color)",
+   "--vs-disabled-cursor": "var(--vs-state-disabled-cursor)"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    263
+   ],
+   [
+    "rgb(255, 255, 255)",
+    52
+   ],
+   [
+    "rgba(0, 0, 0, 0.25)",
+    6
+   ],
+   [
+    "rgb(237, 237, 237)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    28
+   ],
+   [
+    "rgba(0, 0, 0, 0.05)",
+    28
+   ],
+   [
+    "rgb(0, 0, 0)",
+    12
+   ],
+   [
+    "rgba(0, 0, 0, 0.5)",
+    10
+   ],
+   [
+    "rgb(0, 26, 174)",
+    4
+   ],
+   [
+    "rgb(237, 237, 237)",
+    3
+   ],
+   [
+    "rgb(221, 219, 214)",
+    2
+   ],
+   [
+    "rgb(177, 177, 177)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Plain 400",
+    234
+   ],
+   [
+    "Plain 500",
+    89
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13.3333px",
+    227
+   ],
+   [
+    "10px",
+    20
+   ],
+   [
+    "20px",
+    14
+   ],
+   [
+    "50px",
+    11
+   ],
+   [
+    "0px",
+    9
+   ],
+   [
+    "31.6667px",
+    9
+   ],
+   [
+    "18.3333px",
+    9
+   ],
+   [
+    "15px",
+    6
+   ],
+   [
+    "33.3333px",
+    5
+   ],
+   [
+    "100px",
+    5
+   ]
+  ],
+  "radii": [
+   [
+    "41.6667px",
+    46
+   ],
+   [
+    "26.6667px",
+    34
+   ],
+   [
+    "50%",
+    23
+   ],
+   [
+    "83.3333px",
+    6
+   ],
+   [
+    "13.3333px",
+    3
+   ],
+   [
+    "",
+    1
+   ],
+   [
+    "0px 26.6667px 26.6667px 0px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Jetson Pod by Mute – The first office pod that fits any workspace.",
+  "lang": "en",
+  "description": "Jetson was designed as a cost-efficient acoustic pod range, combining up to Class A sound insulation, high-capacity ventilation and tool-free assembly.",
+  "h1": [
+   "Jetson"
+  ],
+  "nav": [
+   "Mute",
+   "Collection",
+   "Features",
+   "Layouts",
+   "Specs",
+   "For dealers",
+   "Collection",
+   "Features",
+   "Layouts",
+   "Specs",
+   "For dealers"
+  ]
+ },
+ "fontsLoaded": [
+  "Plain 400",
+  "Plain 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 4,
+  "video": 5,
+  "libs": []
+ },
+ "pageHeight": 11264,
+ "mobilePageHeight": 10825,
+ "mobileOverflowX": false
+}

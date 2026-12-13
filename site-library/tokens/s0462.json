@@ -1,0 +1,103 @@
+{
+ "id": "s0462",
+ "url": "https://ozlenen.co",
+ "capturedAt": "2026-12-11T05:37:21.267Z",
+ "finalUrl": "https://ozlenen.co/",
+ "tokens": {
+  "title": "ozlenen.co",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(28, 28, 28)",
+    15
+   ],
+   [
+    "rgb(0, 0, 0)",
+    10
+   ],
+   [
+    "rgb(171, 171, 171)",
+    5
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    19
+   ],
+   [
+    "rgba(0, 0, 0, 0.23)",
+    10
+   ],
+   [
+    "rgba(0, 0, 0, 0.2)",
+    5
+   ]
+  ],
+  "fonts": [
+   [
+    "Styrene B Regular 400",
+    24
+   ],
+   [
+    "ABC Diatype Regular 400",
+    6
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    24
+   ],
+   [
+    "32px",
+    5
+   ],
+   [
+    "52px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    145
+   ],
+   [
+    "50%",
+    15
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "ozlenen.co",
+  "lang": "en-US",
+  "description": "",
+  "h1": [
+   "Hi! I'm Ozi. I help companies solve complex product problems. Most recently, I was a Senior Product Designer at Eventbrite."
+  ],
+  "nav": [
+   "Contact",
+   "LinkedIn",
+   "Resume"
+  ]
+ },
+ "fontsLoaded": [
+  "ABC Diatype Regular 400",
+  "Styrene B Regular 400",
+  "ABC Diatype Regular Placeholder normal",
+  "Styrene B Regular Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 5471,
+ "mobilePageHeight": 3699,
+ "mobileOverflowX": false
+}

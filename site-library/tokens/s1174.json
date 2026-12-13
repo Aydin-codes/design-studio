@@ -1,0 +1,209 @@
+{
+ "id": "s1174",
+ "url": "https://www.gematik.de/static/volkskrankheiten/index.html",
+ "capturedAt": "2026-12-11T05:53:41.716Z",
+ "finalUrl": "https://www.gematik.de/static/volkskrankheiten/index.html",
+ "tokens": {
+  "title": "gematik-volkskrankheiten",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--swiper-pagination-bullet-horizontal-gap": "6px",
+   "--gem-green": "#00FF64",
+   "--gem-blue": "#010e52",
+   "--gem-turquoise": "#4AFFFF",
+   "--gem-b3-10": "#F4F6F9",
+   "--gem-b1-80": "#4e76a9",
+   "--gem-b1-40": "#a7bbd4",
+   "--gem-b3-40": "#d1dbe7",
+   "--gem-b3-20": "#e8edf3",
+   "--gem-prim": "#00ff65",
+   "--gem-sec-1": "#010e52",
+   "--landout": "#fff",
+   "--raster": "linear-gradient(to left, #dbdbdb, #dbdbdb)",
+   "--header-height": "112px",
+   "--aswc-offset": "var(--header-height)"
+  },
+  "textColors": [
+   [
+    "rgb(1, 14, 82)",
+    234
+   ],
+   [
+    "rgb(0, 0, 0)",
+    65
+   ],
+   [
+    "rgb(255, 255, 255)",
+    59
+   ],
+   [
+    "rgb(0, 14, 82)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    88
+   ],
+   [
+    "rgb(0, 14, 82)",
+    47
+   ],
+   [
+    "rgb(217, 224, 236)",
+    24
+   ],
+   [
+    "rgb(0, 255, 100)",
+    12
+   ],
+   [
+    "rgb(142, 163, 197)",
+    2
+   ],
+   [
+    "rgb(1, 14, 82)",
+    1
+   ],
+   [
+    "rgb(244, 246, 249)",
+    1
+   ],
+   [
+    "rgba(0, 14, 82, 0.3)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "apercu-light 400",
+    141
+   ],
+   [
+    "euclid-bold 700",
+    130
+   ],
+   [
+    "Arial 400",
+    43
+   ],
+   [
+    "Euclid 700",
+    21
+   ],
+   [
+    "Arial 700",
+    20
+   ],
+   [
+    "apercu-light 700",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "19.8px",
+    79
+   ],
+   [
+    "24.3px",
+    58
+   ],
+   [
+    "16px",
+    54
+   ],
+   [
+    "18px",
+    45
+   ],
+   [
+    "18.72px",
+    36
+   ],
+   [
+    "11.25px",
+    23
+   ],
+   [
+    "25px",
+    21
+   ],
+   [
+    "22.5px",
+    20
+   ],
+   [
+    "24px",
+    12
+   ],
+   [
+    "17px",
+    5
+   ]
+  ],
+  "radii": [
+   [
+    "13.5px",
+    145
+   ],
+   [
+    "999px",
+    25
+   ],
+   [
+    "14.0625px",
+    24
+   ],
+   [
+    "30px",
+    6
+   ],
+   [
+    "18px",
+    6
+   ],
+   [
+    "10.8px 10.8px 0px 0px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "gematik-volkskrankheiten",
+  "lang": "de",
+  "description": "",
+  "h1": [],
+  "nav": [
+   "Diabetes",
+   "Migräne",
+   "Krebs",
+   "Alzheimer",
+   "Herzinsuffizienz",
+   "Mehr erfahren",
+   "Mehr erfahren",
+   "Mehr erfahren"
+  ]
+ },
+ "fontsLoaded": [
+  "apercu-light normal",
+  "euclid-bold bold",
+  "Font Awesome 5 Free 900",
+  "apercu-light fallback normal",
+  "euclid-bold fallback normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 22,
+  "canvas": 0,
+  "video": 0,
+  "libs": [
+   "lottie"
+  ]
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

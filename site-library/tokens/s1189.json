@@ -1,0 +1,229 @@
+{
+ "id": "s1189",
+ "url": "https://www.serifhealth.com",
+ "capturedAt": "2026-12-11T05:54:00.755Z",
+ "finalUrl": "https://www.serifhealth.com/",
+ "tokens": {
+  "title": "Healthcare Price Transparency Made Easy | Serif Health",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(22, 24, 29)",
+    91
+   ],
+   [
+    "rgb(203, 213, 225)",
+    44
+   ],
+   [
+    "rgb(49, 54, 63)",
+    32
+   ],
+   [
+    "rgb(255, 255, 255)",
+    19
+   ],
+   [
+    "oklch(0.551 0.027 264.364)",
+    14
+   ],
+   [
+    "rgb(16, 88, 229)",
+    12
+   ],
+   [
+    "rgb(4, 23, 57)",
+    12
+   ],
+   [
+    "rgb(0, 22, 57)",
+    11
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    32
+   ],
+   [
+    "rgb(216, 237, 255)",
+    29
+   ],
+   [
+    "rgb(238, 247, 255)",
+    13
+   ],
+   [
+    "oklab(0.999994 0.0000455677 0.0000200868 / 0.8)",
+    8
+   ],
+   [
+    "rgb(246, 244, 242)",
+    7
+   ],
+   [
+    "rgb(0, 22, 57)",
+    6
+   ],
+   [
+    "oklch(0.928 0.006 264.531)",
+    4
+   ],
+   [
+    "rgb(186, 223, 255)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "Sora 400",
+    102
+   ],
+   [
+    "Inter Variable 600",
+    49
+   ],
+   [
+    "Sora 300",
+    48
+   ],
+   [
+    "Inter Variable 500",
+    34
+   ],
+   [
+    "Inter Variable 400",
+    29
+   ],
+   [
+    "Sora 600",
+    8
+   ],
+   [
+    "ui-monospace 500",
+    5
+   ],
+   [
+    "ui-monospace 400",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    99
+   ],
+   [
+    "30px",
+    44
+   ],
+   [
+    "16px",
+    30
+   ],
+   [
+    "12px",
+    26
+   ],
+   [
+    "24px",
+    22
+   ],
+   [
+    "18px",
+    21
+   ],
+   [
+    "9px",
+    18
+   ],
+   [
+    "36px",
+    7
+   ],
+   [
+    "20px",
+    4
+   ],
+   [
+    "48px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    17
+   ],
+   [
+    "4px",
+    15
+   ],
+   [
+    "12px",
+    14
+   ],
+   [
+    "1172px",
+    5
+   ],
+   [
+    "16px",
+    3
+   ],
+   [
+    "3.35544e+07px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.04) 0px 2px 8px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.06) 0px 2px 10px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 4px 20px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Healthcare Price Transparency Made Easy | Serif Health",
+  "lang": "en",
+  "description": "Serif Health is the leading infrastructure provider for healthcare price transparency—powering rate search, analytics, and network intelligence.",
+  "h1": [
+   "Healthcare is complex.\nPricing shouldn't be."
+  ],
+  "nav": [
+   "Sign In",
+   "Sample Data",
+   "Book a Demo",
+   "Sign In",
+   "Sample Data",
+   "Book a Demo"
+  ]
+ },
+ "fontsLoaded": [
+  "Inter Variable 100 900",
+  "Sora 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 3,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 7755,
+ "mobilePageHeight": 12368,
+ "mobileOverflowX": false
+}

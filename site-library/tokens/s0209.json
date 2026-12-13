@@ -1,0 +1,189 @@
+{
+ "id": "s0209",
+ "url": "https://www.reformcollective.com",
+ "capturedAt": "2026-12-11T05:30:53.186Z",
+ "finalUrl": "https://www.reformcollective.com/",
+ "tokens": {
+  "title": "Reform Collective | Digital Design Agency",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "color(display-p3 0 0 0)",
+    66
+   ],
+   [
+    "color(display-p3 0.9765 0.9725 0.9333)",
+    41
+   ],
+   [
+    "color(display-p3 1 1 1)",
+    7
+   ],
+   [
+    "rgb(254, 55, 18)",
+    5
+   ],
+   [
+    "color(display-p3 0.9008 0.5579 0.1095)",
+    3
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "color(display-p3 0.9765 0.9725 0.9333)",
+    11
+   ],
+   [
+    "color(display-p3 0 0 0)",
+    7
+   ],
+   [
+    "",
+    6
+   ],
+   [
+    "color(display-p3 0.1553 0.1586 0.18)",
+    5
+   ],
+   [
+    "rgb(0, 0, 0)",
+    5
+   ],
+   [
+    "rgb(208, 4, 1)",
+    2
+   ],
+   [
+    "color(display-p3 0.7882 0.7137 0.6275)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "rasterGrotesk 400",
+    67
+   ],
+   [
+    "foundersGrotesk 400",
+    26
+   ],
+   [
+    "foundersGrotesk 500",
+    16
+   ],
+   [
+    "editorialNew 200",
+    13
+   ],
+   [
+    "editorialNew 400",
+    1
+   ],
+   [
+    "foundersGrotesk 300",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "9.9936px",
+    31
+   ],
+   [
+    "14px",
+    23
+   ],
+   [
+    "22.0032px",
+    13
+   ],
+   [
+    "18px",
+    11
+   ],
+   [
+    "13.9968px",
+    7
+   ],
+   [
+    "33.9984px",
+    5
+   ],
+   [
+    "105.998px",
+    4
+   ],
+   [
+    "11.9952px",
+    3
+   ],
+   [
+    "90px",
+    3
+   ],
+   [
+    "32px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "1425.6px",
+    49
+   ],
+   [
+    "",
+    6
+   ],
+   [
+    "15.9984px",
+    5
+   ],
+   [
+    "8.0064px",
+    5
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    6
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Reform Collective | Digital Design Agency",
+  "lang": "en",
+  "description": "Reform Collective | Building Brands, Sites, and Digital Products",
+  "h1": [
+   "Our\nfeatured\nWork",
+   "CREATE YOUR VISION. LAUNCH IT IN 6-WEEKS."
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "editorialNew 400 italic",
+  "editorialNew 200",
+  "editorialNew Fallback normal",
+  "foundersGrotesk 500",
+  "foundersGrotesk 400",
+  "foundersGrotesk 300",
+  "foundersGrotesk Fallback normal",
+  "rasterGrotesk 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 8,
+  "canvas": 1,
+  "video": 3,
+  "libs": []
+ },
+ "pageHeight": 8356,
+ "mobilePageHeight": 9718,
+ "mobileOverflowX": false
+}

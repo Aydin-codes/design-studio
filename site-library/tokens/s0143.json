@@ -1,0 +1,174 @@
+{
+ "id": "s0143",
+ "url": "https://extension.textmode.art",
+ "capturedAt": "2026-12-11T05:28:37.823Z",
+ "finalUrl": "https://extension.textmode.art/",
+ "tokens": {
+  "title": "Textmode Overlay | Turn the web into textmode",
+  "body": "rgb(10, 10, 10)",
+  "cssVars": {
+   "--mobile-pager-height": "0px",
+   "--rail-clearance": "3rem",
+   "--panel-height": "calc(100svh - var(--tm-header-height) - var(--mobile-pager-height))",
+   "--panel-pad-block": "clamp(1.5rem, 4vh, 3rem)",
+   "--panel-gap": "clamp(.8rem, 2vh, 1.5rem)"
+  },
+  "textColors": [
+   [
+    "rgb(242, 242, 236)",
+    96
+   ],
+   [
+    "rgb(10, 10, 10)",
+    65
+   ],
+   [
+    "rgb(154, 154, 149)",
+    47
+   ],
+   [
+    "rgb(216, 216, 210)",
+    46
+   ],
+   [
+    "rgb(52, 52, 50)",
+    8
+   ],
+   [
+    "rgb(239, 73, 96)",
+    5
+   ],
+   [
+    "rgb(177, 18, 38)",
+    1
+   ],
+   [
+    "rgb(213, 42, 64)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(10, 10, 10)",
+    27
+   ],
+   [
+    "rgb(242, 242, 236)",
+    19
+   ],
+   [
+    "rgb(177, 18, 38)",
+    8
+   ],
+   [
+    "rgb(52, 52, 50)",
+    5
+   ],
+   [
+    "rgb(90, 90, 86)",
+    4
+   ],
+   [
+    "rgb(216, 216, 210)",
+    3
+   ],
+   [
+    "rgb(154, 154, 149)",
+    3
+   ],
+   [
+    "rgb(59, 59, 59)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Monogram Extended 400",
+    269
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    116
+   ],
+   [
+    "24px",
+    98
+   ],
+   [
+    "160px",
+    21
+   ],
+   [
+    "32px",
+    11
+   ],
+   [
+    "96px",
+    9
+   ],
+   [
+    "40px",
+    5
+   ],
+   [
+    "64px",
+    5
+   ],
+   [
+    "80px",
+    3
+   ],
+   [
+    "72px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    24
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Textmode Overlay | Turn the web into textmode",
+  "lang": "en",
+  "description": "Turn visible canvas and video elements into live ASCII art with Textmode Overlay. Free, open source, and processed locally in your browser.",
+  "h1": [
+   "TURN THE WEB\nINTO \nT\nE\nX\nT\nM\nO\nD\nE"
+  ],
+  "nav": [
+   "extension.textmode.art",
+   "HOW IT WORKS",
+   "FEATURES",
+   "PRIVACY",
+   "GITHUB ↗",
+   "INSTALL\n↗",
+   "HOW IT WORKS",
+   "FEATURES",
+   "PRIVACY",
+   "GITHUB ↗",
+   "01\nINTRO\n1 of 10",
+   "02\n2 of 10",
+   "03\n3 of 10",
+   "04\n4 of 10"
+  ]
+ },
+ "fontsLoaded": [
+  "Monogram Extended 400",
+  "Monogram Extended 400 italic"
+ ],
+ "motionHints": {
+  "runningAnimations": 40,
+  "canvas": 6,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 8460,
+ "mobilePageHeight": 7519,
+ "mobileOverflowX": false
+}

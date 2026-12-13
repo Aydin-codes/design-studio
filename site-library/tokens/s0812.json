@@ -1,0 +1,186 @@
+{
+ "id": "s0812",
+ "url": "https://inmysho.es",
+ "capturedAt": "2026-12-11T05:44:57.403Z",
+ "finalUrl": "https://inmysho.es/",
+ "tokens": {
+  "title": "In My Shoes - Iconic Pieces. New Chapters.",
+  "body": "rgb(237, 237, 237)",
+  "cssVars": {
+   "--brm": "1"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    74
+   ],
+   [
+    "rgb(66, 67, 91)",
+    35
+   ],
+   [
+    "rgb(130, 136, 255)",
+    27
+   ],
+   [
+    "rgb(0, 0, 0)",
+    7
+   ],
+   [
+    "rgb(101, 102, 134)",
+    4
+   ],
+   [
+    "rgb(0, 10, 255)",
+    1
+   ],
+   [
+    "rgb(225, 226, 255)",
+    1
+   ],
+   [
+    "rgb(187, 190, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(237, 237, 237)",
+    1
+   ],
+   [
+    "rgb(8, 14, 221)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.18)",
+    1
+   ],
+   [
+    "rgb(20, 30, 255)",
+    1
+   ],
+   [
+    "rgb(0, 7, 191)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgb(0, 60, 200)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "PPNeueMontreal-Regular 400",
+    98
+   ],
+   [
+    "PPNeueMontreal-Medium 400",
+    48
+   ],
+   [
+    "Arial 400",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    63
+   ],
+   [
+    "18px",
+    34
+   ],
+   [
+    "11.48px",
+    31
+   ],
+   [
+    "16px",
+    11
+   ],
+   [
+    "15px",
+    9
+   ],
+   [
+    "10px",
+    1
+   ],
+   [
+    "12px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "16px",
+    51
+   ],
+   [
+    "22px",
+    2
+   ],
+   [
+    "10px",
+    2
+   ],
+   [
+    "28px",
+    1
+   ],
+   [
+    "26px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.1) 0px 0px 100px 0px",
+    2
+   ]
+  ],
+  "fontLinks": [
+   "https://inmysho.es/css/font/PPNeueMontreal-Regular.woff2",
+   "https://inmysho.es/css/font/PPNeueMontreal-Bold.woff2",
+   "https://inmysho.es/css/font/PPNeueMontreal-Light.woff2",
+   "https://inmysho.es/css/font/font.css"
+  ]
+ },
+ "meta": {
+  "title": "In My Shoes - Iconic Pieces. New Chapters.",
+  "lang": "it",
+  "description": "My personal clothes collection is looking for new owners. Browse my jackets, tees, hoodies, shirts, pants, shoes, sunglasses, hats, bags.",
+  "h1": [],
+  "nav": [
+   "home",
+   "about",
+   "drops",
+   "cart(0)"
+  ]
+ },
+ "fontsLoaded": [
+  "PPNeueMontreal-Regular normal",
+  "PPNeueMontreal-Medium 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": [
+   "gsap"
+  ]
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

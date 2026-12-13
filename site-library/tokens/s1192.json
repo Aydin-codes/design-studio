@@ -1,0 +1,318 @@
+{
+ "id": "s1192",
+ "url": "https://shikobeauty.com",
+ "capturedAt": "2026-12-11T05:54:09.672Z",
+ "finalUrl": "https://shikobeauty.com/",
+ "tokens": {
+  "title": "Shikō Beauty | Japanese Skincare & Beauty Brands – Shikō Beauty Collective",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--animation-nav": ".5s cubic-bezier(.6, 0, .4, 1)",
+   "--animation-default": ".5s cubic-bezier(.3, 1, .3, 1)",
+   "--animation-fast": ".3s cubic-bezier(.7, 0, .3, 1)",
+   "--transform-origin-start": "left",
+   "--transform-origin-end": "right",
+   "--duration-default": "200ms",
+   "--duration-image": "1000ms",
+   "--font-body-family": "\"DM Sans\", sans-serif",
+   "--font-body-style": "normal",
+   "--font-body-weight": "400",
+   "--font-body-weight-bolder": "500",
+   "--font-body-weight-bold": "700",
+   "--font-body-size": "1.6rem",
+   "--font-body-line-height": "1.625",
+   "--font-heading-family": "\"DM Sans\", sans-serif",
+   "--font-heading-style": "normal",
+   "--font-heading-weight": "400",
+   "--font-heading-letter-spacing": "0.0em",
+   "--font-heading-transform": "none",
+   "--font-heading-scale": "1.0",
+   "--font-heading-mobile-scale": "0.8",
+   "--font-hd1-transform": "none",
+   "--font-subheading-family": "\"DM Sans\", sans-serif",
+   "--font-subheading-weight": "500",
+   "--font-subheading-scale": "1.12",
+   "--font-subheading-transform": "capitalize",
+   "--font-subheading-letter-spacing": "0.0em",
+   "--font-navigation-family": "\"DM Sans\", sans-serif",
+   "--font-navigation-weight": "500",
+   "--navigation-transform": "none",
+   "--font-button-family": "\"DM Sans\", sans-serif",
+   "--font-hero-button-family": "\"Nunito Sans\", sans-serif",
+   "--font-button-weight": "500",
+   "--buttons-letter-spacing": "0.0em",
+   "--buttons-transform": "capitalize",
+   "--buttons-height": "4.8rem",
+   "--buttons-border-width": "1px",
+   "--inputs-border-width": "1px",
+   "--font-pcard-title-family": "\"DM Sans\", sans-serif",
+   "--font-pcard-title-style": "normal",
+   "--font-pcard-title-weight": "500",
+   "--font-pcard-title-scale": "1.12",
+   "--font-pcard-title-transform": "none",
+   "--font-hd1-size": "6.0rem",
+   "--font-hd2-size": "4.8rem",
+   "--font-hd3-size": "3.6rem",
+   "--font-h1-size": "calc(var(--font-heading-scale) * 4rem)",
+   "--font-h2-size": "calc(var(--font-heading-scale) * 3.2rem)",
+   "--font-h3-size": "calc(var(--font-heading-scale) * 2.8rem)",
+   "--font-h4-size": "calc(var(--font-heading-scale) * 2.2rem)",
+   "--font-h5-size": "calc(var(--font-heading-scale) * 1.8rem)",
+   "--font-h6-size": "calc(var(--font-heading-scale) * 1.6rem)",
+   "--font-subheading-size": "calc(var(--font-subheading-scale) * var(--font-body-size))",
+   "--font-pcard-title-size": "calc(var(--font-pcard-title-scale) * var(--font-body-size))",
+   "--color-badge-sale": "#D63A2F",
+   "--color-badge-sale-text": "#FFFFFF",
+   "--color-badge-soldout": "#A5A4AB",
+   "--color-badge-soldout-text": "#FFFFFF",
+   "--color-badge-hot": "#6C69DE",
+   "--color-badge-hot-text": "#FFFFFF",
+   "--color-badge-new": "#559B60",
+   "--color-badge-new-text": "#FFFFFF",
+   "--color-cart-bubble": "#D63A2F",
+   "--color-keyboard-focus": "11 97 205",
+   "--buttons-radius": "2.4rem",
+   "--inputs-radius": "2.4rem",
+   "--textareas-radius": "1.6rem",
+   "--blocks-radius": "2.0rem",
+   "--blocks-radius-mobile": "1.6rem",
+   "--small-blocks-radius": "0.6rem",
+   "--medium-blocks-radius": "1.0rem",
+   "--pcard-radius": "0.0rem",
+   "--pcard-inner-radius": "0.0rem",
+   "--badges-radius": "0.0rem",
+   "--page-width": "1080px",
+   "--page-width-margin": "0rem",
+   "--header-padding-bottom": "4rem",
+   "--header-padding-bottom-mobile": "3.2rem",
+   "--header-padding-bottom-large": "6rem",
+   "--header-padding-bottom-large-lg": "4rem",
+   "--swiper-theme-color": "#007aff",
+   "--swiper-navigation-size": "4.8rem",
+   "--page-padding": "1.5rem",
+   "--color-swiper-controls": "var(--color-foreground)",
+   "--swiper-navigation-icon-size": "2rem",
+   "--swiper-navigation-offset-x": "2.4rem",
+   "--swiper-pagination-bullet-size": "1rem",
+   "--swiper-pagination-bullet-horizontal-gap": ".6rem",
+   "--swiper-pagination-bullet-vertical-gap": ".6rem"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    250
+   ],
+   [
+    "rgb(255, 255, 255)",
+    58
+   ],
+   [
+    "rgba(0, 0, 0, 0.75)",
+    51
+   ],
+   [
+    "rgba(0, 0, 0, 0.6)",
+    36
+   ],
+   [
+    "rgb(98, 98, 98)",
+    6
+   ],
+   [
+    "rgb(214, 58, 47)",
+    5
+   ],
+   [
+    "rgb(102, 102, 102)",
+    4
+   ],
+   [
+    "rgb(31, 31, 31)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    57
+   ],
+   [
+    "rgb(246, 246, 246)",
+    31
+   ],
+   [
+    "rgba(0, 0, 0, 0.03)",
+    14
+   ],
+   [
+    "rgb(233, 233, 233)",
+    14
+   ],
+   [
+    "rgb(0, 0, 0)",
+    11
+   ],
+   [
+    "rgb(214, 58, 47)",
+    5
+   ],
+   [
+    "rgb(108, 105, 222)",
+    3
+   ],
+   [
+    "rgb(232, 220, 208)",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "DM Sans 400",
+    195
+   ],
+   [
+    "DM Sans 700",
+    156
+   ],
+   [
+    "DM Sans 500",
+    64
+   ],
+   [
+    "Optima 400",
+    4
+   ],
+   [
+    "optima 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    216
+   ],
+   [
+    "22px",
+    59
+   ],
+   [
+    "13.6px",
+    51
+   ],
+   [
+    "14.4px",
+    34
+   ],
+   [
+    "17.92px",
+    17
+   ],
+   [
+    "18px",
+    15
+   ],
+   [
+    "28px",
+    9
+   ],
+   [
+    "19.2px",
+    6
+   ],
+   [
+    "32px",
+    4
+   ],
+   [
+    "60px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "20px",
+    36
+   ],
+   [
+    "50%",
+    36
+   ],
+   [
+    "24px",
+    32
+   ],
+   [
+    "6px",
+    10
+   ],
+   [
+    "0px 0px 20px 20px",
+    4
+   ],
+   [
+    "2px",
+    3
+   ],
+   [
+    "130px",
+    2
+   ],
+   [
+    "46.08px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.shopifycdn.com/",
+   "https://shikobeauty.com/cdn/fonts/dm_sans/dmsans_n4.ec80bd4dd7e1a334c969c265873491ae56018d72.woff2",
+   "https://shikobeauty.com/cdn/fonts/dm_sans/dmsans_n4.ec80bd4dd7e1a334c969c265873491ae56018d72.woff2",
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600&display=swap",
+   "https://cdn.rebuyengine.com/onsite/css/fontawesome-embed.3422a4cc844b1c79fe87.min.css",
+   "https://fonts.googleapis.com/css?family=Open%20Sans:300,400,700,bold,normal"
+  ]
+ },
+ "meta": {
+  "title": "Shikō Beauty | Japanese Skincare & Beauty Brands – Shikō Beauty Collective",
+  "lang": "en",
+  "description": "Discover unique Japanese skincare and beauty brands curated for the U.S. Shop CO2 gel masks, sake skincare, ceramide care, and more. Fast U.S. shipping.",
+  "h1": [],
+  "nav": [
+   "Start Here",
+   "Bestsellers",
+   "Our Story",
+   "Log in",
+   "Cart",
+   "All Products",
+   "Bestsellers",
+   "Gift Collection",
+   "J-Beauty Bundles",
+   "Face Wash",
+   "Emulsion Skincare",
+   "Face Serums",
+   "Face Creams",
+   "Moisturizers"
+  ]
+ },
+ "fontsLoaded": [
+  "DM Sans 400",
+  "DM Sans 400 italic",
+  "DM Sans 500",
+  "DM Sans 700",
+  "swiper-icons 400",
+  "GTStandard-M 450",
+  "GTStandard-M 600"
+ ],
+ "motionHints": {
+  "runningAnimations": 3,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 8589,
+ "mobilePageHeight": 7722,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,217 @@
+{
+ "id": "s0963",
+ "url": "https://www.ousmaneballondor.fr",
+ "capturedAt": "2026-12-11T05:48:29.513Z",
+ "finalUrl": "https://www.ousmaneballondor.fr/",
+ "tokens": {
+  "title": "Ousmane Dembélé - Né Pour Briller",
+  "body": "rgb(255, 252, 245)",
+  "cssVars": {
+   "--offwhite": "#fffcf5",
+   "--black": "#0d0d0d",
+   "--color-neutral-300": "#e3e1de",
+   "--color-primary": "#ff4c24",
+   "--white": "white",
+   "--color-success": "#0ba954",
+   "--gold": "#c1b28b",
+   "--color-neutral-600": "#2c2c2c",
+   "--rennes": "#610505",
+   "--dortmund": "#ffd400",
+   "--bleu-barca": "#05192e",
+   "--bleupsg": "#091a34",
+   "--barca": "#590d20",
+   "--psg": "#aa2221",
+   "--evreux": "#981616",
+   "--transparent": "#fffcf500",
+   "--color-neutral-200": "#efeeec",
+   "--color-neutral-400": "#cbc8c5",
+   "--color-neutral-500": "#818180",
+   "--color-neutral-700": "#1f1f1f",
+   "--color-neutral-800": "#131313",
+   "--color-neutral-900": "#000000",
+   "--color-error": "var(--color-primary)",
+   "--gap": "2em",
+   "--section-padding": "calc(3.5em + (var(--gap) * 2))",
+   "--container-padding": "2em",
+   "--header-height": "calc(1.5em + (var(--gap) * 2))",
+   "--size": "0px",
+   "--color-light": "var(--color-neutral-200)",
+   "--color-dark": "var(--color-neutral-800)",
+   "--color-neutral-100": "#ffffff",
+   "--color-white": "var(--color-neutral-100)",
+   "--color-black": "var(--color-neutral-900)",
+   "--cubic-default": "cubic-bezier(0.65, 0.05, 0, 1)",
+   "--duration-default": "0.735s",
+   "--animation-default": "var(--duration-default) var(--cubic-default)",
+   "--footer-height": "calc(2.785em + (var(--gap) * 2))"
+  },
+  "textColors": [
+   [
+    "rgb(255, 252, 245)",
+    64
+   ],
+   [
+    "rgb(13, 13, 13)",
+    64
+   ],
+   [
+    "rgb(255, 255, 255)",
+    30
+   ],
+   [
+    "rgb(152, 22, 22)",
+    29
+   ],
+   [
+    "rgb(89, 13, 32)",
+    29
+   ],
+   [
+    "rgb(170, 34, 33)",
+    27
+   ],
+   [
+    "rgba(255, 252, 245, 0)",
+    14
+   ],
+   [
+    "rgb(202, 43, 43)",
+    8
+   ]
+  ],
+  "backgrounds": [
+   [
+    "",
+    10
+   ],
+   [
+    "rgb(97, 5, 5)",
+    3
+   ],
+   [
+    "rgb(255, 212, 0)",
+    3
+   ],
+   [
+    "rgb(5, 25, 46)",
+    3
+   ],
+   [
+    "rgb(9, 26, 52)",
+    3
+   ],
+   [
+    "rgb(13, 13, 13)",
+    2
+   ],
+   [
+    "rgb(255, 252, 245)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Being 500",
+    190
+   ],
+   [
+    "Doner 200",
+    41
+   ],
+   [
+    "Doner 900",
+    25
+   ],
+   [
+    "Doner 400",
+    10
+   ],
+   [
+    "Networkfreeversion 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "135px",
+    143
+   ],
+   [
+    "27px",
+    41
+   ],
+   [
+    "7.2px",
+    25
+   ],
+   [
+    "72px",
+    23
+   ],
+   [
+    "270px",
+    14
+   ],
+   [
+    "316.8px",
+    10
+   ],
+   [
+    "10.8px",
+    10
+   ],
+   [
+    "20px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    10
+   ],
+   [
+    "50%",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    10
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Ousmane Dembélé - Né Pour Briller",
+  "lang": "",
+  "description": "From Évreux to PSG via Rennes, Dortmund & Barcelona. Explore Ousmane Dembélé's remarkable football career with 373 matches, 103 goals & 81 assists.",
+  "h1": [],
+  "nav": [
+   "ÉVREUX",
+   "STADE RENNAIS",
+   "BORRUSSIA DORTMUND",
+   "FC BARCELONE",
+   "PARIS SAINT GERMAIN"
+  ]
+ },
+ "fontsLoaded": [
+  "Being 900",
+  "Doner 500",
+  "Doner 900",
+  "Doner 200"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 3,
+  "video": 14,
+  "libs": [
+   "gsap",
+   "ScrollTrigger"
+  ]
+ },
+ "pageHeight": 40610,
+ "mobilePageHeight": 26822,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,97 @@
+{
+ "id": "s1006",
+ "url": "http://www.moaa.co.nz",
+ "capturedAt": "2026-12-11T05:49:33.391Z",
+ "finalUrl": "https://www.moaa.co.nz/",
+ "tokens": {
+  "title": "MOAA Architects",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(153, 153, 153, 0)",
+    1
+   ],
+   [
+    "rgb(111, 108, 88)",
+    1
+   ],
+   [
+    "rgb(126, 119, 84)",
+    1
+   ],
+   [
+    "rgb(17, 17, 15)",
+    1
+   ],
+   [
+    "rgb(160, 182, 203)",
+    1
+   ],
+   [
+    "rgb(131, 144, 124)",
+    1
+   ],
+   [
+    "rgb(155, 156, 157)",
+    1
+   ],
+   [
+    "rgb(145, 142, 139)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "brandon-grotesque 500",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "23px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [
+   [
+    "rgb(0, 0, 0) 0px 0px 0px 0px",
+    12
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "MOAA Architects",
+  "lang": "en-US",
+  "description": "MOAA is a Hamilton and Christchurch based studio of architectural professionals driven by an ethos to deliver progressive projects for ambitious clients, both in New Zealand and abroad.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Archivo 400",
+  "neuzeit-grotesk 300",
+  "neuzeit-grotesk 400",
+  "neuzeit-grotesk 700",
+  "freight-sans-pro 500",
+  "brandon-grotesque 500",
+  "futura-pt 300",
+  "futura-pt 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,183 @@
+{
+ "id": "s0748",
+ "url": "https://www.chutnify.com",
+ "capturedAt": "2026-12-11T05:43:24.315Z",
+ "finalUrl": "https://www.chutnify.com/",
+ "tokens": {
+  "title": "Chutnify",
+  "body": "rgb(243, 238, 214)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(252, 242, 224)",
+    70
+   ],
+   [
+    "rgb(222, 174, 31)",
+    37
+   ],
+   [
+    "rgb(0, 0, 0)",
+    6
+   ],
+   [
+    "rgb(0, 70, 83)",
+    4
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(199, 104, 12, 0.5)",
+    31
+   ],
+   [
+    "rgb(18, 85, 109)",
+    15
+   ],
+   [
+    "rgb(252, 242, 224)",
+    6
+   ],
+   [
+    "rgba(252, 242, 224, 0.7)",
+    2
+   ],
+   [
+    "rgb(36, 92, 114)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "PT Mono 400",
+    43
+   ],
+   [
+    "dx-nacky-free-personal-use-0g921c 300",
+    36
+   ],
+   [
+    "PT Sans 400",
+    20
+   ],
+   [
+    "PT Mono 700",
+    8
+   ],
+   [
+    "Arial 400",
+    4
+   ],
+   [
+    "dx-nacky-free-personal-use-0g921c 700",
+    4
+   ],
+   [
+    "dx-nacky-free-personal-use-0g921c 400",
+    2
+   ],
+   [
+    "dx-nacky-free-personal-use-0g921c 500",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13.728px",
+    43
+   ],
+   [
+    "43.104px",
+    32
+   ],
+   [
+    "15.456px",
+    20
+   ],
+   [
+    "18.912px",
+    11
+   ],
+   [
+    "32.736px",
+    4
+   ],
+   [
+    "13px",
+    2
+   ],
+   [
+    "50.4px",
+    2
+   ],
+   [
+    "18px",
+    2
+   ],
+   [
+    "10px",
+    1
+   ],
+   [
+    "40.32px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "300px",
+    20
+   ],
+   [
+    "50px",
+    6
+   ],
+   [
+    "10px",
+    4
+   ],
+   [
+    "48px 48px 0px 0px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.27) 0px 18px 42px 0px",
+    2
+   ]
+  ],
+  "fontLinks": [
+   "https://widget.letsumai.com/dist/fonts/inter/inter.css"
+  ]
+ },
+ "meta": {
+  "title": "Chutnify",
+  "lang": "es-ES",
+  "description": "",
+  "h1": [
+   "A Family of Chutnify Restaurants",
+   "Behind the Brand•Behind the Brand•Behind the Brand•Behind the Brand•Behind the Brand•Behind the Brand•Behind the Brand•Behind the Brand\nBehind the Brand •",
+   "Our Restaurants•Our Restaurants•Our Restaurants•Our Restaurants•Our Restaurants•Our Restaurants•Our Restaurants•Our Restaurants\nOur Restaurants •"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "PT Sans 400",
+  "PT Mono 400",
+  "dx-nacky-free-personal-use-0g921c 300"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 6,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 5351,
+ "mobilePageHeight": 5871,
+ "mobileOverflowX": false
+}

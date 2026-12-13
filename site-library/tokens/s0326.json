@@ -1,0 +1,99 @@
+{
+ "id": "s0326",
+ "url": "https://jakubjakubik.com",
+ "capturedAt": "2026-12-11T05:33:49.871Z",
+ "finalUrl": "https://jakubjakubik.com/",
+ "tokens": {
+  "title": "Jakub Jakubik",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--text": "#111",
+   "--background": "#fff",
+   "--secondary": "#aaa",
+   "--button": "hsla(0,0%,94%,.8)",
+   "--border": "#eee",
+   "--background-media": "hsla(0,0%,100%,.8)",
+   "--placeholder": "#f5f5f5"
+  },
+  "textColors": [
+   [
+    "rgb(17, 17, 17)",
+    7
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(240, 240, 240, 0.8)",
+    4
+   ],
+   [
+    "rgba(255, 255, 255, 0.8)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "neue-haas-grotesk-text 400",
+    6
+   ],
+   [
+    "neue-haas-grotesk-text 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    5
+   ],
+   [
+    "18px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    4
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Jakub Jakubik",
+  "lang": "en",
+  "description": "Jakub Jakubik is an Independent Designer and Developer based in Poland. Creating websites that combine aesthetics, functionality and performance.",
+  "h1": [
+   "( JJ )"
+  ],
+  "nav": [
+   "( JJ )",
+   "INDEX OF WORK",
+   "INFORMATION",
+   "EMAIL",
+   "INSTAGRAM"
+  ]
+ },
+ "fontsLoaded": [
+  "neue-haas-grotesk-text 400",
+  "neue-haas-grotesk-text 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

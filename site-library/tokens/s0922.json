@@ -1,0 +1,128 @@
+{
+ "id": "s0922",
+ "url": "https://ogfeed.com",
+ "capturedAt": "2026-12-11T05:47:37.646Z",
+ "finalUrl": "https://ogfeed.com/",
+ "tokens": {
+  "title": "OG Feed – The ultimate OG image gallery",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--scroll-bar-w": "-2px",
+   "--mobile-container-width": "88%",
+   "--nectar-accent-color": "#000000",
+   "--nectar-extra-color-1": "#ff63e7",
+   "--nectar-extra-color-2": "#2AC4EA",
+   "--nectar-extra-color-3": "#333333",
+   "--nectar-bg-color": "#ffffff",
+   "--header-nav-height": "46px",
+   "--nectar-border-thickness": "2px",
+   "--wp--style--root--padding-left": "45px",
+   "--wp--style--root--padding-right": "45px",
+   "--container-padding": "45px",
+   "--nectar-resp-container-padding": "45px",
+   "--container-width": "1680px",
+   "--nectar-border-radius": "0"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    170
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    6
+   ],
+   [
+    "rgb(0, 0, 0)",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.04)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.25)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "dm-mono 400",
+    171
+   ]
+  ],
+  "fontSizes": [
+   [
+    "11px",
+    170
+   ],
+   [
+    "12px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    32
+   ],
+   [
+    "5px",
+    2
+   ],
+   [
+    "4px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://ogfeed.com/wp-content/themes/salient/css/fonts/icomoon.woff?v=1.6",
+   "https://ogfeed.com/paste/media/useanyfont/uaf.css",
+   "https://ogfeed.com/wp-content/themes/salient/css/font-awesome.min.css"
+  ]
+ },
+ "meta": {
+  "title": "OG Feed – The ultimate OG image gallery",
+  "lang": "en-US",
+  "description": "",
+  "h1": [
+   "OG IMAGES"
+  ],
+  "nav": [
+   "OG FEED",
+   "Menu",
+   "GALLERIES",
+   "TOPICS",
+   "COLORS",
+   "DIRECTORY",
+   "SUBMIT",
+   "Galleries",
+   "Topics",
+   "Colors",
+   "Directory",
+   "Submit",
+   "Home",
+   "OG Image Gallery"
+  ]
+ },
+ "fontsLoaded": [
+  "dm-mono 400",
+  "icomoon 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 2689,
+ "mobilePageHeight": 9229,
+ "mobileOverflowX": false
+}

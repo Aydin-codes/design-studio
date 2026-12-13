@@ -1,0 +1,98 @@
+{
+ "id": "s0562",
+ "url": "http://torquetorque.net",
+ "capturedAt": "2026-12-11T05:39:29.874Z",
+ "finalUrl": "https://torquetorque.net/",
+ "tokens": {
+  "title": "Torque Editions",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(17, 17, 17)",
+    14
+   ],
+   [
+    "rgb(153, 153, 153)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    26
+   ],
+   [
+    "rgb(17, 17, 17)",
+    2
+   ],
+   [
+    "rgb(248, 248, 248)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "PxGroteskRegular 400",
+    18
+   ]
+  ],
+  "fontSizes": [
+   [
+    "22px",
+    14
+   ],
+   [
+    "15px",
+    2
+   ],
+   [
+    "84px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "100px",
+    2
+   ],
+   [
+    "2px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.08) 0px 0px 30px 0px",
+    26
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Torque Editions",
+  "lang": "",
+  "description": "An itinerant publisher and curatorial platform, producing books, events and exhibitions focused on themes of mind, language and technology. Founded in 2014 by Nathan Jones and Sam Skinner.",
+  "h1": [
+   "Torque Editions",
+   "Home"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "PxGroteskRegular normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

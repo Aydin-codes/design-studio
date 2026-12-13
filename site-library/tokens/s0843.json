@@ -1,0 +1,87 @@
+{
+ "id": "s0843",
+ "url": "https://wholefestival.com",
+ "capturedAt": "2026-12-11T05:45:52.048Z",
+ "finalUrl": "https://www.wholefestival.com/de-en",
+ "tokens": {
+  "title": "WHOLE Germany Germany",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--foreground": "#191818",
+   "--background": "#ffffff",
+   "--mobile-header-height": "102px"
+  },
+  "textColors": [
+   [
+    "rgb(146, 0, 251)",
+    16
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgb(146, 0, 251)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "ebGaramondRegular 400",
+    17
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    17
+   ]
+  ],
+  "radii": [
+   [
+    "24px",
+    11
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "WHOLE Germany Germany",
+  "lang": "en-DE",
+  "description": "WHOLE Germany, July 30th to August 2nd 2027",
+  "h1": [
+   "WHOLE FESTIVAL GERMANY"
+  ],
+  "nav": [
+   "TICKETS",
+   "FAQS & GUIDES",
+   "MERCH",
+   "CONTACT & LEGAL",
+   "INSTAGRAM",
+   "TELEGRAM",
+   "SOUNDCLOUD",
+   "TIKTOK",
+   "NEWSLETTER",
+   "DEUTSCH"
+  ]
+ },
+ "fontsLoaded": [
+  "ebGaramondRegular normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

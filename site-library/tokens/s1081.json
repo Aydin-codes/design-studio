@@ -1,0 +1,198 @@
+{
+ "id": "s1081",
+ "url": "https://frequencybreathwork.com",
+ "capturedAt": "2026-12-11T05:51:14.846Z",
+ "finalUrl": "https://frequencybreathwork.com/",
+ "tokens": {
+  "title": "Frequency Breathwork",
+  "body": "rgb(242, 239, 233)",
+  "cssVars": {
+   "--background": "#f2efe9",
+   "--gray": "#474747",
+   "--white": "#f1f1f1",
+   "--black": "#242424",
+   "--biege": "#dfd7c9",
+   "--plyr-color-main": "var(--colors--player-color)"
+  },
+  "textColors": [
+   [
+    "rgb(71, 71, 71)",
+    123
+   ],
+   [
+    "rgb(36, 36, 36)",
+    28
+   ],
+   [
+    "rgb(242, 239, 233)",
+    24
+   ],
+   [
+    "rgb(241, 241, 241)",
+    21
+   ],
+   [
+    "rgb(223, 215, 201)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(36, 36, 36)",
+    20
+   ],
+   [
+    "rgb(204, 192, 168)",
+    16
+   ],
+   [
+    "rgb(241, 241, 241)",
+    14
+   ],
+   [
+    "rgb(242, 239, 233)",
+    13
+   ],
+   [
+    "rgb(240, 240, 240)",
+    13
+   ],
+   [
+    "rgb(255, 255, 255)",
+    8
+   ],
+   [
+    "rgb(223, 215, 200)",
+    3
+   ],
+   [
+    "rgb(223, 215, 201)",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "Aime 300",
+    68
+   ],
+   [
+    "Neue Montreal 400",
+    55
+   ],
+   [
+    "Aime 400",
+    53
+   ],
+   [
+    "Neue Montreal 500",
+    21
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12.96px",
+    81
+   ],
+   [
+    "18.72px",
+    29
+   ],
+   [
+    "12.24px",
+    21
+   ],
+   [
+    "15.84px",
+    12
+   ],
+   [
+    "17.28px",
+    8
+   ],
+   [
+    "20.16px",
+    8
+   ],
+   [
+    "14.4px",
+    7
+   ],
+   [
+    "11.52px",
+    5
+   ],
+   [
+    "33.12px",
+    5
+   ],
+   [
+    "21.6px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "100%",
+    31
+   ],
+   [
+    "6px",
+    29
+   ],
+   [
+    "4px",
+    15
+   ],
+   [
+    "5px",
+    15
+   ],
+   [
+    "8px",
+    8
+   ],
+   [
+    "50%",
+    8
+   ],
+   [
+    "3px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/css?family=Playfair+Display:400regular"
+  ]
+ },
+ "meta": {
+  "title": "Frequency Breathwork",
+  "lang": "en-US",
+  "description": "Clinically-proven breathwork to reduce PTSD, anxiety & depression. Guided app, NYC classes & teacher training. Regulate your nervous system naturally.",
+  "h1": [
+   "HEALING BEGINS\nWITH THE BREATH",
+   "Session reflections",
+   "Blog"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Aime 300",
+  "Neue Montreal 500",
+  "Neue Montreal 400",
+  "Playfair Display 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 1,
+  "video": 14,
+  "libs": [
+   "gsap",
+   "Lenis",
+   "ScrollTrigger"
+  ]
+ },
+ "pageHeight": 14288,
+ "mobilePageHeight": 16934,
+ "mobileOverflowX": false
+}

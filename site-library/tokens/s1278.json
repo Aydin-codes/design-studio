@@ -1,0 +1,148 @@
+{
+ "id": "s1278",
+ "url": "https://superfriendly.com",
+ "capturedAt": "2026-12-11T05:56:44.375Z",
+ "finalUrl": "https://superfriendly.com/",
+ "tokens": {
+  "title": "SuperFriendly",
+  "body": "rgb(234, 234, 227)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    197
+   ],
+   [
+    "rgb(234, 234, 227)",
+    140
+   ],
+   [
+    "rgb(42, 42, 42)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(234, 234, 227)",
+    23
+   ],
+   [
+    "rgb(246, 255, 145)",
+    2
+   ],
+   [
+    "rgb(125, 232, 136)",
+    2
+   ],
+   [
+    "rgb(42, 42, 42)",
+    2
+   ],
+   [
+    "rgb(42, 125, 250)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Sombra DEMO Regular 400",
+    156
+   ],
+   [
+    "Sombra DEMO Medium 400",
+    106
+   ],
+   [
+    "Sombra DEMO Bold 400",
+    48
+   ],
+   [
+    "Ronzino Regular 400",
+    30
+   ],
+   [
+    "Ronzino 500",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "30px",
+    190
+   ],
+   [
+    "40px",
+    105
+   ],
+   [
+    "20px",
+    31
+   ],
+   [
+    "16px",
+    7
+   ],
+   [
+    "18px",
+    3
+   ],
+   [
+    "19px",
+    3
+   ],
+   [
+    "12px",
+    2
+   ],
+   [
+    "56px",
+    1
+   ],
+   [
+    "24px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    5
+   ],
+   [
+    "50px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "SuperFriendly",
+  "lang": "en",
+  "description": "We work with organizations to evolve their product practices and design systems through a combination of design, engineering, coaching, and hands-on collaboration.",
+  "h1": [
+   "We’re a collective of senior experts who have built products, design systems, and design orgs at the world’s best companies."
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Sombra DEMO Bold normal",
+  "Sombra DEMO Regular normal",
+  "Ronzino Regular normal",
+  "Sombra DEMO Medium normal",
+  "Ronzino 500",
+  "Sombra DEMO Bold Placeholder normal",
+  "Sombra DEMO Regular Placeholder normal",
+  "Ronzino Regular Placeholder normal",
+  "Sombra DEMO Medium Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 4043,
+ "mobilePageHeight": 4683,
+ "mobileOverflowX": false
+}

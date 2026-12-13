@@ -1,0 +1,156 @@
+{
+ "id": "s0698",
+ "url": "http://www.mezcalbuenviaje.com/eng.html",
+ "capturedAt": "2026-12-11T05:42:17.674Z",
+ "finalUrl": "https://www.mezcalbuenviaje.com/",
+ "tokens": {
+  "title": "Cultura y narrativas del juego online contemporáneo",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--magazine-red": "#dc2626",
+   "--magazine-dark-red": "#b91c1c",
+   "--magazine-black": "#111827",
+   "--magazine-dark": "#1f2937",
+   "--magazine-gray": "#4b5563",
+   "--magazine-light": "#f3f4f6",
+   "--magazine-white": "#ffffff",
+   "--magazine-yellow": "#fbbf24",
+   "--magazine-blue": "#2563eb",
+   "--shadow-magazine": "0 4px 20px rgba(220, 38, 38, 0.15)",
+   "--shadow-deep": "0 8px 40px rgba(0, 0, 0, 0.2)",
+   "--shadow-text": "2px 2px 4px rgba(0, 0, 0, 0.3)",
+   "--font-primary": "\"Oswald\", sans-serif",
+   "--font-secondary": "\"Lora\", serif"
+  },
+  "textColors": [
+   [
+    "rgb(17, 24, 39)",
+    44
+   ],
+   [
+    "rgb(75, 85, 99)",
+    43
+   ],
+   [
+    "rgb(255, 255, 255)",
+    8
+   ],
+   [
+    "rgb(0, 0, 238)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    11
+   ],
+   [
+    "rgb(243, 244, 246)",
+    6
+   ],
+   [
+    "rgb(31, 41, 55)",
+    4
+   ],
+   [
+    "rgb(17, 24, 39)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Oswald 700",
+    46
+   ],
+   [
+    "Lora 400",
+    45
+   ],
+   [
+    "Oswald 600",
+    5
+   ],
+   [
+    "Lora 500",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "17.6px",
+    45
+   ],
+   [
+    "32px",
+    33
+   ],
+   [
+    "64px",
+    11
+   ],
+   [
+    "14.4px",
+    4
+   ],
+   [
+    "35.2px",
+    1
+   ],
+   [
+    "80px",
+    1
+   ],
+   [
+    "20.8px",
+    1
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.2) 0px 8px 40px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Cultura y narrativas del juego online contemporáneo",
+  "lang": "es",
+  "description": "Exploración profunda de las narrativas, identidades y dinámicas culturales que definen la experiencia del juego online y los casinos virtuales.",
+  "h1": [
+   "CULTURA Y NARRATIVAS DEL JUEGO ONLINE"
+  ],
+  "nav": [
+   "WWW.MEZCALBUENVIAJE.COM",
+   "INICIO",
+   "CONTÁCTANOS"
+  ]
+ },
+ "fontsLoaded": [
+  "Lora 400",
+  "Lora 500",
+  "Oswald 400",
+  "Oswald 600",
+  "Oswald 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 19361,
+ "mobilePageHeight": 32150,
+ "mobileOverflowX": false
+}

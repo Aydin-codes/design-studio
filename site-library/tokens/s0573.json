@@ -1,0 +1,95 @@
+{
+ "id": "s0573",
+ "url": "http://pmagazine.co",
+ "capturedAt": "2026-12-11T05:39:44.070Z",
+ "finalUrl": "http://pmagazine.co/",
+ "tokens": {
+  "title": "P Magazine",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    301
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    7
+   ],
+   [
+    "rgb(255, 198, 0)",
+    1
+   ],
+   [
+    "rgb(53, 211, 47)",
+    1
+   ],
+   [
+    "rgb(255, 127, 65)",
+    1
+   ],
+   [
+    "rgb(223, 212, 200)",
+    1
+   ],
+   [
+    "rgb(236, 0, 9)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Times New Roman 400",
+    285
+   ],
+   [
+    "Nimbus Sans P OT 700",
+    16
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    279
+   ],
+   [
+    "18px",
+    16
+   ],
+   [
+    "14px",
+    6
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "P Magazine",
+  "lang": "",
+  "description": "P MAGAZINE is a hardcover manifestation of beauty, sensuality and human nature.",
+  "h1": [],
+  "nav": [
+   "P MAGAZINE",
+   "ABOUT",
+   "SHOP",
+   "INSTAGRAM",
+   "EMAIL"
+  ]
+ },
+ "fontsLoaded": [
+  "Nimbus Sans P OT bold"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 6255,
+ "mobilePageHeight": 40437,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,123 @@
+{
+ "id": "s1067",
+ "url": "https://520w28.artmilitonian.com",
+ "capturedAt": "2026-12-11T05:50:53.483Z",
+ "finalUrl": "https://520w28.artmilitonian.com/",
+ "tokens": {
+  "title": "Zaha Hadid's 520W28",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(168, 156, 150)",
+    6
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(40, 40, 40)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    18
+   ],
+   [
+    "rgb(210, 198, 195)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.6)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "yszk 400",
+    4
+   ],
+   [
+    "custom_42189 600",
+    3
+   ],
+   [
+    "custom_42334 400",
+    1
+   ],
+   [
+    "Inter 400",
+    1
+   ],
+   [
+    "-apple-system 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    4
+   ],
+   [
+    "123px",
+    3
+   ],
+   [
+    "12px",
+    1
+   ],
+   [
+    "38px",
+    1
+   ],
+   [
+    "18px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.24) 0px 1px 2px 0px",
+    8
+   ]
+  ],
+  "fontLinks": [
+   "https://520w28.artmilitonian.com/api/fonts/webtype/css",
+   "https://520w28.artmilitonian.com/api/fonts/typetoday/css",
+   "https://fonts.googleapis.com/css?family=Source%20Sans%20Pro:200,200italic,300,300italic,400,400italic,600,600italic,700,700italic,900,900italic%7CRoboto:100,100italic,300,300italic,400,400italic,500,500italic,700,700italic,900,900italic%7CInter:100,200,300,400,500,600,700,800,900&subset=latin,vietnamese,khmer,cyrillic-ext,greek-ext,greek,devanagari,latin-ext,cyrillic",
+   "https://fonts.googleapis.com/css?family=Source+Sans+Pro:200,200italic,300,300italic,400,400italic,600,600italic,700,700italic,900,900italic%7CRoboto:100,100italic,300,300italic,400,400italic,500,500italic,700,700italic,900,900italic%7CInter:100,200,300,400,500,600,700,800,900&subset=latin,vietnamese,khmer,cyrillic-ext,greek-ext,greek,devanagari,latin-ext,cyrillic"
+  ]
+ },
+ "meta": {
+  "title": "Zaha Hadid's 520W28",
+  "lang": "",
+  "description": "",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "custom_42189 600",
+  "custom_42334 400",
+  "yszk 400",
+  "yszk 300 italic",
+  "khwz 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 79968,
+ "mobilePageHeight": 25797,
+ "mobileOverflowX": false
+}

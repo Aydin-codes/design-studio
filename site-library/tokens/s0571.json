@@ -1,0 +1,100 @@
+{
+ "id": "s0571",
+ "url": "http://khole.net",
+ "capturedAt": "2026-12-11T05:39:41.311Z",
+ "finalUrl": "https://khole.net/",
+ "tokens": {
+  "title": "K-HOLE",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--khole-card-width": "440px",
+   "--khole-media-height": "260px",
+   "--khole-grid-edge": "25px",
+   "--khole-column-gap": "54.484375px",
+   "--khole-row-gap": "45px",
+   "--khole-logo-size": "110px",
+   "--khole-footer-height": "44px",
+   "--khole-muted": "#666"
+  },
+  "textColors": [
+   [
+    "rgb(102, 102, 102)",
+    28
+   ],
+   [
+    "rgb(0, 0, 0)",
+    7
+   ],
+   [
+    "rgb(204, 204, 204)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "FFBauWeb 400",
+    24
+   ],
+   [
+    "BentonGothicCondBlack 400",
+    7
+   ],
+   [
+    "FFBauWebMedium 400",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    26
+   ],
+   [
+    "24px",
+    5
+   ],
+   [
+    "12px",
+    3
+   ],
+   [
+    "32px",
+    2
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "K-HOLE",
+  "lang": "en-US",
+  "description": "K-HOLE, a trend forecasting group based in New York.",
+  "h1": [],
+  "nav": [
+   "about",
+   "ISSUES",
+   "PROJECTS"
+  ]
+ },
+ "fontsLoaded": [
+  "FFBauWeb 400",
+  "FFBauWebMedium 400",
+  "BentonGothicCondBlack 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 2559,
+ "mobilePageHeight": 3643,
+ "mobileOverflowX": false
+}

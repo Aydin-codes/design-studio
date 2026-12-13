@@ -1,0 +1,180 @@
+{
+ "id": "s0757",
+ "url": "https://andreabrugi.com",
+ "capturedAt": "2026-12-11T05:43:40.807Z",
+ "finalUrl": "https://www.instagram.com/artbrugi",
+ "tokens": {
+  "title": "Artbrugi by Samina Langholz (@artbrugi) • Instagram photos and videos",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(28, 30, 33)",
+    53
+   ],
+   [
+    "rgb(0, 0, 0)",
+    23
+   ],
+   [
+    "rgb(115, 115, 115)",
+    22
+   ],
+   [
+    "rgb(255, 255, 255)",
+    13
+   ],
+   [
+    "rgb(49, 67, 227)",
+    2
+   ],
+   [
+    "rgb(0, 55, 107)",
+    2
+   ],
+   [
+    "rgb(142, 142, 142)",
+    2
+   ],
+   [
+    "rgb(38, 38, 38)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(239, 239, 239)",
+    13
+   ],
+   [
+    "rgb(243, 245, 247)",
+    12
+   ],
+   [
+    "rgb(255, 255, 255)",
+    7
+   ],
+   [
+    "rgb(74, 93, 249)",
+    2
+   ],
+   [
+    "rgba(12, 16, 20, 0.7)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Helvetica 400",
+    53
+   ],
+   [
+    "-apple-system 400",
+    45
+   ],
+   [
+    "-apple-system 600",
+    17
+   ],
+   [
+    "-apple-system 500",
+    2
+   ],
+   [
+    "-apple-system 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    83
+   ],
+   [
+    "14px",
+    29
+   ],
+   [
+    "16px",
+    4
+   ],
+   [
+    "20px",
+    1
+   ],
+   [
+    "24px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    12
+   ],
+   [
+    "2px",
+    2
+   ],
+   [
+    "100px",
+    2
+   ],
+   [
+    "22px",
+    2
+   ],
+   [
+    "8px",
+    1
+   ],
+   [
+    "32px",
+    1
+   ],
+   [
+    "12px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.15) 0px 4px 12px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Artbrugi by Samina Langholz (@artbrugi) • Instagram photos and videos",
+  "lang": "en",
+  "description": "11K Followers, 1,583 Following, 2,440 Posts - See Instagram photos and videos from Artbrugi by Samina Langholz (@artbrugi)",
+  "h1": [],
+  "nav": [
+   "11.3K followers",
+   "1,563 following",
+   "artbrugi",
+   "andreabrugi.com",
+   "#Day23",
+   "Holes..",
+   "New chairs",
+   "#MorningWalk",
+   "#OliveWood",
+   "#Marigold",
+   "I’m a Farmer",
+   "@raffaelacova",
+   "#THOMASDYBDAHL",
+   "Gloria Brugi"
+  ]
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 11,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 989,
+ "mobileOverflowX": false
+}

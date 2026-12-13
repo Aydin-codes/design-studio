@@ -1,0 +1,8 @@
+node_modules/
+# screenshots are ~1 GB: too big for a normal GitHub repo. Rebuild with capture.mjs, or publish them as a release asset.
+shots/
+data/*.log
+data/fake-ratings.json
+# your own ratings stay private unless you publish them with: node owner.mjs
+ratings.json
+taste.json

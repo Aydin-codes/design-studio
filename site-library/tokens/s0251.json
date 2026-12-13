@@ -1,0 +1,204 @@
+{
+ "id": "s0251",
+ "url": "https://www.companypolicy.studio",
+ "capturedAt": "2026-12-11T05:32:04.926Z",
+ "finalUrl": "https://www.companypolicy.studio/",
+ "tokens": {
+  "title": "Company Policy Studio | Brand Strategy & Design, New York",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--color": "white",
+   "--new-blue<deleted|variable-ed29eb44>": "#3667f6",
+   "--light": "white",
+   "--cp-blue": "#3667f6",
+   "--light-grey": "#f6f6f6",
+   "--gap": "1em",
+   "--radius": ".65em",
+   "--medium-grey": "#999",
+   "--royal-blue-3<deleted|variable-08d5dbee>": "#3667f6",
+   "--grey": "#888",
+   "--dark": "#000",
+   "--white": "#edecec",
+   "--width": "10em",
+   "--x-speed": "13s",
+   "--y-speed": "7s",
+   "--transition-speed": "2.2s"
+  },
+  "textColors": [
+   [
+    "rgb(54, 103, 246)",
+    43
+   ],
+   [
+    "rgb(0, 0, 0)",
+    37
+   ],
+   [
+    "rgb(153, 153, 153)",
+    25
+   ],
+   [
+    "rgba(0, 0, 0, 0.4)",
+    15
+   ],
+   [
+    "rgb(213, 66, 66)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(153, 153, 153, 0.1)",
+    24
+   ],
+   [
+    "lab(0 0 0 / 0.1)",
+    24
+   ],
+   [
+    "rgb(246, 246, 246)",
+    16
+   ],
+   [
+    "rgb(31, 29, 30)",
+    13
+   ],
+   [
+    "rgba(0, 0, 0, 0.2)",
+    13
+   ],
+   [
+    "rgba(0, 0, 0, 0.1)",
+    13
+   ],
+   [
+    "rgb(54, 103, 246)",
+    5
+   ],
+   [
+    "rgb(0, 0, 0)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "Zichtbaar 600",
+    41
+   ],
+   [
+    "Fkrastergrotesktrial blended 600",
+    34
+   ],
+   [
+    "Kleischll 300",
+    16
+   ],
+   [
+    "Zichtbaar 700",
+    16
+   ],
+   [
+    "Financierdisplay 400",
+    10
+   ],
+   [
+    "Financierdisplay 300",
+    3
+   ],
+   [
+    "Zichtbaar 300",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12.96px",
+    34
+   ],
+   [
+    "15.12px",
+    19
+   ],
+   [
+    "11.52px",
+    15
+   ],
+   [
+    "16.56px",
+    13
+   ],
+   [
+    "60.48px",
+    13
+   ],
+   [
+    "19.656px",
+    8
+   ],
+   [
+    "36px",
+    7
+   ],
+   [
+    "59.76px",
+    6
+   ],
+   [
+    "28.8px",
+    4
+   ],
+   [
+    "18.144px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "9.36px",
+    24
+   ],
+   [
+    "4.32px",
+    15
+   ],
+   [
+    "100%",
+    12
+   ],
+   [
+    "5.04px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Company Policy Studio | Brand Strategy & Design, New York",
+  "lang": "en",
+  "description": "Company Policy is a full-service brand strategy and design studio based in New York. We help companies to build living, breathing brand experiences.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Kleischll 300",
+  "Kleischll 300 italic",
+  "Zichtbaar 600",
+  "Fkrastergrotesktrial blended 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 7,
+  "canvas": 0,
+  "video": 13,
+  "libs": [
+   "gsap",
+   "Lenis",
+   "ScrollTrigger",
+   "barba",
+   "Swiper"
+  ]
+ },
+ "pageHeight": 6675,
+ "mobilePageHeight": 5559,
+ "mobileOverflowX": false
+}

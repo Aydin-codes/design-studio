@@ -1,0 +1,323 @@
+{
+ "id": "s1183",
+ "url": "https://alliahealth.co",
+ "capturedAt": "2026-12-11T05:53:57.970Z",
+ "finalUrl": "https://alliahealth.co/",
+ "tokens": {
+  "title": "Allia Health Group | Discover the new era of digital health.",
+  "body": "rgb(245, 251, 223)",
+  "cssVars": {
+   "--color-scheme-1--background": "var(--_primitives---colors--bio-lumen-lime-lighter)",
+   "--_typography---font-styles--body": "\"Ppneuemontreal Variable\",Arial,sans-serif",
+   "--color-scheme-1--text": "var(--_primitives---colors--deep-scrub-navy)",
+   "--_typography---font-styles--heading": "\"Ppmuseum Variable\",Georgia,sans-serif",
+   "--_primitives---colors--laser-scalpel-teal-darker": "#0d5c4d",
+   "--_primitives---colors--laser-scalpel-teal-dark": "#1ab89a",
+   "--_primitives---colors--white": "#fff",
+   "--_primitives---opacity--neutral-darkest-15": "#01020326",
+   "--_primitives---opacity--transparent": "transparent",
+   "--_primitives---opacity--neutral-darkest-5": "#0102030d",
+   "--_primitives---colors--neutral-darkest": "#010203",
+   "--_primitives---opacity--white-20": "#fff3",
+   "--_primitives---opacity--white-10": "#ffffff1a",
+   "--_primitives---colors--neutral": "#808081",
+   "--_primitives---colors--laser-scalpel-teal": "#21e6c1",
+   "--_primitives---colors--bio-lumen-lime": "#cdef63",
+   "--_primitives---colors--neutral-darker": "#1a1b1c",
+   "--_primitives---opacity--white-60": "#fff9",
+   "--_ui-styles---stroke--border-width": "1px",
+   "--color-scheme-1--border": "var(--_primitives---opacity--neutral-darkest-15)",
+   "--_ui-styles---radius--medium": "32px",
+   "--color-scheme-1--foreground": "var(--_primitives---colors--bio-lumen-lime-lighter)",
+   "--background-color--background-secondary<deleted|relume-variable-background-color-2>": "var(--base-color-neutral--neutral-lightest\\<deleted\\|relume-variable-color-neutral-3\\>)",
+   "--border-color--border-primary<deleted|relume-variable-border-color-1>": "var(--base-color-neutral--black\\<deleted\\|relume-variable-color-neutral-1\\>)",
+   "--_ui-styles---radius--small": "24px",
+   "--color-scheme-4--text": "var(--_primitives---colors--neutral-darkest)",
+   "--_primitives---colors--vitamin-c-burst": "#ff9f29",
+   "--_ui-styles---radius--large": "40px",
+   "--color-scheme-1--accent": "var(--_primitives---colors--neutral-darkest)",
+   "--color-scheme-2--background": "var(--_primitives---colors--white)",
+   "--color-scheme-2--text": "var(--_primitives---colors--neutral-darkest)",
+   "--color-scheme-3--background": "var(--_primitives---colors--bio-lumen-lime-darker)",
+   "--color-scheme-3--text": "var(--_primitives---colors--white)",
+   "--color-scheme-4--background": "var(--_primitives---colors--bio-lumen-lime-lightest)",
+   "--color-scheme-5--background": "var(--_primitives---colors--deep-scrub-navy)",
+   "--color-scheme-5--text": "var(--_primitives---colors--white)",
+   "--color-scheme-6--background": "var(--_primitives---colors--oxygenated-mist)",
+   "--color-scheme-6--text": "var(--_primitives---colors--neutral-darkest)",
+   "--color-scheme-7--background": "var(--_primitives---colors--vitamin-c-burst-lightest)",
+   "--color-scheme-7--text": "var(--_primitives---colors--neutral-darkest)",
+   "--color-scheme-8--background": "var(--_primitives---colors--oxygenated-mist-lightest)",
+   "--_primitives---colors--laser-scalpel-teal-light": "#63edd3",
+   "--deep-scrub-navy": "#0f2537",
+   "--accessible-components--dark-grey": "#9b9b9b",
+   "--_primitives---text-light": "#0f2537a6",
+   "--_primitives---colors--neutral-lightest": "#f2f2f2",
+   "--_primitives---colors--neutral-lighter": "#d8d9d9",
+   "--_primitives---colors--neutral-light": "#b2b3b3",
+   "--_primitives---colors--neutral-dark": "#4d4d4e",
+   "--_primitives---opacity--white-5": "#ffffff0d",
+   "--_primitives---opacity--white-15": "#ffffff26",
+   "--_primitives---opacity--white-30": "#ffffff4d",
+   "--_primitives---opacity--white-40": "#fff6",
+   "--_primitives---opacity--white-50": "#ffffff80",
+   "--_primitives---opacity--neutral-darkest-10": "#0102031a",
+   "--_primitives---opacity--neutral-darkest-20": "#01020333",
+   "--_primitives---opacity--neutral-darkest-30": "#0102034d",
+   "--_primitives---opacity--neutral-darkest-40": "#01020366",
+   "--_primitives---opacity--neutral-darkest-50": "#01020380",
+   "--_primitives---opacity--neutral-darkest-60": "#01020399",
+   "--_ui-styles---stroke--divider-width": "1px",
+   "--color-scheme-2--border": "var(--_primitives---opacity--neutral-darkest-15)",
+   "--color-scheme-2--accent": "var(--_primitives---colors--neutral-darkest)",
+   "--color-scheme-2--foreground": "var(--_primitives---colors--white)",
+   "--color-scheme-3--border": "var(--_primitives---opacity--white-20)",
+   "--color-scheme-3--foreground": "var(--_primitives---colors--bio-lumen-lime-darker)",
+   "--color-scheme-3--accent": "var(--_primitives---colors--laser-scalpel-teal)",
+   "--color-scheme-4--accent": "var(--_primitives---colors--neutral-darkest)",
+   "--color-scheme-4--border": "var(--_primitives---opacity--neutral-darkest-15)",
+   "--color-scheme-4--foreground": "var(--_primitives---colors--bio-lumen-lime-lightest)",
+   "--color-scheme-5--border": "var(--_primitives---opacity--white-20)",
+   "--color-scheme-5--foreground": "var(--_primitives---colors--deep-scrub-navy)",
+   "--color-scheme-5--accent": "var(--_primitives---colors--laser-scalpel-teal)",
+   "--color-scheme-6--border": "var(--_primitives---opacity--neutral-darkest-15)",
+   "--color-scheme-6--accent": "var(--_primitives---colors--neutral-darkest)",
+   "--color-scheme-6--foreground": "var(--_primitives---colors--oxygenated-mist)",
+   "--color-scheme-7--border": "var(--_primitives---opacity--neutral-darkest-15)",
+   "--color-scheme-7--accent": "var(--_primitives---colors--neutral-darkest)",
+   "--color-scheme-7--foreground": "var(--_primitives---colors--vitamin-c-burst-lightest)",
+   "--color-scheme-8--text": "var(--_primitives---colors--neutral-darkest)",
+   "--color-scheme-8--border": "var(--_primitives---opacity--neutral-darkest-15)",
+   "--color-scheme-8--foreground": "var(--_primitives---colors--oxygenated-mist-lightest)",
+   "--color-scheme-8--accent": "var(--_primitives---colors--neutral-darkest)",
+   "--_primitives---colors--laser-scalpel-teal-lightest": "#e8fcf8",
+   "--_primitives---colors--laser-scalpel-teal-lighter": "#d2faf2",
+   "--_primitives---colors--laser-scalpel-teal-darkest": "#094539",
+   "--_primitives---colors--bio-lumen-lime-lightest": "#fafdef",
+   "--_primitives---colors--bio-lumen-lime-light": "#dcf391",
+   "--_primitives---colors--bio-lumen-lime-lighter": "#f5fbdf",
+   "--_primitives---colors--bio-lumen-lime-dark": "#a4bf4f",
+   "--_primitives---colors--bio-lumen-lime-darkest": "#3d471d",
+   "--_primitives---colors--bio-lumen-lime-darker": "#525f27",
+   "--_primitives---colors--vitamin-c-burst-lightest": "#fff5e9",
+   "--_primitives---colors--vitamin-c-burst-lighter": "#ffebd4",
+   "--_primitives---colors--vitamin-c-burst-light": "#ffbb69",
+   "--_primitives---colors--vitamin-c-burst-dark": "#cc7f20",
+   "--_primitives---colors--vitamin-c-burst-darker": "#663f10",
+   "--_primitives---colors--vitamin-c-burst-darkest": "#4c2f0c",
+   "--_primitives---colors--deep-scrub-navy-lightest": "#e7e9eb",
+   "--_primitives---colors--deep-scrub-navy-lighter": "#cfd3d7",
+   "--_primitives---colors--deep-scrub-navy": "#0f2537",
+   "--_primitives---colors--deep-scrub-navy-light": "#576673",
+   "--_primitives---colors--deep-scrub-navy-darker": "#060e16",
+   "--_primitives---colors--deep-scrub-navy-dark": "#0c1d2c",
+   "--_primitives---colors--deep-scrub-navy-darkest": "#040b10",
+   "--_primitives---colors--oxygenated-mist-lightest": "#fdfefe",
+   "--_primitives---colors--oxygenated-mist-lighter": "#fcfdfe",
+   "--_primitives---colors--oxygenated-mist-light": "#f7fafb",
+   "--_primitives---colors--oxygenated-mist": "#f4f8fa",
+   "--_primitives---colors--oxygenated-mist-dark": "#c3c6c8",
+   "--_primitives---colors--oxygenated-mist-darker": "#616364",
+   "--_primitives---colors--oxygenated-mist-darkest": "#494a4b",
+   "--base-color-neutral--neutral-lightest<deleted|relume-variable-color-neutral-3>": "#eee",
+   "--base-color-neutral--black<deleted|relume-variable-color-neutral-1>": "black"
+  },
+  "textColors": [
+   [
+    "rgb(15, 37, 55)",
+    140
+   ],
+   [
+    "rgb(255, 255, 255)",
+    39
+   ],
+   [
+    "rgb(0, 0, 0)",
+    25
+   ],
+   [
+    "rgb(1, 2, 3)",
+    6
+   ],
+   [
+    "rgb(105, 105, 105)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(255, 0, 0, 0)",
+    16
+   ],
+   [
+    "rgb(255, 255, 255)",
+    5
+   ],
+   [
+    "rgb(75, 91, 105)",
+    3
+   ],
+   [
+    "rgb(128, 128, 129)",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.2)",
+    1
+   ],
+   [
+    "rgb(240, 240, 240)",
+    1
+   ],
+   [
+    "rgba(31, 46, 60, 0.5)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Ppneuemontreal Variable 400",
+    106
+   ],
+   [
+    "Arial 700",
+    56
+   ],
+   [
+    "Ppneuemontreal Variable 500",
+    19
+   ],
+   [
+    "Ppmuseum Variable 300",
+    18
+   ],
+   [
+    "Ppmuseum Variable 200",
+    8
+   ],
+   [
+    "Ppmuseum Variable 500",
+    3
+   ],
+   [
+    "Ppneuemontreal Variable 600",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    86
+   ],
+   [
+    "22px",
+    56
+   ],
+   [
+    "20px",
+    20
+   ],
+   [
+    "14px",
+    12
+   ],
+   [
+    "24px",
+    10
+   ],
+   [
+    "32px",
+    8
+   ],
+   [
+    "12px",
+    8
+   ],
+   [
+    "48px",
+    6
+   ],
+   [
+    "18px",
+    2
+   ],
+   [
+    "64px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "32px",
+    16
+   ],
+   [
+    "100px",
+    3
+   ],
+   [
+    "512px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.14) 0px 32px 64px -12px",
+    11
+   ],
+   [
+    "rgba(129, 129, 129, 0.73) -1px -1px 0px 0px",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.75) 1px 1px 0px 0px inset, rgba(0, 0, 0, 0.25) -1px -1px 0px 0px inset",
+    1
+   ],
+   [
+    "rgba(129, 129, 129, 0.73) -1px -1px 0px 0px inset",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Allia Health Group | Discover the new era of digital health.",
+  "lang": "en-US",
+  "description": "Allia Health Group (or AHG) is a digital health system and the parent organization for Southend Pharmacy, Brello, HelloWellness and Allia Care. Our focus is providing metabolic, hormonal, and longevity care.",
+  "h1": [
+   "Discover the new era of digital health."
+  ],
+  "nav": [
+   "Who We Are",
+   "Our Team",
+   "A note from our founder",
+   "How It Works",
+   "Quality & Innovation",
+   "Our Brands",
+   "FAQ",
+   "Careers",
+   "Contact Us",
+   "See how it works",
+   "I'm a(n)...",
+   "Investor",
+   "Organization/Business",
+   "Existing Member"
+  ]
+ },
+ "fontsLoaded": [
+  "webflow-icons 400",
+  "Ppmuseum Variable 100 900",
+  "Ppneuemontreal Variable 200 800"
+ ],
+ "motionHints": {
+  "runningAnimations": 5,
+  "canvas": 0,
+  "video": 0,
+  "libs": [
+   "Lenis"
+  ]
+ },
+ "pageHeight": 13312,
+ "mobilePageHeight": 12351,
+ "mobileOverflowX": false
+}

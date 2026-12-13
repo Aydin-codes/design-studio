@@ -1,0 +1,86 @@
+{
+ "id": "s0064",
+ "url": "https://persona.co",
+ "capturedAt": "2026-12-11T05:26:33.136Z",
+ "finalUrl": "https://persona.co/",
+ "tokens": {
+  "title": "Persona",
+  "body": "rgb(34, 34, 34)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgba(255, 255, 255, 0.85)",
+    3
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(204, 204, 204)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.4)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Nitti 400",
+    3
+   ],
+   [
+    "Nocturno Display 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "19.44px",
+    3
+   ],
+   [
+    "106.272px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "100%",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Persona",
+  "lang": "en",
+  "description": "All the World’s a Stage",
+  "h1": [
+   "persona"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Nitti Grotesk 200",
+  "Nocturno Display bold",
+  "Nitti normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

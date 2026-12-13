@@ -1,0 +1,499 @@
+{
+ "id": "s1134",
+ "url": "https://lithuania.travel",
+ "capturedAt": "2026-12-11T05:52:41.213Z",
+ "finalUrl": "https://lithuania.travel/lt",
+ "tokens": {
+  "title": "Keliauk Lietuvoje. Geriausios istorijos yra tos kurias patiriame patys",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--swal2-outline": "0 0 0 3px rgba(100, 150, 200, .5)",
+   "--swal2-container-padding": ".625em",
+   "--swal2-backdrop": "rgba(0, 0, 0, .4)",
+   "--swal2-backdrop-transition": "background-color .15s",
+   "--swal2-width": "32em",
+   "--swal2-padding": "0 0 1.25em",
+   "--swal2-border": "none",
+   "--swal2-border-radius": ".3125rem",
+   "--swal2-background": "white",
+   "--swal2-color": "#545454",
+   "--swal2-show-animation": "swal2-show .3s",
+   "--swal2-hide-animation": "swal2-hide .15s forwards",
+   "--swal2-icon-zoom": "1",
+   "--swal2-title-padding": ".8em 1em 0",
+   "--swal2-html-container-padding": "1em 1.6em .3em",
+   "--swal2-input-border": "1px solid #d9d9d9",
+   "--swal2-input-border-radius": ".1875em",
+   "--swal2-input-box-shadow": "inset 0 1px 1px rgba(0, 0, 0, .06), 0 0 0 3px transparent",
+   "--swal2-input-background": "transparent",
+   "--swal2-input-transition": "border-color .2s, box-shadow .2s",
+   "--swal2-input-hover-box-shadow": "inset 0 1px 1px rgba(0, 0, 0, .06), 0 0 0 3px transparent",
+   "--swal2-input-focus-border": "1px solid #b4dbed",
+   "--swal2-input-focus-box-shadow": "inset 0 1px 1px rgba(0, 0, 0, .06), 0 0 0 3px rgba(100, 150, 200, .5)",
+   "--swal2-progress-step-background": "#add8e6",
+   "--swal2-validation-message-background": "#f0f0f0",
+   "--swal2-validation-message-color": "#666",
+   "--swal2-footer-border-color": "#eee",
+   "--swal2-footer-background": "transparent",
+   "--swal2-footer-color": "inherit",
+   "--swal2-timer-progress-bar-background": "rgba(0, 0, 0, .3)",
+   "--swal2-close-button-position": "initial",
+   "--swal2-close-button-inset": "auto",
+   "--swal2-close-button-font-size": "2.5em",
+   "--swal2-close-button-color": "#ccc",
+   "--swal2-close-button-transition": "color .2s, box-shadow .2s",
+   "--swal2-close-button-outline": "initial",
+   "--swal2-close-button-box-shadow": "inset 0 0 0 3px transparent",
+   "--swal2-close-button-focus-box-shadow": "inset var(--swal2-outline)",
+   "--swal2-close-button-hover-transform": "none",
+   "--swal2-actions-justify-content": "center",
+   "--swal2-actions-width": "auto",
+   "--swal2-actions-margin": "1.25em auto 0",
+   "--swal2-actions-padding": "0",
+   "--swal2-actions-border-radius": "0",
+   "--swal2-actions-background": "transparent",
+   "--swal2-action-button-transition": "background-color .2s, box-shadow .2s",
+   "--swal2-action-button-hover": "black 10%",
+   "--swal2-action-button-active": "black 10%",
+   "--swal2-confirm-button-box-shadow": "none",
+   "--swal2-confirm-button-border-radius": ".25em",
+   "--swal2-confirm-button-background-color": "#7066e0",
+   "--swal2-confirm-button-color": "#fff",
+   "--swal2-deny-button-box-shadow": "none",
+   "--swal2-deny-button-border-radius": ".25em",
+   "--swal2-deny-button-background-color": "#dc3741",
+   "--swal2-deny-button-color": "#fff",
+   "--swal2-cancel-button-box-shadow": "none",
+   "--swal2-cancel-button-border-radius": ".25em",
+   "--swal2-cancel-button-background-color": "#6e7881",
+   "--swal2-cancel-button-color": "#fff",
+   "--swal2-toast-show-animation": "swal2-toast-show .5s",
+   "--swal2-toast-hide-animation": "swal2-toast-hide .1s forwards",
+   "--swal2-toast-border": "none",
+   "--swal2-toast-box-shadow": "0 0 1px hsl(0deg 0% 0% / .075), 0 1px 2px hsl(0deg 0% 0% / .075), 1px 2px 4px hsl(0deg 0% 0% / .075), 1px 3px 8px hsl(0deg 0% 0% / .075), 2px 4px 16px hsl(0deg 0% 0% / .075)",
+   "--swiper-theme-color": "#007aff",
+   "--swiper-navigation-size": "44px",
+   "--pt-primary-100": "color-mix(in oklab, var(--bs-primary), #fff 90%)",
+   "--pt-primary-300": "color-mix(in oklab, var(--bs-primary), #fff 68%)",
+   "--pt-primary-500": "var(--bs-primary)",
+   "--pt-primary-700": "color-mix(in oklab, var(--bs-primary), #000 22%)",
+   "--pt-primary-900": "color-mix(in oklab, var(--bs-primary), #000 45%)",
+   "--pt-primary-100-on": "var(--pt-neutral-900)",
+   "--pt-primary-300-on": "var(--pt-neutral-900)",
+   "--pt-primary-500-on": "var(--pt-neutral-0)",
+   "--pt-primary-700-on": "var(--pt-neutral-0)",
+   "--pt-primary-900-on": "var(--pt-neutral-0)",
+   "--pt-primary-text": "var(--pt-primary-500)",
+   "--pt-success-100": "#f0f9ef",
+   "--pt-success-300": "#d1eccb",
+   "--pt-success-500": "#69c059",
+   "--pt-success-700": "#49893d",
+   "--pt-success-900": "#2b5423",
+   "--pt-success-100-on": "var(--pt-neutral-900)",
+   "--pt-success-300-on": "var(--pt-neutral-900)",
+   "--pt-success-500-on": "var(--pt-neutral-0)",
+   "--pt-success-700-on": "var(--pt-neutral-0)",
+   "--pt-success-900-on": "var(--pt-neutral-0)",
+   "--pt-success-text": "var(--pt-success-900)",
+   "--pt-warning-100": "#fefded",
+   "--pt-warning-300": "#fef8c7",
+   "--pt-warning-500": "#ffeb50",
+   "--pt-warning-700": "#d0c040",
+   "--pt-warning-900": "#5d5517",
+   "--pt-warning-100-on": "var(--pt-neutral-900)",
+   "--pt-warning-300-on": "var(--pt-neutral-900)",
+   "--pt-warning-500-on": "var(--pt-neutral-900)",
+   "--pt-warning-700-on": "var(--pt-neutral-900)",
+   "--pt-warning-900-on": "var(--pt-neutral-0)",
+   "--pt-warning-text": "var(--pt-warning-900)",
+   "--pt-danger-100": "#ffede8",
+   "--pt-danger-300": "#ffc2b9",
+   "--pt-danger-500": "#ee000b",
+   "--pt-danger-700": "#af0007",
+   "--pt-danger-900": "#6c0102",
+   "--pt-danger-100-on": "var(--pt-neutral-900)",
+   "--pt-danger-300-on": "var(--pt-neutral-900)",
+   "--pt-danger-500-on": "var(--pt-neutral-0)",
+   "--pt-danger-700-on": "var(--pt-neutral-0)",
+   "--pt-danger-900-on": "var(--pt-neutral-0)",
+   "--pt-danger-text": "var(--pt-danger-500)",
+   "--pt-info-100": "#f2f2fd",
+   "--pt-info-300": "#dad5f3",
+   "--pt-info-500": "#7b6bb8",
+   "--pt-info-700": "#65599a",
+   "--pt-info-900": "#3d355f",
+   "--pt-info-100-on": "var(--pt-neutral-900)",
+   "--pt-info-300-on": "var(--pt-neutral-900)",
+   "--pt-info-500-on": "var(--pt-neutral-0)",
+   "--pt-info-700-on": "var(--pt-neutral-0)",
+   "--pt-info-900-on": "var(--pt-neutral-0)",
+   "--pt-info-text": "var(--pt-info-500)",
+   "--pt-accent-orange-100": "#f7f0ec",
+   "--pt-accent-orange-300": "#f1c7af",
+   "--pt-accent-orange-500": "#ff7800",
+   "--pt-accent-orange-700": "#b75400",
+   "--pt-accent-orange-900": "#521f00",
+   "--pt-accent-orange-100-on": "var(--pt-neutral-900)",
+   "--pt-accent-orange-300-on": "var(--pt-neutral-900)",
+   "--pt-accent-orange-500-on": "var(--pt-neutral-900)",
+   "--pt-accent-orange-700-on": "var(--pt-neutral-0)",
+   "--pt-accent-orange-900-on": "var(--pt-neutral-0)",
+   "--pt-accent-orange-text": "var(--pt-accent-orange-900)",
+   "--pt-accent-violet-100": "#efedf4",
+   "--pt-accent-violet-300": "#cfc4e8",
+   "--pt-accent-violet-500": "#8c40e8",
+   "--pt-accent-violet-700": "#6528ab",
+   "--pt-accent-violet-900": "#33105c",
+   "--pt-accent-violet-100-on": "var(--pt-neutral-900)",
+   "--pt-accent-violet-300-on": "var(--pt-neutral-900)",
+   "--pt-accent-violet-500-on": "var(--pt-neutral-0)",
+   "--pt-accent-violet-700-on": "var(--pt-neutral-0)",
+   "--pt-accent-violet-900-on": "var(--pt-neutral-0)",
+   "--pt-accent-violet-text": "var(--pt-accent-violet-500)",
+   "--pt-neutral-0": "#fff",
+   "--pt-neutral-100": "#f7f9fb",
+   "--pt-neutral-200": "#e2e7ed",
+   "--pt-neutral-300": "#ced6e0",
+   "--pt-neutral-400": "#8e97a4",
+   "--pt-neutral-500": "#535d6c",
+   "--pt-neutral-700": "#373f4d",
+   "--pt-neutral-900": "#1d2430",
+   "--pt-neutral-0-on": "var(--pt-neutral-900)",
+   "--pt-neutral-100-on": "var(--pt-neutral-900)",
+   "--pt-neutral-200-on": "var(--pt-neutral-900)",
+   "--pt-neutral-300-on": "var(--pt-neutral-900)",
+   "--pt-neutral-400-on": "var(--pt-neutral-900)",
+   "--pt-neutral-500-on": "var(--pt-neutral-0)",
+   "--pt-neutral-700-on": "var(--pt-neutral-0)",
+   "--pt-neutral-900-on": "var(--pt-neutral-0)",
+   "--pt-neutral-text": "var(--pt-neutral-700)",
+   "--pt-secondary-100": "#fcf8ff",
+   "--pt-secondary-300": "#f5e9ff",
+   "--pt-secondary-500": "#e1b9ff",
+   "--pt-secondary-700": "#a184b7",
+   "--pt-secondary-900": "#635071",
+   "--pt-secondary-100-on": "var(--pt-neutral-900)",
+   "--pt-secondary-300-on": "var(--pt-neutral-900)",
+   "--pt-secondary-500-on": "var(--pt-neutral-900)",
+   "--pt-secondary-700-on": "var(--pt-neutral-900)",
+   "--pt-secondary-900-on": "var(--pt-neutral-0)",
+   "--pt-secondary-text": "var(--pt-secondary-900)",
+   "--pt-light-100": "var(--pt-neutral-0)",
+   "--pt-light-300": "var(--pt-neutral-100)",
+   "--pt-light-500": "var(--pt-neutral-100)",
+   "--pt-light-700": "var(--pt-neutral-200)",
+   "--pt-light-900": "var(--pt-neutral-300)",
+   "--pt-light-100-on": "var(--pt-neutral-900)",
+   "--pt-light-300-on": "var(--pt-neutral-900)",
+   "--pt-light-500-on": "var(--pt-neutral-900)",
+   "--pt-light-700-on": "var(--pt-neutral-900)",
+   "--pt-light-900-on": "var(--pt-neutral-900)",
+   "--pt-light-text": "var(--pt-neutral-700)",
+   "--pt-white-100": "color-mix(in oklab, var(--pt-neutral-0), transparent 90%)",
+   "--pt-white-300": "color-mix(in oklab, var(--pt-neutral-0), transparent 80%)",
+   "--pt-white-500": "var(--pt-neutral-0)",
+   "--pt-white-700": "var(--pt-neutral-100)",
+   "--pt-white-900": "var(--pt-neutral-200)",
+   "--pt-white-100-on": "var(--pt-neutral-0)",
+   "--pt-white-300-on": "var(--pt-neutral-0)",
+   "--pt-white-500-on": "var(--pt-neutral-900)",
+   "--pt-white-700-on": "var(--pt-neutral-900)",
+   "--pt-white-900-on": "var(--pt-neutral-900)",
+   "--pt-white-text": "var(--pt-neutral-0)",
+   "--pt-dark-100": "var(--pt-neutral-200)",
+   "--pt-dark-300": "var(--pt-neutral-300)",
+   "--pt-dark-500": "var(--pt-neutral-900)",
+   "--pt-dark-700": "var(--pt-neutral-700)",
+   "--pt-dark-900": "var(--pt-neutral-500)",
+   "--pt-dark-100-on": "var(--pt-neutral-900)",
+   "--pt-dark-300-on": "var(--pt-neutral-900)",
+   "--pt-dark-500-on": "var(--pt-neutral-0)",
+   "--pt-dark-700-on": "var(--pt-neutral-0)",
+   "--pt-dark-900-on": "var(--pt-neutral-0)",
+   "--pt-dark-text": "var(--pt-neutral-900)",
+   "--pt-neutral-0-rgb": "255, 255, 255",
+   "--pt-neutral-500-rgb": "83, 93, 108",
+   "--pt-neutral-900-rgb": "29, 36, 48",
+   "--pt-surface": "var(--pt-neutral-0)",
+   "--pt-surface-sunken": "var(--pt-neutral-100)",
+   "--pt-surface-subtle": "var(--pt-neutral-200)",
+   "--pt-border": "var(--pt-neutral-300)",
+   "--pt-border-strong": "var(--pt-neutral-400)",
+   "--pt-text": "var(--pt-neutral-900)",
+   "--pt-text-muted": "var(--pt-neutral-500)",
+   "--pt-text-disabled": "#c3c3c3",
+   "--pt-focus": "var(--pt-neutral-900)",
+   "--pt-primary-text-strong": "var(--pt-primary-700)",
+   "--pt-success-text-strong": "var(--pt-success-900)",
+   "--pt-warning-text-strong": "var(--pt-warning-900)",
+   "--pt-danger-text-strong": "var(--pt-danger-700)",
+   "--pt-info-text-strong": "var(--pt-info-900)",
+   "--pt-accent-orange-text-strong": "var(--pt-accent-orange-900)",
+   "--pt-accent-violet-text-strong": "var(--pt-accent-violet-700)",
+   "--pt-neutral-text-strong": "var(--pt-neutral-700)",
+   "--pt-secondary-text-strong": "var(--pt-secondary-900)",
+   "--pt-light-text-strong": "var(--pt-neutral-700)",
+   "--pt-white-text-strong": "var(--pt-neutral-900)",
+   "--pt-dark-text-strong": "var(--pt-dark-900)",
+   "--pt-primary-text-soft": "color-mix(in oklab, var(--pt-primary-text), transparent 20%)",
+   "--pt-success-text-soft": "color-mix(in oklab, var(--pt-success-text), transparent 20%)",
+   "--pt-warning-text-soft": "color-mix(in oklab, var(--pt-warning-text), transparent 20%)",
+   "--pt-danger-text-soft": "color-mix(in oklab, var(--pt-danger-text), transparent 20%)",
+   "--pt-info-text-soft": "color-mix(in oklab, var(--pt-info-text), transparent 20%)",
+   "--pt-accent-orange-text-soft": "color-mix(in oklab, var(--pt-accent-orange-text), transparent 20%)",
+   "--pt-accent-violet-text-soft": "color-mix(in oklab, var(--pt-accent-violet-text), transparent 20%)",
+   "--pt-neutral-text-soft": "color-mix(in oklab, var(--pt-neutral-text), transparent 20%)",
+   "--pt-secondary-text-soft": "color-mix(in oklab, var(--pt-secondary-text), transparent 20%)",
+   "--pt-light-text-soft": "color-mix(in oklab, var(--pt-light-text), transparent 20%)",
+   "--pt-white-text-soft": "color-mix(in oklab, var(--pt-white-text), transparent 20%)",
+   "--pt-dark-text-soft": "color-mix(in oklab, var(--pt-dark-text), transparent 20%)",
+   "--pt-primary-border": "color-mix(in oklab, var(--pt-primary-500), transparent 40%)",
+   "--pt-success-border": "color-mix(in oklab, var(--pt-success-text-strong), transparent 40%)",
+   "--pt-warning-border": "color-mix(in oklab, var(--pt-warning-text-strong), transparent 40%)",
+   "--pt-danger-border": "color-mix(in oklab, var(--pt-danger-500), transparent 40%)",
+   "--pt-info-border": "color-mix(in oklab, var(--pt-info-500), transparent 40%)",
+   "--pt-accent-orange-border": "color-mix(in oklab, var(--pt-accent-orange-text-strong), transparent 40%)",
+   "--pt-accent-violet-border": "color-mix(in oklab, var(--pt-accent-violet-500), transparent 40%)",
+   "--pt-neutral-border": "color-mix(in oklab, var(--pt-neutral-500), transparent 40%)",
+   "--pt-secondary-border": "color-mix(in oklab, var(--pt-secondary-text-strong), transparent 40%)",
+   "--pt-light-border": "color-mix(in oklab, var(--pt-neutral-500), transparent 40%)",
+   "--pt-white-border": "color-mix(in oklab, var(--pt-neutral-0), transparent 40%)",
+   "--pt-dark-border": "color-mix(in oklab, var(--pt-neutral-900), transparent 40%)",
+   "--pt-gradient-start": "var(--pt-primary-500)",
+   "--pt-gradient-end": "var(--pt-success-500)",
+   "--gradient-start": "var(--pt-gradient-start)",
+   "--gradient-end": "var(--pt-gradient-end)",
+   "--pt-categorical-1": "var(--pt-primary-500)",
+   "--pt-categorical-2": "var(--pt-success-500)",
+   "--pt-categorical-3": "var(--pt-accent-orange-500)",
+   "--pt-categorical-4": "var(--pt-info-500)",
+   "--pt-categorical-5": "var(--pt-accent-violet-500)",
+   "--pt-categorical-6": "var(--pt-danger-500)",
+   "--pt-categorical-7": "var(--pt-warning-500)",
+   "--bs-breakpoint-xs": "0",
+   "--bs-breakpoint-sm": "576px",
+   "--bs-breakpoint-md": "768px",
+   "--bs-breakpoint-lg": "992px",
+   "--bs-breakpoint-xl": "1200px",
+   "--bs-breakpoint-xxl": "1400px"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    466
+   ],
+   [
+    "rgb(29, 36, 48)",
+    94
+   ],
+   [
+    "rgb(83, 93, 108)",
+    69
+   ],
+   [
+    "rgb(255, 255, 255)",
+    36
+   ],
+   [
+    "rgb(158, 167, 181)",
+    33
+   ],
+   [
+    "rgb(0, 60, 58)",
+    16
+   ],
+   [
+    "rgb(51, 99, 97)",
+    15
+   ],
+   [
+    "rgb(105, 114, 129)",
+    14
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(0, 0, 0, 0.05)",
+    61
+   ],
+   [
+    "rgb(238, 238, 238)",
+    28
+   ],
+   [
+    "rgb(255, 255, 255)",
+    25
+   ],
+   [
+    "rgb(51, 99, 97)",
+    18
+   ],
+   [
+    "rgb(225, 185, 255)",
+    18
+   ],
+   [
+    "rgb(0, 0, 0)",
+    12
+   ],
+   [
+    "rgba(255, 255, 255, 0.8)",
+    8
+   ],
+   [
+    "rgb(0, 60, 58)",
+    7
+   ]
+  ],
+  "fonts": [
+   [
+    "Stabil Grotesk 400",
+    273
+   ],
+   [
+    "sans-serif 700",
+    245
+   ],
+   [
+    "sans-serif 400",
+    207
+   ],
+   [
+    "sans-serif 600",
+    28
+   ],
+   [
+    "Open Sans 400",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15px",
+    454
+   ],
+   [
+    "14px",
+    138
+   ],
+   [
+    "12.25px",
+    85
+   ],
+   [
+    "12px",
+    28
+   ],
+   [
+    "21px",
+    18
+   ],
+   [
+    "15.75px",
+    8
+   ],
+   [
+    "42px",
+    7
+   ],
+   [
+    "16.8px",
+    5
+   ],
+   [
+    "17.5px",
+    4
+   ],
+   [
+    "10.7188px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "14px",
+    80
+   ],
+   [
+    "15px",
+    61
+   ],
+   [
+    "15.75px",
+    55
+   ],
+   [
+    "60px",
+    28
+   ],
+   [
+    "7.5px",
+    23
+   ],
+   [
+    "0px 28px 0px 0px",
+    13
+   ],
+   [
+    "3.5px",
+    12
+   ],
+   [
+    "12.25px",
+    10
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.3) 0px 32px 68px 0px",
+    1
+   ],
+   [
+    "rgba(29, 36, 48, 0.07) 0px 8.75px 17.5px 5.25px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://lithuania.travel/dist/vendor/font-awesome.min.css?v=6b2c36f1445f2c5cefe0fee56922b1bc"
+  ]
+ },
+ "meta": {
+  "title": "Keliauk Lietuvoje. Geriausios istorijos yra tos kurias patiriame patys",
+  "lang": "lt",
+  "description": "Priežasčių rinktis Lietuvą yra daug. Tačiau yra keletas svarbiausių.",
+  "h1": [
+   "Geriausios istorijos yra tos, kurias patiriame patys."
+  ],
+  "nav": [
+   "Profesionalams",
+   "Facebook",
+   "Instagram",
+   "Linkedin",
+   "Youtube",
+   "Prisijungti",
+   "LT",
+   "Lietuvių",
+   "English",
+   "Deutsch",
+   "Polski",
+   "Latviešu",
+   "Atrask Lietuvą",
+   "Išskleisti"
+  ]
+ },
+ "fontsLoaded": [
+  "Font Awesome 7 Free 400",
+  "Font Awesome 5 Free 900",
+  "Stabil Grotesk 300",
+  "Open Sans 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 7,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 6923,
+ "mobilePageHeight": 8497,
+ "mobileOverflowX": false
+}

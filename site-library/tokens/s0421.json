@@ -1,0 +1,90 @@
+{
+ "id": "s0421",
+ "url": "https://studioaugmenta.com",
+ "capturedAt": "2026-12-11T05:36:26.126Z",
+ "finalUrl": "https://studioaugmenta.com/",
+ "tokens": {
+  "title": "Studio Augmenta",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    120
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Adieu-Bold 400",
+    90
+   ],
+   [
+    "Adieu-Black 400",
+    30
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12.096px",
+    87
+   ],
+   [
+    "68.544px",
+    30
+   ],
+   [
+    "19.152px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    1
+   ],
+   [
+    "24.192px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Studio Augmenta",
+  "lang": "en",
+  "description": "Production Design duo; Hatty Ellis-Coward and Stephanie Kevers.\nBased in London and Paris, working across music, fashion and film.",
+  "h1": [
+   "Studio Augmenta"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Adieu-Bold normal",
+  "Adieu-Black normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 3453,
+ "mobilePageHeight": 14657,
+ "mobileOverflowX": true
+}

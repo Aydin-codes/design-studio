@@ -1,0 +1,273 @@
+{
+ "id": "s1168",
+ "url": "http://inks.studio",
+ "capturedAt": "2026-12-11T05:53:36.390Z",
+ "finalUrl": "https://www.inks.studio/",
+ "tokens": {
+  "title": "Ink Studio - UI UX Design, CRO & Webflow Development Agency",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--black": "#000",
+   "--background": "whitesmoke",
+   "--blue": "#4141f2",
+   "--primary": "#ffd401",
+   "--gray": "#959ba6",
+   "--white-light": "#afafaf",
+   "--white-tiny": "#f2f9fe",
+   "--dark-light": "#3f3f3f",
+   "--gray-bg": "#e9e9e9",
+   "--white": "white",
+   "--bg-color": "#0f1115",
+   "--divider": "#e8e8e8",
+   "--bg-blue": "#d5ecf8",
+   "--purple": "#27104e",
+   "--green": "#104e3b",
+   "--color": "#ffefed"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    116
+   ],
+   [
+    "rgb(255, 255, 255)",
+    60
+   ],
+   [
+    "rgb(208, 208, 209)",
+    28
+   ],
+   [
+    "rgb(63, 63, 63)",
+    24
+   ],
+   [
+    "rgb(74, 74, 74)",
+    16
+   ],
+   [
+    "rgb(51, 51, 51)",
+    15
+   ],
+   [
+    "rgb(255, 212, 1)",
+    13
+   ],
+   [
+    "rgb(175, 175, 175)",
+    13
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    31
+   ],
+   [
+    "rgb(255, 212, 1)",
+    21
+   ],
+   [
+    "rgb(0, 0, 0)",
+    19
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    9
+   ],
+   [
+    "rgba(255, 255, 255, 0.4)",
+    8
+   ],
+   [
+    "rgba(255, 255, 255, 0.16)",
+    5
+   ],
+   [
+    "rgba(255, 255, 255, 0.32)",
+    4
+   ],
+   [
+    "",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "Manrope 400",
+    115
+   ],
+   [
+    "Plus Jakarta Sans 500",
+    40
+   ],
+   [
+    "Plus Jakarta Sans 600",
+    29
+   ],
+   [
+    "Manrope 700",
+    28
+   ],
+   [
+    "Manrope 500",
+    23
+   ],
+   [
+    "Plus Jakarta Sans 400",
+    20
+   ],
+   [
+    "Manrope 600",
+    19
+   ],
+   [
+    "Manrope 300",
+    13
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    191
+   ],
+   [
+    "18px",
+    28
+   ],
+   [
+    "24px",
+    23
+   ],
+   [
+    "20px",
+    21
+   ],
+   [
+    "28px",
+    8
+   ],
+   [
+    "42px",
+    6
+   ],
+   [
+    "48px",
+    5
+   ],
+   [
+    "17px",
+    4
+   ],
+   [
+    "7px",
+    4
+   ],
+   [
+    "22px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "100%",
+    20
+   ],
+   [
+    "100px",
+    14
+   ],
+   [
+    "8px",
+    13
+   ],
+   [
+    "12px",
+    6
+   ],
+   [
+    "6px 6px 0px",
+    6
+   ],
+   [
+    "16px",
+    6
+   ],
+   [
+    "160px",
+    6
+   ],
+   [
+    "1600px",
+    5
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0.25) 0px 2px 6px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css?family=Instrument+Serif:300,400,500,600,700%7CManrope:300,400,500,600,700%7COnest:300,400,500,600,700%7CPlus+Jakarta+Sans:300,400,500,600,700"
+  ]
+ },
+ "meta": {
+  "title": "Ink Studio - UI UX Design, CRO & Webflow Development Agency",
+  "lang": "en",
+  "description": "Ink Studio is a UI/UX design and CRO agency. We build high-converting Webflow sites, mobile & web apps, and design systems for SaaS and startups.",
+  "h1": [
+   "Level up your SaaS.Turn sign-ups into paying users.",
+   "Before & After: How We Transformed These Products"
+  ],
+  "nav": [
+   "Home",
+   "UI & UX Design Services",
+   "Conversion Strategist",
+   "Work",
+   "Webflow",
+   "Framer",
+   "Astro",
+   "Next.js",
+   "WhatsAppWhatsApp",
+   "Upwork Top Rated"
+  ]
+ },
+ "fontsLoaded": [
+  "webflow-icons 400",
+  "Instrument Serif 400",
+  "Manrope 300",
+  "Manrope 400",
+  "Manrope 500",
+  "Manrope 600",
+  "Manrope 700",
+  "Onest 300",
+  "Onest 400",
+  "Onest 500",
+  "Onest 600",
+  "Onest 700",
+  "Plus Jakarta Sans 300",
+  "Plus Jakarta Sans 400",
+  "Plus Jakarta Sans 500",
+  "Plus Jakarta Sans 600",
+  "Plus Jakarta Sans 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 3,
+  "libs": [
+   "gsap",
+   "ScrollTrigger"
+  ]
+ },
+ "pageHeight": 9413,
+ "mobilePageHeight": 13666,
+ "mobileOverflowX": false
+}

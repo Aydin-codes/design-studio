@@ -1,0 +1,380 @@
+{
+ "id": "s0211",
+ "url": "https://www.medusmo.com",
+ "capturedAt": "2026-12-11T05:30:53.447Z",
+ "finalUrl": "https://www.medusmo.com/",
+ "tokens": {
+  "title": "Medusmo",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--font--body-family": "Inter,sans-serif",
+   "--body-medium--font-size": "0.938rem",
+   "--body-medium--line-height": "1.40em",
+   "--body-medium--letter-spacing": "-0.02em",
+   "--font--heading-family": "Doumbar,sans-serif",
+   "--swatch--heading-main-color": "var(--black)",
+   "--heading-large--font-size": "10.000rem",
+   "--heading-large--line-height": "0.92em",
+   "--heading-large--letter-spacing": "-0.04em",
+   "--heading-medium--font-size": "7.500rem",
+   "--heading-medium--line-height": "0.92em",
+   "--heading-medium--letter-spacing": "-0.04em",
+   "--heading-small--font-size": "3.750rem",
+   "--heading-small--line-height": "0.98em",
+   "--heading-small--letter-spacing": "-0.04em",
+   "--font--title-family": "Inter,sans-serif",
+   "--title-large--font-size": "2.250rem",
+   "--title-large--line-height": "1.12em",
+   "--title-large--letter-spacing": "-0.04em",
+   "--title-medium--font-size": "1.625rem",
+   "--title-medium--line-height": "1.12em",
+   "--title-medium--letter-spacing": "-0.04em",
+   "--title-small--font-size": "1.250rem",
+   "--title-small--line-height": "1.20em",
+   "--title-small--letter-spacing": "-0.04em",
+   "--swatch--body-main-color": "var(--black)",
+   "--horizontal-padding--desktop": "2.5rem",
+   "--horizontal-padding--tablet": "1.75rem",
+   "--horizontal-padding--landscape": "1.25rem",
+   "--pure-white": "white",
+   "--dark-1": "whitesmoke",
+   "--gray-200": "#e4e4e4",
+   "--dark-9": "#31312f",
+   "--black": "#31312f",
+   "--space--80px": "5rem",
+   "--space--48px": "3rem",
+   "--space--8px": ".5rem",
+   "--dark-7": "#6d6d6c",
+   "--swatch--title-main-color": "var(--black)",
+   "--is-dark-1<deleted|variable-7cf54b63-71d3-a207-2a48-5a64983822d8>": "whitesmoke",
+   "--body-large--font-size": "1.062rem",
+   "--body-large--line-height": "1.40em",
+   "--body-large--letter-spacing": "-0.02em",
+   "--body-small--font-size": "0.812rem",
+   "--body-small--line-height": "1.44em",
+   "--body-small--letter-spacing": "-0.01em",
+   "--font--caption-family": "Doumbar,sans-serif",
+   "--swatch--caption-main-color": "var(--black)",
+   "--caption--font-size": "0.750rem",
+   "--caption--line-height": "1em",
+   "--caption--letter-spacing": "0.00em",
+   "--space--24px": "1.5rem",
+   "--space--40px": "2.5rem",
+   "--space--64px": "4rem",
+   "--space--28px": "1.75rem",
+   "--space--4px": ".25rem",
+   "--space--12px": ".75rem",
+   "--space--20px": "1.25rem",
+   "--yellow": "#dafb71",
+   "--space--32px": "2rem",
+   "--space--16px": "1rem",
+   "--purple-300": "#4734f7",
+   "--purple-100": "#edebfe",
+   "--black-2<deleted|variable-733b72e8-7465-9f91-0214-cbb7c103193e>": "#31312f",
+   "--gray-300": "#d6d6d6",
+   "--gray-100": "#f5f5f5",
+   "--swatch--dark-stroke": "#0000001a",
+   "--space--18px": "1.125rem",
+   "--dark-5": "#ababaa",
+   "--dark-6": "#8c8c8b",
+   "--swatch--light-stroke": "#ffffff1a",
+   "--gray-600": "#6d6d6c",
+   "--dark-8": "#4f4f4e",
+   "--dark-4": "#c8c8c8",
+   "--dark-3": "#d6d6d6",
+   "--container-max-width--main": "86rem",
+   "--max-width--none": "none",
+   "--heading-large--font-family": "var(--font--heading-family)",
+   "--heading-large--font-weight": "var(--font-weight--500)",
+   "--heading-large--text-transform": "var(--text-transform--uppercase)",
+   "--heading-large--color": "var(--swatch--heading-main-color)",
+   "--heading-medium--font-family": "var(--font--heading-family)",
+   "--heading-medium--font-weight": "var(--font-weight--500)",
+   "--heading-medium--text-transform": "var(--text-transform--uppercase)",
+   "--heading-medium--color": "var(--swatch--heading-main-color)",
+   "--heading-small--font-family": "var(--font--heading-family)",
+   "--heading-small--font-weight": "var(--font-weight--500)",
+   "--heading-small--text-transform": "var(--text-transform--uppercase)",
+   "--heading-small--color": "var(--swatch--heading-main-color)",
+   "--title-large--font-family": "var(--font--title-family)",
+   "--title-large--font-weight": "var(--font-weight--400)",
+   "--title-large--text-transform": "var(--text-transform--inherit)",
+   "--title-large--color": "var(--swatch--title-main-color)",
+   "--title-medium--font-family": "var(--font--title-family)",
+   "--title-medium--font-weight": "var(--font-weight--400)",
+   "--title-medium--text-transform": "var(--text-transform--inherit)",
+   "--title-medium--color": "var(--swatch--title-main-color)",
+   "--title-small--font-family": "var(--font--title-family)",
+   "--title-small--font-weight": "var(--font-weight--400)",
+   "--title-small--text-transform": "var(--text-transform--inherit)",
+   "--title-small--color": "var(--swatch--title-main-color)",
+   "--body-large--font-family": "var(--font--body-family)",
+   "--body-large--font-weight": "var(--font-weight--400)",
+   "--body-large--text-transform": "var(--text-transform--inherit)",
+   "--body-large--color": "var(--swatch--body-main-color)",
+   "--body-large-emphasis--font-weight": "var(--font-weight--700)",
+   "--body-medium--font-family": "var(--font--body-family)",
+   "--body-medium--font-weight": "var(--font-weight--400)",
+   "--body-medium--text-transform": "var(--text-transform--inherit)",
+   "--body-medium--color": "var(--swatch--body-main-color)",
+   "--body-medium-emphasis--font-weight": "var(--font-weight--700)",
+   "--body-small--font-family": "var(--font--body-family)",
+   "--body-small--font-weight": "var(--font-weight--400)",
+   "--body-small--text-transform": "var(--text-transform--inherit)",
+   "--body-small--color": "var(--swatch--body-main-color)",
+   "--body-small-emphasis--font-weight": "var(--font-weight--700)",
+   "--caption--font-family": "var(--font--caption-family)",
+   "--caption--font-weight": "var(--font-weight--500)",
+   "--caption--text-transform": "var(--text-transform--uppercase)",
+   "--caption--color": "var(--swatch--caption-main-color)",
+   "--font-weight--100": "100",
+   "--font-weight--200": "200",
+   "--font-weight--300": "300",
+   "--font-weight--400": "400",
+   "--font-weight--500": "500",
+   "--font-weight--600": "600",
+   "--font-weight--700": "700",
+   "--font-weight--800": "800",
+   "--font-weight--900": "900",
+   "--font-weight--inherit": "inherit",
+   "--space--2px": ".125rem",
+   "--space--6px": ".375rem",
+   "--space--10px": ".625rem",
+   "--space--14px": ".875rem",
+   "--space--36px": "2.25rem",
+   "--space--56px": "3.5rem",
+   "--space--72px": "4.5rem",
+   "--space--88px": "5.5rem",
+   "--space--96px": "6rem",
+   "--space--104px": "6.5rem",
+   "--space--112px": "7rem",
+   "--space--120px": "7.5rem",
+   "--space--128px": "8rem",
+   "--space--140px": "8.75rem",
+   "--space--180px": "11.25rem",
+   "--space--160px": "10rem",
+   "--space--200px": "12.5rem",
+   "--space--220px": "13.75rem",
+   "--space--240px": "15rem",
+   "--text-transform--inherit": "inherit",
+   "--text-transform--none": "none",
+   "--text-transform--uppercase": "uppercase",
+   "--text-transform--capitalize": "capitalize",
+   "--text-transform--lowercase": "lowercase",
+   "--gradient-1": "linear-gradient(90deg, #1A0E9F 0%, #4435ED 100%)"
+  },
+  "textColors": [
+   [
+    "rgb(49, 49, 47)",
+    117
+   ],
+   [
+    "rgb(140, 140, 139)",
+    44
+   ],
+   [
+    "rgb(245, 245, 245)",
+    28
+   ],
+   [
+    "rgb(255, 255, 255)",
+    28
+   ],
+   [
+    "rgb(51, 51, 51)",
+    22
+   ],
+   [
+    "rgb(109, 109, 108)",
+    19
+   ],
+   [
+    "rgb(200, 200, 200)",
+    11
+   ],
+   [
+    "rgba(49, 49, 47, 0.2)",
+    8
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(228, 228, 228)",
+    139
+   ],
+   [
+    "rgb(39, 39, 38)",
+    40
+   ],
+   [
+    "rgb(49, 49, 47)",
+    37
+   ],
+   [
+    "rgba(228, 228, 228, 0.5)",
+    17
+   ],
+   [
+    "rgb(140, 140, 139)",
+    12
+   ],
+   [
+    "rgb(245, 245, 245)",
+    10
+   ],
+   [
+    "rgb(79, 79, 78)",
+    10
+   ],
+   [
+    "rgba(255, 255, 255, 0.4)",
+    9
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 400",
+    121
+   ],
+   [
+    "Doumbar 500",
+    111
+   ],
+   [
+    "Inter 500",
+    39
+   ],
+   [
+    "Inter 300",
+    8
+   ],
+   [
+    "Inter 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15.008px",
+    133
+   ],
+   [
+    "12px",
+    39
+   ],
+   [
+    "160px",
+    34
+   ],
+   [
+    "15px",
+    14
+   ],
+   [
+    "140px",
+    14
+   ],
+   [
+    "120px",
+    13
+   ],
+   [
+    "60px",
+    10
+   ],
+   [
+    "36px",
+    6
+   ],
+   [
+    "26px",
+    6
+   ],
+   [
+    "12.992px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "1000%",
+    120
+   ],
+   [
+    "100%",
+    76
+   ],
+   [
+    "12px",
+    43
+   ],
+   [
+    "8px",
+    18
+   ],
+   [
+    "160px",
+    12
+   ],
+   [
+    "50%",
+    4
+   ],
+   [
+    "",
+    3
+   ],
+   [
+    "6px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.15) 0px 2px 15px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Medusmo",
+  "lang": "en",
+  "description": "Your Vision, Our Expert Team. medusmo®, Powered by future-ready CX technology from Genesys™.",
+  "h1": [
+   "WE CREATE EXPERT TEAMS\nFOR MASS CUSTOMER SERVICE"
+  ],
+  "nav": [
+   "ABOUT",
+   "PROCESS",
+   "CLIENTS",
+   "Services",
+   "Consultation"
+  ]
+ },
+ "fontsLoaded": [
+  "webflow-icons 400",
+  "Inter 500",
+  "Inter 400",
+  "Doumbar 500",
+  "Inter 300"
+ ],
+ "motionHints": {
+  "runningAnimations": 16,
+  "canvas": 3,
+  "video": 3,
+  "libs": [
+   "gsap",
+   "Lenis",
+   "ScrollTrigger",
+   "Swiper"
+  ]
+ },
+ "pageHeight": 21123,
+ "mobilePageHeight": 17066,
+ "mobileOverflowX": false
+}

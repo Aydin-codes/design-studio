@@ -1,0 +1,178 @@
+{
+ "id": "s1206",
+ "url": "https://fmillerskincare.com",
+ "capturedAt": "2026-12-11T05:54:24.863Z",
+ "finalUrl": "https://fmillerskincare.com/",
+ "tokens": {
+  "title": "F. Miller | Botanical Skincare Essentials – F. MILLER",
+  "body": "rgb(253, 251, 246)",
+  "cssVars": {
+   "--swiper-theme-color": "#007aff",
+   "--swiper-navigation-size": "44px",
+   "--junipOutlineColor": "#637381",
+   "--junipPrimaryColor": "#F3F3E5",
+   "--junipButtonColor": "#3f4535",
+   "--junipButtonOutlineColor": "#3f453580",
+   "--junipStarColor": "#3f4535",
+   "--junipButtonTextColor": "#fff",
+   "--junipBorderColor": "rgba(0, 0, 0, 0.08)",
+   "--rc-color": "#040404",
+   "--rc-active-bg": "#efefef",
+   "--rc-active-color": "#000000"
+  },
+  "textColors": [
+   [
+    "rgb(70, 76, 58)",
+    142
+   ],
+   [
+    "rgb(63, 69, 54)",
+    45
+   ],
+   [
+    "rgb(248, 241, 225)",
+    24
+   ],
+   [
+    "rgb(196, 196, 196)",
+    5
+   ],
+   [
+    "rgb(1, 20, 8)",
+    4
+   ],
+   [
+    "rgb(253, 251, 247)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(242, 244, 229)",
+    35
+   ],
+   [
+    "rgb(253, 251, 246)",
+    16
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    13
+   ],
+   [
+    "rgb(63, 69, 54)",
+    13
+   ],
+   [
+    "rgb(242, 244, 233)",
+    2
+   ],
+   [
+    "rgb(70, 76, 58)",
+    2
+   ],
+   [
+    "rgb(248, 241, 225)",
+    1
+   ],
+   [
+    "rgb(241, 244, 227)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "basic-commercial 400",
+    218
+   ],
+   [
+    "basic-commercial 600",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    41
+   ],
+   [
+    "10px",
+    37
+   ],
+   [
+    "16px",
+    36
+   ],
+   [
+    "8px",
+    30
+   ],
+   [
+    "14px",
+    23
+   ],
+   [
+    "11px",
+    20
+   ],
+   [
+    "22px",
+    12
+   ],
+   [
+    "30px",
+    10
+   ],
+   [
+    "24px",
+    8
+   ],
+   [
+    "18px",
+    5
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    3
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "F. Miller | Botanical Skincare Essentials – F. MILLER",
+  "lang": "en",
+  "description": "Supportive essentials guided by quality, consciousness, versatility, and thoughtful design. All you need, for any time.",
+  "h1": [],
+  "nav": [
+   "1FACE",
+   "2HAIR & BODY",
+   "3KITS",
+   "4OBJECTS",
+   "5ALL",
+   "■\nFace Oil",
+   "■\nSupport Serum",
+   "■\nCleansing Oil",
+   "■\nToning Mist",
+   "■\nEye Oil",
+   "■\nLip Balm",
+   "■\nHibiscus Tinted Balm",
+   "■\nTomato Tinted Balm",
+   "■\nCarob Tinted Balm"
+  ]
+ },
+ "fontsLoaded": [
+  "basic-commercial normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 3,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 5321,
+ "mobilePageHeight": 5056,
+ "mobileOverflowX": false
+}

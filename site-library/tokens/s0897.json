@@ -1,0 +1,129 @@
+{
+ "id": "s0897",
+ "url": "https://bestawards.co.nz",
+ "capturedAt": "2026-12-11T05:47:00.929Z",
+ "finalUrl": "https://bestawards.co.nz/",
+ "tokens": {
+  "title": "Best Design Awards",
+  "body": "rgb(40, 40, 40)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(136, 136, 136)",
+    355
+   ],
+   [
+    "rgb(255, 255, 255)",
+    227
+   ],
+   [
+    "rgb(155, 155, 155)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(26, 26, 26)",
+    8
+   ],
+   [
+    "rgb(255, 255, 255)",
+    8
+   ],
+   [
+    "rgb(94, 39, 140)",
+    6
+   ],
+   [
+    "rgba(40, 40, 40, 0.9)",
+    1
+   ],
+   [
+    "rgb(78, 24, 122)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Common Sans 400",
+    513
+   ],
+   [
+    "Common Sans 500",
+    41
+   ],
+   [
+    "Common Sans 700",
+    29
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    551
+   ],
+   [
+    "13px",
+    29
+   ],
+   [
+    "99.936px",
+    1
+   ],
+   [
+    "77.76px",
+    1
+   ],
+   [
+    "14px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    7
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Best Design Awards",
+  "lang": "",
+  "description": "",
+  "h1": [
+   "Best Design Awards 2026"
+  ],
+  "nav": [
+   "Animation",
+   "Digital",
+   "Film",
+   "Graphic",
+   "Moving Image",
+   "Industrial Design",
+   "Social Good",
+   "Spatial",
+   "Toitanga",
+   "Value of Design",
+   "User Experience Award",
+   "About",
+   "Categories",
+   "Entry Fees"
+  ]
+ },
+ "fontsLoaded": [
+  "Common Sans 700",
+  "Common Sans 500",
+  "Common Sans 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 8705,
+ "mobilePageHeight": 62650,
+ "mobileOverflowX": false
+}

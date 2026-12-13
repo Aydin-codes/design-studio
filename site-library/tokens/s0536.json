@@ -1,0 +1,212 @@
+{
+ "id": "s0536",
+ "url": "https://jonnybelton.co",
+ "capturedAt": "2026-12-11T05:39:04.258Z",
+ "finalUrl": "https://jonnybelton.co/",
+ "tokens": {
+  "title": "Jonny Belton",
+  "body": "rgb(253, 252, 247)",
+  "cssVars": {
+   "--design-ui-family": "-apple-system, 'Segoe UI Variable', system-ui, 'Segoe UI', sans-serif",
+   "--frame-light-opacity": "90%",
+   "--frame-dark-opacity": "4%",
+   "--ui-text-size": "13px",
+   "--ui-label-size": "12px",
+   "--ui-small-size": "11px",
+   "--ui-control-height": "41px",
+   "--ui-radius": "15px",
+   "--ui-field-radius": "6px",
+   "--ui-panel-padding": "20px",
+   "--ui-icon-size": "15px",
+   "--ui-thumb-size": "18px",
+   "--ui-shadow-strength": "100",
+   "--theme-light-paper": "#ffffff",
+   "--theme-light-ink": "#343434",
+   "--theme-light-muted": "#727272",
+   "--theme-light-rule": "#e9e9e9",
+   "--theme-light-surfaceStart": "#fdfdfd",
+   "--theme-light-surfaceEnd": "#fafafa",
+   "--theme-light-highlight": "#ffffff",
+   "--theme-light-hover": "#ffffff",
+   "--theme-light-selection": "#fff0ac",
+   "--theme-light-selectionInk": "#32312c",
+   "--theme-light-error": "#9f382d",
+   "--theme-dark-paper": "#242424",
+   "--theme-dark-ink": "#eeeeee",
+   "--theme-dark-muted": "#aaaaaa",
+   "--theme-dark-rule": "#3b3b3b",
+   "--theme-dark-surfaceStart": "#2b2b2b",
+   "--theme-dark-surfaceEnd": "#242424",
+   "--theme-dark-highlight": "#ffffff1a",
+   "--theme-dark-hover": "#373737",
+   "--theme-dark-selection": "#fff0ac",
+   "--theme-dark-selectionInk": "#32312c",
+   "--theme-dark-error": "#f2998c",
+   "--menu-fontSize": "initial",
+   "--menu-radius": "initial",
+   "--menu-padding": "initial",
+   "--menu-width": "initial",
+   "--menu-rowHeight": "initial",
+   "--menu-gap": "initial",
+   "--menu-align": "initial",
+   "--panel-fontSize": "initial",
+   "--panel-radius": "initial",
+   "--panel-padding": "initial",
+   "--panel-width": "initial",
+   "--panel-rowHeight": "initial",
+   "--panel-gap": "initial",
+   "--panel-align": "initial",
+   "--button-fontSize": "initial",
+   "--button-radius": "initial",
+   "--button-padding": "initial",
+   "--button-width": "initial",
+   "--button-rowHeight": "initial",
+   "--button-gap": "initial",
+   "--button-align": "initial",
+   "--input-fontSize": "initial",
+   "--input-radius": "initial",
+   "--input-padding": "initial",
+   "--input-width": "initial",
+   "--input-rowHeight": "initial",
+   "--input-gap": "initial",
+   "--input-align": "initial",
+   "--toolbar-fontSize": "initial",
+   "--toolbar-radius": "initial",
+   "--toolbar-padding": "initial",
+   "--toolbar-width": "initial",
+   "--toolbar-rowHeight": "initial",
+   "--toolbar-gap": "initial",
+   "--toolbar-align": "initial",
+   "--tooltip-fontSize": "initial",
+   "--tooltip-radius": "initial",
+   "--tooltip-padding": "initial",
+   "--tooltip-width": "initial",
+   "--tooltip-rowHeight": "initial",
+   "--tooltip-gap": "initial",
+   "--tooltip-align": "initial",
+   "--choice-fontSize": "initial",
+   "--choice-radius": "initial",
+   "--choice-padding": "initial",
+   "--choice-width": "initial",
+   "--choice-rowHeight": "initial",
+   "--choice-gap": "initial",
+   "--choice-align": "initial",
+   "--font-choice-fontSize": "initial",
+   "--font-choice-radius": "initial",
+   "--font-choice-padding": "initial",
+   "--font-choice-width": "initial",
+   "--font-choice-rowHeight": "initial",
+   "--font-choice-gap": "initial",
+   "--font-choice-align": "initial"
+  },
+  "textColors": [
+   [
+    "rgb(52, 52, 52)",
+    115
+   ],
+   [
+    "rgb(108, 104, 103)",
+    21
+   ]
+  ],
+  "backgrounds": [
+   [
+    "color(srgb 0.999216 0.998824 0.996863)",
+    5
+   ],
+   [
+    "rgb(253, 252, 247)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Newsreader 400",
+    97
+   ],
+   [
+    "Lora 500",
+    31
+   ],
+   [
+    "-apple-system 400",
+    7
+   ],
+   [
+    "Newsreader 600",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "19px",
+    84
+   ],
+   [
+    "23.75px",
+    17
+   ],
+   [
+    "28.5px",
+    14
+   ],
+   [
+    "15.44px",
+    14
+   ],
+   [
+    "12px",
+    7
+   ]
+  ],
+  "radii": [
+   [
+    "9999px",
+    20
+   ],
+   [
+    "50%",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(227, 222, 220) 0px 0px 0px 1px inset",
+    7
+   ]
+  ],
+  "fontLinks": [
+   "https://jonnybelton.co/fonts/lora-normal.woff2",
+   "https://jonnybelton.co/fonts/lora-normal.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Jonny Belton",
+  "lang": "en",
+  "description": "Jonny Belton VP of Design at Tines. Creator of Plot. Previously, worked on design tools at Invision (RIP), support software at Zendesk, and independently on 0 →",
+  "h1": [
+   "Execution is our cheap credit",
+   "Winter light",
+   "Current things I use daily"
+  ],
+  "nav": [
+   "Tines",
+   "Plot",
+   "hi@jonnybelton.co"
+  ]
+ },
+ "fontsLoaded": [
+  "Newsreader 400",
+  "Lora 400 700",
+  "Newsreader 600"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 19008,
+ "mobilePageHeight": 21373,
+ "mobileOverflowX": false
+}

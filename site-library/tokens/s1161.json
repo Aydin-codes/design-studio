@@ -1,0 +1,86 @@
+{
+ "id": "s1161",
+ "url": "https://beautyinstem.com",
+ "capturedAt": "2026-12-11T05:53:23.093Z",
+ "finalUrl": "https://stembeauty.com/password",
+ "tokens": {
+  "title": "– STEM Beauty",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--font-primary--family": ",",
+   "--font-primary--style": "",
+   "--font-primary--weight": "",
+   "--page-width": "",
+   "--page-margin": "px",
+   "--color-background": "",
+   "--color-foreground": "",
+   "--style-border-radius-inputs": "px"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgb(240, 240, 240)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Times New Roman 700",
+    1
+   ],
+   [
+    "Times New Roman 400",
+    1
+   ],
+   [
+    "Arial 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "32px",
+    1
+   ],
+   [
+    "16px",
+    1
+   ],
+   [
+    "13.3333px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "– STEM Beauty",
+  "lang": "en",
+  "description": "Korean skincare formulas engineered for ultimate skin fitness. Advanced PDRN science developed in collaboration with Korean skin scientists.",
+  "h1": [
+   "This shop is private"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

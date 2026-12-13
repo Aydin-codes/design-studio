@@ -1,0 +1,141 @@
+{
+ "id": "s1188",
+ "url": "https://elenaborisova.life",
+ "capturedAt": "2026-12-11T05:53:59.949Z",
+ "finalUrl": "https://elenaborisova.life/",
+ "tokens": {
+  "title": "Elena Borisova",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--color-primary": "#22282b",
+   "--color-secondary": "rgba(34, 40, 43, .66)",
+   "--color-inverse": "#fff",
+   "--text-xs": "1.3rem",
+   "--text-s": "1.6rem",
+   "--text-m": "2rem",
+   "--text-l": "3.6rem",
+   "--text-xl": "9rem",
+   "--gap": "2rem",
+   "--space-s": "3rem",
+   "--space-m": "7rem",
+   "--space-l": "12rem",
+   "--ease": "cubic-bezier(.6, 0, 0, 1)"
+  },
+  "textColors": [
+   [
+    "rgba(34, 40, 43, 0.66)",
+    86
+   ],
+   [
+    "rgb(34, 40, 43)",
+    74
+   ],
+   [
+    "rgb(255, 255, 255)",
+    67
+   ],
+   [
+    "rgb(221, 215, 212)",
+    3
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    11
+   ],
+   [
+    "rgb(244, 244, 244)",
+    1
+   ],
+   [
+    "rgb(241, 250, 248)",
+    1
+   ],
+   [
+    "rgb(242, 240, 233)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Lab Grotesque 500",
+    173
+   ],
+   [
+    "Lab Grotesque 400",
+    35
+   ],
+   [
+    "Lab Grotesque 700",
+    25
+   ]
+  ],
+  "fontSizes": [
+   [
+    "67.8528px",
+    173
+   ],
+   [
+    "30.3552px",
+    32
+   ],
+   [
+    "239.04px",
+    16
+   ],
+   [
+    "21.4272px",
+    9
+   ],
+   [
+    "14.2848px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    10
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Elena Borisova",
+  "lang": "en",
+  "description": "Clinical psychologist, CBT, and EMDR therapist. I help address depressive states, anxiety, stress, trauma, and other issues.",
+  "h1": [
+   "let's\nfigure it out"
+  ],
+  "nav": [
+   "elena borisova",
+   "about me",
+   "services",
+   "contacts"
+  ]
+ },
+ "fontsLoaded": [
+  "Lab Grotesque 400",
+  "Lab Grotesque 500",
+  "Lab Grotesque 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 24,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 10996,
+ "mobilePageHeight": 8116,
+ "mobileOverflowX": false
+}

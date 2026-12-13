@@ -1,0 +1,245 @@
+{
+ "id": "s0386",
+ "url": "https://www.madethought.com",
+ "capturedAt": "2026-12-11T05:35:34.806Z",
+ "finalUrl": "https://madethought.com/",
+ "tokens": {
+  "title": "Made Thought — Global Creative Office — An agency based in London and New York, driven by an obsession with intelligent creativity.",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--text-xs-390": "12",
+   "--text-xs-1440": "13",
+   "--text-sm-390": "14",
+   "--text-sm-1440": "16",
+   "--text-base-390": "17",
+   "--text-base-1440": "20",
+   "--text-lg-390": "22",
+   "--text-lg-1440": "25",
+   "--text-xl-390": "25",
+   "--text-xl-1440": "32",
+   "--text-2xl-390": "25",
+   "--text-2xl-1440": "40",
+   "--text-3xl-390": "60",
+   "--text-3xl-1440": "117",
+   "--leading-xs-390": "14.4",
+   "--leading-xs-1440": "15.6",
+   "--leading-sm-390": "16.8",
+   "--leading-sm-1440": "19.2",
+   "--leading-base-390": "20.4",
+   "--leading-base-1440": "24",
+   "--leading-lg-390": "25",
+   "--leading-lg-1440": "30",
+   "--leading-xl-390": "25",
+   "--leading-xl-1440": "32",
+   "--leading-2xl-390": "25",
+   "--leading-2xl-1440": "40",
+   "--leading-3xl-390": "60",
+   "--leading-3xl-1440": "117",
+   "--x-unit": "calc(10 / 390 * 100vw)",
+   "--x-unit-clamped": "clamp(8px, calc(10 / 390 * 100vw), 12px)",
+   "--safe-top": "env(safe-area-inset-top, 0px)",
+   "--safe-bottom": "env(safe-area-inset-bottom, 0px)",
+   "--safe-left": "env(safe-area-inset-left, 0px)",
+   "--safe-right": "env(safe-area-inset-right, 0px)",
+   "--swiper-theme-color": "#007aff"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    76
+   ],
+   [
+    "oklab(0 0 0 / 0.6)",
+    69
+   ],
+   [
+    "rgb(255, 255, 255)",
+    21
+   ],
+   [
+    "rgb(105, 105, 105)",
+    14
+   ],
+   [
+    "rgb(56, 96, 190)",
+    2
+   ],
+   [
+    "rgb(85, 85, 85)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "oklab(0.7964 -0.00277442 0.00929476 / 0.2)",
+    134
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.2)",
+    19
+   ],
+   [
+    "oklab(0 0 0 / 0.03)",
+    10
+   ],
+   [
+    "rgb(255, 255, 255)",
+    9
+   ],
+   [
+    "rgb(0, 0, 0)",
+    8
+   ],
+   [
+    "rgb(39, 69, 92)",
+    6
+   ],
+   [
+    "rgb(52, 110, 74)",
+    5
+   ],
+   [
+    "rgb(118, 118, 118)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Futura PT Book 400",
+    161
+   ],
+   [
+    "Futura PT Book 700",
+    11
+   ],
+   [
+    "Items MT Light 400",
+    10
+   ],
+   [
+    "Futura PT Book 600",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    101
+   ],
+   [
+    "13px",
+    33
+   ],
+   [
+    "15px",
+    10
+   ],
+   [
+    "32px",
+    9
+   ],
+   [
+    "14px",
+    8
+   ],
+   [
+    "12.992px",
+    7
+   ],
+   [
+    "25px",
+    5
+   ],
+   [
+    "14.4px",
+    5
+   ],
+   [
+    "12px",
+    2
+   ],
+   [
+    "20px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    25
+   ],
+   [
+    "5px",
+    11
+   ],
+   [
+    "5px 0px 0px 5px",
+    8
+   ],
+   [
+    "1px",
+    6
+   ],
+   [
+    "20px",
+    2
+   ],
+   [
+    "50px",
+    1
+   ],
+   [
+    "17px",
+    1
+   ],
+   [
+    "3px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(199, 197, 199) 0px 0px 12px 2px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Made Thought — Global Creative Office — An agency based in London and New York, driven by an obsession with intelligent creativity.",
+  "lang": "en-GB",
+  "description": "An agency based in London and New York, driven by an obsession with intelligent creativity.",
+  "h1": [
+   "A Global Creative Office"
+  ],
+  "nav": [
+   "Ask a Question",
+   "Share a Brief",
+   "The New Standard",
+   "Newsletter",
+   "Instagram",
+   "LinkedIn",
+   "Instagram",
+   "LinkedIn",
+   "Privacy & Data",
+   "Cookies",
+   "Responsible Disclosure",
+   "Client Privacy",
+   "Supplier Privacy",
+   "Recruitment Privacy"
+  ]
+ },
+ "fontsLoaded": [
+  "Items MT Light normal",
+  "Futura PT Book normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 4,
+  "canvas": 0,
+  "video": 32,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

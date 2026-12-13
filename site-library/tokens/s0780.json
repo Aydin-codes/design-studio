@@ -1,0 +1,320 @@
+{
+ "id": "s0780",
+ "url": "https://www.mihanaromatics.com",
+ "capturedAt": "2026-12-11T05:44:14.452Z",
+ "finalUrl": "https://www.mihanaromatics.com/",
+ "tokens": {
+  "title": "Australian Parfum, Made in Melbourne | Mihan Aromatics ™",
+  "body": "rgb(239, 239, 239)",
+  "cssVars": {
+   "--scrollbar-width": "0px",
+   "--COLOR-SALE-BG": "#c6c6c6",
+   "--COLOR-SALE-TEXT": "#000000",
+   "--COLOR-BADGE-BG": "#000000",
+   "--COLOR-BADGE-TEXT": "#ffffff",
+   "--COLOR-SOLD-BG": "#000000",
+   "--COLOR-SOLD-TEXT": "#ffffff",
+   "--COLOR-NEW-BADGE-BG": "#c6c6c6",
+   "--COLOR-NEW-BADGE-TEXT": "#000000",
+   "--COLOR-PREORDER-BG": "#000000",
+   "--COLOR-PREORDER-TEXT": "#ffffff",
+   "--COLOR-QUICK-ADD-BG": "#ffffff",
+   "--COLOR-QUICK-ADD-BG-BRIGHTER": "#f2f2f2",
+   "--COLOR-QUICK-ADD-TEXT": "#000000",
+   "--COLOR-SALE": "#000000",
+   "--COLOR-ERROR": "#000000",
+   "--COLOR-ERROR-BG": "#efefef",
+   "--COLOR-ERROR-BORDER": "#000000",
+   "--COLOR-SUCCESS": "#000000",
+   "--COLOR-SUCCESS-BG": "#efefef",
+   "--RADIUS": "0px",
+   "--RADIUS-SELECT": "0px",
+   "--COLOR-HEADER-LINK": "#000000",
+   "--COLOR-HEADER-LINK-HOVER": "#000000",
+   "--COLOR-MENU-BG": "#efefef",
+   "--COLOR-SUBMENU-BG": "#efefef",
+   "--COLOR-SUBMENU-LINK": "#000000",
+   "--COLOR-SUBMENU-LINK-HOVER": "rgba(0, 0, 0, 0.7)",
+   "--COLOR-SUBMENU-TEXT-LIGHT": "#484848",
+   "--COLOR-MENU-TRANSPARENT": "#ffffff",
+   "--COLOR-MENU-TRANSPARENT-HOVER": "#ffffff",
+   "--TRANSPARENT": "rgba(255, 255, 255, 0)",
+   "--underlay-opacity": "1",
+   "--underlay-bg": "rgba(0,0,0,0.4)",
+   "--header-overlay-color": "transparent",
+   "--ICON-ZOOM-IN": "url( \"//www.mihanaromatics.com/cdn/shop/t/53/assets/icon-zoom-in.svg?v=182473373117644429561796027407\" )",
+   "--ICON-ZOOM-OUT": "url( \"//www.mihanaromatics.com/cdn/shop/t/53/assets/icon-zoom-out.svg?v=101497157853986683871796027407\" )",
+   "--ICON-ADD-BAG": "url( \"//www.mihanaromatics.com/cdn/shop/t/53/assets/icon-add-bag.svg?v=23763382405227654651796027407\" )",
+   "--ICON-ADD-CART": "url( \"//www.mihanaromatics.com/cdn/shop/t/53/assets/icon-add-cart.svg?v=3962293684743587821796027407\" )",
+   "--ICON-ARROW-LEFT": "url( \"//www.mihanaromatics.com/cdn/shop/t/53/assets/icon-nav-arrow-left.svg?v=106782211883556531691796027407\" )",
+   "--ICON-ARROW-RIGHT": "url( \"//www.mihanaromatics.com/cdn/shop/t/53/assets/icon-nav-arrow-right.svg?v=159363876971816882971796027407\" )",
+   "--ICON-SELECT": "url(\"//www.mihanaromatics.com/cdn/shop/t/53/assets/icon-select.svg?v=150573211567947701091796027407\")",
+   "--PRODUCT-GRID-ASPECT-RATIO": "130.0%",
+   "--FONT-HEADING-MINI": "11px",
+   "--FONT-HEADING-X-SMALL": "13px",
+   "--FONT-HEADING-SMALL": "18px",
+   "--FONT-HEADING-MEDIUM": "32px",
+   "--FONT-HEADING-LARGE": "44px",
+   "--FONT-HEADING-X-LARGE": "56px",
+   "--FONT-HEADING-MINI-MOBILE": "11px",
+   "--FONT-HEADING-X-SMALL-MOBILE": "13px",
+   "--FONT-HEADING-SMALL-MOBILE": "17px",
+   "--FONT-HEADING-MEDIUM-MOBILE": "22px",
+   "--FONT-HEADING-LARGE-MOBILE": "28px",
+   "--FONT-HEADING-X-LARGE-MOBILE": "40px",
+   "--FONT-STACK-BODY": "var(--ma-font)",
+   "--FONT-STYLE-BODY": "normal",
+   "--FONT-WEIGHT-BODY": "400",
+   "--FONT-WEIGHT-BODY-BOLD": "700",
+   "--LETTER-SPACING-BODY": "0.025em",
+   "--FONT-STACK-HEADING": "var(--ma-font)",
+   "--FONT-WEIGHT-HEADING": "400",
+   "--FONT-STYLE-HEADING": "normal",
+   "--FONT-UPPERCASE-HEADING": "none",
+   "--LETTER-SPACING-HEADING": "0.025em",
+   "--FONT-STACK-SUBHEADING": "var(--ma-font)",
+   "--FONT-WEIGHT-SUBHEADING": "400",
+   "--FONT-STYLE-SUBHEADING": "normal",
+   "--FONT-SIZE-SUBHEADING-DESKTOP": "13px",
+   "--FONT-SIZE-SUBHEADING-MOBILE": "13px",
+   "--FONT-UPPERCASE-SUBHEADING": "none",
+   "--LETTER-SPACING-SUBHEADING": "0.025em",
+   "--FONT-STACK-NAV": "var(--ma-font)",
+   "--FONT-WEIGHT-NAV": "400",
+   "--FONT-WEIGHT-NAV-BOLD": "700",
+   "--FONT-STYLE-NAV": "normal",
+   "--FONT-SIZE-NAV": "13px",
+   "--LETTER-SPACING-NAV": "0.05em",
+   "--FONT-SIZE-BASE": "16px",
+   "--COLUMNS": "4",
+   "--COLUMNS-MEDIUM": "3",
+   "--COLUMNS-SMALL": "2",
+   "--COLUMNS-MOBILE": "1",
+   "--LAYOUT-OUTER": "32px",
+   "--LAYOUT-GUTTER": "32px",
+   "--LAYOUT-OUTER-MEDIUM": "22px",
+   "--LAYOUT-GUTTER-MEDIUM": "22px",
+   "--LAYOUT-OUTER-SMALL": "16px",
+   "--LAYOUT-GUTTER-SMALL": "16px",
+   "--base-animation-delay": "0ms",
+   "--line-height-normal": "1.375",
+   "--SIDEBAR-WIDTH": "270px",
+   "--SIDEBAR-WIDTH-MEDIUM": "258px",
+   "--DRAWER-WIDTH": "380px",
+   "--ICON-STROKE-WIDTH": "1px",
+   "--BTN-FONT-STACK": "Helvetica, Arial, sans-serif",
+   "--BTN-FONT-WEIGHT": "400",
+   "--BTN-FONT-STYLE": "normal",
+   "--BTN-FONT-SIZE": "12px",
+   "--BTN-SIZE-SMALL": "8px",
+   "--BTN-SIZE-MEDIUM": "12px",
+   "--BTN-SIZE-LARGE": "16px",
+   "--BTN-FONT-SIZE-BODY": "0.75rem",
+   "--BTN-LETTER-SPACING": "0.025em",
+   "--BTN-UPPERCASE": "none",
+   "--BTN-TEXT-ARROW-OFFSET": "0px",
+   "--COLOR-TEXT-BTN-BG-WHITE": "#fff",
+   "--COLOR-TEXT-BTN-BORDER-WHITE": "#fff",
+   "--COLOR-TEXT-BTN-WHITE": "#000",
+   "--COLOR-TEXT-BTN-WHITE-A70": "rgba(255, 255, 255, 0.7)",
+   "--COLOR-TEXT-BTN-BG-WHITE-BRIGHTER": "#f2f2f2",
+   "--COLOR-TEXT-BTN-BG-BLACK": "#000",
+   "--COLOR-TEXT-BTN-BORDER-BLACK": "#000",
+   "--COLOR-TEXT-BTN-BLACK": "#fff",
+   "--COLOR-TEXT-BTN-BLACK-A70": "rgba(0, 0, 0, 0.7)",
+   "--COLOR-TEXT-BTN-BG-BLACK-BRIGHTER": "#0d0d0d",
+   "--swatch-size-filters": "1.15rem",
+   "--swatch-size-product": "2.2rem",
+   "--full-height": "100vh",
+   "--full-screen": "var(--full-height)",
+   "--three-quarters": "75vh",
+   "--two-thirds": "66vh",
+   "--one-half": "50vh",
+   "--one-third": "33vh",
+   "--header-height": "80px",
+   "--header-sticky-height": "0px",
+   "--announcement-height": "0px",
+   "--content-min": "calc(var(--full-height, 100vh) - var(--header-height) - var(--announcement-height))",
+   "--outer": "var(--LAYOUT-OUTER)",
+   "--gutter": "var(--LAYOUT-GUTTER)",
+   "--gap": "var(--gutter)",
+   "--outer-offset": "calc(var(--outer) * -1)",
+   "--gutter-offset": "calc(var(--gutter) * -1)",
+   "--inner": "20px",
+   "--base": "16px",
+   "--line": "1rem",
+   "--line-offset": "calc(var(--line) * -1)",
+   "--content-max": "1100px",
+   "--sidebar-width": "var(--SIDEBAR-WIDTH)",
+   "--font-body-x-large": "1.438rem",
+   "--font-body-large": "1rem",
+   "--font-body-medium": "0.875rem",
+   "--font-body-small": "0.825rem",
+   "--font-body-x-small": "0.8rem",
+   "--font-nav-large": "1",
+   "--font-nav-medium": "0.875",
+   "--font-nav-small": "0.825",
+   "--font-heading-mini": "var(--FONT-HEADING-MINI-MOBILE)",
+   "--font-heading-x-small": "var(--FONT-HEADING-X-SMALL-MOBILE)",
+   "--font-heading-small": "var(--FONT-HEADING-SMALL-MOBILE)",
+   "--font-heading-medium": "var(--FONT-HEADING-MEDIUM-MOBILE)",
+   "--font-heading-large": "var(--FONT-HEADING-LARGE-MOBILE)",
+   "--font-heading-x-large": "var(--FONT-HEADING-X-LARGE-MOBILE)",
+   "--font-subheading": "var(--FONT-SIZE-SUBHEADING-MOBILE)",
+   "--radius": "var(--RADIUS)",
+   "--btn-radius": "var(--RADIUS)",
+   "--btn-top": "var(--BTN-SIZE-MEDIUM)",
+   "--btn-left": "calc(var(--BTN-SIZE-MEDIUM) * 1.8)",
+   "--form-top": "10px",
+   "--form-left": "12px",
+   "--form-margin": "32px",
+   "--btn-height": "calc(var(--btn-top) * 2 + var(--BTN-FONT-SIZE) * var(--line-height-normal) + 2px)",
+   "--ma-font": "'MihanCustom','Helvetica Neue',Arial,sans-serif",
+   "--FONT-STACK-BUTTON": "var(--ma-font)",
+   "--ma-white": "#ffffff",
+   "--ma-black": "#000000",
+   "--ma-grey-brand": "#c6c6c6",
+   "--ma-canvas": "#efefef",
+   "--ma-type-statement": "clamp(28px,2.6vw,38px)",
+   "--ma-type-name": "clamp(20px,1.5vw,22px)",
+   "--ma-track-heading": "-.01em",
+   "--ma-section-gap": "clamp(72px,8vw,144px)",
+   "--ANNOUNCEMENT-HEIGHT-DESKTOP": "max(calc(var(--font-body-small) * var(--line-height-normal)), 36px)",
+   "--ANNOUNCEMENT-HEIGHT-MOBILE": "max(calc(var(--font-body-small) * var(--line-height-normal)), 36px)",
+   "--HEADER-HEIGHT": "121px",
+   "--HEADER-HEIGHT-MEDIUM": "66.0px",
+   "--HEADER-HEIGHT-MOBILE": "66.0px",
+   "--icon-add-cart": "var(--ICON-ADD-CART)"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    81
+   ],
+   [
+    "rgb(255, 255, 255)",
+    40
+   ],
+   [
+    "rgba(0, 0, 0, 0.8)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(239, 239, 239)",
+    11
+   ],
+   [
+    "rgb(17, 17, 17)",
+    7
+   ],
+   [
+    "rgb(0, 0, 0)",
+    6
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    3
+   ],
+   [
+    "rgb(1, 45, 13)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.4)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "MihanCustom 400",
+    121
+   ],
+   [
+    "Mihan 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    35
+   ],
+   [
+    "14px",
+    22
+   ],
+   [
+    "12px",
+    17
+   ],
+   [
+    "11.375px",
+    15
+   ],
+   [
+    "13px",
+    11
+   ],
+   [
+    "15px",
+    7
+   ],
+   [
+    "37.44px",
+    4
+   ],
+   [
+    "21.6px",
+    3
+   ],
+   [
+    "32px",
+    3
+   ],
+   [
+    "0px",
+    2
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Australian Parfum, Made in Melbourne | Mihan Aromatics ™",
+  "lang": "en",
+  "description": "Australian parfum, designed and hand filled in Melbourne. 30% concentration, vegan and cruelty free. Familial scents that rise to occasion. Shop the collection.",
+  "h1": [
+   "The nights that become a story worth retelling."
+  ],
+  "nav": [
+   "Shop",
+   "Discover my scent",
+   "MASTORIES",
+   "About",
+   "Stockists",
+   "Account",
+   "Account",
+   "Cart",
+   "Shop",
+   "Discover my scent",
+   "MASTORIES",
+   "About",
+   "Stockists"
+  ]
+ },
+ "fontsLoaded": [
+  "MihanCustom normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 2,
+  "libs": []
+ },
+ "pageHeight": 9241,
+ "mobilePageHeight": 9404,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,77 @@
+{
+ "id": "s0977",
+ "url": "http://metrogallery.com.au",
+ "capturedAt": "2026-12-11T05:48:55.011Z",
+ "finalUrl": "https://metrogallery.com.au/",
+ "tokens": {
+  "title": "metrogallery.com.au",
+  "body": "rgb(16, 28, 54)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Helvetica 400",
+    4
+   ],
+   [
+    "Helvetica 700",
+    1
+   ],
+   [
+    "system-ui 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13.6px",
+    3
+   ],
+   [
+    "32px",
+    1
+   ],
+   [
+    "16px",
+    1
+   ],
+   [
+    "20px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "metrogallery.com.au",
+  "lang": "en",
+  "description": "Find information, resources and relevant links for metrogallery.com.au. This domain may be for sale.",
+  "h1": [
+   "metrogallery.com.au"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 1028,
+ "mobileOverflowX": false
+}

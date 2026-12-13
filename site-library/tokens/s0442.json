@@ -1,0 +1,120 @@
+{
+ "id": "s0442",
+ "url": "https://sonsanddaughters.xyz",
+ "capturedAt": "2026-12-11T05:36:50.641Z",
+ "finalUrl": "https://sonsanddaughters.xyz/",
+ "tokens": {
+  "title": "Sons & Daughters",
+  "body": "rgb(237, 231, 219)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(28, 27, 25)",
+    29
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(37, 34, 31)",
+    4
+   ],
+   [
+    "rgb(182, 168, 151)",
+    2
+   ],
+   [
+    "rgb(28, 27, 25)",
+    1
+   ],
+   [
+    "rgb(237, 231, 219)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Roboto 400",
+    12
+   ],
+   [
+    "new-spirit 400",
+    8
+   ],
+   [
+    "new-spirit 300",
+    4
+   ],
+   [
+    "Roboto 500",
+    4
+   ],
+   [
+    "Founders Grotesk 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "22.2878px",
+    12
+   ],
+   [
+    "15.1439px",
+    11
+   ],
+   [
+    "11.572px",
+    4
+   ],
+   [
+    "16px",
+    1
+   ],
+   [
+    "11.1439px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "100px",
+    1
+   ],
+   [
+    "100%",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Roboto&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Sons & Daughters",
+  "lang": "en",
+  "description": "A journey across Chinese-Canadian cafés, the immigrant stories that make up Canada, and the things we pass onto our sons & daughters...",
+  "h1": [],
+  "nav": [
+   "SONS & DAUGHTERS",
+   "ABOUT\nABOUT\nABOUT",
+   "HISTORY\nHISTORY\nHISTORY"
+  ]
+ },
+ "fontsLoaded": [
+  "Roboto 400",
+  "new-spirit 400",
+  "Founders Grotesk 600"
+ ],
+ "motionHints": {
+  "runningAnimations": 4,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 5378,
+ "mobilePageHeight": 6053,
+ "mobileOverflowX": false
+}

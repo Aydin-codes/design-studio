@@ -1,0 +1,225 @@
+{
+ "id": "s0766",
+ "url": "https://www.osklen.com.br",
+ "capturedAt": "2026-12-11T05:43:54.350Z",
+ "finalUrl": "https://www.osklen.com.br/",
+ "tokens": {
+  "title": "Resort 27 | Osklen",
+  "body": "rgb(248, 248, 248)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(34, 34, 34)",
+    116
+   ],
+   [
+    "rgb(0, 0, 0)",
+    79
+   ],
+   [
+    "rgb(255, 255, 255)",
+    62
+   ],
+   [
+    "rgb(216, 216, 216)",
+    54
+   ],
+   [
+    "rgb(17, 17, 17)",
+    48
+   ],
+   [
+    "rgb(58, 58, 58)",
+    8
+   ],
+   [
+    "rgb(76, 76, 76)",
+    3
+   ],
+   [
+    "rgb(51, 51, 51)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    75
+   ],
+   [
+    "rgb(235, 235, 235)",
+    54
+   ],
+   [
+    "oklab(0 0 0 / 0.8)",
+    54
+   ],
+   [
+    "rgb(253, 253, 253)",
+    22
+   ],
+   [
+    "rgba(255, 255, 255, 0.5)",
+    8
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.5)",
+    6
+   ],
+   [
+    "rgb(237, 237, 237)",
+    5
+   ],
+   [
+    "rgb(248, 248, 248)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "Suisse Intl 400",
+    222
+   ],
+   [
+    "Suisse Intl 500",
+    143
+   ],
+   [
+    "Helvetica 400",
+    4
+   ],
+   [
+    "Neue Haas Grotesk Display Pro 500",
+    2
+   ],
+   [
+    "Helvetica 700",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    113
+   ],
+   [
+    "10px",
+    66
+   ],
+   [
+    "12px",
+    58
+   ],
+   [
+    "11.008px",
+    54
+   ],
+   [
+    "13px",
+    33
+   ],
+   [
+    "15px",
+    13
+   ],
+   [
+    "13.008px",
+    11
+   ],
+   [
+    "20px",
+    10
+   ],
+   [
+    "16px",
+    5
+   ],
+   [
+    "30px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "14px",
+    218
+   ],
+   [
+    "3.35544e+07px",
+    64
+   ],
+   [
+    "16px",
+    55
+   ],
+   [
+    "6px",
+    38
+   ],
+   [
+    "8px",
+    21
+   ],
+   [
+    "32px",
+    7
+   ],
+   [
+    "17px",
+    6
+   ],
+   [
+    "12px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.08) 0px 0px 32.914px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://www.osklen.com.br/fonts/versioned/suisse-intl-regular.6f5ee52f4460.woff2",
+   "https://www.osklen.com.br/fonts/versioned/suisse-intl-medium.d4436a629726.woff2",
+   "https://www.osklen.com.br/fonts/versioned/NeueHaasDisplay-Medium.44e285a629f7.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Resort 27 | Osklen",
+  "lang": "pt-BR",
+  "description": "Novidades que celebram o clima e o brilho do fim de ano, em sintonia com o way of life carioca. Conheça as novidades.",
+  "h1": [
+   "Osklen | Moda brasileira: roupas, calçados e acessórios"
+  ],
+  "nav": [
+   "The Gift Shop",
+   "Men",
+   "Women",
+   "Shoes",
+   "Outlet",
+   "Conta",
+   "Ver Todos",
+   "Gift For Him",
+   "Gift For Her",
+   "Gift Até R$400",
+   "Gift Até R$700",
+   "Gift Até R$1.000",
+   "Gift Acima de R$1.000"
+  ]
+ },
+ "fontsLoaded": [
+  "Suisse Intl 400",
+  "Suisse Intl 500",
+  "Neue Haas Grotesk Display Pro 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 1,
+  "video": 2,
+  "libs": []
+ },
+ "pageHeight": 4713,
+ "mobilePageHeight": 4499,
+ "mobileOverflowX": false
+}

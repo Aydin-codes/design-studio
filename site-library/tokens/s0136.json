@@ -1,0 +1,245 @@
+{
+ "id": "s0136",
+ "url": "https://housemait.com",
+ "capturedAt": "2026-12-11T05:28:26.196Z",
+ "finalUrl": "https://housemait.com/us",
+ "tokens": {
+  "title": "AI Family Organizer App - Calendar, Meals, Lists & Chores | Housemait",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--font-serif-display": "\"Recoleta\", \"Instrument Serif\", serif"
+  },
+  "textColors": [
+   [
+    "rgb(42, 27, 61)",
+    94
+   ],
+   [
+    "rgb(92, 82, 102)",
+    26
+   ],
+   [
+    "rgba(251, 246, 238, 0.78)",
+    16
+   ],
+   [
+    "rgb(101, 91, 112)",
+    15
+   ],
+   [
+    "rgb(251, 246, 238)",
+    12
+   ],
+   [
+    "rgb(109, 56, 173)",
+    9
+   ],
+   [
+    "rgb(255, 255, 255)",
+    7
+   ],
+   [
+    "rgb(79, 39, 133)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 253, 249)",
+    31
+   ],
+   [
+    "rgb(109, 56, 173)",
+    22
+   ],
+   [
+    "rgba(255, 255, 255, 0.85)",
+    18
+   ],
+   [
+    "rgb(247, 242, 234)",
+    9
+   ],
+   [
+    "rgb(220, 232, 212)",
+    9
+   ],
+   [
+    "rgb(239, 232, 220)",
+    8
+   ],
+   [
+    "rgb(237, 229, 216)",
+    6
+   ],
+   [
+    "rgb(42, 27, 61)",
+    5
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 400",
+    80
+   ],
+   [
+    "Inter 600",
+    55
+   ],
+   [
+    "Bagoss Standard 600",
+    36
+   ],
+   [
+    "Inter 500",
+    22
+   ],
+   [
+    "Inter 700",
+    3
+   ],
+   [
+    "-apple-system 600",
+    3
+   ],
+   [
+    "Caveat 600",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16.5px",
+    56
+   ],
+   [
+    "15.5px",
+    39
+   ],
+   [
+    "14.5px",
+    23
+   ],
+   [
+    "13px",
+    21
+   ],
+   [
+    "22px",
+    16
+   ],
+   [
+    "54px",
+    15
+   ],
+   [
+    "19px",
+    11
+   ],
+   [
+    "12px",
+    8
+   ],
+   [
+    "18px",
+    5
+   ],
+   [
+    "27px",
+    5
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    40
+   ],
+   [
+    "999px",
+    30
+   ],
+   [
+    "2px",
+    18
+   ],
+   [
+    "26px",
+    12
+   ],
+   [
+    "8.5% / 3.9%",
+    8
+   ],
+   [
+    "14px",
+    6
+   ],
+   [
+    "44px",
+    4
+   ],
+   [
+    "18px",
+    4
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(42, 27, 61, 0.14) 0px 12px 28px 0px",
+    12
+   ],
+   [
+    "rgba(42, 27, 61, 0.16) 0px 18px 44px 0px",
+    2
+   ],
+   [
+    "rgba(42, 27, 61, 0.14) 0px 14px 34px 0px",
+    2
+   ],
+   [
+    "rgba(42, 27, 61, 0.1) 0px 14px 34px 0px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 1px 0px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://housemait.com/site/fonts/BagossStandard-SemiBold.woff2",
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=Fredoka:wght@400;500;600;700&family=Caveat:wght@500;600;700&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "AI Family Organizer App - Calendar, Meals, Lists & Chores | Housemait",
+  "lang": "en",
+  "description": "One home for your family calendar, meal plans, grocery lists and chores, with an AI assistant in WhatsApp that does the typing for you. Free 14-day trial, no card needed.",
+  "h1": [
+   "The family organizer that does the typing"
+  ],
+  "nav": [
+   "Pricing",
+   "Log in",
+   "Get the app"
+  ]
+ },
+ "fontsLoaded": [
+  "Caveat 600",
+  "Inter 400",
+  "Inter 500",
+  "Inter 600",
+  "Inter 700",
+  "Bagoss Standard 500 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 10152,
+ "mobilePageHeight": 13698,
+ "mobileOverflowX": false
+}

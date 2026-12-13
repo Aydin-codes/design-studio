@@ -1,0 +1,170 @@
+{
+ "id": "s0083",
+ "url": "https://rmc-studio.com",
+ "capturedAt": "2026-12-11T05:27:04.208Z",
+ "finalUrl": "https://rmc-studio.com/",
+ "tokens": {
+  "title": "READYMAGIC Creative Web-design Studio — RmcStudio Webdesign",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(22, 22, 22)",
+    64
+   ],
+   [
+    "rgb(214, 214, 214)",
+    5
+   ],
+   [
+    "rgb(248, 248, 248)",
+    5
+   ],
+   [
+    "rgb(125, 125, 125)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(125, 125, 125)",
+    5
+   ],
+   [
+    "rgb(251, 188, 254)",
+    4
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(214, 214, 214)",
+    2
+   ],
+   [
+    "rgb(248, 248, 248)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Instrument Serif 400",
+    34
+   ],
+   [
+    "Inter Tight 400",
+    31
+   ],
+   [
+    "custom_145193 400",
+    13
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    44
+   ],
+   [
+    "55px",
+    7
+   ],
+   [
+    "36px",
+    6
+   ],
+   [
+    "14px",
+    5
+   ],
+   [
+    "56px",
+    4
+   ],
+   [
+    "24px",
+    4
+   ],
+   [
+    "28px",
+    3
+   ],
+   [
+    "61px",
+    2
+   ],
+   [
+    "53px",
+    2
+   ],
+   [
+    "22px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "55px",
+    10
+   ],
+   [
+    "4px",
+    6
+   ],
+   [
+    "51px",
+    4
+   ],
+   [
+    "50px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(255, 255, 255) 0px -2px 0px -1px inset",
+    3
+   ],
+   [
+    "rgb(22, 22, 22) 0px 0px 0px 0px inset",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://rmc-studio.com/api/fonts/webtype/css",
+   "https://rmc-studio.com/api/fonts/typetoday/css",
+   "https://fonts.googleapis.com/css?family=Inter:400%7CInter%20Tight:400,600,500%7CInstrument%20Serif:400italic,400%7CManrope:400,300&subset=latin,vietnamese,khmer,cyrillic-ext,greek-ext,greek,devanagari,latin-ext,cyrillic",
+   "https://fonts.googleapis.com/css?family=Inter:400%7CInter+Tight:400,600,500%7CInstrument+Serif:400italic,400%7CManrope:400,300&subset=latin,vietnamese,khmer,cyrillic-ext,greek-ext,greek,devanagari,latin-ext,cyrillic"
+  ]
+ },
+ "meta": {
+  "title": "READYMAGIC Creative Web-design Studio — RmcStudio Webdesign",
+  "lang": "",
+  "description": "We build landing pages, corporate websites, \n& e-commerce stores using Readymag",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Instrument Serif 400 italic",
+  "Instrument Serif 400",
+  "Inter 400",
+  "Inter Tight 400",
+  "Inter Tight 500",
+  "Inter Tight 600",
+  "custom_145193 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 12,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

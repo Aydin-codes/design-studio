@@ -1,0 +1,108 @@
+{
+ "id": "s0497",
+ "url": "http://zz-is.it",
+ "capturedAt": "2026-12-11T05:38:16.047Z",
+ "finalUrl": "https://zz-is.it/lander",
+ "tokens": {
+  "title": "",
+  "body": "rgb(29, 42, 51)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    4
+   ],
+   [
+    "rgb(17, 17, 17)",
+    2
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgb(0, 0, 238)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(17, 17, 17)",
+    1
+   ],
+   [
+    "rgb(184, 228, 252)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "GD Sherpa 400",
+    6
+   ],
+   [
+    "GD Sherpa 600",
+    1
+   ],
+   [
+    "GD Sherpa 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    4
+   ],
+   [
+    "13px",
+    2
+   ],
+   [
+    "35px",
+    1
+   ],
+   [
+    "23px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "14px",
+    1
+   ],
+   [
+    "6px",
+    1
+   ],
+   [
+    "5px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "",
+  "lang": "en",
+  "description": "",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 1224,
+ "mobileOverflowX": false
+}

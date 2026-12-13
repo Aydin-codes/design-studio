@@ -1,0 +1,145 @@
+{
+ "id": "s0190",
+ "url": "https://aino.agency",
+ "capturedAt": "2026-12-11T05:30:17.547Z",
+ "finalUrl": "https://aino.agency/",
+ "tokens": {
+  "title": "Aino — Design & Technology Agency",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--ch": "8",
+   "--line": "16px",
+   "--line-height": "16px",
+   "--font-size": "12.433px",
+   "--letter-spacing": ".54px",
+   "--light": "245, 245, 240",
+   "--dark": "24, 24, 24",
+   "--col": "42",
+   "--strip-1": "20",
+   "--strip-2": "42",
+   "--strip-3": "64",
+   "--strip-4": "86",
+   "--strip-5": "108",
+   "--strip-6": "130",
+   "--strip-7": "152",
+   "--strip-8": "174",
+   "--lightningcss-light": "initial",
+   "--lightningcss-dark": "",
+   "--black-rgb": "var(--dark)",
+   "--white-rgb": "var(--light)",
+   "--black": "rgb(var(--black-rgb))",
+   "--white": "rgb(var(--white-rgb))",
+   "--pure-white": "#fff",
+   "--pure-black": "#000",
+   "--mono": "mono, monospace",
+   "--color-black": "var(--black)",
+   "--char": "calc(var(--ch) * 1px)",
+   "--char2": "calc(var(--char) * 2)",
+   "--fullcol": "calc((var(--col) + 2) * var(--char))",
+   "--border-radius": "calc(var(--char) * .4)",
+   "--step": "calc((100vw - var(--char2)) / 4)",
+   "--s1": "calc(var(--strip-1) * var(--char))",
+   "--s2": "calc(var(--strip-2) * var(--char))",
+   "--s3": "calc(var(--strip-3) * var(--char))",
+   "--s4": "calc(var(--strip-4) * var(--char))",
+   "--s5": "calc(var(--strip-5) * var(--char))",
+   "--s6": "calc(var(--strip-6) * var(--char))",
+   "--s7": "calc(var(--strip-7) * var(--char))",
+   "--s8": "calc(var(--strip-8) * var(--char))"
+  },
+  "textColors": [
+   [
+    "rgb(24, 24, 24)",
+    47
+   ],
+   [
+    "rgb(245, 245, 240)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(245, 245, 240)",
+    2
+   ],
+   [
+    "rgba(24, 24, 24, 0.1)",
+    2
+   ],
+   [
+    "rgb(24, 24, 24)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "abcplus 500",
+    30
+   ],
+   [
+    "abcplus 400",
+    15
+   ],
+   [
+    "mono 400",
+    1
+   ],
+   [
+    "abcplus 720",
+    1
+   ],
+   [
+    "abc 720",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12.5831px",
+    47
+   ],
+   [
+    "37.7494px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    3
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Aino — Design & Technology Agency",
+  "lang": "en",
+  "description": "Scandinavian design and technology agency specializing in e-commerce, product design, visual identity, and agentic engineering.",
+  "h1": [
+   "A design and technology agency in Scandinavia. We design and build online stores for fashion and lifestyle brands."
+  ],
+  "nav": [
+   "AINO",
+   "WORK",
+   "SERVICES",
+   "ABOUT",
+   "PLAY",
+   "CONTACT"
+  ]
+ },
+ "fontsLoaded": [
+  "mono 400",
+  "abc 100 800",
+  "abcplus 100 800"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 6565,
+ "mobilePageHeight": 5820,
+ "mobileOverflowX": false
+}

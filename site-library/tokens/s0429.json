@@ -1,0 +1,180 @@
+{
+ "id": "s0429",
+ "url": "https://studioakademi.com",
+ "capturedAt": "2026-12-11T05:36:35.919Z",
+ "finalUrl": "https://kineticharbor.com/en/articles/explore-creative-online-courses?tkn=eyJhbGciOiJIUzI1NiJ9.eyJhZHRpdGxlIjoic3R1ZGlvYWthZGVtaS5jb20iLCJjaGFubmVsIjoiaV8wMTQxNCIsImNvdW50cnkiOiJVUyIsImRvbWFpbiI6ImtpbmV0aWNoYXJib3IuY29tIiwiZXhwIjoxNzk2OTcwOTk1LCJsYW5nIjoiRU4iLCJsYW5ndWFnZSI6IkVOIiwic2FsZWJhbm5lciI6bnVsbCwidGFyZ2V0X3VybCI6Imh0dHBzOi8va2luZXRpY2hhcmJvci5jb20vZW4vYXJ0aWNsZXMvZXhwbG9yZS1jcmVhdGl2ZS1vbmxpbmUtY291cnNlcyIsInRyYWNrX2lkIjoiZmRjM2E2YmU0MGVkY2UyYzQ4ZmQwYjc0NzViZDFlOGNlYjhhYTFkMiJ9.4VeL57j5pKxEk_1Z55J_JxDWBd5DWzLDzrONnqe44aU",
+ "tokens": {
+  "title": "Explore Creative Online Courses - kineticharbor.com",
+  "body": "rgb(1, 7, 75)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(51, 51, 51)",
+    81
+   ],
+   [
+    "rgb(255, 255, 255)",
+    63
+   ],
+   [
+    "rgb(0, 123, 255)",
+    2
+   ],
+   [
+    "rgb(102, 102, 102)",
+    1
+   ],
+   [
+    "rgb(108, 117, 125)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(1, 7, 75)",
+    7
+   ],
+   [
+    "rgb(36, 123, 57)",
+    4
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgb(211, 211, 211)",
+    1
+   ],
+   [
+    "rgb(227, 242, 253)",
+    1
+   ],
+   [
+    "rgb(248, 249, 250)",
+    1
+   ],
+   [
+    "rgb(0, 123, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Source Sans Pro 400",
+    53
+   ],
+   [
+    "Source Sans Pro 500",
+    41
+   ],
+   [
+    "arial 400",
+    21
+   ],
+   [
+    "arial 700",
+    11
+   ],
+   [
+    "arial 300",
+    9
+   ],
+   [
+    "Arial Black 900",
+    8
+   ],
+   [
+    "Source Sans Pro 600",
+    4
+   ],
+   [
+    "Source Sans Pro 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13.5px",
+    82
+   ],
+   [
+    "18px",
+    29
+   ],
+   [
+    "24px",
+    8
+   ],
+   [
+    "13px",
+    8
+   ],
+   [
+    "20px",
+    7
+   ],
+   [
+    "16px",
+    5
+   ],
+   [
+    "15px",
+    3
+   ],
+   [
+    "8px",
+    2
+   ],
+   [
+    "9px",
+    2
+   ],
+   [
+    "10px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    43
+   ],
+   [
+    "6px",
+    5
+   ],
+   [
+    "8px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.16) 0px 4px 4px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Explore Creative Online Courses - kineticharbor.com",
+  "lang": "en",
+  "description": "Online creative courses are transforming the landscape of arts education by providing accessible and flexible learning platforms. Whether you're interes...",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Source Sans Pro 400",
+  "Source Sans Pro 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 3562,
+ "mobilePageHeight": 4127,
+ "mobileOverflowX": false
+}

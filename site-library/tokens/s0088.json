@@ -1,0 +1,417 @@
+{
+ "id": "s0088",
+ "url": "https://www.folk.app",
+ "capturedAt": "2026-12-11T05:27:17.825Z",
+ "finalUrl": "https://www.folk.app/",
+ "tokens": {
+  "title": "The AI CRM for your entire sales motion",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--black": "#030200e3",
+   "--grey11": "#050500a1",
+   "--white": "white",
+   "--blue<deleted|variable-83e67b71>": "#f6f8fe",
+   "--pink<deleted|variable-4cc9684e>": "#fff7f6",
+   "--yellow<deleted|variable-a9798688>": "#fffcf2",
+   "--black--300<deleted|variable-35e7fffd>": "#d6d7d7",
+   "--black--200<deleted|variable-33acd7b1>": "#ebebec",
+   "--grey5": "#e4e4e4",
+   "--grey2": "#12120008",
+   "--black--500<deleted|variable-25419047>": "#989a9c",
+   "--black--100<deleted|variable-3f5d0b1a>": "#f4f5f5",
+   "--separator": "var(--black)",
+   "--blue-plain<deleted|variable-475b994a>": "#5079e4",
+   "--orange-plain<deleted|variable-73e30f5b>": "#f56741",
+   "--grey4": "#0f0a001a",
+   "--grey3": "#0f08000f",
+   "--grey6": "#0d0a0029",
+   "--_folk-2026---spacing--1": ".125rem",
+   "--_folk-2026---spacing--6": "1.5rem",
+   "--_folk-2026---surface--page": "var(--white)",
+   "--_folk-2026---spacing--0": "0rem",
+   "--_folk-2026---spacing--5": "1rem",
+   "--_folk-2026---spacing--3": ".5rem",
+   "--_folk-2026---font--body": "Inter,Arial,sans-serif",
+   "--_folk-2026---text--error": "#f54e50",
+   "--grey7": "#d4d4d4",
+   "--_folk-2026---border--hairline": "#21201c",
+   "--grey1": "#fcfcfc",
+   "--grey--600<deleted|variable-289adc91>": "#6f7275",
+   "--_folk-2026---text--primary": "var(--black)",
+   "--_folk-2026---ui--surface": "#fff",
+   "--_folk-2026---ui--grid-border": "#7f7f7f3d",
+   "--folk-blue": "#94c4ff",
+   "--folk-purple": "#c1aaf9",
+   "--folk-orange": "#ffc53d",
+   "--folk-green": "#bdee63",
+   "--_folk-2026---spacing--12": "10rem",
+   "--grey9": "#8d8d8d",
+   "--accessible-components--dark-grey": "#9b9b9b",
+   "--accessible-components--dodger-blue": "#1378d1",
+   "--grey8": "#bbb",
+   "--button--vertical-padding": ".375rem",
+   "--button--horizontal-padding": "1.1rem",
+   "--button--bg": "var(--black)",
+   "--button--text": "var(--white)",
+   "--button--text-size": ".9375rem",
+   "--button--hover-bg": "transparent",
+   "--button--hover-text": "var(--black)",
+   "--button--font": "Inter,Arial,sans-serif",
+   "--_folk-2026---spacing--gutter": "var(--_folk-2026---spacing--6)",
+   "--_folk-2026---container--large": "90rem",
+   "--_folk-2026---spacing--2": ".25rem",
+   "--_folk-2026---tint--sand": "#cfc4a6",
+   "--_folk-2026---font--mono": "\"Geist Mono\",sans-serif",
+   "--_folk-2026---tag--green-bg": "#98b5583b",
+   "--_folk-2026---tag--green-text": "#2c4004",
+   "--_folk-2026---surface--chip": "#e7e3df",
+   "--_folk-2026---text--secondary": "var(--grey11)",
+   "--_folk-2026---container--medium": "64rem",
+   "--_folk-2026---spacing--section": "var(--_folk-2026---spacing--10)",
+   "--_folk-2026---spacing--10": "6rem",
+   "--_folk-2026---spacing--9": "4rem",
+   "--_folk-2026---spacing--inset": "var(--_folk-2026---spacing--9)",
+   "--_folk-2026---spacing--8": "3rem",
+   "--_folk-2026---spacing--7": "2rem",
+   "--_folk-2026---spacing--tight": "var(--_folk-2026---spacing--3)",
+   "--_folk-2026---spacing--block": "var(--_folk-2026---spacing--7)",
+   "--_folk-2026---spacing--stack": "var(--_folk-2026---spacing--5)",
+   "--_folk-2026---font--display": "Uxumgrotesque,sans-serif",
+   "--_folk-2026---tint--blue": "#c3d3d6",
+   "--_folk-2026---tint--pink": "#d8c0d0",
+   "--_folk-2026---tint--cream": "#c9c9a8",
+   "--_folk-2026---tint--peach": "#f1e0ac",
+   "--_folk-2026---surface--card": "#f4f2f0",
+   "--_folk-2026---spacing--4": ".75rem",
+   "--_folk-2026---surface--subtle": "var(--grey1)",
+   "--_folk-2026---tint--hero-base": "#a8a8a8",
+   "--_folk-2026---border--warm": "#856f5a66",
+   "--_folk-2026---tint--lavender": "#d2cee0",
+   "--_folk-2026---border--tint-blue": "#41718166",
+   "--_folk-2026---border--tint-sand": "#7e6b4a66",
+   "--_folk-2026---border--tint-pink": "#63447466",
+   "--_folk-2026---border--tint-cream": "#6c693d66",
+   "--_folk-2026---border--tint-lavender": "#54478566",
+   "--_folk-2026---border--tint-green": "#66724066",
+   "--_folk-2026---tint--green": "#d5dac6",
+   "--_folk-2026---tint--panel": "#f0f0f0",
+   "--_folk-2026---ui--border": "#e1e1e1",
+   "--_folk-2026---ui--hover": "#f1f1f1",
+   "--_folk-2026---ui--muted": "#626262",
+   "--_folk-2026---ui--type--caption-size": ".75rem",
+   "--_folk-2026---ui--type--caption-leading": "1rem",
+   "--_folk-2026---ui--type--text-size": ".8125rem",
+   "--_folk-2026---ui--type--text-leading": "1.125rem",
+   "--_folk-2026---ui--active": "#0000000d",
+   "--_folk-2026---ui--text": "#202020",
+   "--_folk-2026---ui--dot": "#d9d9d9",
+   "--_folk-2026---ui--type--display-sm-size": "1.25rem",
+   "--_folk-2026---ui--type--display-sm-leading": "1.3125rem",
+   "--_folk-2026---ui--type--subtitle-size": ".9375rem",
+   "--_folk-2026---ui--type--subtitle-leading": "1.25rem",
+   "--_folk-2026---tag--blue-bg": "#588eb53b",
+   "--_folk-2026---tag--blue-text": "#042340",
+   "--_folk-2026---tag--amber-bg": "#b582583b",
+   "--_folk-2026---tag--amber-text": "#402804",
+   "--_folk-2026---tag--purple-bg": "#8058b53b",
+   "--_folk-2026---tag--purple-text": "#441f76",
+   "--_folk-2026---ui--var-bg": "#e9e9e9",
+   "--_folk-2026---ui--num": "#63635e",
+   "--_folk-2026---ui--avatar-border": "#cecece",
+   "--_folk-2026---ui--card-text": "#21201c",
+   "--_folk-2026---ui--var-ai-bg": "#f7edfe",
+   "--_folk-2026---ui--var-ai-text": "#8145b5",
+   "--_folk-2026---ui--placeholder": "#8c8c8c",
+   "--_folk-2026---tag--olive-bg": "#a2a8953b",
+   "--_folk-2026---tag--olive-text": "#3b3e31",
+   "--_folk-2026---ui--link": "#2563eb",
+   "--_folk-2026---ui--foot-bg": "#ebebeb33",
+   "--_folk-2026---ui--hairline": "#47432a33",
+   "--_folk-2026---ui--banner-bg": "#f3f9fd",
+   "--_folk-2026---ui--banner-text": "#1b425d",
+   "--_folk-2026---ui--btn-border": "#89898954",
+   "--_folk-2026---ui--accent": "#ce86d2",
+   "--_folk-2026---ui--card-border": "#7f7f7f80",
+   "--_folk-2026---tint--dark": "#0a0a0a",
+   "--_folk-2026---chart--stroke-light": "#21201c6e",
+   "--_folk-2026---chart--fill-light": "#d9e5ee",
+   "--_folk-2026---chart--fill-dark": "#212121cc",
+   "--_folk-2026---surface--inverse": "var(--black)",
+   "--_folk-2026---text--inverse": "var(--white)",
+   "--_folk-2026---border--underline": "#bbbbbbb8",
+   "--_folk-2026---surface--scrim": "#ffffffa6",
+   "--_folk-2026---spacing--11": "7.5rem",
+   "--_folk-2026---text--muted": "var(--grey9)",
+   "--_folk-2026---border--subtle": "var(--grey5)",
+   "--_folk-2026---border--strong": "var(--grey7)",
+   "--_folk-2026---brand--blue": "var(--folk-blue)",
+   "--_folk-2026---brand--purple": "var(--folk-purple)",
+   "--_folk-2026---brand--orange": "var(--folk-orange)",
+   "--_folk-2026---brand--green": "var(--folk-green)",
+   "--_folk-2026---ui--type--display-size": "1.5rem",
+   "--_folk-2026---ui--type--display-leading": "1.5rem",
+   "--_folk-2026---ui--danger": "#db0007b8",
+   "--_folk-2026---ui--scrim": "#0000004d",
+   "--_folk-2026---ui--success": "#218358",
+   "--_folk-2026---compare--check": "var(--_folk-2026---text--primary)",
+   "--_folk-2026---compare--cross": "var(--_folk-2026---text--error)",
+   "--_folk-2026---compare--rule": "var(--_folk-2026---border--hairline)",
+   "--_folk-2026---compare--feature-text": "var(--_folk-2026---text--primary)",
+   "--_folk-2026---compare--group-text": "var(--_folk-2026---text--primary)",
+   "--_folk-2026---compare--head-surface": "var(--_folk-2026---surface--page)",
+   "--grey10": "grey",
+   "--highlight-color": "#fab9fb",
+   "--bg-color": "#bee0ef",
+   "--margin-bottom": "7rem",
+   "--h1-width-crmfor": "120ch",
+   "--subtitle-width-crmfor": "90ch",
+   "--_folk-2026---tint--card": "#f2f1ee",
+   "--_folk-2026---container--small": "48rem",
+   "--button--border": "var(--black)",
+   "--_folk-2026---container--xsmall": "24rem",
+   "--_folk-2026---ui--surface-alt": "#fff",
+   "--button--hover-border": "var(--black)",
+   "--button--line-height": "1.25rem",
+   "--_folk-2026---ui--dot-active": "#bbb",
+   "--_folk-2026---ui--status-idle-border": "#b8b8b887",
+   "--_folk-2026---ui--status-idle-text": "#353535",
+   "--_folk-2026---compare--brand-column": "transparent"
+  },
+  "textColors": [
+   [
+    "rgba(3, 2, 0, 0.89)",
+    305
+   ],
+   [
+    "rgb(98, 98, 98)",
+    209
+   ],
+   [
+    "rgb(33, 32, 28)",
+    186
+   ],
+   [
+    "rgb(32, 32, 32)",
+    165
+   ],
+   [
+    "rgb(255, 255, 255)",
+    32
+   ],
+   [
+    "rgba(5, 5, 0, 0.63)",
+    26
+   ],
+   [
+    "rgb(99, 99, 94)",
+    23
+   ],
+   [
+    "rgb(140, 140, 140)",
+    20
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    238
+   ],
+   [
+    "rgb(10, 10, 10)",
+    27
+   ],
+   [
+    "rgb(217, 217, 217)",
+    20
+   ],
+   [
+    "rgb(32, 32, 32)",
+    12
+   ],
+   [
+    "rgba(235, 235, 235, 0.2)",
+    12
+   ],
+   [
+    "rgb(241, 241, 241)",
+    10
+   ],
+   [
+    "rgba(152, 181, 88, 0.23)",
+    10
+   ],
+   [
+    "rgb(217, 229, 238)",
+    10
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 400",
+    745
+   ],
+   [
+    "Inter 500",
+    166
+   ],
+   [
+    "Uxumgrotesque 500",
+    22
+   ],
+   [
+    "Geist Mono 400",
+    19
+   ],
+   [
+    "Geist Mono 500",
+    18
+   ],
+   [
+    "Inter 600",
+    15
+   ],
+   [
+    "Uxumgrotesque 400",
+    5
+   ],
+   [
+    "Foundersgrotesk 400",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13px",
+    525
+   ],
+   [
+    "12px",
+    207
+   ],
+   [
+    "14px",
+    75
+   ],
+   [
+    "20px",
+    70
+   ],
+   [
+    "12.8px",
+    47
+   ],
+   [
+    "16px",
+    16
+   ],
+   [
+    "15px",
+    15
+   ],
+   [
+    "36px",
+    10
+   ],
+   [
+    "11px",
+    10
+   ],
+   [
+    "14.4px",
+    6
+   ]
+  ],
+  "radii": [
+   [
+    "1000px",
+    101
+   ],
+   [
+    "100px",
+    50
+   ],
+   [
+    "100%",
+    32
+   ],
+   [
+    "20px",
+    7
+   ],
+   [
+    "999px",
+    7
+   ],
+   [
+    "16px",
+    5
+   ],
+   [
+    "50%",
+    4
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.06) 0px 1px 1px 0px",
+    16
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 24px 30px -6px, rgba(0, 0, 0, 0.1) 0px 9.6px 12px -7.2px",
+    9
+   ],
+   [
+    "rgba(100, 100, 111, 0.2) 0px 7px 14.5px 0px",
+    5
+   ],
+   [
+    "rgba(24, 26, 27, 0.08) 0px 3px 6px 0px, rgba(24, 26, 27, 0.06) 0px 9px 40px 0px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 4px 12px 0px",
+    2
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "The AI CRM for your entire sales motion",
+  "lang": "en",
+  "description": "One platform for your entire sales motion. Prospect, engage, and close deals with the only AI CRM your team needs. Trusted by 5,000+ companies.",
+  "h1": [
+   "One platform for your entire sales motion"
+  ],
+  "nav": [
+   "Chrome extension",
+   "Enrichment",
+   "Messages & Sequences",
+   "Pipeline management",
+   "Phone call recordingNew",
+   "AI Sales Assistants",
+   "Integrations",
+   "MobileNew",
+   "Desktop app",
+   "folk MCP",
+   "folk API",
+   "CRM for LinkedIn",
+   "CRM for Gmail",
+   "CRM for Outlook"
+  ]
+ },
+ "fontsLoaded": [
+  "Inter 400",
+  "Uxumgrotesque 500",
+  "Inter 500",
+  "Geist Mono 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 48,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 11288,
+ "mobilePageHeight": 14104,
+ "mobileOverflowX": false
+}

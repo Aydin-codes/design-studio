@@ -1,0 +1,101 @@
+{
+ "id": "s0847",
+ "url": "https://partners.cpeople.ru",
+ "capturedAt": "2026-12-11T05:46:01.080Z",
+ "finalUrl": "https://partners.cpeople.ru/",
+ "tokens": {
+  "title": "CreativePeople Crew",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    31
+   ],
+   [
+    "rgb(255, 255, 255)",
+    22
+   ],
+   [
+    "rgb(30, 31, 36)",
+    11
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(30, 31, 36)",
+    3
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Helvetica 400",
+    32
+   ],
+   [
+    "Helvetica 700",
+    32
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15.4839px",
+    51
+   ],
+   [
+    "50px",
+    6
+   ],
+   [
+    "58.0645px",
+    3
+   ],
+   [
+    "7.5px",
+    2
+   ],
+   [
+    "9px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "1px",
+    1
+   ],
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://partners.cpeople.ru/fonts/fonts.css"
+  ]
+ },
+ "meta": {
+  "title": "CreativePeople Crew",
+  "lang": "ru",
+  "description": "Партнёрская программа от CreativePeople: передача лидов, субподряд, совместные проекты и консалтинг",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "helvetica 400",
+  "helvetica 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

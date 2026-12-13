@@ -1,0 +1,234 @@
+{
+ "id": "s0625",
+ "url": "https://www.dropdeadgenerous.org",
+ "capturedAt": "2026-12-11T05:40:35.394Z",
+ "finalUrl": "https://www.dropdeadgenerous.org/",
+ "tokens": {
+  "title": "Drop Dead Generous | Global Generosity Experiment",
+  "body": "rgb(241, 241, 242)",
+  "cssVars": {
+   "--_color---grey--cavas": "#f1f1f2",
+   "--_color---black--text": "#2c2c2c",
+   "--rich-text-spacing--small<deleted|variable-7451048f-a548-4a4f-480b-5620ea6e4520>": "1.5rem",
+   "--rich-text-spacing--tiny<deleted|variable-56443fbf-15bd-aaec-338f-210295e4e59b>": ".5rem",
+   "--container--width": "1872px",
+   "--container--padding": "2rem",
+   "--small-width": "45rem",
+   "--nav--height": "5rem",
+   "--_color---white--100": "white",
+   "--_color---black--100": "black",
+   "--_color---yellow--mid": "#fcff51",
+   "--hero-grad--h": "10%",
+   "--hero--min-h": "40rem",
+   "--hero--top": "2",
+   "--_color---grey--stroke-subtle": "#d9d9d9",
+   "--_color---grey--surface-mid": "#616161",
+   "--_color---green--mid": "#55bd74",
+   "--_color---purple--mid": "#9887ff",
+   "--corner-radius": ".5rem",
+   "--_color---grey--dark-grey": "#2c2c2c",
+   "--_color---transparent": "transparent",
+   "--team--gap": "1rem",
+   "--team--y": "10px",
+   "--hero--middle": "1",
+   "--hero--below": "0",
+   "--nav--logo-height": "3.4rem",
+   "--section--padding-top": "0px",
+   "--section--padding-bottom": "0px",
+   "--cursor-default": "url(\"https://cdn.prod.website-files.com/6729d1838c7972450264d992/672dbcdec7833bd205b49f01_cursor-1.svg\")\n      2 0,\n    auto",
+   "--cursor-hover": "url(\"https://cdn.prod.website-files.com/6729d1838c7972450264d992/672dbd3943fc3eaa667ca692_cursor-2.svg\")\n      12 0,\n    pointer",
+   "--cursor-text": "url(\"https://cdn.prod.website-files.com/6729d1838c7972450264d992/672dc4943b275d8d7044b217_cursor-text.svg\")\n      9 19,\n    text"
+  },
+  "textColors": [
+   [
+    "rgb(44, 44, 44)",
+    422
+   ],
+   [
+    "rgb(0, 0, 0)",
+    145
+   ],
+   [
+    "rgb(255, 255, 255)",
+    53
+   ],
+   [
+    "rgb(97, 97, 97)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(252, 255, 81)",
+    74
+   ],
+   [
+    "rgb(255, 255, 255)",
+    43
+   ],
+   [
+    "rgb(44, 44, 44)",
+    18
+   ],
+   [
+    "rgb(241, 241, 242)",
+    9
+   ],
+   [
+    "rgb(97, 97, 97)",
+    6
+   ],
+   [
+    "rgb(85, 189, 116)",
+    4
+   ],
+   [
+    "rgba(255, 255, 255, 0.25)",
+    3
+   ],
+   [
+    "rgb(152, 135, 255)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 400",
+    597
+   ],
+   [
+    "Inter 500",
+    10
+   ],
+   [
+    "Silkscreen 400",
+    8
+   ],
+   [
+    "Jacquard 12 400",
+    6
+   ]
+  ],
+  "fontSizes": [
+   [
+    "70px",
+    306
+   ],
+   [
+    "18px",
+    132
+   ],
+   [
+    "18.08px",
+    55
+   ],
+   [
+    "15px",
+    31
+   ],
+   [
+    "35px",
+    31
+   ],
+   [
+    "16px",
+    18
+   ],
+   [
+    "24px",
+    11
+   ],
+   [
+    "22px",
+    10
+   ],
+   [
+    "80px",
+    7
+   ],
+   [
+    "96px",
+    6
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    82
+   ],
+   [
+    "4px",
+    45
+   ],
+   [
+    "2.08px",
+    31
+   ],
+   [
+    "2px",
+    15
+   ],
+   [
+    "2.08px 2.08px 0px 0px",
+    3
+   ],
+   [
+    "0px 0px 2.08px 2.08px",
+    3
+   ],
+   [
+    "0px 0px 8px 8px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.25) 1px 1px 1px 0px",
+    22
+   ],
+   [
+    "rgba(0, 0, 0, 0.16) 0px 0px 4px 0px",
+    6
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css?family=Inter:300,400,500,600,700%7CJacquard+12:300,400,500,600,700%7CSilkscreen:300,400,500,600,700"
+  ]
+ },
+ "meta": {
+  "title": "Drop Dead Generous | Global Generosity Experiment",
+  "lang": "en",
+  "description": "A global experiment in generosity. $500,000 in $500 grants to 1,000 people worldwide. Exploring the ripple effect of humans giving.",
+  "h1": [
+   "DROP DEAD GENEROUS IS A GLOBAL EXPERIMENT IN GENEROSITY."
+  ],
+  "nav": [
+   "💸\nGrants",
+   "📣\nTalks",
+   "👀\nDispatches"
+  ]
+ },
+ "fontsLoaded": [
+  "Inter 600",
+  "Inter 400",
+  "Inter 500",
+  "Inter 300",
+  "Inter 700",
+  "Jacquard 12 400",
+  "Silkscreen 400",
+  "Silkscreen 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 5,
+  "canvas": 1,
+  "video": 1,
+  "libs": [
+   "gsap"
+  ]
+ },
+ "pageHeight": 12250,
+ "mobilePageHeight": 9631,
+ "mobileOverflowX": false
+}

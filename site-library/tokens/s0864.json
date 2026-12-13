@@ -1,0 +1,278 @@
+{
+ "id": "s0864",
+ "url": "https://www.creativesouth.com",
+ "capturedAt": "2026-12-11T05:46:18.423Z",
+ "finalUrl": "https://www.creativesouth.com/",
+ "tokens": {
+  "title": "Creative South 2027",
+  "body": "rgb(235, 227, 219)",
+  "cssVars": {
+   "--dark": "#010101",
+   "--bright-yellow": "#fcdc00",
+   "--cs27-peachy": "#fa735a",
+   "--cream": "#ebe3db",
+   "--white": "#fff",
+   "--black": "black",
+   "--peachy-green": "#00a887",
+   "--bright-blue": "#00aeef",
+   "--gray": "#dddad7",
+   "--tiki-green": "#8dc296",
+   "--light-gray": "#f7f2ed",
+   "--tiki-yellow": "#fcf7b9",
+   "--waffle-house-blue": "#b4d6ed",
+   "--white-2": "white",
+   "--jungle-sea-green": "#76ba97"
+  },
+  "textColors": [
+   [
+    "rgb(1, 1, 1)",
+    233
+   ],
+   [
+    "rgb(0, 0, 0)",
+    72
+   ],
+   [
+    "rgb(255, 255, 255)",
+    49
+   ],
+   [
+    "rgb(250, 115, 90)",
+    7
+   ],
+   [
+    "rgb(247, 242, 237)",
+    6
+   ],
+   [
+    "rgb(0, 0, 238)",
+    5
+   ],
+   [
+    "rgb(252, 220, 0)",
+    5
+   ],
+   [
+    "rgb(31, 72, 201)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    63
+   ],
+   [
+    "rgb(0, 0, 0)",
+    47
+   ],
+   [
+    "rgb(250, 115, 90)",
+    27
+   ],
+   [
+    "rgba(39, 37, 33, 0)",
+    20
+   ],
+   [
+    "rgb(252, 220, 0)",
+    12
+   ],
+   [
+    "rgb(233, 104, 84)",
+    7
+   ],
+   [
+    "rgb(1, 1, 1)",
+    4
+   ],
+   [
+    "rgb(0, 174, 239)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "Open Sans 400",
+    117
+   ],
+   [
+    "goodland-variable 700",
+    71
+   ],
+   [
+    "Open Sans 500",
+    53
+   ],
+   [
+    "goodland-variable 400",
+    52
+   ],
+   [
+    "goodland-variable 500",
+    23
+   ],
+   [
+    "Open Sans 300",
+    20
+   ],
+   [
+    "Inter 600",
+    12
+   ],
+   [
+    "Open Sans 700",
+    10
+   ]
+  ],
+  "fontSizes": [
+   [
+    "20px",
+    111
+   ],
+   [
+    "35.2px",
+    52
+   ],
+   [
+    "24px",
+    47
+   ],
+   [
+    "32px",
+    37
+   ],
+   [
+    "16px",
+    27
+   ],
+   [
+    "17px",
+    20
+   ],
+   [
+    "17.442px",
+    18
+   ],
+   [
+    "18px",
+    16
+   ],
+   [
+    "34px",
+    9
+   ],
+   [
+    "0px",
+    7
+   ]
+  ],
+  "radii": [
+   [
+    "100%",
+    4
+   ],
+   [
+    "4px",
+    3
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "30px",
+    2
+   ],
+   [
+    "50%",
+    2
+   ],
+   [
+    "12px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(1, 1, 1) 10px 10px 0px 0px",
+    6
+   ],
+   [
+    "rgb(1, 1, 1) 5px 5px 0px 0px",
+    3
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "rgb(1, 1, 1) 0px 0px 0px 0px",
+    2
+   ],
+   [
+    "rgba(1, 1, 1, 0.2) 0px 18px 36px 0px",
+    2
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css?family=Open+Sans:300,300italic,400,400italic,600,600italic,700,700italic,800,800italic%7COswald:200,300,400,500,600,700%7CAtkinson+Hyperlegible+Next:400,700",
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,700;1,400&family=Oswald:wght@600&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Creative South 2027",
+  "lang": "en",
+  "description": "Join us from April 8th-10th, 2027 - Creative thinking, collaboration, and plenty of spectacular nonsense. Come hang, learn, hugnecks & breakbread!",
+  "h1": [
+   "HUGGIN’ NECKS\n& BREAKIN’ BREAD",
+   "Come as friends\nleave as family",
+   "Robert \"RobZilla\" Generette III"
+  ],
+  "nav": [
+   "SPEAKERS",
+   "WORKSHOPS",
+   "SCHEDULE",
+   "SPONSORS",
+   "VENUES",
+   "MERCH",
+   "VENDORS",
+   "GET TICKETS!"
+  ]
+ },
+ "fontsLoaded": [
+  "webflow-icons 400",
+  "Atkinson Hyperlegible Next 400",
+  "Atkinson Hyperlegible Next 700",
+  "Open Sans 300 italic",
+  "Open Sans 400 italic",
+  "Open Sans 600 italic",
+  "Open Sans 700 italic",
+  "Open Sans 800 italic",
+  "Open Sans 300",
+  "Open Sans 400",
+  "Open Sans 600",
+  "Open Sans 700",
+  "Open Sans 800",
+  "Oswald 200",
+  "Oswald 300",
+  "Oswald 400",
+  "Oswald 500",
+  "Oswald 600",
+  "Oswald 700",
+  "apotek-comp 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 2,
+  "libs": []
+ },
+ "pageHeight": 16925,
+ "mobilePageHeight": 20722,
+ "mobileOverflowX": false
+}

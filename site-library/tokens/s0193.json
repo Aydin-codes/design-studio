@@ -1,0 +1,123 @@
+{
+ "id": "s0193",
+ "url": "https://www.bodeyco.com",
+ "capturedAt": "2026-12-11T05:30:26.947Z",
+ "finalUrl": "https://www.bodeyco.com/",
+ "tokens": {
+  "title": "Bodeyco",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--white": "white",
+   "--sans": "\"Abc Diatype\", Arial, sans-serif",
+   "--black": "#000",
+   "--fs-rg": "12px",
+   "--lf-fs-rg": "115%",
+   "--ls-fs-rg": "calc(-.02 * var(--fs-rg))",
+   "--container-sm": "12px",
+   "--container-lg": "160px",
+   "--container-xs": "6px",
+   "--container-rg": "60px",
+   "--light-gray": "#f9f9f9",
+   "--container-md": "120px",
+   "--fs-lg": "36px",
+   "--lh-fs-lg": "100%",
+   "--ls-fs-lg": "calc(-.02 * var(--fs-lg))",
+   "--bodeyco-thumbnail-radius": "0px",
+   "--bodeyco-body-medium-size": "clamp(12px,1vw,14px)",
+   "--bodeyco-body-medium-leading": "1.25",
+   "--bodeyco-page-gutter": "3.3vw"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    117
+   ],
+   [
+    "rgb(115, 115, 115)",
+    61
+   ],
+   [
+    "rgb(153, 153, 153)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(210, 210, 210)",
+    29
+   ],
+   [
+    "rgb(240, 240, 240)",
+    5
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Geist 500",
+    184
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    165
+   ],
+   [
+    "21.68px",
+    19
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Bodeyco",
+  "lang": "en",
+  "description": "Bodeyco is a New York–based creative studio and production company, working globally across image and motion in film, television, commercial, music, and fashion. We partner with brands, agencies, and artists to develop and produce work rooted in story, guiding each project from concept through production and post.Our vision is to operate as a single partner across creative, production, and post-production. We develop ideas and execute them through an integrated approach that keeps everything aligned and consistent from start to finish.",
+  "h1": [
+   "Bodeyco is a creative production company developing and producing campaigns and commercials across advertising, fashion, technology, and music. Our recent projects include work for Zara Home, New Balance, and a16z."
+  ],
+  "nav": [
+   "Work",
+   "Culture",
+   "Careers",
+   "Studio",
+   "Work",
+   "News",
+   "Careers",
+   "Studio",
+   "Work",
+   "News",
+   "Careers",
+   "Studio",
+   "Contact",
+   "Bodeyco"
+  ]
+ },
+ "fontsLoaded": [
+  "Geist 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 2549,
+ "mobilePageHeight": 1712,
+ "mobileOverflowX": false
+}

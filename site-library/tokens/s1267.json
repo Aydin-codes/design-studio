@@ -1,0 +1,154 @@
+{
+ "id": "s1267",
+ "url": "https://experiencelab.publicisgroupe.jp",
+ "capturedAt": "2026-12-11T05:56:31.461Z",
+ "finalUrl": "https://experiencelab.publicisgroupe.jp/",
+ "tokens": {
+  "title": "Experience.Lab | UX Strategy, Design Systems & Creative Tech, APAC",
+  "body": "rgb(208, 208, 208)",
+  "cssVars": {
+   "--hover-text-hover": "#000000"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    69
+   ],
+   [
+    "rgb(51, 51, 51)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 1, 108)",
+    23
+   ],
+   [
+    "rgb(208, 208, 208)",
+    14
+   ],
+   [
+    "rgb(255, 255, 255)",
+    12
+   ],
+   [
+    "rgb(0, 0, 0)",
+    5
+   ],
+   [
+    "rgb(186, 186, 186)",
+    1
+   ],
+   [
+    "rgba(69, 205, 255, 0)",
+    1
+   ],
+   [
+    "rgb(51, 51, 51)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Space Grotesk 400",
+    69
+   ],
+   [
+    "monospace 500",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "106px",
+    41
+   ],
+   [
+    "114px",
+    10
+   ],
+   [
+    "80px",
+    5
+   ],
+   [
+    "54px",
+    4
+   ],
+   [
+    "115px",
+    4
+   ],
+   [
+    "16px",
+    2
+   ],
+   [
+    "2217.62px",
+    1
+   ],
+   [
+    "113px",
+    1
+   ],
+   [
+    "107.535px",
+    1
+   ],
+   [
+    "112.16px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "10px",
+    2
+   ],
+   [
+    "9999px",
+    1
+   ],
+   [
+    "2px",
+    1
+   ],
+   [
+    "999px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.gstatic.com/"
+  ]
+ },
+ "meta": {
+  "title": "Experience.Lab | UX Strategy, Design Systems & Creative Tech, APAC",
+  "lang": "en",
+  "description": "Insight-driven, design-led hub by Publicis Groupe Japan\ndelivering UX strategy, personalization, omnichannel commerce, and global\ndesign systems across APAC from Tokyo.",
+  "h1": [
+   "Hi, we are",
+   ",",
+   "a dedicated hub in"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Space Grotesk 400",
+  "Inter 400",
+  "Space Grotesk 500",
+  "Space Grotesk Placeholder normal",
+  "Inter Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 11,
+  "canvas": 1,
+  "video": 6,
+  "libs": []
+ },
+ "pageHeight": 11026,
+ "mobilePageHeight": 9918,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,293 @@
+{
+ "id": "s1036",
+ "url": "http://theapartment.dk",
+ "capturedAt": "2026-12-11T05:50:13.339Z",
+ "finalUrl": "https://theapartment.dk/en-usd",
+ "tokens": {
+  "title": "The Apartment",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--font-body-family": "\"classico-urw\", Assistant, sans-serif",
+   "--font-body-style": "normal",
+   "--font-body-weight": "400",
+   "--font-body-weight-bold": "500",
+   "--font-heading-family": "\"classico-urw\", Assistant, sans-serif",
+   "--font-heading-style": "normal",
+   "--font-heading-weight": "400",
+   "--font-body-scale": "1.0",
+   "--font-heading-scale": "1.0",
+   "--media-padding": "px",
+   "--media-border-opacity": "0.0",
+   "--media-border-width": "0px",
+   "--media-radius": "0px",
+   "--media-shadow-opacity": "0.0",
+   "--media-shadow-horizontal-offset": "0px",
+   "--media-shadow-vertical-offset": "4px",
+   "--media-shadow-blur-radius": "0px",
+   "--media-shadow-visible": "0",
+   "--page-width": "120rem",
+   "--page-width-margin": "0rem",
+   "--product-card-image-padding": "0.0rem",
+   "--product-card-corner-radius": "0.0rem",
+   "--product-card-text-alignment": "left",
+   "--product-card-border-width": "0.0rem",
+   "--product-card-border-opacity": "0.1",
+   "--product-card-shadow-opacity": "0.0",
+   "--product-card-shadow-visible": "0",
+   "--product-card-shadow-horizontal-offset": "0.0rem",
+   "--product-card-shadow-vertical-offset": "0.4rem",
+   "--product-card-shadow-blur-radius": "0.5rem",
+   "--collection-card-image-padding": "0.0rem",
+   "--collection-card-corner-radius": "0.0rem",
+   "--collection-card-text-alignment": "left",
+   "--collection-card-border-width": "0.0rem",
+   "--collection-card-border-opacity": "0.1",
+   "--collection-card-shadow-opacity": "0.0",
+   "--collection-card-shadow-visible": "0",
+   "--collection-card-shadow-horizontal-offset": "0.0rem",
+   "--collection-card-shadow-vertical-offset": "0.4rem",
+   "--collection-card-shadow-blur-radius": "0.5rem",
+   "--blog-card-image-padding": "0.0rem",
+   "--blog-card-corner-radius": "0.0rem",
+   "--blog-card-text-alignment": "left",
+   "--blog-card-border-width": "0.0rem",
+   "--blog-card-border-opacity": "0.1",
+   "--blog-card-shadow-opacity": "0.0",
+   "--blog-card-shadow-visible": "0",
+   "--blog-card-shadow-horizontal-offset": "0.0rem",
+   "--blog-card-shadow-vertical-offset": "0.4rem",
+   "--blog-card-shadow-blur-radius": "0.5rem",
+   "--badge-corner-radius": "4.0rem",
+   "--popup-border-width": "1px",
+   "--popup-border-opacity": "0.1",
+   "--popup-corner-radius": "0px",
+   "--popup-shadow-opacity": "0.05",
+   "--popup-shadow-horizontal-offset": "0px",
+   "--popup-shadow-vertical-offset": "4px",
+   "--popup-shadow-blur-radius": "5px",
+   "--drawer-border-width": "1px",
+   "--drawer-border-opacity": "0.1",
+   "--drawer-shadow-opacity": "0.0",
+   "--drawer-shadow-horizontal-offset": "0px",
+   "--drawer-shadow-vertical-offset": "4px",
+   "--drawer-shadow-blur-radius": "5px",
+   "--spacing-sections-desktop": "0px",
+   "--spacing-sections-mobile": "0px",
+   "--grid-desktop-vertical-spacing": "30px",
+   "--grid-desktop-horizontal-spacing": "50px",
+   "--grid-mobile-vertical-spacing": "15px",
+   "--grid-mobile-horizontal-spacing": "25px",
+   "--text-boxes-border-opacity": "0.1",
+   "--text-boxes-border-width": "0px",
+   "--text-boxes-radius": "0px",
+   "--text-boxes-shadow-opacity": "0.0",
+   "--text-boxes-shadow-visible": "0",
+   "--text-boxes-shadow-horizontal-offset": "0px",
+   "--text-boxes-shadow-vertical-offset": "4px",
+   "--text-boxes-shadow-blur-radius": "5px",
+   "--buttons-radius": "0px",
+   "--buttons-radius-outset": "0px",
+   "--buttons-border-width": "1px",
+   "--buttons-border-opacity": "1.0",
+   "--buttons-shadow-opacity": "0.0",
+   "--buttons-shadow-visible": "0",
+   "--buttons-shadow-horizontal-offset": "0px",
+   "--buttons-shadow-vertical-offset": "4px",
+   "--buttons-shadow-blur-radius": "5px",
+   "--buttons-border-offset": "0px",
+   "--inputs-radius": "0px",
+   "--inputs-border-width": "1px",
+   "--inputs-border-opacity": "0.55",
+   "--inputs-shadow-opacity": "0.0",
+   "--inputs-shadow-horizontal-offset": "0px",
+   "--inputs-margin-offset": "0px",
+   "--inputs-shadow-vertical-offset": "4px",
+   "--inputs-shadow-blur-radius": "5px",
+   "--inputs-radius-outset": "0px",
+   "--variant-pills-radius": "40px",
+   "--variant-pills-border-width": "1px",
+   "--variant-pills-border-opacity": "0.55",
+   "--variant-pills-shadow-opacity": "0.0",
+   "--variant-pills-shadow-horizontal-offset": "0px",
+   "--variant-pills-shadow-vertical-offset": "4px",
+   "--variant-pills-shadow-blur-radius": "5px",
+   "--alpha-button-background": "1",
+   "--alpha-button-border": "1",
+   "--alpha-link": ".85",
+   "--alpha-badge-border": ".1",
+   "--duration-short": ".1s",
+   "--duration-default": ".2s",
+   "--duration-announcement-bar": ".25s",
+   "--duration-medium": ".3s",
+   "--duration-long": ".5s",
+   "--duration-extra-long": ".6s",
+   "--duration-extra-longer": ".75s",
+   "--duration-extended": "3s",
+   "--ease-out-slow": "cubic-bezier(0, 0, .3, 1)",
+   "--animation-slide-in": "slideIn var(--duration-extra-long) var(--ease-out-slow) forwards",
+   "--animation-fade-in": "fadeIn var(--duration-extra-long) var(--ease-out-slow)",
+   "--kl-reviews-color-light-gray": "#e9e9eb",
+   "--announcement-bar-offset": "0px"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    36
+   ],
+   [
+    "rgb(98, 0, 45)",
+    15
+   ],
+   [
+    "rgb(11, 57, 93)",
+    14
+   ],
+   [
+    "rgba(98, 0, 45, 0.85)",
+    3
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgba(191, 205, 156, 0.85)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    13
+   ],
+   [
+    "rgba(0, 0, 0, 0.1)",
+    6
+   ],
+   [
+    "rgb(191, 205, 156)",
+    3
+   ],
+   [
+    "rgb(206, 209, 234)",
+    2
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "rgb(176, 204, 242)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "classico-urw 400",
+    55
+   ],
+   [
+    "classico-urw 500",
+    15
+   ],
+   [
+    "classico-urw 700",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15px",
+    42
+   ],
+   [
+    "18px",
+    13
+   ],
+   [
+    "22px",
+    8
+   ],
+   [
+    "16px",
+    3
+   ],
+   [
+    "14px",
+    2
+   ],
+   [
+    "10px",
+    2
+   ],
+   [
+    "25px",
+    1
+   ],
+   [
+    "12px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    2
+   ],
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    2
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.shopifycdn.com/",
+   "https://theapartment.dk/cdn/fonts/assistant/assistant_n4.9120912a469cad1cc292572851508ca49d12e768.woff2",
+   "https://theapartment.dk/cdn/fonts/assistant/assistant_n4.9120912a469cad1cc292572851508ca49d12e768.woff2"
+  ]
+ },
+ "meta": {
+  "title": "The Apartment",
+  "lang": "en",
+  "description": "The Apartment is a design gallery located in an 18th century apartment in Copenhagen. The gallery is designed to feel like a private home from which you can bring home everything from the art on the walls to the carefully curated furniture, lighting and textiles.",
+  "h1": [
+   "Get our Newsletter"
+  ],
+  "nav": [
+   "Shop",
+   "Universe",
+   "Interior Projects",
+   "Stay",
+   "Shop",
+   "Interior Projects",
+   "Universe",
+   "Stay",
+   "Cart"
+  ]
+ },
+ "fontsLoaded": [
+  "classico-urw 400",
+  "classico-urw 500",
+  "classico-urw 700",
+  "classico-urw 400 italic",
+  "Assistant 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 10104,
+ "mobilePageHeight": 11863,
+ "mobileOverflowX": false
+}

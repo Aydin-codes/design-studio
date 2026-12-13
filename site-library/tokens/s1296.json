@@ -1,0 +1,93 @@
+{
+ "id": "s1296",
+ "url": "https://www.niceandco.agency",
+ "capturedAt": "2026-12-11T05:57:10.107Z",
+ "finalUrl": "https://www.niceandco.agency/",
+ "tokens": {
+  "title": "Nice&Co | Digital Marketing Partner For Growth",
+  "body": "rgb(8, 8, 8)",
+  "cssVars": {
+   "--bs-breakpoint-xs": "0",
+   "--bs-breakpoint-sm": "576px",
+   "--bs-breakpoint-md": "768px",
+   "--bs-breakpoint-lg": "992px",
+   "--bs-breakpoint-xl": "1200px",
+   "--bs-breakpoint-xxl": "1400px"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    109
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(82, 83, 240)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "favorit 400",
+    109
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16.235px",
+    95
+   ],
+   [
+    "21.6px",
+    7
+   ],
+   [
+    "23.8px",
+    6
+   ],
+   [
+    "15.3px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "10.7815px",
+    63
+   ],
+   [
+    "5.6px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Nice&Co | Digital Marketing Partner For Growth",
+  "lang": "en",
+  "description": "Integrated design and marketing that increase sales, attracts enquiries and retains the customers that matter most, turning interest into loyalty.",
+  "h1": [
+   "Nice&Co helps ambitious B2B businesses improve how\nthey’re perceived, how they’re found and how they turn interest\ninto opportunity. We bring positioning, brand, digital experience\nand outreach together to create clearer communication,\nstronger customer journeys and better commercial outcomes.\nBook a call"
+  ],
+  "nav": [
+   "All Projects",
+   "About",
+   "Conversion Audit",
+   "Services",
+   "Connect on LinkedIn"
+  ]
+ },
+ "fontsLoaded": [
+  "favorit 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 14,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 7549,
+ "mobilePageHeight": 10307,
+ "mobileOverflowX": false
+}

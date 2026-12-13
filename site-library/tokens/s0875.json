@@ -1,0 +1,87 @@
+{
+ "id": "s0875",
+ "url": "http://tecprize.org",
+ "capturedAt": "2026-12-11T05:46:34.668Z",
+ "finalUrl": "http://tecprize.org/cgi-sys/defaultwebpage.cgi",
+ "tokens": {
+  "title": "Default Web Site Page",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    7
+   ],
+   [
+    "rgb(47, 50, 48)",
+    2
+   ],
+   [
+    "rgb(204, 204, 204)",
+    1
+   ],
+   [
+    "rgb(66, 139, 202)",
+    1
+   ],
+   [
+    "rgb(63, 65, 67)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(41, 58, 74)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Arial 400",
+    9
+   ],
+   [
+    "Arial 700",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    7
+   ],
+   [
+    "18px",
+    3
+   ],
+   [
+    "126px",
+    1
+   ],
+   [
+    "10px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Default Web Site Page",
+  "lang": "",
+  "description": "",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 1152,
+ "mobileOverflowX": false
+}

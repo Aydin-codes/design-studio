@@ -1,0 +1,73 @@
+{
+ "id": "s0902",
+ "url": "http://2015.cssconf.eu",
+ "capturedAt": "2026-12-11T05:47:09.398Z",
+ "finalUrl": "http://2015.cssconf.eu/",
+ "tokens": {
+  "title": "",
+  "body": "rgb(34, 34, 34)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgba(255, 255, 255, 0.85)",
+    8
+   ],
+   [
+    "rgb(0, 140, 186)",
+    2
+   ]
+  ],
+  "backgrounds": [],
+  "fonts": [
+   [
+    "sans-serif 700",
+    8
+   ],
+   [
+    "monospace 700",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18.72px",
+    4
+   ],
+   [
+    "32px",
+    2
+   ],
+   [
+    "26px",
+    2
+   ],
+   [
+    "24px",
+    2
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "",
+  "lang": "",
+  "description": "",
+  "h1": [
+   "Willkommen auf volans.uberspace.de!",
+   "Welcome on volans.uberspace.de!"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,106 @@
+{
+ "id": "s0987",
+ "url": "http://neverlandspace.com",
+ "capturedAt": "2026-12-11T05:49:08.086Z",
+ "finalUrl": "https://neverlandspace.com/",
+ "tokens": {
+  "title": "Neverland Space",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    67
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    22
+   ],
+   [
+    "rgb(240, 240, 240)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "NeuzeitSLT-BookHeavy 400",
+    42
+   ],
+   [
+    "GT Sectra Bold 400",
+    21
+   ],
+   [
+    "NeuzeitSLT-Book 400",
+    3
+   ],
+   [
+    "Arial 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    42
+   ],
+   [
+    "30px",
+    10
+   ],
+   [
+    "43px",
+    6
+   ],
+   [
+    "50px",
+    5
+   ],
+   [
+    "11px",
+    2
+   ],
+   [
+    "13.3333px",
+    1
+   ],
+   [
+    "20px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Neverland Space",
+  "lang": "en",
+  "description": "Neverland Space is a virtual exhibition featuring digital art by renowned artists.",
+  "h1": [
+   "Never Say Never",
+   "Sic Transit Gloria Mundi",
+   "Terrain"
+  ],
+  "nav": [
+   "EXHIBITIONS",
+   "ABOUT"
+  ]
+ },
+ "fontsLoaded": [
+  "GT Sectra Bold normal",
+  "NeuzeitSLT-Book normal",
+  "NeuzeitSLT-BookHeavy normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 3,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 5266,
+ "mobilePageHeight": 5653,
+ "mobileOverflowX": false
+}

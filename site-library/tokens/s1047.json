@@ -1,0 +1,218 @@
+{
+ "id": "s1047",
+ "url": "https://www.gulled.se",
+ "capturedAt": "2026-12-11T05:50:25.824Z",
+ "finalUrl": "https://www.gulled.se/en-SE",
+ "tokens": {
+  "title": "Home | Gulled",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--sw": "1",
+   "--font-text": "\"FTAktual-Book\", arial, helvetica, sans-serif",
+   "--font-heading": "\"FTAktual-Medium\", arial, helvetica, sans-serif",
+   "--header-height": "5.6rem",
+   "--dialog-width": "calc(100vw / 3)",
+   "--dialog-min-width": "49.8rem",
+   "--dialog-max-width": "49.8rem",
+   "--button-height": "5.6rem",
+   "--site-padding": "1.8rem",
+   "--dialog-padding": "2.4rem",
+   "--control-padding-y": ".3rem",
+   "--control-padding-x": ".5rem",
+   "--module-gap": "9.6rem",
+   "--grid-column-gap": "var(--site-padding)",
+   "--color-black-rgb": "33, 33, 32",
+   "--color-white-rgb": "251, 250, 248",
+   "--color-error-rgb": "192, 65, 45",
+   "--color-success-rgb": "51, 172, 107",
+   "--color-pending-rgb": "231, 142, 70",
+   "--color-border-rgb": "234, 233, 232",
+   "--color-white-border-rgb": "41, 41, 40",
+   "--color-gray-rgb": "170, 170, 170",
+   "--color-gray-light-rgb": "234, 233, 232",
+   "--color-placeholder": "rgba(var(--color-black-rgb), .3)",
+   "--color-gray": "rgba(var(--color-gray-rgb))",
+   "--color-gray-light": "rgba(var(--color-gray-light-rgb))",
+   "--color-black": "rgb(var(--color-black-rgb))",
+   "--color-black-hover": "rgba(var(--color-black-rgb), .5)",
+   "--color-white": "rgb(var(--color-white-rgb))",
+   "--color-border": "rgb(var(--color-border-rgb))",
+   "--color-white-border": "rgb(var(--color-white-border-rgb))",
+   "--color-border-radio": "rgba(var(--color-gray-rgb), .5)",
+   "--color-error": "rgb(var(--color-error-rgb))",
+   "--ratio-4-5": "calc((5 / 4) * 100%)",
+   "--ratio-3-4": "calc((4 / 3) * 100%)",
+   "--ratio-3-2": "calc((2 / 3) * 100%)",
+   "--ratio-4-3": "calc((3 / 4) * 100%)",
+   "--ratio-16-9": "calc((9 / 16) * 100%)",
+   "--ratio-16-8": "calc((8 / 16) * 100%)",
+   "--header-z-index": "50",
+   "--nav-z-index": "80",
+   "--backdrop-z-index": "99",
+   "--dialog-z-index": "100",
+   "--newsletter-popup-z-index": "150",
+   "--product-images-zoom-z-index": "200",
+   "--border-radius": ".4rem",
+   "--border-radius-l": ".6rem",
+   "--border-radius-s": ".2rem",
+   "--opacity-hover": ".5",
+   "--easeInQuad": "cubic-bezier(.55, .085, .68, .53)",
+   "--easeInCubic": "cubic-bezier(.55, .055, .675, .19)",
+   "--easeInQuart": "cubic-bezier(.895, .03, .685, .22)",
+   "--easeInQuint": "cubic-bezier(.755, .05, .855, .06)",
+   "--easeInExpo": "cubic-bezier(.95, .05, .795, .035)",
+   "--easeInCirc": "cubic-bezier(.6, .04, .98, .335)",
+   "--easeOutQuad": "cubic-bezier(.25, .46, .45, .94)",
+   "--easeOutCubic": "cubic-bezier(.215, .61, .355, 1)",
+   "--easeOutQuart": "cubic-bezier(.165, .84, .44, 1)",
+   "--easeOutQuint": "cubic-bezier(.23, 1, .32, 1)",
+   "--easeOutExpo": "cubic-bezier(.19, 1, .22, 1)",
+   "--easeOutCirc": "cubic-bezier(.075, .82, .165, 1)",
+   "--easeInOutQuad": "cubic-bezier(.455, .03, .515, .955)",
+   "--easeInOutCubic": "cubic-bezier(.645, .045, .355, 1)",
+   "--easeInOutQuart": "cubic-bezier(.77, 0, .175, 1)",
+   "--easeInOutQuint": "cubic-bezier(.86, 0, .07, 1)",
+   "--easeInOutExpo": "cubic-bezier(1, 0, 0, 1)",
+   "--easeInOutCirc": "cubic-bezier(.785, .135, .15, .86)"
+  },
+  "textColors": [
+   [
+    "rgb(33, 33, 32)",
+    93
+   ],
+   [
+    "rgb(251, 250, 248)",
+    19
+   ],
+   [
+    "rgba(251, 250, 248, 0.3)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(251, 250, 248)",
+    23
+   ],
+   [
+    "rgb(234, 233, 232)",
+    8
+   ],
+   [
+    "",
+    3
+   ],
+   [
+    "rgb(33, 33, 32)",
+    2
+   ],
+   [
+    "rgba(33, 33, 32, 0.5)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "FTAktual-Book 450",
+    59
+   ],
+   [
+    "FTAktual-Book 400",
+    51
+   ],
+   [
+    "FTAktual-Book 700",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "21.9px",
+    33
+   ],
+   [
+    "12px",
+    30
+   ],
+   [
+    "14px",
+    21
+   ],
+   [
+    "8.96px",
+    19
+   ],
+   [
+    "34.2px",
+    7
+   ],
+   [
+    "11.2px",
+    2
+   ],
+   [
+    "9px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    22
+   ],
+   [
+    "",
+    3
+   ],
+   [
+    "100%",
+    3
+   ],
+   [
+    "4px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    3
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Home | Gulled",
+  "lang": "en-SE",
+  "description": "[object Object]",
+  "h1": [],
+  "nav": [
+   "THE JOURNAL",
+   "SEARCH",
+   "HAYHAY",
+   "&Tradition&Tradition",
+   "New Arrivals",
+   "Fast Track",
+   "EU Ecolabel",
+   "FSC",
+   "Avropa",
+   "View all",
+   "Chairs & Stools",
+   "Tables",
+   "Lounge Furniture",
+   "Bedroom Furniture"
+  ]
+ },
+ "fontsLoaded": [
+  "FTAktual-Book 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 3,
+  "libs": []
+ },
+ "pageHeight": 6532,
+ "mobilePageHeight": 6669,
+ "mobileOverflowX": false
+}

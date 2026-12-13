@@ -1,0 +1,218 @@
+{
+ "id": "s0874",
+ "url": "http://yougottalovefrontend.com",
+ "capturedAt": "2026-12-11T05:46:33.742Z",
+ "finalUrl": "https://apps.serp.co/",
+ "tokens": {
+  "title": "SERP Apps",
+  "body": "rgb(251, 251, 249)",
+  "cssVars": {
+   "--background": "60 17% 98%",
+   "--foreground": "240 10% 4%",
+   "--card": "0 0% 100%",
+   "--card-foreground": "240 10% 4%",
+   "--popover": "0 0% 100%",
+   "--popover-foreground": "240 10% 4%",
+   "--primary": "240 10% 4%",
+   "--primary-foreground": "0 0% 100%",
+   "--secondary": "60 8% 94%",
+   "--secondary-foreground": "240 10% 4%",
+   "--muted": "60 8% 94%",
+   "--muted-foreground": "240 4% 43%",
+   "--accent": "60 8% 94%",
+   "--accent-foreground": "240 10% 4%",
+   "--destructive": "0 84.2% 60.2%",
+   "--destructive-foreground": "210 40% 98%",
+   "--border": "240 6% 88%",
+   "--input": "240 6% 88%",
+   "--ring": "240 10% 4%",
+   "--radius": "0.5rem",
+   "--serp-page": "#fafaf7",
+   "--serp-page-muted": "#f7f7f4",
+   "--serp-surface": "#ffffff"
+  },
+  "textColors": [
+   [
+    "rgb(113, 113, 122)",
+    444
+   ],
+   [
+    "rgb(9, 9, 11)",
+    240
+   ],
+   [
+    "rgb(82, 82, 91)",
+    239
+   ],
+   [
+    "rgb(24, 24, 27)",
+    204
+   ],
+   [
+    "rgb(4, 120, 87)",
+    142
+   ],
+   [
+    "rgb(105, 105, 114)",
+    64
+   ],
+   [
+    "rgb(63, 63, 70)",
+    10
+   ],
+   [
+    "rgba(9, 9, 11, 0.8)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    444
+   ],
+   [
+    "rgb(56, 189, 248)",
+    187
+   ],
+   [
+    "rgba(52, 211, 153, 0.1)",
+    142
+   ],
+   [
+    "rgb(244, 244, 245)",
+    24
+   ],
+   [
+    "rgb(52, 211, 153)",
+    14
+   ],
+   [
+    "rgb(228, 228, 231)",
+    10
+   ],
+   [
+    "rgb(9, 9, 11)",
+    6
+   ],
+   [
+    "rgb(96, 165, 250)",
+    6
+   ]
+  ],
+  "fonts": [
+   [
+    "system-ui 400",
+    485
+   ],
+   [
+    "system-ui 700",
+    391
+   ],
+   [
+    "system-ui 500",
+    244
+   ],
+   [
+    "system-ui 600",
+    230
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    724
+   ],
+   [
+    "15px",
+    214
+   ],
+   [
+    "11px",
+    214
+   ],
+   [
+    "10px",
+    167
+   ],
+   [
+    "12px",
+    20
+   ],
+   [
+    "16px",
+    5
+   ],
+   [
+    "24px",
+    3
+   ],
+   [
+    "18px",
+    2
+   ],
+   [
+    "72px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    250
+   ],
+   [
+    "9999px",
+    242
+   ],
+   [
+    "8px",
+    215
+   ],
+   [
+    "4px",
+    168
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 20px 25px -5px, rgba(0, 0, 0, 0.1) 0px 8px 10px -6px",
+    2
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "SERP Apps",
+  "lang": "en",
+  "description": "Single-purpose tools for the modern web. No ads, no spyware, no nonsense.",
+  "h1": [
+   "SERP Apps"
+  ],
+  "nav": [
+   "Skool Video Downloader",
+   "Skool Bulk Downloader",
+   "Whop Downloader",
+   "Kajabi Video Downloader",
+   "Circle Video Downloader",
+   "Vimeo Video Downloader",
+   "SproutVideo Downloader",
+   "Loom Video Downloader",
+   "Podia Downloader",
+   "Wistia Video Downloader",
+   "SERP Downloaders Bundle",
+   "GoKollab Downloader",
+   "M3U8 Stream Downloader",
+   "Coursera Downloader"
+  ]
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 15665,
+ "mobilePageHeight": 43974,
+ "mobileOverflowX": false
+}

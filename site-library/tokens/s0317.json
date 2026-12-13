@@ -1,0 +1,203 @@
+{
+ "id": "s0317",
+ "url": "https://petrillo.studio",
+ "capturedAt": "2026-12-11T05:33:39.773Z",
+ "finalUrl": "https://petrillo.studio/",
+ "tokens": {
+  "title": "Petrillo.studio",
+  "body": "rgb(255, 0, 0)",
+  "cssVars": {
+   "--s": "1",
+   "--u": "48px",
+   "--red": "#FF0000",
+   "--black": "#000000",
+   "--ribbon-w": "53.08px",
+   "--font-display": "'Clash Grotesk', 'Archivo', sans-serif",
+   "--font-body": "'Suisse Intl', 'Suisse Int\\'l', 'Space Grotesk', 'Archivo', sans-serif",
+   "--font-mono": "'Suisse Intl Mono', 'Suisse Int\\'l Mono', ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, monospace",
+   "--ease": "cubic-bezier(0.32, 0.72, 0.16, 1)",
+   "--dur": "560ms",
+   "--fs-digit": "288px",
+   "--fs-see": "36px",
+   "--tl-left": "40px",
+   "--tl-top": "0px",
+   "--tr-right": "35px",
+   "--tr-top": "0px",
+   "--bl-left": "34px",
+   "--bl-bottom": "0px",
+   "--br-right": "35px",
+   "--br-bottom": "0px",
+   "--logo-top": "40px",
+   "--see-bottom": "34px",
+   "--see-gap": "7px",
+   "--icon-w": "24.66px"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    53
+   ],
+   [
+    "rgb(255, 0, 0)",
+    14
+   ],
+   [
+    "rgb(255, 255, 255)",
+    9
+   ],
+   [
+    "rgba(255, 255, 255, 0.5)",
+    9
+   ],
+   [
+    "rgb(0, 0, 238)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(116, 116, 116)",
+    36
+   ],
+   [
+    "rgb(255, 0, 0)",
+    29
+   ],
+   [
+    "rgb(0, 0, 0)",
+    25
+   ],
+   [
+    "",
+    12
+   ],
+   [
+    "rgb(10, 10, 10)",
+    11
+   ],
+   [
+    "rgb(23, 23, 23)",
+    9
+   ],
+   [
+    "rgb(17, 17, 17)",
+    9
+   ],
+   [
+    "rgb(22, 51, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Suisse Intl 400",
+    64
+   ],
+   [
+    "Clash Grotesk 700",
+    16
+   ],
+   [
+    "Suisse Intl Mono 400",
+    7
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13.536px",
+    54
+   ],
+   [
+    "27px",
+    8
+   ],
+   [
+    "273.898px",
+    8
+   ],
+   [
+    "15px",
+    7
+   ],
+   [
+    "16.5024px",
+    6
+   ],
+   [
+    "11.25px",
+    3
+   ],
+   [
+    "13.5px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "6.048px",
+    36
+   ],
+   [
+    "",
+    12
+   ],
+   [
+    "24.048px",
+    9
+   ],
+   [
+    "9.072px",
+    9
+   ],
+   [
+    "6px",
+    5
+   ],
+   [
+    "50%",
+    3
+   ],
+   [
+    "200px",
+    2
+   ],
+   [
+    "10.5px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    12
+   ]
+  ],
+  "fontLinks": [
+   "https://petrillo.studio/assets/fonts/clash-grotesk-700.woff2",
+   "https://petrillo.studio/assets/fonts/suisse-intl-400.woff2",
+   "https://petrillo.studio/assets/fonts/space-grotesk-latin-wght-normal.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Petrillo.studio",
+  "lang": "en",
+  "description": "Petrillo.studio is a design practice founded by Arthur Petrillo, working across brand, product, creative direction and design direction.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Space Grotesk 300 700",
+  "Suisse Intl 400",
+  "Suisse Intl Mono 400",
+  "Clash Grotesk 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 34,
+  "canvas": 0,
+  "video": 13,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

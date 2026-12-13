@@ -1,0 +1,190 @@
+{
+ "id": "s0242",
+ "url": "https://dontmatter.eu",
+ "capturedAt": "2026-12-11T05:31:48.138Z",
+ "finalUrl": "https://dontmatter.eu/",
+ "tokens": {
+  "title": "DontMatter | Web Design, Development & Digital Marketing",
+  "body": "rgb(250, 249, 246)",
+  "cssVars": {
+   "--black": "#161616",
+   "--white": "#FAF9F6",
+   "--gray": "#B0B0B0",
+   "--font-family": "\"helvetica-neue\", sans-serif",
+   "--swiper-theme-color": "#007aff"
+  },
+  "textColors": [
+   [
+    "rgb(22, 22, 22)",
+    111
+   ],
+   [
+    "rgb(250, 249, 246)",
+    82
+   ],
+   [
+    "rgb(0, 0, 0)",
+    30
+   ],
+   [
+    "rgb(176, 176, 176)",
+    17
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    15
+   ],
+   [
+    "rgb(22, 22, 22)",
+    11
+   ],
+   [
+    "rgb(250, 249, 246)",
+    2
+   ],
+   [
+    "rgba(22, 22, 22, 0.3)",
+    1
+   ],
+   [
+    "rgba(18, 18, 18, 0.82)",
+    1
+   ],
+   [
+    "rgba(22, 22, 22, 0.1)",
+    1
+   ],
+   [
+    "rgb(239, 236, 231)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "helvetica-neue 400",
+    222
+   ],
+   [
+    "Arial 400",
+    15
+   ],
+   [
+    "Helvetica Neue 400",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    84
+   ],
+   [
+    "17px",
+    82
+   ],
+   [
+    "14px",
+    43
+   ],
+   [
+    "18px",
+    8
+   ],
+   [
+    "11px",
+    6
+   ],
+   [
+    "15px",
+    5
+   ],
+   [
+    "51.84px",
+    4
+   ],
+   [
+    "50px",
+    4
+   ],
+   [
+    "23.4904px",
+    3
+   ],
+   [
+    "27.1864px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    11
+   ],
+   [
+    "2px",
+    9
+   ],
+   [
+    "4px",
+    8
+   ],
+   [
+    "5px 5px 0px 0px",
+    2
+   ],
+   [
+    "3px",
+    1
+   ],
+   [
+    "5px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "DontMatter | Web Design, Development & Digital Marketing",
+  "lang": "en",
+  "description": "DontMatter: digital agency στη Θεσσαλονίκη για custom web design & development, digital platforms, branding και performance marketing.",
+  "h1": [],
+  "nav": [
+   "DontMatter – home",
+   "ENGLISH",
+   "GREEK",
+   "About",
+   "Services",
+   "Work",
+   "Clients",
+   "Blog",
+   "Jobs",
+   "Archive",
+   "Contact",
+   "English",
+   "Greek"
+  ]
+ },
+ "fontsLoaded": [
+  "helvetica-neue 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 10,
+  "canvas": 0,
+  "video": 5,
+  "libs": [
+   "gsap",
+   "Lenis",
+   "ScrollTrigger"
+  ]
+ },
+ "pageHeight": 8921,
+ "mobilePageHeight": 4479,
+ "mobileOverflowX": false
+}

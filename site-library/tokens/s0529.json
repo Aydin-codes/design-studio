@@ -1,0 +1,195 @@
+{
+ "id": "s0529",
+ "url": "https://backofthehouse.com",
+ "capturedAt": "2026-12-11T05:38:54.785Z",
+ "finalUrl": "https://backofthehouse.com/",
+ "tokens": {
+  "title": "Back of the House",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--svh": "1vh",
+   "--dvh": "1vh",
+   "--lvh": "1vh",
+   "--scale-fluid-0": "clamp(0.875rem,0.8rem + 0.25vw,1rem)",
+   "--scale-fluid-1": "clamp(1rem,0.925rem + 0.25vw,1.125rem)",
+   "--scale-fluid-2": "clamp(1.125rem,1.05rem + 0.25vw,1.25rem)",
+   "--scale-fluid-3": "clamp(1.25rem,1.1rem + 0.5vw,1.5rem)",
+   "--scale-fluid-4": "clamp(1.5rem,1.275rem + 0.75vw,1.875rem)",
+   "--scale-fluid-5": "clamp(1.875rem,1.65rem + 0.75vw,2.25rem)",
+   "--scale-fluid-6": "clamp(2.25rem,1.8rem + 1.5vw,3rem)",
+   "--scale-fluid-7": "clamp(3rem,2.55rem + 1.5vw,3.75rem)",
+   "--scale-fluid-8": "clamp(3.75rem,3.3rem + 1.5vw,4.5rem)",
+   "--scale-fluid-9": "clamp(4.5rem,3.6rem + 3vw,6rem)",
+   "--scale-fluid-10": "clamp(6rem,4.8rem + 4vw,8rem)",
+   "--scale-fluid-000": "clamp(0.625rem,0.55rem + 0.25vw,0.75rem)",
+   "--scale-fluid-00": "clamp(0.75rem,0.675rem + 0.25vw,0.875rem)",
+   "--size-1": "4px",
+   "--size-2": "8px",
+   "--size-3": "12px",
+   "--size-4": "16px",
+   "--size-5": "20px",
+   "--size-6": "24px",
+   "--size-7": "28px",
+   "--size-8": "32px",
+   "--size-9": "36px",
+   "--size-10": "40px",
+   "--size-11": "44px",
+   "--size-12": "48px",
+   "--size-14": "56px",
+   "--size-16": "64px",
+   "--size-20": "80px",
+   "--size-24": "96px",
+   "--size-28": "112px",
+   "--size-32": "128px",
+   "--size-36": "144px",
+   "--size-40": "160px",
+   "--size-44": "176px",
+   "--size-48": "192px",
+   "--size-52": "208px",
+   "--size-56": "224px",
+   "--size-60": "240px",
+   "--size-64": "256px",
+   "--size-72": "288px",
+   "--size-80": "320px",
+   "--size-96": "384px",
+   "--size-px": "1px",
+   "--size-full": "100%",
+   "--size-screen": "100vw",
+   "--size-min": "min-content",
+   "--size-max": "max-content",
+   "--radius-100": "100%",
+   "--radius-xs": "3px",
+   "--radius-sm": "6px",
+   "--radius-md": "8px",
+   "--radius-lg": "12px",
+   "--radius-xl": "16px",
+   "--radius-full": "9999px",
+   "--shadow-xs": "0 1px 3px 0 rgba(0,0,0,0.1),0 1px 2px 0 rgba(0,0,0,0.06)",
+   "--shadow-sm": "0 4px 6px -2px rgba(0,0,0,0.1),0 2px 4px -2px rgba(0,0,0,0.06)",
+   "--shadow-md": "0 12px 16px -4px rgba(0,0,0,0.1),0 4px 6px -2px rgba(0,0,0,0.05)",
+   "--shadow-lg": "0 20px 24px -4px rgba(0,0,0,0.1),0 8px 8px -4px rgba(0,0,0,0.04)",
+   "--shadow-xl": "0 24px 48px -12px rgba(0,0,0,0.25)",
+   "--ease-in-sine": "cubic-bezier(0.47,0,0.745,0.715)",
+   "--ease-out-sine": "cubic-bezier(0.39,0.575,0.565,1)",
+   "--ease-in-out-sine": "cubic-bezier(0.445,0.05,0.55,0.95)",
+   "--ease-in-quad": "cubic-bezier(0.55,0.085,0.68,0.53)",
+   "--ease-out-quad": "cubic-bezier(0.25,0.46,0.45,0.94)",
+   "--ease-in-out-quad": "cubic-bezier(0.455,0.03,0.515,0.955)",
+   "--ease-in-cubic": "cubic-bezier(0.55,0.055,0.675,0.19)",
+   "--ease-out-cubic": "cubic-bezier(0.215,0.61,0.355,1)",
+   "--ease-in-out-cubic": "cubic-bezier(0.645,0.045,0.355,1)",
+   "--ease-in-quart": "cubic-bezier(0.895,0.03,0.685,0.22)",
+   "--ease-out-quart": "cubic-bezier(0.165,0.84,0.44,1)",
+   "--ease-in-out-quart": "cubic-bezier(0.77,0,0.175,1)",
+   "--ease-in-quint": "cubic-bezier(0.755,0.05,0.855,0.06)",
+   "--ease-out-quint": "cubic-bezier(0.23,1,0.32,1)",
+   "--ease-in-out-quint": "cubic-bezier(0.86,0,0.07,1)",
+   "--ease-in-expo": "cubic-bezier(0.95,0.05,0.795,0.035)",
+   "--ease-out-expo": "cubic-bezier(0.19,1,0.22,1)",
+   "--ease-in-out-expo": "cubic-bezier(1,0,0,1)",
+   "--ease-in-circ": "cubic-bezier(0.6,0.04,0.98,0.335)",
+   "--ease-out-circ": "cubic-bezier(0.075,0.82,0.165,1)",
+   "--ease-in-out-circ": "cubic-bezier(0.785,0.135,0.15,0.86)",
+   "--ease-in-back": "cubic-bezier(0.6,-0.28,0.735,0.045)",
+   "--ease-out-back": "cubic-bezier(0.175,0.885,0.32,1.275)",
+   "--ease-in-out-back": "cubic-bezier(0.68,-0.55,0.265,1.55)",
+   "--color-black": "hsl(0 0% 0%)",
+   "--color-grey-10": "hsl(0 0% 10%/1)",
+   "--color-grey-98": "hsl(0 0% 98%/1)",
+   "--color-white": "hsl(0 0% 100%)",
+   "--fs-sm": "clamp(0.625rem,0.625rem + 0vw,0.625rem)",
+   "--fs-md": "clamp(0.625rem,0.625rem + 0vw,0.625rem)",
+   "--lh-sm": "clamp(0.675rem,0.675rem + 0vw,0.675rem)",
+   "--lh-md": "clamp(0.675rem,0.675rem + 0vw,0.675rem)",
+   "--dist-xs": "clamp(0.3125rem,0.3125rem + 0vw,0.3125rem)",
+   "--dist-sm": "clamp(0.46875rem,0.46875rem + 0vw,0.46875rem)",
+   "--dist-md": "clamp(0.9375rem,0.9375rem + 0vw,0.9375rem)",
+   "--dist-lg": "clamp(1.875rem,1.875rem + 0vw,1.875rem)",
+   "--lhFactor-sm": "1.08",
+   "--lhFactor-md": "1.08",
+   "--global-columns": "4",
+   "--global-gutter": "var(--dist-1-5)",
+   "--global-gutters": "calc((var(--global-columns) - 1) * var(--global-gutter))",
+   "--global-column": "calc((100vw - 2 * var(--dist-1) - var(--global-gutters)) / var(--global-columns))",
+   "--bg-glass": "hsla(209,40%,20%,0.3)"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    17
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(31, 52, 71, 0.3)",
+    4
+   ],
+   [
+    "rgb(212, 198, 185)",
+    2
+   ],
+   [
+    "rgb(235, 237, 218)",
+    2
+   ],
+   [
+    "rgb(224, 212, 196)",
+    2
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Polar-Book 400",
+    17
+   ]
+  ],
+  "fontSizes": [
+   [
+    "10px",
+    17
+   ]
+  ],
+  "radii": [
+   [
+    "1px",
+    4
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://backofthehouse.com/fonts/OTPolar-Book.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Back of the House",
+  "lang": "en",
+  "description": "",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Polar-Book 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 7,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

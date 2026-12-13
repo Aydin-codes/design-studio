@@ -1,0 +1,134 @@
+{
+ "id": "s0989",
+ "url": "https://atlason.com",
+ "capturedAt": "2026-12-11T05:49:12.929Z",
+ "finalUrl": "https://atlason.com/",
+ "tokens": {
+  "title": "Atlason | Industrial, Furniture & Packaging Design NYC",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--scroll-gap": "0",
+   "--section-spacing": "5px",
+   "--section-spacing-half": "6px",
+   "--section-spacing-2x": "10px",
+   "--columns-gap": "var(--section-spacing)",
+   "--info-height": "0",
+   "--font-opsz": "6",
+   "--font-wght": "400",
+   "--scroll-y": "0",
+   "--menu-top": "0",
+   "--menu-left": "0",
+   "--header-space": "18.1vw",
+   "--header-ratio": "9vw",
+   "--height": "initial"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    20
+   ],
+   [
+    "rgb(255, 255, 255)",
+    12
+   ],
+   [
+    "rgb(176, 176, 176)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    10
+   ],
+   [
+    "rgb(0, 0, 0)",
+    9
+   ],
+   [
+    "",
+    1
+   ],
+   [
+    "rgb(33, 33, 33)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "haas-grotesk-tx-pro 500",
+    26
+   ],
+   [
+    "haas-grotesk-ds-pro 500",
+    8
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    15
+   ],
+   [
+    "18px",
+    7
+   ],
+   [
+    "36px",
+    4
+   ],
+   [
+    "230.4px",
+    3
+   ],
+   [
+    "105.552px",
+    3
+   ],
+   [
+    "288px",
+    1
+   ],
+   [
+    "48px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Atlason | Industrial, Furniture & Packaging Design NYC",
+  "lang": "en-US",
+  "description": "Atlason is a New York industrial, furniture, and packaging design studio creating award winning products for global brands like IKEA, DWR, and MoMA.",
+  "h1": [
+   "Atlason"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "haas-grotesk-tx-pro 400",
+  "haas-grotesk-tx-pro 500",
+  "haas-grotesk-ds-pro 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

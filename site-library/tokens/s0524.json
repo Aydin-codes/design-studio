@@ -1,0 +1,122 @@
+{
+ "id": "s0524",
+ "url": "https://manuelmoreale.com",
+ "capturedAt": "2026-12-11T05:38:48.444Z",
+ "finalUrl": "https://manuelmoreale.com/thoughts/indieweb-carnival-should-a-work-be-valued-independently-of-its-makers",
+ "tokens": {
+  "title": "IndieWeb Carnival: should a work be valued independently of its makers? – Manu",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(71, 71, 71)",
+    1584
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(236, 244, 238)",
+    14
+   ],
+   [
+    "rgb(249, 249, 249)",
+    1
+   ],
+   [
+    "rgb(254, 230, 152)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Iowan 400",
+    1459
+   ],
+   [
+    "Iowan 700",
+    125
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18.9px",
+    1573
+   ],
+   [
+    "16.254px",
+    6
+   ],
+   [
+    "16.8021px",
+    3
+   ],
+   [
+    "30.24px",
+    1
+   ],
+   [
+    "21.735px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "3px",
+    17
+   ],
+   [
+    "2px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(33, 35, 38, 0.1) 0px 10px 10px -10px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.15) 0px 15px 25px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "IndieWeb Carnival: should a work be valued independently of its makers? – Manu",
+  "lang": "en",
+  "description": "Yes. Ok now that we have that out of the way and the people who love to see the world in black and white know in which bucket to put me, we can …",
+  "h1": [
+   "IndieWeb Carnival: should a work be valued independently of its makers?"
+  ],
+  "nav": [
+   "On design process\n\n3rd",
+   "Let people know\n\n27th",
+   "On Assholes\n\n25th",
+   "Re: Dying Indies\n\n18th",
+   "The life triangle\n\n28th",
+   "Mount Plauris\n\n6th",
+   "Raising the bar\n\n10th",
+   "On planting seeds\n\n14th",
+   "Downsizing\n\n10th",
+   "The AI Compass\n\n1st",
+   "On ends\n\n28th",
+   "Enhanced games\n\n28th",
+   "Nuances\n\n16th",
+   "Vertical Tabs\n\n14th"
+  ]
+ },
+ "fontsLoaded": [
+  "Iowan bold",
+  "Iowan normal italic",
+  "Iowan normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 39426,
+ "mobilePageHeight": 30674,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,185 @@
+{
+ "id": "s1074",
+ "url": "https://press.stripe.com",
+ "capturedAt": "2026-12-11T05:51:09.413Z",
+ "finalUrl": "https://stripe.press/",
+ "tokens": {
+  "title": "Stripe Press",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(247, 247, 239)",
+    328
+   ],
+   [
+    "color(srgb 0.968627 0.968627 0.937255 / 0.78)",
+    126
+   ],
+   [
+    "rgb(0, 0, 238)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    23
+   ],
+   [
+    "color(srgb 0.968627 0.968627 0.937255 / 0.1)",
+    6
+   ],
+   [
+    "rgb(247, 247, 239)",
+    2
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Cardinal Fruit 400",
+    156
+   ],
+   [
+    "Cardinal Fruit 500",
+    126
+   ],
+   [
+    "Suisse Mono 400",
+    115
+   ],
+   [
+    "Suisse 400",
+    49
+   ],
+   [
+    "Suisse 300",
+    7
+   ],
+   [
+    "Suisse Mono 700",
+    2
+   ],
+   [
+    "Cardinal Fruit 300",
+    1
+   ],
+   [
+    "Ivar Headline 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "11px",
+    208
+   ],
+   [
+    "52.5942px",
+    127
+   ],
+   [
+    "16px",
+    49
+   ],
+   [
+    "13px",
+    20
+   ],
+   [
+    "15px",
+    16
+   ],
+   [
+    "12px",
+    12
+   ],
+   [
+    "18px",
+    5
+   ],
+   [
+    "14px",
+    5
+   ],
+   [
+    "80px",
+    4
+   ],
+   [
+    "21px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    12
+   ],
+   [
+    "40px",
+    6
+   ],
+   [
+    "4px",
+    5
+   ],
+   [
+    "2px",
+    2
+   ],
+   [
+    "8px 8px 0px 0px",
+    2
+   ],
+   [
+    "40.0552px",
+    1
+   ],
+   [
+    "6px",
+    1
+   ],
+   [
+    "999px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(247, 247, 239) 0px 0px 0px 0.801105px inset",
+    2
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Stripe Press",
+  "lang": "",
+  "description": "Ideas for progress",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Cardinal Fruit normal",
+  "Cardinal Fruit 300",
+  "Cardinal Fruit 400 italic",
+  "Suisse Mono 400",
+  "Suisse normal",
+  "Suisse 400 italic",
+  "Ivar Headline normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 73,
+  "canvas": 1,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 6708,
+ "mobilePageHeight": 6424,
+ "mobileOverflowX": false
+}

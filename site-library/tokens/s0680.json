@@ -1,0 +1,153 @@
+{
+ "id": "s0680",
+ "url": "https://terrabites.eu",
+ "capturedAt": "2026-12-11T05:41:50.385Z",
+ "finalUrl": "https://terrabites.eu/",
+ "tokens": {
+  "title": "Sesame superfood snack | Terrabites",
+  "body": "rgb(227, 217, 191)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(227, 217, 191)",
+    22
+   ],
+   [
+    "rgb(0, 57, 79)",
+    13
+   ],
+   [
+    "rgb(0, 0, 255)",
+    10
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgb(5, 5, 5)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 57, 79)",
+    4
+   ],
+   [
+    "rgb(190, 41, 52)",
+    4
+   ],
+   [
+    "rgb(105, 55, 92)",
+    4
+   ],
+   [
+    "rgb(86, 119, 179)",
+    4
+   ],
+   [
+    "rgb(83, 57, 29)",
+    4
+   ],
+   [
+    "rgb(157, 134, 29)",
+    4
+   ],
+   [
+    "rgb(88, 129, 111)",
+    4
+   ],
+   [
+    "rgb(5, 5, 5)",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "AvertaPE 400",
+    21
+   ],
+   [
+    "AvertaPE 700",
+    19
+   ],
+   [
+    "arial 400",
+    9
+   ]
+  ],
+  "fontSizes": [
+   [
+    "20px",
+    16
+   ],
+   [
+    "14px",
+    10
+   ],
+   [
+    "48px",
+    8
+   ],
+   [
+    "19px",
+    7
+   ],
+   [
+    "148px",
+    3
+   ],
+   [
+    "15px",
+    3
+   ],
+   [
+    "16px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    23
+   ],
+   [
+    "100%",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Sesame superfood snack | Terrabites",
+  "lang": "en",
+  "description": "Terrabites sesame squares are made of premium, natural ingredients in a range of delicious new flavours.",
+  "h1": [
+   "Sesame\n\n\n\n\nsuperfood\n\n\n\n\nsnack"
+  ],
+  "nav": [
+   "Products",
+   "Contact"
+  ]
+ },
+ "fontsLoaded": [
+  "AvertaPE bold",
+  "AvertaPE normal",
+  "PBicons normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 7708,
+ "mobilePageHeight": 7162,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,158 @@
+{
+ "id": "s0449",
+ "url": "http://marinaabramovic.tilda.ws",
+ "capturedAt": "2026-12-11T05:37:01.671Z",
+ "finalUrl": "http://marinaabramovic.tilda.ws/",
+ "tokens": {
+  "title": "Marina Abramovic",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(243, 241, 233)",
+    152
+   ],
+   [
+    "rgb(20, 0, 0)",
+    66
+   ],
+   [
+    "rgb(180, 10, 10)",
+    28
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(20, 0, 0)",
+    28
+   ],
+   [
+    "rgb(243, 241, 233)",
+    14
+   ],
+   [
+    "rgb(0, 0, 0)",
+    9
+   ],
+   [
+    "rgb(180, 10, 10)",
+    4
+   ],
+   [
+    "rgb(255, 247, 5)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 400",
+    157
+   ],
+   [
+    "Inter 300",
+    54
+   ],
+   [
+    "Inter 500",
+    35
+   ],
+   [
+    "Inter 700",
+    2
+   ],
+   [
+    "Arial 300",
+    1
+   ],
+   [
+    "Arial 500",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "11px",
+    177
+   ],
+   [
+    "48px",
+    50
+   ],
+   [
+    "125px",
+    11
+   ],
+   [
+    "120px",
+    3
+   ],
+   [
+    "14px",
+    2
+   ],
+   [
+    "8px",
+    2
+   ],
+   [
+    "118px",
+    1
+   ],
+   [
+    "130px",
+    1
+   ],
+   [
+    "9px",
+    1
+   ],
+   [
+    "25px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [
+   [
+    "rgba(255, 255, 255, 0) 0px 0px 0px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&subset=latin,cyrillic"
+  ]
+ },
+ "meta": {
+  "title": "Marina Abramovic",
+  "lang": "",
+  "description": "Creative project about the life and performances of Marina Abramovic",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Inter 300",
+  "Inter 400",
+  "Inter 500",
+  "Inter 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": [
+   "anime"
+  ]
+ },
+ "pageHeight": 28061,
+ "mobilePageHeight": 19808,
+ "mobileOverflowX": false
+}

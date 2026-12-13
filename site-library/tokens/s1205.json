@@ -1,0 +1,284 @@
+{
+ "id": "s1205",
+ "url": "https://rudysbarbershop.com",
+ "capturedAt": "2026-12-11T05:54:23.209Z",
+ "finalUrl": "https://rudysbarbershop.com/",
+ "tokens": {
+  "title": "Rudy's Barbershop | Superior Hair Products and Services For Everybody",
+  "body": "rgb(245, 245, 245)",
+  "cssVars": {
+   "--white": "#fff",
+   "--light-gray": "#ddd",
+   "--gray": "#6c757d",
+   "--black": "#111",
+   "--dark-black": "#000",
+   "--cool-gray": "#f5f5f5",
+   "--yellow": "#ffc107",
+   "--breakpoint": "small",
+   "--font-roboto-mono": "\"Roboto Mono\",monospace",
+   "--r-font-source-sans-pro": "var(--font-heading-family)",
+   "--font-family-primary": "var(--font-roboto-mono)",
+   "--font-family-secondary": "var(--font-roboto-mono)",
+   "--body-font-family": "var(--font-family-primary)",
+   "--font-weight-book": "400",
+   "--font-weight-medium": "500",
+   "--font-weight-bold": "700",
+   "--font-weight-black": "900",
+   "--r-font-size-xsmall": "1.3rem",
+   "--r-font-size-small": "1.6rem",
+   "--r-font-size-medium": "2rem",
+   "--r-font-size-large": "2.4rem",
+   "--r-font-size-xlarge": "2.8rem",
+   "--r-font-size-body": "var(--r-font-size-small)",
+   "--r-body-large": "var(--r-font-size-large)",
+   "--button-font-size": "1.125rem",
+   "--r-font-size-button": "var(--r-font-size-small)",
+   "--r-font-size-inline-link": "var(--r-font-size-small)",
+   "--r-font-size-form-field": "var(--r-font-size-small)",
+   "--r-font-size-caption": "var(--r-font-size-xsmall)",
+   "--paragraph-large-font-size": "1.5625rem",
+   "--font-size-h1": "3.6875rem",
+   "--font-size-h2": "1.875rem",
+   "--font-size-h3": "1.875rem",
+   "--font-size-h4": "2.5rem",
+   "--font-size-h5": "1.875rem",
+   "--font-size-h6": "1.5625rem",
+   "--font-size-subhead": "1.5rem",
+   "--r-font-size-h1": "4rem",
+   "--r-font-size-h2": "3.3rem",
+   "--r-font-size-h3": "2.8rem",
+   "--r-font-size-h4": "2.3rem",
+   "--r-font-size-h5": "1.9rem",
+   "--r-font-size-h6": "var(--r-font-size-small)",
+   "--r-line-height-100": "100%",
+   "--r-line-height-120": "120%",
+   "--r-line-height-130": "130%",
+   "--r-h1-display": "4rem",
+   "--r-h2-display": "3.3rem",
+   "--font-body-family": "\"Source Sans Pro\", sans-serif",
+   "--font-body-style": "normal",
+   "--font-body-weight": "400",
+   "--font-heading-family": "\"Source Sans Pro\", sans-serif",
+   "--font-heading-style": "normal",
+   "--font-heading-weight": "900",
+   "--font-body-scale": "1.0",
+   "--font-heading-scale": "1.0",
+   "--blue": "#007bff",
+   "--indigo": "#6610f2",
+   "--purple": "#6f42c1",
+   "--pink": "#e83e8c",
+   "--red": "#dc3545",
+   "--orange": "#fd7e14",
+   "--green": "#28a745",
+   "--teal": "#20c997",
+   "--cyan": "#17a2b8",
+   "--gray-dark": "#343a40",
+   "--primary": "#2E2E30",
+   "--secondary": "#97979C",
+   "--success": "#28a745",
+   "--info": "#17a2b8",
+   "--warning": "#ffc107",
+   "--danger": "#dc3545",
+   "--light": "#f6f6f8",
+   "--dark": "#2E2E30",
+   "--breakpoint-xs": "0",
+   "--breakpoint-sm": "576px",
+   "--breakpoint-md": "768px",
+   "--breakpoint-lg": "1200px",
+   "--breakpoint-xl": "1500px",
+   "--breakpoint-xxl": "1800px",
+   "--font-family-sans-serif": "-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\"",
+   "--font-family-monospace": "SFMono-Regular,Menlo,Monaco,Consolas,\"Liberation Mono\",\"Courier New\",monospace",
+   "--doc-height": "100%"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    20
+   ],
+   [
+    "rgb(17, 17, 17)",
+    15
+   ],
+   [
+    "rgb(46, 46, 48)",
+    15
+   ],
+   [
+    "rgb(33, 37, 41)",
+    12
+   ],
+   [
+    "rgb(52, 58, 64)",
+    9
+   ],
+   [
+    "rgb(0, 0, 0)",
+    5
+   ],
+   [
+    "rgb(252, 235, 202)",
+    2
+   ],
+   [
+    "rgb(255, 193, 7)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    7
+   ],
+   [
+    "rgb(245, 245, 245)",
+    4
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(46, 46, 48)",
+    1
+   ],
+   [
+    "",
+    1
+   ],
+   [
+    "rgb(252, 235, 202)",
+    1
+   ],
+   [
+    "rgb(17, 17, 17)",
+    1
+   ],
+   [
+    "rgb(222, 222, 222)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Source Sans Pro 900",
+    45
+   ],
+   [
+    "Source Sans Pro 400",
+    24
+   ],
+   [
+    "Source Sans Pro 500",
+    9
+   ],
+   [
+    "Source Sans Pro 600",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    27
+   ],
+   [
+    "23px",
+    9
+   ],
+   [
+    "20px",
+    9
+   ],
+   [
+    "64px",
+    6
+   ],
+   [
+    "56px",
+    6
+   ],
+   [
+    "14px",
+    4
+   ],
+   [
+    "19px",
+    3
+   ],
+   [
+    "25px",
+    3
+   ],
+   [
+    "28px",
+    3
+   ],
+   [
+    "17.5px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    3
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.shopifycdn.com/",
+   "https://rudysbarbershop.com/cdn/fonts/source_sans_pro/sourcesanspro_n4.50ae3e156aed9a794db7e94c4d00984c7b66616c.woff2",
+   "https://rudysbarbershop.com/cdn/fonts/source_sans_pro/sourcesanspro_n9.1e67acf3c80599aabb74136a2bc4be83e9bfb685.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Rudy's Barbershop | Superior Hair Products and Services For Everybody",
+  "lang": "en",
+  "description": "Shop Rudy’s, the leading source for effortless style. Since '93, we’ve redefined the grooming and hair industry with quality products and services for everybody.",
+  "h1": [
+   "Rudy's",
+   "Rudy's",
+   "Rudy's"
+  ],
+  "nav": [
+   "SKIP TO CONTENT",
+   "BOOK NOW",
+   "PRODUCTS",
+   "CAREERS",
+   "ALL PRODUCTS",
+   "HAIR",
+   "BODY",
+   "TRAVEL SIZE",
+   "KITS",
+   "SALE",
+   "OUR STORY",
+   "CAREERS",
+   "HELP",
+   "WHOLESALE"
+  ]
+ },
+ "fontsLoaded": [
+  "Source Sans Pro 400",
+  "Source Sans Pro 700",
+  "Source Sans Pro 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 5634,
+ "mobilePageHeight": 6005,
+ "mobileOverflowX": false
+}

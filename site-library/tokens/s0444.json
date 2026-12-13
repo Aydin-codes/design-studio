@@ -1,0 +1,72 @@
+{
+ "id": "s0444",
+ "url": "https://peytonblock.work",
+ "capturedAt": "2026-12-11T05:36:56.497Z",
+ "finalUrl": "https://peytonblock.work/",
+ "tokens": {
+  "title": "Peyton Block",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgba(14, 14, 14, 0.38)",
+    2
+   ],
+   [
+    "rgb(14, 14, 14)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    3
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "custom_188558 400",
+    2
+   ],
+   [
+    "custom_188558 500",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    3
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": [
+   "https://peytonblock.work/api/fonts/webtype/css",
+   "https://peytonblock.work/api/fonts/typetoday/css"
+  ]
+ },
+ "meta": {
+  "title": "Peyton Block",
+  "lang": "",
+  "description": "",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "custom_188558 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

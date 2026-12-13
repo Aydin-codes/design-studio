@@ -1,0 +1,114 @@
+{
+ "id": "s0374",
+ "url": "https://omse.co",
+ "capturedAt": "2026-12-11T05:35:18.386Z",
+ "finalUrl": "https://www.omse.co/",
+ "tokens": {
+  "title": "OMSE",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--column": "15rem"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    155
+   ],
+   [
+    "rgb(255, 255, 255)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(234, 234, 234)",
+    57
+   ],
+   [
+    "rgb(255, 255, 255)",
+    8
+   ],
+   [
+    "rgb(0, 0, 0)",
+    5
+   ]
+  ],
+  "fonts": [
+   [
+    "Gattica 700",
+    95
+   ],
+   [
+    "Gattica 400",
+    63
+   ]
+  ],
+  "fontSizes": [
+   [
+    "20px",
+    111
+   ],
+   [
+    "24px",
+    38
+   ],
+   [
+    "16px",
+    5
+   ],
+   [
+    "72px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    90
+   ],
+   [
+    "9999px",
+    8
+   ],
+   [
+    "8px",
+    6
+   ],
+   [
+    "24px",
+    4
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "OMSE",
+  "lang": "",
+  "description": "OMSE is an independent design studio based in London. We create meaningful brands that help businesses connect with their customers.",
+  "h1": [],
+  "nav": [
+   "News",
+   "Work",
+   "Info",
+   "Shop"
+  ]
+ },
+ "fontsLoaded": [
+  "Gattica 700",
+  "Gattica 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 1,
+  "video": 5,
+  "libs": []
+ },
+ "pageHeight": 11113,
+ "mobilePageHeight": 17293,
+ "mobileOverflowX": false
+}

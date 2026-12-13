@@ -1,0 +1,52 @@
+{
+ "id": "s0513",
+ "url": "https://www.maxkhomenko.com",
+ "capturedAt": "2026-12-11T05:38:38.222Z",
+ "finalUrl": "https://maxkhomenko.com/",
+ "tokens": {
+  "title": "Max Khomenko",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgba(0, 0, 0, 0.85)",
+    4
+   ]
+  ],
+  "backgrounds": [],
+  "fonts": [
+   [
+    "Favorit Mono Variable 300",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12.312px",
+    4
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Max Khomenko",
+  "lang": "",
+  "description": "Max Khomenko",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Favorit Mono Variable 300 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

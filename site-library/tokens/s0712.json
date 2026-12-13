@@ -1,0 +1,138 @@
+{
+ "id": "s0712",
+ "url": "https://ossa.wine",
+ "capturedAt": "2026-12-11T05:42:40.458Z",
+ "finalUrl": "https://ossa.wine/",
+ "tokens": {
+  "title": "Home - OSSA Wines Tasmania",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {
+   "--ag-background-color": "rgba(0,0,0,1)",
+   "--ag-background-image-position": "center center",
+   "--ag-background-image-opacity": "1",
+   "--ag-form-background": "rgba(0,0,0,1)",
+   "--ag-text-color": "#ffffff",
+   "--ag-form-margin": "auto auto"
+  },
+  "textColors": [
+   [
+    "rgb(147, 149, 152)",
+    29
+   ],
+   [
+    "rgb(109, 110, 113)",
+    14
+   ],
+   [
+    "rgb(255, 255, 255)",
+    6
+   ],
+   [
+    "rgb(0, 0, 0)",
+    6
+   ],
+   [
+    "rgb(112, 111, 109)",
+    4
+   ],
+   [
+    "rgb(172, 19, 29)",
+    2
+   ],
+   [
+    "rgb(88, 89, 91)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(60, 35, 41)",
+    12
+   ],
+   [
+    "rgb(0, 0, 0)",
+    4
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(50, 50, 50)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "untitled 300",
+    54
+   ],
+   [
+    "untitled 500",
+    6
+   ],
+   [
+    "untitled 600",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14.4px",
+    51
+   ],
+   [
+    "25.92px",
+    10
+   ],
+   [
+    "20.16px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "3px",
+    2
+   ],
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.2/css/all.min.css"
+  ]
+ },
+ "meta": {
+  "title": "Home - OSSA Wines Tasmania",
+  "lang": "en",
+  "description": "",
+  "h1": [
+   "Elevated wines born from raw,\nnatural beauty."
+  ],
+  "nav": [
+   "Ossa Wines  Tasmania",
+   "Shop wine",
+   "Contact\nthe Winery",
+   "Chardonnay\n2022",
+   "Pinot Noir\n2023",
+   "Syrah\n2023",
+   "Reviews"
+  ]
+ },
+ "fontsLoaded": [
+  "untitled 300",
+  "untitled 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 8253,
+ "mobilePageHeight": 7602,
+ "mobileOverflowX": false
+}

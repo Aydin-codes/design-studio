@@ -1,0 +1,87 @@
+{
+ "id": "s0451",
+ "url": "https://www.monikamichalczyk.com",
+ "capturedAt": "2026-12-11T05:37:08.402Z",
+ "finalUrl": "https://www.monikamichalczyk.com/",
+ "tokens": {
+  "title": "Monika Michalczyk",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgba(24, 2, 50, 0.5)",
+    3
+   ],
+   [
+    "rgba(15, 0, 41, 0.5)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.35)",
+    1
+   ],
+   [
+    "rgb(24, 2, 50)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(191, 173, 235)",
+    1
+   ],
+   [
+    "rgb(186, 167, 235)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Mono Spec Variable 400",
+    7
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    7
+   ]
+  ],
+  "radii": [
+   [
+    "20px",
+    3
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.gstatic.com/"
+  ]
+ },
+ "meta": {
+  "title": "Monika Michalczyk",
+  "lang": "en",
+  "description": "Monika Michalczyk is a visual and web designer. Currently designing at Framer.",
+  "h1": [
+   "MONIKA MICHALCZYK"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Mono Spec Variable normal",
+  "Mono Spec Variable Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

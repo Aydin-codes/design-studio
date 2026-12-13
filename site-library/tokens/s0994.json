@@ -1,0 +1,111 @@
+{
+ "id": "s0994",
+ "url": "https://focalglow.co",
+ "capturedAt": "2026-12-11T05:49:17.919Z",
+ "finalUrl": "https://focalglow.co/",
+ "tokens": {
+  "title": "Focal Glow | Lighting Design Consultancy, Noosa & Brisbane | Focal Glow",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--swiper-theme-color": "#007aff"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    90
+   ],
+   [
+    "rgb(255, 255, 255)",
+    39
+   ],
+   [
+    "rgb(128, 128, 128)",
+    9
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(0, 0, 0, 0.1)",
+    9
+   ],
+   [
+    "rgb(255, 255, 255)",
+    7
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.5)",
+    1
+   ],
+   [
+    "rgb(83, 52, 41)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Unica 77 LL 400",
+    134
+   ],
+   [
+    "Bradford LL 400",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15.24px",
+    117
+   ],
+   [
+    "22.86px",
+    20
+   ],
+   [
+    "34.29px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "100%",
+    7
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Focal Glow | Lighting Design Consultancy, Noosa & Brisbane | Focal Glow",
+  "lang": "en",
+  "description": "Focal Glow is a design-led lighting consultancy working with architects, designers and homeowners across Noosa, the Sunshine Coast and Brisbane.",
+  "h1": [],
+  "nav": [
+   "About",
+   "What we do",
+   "How we work",
+   "Projects",
+   "Partners"
+  ]
+ },
+ "fontsLoaded": [
+  "Bradford LL 300",
+  "Unica 77 LL 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 3,
+  "canvas": 0,
+  "video": 5,
+  "libs": []
+ },
+ "pageHeight": 4620,
+ "mobilePageHeight": 4302,
+ "mobileOverflowX": false
+}

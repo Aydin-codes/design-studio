@@ -1,0 +1,97 @@
+{
+ "id": "s0318",
+ "url": "https://ph.demiladehq.com",
+ "capturedAt": "2026-12-11T05:33:40.618Z",
+ "finalUrl": "https://ph.demiladehq.com/",
+ "tokens": {
+  "title": "DHQ® Placeholder Portfolio",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--padding": "40px",
+   "--ease-out-expo": "cubic-bezier(0.16, 1, 0.3, 1)",
+   "--ink-shadow": "0 0 1px rgba(0, 0, 0, 0.1),1px 1px 3px rgba(0, 0, 0, 0.3),-1px -1px 2px rgba(0, 0, 0, 0.1)"
+  },
+  "textColors": [
+   [
+    "rgba(0, 0, 0, 0.8)",
+    133
+   ],
+   [
+    "rgb(0, 0, 0)",
+    38
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(227, 39, 33)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 400",
+    141
+   ],
+   [
+    "AG 550",
+    29
+   ],
+   [
+    "Arial 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13px",
+    132
+   ],
+   [
+    "155.52px",
+    29
+   ],
+   [
+    "10.4px",
+    9
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    15
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "DHQ® Placeholder Portfolio",
+  "lang": "",
+  "description": "A preview of work by Demilade Olaleye",
+  "h1": [
+   "Demilade Olaleye\nDesign Director\nPlaceholder Portfolio"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "AG normal",
+  "Inter normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 25,
+  "canvas": 0,
+  "video": 16,
+  "libs": []
+ },
+ "pageHeight": 5576,
+ "mobilePageHeight": 5078,
+ "mobileOverflowX": false
+}

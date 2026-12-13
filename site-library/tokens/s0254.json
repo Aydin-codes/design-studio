@@ -1,0 +1,134 @@
+{
+ "id": "s0254",
+ "url": "https://demandespeciale.ca/en",
+ "capturedAt": "2026-12-11T05:32:09.543Z",
+ "finalUrl": "https://demandespeciale.ca/en",
+ "tokens": {
+  "title": "Demande Spéciale — design studio in Montreal",
+  "body": "rgb(244, 244, 242)",
+  "cssVars": {
+   "--ds-pad-sm": ".7rem",
+   "--ds-grey": "#7c7c7a",
+   "--ds-offwhite": "#f4f4f2",
+   "--ds-charcoal": "#1a1a1a",
+   "--ds-grey-mid": "#a4a4a1",
+   "--ds-gutter": "1.5rem",
+   "--ds-grid-gap": "16px",
+   "--ds-grid-margin": "var(--ds-gutter)",
+   "--ds-sub-gap": "calc(var(--ds-gutter) * .4)",
+   "--ds-t1": "2.75rem",
+   "--ds-t2": "2rem",
+   "--ds-t3": "1rem",
+   "--ds-t4": "1rem",
+   "--ds-lead": "var(--ds-t1)",
+   "--ds-product-chrome": "112px"
+  },
+  "textColors": [
+   [
+    "rgb(124, 124, 122)",
+    263
+   ],
+   [
+    "rgb(26, 26, 26)",
+    3
+   ],
+   [
+    "rgb(244, 244, 242)",
+    2
+   ],
+   [
+    "rgb(31, 31, 31)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(244, 244, 242)",
+    25
+   ],
+   [
+    "",
+    4
+   ],
+   [
+    "rgb(232, 232, 230)",
+    2
+   ],
+   [
+    "rgb(164, 164, 161)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "NeueSpeciale 600",
+    264
+   ],
+   [
+    "NeueSpeciale 400",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    165
+   ],
+   [
+    "14px",
+    97
+   ],
+   [
+    "32px",
+    5
+   ],
+   [
+    "44px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    4
+   ],
+   [
+    "80px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    4
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Demande Spéciale — design studio in Montreal",
+  "lang": "en",
+  "description": "Demande Spéciale is a Montreal-based design studio that creates meaningful, bold, and timeless visual identities.",
+  "h1": [
+   "Demande Spéciale est un studio de design basé à Montréal qui développe des identités conçues pour durer."
+  ],
+  "nav": [
+   "Demande Spéciale",
+   "Index",
+   "Information"
+  ]
+ },
+ "fontsLoaded": [
+  "NeueSpeciale 400",
+  "NeueSpeciale 600"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 2,
+  "libs": []
+ },
+ "pageHeight": 10748,
+ "mobilePageHeight": 6323,
+ "mobileOverflowX": false
+}

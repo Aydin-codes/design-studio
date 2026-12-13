@@ -1,0 +1,413 @@
+{
+ "id": "s1199",
+ "url": "https://www.dameproducts.com",
+ "capturedAt": "2026-12-11T05:54:15.591Z",
+ "finalUrl": "https://dame.com/",
+ "tokens": {
+  "title": "Dame | Vibrators Designed by Women, Doctor-Approved – Dame Products",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--prod-lake": "#5a7aa9",
+   "--prod-jade": "#b9dcd2",
+   "--prod-quartz": "#edd0d5",
+   "--prod-fir": "#017180",
+   "--prod-plum": "#670049",
+   "--prod-navy": "#0033a0",
+   "--prod-indigo": "#0033a0",
+   "--prod-lemon": "#f9e546",
+   "--prod-citrus": "#C7DD52",
+   "--prod-lavender": "#c2b0c3",
+   "--prod-cloud": "#ede3dd",
+   "--prod-lapis": "#0000de",
+   "--prod-cobalt": "#0000de",
+   "--prod-sky": "#b7c3dd",
+   "--prod-berry": "#b36b7a",
+   "--prod-papaya": "#e27a5b",
+   "--prod-ice": "#c6dae6",
+   "--prod-periwinkle": "#89acde",
+   "--prod-oat": "#eae3db",
+   "--prod-copper": "#BC705D",
+   "--prod-sage": "#bccaba",
+   "--prod-coral": "#FD6678",
+   "--prod-steel": "#788e84",
+   "--prod-blue": "#0029ff",
+   "--prod-butter": "#fefae7",
+   "--prod-fog": "#DEDFD2",
+   "--site-gutters": "20px",
+   "--site-margins": "60px",
+   "--vertical-spacing": "100px",
+   "--grey": "#808080",
+   "--nude": "#fbf9f8",
+   "--nude-2": "#eee9e7",
+   "--nude-3": "#d7cab8",
+   "--blue": "#0000de",
+   "--light-blue": "#dee0f8",
+   "--blue-2": "#9998eb",
+   "--blue-3": "#c4c3f2",
+   "--green": "#aecb40",
+   "--green-2": "#c7dd52",
+   "--green-3": "#e9f1b3",
+   "--red": "#ee3c13",
+   "--red-2": "#ee8161",
+   "--red-3": "#f6c9b3",
+   "--black": "#000000",
+   "--white": "#ffffff",
+   "--main-color": "var(--blue)",
+   "--alert": "var(--red)",
+   "--notify": "var(--green-3)",
+   "--success": "var(--green)",
+   "--bg-color": "var(--white)",
+   "--bg-color-rgb": "255, 255, 255",
+   "--text-color": "var(--black)",
+   "--text-color-rgb": "51, 51, 51",
+   "--light-text-color": "#818181",
+   "--light-grey": "var(--nude)",
+   "--hr-color": "var(--nude-3)",
+   "--main-font": "\"America\", sans-serif",
+   "--secondary-font": "\"Domaine\", serif",
+   "--mono-font": "\"America Mono\", monospace",
+   "--normal": "normal",
+   "--light": "300",
+   "--medium": "600",
+   "--bold": "700",
+   "--md-speed": "0.3s",
+   "--fast-speed": "0.15s",
+   "--screen-height": "calc(100vh - var(--announcement-bar-height))",
+   "--button-height": "42px",
+   "--base-border-radius": "10px",
+   "--header-height": "80px",
+   "--sticky-top": "calc(var(--site-gutters) + var(--header-height))",
+   "--h6": "normal normal normal 12px/1.2em var(--mono-font)",
+   "--body-x-small": "normal normal normal 14px/1.2em var(--main-font)",
+   "--header-color": "var(--white)",
+   "--dark-blue": "#00006f",
+   "--pinkish-bg": "#fcf9f7",
+   "--light-dark": "#333333",
+   "--sale-red": "#DC2626",
+   "--parrot": "#c3dd2c",
+   "--oke-widget-spaceAbove": "20px",
+   "--oke-widget-spaceBelow": "20px",
+   "--oke-starRating-spaceAbove": "0",
+   "--oke-starRating-spaceBelow": "0",
+   "--oke-button-backgroundColor": "#0000de",
+   "--oke-button-backgroundColorHover": "#fff",
+   "--oke-button-backgroundColorActive": "#fff",
+   "--oke-button-textColor": "#fff",
+   "--oke-button-textColorHover": "#0000de",
+   "--oke-button-textColorActive": "#0000de",
+   "--oke-button-borderColor": "#0000de",
+   "--oke-button-borderColorHover": "#0000de",
+   "--oke-button-borderColorActive": "#0000de",
+   "--oke-button-borderRadius": "10px",
+   "--oke-button-borderWidth": "1px",
+   "--oke-button-fontWeight": "700",
+   "--oke-button-fontSize": "var(--oke-text-regular,14px)",
+   "--oke-button-fontFamily": "inherit",
+   "--oke-border-color": "#000",
+   "--oke-border-width": "1px",
+   "--oke-text-primaryColor": "#000",
+   "--oke-text-secondaryColor": "#000",
+   "--oke-text-small": "15px",
+   "--oke-text-regular": "16px",
+   "--oke-text-large": "20px",
+   "--oke-text-fontFamily": "inherit",
+   "--oke-avatar-size": "undefined",
+   "--oke-avatar-backgroundColor": "undefined",
+   "--oke-avatar-placeholderTextColor": "undefined",
+   "--oke-highlightColor": "#0000de",
+   "--oke-shadingColor": "#fff",
+   "--oke-productImageSize": "48px",
+   "--oke-attributeBar-shadingColor": "#9a9db1",
+   "--oke-attributeBar-borderColor": "undefined",
+   "--oke-attributeBar-backgroundColor": "#d3d4dd",
+   "--oke-attributeBar-markerColor": "#00caaa",
+   "--oke-filter-backgroundColor": "#fff",
+   "--oke-filter-backgroundColorActive": "#0000de",
+   "--oke-filter-borderColor": "#0000de",
+   "--oke-filter-borderColorActive": "#0000de",
+   "--oke-filter-textColor": "#0000de",
+   "--oke-filter-textColorActive": "#fff",
+   "--oke-filter-borderRadius": "10px",
+   "--oke-filter-searchHighlightColor": "#b2f9e9",
+   "--oke-mediaGrid-chevronColor": "#676986",
+   "--oke-stars-foregroundColor": "#0000de",
+   "--oke-stars-backgroundColor": "#e5e5e5",
+   "--oke-stars-borderWidth": "0",
+   "--rc-color": "#040404",
+   "--rc-active-bg": "#efefef",
+   "--rc-active-color": "#000000",
+   "--sf-z-index-program-widget-modal": "2147480000",
+   "--announcement-bar-height": "20px",
+   "--abra-sale-price-color": "#ff0000",
+   "--abra-announcement-bar-background": "#119d52",
+   "--abra-announcement-bar-border-color": "#119d52",
+   "--abra-announcement-bar-border-radius": "0px",
+   "--abra-announcement-bar-color": "#ffffff",
+   "--abra-announcement-bar-font-size": "14px",
+   "--abra-announcement-bar-icon-color": "#ffffff",
+   "--abra-announcement-bar-icon-size": "16px",
+   "--abra-announcement-bar-padding-x": "10px",
+   "--abra-announcement-bar-padding-y": "10px",
+   "--abra-popup-background": "#0128ff",
+   "--abra-popup-border-color": "#0128ff",
+   "--abra-popup-border-radius": "4px",
+   "--abra-popup-border-width": "1px",
+   "--abra-popup-color": "#ffffff",
+   "--abra-popup-font-size": "14px",
+   "--abra-popup-icon-color": "#ffffff",
+   "--abra-popup-icon-size": "16px",
+   "--abra-popup-padding-x": "16px",
+   "--abra-popup-padding-y": "16px"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 222)",
+    238
+   ],
+   [
+    "rgb(0, 0, 0)",
+    126
+   ],
+   [
+    "rgb(255, 255, 255)",
+    105
+   ],
+   [
+    "rgb(0, 41, 255)",
+    44
+   ],
+   [
+    "rgb(0, 0, 111)",
+    22
+   ],
+   [
+    "rgb(252, 249, 247)",
+    12
+   ],
+   [
+    "rgb(85, 85, 122)",
+    3
+   ],
+   [
+    "rgb(51, 51, 51)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(220, 220, 242)",
+    143
+   ],
+   [
+    "rgb(0, 0, 222)",
+    69
+   ],
+   [
+    "rgb(255, 255, 255)",
+    45
+   ],
+   [
+    "rgb(251, 249, 248)",
+    44
+   ],
+   [
+    "rgb(240, 239, 239)",
+    43
+   ],
+   [
+    "rgb(231, 241, 172)",
+    31
+   ],
+   [
+    "rgb(196, 195, 242)",
+    16
+   ],
+   [
+    "rgb(245, 245, 245)",
+    13
+   ]
+  ],
+  "fonts": [
+   [
+    "America 400",
+    286
+   ],
+   [
+    "America Mono 400",
+    85
+   ],
+   [
+    "America 600",
+    72
+   ],
+   [
+    "America 300",
+    22
+   ],
+   [
+    "America 500",
+    19
+   ],
+   [
+    "America 700",
+    15
+   ],
+   [
+    "Domaine Display 500",
+    13
+   ],
+   [
+    "GT America Mono 400",
+    12
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    149
+   ],
+   [
+    "16px",
+    117
+   ],
+   [
+    "18px",
+    57
+   ],
+   [
+    "11px",
+    55
+   ],
+   [
+    "14px",
+    29
+   ],
+   [
+    "10px",
+    26
+   ],
+   [
+    "20px",
+    24
+   ],
+   [
+    "27.233px",
+    16
+   ],
+   [
+    "13.616px",
+    16
+   ],
+   [
+    "40px",
+    10
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    226
+   ],
+   [
+    "12px",
+    77
+   ],
+   [
+    "8px",
+    48
+   ],
+   [
+    "4px",
+    42
+   ],
+   [
+    "100%",
+    24
+   ],
+   [
+    "18.155px",
+    16
+   ],
+   [
+    "16px",
+    14
+   ],
+   [
+    "12px 12px 0px 0px",
+    12
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.15) 0px 0px 0px 1px inset",
+    42
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 4px 8px 0px",
+    12
+   ],
+   [
+    "rgba(20, 20, 58, 0.14) 0px 10px 30px 0px",
+    1
+   ],
+   [
+    "rgba(20, 20, 58, 0.15) 0px 12px 30px 0px",
+    1
+   ],
+   [
+    "rgb(174, 203, 64) 0px 0px 40px 40px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&display=swap",
+   "https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Open+Sans:wght@400;500;600;700&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Dame | Vibrators Designed by Women, Doctor-Approved – Dame Products",
+  "lang": "en",
+  "description": "Explore Dame: a women-led brand creating innovative vibrators, sex toys, and expert advice to support pleasure & sexual wellness.",
+  "h1": [
+   "One charger for your\nphone and vibe.",
+   "The Dame Story:  Science-Backed Vibrators for Women"
+  ],
+  "nav": [
+   "0 items",
+   "Vibrators",
+   "Shop All",
+   "About",
+   "Find Your Vibe",
+   "Vibrators",
+   "Clitoral Vibes",
+   "G-Spot Vibes",
+   "Couple’s Toys",
+   "Solo Toys",
+   "Beginner-friendly",
+   "Shop All",
+   "Pom Palm Vibrator",
+   "Eva Wearable Vibrator"
+  ]
+ },
+ "fontsLoaded": [
+  "Domaine normal",
+  "America Mono normal",
+  "America 300",
+  "America 600",
+  "America normal",
+  "Inter 400",
+  "Domaine Display 400",
+  "Alia-Domaine-Display 400",
+  "Alia-Domaine-Display 500",
+  "Alia-GT-America 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 4,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 9530,
+ "mobilePageHeight": 10711,
+ "mobileOverflowX": false
+}

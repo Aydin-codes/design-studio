@@ -1,0 +1,228 @@
+{
+ "id": "s1097",
+ "url": "http://super16.dk",
+ "capturedAt": "2026-12-11T05:51:42.744Z",
+ "finalUrl": "https://www.super16.dk/",
+ "tokens": {
+  "title": "Super16 - En uddannelse i film og fællesskab",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {
+   "--palette--black": "black",
+   "--typefamily--heading": "var(--fontfamilies--timesnewerroman)",
+   "--typecolor--mainwhite": "var(--palette--white)",
+   "--desktop_typesize--headingbig": "140px",
+   "--desktop_typelineheight--headingbig": "144px",
+   "--mobile_typesize--headingbig": "48px",
+   "--mobile_typelineheight--headingbig": "52px",
+   "--desktop_typesize--headingmedium": "120px",
+   "--desktop_typelineheight--headingmedium": "128px",
+   "--desktop_typesize--headingsmall": "58px",
+   "--desktop_typelineheight--headingsmall": "64px",
+   "--mobile_typesize--headingsmall": "34px",
+   "--mobile_typelineheight--headingsmall": "38px",
+   "--typefamily--paragraf": "var(--fontfamilies--inclusivesans)",
+   "--mobile_typesize--paragraf": "14px",
+   "--mobile_typelineheight--paragraph": "20px",
+   "--typecolor--accent": "var(--palette--supergul)",
+   "--spacings--big": "48px",
+   "--spacings--xsmall": "8px",
+   "--palette--supergul": "#f2c900",
+   "--typefamily--tag": "var(--fontfamilies--inclusivesans)",
+   "--typecolor--mainblack": "var(--palette--black)",
+   "--desktop_typesize--cta_mainbig": "24px",
+   "--spacings--mediumsmall": "24px",
+   "--spacings--small": "16px",
+   "--desktop_typesize--cta_mainsmall": "20px",
+   "--typefamily--tagaccent": "var(--fontfamilies--inclusivesans)",
+   "--desktop_typelineheight--cta_mainbig": "34px",
+   "--mobile_typesize--cta_mainbig": "20px",
+   "--mobile_typelineheight--cta_mainsmall": "26px",
+   "--spacings--xxsmall": "4px",
+   "--border--big": "2px",
+   "--desktop_typelineheight--cta_mainsmall": "30px",
+   "--mobile_typesize--cta_mainsmall": "16px",
+   "--palette--white": "white",
+   "--desktop_typesize--tagmedium": "19px",
+   "--desktop_typelineheight--tagmedium": "22px",
+   "--desktop_typesize--tagxbig": "24px",
+   "--desktop_typelineheight--tagxbig": "34px",
+   "--desktop_typesize--tagsmall": "14px",
+   "--desktop_typelineheight--tagsmall": "17px",
+   "--desktop_typesize--incardbig": "38px",
+   "--desktop_typelineheight--incardbig": "40px",
+   "--mobile_typesize--incardbig": "32px",
+   "--mobile_typelineheight--incardbig": "38px",
+   "--desktop_typesize--incardxsmall": "22px",
+   "--desktop_typelineheight--incardxsmall": "25px",
+   "--desktop_typesize--incardsmall": "26px",
+   "--desktop_typelineheight--incardsmall": "30px",
+   "--desktop_typesize--paragraf": "17px",
+   "--desktop_typelineheight--paragraf": "23px",
+   "--spacings--medium": "32px",
+   "--colorscta--accentbackground": "var(--palette--supergul)",
+   "--palette--blackoverlay": "#0000",
+   "--spacings--xbig": "96px",
+   "--spacings--xxxbig": "284px",
+   "--spacings--xxbig": "142px",
+   "--fontfamilies--timesnewerroman": "\"Times newer roman\", \"Times New Roman\", sans-serif",
+   "--spacings--smallmedium": "24px",
+   "--fontfamilies--inclusivesans": "\"Inclusive Sans\", sans-serif",
+   "--accessible-components-dark-grey": "#9b9b9b",
+   "--spacings--xxxxbig": "332px",
+   "--palette--offblack": "#111",
+   "--desktop_typesize--tagbig": "20px",
+   "--desktop_typelineheight--tagbig": "30px",
+   "--colorscta--accenttextcolor": "var(--palette--black)",
+   "--filmcardcrosscolor": "white",
+   "--cta_hover": "10px",
+   "--xxxxbig": "380px",
+   "--accessible-components-white-smoke": "whitesmoke",
+   "--border--small": "1px",
+   "--colorscta--maintextcolor": "var(--palette--supergul)",
+   "--mobile_typelineheight--cta_mainbig": "30px",
+   "--spacings--mediumbig": "72px"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    547
+   ],
+   [
+    "rgb(0, 0, 0)",
+    50
+   ],
+   [
+    "rgb(242, 201, 0)",
+    12
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(242, 201, 0)",
+    151
+   ],
+   [
+    "rgb(0, 0, 0)",
+    90
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inclusive Sans 400",
+    467
+   ],
+   [
+    "Times newer roman 400",
+    142
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    405
+   ],
+   [
+    "22px",
+    129
+   ],
+   [
+    "26px",
+    24
+   ],
+   [
+    "58px",
+    9
+   ],
+   [
+    "24px",
+    9
+   ],
+   [
+    "19px",
+    7
+   ],
+   [
+    "20px",
+    7
+   ],
+   [
+    "68px",
+    5
+   ],
+   [
+    "17px",
+    5
+   ],
+   [
+    "18px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "50px",
+    4
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css?family=Open+Sans:300,300italic,400,400italic,600,600italic,700,700italic,800,800italic%7CInclusive+Sans:400"
+  ]
+ },
+ "meta": {
+  "title": "Super16 - En uddannelse i film og fællesskab",
+  "lang": "da",
+  "description": "Super16 er et fællesskab af filmskabere i Danmark. Med base i Nordisk Films studier i Valby, drives Super16 som en forening af unge filmskabere fra vækstlaget, hvis kompetencer udvikles over et treårigt forløb. Hvert andet år skal de nuværende medlemmer af Super16 optage en ny årgang, der skal fortsætte foreningen.",
+  "h1": [
+   "Årgang #13 dimitterer. #14 overtager foreningen. Stort tillykke!",
+   "Årgang #13 har afgangspremiere d. 6. oktober!",
+   "Tak for jeres ansøgninger!"
+  ],
+  "nav": [
+   "DA",
+   "EN"
+  ]
+ },
+ "fontsLoaded": [
+  "webflow-icons normal",
+  "Times newer roman 400 italic",
+  "Inclusive Sans 400",
+  "Open Sans 300 italic",
+  "Open Sans 400 italic",
+  "Open Sans 600 italic",
+  "Open Sans 700 italic",
+  "Open Sans 800 italic",
+  "Open Sans 300",
+  "Open Sans 400",
+  "Open Sans 600",
+  "Open Sans 700",
+  "Open Sans 800"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 1,
+  "libs": [
+   "gsap",
+   "Swiper"
+  ]
+ },
+ "pageHeight": 6644,
+ "mobilePageHeight": 6884,
+ "mobileOverflowX": false
+}

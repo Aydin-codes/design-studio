@@ -1,0 +1,274 @@
+{
+ "id": "s1289",
+ "url": "https://invoicemon.com",
+ "capturedAt": "2026-12-11T05:56:59.989Z",
+ "finalUrl": "https://invoicemon.com/",
+ "tokens": {
+  "title": "invoicemon: Free Invoice Generator with PDF Export",
+  "body": "lab(100 0 0)",
+  "cssVars": {
+   "--brand": "#4f6ef7",
+   "--brand-soft": "#eef1fe",
+   "--accent": "#f5f5f5",
+   "--desktop": "#1e1e22",
+   "--hero-shell-bg": "#f7f5f0",
+   "--hero-card-bg": "#fff",
+   "--hero-card-border": "#e8e3d9",
+   "--hero-foreground": "#1a1816",
+   "--hero-muted": "#4a4640",
+   "--hero-button-bg": "#1a1816",
+   "--hero-button-fg": "#fdfcf8",
+   "--hero-card-shadow": "0 24px 80px -24px #0000002e",
+   "--hero-icon-glow": "#1a1816",
+   "--letterhead": "#f7f5f0",
+   "--letterhead-chrome": "#efede8",
+   "--letterhead-input-bg": "#fdfcf8",
+   "--letterhead-input-border": "#e3ddd2",
+   "--letterhead-border": "#e8e3d9",
+   "--letterhead-muted": "#f0ece4",
+   "--letterhead-ring": "#d4cdc0",
+   "--desktop-menubar": "var(--letterhead-chrome)",
+   "--menubar-foreground": "#1a1816",
+   "--menubar-muted": "#4a4640",
+   "--menubar-border": "var(--letterhead-border)",
+   "--menubar-hover": "var(--letterhead-muted)",
+   "--menubar-hover-foreground": "#121110",
+   "--menubar-active": "var(--letterhead-muted)",
+   "--menubar-active-foreground": "#121110",
+   "--menubar-dropdown-bg": "var(--letterhead)",
+   "--menubar-dropdown-foreground": "#2c2a26",
+   "--menubar-dropdown-border": "var(--letterhead-border)",
+   "--menubar-dropdown-hover": "var(--letterhead-muted)",
+   "--menubar-dropdown-muted": "#6b6560",
+   "--menubar-search-bg": "var(--letterhead-input-bg)",
+   "--menubar-search-border": "var(--letterhead-input-border)",
+   "--menubar-switch-border": "var(--letterhead-ring)",
+   "--menubar-switch-on": "#8a8478",
+   "--menubar-switch-off": "var(--letterhead-border)",
+   "--menubar-switch-thumb-on": "var(--letterhead-input-bg)",
+   "--menubar-switch-thumb-off": "#a39e94",
+   "--menubar-switch-ring": "#c9c2b680",
+   "--window-bg": "var(--letterhead)",
+   "--window-border": "var(--letterhead-border)",
+   "--background": "#fff",
+   "--foreground": "#0a0a0a",
+   "--card": "#fff",
+   "--card-foreground": "#0a0a0a",
+   "--popover": "#fff",
+   "--popover-foreground": "#0a0a0a",
+   "--primary": "#171717",
+   "--primary-foreground": "#fafafa",
+   "--secondary": "#f5f5f5",
+   "--secondary-foreground": "#171717",
+   "--muted": "#f5f5f5",
+   "--muted-foreground": "#737373",
+   "--accent-foreground": "#171717",
+   "--destructive": "#e40014",
+   "--border": "#e5e5e5",
+   "--input": "#e5e5e5",
+   "--ring": "#a1a1a1",
+   "--chart-1": "#d4d4d4",
+   "--chart-2": "#737373",
+   "--chart-3": "#525252",
+   "--chart-4": "#404040",
+   "--chart-5": "#262626",
+   "--radius": ".625rem",
+   "--sidebar": "#fafafa",
+   "--sidebar-foreground": "#0a0a0a",
+   "--sidebar-primary": "#171717",
+   "--sidebar-primary-foreground": "#fafafa",
+   "--sidebar-accent": "#f5f5f5",
+   "--sidebar-accent-foreground": "#171717",
+   "--sidebar-border": "#e5e5e5",
+   "--sidebar-ring": "#a1a1a1"
+  },
+  "textColors": [
+   [
+    "lab(48.496 0 0)",
+    39
+   ],
+   [
+    "rgb(74, 70, 64)",
+    28
+   ],
+   [
+    "rgb(26, 24, 22)",
+    9
+   ],
+   [
+    "lab(2.75381 0 0)",
+    6
+   ],
+   [
+    "rgb(18, 17, 16)",
+    2
+   ],
+   [
+    "rgb(253, 252, 248)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(253, 252, 248)",
+    18
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.94)",
+    6
+   ],
+   [
+    "oklab(0.916988 0.00140786 0.0144274 / 0.8)",
+    6
+   ],
+   [
+    "rgb(247, 245, 240)",
+    5
+   ],
+   [
+    "rgb(239, 237, 232)",
+    3
+   ],
+   [
+    "rgb(240, 236, 228)",
+    3
+   ],
+   [
+    "rgb(232, 227, 217)",
+    2
+   ],
+   [
+    "rgb(163, 158, 148)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "inter 400",
+    50
+   ],
+   [
+    "inter 500",
+    19
+   ],
+   [
+    "inter 600",
+    12
+   ],
+   [
+    "inter 700",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    35
+   ],
+   [
+    "14px",
+    30
+   ],
+   [
+    "9px",
+    8
+   ],
+   [
+    "11px",
+    5
+   ],
+   [
+    "16px",
+    3
+   ],
+   [
+    "10px",
+    3
+   ],
+   [
+    "36px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    21
+   ],
+   [
+    "10px",
+    19
+   ],
+   [
+    "18px",
+    12
+   ],
+   [
+    "3.35544e+07px",
+    11
+   ],
+   [
+    "0px 0px 6px 6px",
+    6
+   ],
+   [
+    "8px",
+    6
+   ],
+   [
+    "32px",
+    2
+   ],
+   [
+    "14px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    18
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.1) 0px 1px 2px -1px",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(74, 70, 64) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.18) 0px 24px 80px -24px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.35) 0px -24px 80px -20px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "invoicemon: Free Invoice Generator with PDF Export",
+  "lang": "en",
+  "description": "Make free invoices in your browser with PDF export, multi-currency, saved drafts, AI email, SMTP send, and JSON backup. No signup.",
+  "h1": [
+   "A complete invoicing workflow in your browser",
+   "INVOICE"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "inter 100 900",
+  "inter Fallback normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 6,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 1665,
+ "mobilePageHeight": 1561,
+ "mobileOverflowX": false
+}

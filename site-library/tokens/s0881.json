@@ -1,0 +1,256 @@
+{
+ "id": "s0881",
+ "url": "https://listenfestival.be",
+ "capturedAt": "2026-12-11T05:46:40.140Z",
+ "finalUrl": "https://listenfestival.be/",
+ "tokens": {
+  "title": "Listen Festival",
+  "body": "rgb(245, 245, 245)",
+  "cssVars": {
+   "--nav-offset": "1.0rem",
+   "--nav-height": "4.0rem",
+   "--logo-width": "4.0rem",
+   "--logo-height": "4.0rem",
+   "--anchor-offset": "calc((var(--nav-height) + (var(--nav-offset)*2))*-1)",
+   "--sticky-offset": "calc(var(--nav-height) + var(--nav-offset)*2)",
+   "--nav-radius": "100px",
+   "--circle-size": "4.8rem",
+   "--border-padding": "1rem",
+   "--margin": "1.5rem",
+   "--margin-m": "3.0rem",
+   "--margin-l": "4.5rem",
+   "--margin-outer": "var(--margin)",
+   "--max-container-width": "100%",
+   "--max-text-width": "60em",
+   "--header-height": "6.0rem",
+   "--grid-columns": "1fr",
+   "--sans-serif-fallback": "\"Helvetica Neue\",Helvetica,Arial,sans-serif",
+   "--sans-serif": "\"Tausend-Regular\",var(--sans-serif-fallback)",
+   "--sans-serif-medium": "\"Tausend-Medium\",var(--sans-serif-fallback)",
+   "--sans-serif-bold": "\"Tausend-Bold\",var(--sans-serif-fallback)",
+   "--festival-font": "\"Tausend-Bold\",var(--sans-serif-fallback)",
+   "--main-font": "var(--sans-serif)",
+   "--font-size--s": "1.3rem",
+   "--line-height--s": "1.25em",
+   "--letter-spacing--s": "0.01em",
+   "--font-size--m": "1.6rem",
+   "--line-height--m": "1.25em",
+   "--letter-spacing--m": "0.01em",
+   "--font-size--s-m": "1.8rem",
+   "--line-height--s-m": "1.1em",
+   "--letter-spacing--s-m": "0.01em",
+   "--font-size--rich-text": "1.6rem",
+   "--line-height--rich-text": "1.25em",
+   "--letter-spacing--rich-text": "0.01em",
+   "--font-size--rich-text-heading": "2.1rem",
+   "--line-height--rich-text-heading": "1.25em",
+   "--letter-spacing--rich-text-heading": "0.01em",
+   "--font-size--l": "2.7rem",
+   "--line-height--l": "1.1em",
+   "--letter-spacing--l": "-0.015em",
+   "--font-size--xl": "12.5vw",
+   "--line-height--xl": "0.95em",
+   "--letter-spacing--xl": "-0.02em",
+   "--font-size--festival-font": "15vw",
+   "--line-height--festival-font": "0.85em",
+   "--letter-spacing--festival-font": "-0.025em",
+   "--color-background": "rgb(245, 245, 245)",
+   "--color-background-gray": "#d7d7d7",
+   "--color-background-card": "#d7d7d7",
+   "--color-background-card-darker": "#b9b9b9",
+   "--color-text-card": "#000",
+   "--color-background-blogpost-card": "#000",
+   "--color-text-blogpost-card": "#f5f5f5",
+   "--color-background-blogpost-card-alt": "#d7d7d7",
+   "--color-text-blogpost-card-alt": "#000",
+   "--color-button-background": "#d7d7d7",
+   "--color-button-background-hover": "#000",
+   "--color-button-background-active": "#000",
+   "--color-button-text": "#000",
+   "--color-button-text-hover": "#fff",
+   "--color-button-text-active": "#fff",
+   "--color-box-shadow": "hsla(0,0%,96%,.4)",
+   "--color-background-placeholder": "#c8c8c8",
+   "--color-white": "#f5f5f5",
+   "--color-text": "rgb(0, 0, 0)",
+   "--color-text-gray": "#2c2c2c",
+   "--color-text-underline": "#2c2c2c",
+   "--color-link-background": "#d2d2d2",
+   "--color-border": "rgb(0, 0, 0)",
+   "--inv-color-background": "#050505",
+   "--inv-color-text": "#fcfcfc",
+   "--inv-color-link-background": "#484848",
+   "--inv-color-border": "#fcfcfc",
+   "--color-gradient-from": "#f5f5f5",
+   "--color-gradient-to": "hsla(0,0%,96%,0)",
+   "--opacity-text": "0.5",
+   "--anim-speed-fast": "0.24s",
+   "--anim-speed": "0.36s",
+   "--anim-speed-fade": "0.36s",
+   "--anim-speed-page-transition": "0.36s",
+   "--anim-speed-slow": "0.96s",
+   "--anim-ease": "cubic-bezier(0.12,0.67,0.53,1)",
+   "--sal-duration": "0.36s",
+   "--sal-delay": "0.05s",
+   "--sal-slide-offset": "50px",
+   "--sal-zoom-in-scale": "0.5",
+   "--sal-zoom-out-scale": "1.1",
+   "--sal-easing": "var(--anim-ease)",
+   "--z-below": "-999",
+   "--z-spawn": "1",
+   "--z-spawn-hover": "2",
+   "--z-section-page": "3",
+   "--z-sticky": "900",
+   "--z-sticky-nav": "900",
+   "--z-curtain": "902",
+   "--z-overlay": "903",
+   "--z-overlay-button": "904",
+   "--z-header": "905",
+   "--festival-ticket-color-background-1": "#13042e",
+   "--festival-ticket-color-text-1": "#ac7afc",
+   "--festival-ticket-color-background-2": "#020414",
+   "--festival-ticket-color-text-2": "#0930f7",
+   "--festival-ticket-color-background-3": "#280201",
+   "--festival-ticket-color-text-3": "#fd432a"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    82
+   ],
+   [
+    "rgba(255, 255, 255, 0.5)",
+    42
+   ],
+   [
+    "rgb(245, 245, 245)",
+    23
+   ],
+   [
+    "rgb(0, 0, 0)",
+    11
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    13
+   ],
+   [
+    "rgb(245, 245, 245)",
+    4
+   ],
+   [
+    "rgba(150, 150, 150, 0.3)",
+    1
+   ],
+   [
+    "rgb(19, 4, 46)",
+    1
+   ],
+   [
+    "rgb(5, 5, 5)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Tausend-Bold 400",
+    84
+   ],
+   [
+    "Tausend-Medium 500",
+    62
+   ],
+   [
+    "Tausend-Bold 600",
+    9
+   ],
+   [
+    "Tausend-Regular 400",
+    2
+   ],
+   [
+    "object-fit: cover 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "64px",
+    91
+   ],
+   [
+    "14px",
+    61
+   ],
+   [
+    "24px",
+    3
+   ],
+   [
+    "109.241px",
+    2
+   ],
+   [
+    "22px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "100px",
+    19
+   ],
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://listenfestival.be/assets/fonts/Tausend-Bold.woff2",
+   "https://listenfestival.be/assets/fonts/Tausend-Regular.woff2",
+   "https://listenfestival.be/assets/fonts/Tausend-Medium.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Listen Festival",
+  "lang": "en",
+  "description": "A Brussels-wide celebration of music.",
+  "h1": [
+   "Listen Festival",
+   "Listen Festival"
+  ],
+  "nav": [
+   "Listen Festival 2026",
+   "Programme",
+   "Locations",
+   "Our Scene",
+   "FAQ",
+   "Shop",
+   "Listen Festival 2026",
+   "Programme",
+   "Locations",
+   "Our Scene",
+   "FAQ",
+   "Shop",
+   "Instagram",
+   "Facebook"
+  ]
+ },
+ "fontsLoaded": [
+  "Tausend-Bold 700",
+  "Tausend-Regular 400",
+  "Tausend-Medium 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 3,
+  "libs": []
+ },
+ "pageHeight": 2779,
+ "mobilePageHeight": 2121,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,313 @@
+{
+ "id": "s0778",
+ "url": "https://www.icebug.com/en-GB",
+ "capturedAt": "2026-12-11T05:44:12.852Z",
+ "finalUrl": "https://www.icebug.com/en-GB",
+ "tokens": {
+  "title": "Icebug Webshop – Largest selection of Icebug shoes | Icebug",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--sw": "1",
+   "--lightningcss-light": "initial",
+   "--lightningcss-dark": "",
+   "--header-height": "5.2rem",
+   "--modal-width": "calc(100vw / 3)",
+   "--dialog-max-width": "calc(((100vw + 4.5 * var(--site-padding)) * 5 / 16))",
+   "--input-height": "5.2rem",
+   "--input-height-small": "4.2rem",
+   "--site-banner-height": "3.2rem",
+   "--button-height-small": "3.2rem",
+   "--button-height-medium": "4.8rem",
+   "--button-height-large": "6rem",
+   "--accordion-item-height": "5rem",
+   "--safe-area-inset-top": "env(safe-area-inset-top)",
+   "--safe-area-inset-right": "env(safe-area-inset-right)",
+   "--safe-area-inset-bottom": "env(safe-area-inset-bottom)",
+   "--safe-area-inset-left": "env(safe-area-inset-left)",
+   "--grid-column-width-8": "calc((100vw - var(--site-padding) * 9) / 8)",
+   "--grid-column-width-16": "calc((100vw - var(--site-padding) * 17) / 16)",
+   "--site-padding": "2.4rem",
+   "--control-padding-y": "1.2rem",
+   "--control-padding-x": "1.6rem",
+   "--grid-column-gap": "2.4rem",
+   "--page-top-margin": "19.2rem",
+   "--page-module-gap": "18rem",
+   "--offset-xxs": "-.1rem",
+   "--offset-xs": "-.3rem",
+   "--offset-s": "-.5rem",
+   "--offset-m": "-.8rem",
+   "--offset-l": "-1.2rem",
+   "--header-scroll-offset": "200",
+   "--color-black-rgb": "38, 38, 38",
+   "--color-gray-text-rgb": "136, 136, 136",
+   "--color-white-rgb": "255, 255, 255",
+   "--color-error-rgb": "204, 102, 119",
+   "--color-success-rgb": "51, 172, 107",
+   "--color-pending-rgb": "231, 142, 70",
+   "--color-border-rgb": "236, 236, 236",
+   "--color-border-dark-rgb": "219, 219, 219",
+   "--color-focused-rgb": "0, 128, 255",
+   "--color-green-rgb": "60, 76, 61",
+   "--color-dark-green-rgb": "60, 76, 61",
+   "--color-blue-rgb": "112, 129, 138",
+   "--color-orange-rgb": "207, 122, 82",
+   "--color-accessible-gray-rgb": "100, 100, 100",
+   "--color-placeholder-rgb": "118, 118, 118",
+   "--color-text-muted-rgb": "135, 135, 135",
+   "--color-text-muted-inverted-rgb": "205, 210, 205",
+   "--color-error-text-rgb": "196, 57, 66",
+   "--color-focus-outline-inverted-rgb": "255, 255, 255",
+   "--color-gray-disabled-rgb": "171, 171, 171",
+   "--color-gray": "rgba(var(--color-black-rgb), .08)",
+   "--color-gray-text": "rgb(var(--color-gray-text-rgb))",
+   "--color-black": "rgb(var(--color-black-rgb))",
+   "--color-black-hover": "rgba(var(--color-black-rgb), .9)",
+   "--color-white": "rgb(var(--color-white-rgb))",
+   "--color-border": "rgb(var(--color-border-rgb))",
+   "--color-border-dark": "rgb(var(--color-border-dark-rgb))",
+   "--color-error": "rgb(var(--color-error-rgb))",
+   "--color-pending": "rgb(var(--color-pending-rgb))",
+   "--color-success": "rgb(var(--color-success-rgb))",
+   "--color-focused": "rgb(var(--color-focused-rgb))",
+   "--color-green": "rgb(var(--color-green-rgb))",
+   "--color-dark-green": "rgb(var(--color-dark-green-rgb))",
+   "--color-blue": "rgb(var(--color-blue-rgb))",
+   "--color-image-bg": "var(--color-border)",
+   "--color-backdrop": "rgba(var(--color-black-rgb), .5)",
+   "--color-orange": "rgb(var(--color-orange-rgb))",
+   "--color-accessible-gray": "rgb(var(--color-accessible-gray-rgb))",
+   "--color-placeholder": "rgb(var(--color-placeholder-rgb))",
+   "--color-text-muted": "rgb(var(--color-text-muted-rgb))",
+   "--color-text-muted-inverted": "rgb(var(--color-text-muted-inverted-rgb))",
+   "--color-error-text": "rgb(var(--color-error-text-rgb))",
+   "--color-focus-outline-inverted": "rgb(var(--color-focus-outline-inverted-rgb))",
+   "--color-gray-disabled": "rgb(var(--color-gray-disabled-rgb))",
+   "--ratio-product": ".66",
+   "--ratio-product-page": ".66",
+   "--ratio-list-product": ".606",
+   "--ratio-landscape": ".5625",
+   "--ratio-portrait": ".75",
+   "--ratio-square": "1",
+   "--ratio-highlight": "1.25",
+   "--ratio-highlight-portrait": "1.5",
+   "--ratio-16-9": ".5625",
+   "--aspect-ratio-1-1": "1/1",
+   "--aspect-ratio-3-2": "3/2",
+   "--aspect-ratio-4-3": "4/3",
+   "--aspect-ratio-5-4": "5/4",
+   "--aspect-ratio-16-9": "16/9",
+   "--aspect-ratio-4-5": "4/5",
+   "--header-z-index": "9",
+   "--dialog-z-index": "12",
+   "--backdrop-z-index": "11",
+   "--backdrop-subnav-z-index": "7",
+   "--focus-outline": "2px solid var(--color-focused)",
+   "--focus-outline-offset": "2px",
+   "--focus-outline-inverted": "2px solid var(--color-focus-outline-inverted)",
+   "--motion-fast": ".12s",
+   "--motion-base": ".2s",
+   "--motion-slow": ".32s",
+   "--motion-stagger": "25ms",
+   "--ease-out": "cubic-bezier(.2, 0, 0, 1)",
+   "--ease-in": "cubic-bezier(.4, 0, 1, 1)",
+   "--ease-in-out": "cubic-bezier(.4, 0, .2, 1)",
+   "--ease-bounce": "cubic-bezier(.59, 1.72, .52, .88)",
+   "--easeOutQuart": "cubic-bezier(.165, .84, .44, 1)",
+   "--underline-offset": ".3em",
+   "--border-radius": ".2rem",
+   "--placeholder-display": "none",
+   "--opacity": ".35",
+   "--main-color": "#2C622C",
+   "--link-color": "#234923",
+   "--text-color": "#222",
+   "--hover-color": "#234923",
+   "--decline-color": "#f6f6f6",
+   "--decline-text": "#000",
+   "--decline-hover": "#dddddd",
+   "--footer-background": "#f6f6f6"
+  },
+  "textColors": [
+   [
+    "rgb(38, 38, 38)",
+    781
+   ],
+   [
+    "rgb(255, 255, 255)",
+    121
+   ],
+   [
+    "rgb(135, 135, 135)",
+    8
+   ],
+   [
+    "rgb(205, 210, 205)",
+    3
+   ],
+   [
+    "rgb(68, 68, 68)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgb(60, 76, 61)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    55
+   ],
+   [
+    "rgb(236, 236, 236)",
+    35
+   ],
+   [
+    "rgb(38, 38, 38)",
+    7
+   ],
+   [
+    "rgb(206, 206, 206)",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.55)",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.5)",
+    1
+   ],
+   [
+    "rgb(246, 246, 246)",
+    1
+   ],
+   [
+    "rgba(38, 38, 38, 0.3)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "suisseIntlMono 400",
+    507
+   ],
+   [
+    "suisseIntlMono 700",
+    268
+   ],
+   [
+    "suisseIntlMedium 500",
+    78
+   ],
+   [
+    "suisseIntlRegular 400",
+    41
+   ],
+   [
+    "suisseIntlSemiBold 400",
+    8
+   ],
+   [
+    "suisseIntlRegular 450",
+    5
+   ],
+   [
+    "suisseIntlMedium 600",
+    4
+   ],
+   [
+    "suisseIntlMono 500",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13.5px",
+    342
+   ],
+   [
+    "12px",
+    249
+   ],
+   [
+    "15px",
+    208
+   ],
+   [
+    "12.15px",
+    76
+   ],
+   [
+    "13px",
+    28
+   ],
+   [
+    "28px",
+    6
+   ],
+   [
+    "88px",
+    4
+   ],
+   [
+    "10.5px",
+    2
+   ],
+   [
+    "9.45px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "999px",
+    4
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Icebug Webshop – Largest selection of Icebug shoes | Icebug",
+  "lang": "en",
+  "description": "Swedish Icebug makes shoes with traction for all seasons. Run, hike, walk - no matter the conditions!",
+  "h1": [
+   "Warm and exceptionally grippy"
+  ],
+  "nav": [
+   "SHOE FINDER",
+   "HELP",
+   "Account",
+   "Continue shopping",
+   "FAQ",
+   "Shoe care",
+   "Privacy Policy",
+   "Shipping & Terms",
+   "Store Locator",
+   "Withdraw order",
+   "Create Return",
+   "Cookie Policy",
+   "Contact",
+   "About us"
+  ]
+ },
+ "fontsLoaded": [
+  "suisseIntlRegular 450",
+  "suisseIntlMedium 500",
+  "suisseIntlSemiBold 600",
+  "suisseIntlMono 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 2,
+  "libs": []
+ },
+ "pageHeight": 8984,
+ "mobilePageHeight": 9745,
+ "mobileOverflowX": false
+}

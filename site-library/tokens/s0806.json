@@ -1,0 +1,132 @@
+{
+ "id": "s0806",
+ "url": "https://www.behold.cam",
+ "capturedAt": "2026-12-11T05:44:47.906Z",
+ "finalUrl": "https://www.behold.cam/",
+ "tokens": {
+  "title": "Behold Cam-1 - The clever little wildlife camera",
+  "body": "rgb(18, 18, 18)",
+  "cssVars": {
+   "--font-instrument-sans": "\"Instrument Sans\",sans-serif",
+   "--primary-color": "#000",
+   "--secondary-color": "#fff",
+   "--accent-color": "#007aff",
+   "--behold-green": "#e9efe6",
+   "--dark-grey": "#666",
+   "--desktop-h2": "3rem",
+   "--desktop-h3": "1.3125rem",
+   "--desktop-reg": "1rem",
+   "--desktop-h2-line-height": "1.2",
+   "--desktop-line-height": "1.5",
+   "--mobile-h2": "1.75rem",
+   "--mobile-h3": "1.125rem",
+   "--mobile-reg": ".875rem",
+   "--mobile-line-height": "1.4",
+   "--space-xs": "8px",
+   "--space-sm": "16px",
+   "--space-md": "24px",
+   "--space-lg": "48px",
+   "--space-xl": "96px",
+   "--font-body": "1rem",
+   "--font-caption": ".875rem",
+   "--font-small": ".75rem",
+   "--font-price": "1.75rem",
+   "--font-specs-heading": ".8125rem",
+   "--font-example-header": "1.3125rem",
+   "--font-example-username": "1rem"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    11
+   ],
+   [
+    "rgb(184, 184, 184)",
+    6
+   ],
+   [
+    "rgb(102, 102, 102)",
+    3
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(18, 18, 18)",
+    9
+   ],
+   [
+    "rgb(233, 239, 230)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Instrument Sans 400",
+    21
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    5
+   ],
+   [
+    "42px",
+    5
+   ],
+   [
+    "18px",
+    4
+   ],
+   [
+    "14px",
+    4
+   ],
+   [
+    "9.6px",
+    1
+   ],
+   [
+    "26px",
+    1
+   ],
+   [
+    "10.4px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "56px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Behold Cam-1 - The clever little wildlife camera",
+  "lang": "en",
+  "description": "With automatic species detection and clear video, day and night — it does the waiting so you can enjoy the watching. Available to back on Kickstarter now.",
+  "h1": [
+   "The clever little\nwildlife camera"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Instrument Sans 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 5,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 3302,
+ "mobilePageHeight": 3530,
+ "mobileOverflowX": false
+}

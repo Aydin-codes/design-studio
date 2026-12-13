@@ -1,0 +1,207 @@
+{
+ "id": "s1283",
+ "url": "https://www.dataforwomen.ai",
+ "capturedAt": "2026-12-11T05:56:54.501Z",
+ "finalUrl": "https://www.dataforwomen.ai/",
+ "tokens": {
+  "title": "AthenaDAO’s Data & Wearables Report",
+  "body": "rgb(240, 240, 239)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    351
+   ],
+   [
+    "rgb(24, 22, 22)",
+    86
+   ],
+   [
+    "rgb(217, 173, 245)",
+    5
+   ],
+   [
+    "rgb(249, 233, 233)",
+    3
+   ],
+   [
+    "rgb(147, 66, 254)",
+    2
+   ],
+   [
+    "rgb(117, 15, 252)",
+    1
+   ],
+   [
+    "rgb(131, 37, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(224, 245, 102)",
+    33
+   ],
+   [
+    "rgb(233, 254, 185)",
+    24
+   ],
+   [
+    "rgb(217, 173, 245)",
+    20
+   ],
+   [
+    "rgb(240, 240, 239)",
+    17
+   ],
+   [
+    "rgb(184, 130, 255)",
+    11
+   ],
+   [
+    "rgb(233, 255, 150)",
+    7
+   ],
+   [
+    "rgb(147, 66, 254)",
+    3
+   ],
+   [
+    "rgba(224, 245, 102, 0.7)",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "Roboto:Regular 400",
+    309
+   ],
+   [
+    "Roboto:Medium 500",
+    58
+   ],
+   [
+    "Antic Didone:Regular 400",
+    52
+   ],
+   [
+    "Roboto:Italic 400",
+    11
+   ],
+   [
+    "Roboto:Bold 700",
+    9
+   ],
+   [
+    "Instrument Sans:Regular 400",
+    9
+   ],
+   [
+    "ui-sans-serif 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    287
+   ],
+   [
+    "38px",
+    39
+   ],
+   [
+    "28px",
+    24
+   ],
+   [
+    "64px",
+    21
+   ],
+   [
+    "40px",
+    16
+   ],
+   [
+    "20px",
+    15
+   ],
+   [
+    "18px",
+    12
+   ],
+   [
+    "27px",
+    11
+   ],
+   [
+    "105px",
+    8
+   ],
+   [
+    "12px",
+    7
+   ]
+  ],
+  "radii": [
+   [
+    "10px",
+    66
+   ],
+   [
+    "20px",
+    13
+   ],
+   [
+    "8px",
+    11
+   ],
+   [
+    "60px",
+    7
+   ],
+   [
+    "30px",
+    6
+   ],
+   [
+    "4px",
+    5
+   ],
+   [
+    "9999px",
+    5
+   ],
+   [
+    "70px",
+    3
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "AthenaDAO’s Data & Wearables Report",
+  "lang": "En",
+  "description": "AthenaDAO explores the future of data, wearables, women’s health, and AI. Discover Explore insights on biowearables, open vs closed data models, emerging consent-to-earn economy, an ethical data collection.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Roboto:Bold normal",
+  "Instrument Sans:Regular normal",
+  "Roboto:Italic normal italic",
+  "Roboto:Medium normal",
+  "Antic Didone:Regular normal",
+  "Roboto:Regular normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 30030,
+ "mobilePageHeight": 45699,
+ "mobileOverflowX": false
+}

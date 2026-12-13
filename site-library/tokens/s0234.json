@@ -1,0 +1,117 @@
+{
+ "id": "s0234",
+ "url": "https://www.blond.cc",
+ "capturedAt": "2026-12-11T05:31:38.018Z",
+ "finalUrl": "https://www.blond.cc/",
+ "tokens": {
+  "title": "BLOND — Industrial Design and Product Design",
+  "body": "rgb(249, 249, 249)",
+  "cssVars": {
+   "--font-monument": "'monumentGrotesk', 'monumentGrotesk Fallback'",
+   "--sticky-top": "calc(var(--header-height,90px) + 20px)",
+   "--yellow": "#e9fe79",
+   "--yellow-60": "#e9fe7999",
+   "--ink": "#1d1717",
+   "--text-primary": "#1d1717",
+   "--text-secondary": "#1d171780",
+   "--text-tertiary": "#1d171740",
+   "--background": "#f9f9f9",
+   "--toggle-grey": "#d4d4d499",
+   "--toggle-grey-active": "#d4d4d4b3",
+   "--tag-grey": "#f9f9f9cc",
+   "--project-scrim": "#0003"
+  },
+  "textColors": [
+   [
+    "rgb(29, 23, 23)",
+    128
+   ],
+   [
+    "rgba(29, 23, 23, 0.5)",
+    31
+   ],
+   [
+    "rgb(249, 249, 249)",
+    24
+   ],
+   [
+    "oklab(0.211876 0.00920808 0.00298268 / 0.5)",
+    18
+   ],
+   [
+    "rgba(249, 249, 249, 0.8)",
+    12
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(249, 249, 249, 0.8)",
+    33
+   ],
+   [
+    "rgb(233, 254, 121)",
+    2
+   ],
+   [
+    "rgb(249, 249, 249)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "monumentGrotesk 500",
+    213
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    202
+   ],
+   [
+    "30px",
+    10
+   ],
+   [
+    "10px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "10px",
+    34
+   ],
+   [
+    "5px",
+    30
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "BLOND — Industrial Design and Product Design",
+  "lang": "en",
+  "description": "London Industrial Design agency BLOND. Design Consulting, Branding, UX UI, Packaging. Ranked top product design consultancy Red Dot Awards.",
+  "h1": [
+   "BLOND — Award-Winning London Industrial Design & Product Consultancy"
+  ],
+  "nav": [
+   "Work",
+   "Office"
+  ]
+ },
+ "fontsLoaded": [
+  "monumentGrotesk 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 2,
+  "libs": []
+ },
+ "pageHeight": 18045,
+ "mobilePageHeight": 11132,
+ "mobileOverflowX": false
+}

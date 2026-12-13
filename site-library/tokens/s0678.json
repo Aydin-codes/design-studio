@@ -1,0 +1,160 @@
+{
+ "id": "s0678",
+ "url": "https://annajona.is",
+ "capturedAt": "2026-12-11T05:41:49.176Z",
+ "finalUrl": "https://www.annajona.is/",
+ "tokens": {
+  "title": "Anna Jóna : Restaurant, bar, cinema.",
+  "body": "rgb(252, 225, 227)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(219, 64, 79)",
+    48
+   ],
+   [
+    "rgb(255, 255, 255)",
+    4
+   ],
+   [
+    "rgb(252, 225, 227)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(219, 64, 79, 0.5)",
+    46
+   ],
+   [
+    "rgb(252, 225, 227)",
+    38
+   ],
+   [
+    "rgb(219, 64, 79)",
+    26
+   ],
+   [
+    "rgb(255, 255, 255)",
+    16
+   ],
+   [
+    "rgb(250, 229, 230)",
+    4
+   ],
+   [
+    "rgb(14, 23, 54)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "Sansita 700",
+    52
+   ],
+   [
+    "Nunito Sans 400",
+    2
+   ],
+   [
+    "Nunito Sans 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "69.84px",
+    26
+   ],
+   [
+    "38.736px",
+    12
+   ],
+   [
+    "49.104px",
+    8
+   ],
+   [
+    "28.368px",
+    6
+   ],
+   [
+    "10px",
+    1
+   ],
+   [
+    "24.912px",
+    1
+   ],
+   [
+    "18px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "0px 90px 0px 0px",
+    9
+   ],
+   [
+    "90px 0px 0px",
+    8
+   ],
+   [
+    "0px 0px 0px 90px",
+    8
+   ],
+   [
+    "0px 0px 90px",
+    8
+   ],
+   [
+    "0px 0px 90px 90px",
+    3
+   ],
+   [
+    "90px 90px 0px 0px",
+    2
+   ],
+   [
+    "2.7px",
+    2
+   ],
+   [
+    "92px 0px 0px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Anna Jóna : Restaurant, bar, cinema.",
+  "lang": "en-US",
+  "description": "Explore the heartfelt tribute to Anna Jóna, a unique restaurant and cinema in Reykjavík honoring an exceptional mother and artist, with memories of warmth and creativity that linger on.",
+  "h1": [
+   "Anna Jóna has been closed.",
+   "“One of the most beautiful restaurant I have ever been to.”",
+   "Including purdy bathrooms.Including purdy bathrooms.Including purdy bathrooms.Including purdy bathrooms.Including purdy bathrooms.Including purdy bathrooms.\nIncluding purdy bathrooms."
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Sansita 700",
+  "Nunito Sans 700",
+  "Nunito Sans 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 6,
+  "canvas": 0,
+  "video": 2,
+  "libs": []
+ },
+ "pageHeight": 46050,
+ "mobilePageHeight": 35124,
+ "mobileOverflowX": false
+}

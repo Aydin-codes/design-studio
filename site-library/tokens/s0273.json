@@ -1,0 +1,158 @@
+{
+ "id": "s0273",
+ "url": "https://elliott.mangham.dev",
+ "capturedAt": "2026-12-11T05:32:33.585Z",
+ "finalUrl": "https://elliott.mangham.dev/",
+ "tokens": {
+  "title": "Elliott Mangham — Founder & Technical Director, Code Resolution®",
+  "body": "rgb(18, 18, 18)",
+  "cssVars": {
+   "--base-color": "#fff",
+   "--base-background-color": "#121212",
+   "--base-font-size": "16px",
+   "--base-line-height": "1.2em",
+   "--family-primary": "\"Neue Montreal\", -apple-system, BlinkMacSystemFont, avenir next, avenir, segoe ui, helvetica neue, helvetica, Cantarell, Ubuntu, roboto, noto, arial, sans-serif",
+   "--family-secondary": "\"Roobert Mono\", Menlo, Consolas, Monaco, Liberation Mono, Lucida Console, monospace",
+   "--accent-color": "#5e2bff",
+   "--padding": "12px"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    268
+   ],
+   [
+    "rgba(255, 255, 255, 0.8)",
+    15
+   ],
+   [
+    "rgba(255, 255, 255, 0.4)",
+    5
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(255, 255, 255, 0.1)",
+    36
+   ],
+   [
+    "rgba(255, 255, 255, 0.2)",
+    3
+   ],
+   [
+    "rgba(18, 18, 18, 0.7)",
+    2
+   ],
+   [
+    "rgb(94, 43, 255)",
+    1
+   ],
+   [
+    "rgba(18, 18, 18, 0.6)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.8)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Roobert Mono 400",
+    207
+   ],
+   [
+    "Neue Montreal 500",
+    71
+   ],
+   [
+    "Neue Montreal 400",
+    7
+   ],
+   [
+    "Roobert Mono 700",
+    2
+   ],
+   [
+    "Roobert Mono 600",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "11px",
+    159
+   ],
+   [
+    "30px",
+    68
+   ],
+   [
+    "13px",
+    54
+   ],
+   [
+    "12px",
+    4
+   ],
+   [
+    "24px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    108
+   ],
+   [
+    "4px",
+    2
+   ],
+   [
+    "550px",
+    2
+   ],
+   [
+    "30px",
+    1
+   ],
+   [
+    "800px",
+    1
+   ],
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Elliott Mangham — Founder & Technical Director, Code Resolution®",
+  "lang": "en",
+  "description": "Founder & Technical Director at Code Resolution®, an engineering-led studio building WordPress, web apps and AI agents. 24x Site of the Day winner, working with Disney, Universal Music, and leading agencies worldwide.",
+  "h1": [
+   "Elliott Mangham"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Neue Montreal 400",
+  "Roobert Mono 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 5,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 3600,
+ "mobilePageHeight": 939,
+ "mobileOverflowX": false
+}

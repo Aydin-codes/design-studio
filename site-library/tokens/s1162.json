@@ -1,0 +1,181 @@
+{
+ "id": "s1162",
+ "url": "https://www.urologie-chromecki.at",
+ "capturedAt": "2026-12-11T05:53:24.596Z",
+ "finalUrl": "https://www.urologie-chromecki.at/",
+ "tokens": {
+  "title": "Home | Ordination Chromecki Jesche-Chromecki",
+  "body": "rgb(232, 235, 237)",
+  "cssVars": {
+   "--swiper-theme-color": "#007aff",
+   "--chakra-vh": "100vh"
+  },
+  "textColors": [
+   [
+    "rgb(26, 32, 44)",
+    67
+   ],
+   [
+    "rgb(0, 0, 0)",
+    56
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(232, 234, 237)",
+    20
+   ],
+   [
+    "rgb(255, 255, 255)",
+    18
+   ],
+   [
+    "rgb(245, 245, 245)",
+    12
+   ],
+   [
+    "rgb(0, 0, 0)",
+    8
+   ],
+   [
+    "rgb(232, 235, 237)",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0.1)",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.5)",
+    2
+   ],
+   [
+    "rgb(229, 227, 223)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "-apple-system 400",
+    87
+   ],
+   [
+    "Google Sans Text 400",
+    20
+   ],
+   [
+    "Roboto 400",
+    12
+   ],
+   [
+    "-apple-system 700",
+    6
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    81
+   ],
+   [
+    "18px",
+    20
+   ],
+   [
+    "10px",
+    10
+   ],
+   [
+    "36px",
+    4
+   ],
+   [
+    "14px",
+    3
+   ],
+   [
+    "20px",
+    2
+   ],
+   [
+    "21px",
+    2
+   ],
+   [
+    "11px",
+    2
+   ],
+   [
+    "48px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "20px",
+    31
+   ],
+   [
+    "2px",
+    22
+   ],
+   [
+    "50%",
+    14
+   ],
+   [
+    "10px",
+    4
+   ],
+   [
+    "30px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.3) 0px 1px 4px -1px",
+    16
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Google+Sans:400,500,700|Google+Sans+Text:400,500,700&lang=de",
+   "https://fonts.googleapis.com/css?family=Google+Sans+Text:400&text=%E2%86%90%E2%86%92%E2%86%91%E2%86%93&lang=de",
+   "https://www.urologie-chromecki.at/static/webfonts/s/inter/v18/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfAZ9hiA.woff2",
+   "https://www.urologie-chromecki.at/static/webfonts/s/inter/v18/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYAZ9hiA.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Home | Ordination Chromecki Jesche-Chromecki",
+  "lang": "",
+  "description": "Willkommen bei Dr. Johanna Jesche-Chromecki und Priv. Doz. Dr. Thomas Chromecki, Fachärzte für Urologie und Andrologie in Fürstenfeld und Voitsberg.",
+  "h1": [],
+  "nav": [
+   "Home",
+   "Leistungen",
+   "Über Uns",
+   "Home",
+   "Leistungen",
+   "Über Uns",
+   "+43 338 252374",
+   "Ordination Söding",
+   "+43 3137 50300"
+  ]
+ },
+ "fontsLoaded": [
+  "Roboto 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 6136,
+ "mobilePageHeight": 4993,
+ "mobileOverflowX": false
+}

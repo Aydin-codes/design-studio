@@ -1,0 +1,107 @@
+{
+ "id": "s0553",
+ "url": "http://www.2016.promo",
+ "capturedAt": "2026-12-11T05:39:21.224Z",
+ "finalUrl": "http://www.2016.promo/",
+ "tokens": {
+  "title": "a big list of good news from 2016",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    144
+   ],
+   [
+    "rgb(253, 190, 61)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    5
+   ],
+   [
+    "rgb(255, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Helvetica Neue 500",
+    143
+   ],
+   [
+    "Material Icons 400",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "56px",
+    111
+   ],
+   [
+    "24px",
+    33
+   ],
+   [
+    "36px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "3px",
+    113
+   ],
+   [
+    "2px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/icon?family=Material+Icons"
+  ]
+ },
+ "meta": {
+  "title": "a big list of good news from 2016",
+  "lang": "en-US",
+  "description": "A big list of all the good news headlines from the year 2016",
+  "h1": [
+   "Zimbabwe's Constitutional Court Outlaws Child Marriages Bill Gates and UK government pledge $4 billion to combat malaria Historic low number of guinea worm cases reported Syria achieves polio milestone Alabama scientist, one of nation's few black female physicists, breaks ground in cancer research",
+   "Historic deal to protect Canada rainforest from logging Peru, Bolivia Sign $500 Million Deal To Preserve Lake Titicaca Public smoking bans have improved health in 21 nations New weapon in war on rabies: mobile phones $100 million initiative to curb violence against indigenous women Big decline in the black incarceration rate Global manatee population is no longer endangered Wild Atlantic salmon return to the Connecticut River Leonardo DiCaprio finally wins an Oscar",
+   "Obama bans oil drilling along Atlantic seaboard Russia’s Infant Mortality Rate Down, Life Expectancy Increasing Myanmar swears in first elected civilian president in 50 years Recovery of Yellowstone grizzly bears reaches a milestone SeaWorld Agrees To End Captive Breeding Of Killer Whales"
+  ],
+  "nav": [
+   "☺",
+   "January",
+   "February",
+   "March",
+   "April",
+   "May",
+   "June",
+   "July",
+   "August",
+   "September",
+   "October",
+   "November",
+   "December",
+   ""
+  ]
+ },
+ "fontsLoaded": [
+  "Material Icons 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 3,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 18662,
+ "mobilePageHeight": 14733,
+ "mobileOverflowX": false
+}

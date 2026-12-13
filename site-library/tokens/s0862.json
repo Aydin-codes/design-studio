@@ -1,0 +1,204 @@
+{
+ "id": "s0862",
+ "url": "https://montreal.mutek.org",
+ "capturedAt": "2026-12-11T05:46:16.407Z",
+ "finalUrl": "https://montreal.mutek.org/",
+ "tokens": {
+  "title": "MUTEK Montréal | Electronic Music & Digital Arts Festival",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--swiper-theme-color": "#007aff",
+   "--swiper-navigation-size": "44px",
+   "--primary-color": "#E73B24",
+   "--secondary-color": "#D8FD50",
+   "--primary-color-org": "#d8fd50"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    116
+   ],
+   [
+    "rgb(22, 26, 29)",
+    58
+   ],
+   [
+    "rgb(0, 0, 0)",
+    35
+   ],
+   [
+    "rgb(245, 245, 245)",
+    34
+   ],
+   [
+    "rgb(0, 0, 238)",
+    28
+   ],
+   [
+    "rgb(153, 153, 153)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(22, 26, 29)",
+    99
+   ],
+   [
+    "rgb(255, 255, 255)",
+    28
+   ],
+   [
+    "rgb(245, 245, 245)",
+    23
+   ],
+   [
+    "rgb(235, 87, 41)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Plain-Regular 300",
+    103
+   ],
+   [
+    "Plain-Regular 600",
+    41
+   ],
+   [
+    "Helmet 400",
+    40
+   ],
+   [
+    "Plain-Regular 400",
+    38
+   ],
+   [
+    "Plain-Medium 300",
+    19
+   ],
+   [
+    "Plain-Medium 500",
+    17
+   ],
+   [
+    "Plain-Light 100",
+    14
+   ],
+   [
+    "Arial 400",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18px",
+    49
+   ],
+   [
+    "16px",
+    42
+   ],
+   [
+    "56px",
+    32
+   ],
+   [
+    "15.84px",
+    28
+   ],
+   [
+    "13px",
+    26
+   ],
+   [
+    "12px",
+    23
+   ],
+   [
+    "15px",
+    21
+   ],
+   [
+    "140px",
+    14
+   ],
+   [
+    "40px",
+    11
+   ],
+   [
+    "24px",
+    11
+   ]
+  ],
+  "radii": [
+   [
+    "100%",
+    24
+   ],
+   [
+    "50%",
+    1
+   ],
+   [
+    "2px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.axept.io/fonts.googleapis.com/css?family=Source%20Sans%203:regular,500,600,700&display=swap&ax-prefix=Axeptio%20"
+  ]
+ },
+ "meta": {
+  "title": "MUTEK Montréal | Electronic Music & Digital Arts Festival",
+  "lang": "en",
+  "description": "Edition 28, from August 24 to 29, 2027. MUTEK is a Montréal-based festival dedicated to the promotion of electronic music and the digital arts.",
+  "h1": [
+   "MUTEK 2026 merch is online!",
+   "Ticketing: End-of-Year Offers",
+   "MUTEK Montréal Edition 28"
+  ],
+  "nav": [
+   "Search",
+   "EN",
+   "FR",
+   "Festival",
+   "Forum",
+   "Market",
+   "Village Numérique",
+   "News",
+   "Events",
+   "Store",
+   "About",
+   "Tickets",
+   "Search",
+   "EN"
+  ]
+ },
+ "fontsLoaded": [
+  "Plain-Light 400",
+  "Plain-Medium 400",
+  "Plain-Regular 400",
+  "Axeptio CJK Fallback 100 900",
+  "Axeptio Source Sans 3 400",
+  "Axeptio Source Sans 3 500",
+  "Axeptio Source Sans 3 600",
+  "Axeptio Source Sans 3 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 0,
+  "libs": [
+   "gsap",
+   "THREE",
+   "Swiper"
+  ]
+ },
+ "pageHeight": 4226,
+ "mobilePageHeight": 5285,
+ "mobileOverflowX": false
+}

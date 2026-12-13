@@ -1,0 +1,115 @@
+{
+ "id": "s0908",
+ "url": "https://showandtellpresents.com",
+ "capturedAt": "2026-12-11T05:47:15.159Z",
+ "finalUrl": "https://showandtellpresents.com/",
+ "tokens": {
+  "title": "Home - Show And Tell: Promoting live comedy shows across the UK & North America",
+  "body": "rgb(255, 255, 153)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(27, 15, 55)",
+    10
+   ],
+   [
+    "rgb(255, 255, 153)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 153)",
+    1
+   ],
+   [
+    "rgb(27, 15, 55)",
+    1
+   ],
+   [
+    "rgb(26, 174, 122)",
+    1
+   ],
+   [
+    "rgb(246, 170, 159)",
+    1
+   ],
+   [
+    "rgb(0, 109, 255)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Raisonne 400",
+    9
+   ],
+   [
+    "freight-text-pro 400",
+    1
+   ],
+   [
+    "cursive 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "26.6667px",
+    4
+   ],
+   [
+    "28.6667px",
+    3
+   ],
+   [
+    "23.3333px",
+    2
+   ],
+   [
+    "17.3333px",
+    1
+   ],
+   [
+    "20px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Home - Show And Tell: Promoting live comedy shows across the UK & North America",
+  "lang": "en",
+  "description": "Discover live comedy shows across the UK & North America. Browse Show And Tell Productions tour dates and buy tickets today.",
+  "h1": [
+   "Show And Tell: Promoting live comedy shows across the UK & North America"
+  ],
+  "nav": [
+   "Show And Tell",
+   "Menu",
+   "What’s On",
+   "About",
+   "Archive",
+   "Shop"
+  ]
+ },
+ "fontsLoaded": [
+  "freight-text-pro 400",
+  "Raisonne 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

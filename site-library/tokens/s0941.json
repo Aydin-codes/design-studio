@@ -1,0 +1,94 @@
+{
+ "id": "s0941",
+ "url": "https://ordernchaos.aiziza.com",
+ "capturedAt": "2026-12-11T05:48:07.442Z",
+ "finalUrl": "https://ordernchaos.aiziza.com/",
+ "tokens": {
+  "title": "Order & Chaos",
+  "body": "rgb(254, 254, 254)",
+  "cssVars": {
+   "--size-unit": "16",
+   "--size-container-ideal": "1920",
+   "--size-container-min": "992",
+   "--size-container-max": "1920",
+   "--size-container": "clamp(var(--size-container-min),100vw,var(--size-container-max))",
+   "--size-font": "calc(var(--size-container) / (var(--size-container-ideal) / var(--size-unit)))"
+  },
+  "textColors": [
+   [
+    "rgb(28, 28, 30)",
+    81
+   ],
+   [
+    "rgb(254, 254, 254)",
+    5
+   ],
+   [
+    "rgb(136, 136, 136)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(254, 254, 254)",
+    81
+   ],
+   [
+    "rgb(28, 28, 30)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "ppNeueMontreal 500",
+    88
+   ],
+   [
+    "ppNeueMontreal 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18px",
+    82
+   ],
+   [
+    "32px",
+    6
+   ],
+   [
+    "12px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "32px",
+    6
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Order & Chaos",
+  "lang": "en",
+  "description": "Order & Chaos is a series of experimental layout & design works curated to push the bounds of minimalism.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "ppNeueMontreal 400",
+  "ppNeueMontreal 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

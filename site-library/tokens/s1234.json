@@ -1,0 +1,517 @@
+{
+ "id": "s1234",
+ "url": "https://www.typeform.com",
+ "capturedAt": "2026-12-11T05:55:22.696Z",
+ "finalUrl": "https://www.typeform.com/",
+ "tokens": {
+  "title": "Form Builder with AI Automation | Typeform",
+  "body": "rgb(250, 249, 251)",
+  "cssVars": {
+   "--tokens--surfaces--background-idle": "var(--_colour-primitives---primitives--neutral--25)",
+   "--_typography---paragraph-md-font": "\"Twklausanne 400\", Arial, sans-serif",
+   "--tokens--text-colour--text-colour-primary": "var(--_colour-primitives---primitives--neutral--1000)",
+   "--_typography---paragraph-md-line-height": "1.3em",
+   "--_typography---paragraph-md-size": "1.25rem",
+   "--_size-and-spacing---primitives--section-spacing--margin": "var(--_size-and-spacing---primitives--spacers--300)",
+   "--_size-and-spacing---primitives--section-spacing--gutter": "var(--_size-and-spacing---primitives--spacers--200)",
+   "--_size-and-spacing---primitives--spacers--400": "4rem",
+   "--_size-and-spacing---primitives--spacers--250": "2.5rem",
+   "--_size-and-spacing---primitives--spacers--500": "5rem",
+   "--_size-and-spacing---primitives--spacers--300": "3rem",
+   "--tokens--border--border-primary": "var(--_colour-primitives---primitives--neutral--200)",
+   "--tokens--text-colour--text-colour-secondary": "var(--_colour-primitives---primitives--neutral--700)",
+   "--_typography---heading-two-font": "Tobias, \"Times New Roman\", sans-serif",
+   "--_typography---heading-two-size": "4rem",
+   "--_typography---heading-two-line-height": "1.1em",
+   "--_typography---heading-two-letter-spacing": "-2px",
+   "--_typography---primitives--headings--size-2-size": "2.25rem",
+   "--_typography---primitives--headings--size-2-lh": "1.1em",
+   "--_typography---primitives--headings--size-2-ls": "-.02em",
+   "--_typography---eyebrow-font": "\"Twklausanne 600\", Arial, sans-serif",
+   "--tokens--text-colour--eyebrow-colour": "var(--_colour-primitives---primitives--purple--600)",
+   "--_typography---eyebrow-size": ".875rem",
+   "--_typography---eyebrow-line-height": "1.2em",
+   "--_typography---eyebrow-letter-spacing": "0px",
+   "--_size-and-spacing---tokens--corner-radius--sm": ".75rem",
+   "--tokens--button--primary-bg-idle": "var(--_colour-primitives---primitives--neutral--1000)",
+   "--tokens--button--primary-text": "var(--_colour-primitives---primitives--neutral--25)",
+   "--tokens--button--secondary-bg-idle": "var(--_colour-primitives---primitives--neutral--25)",
+   "--tokens--button--primary-bg-hover": "var(--_colour-primitives---primitives--neutral--800)",
+   "--_colour-primitives---primitives--neutral--1000": "#2a222b",
+   "--_colour-primitives---primitives--neutral--100": "#eeecee",
+   "--tokens--tag--tag-bg-idle": "transparent",
+   "--tokens--button--secondary-text": "var(--_colour-primitives---primitives--neutral--1000)",
+   "--tokens--button--tertiary-idle": "var(--_colour-primitives---primitives--neutral--1000)",
+   "--_colour-primitives---primitives--purple--800": "#753a88",
+   "--tokens--button--secondary-border": "var(--_colour-primitives---primitives--neutral--1000)",
+   "--tokens--button--secondary-bg-hover": "var(--_colour-primitives---primitives--neutral--100)",
+   "--_typography---action-text-md-font": "\"Twklausanne 500\", Arial, sans-serif",
+   "--_typography---action-text-sm-size": "1rem",
+   "--_typography---action-text-sm-line-height": "1.3em",
+   "--_typography---action-text-sm-letter-spacing": "0px",
+   "--tokens--button--tertiary-hover": "var(--_colour-primitives---primitives--purple--600)",
+   "--_colour-primitives---primitives--neutral--700": "#655d67",
+   "--_colour-primitives---primitives--neutral--200": "#e5e1e5",
+   "--_colour-primitives---primitives--neutral--900": "#3e3040",
+   "--_colour-primitives---primitives--neutral--50": "#f5f3f6",
+   "--_colour-primitives---primitives--purple--700": "#9454ab",
+   "--tokens--surfaces--invert-idle": "var(--_colour-primitives---primitives--neutral--1000)",
+   "--tokens--text-colour--text-colour-invert": "var(--_colour-primitives---primitives--neutral--25)",
+   "--_typography---paragraph-xs-size": ".875rem",
+   "--_typography---paragraph-xs-line-height": "1.3em",
+   "--_typography---paragraph-xs-letter-spacing": "0px",
+   "--_typography---paragraph-xs-bold-font": "\"Twklausanne 600\", Arial, sans-serif",
+   "--_size-and-spacing---primitives--section-spacing--section-padding-medium": "var(--_size-and-spacing---primitives--spacers--300)",
+   "--_size-and-spacing---primitives--section-spacing--section-padding-small": "var(--_size-and-spacing---primitives--spacers--200)",
+   "--_size-and-spacing---primitives--section-spacing--section-padding-large": "var(--_size-and-spacing---primitives--spacers--500)",
+   "--_size-and-spacing---primitives--section-spacing--section-vertical-spacing-medium": "var(--_size-and-spacing---primitives--spacers--300)",
+   "--_size-and-spacing---primitives--section-spacing--section-vertical-spacing-large": "var(--_size-and-spacing---primitives--spacers--400)",
+   "--_typography---heading-one-font": "Tobias, \"Times New Roman\", sans-serif",
+   "--_typography---heading-one-size": "4.5rem",
+   "--_typography---heading-one-line-height": "1em",
+   "--_typography---heading-display-letter-spacing": "-1px",
+   "--_typography---primitives--headings--size-3-size": "3rem",
+   "--_typography---primitives--headings--size-3-lh": "1.1em",
+   "--_typography---primitives--headings--size-3-ls": "-.02em",
+   "--_typography---paragraph-md-letter-spacing": "0px",
+   "--_typography---paragraph-md-bold-font": "\"Twklausanne 500\", Arial, sans-serif",
+   "--_typography---heading-display-font": "Tobias, \"Times New Roman\", sans-serif",
+   "--_typography---heading-display-size": "5rem",
+   "--_typography---heading-display-line-height": "1em",
+   "--_typography---paragraph-sm-size": "1rem",
+   "--_typography---paragraph-sm-line-height": "1.3em",
+   "--_typography---paragraph-sm-letter-spacing": "0px",
+   "--_typography---paragraph-sm-bold-font": "\"Twklausanne 600\", Arial, sans-serif",
+   "--_colour-primitives---get-real--500": "#b66dd5",
+   "--_typography---heading-four-font": "\"Twklausanne 400\", Arial, sans-serif",
+   "--_typography---heading-four-size": "2.25rem",
+   "--_typography---heading-four-line-height": "1.15em",
+   "--_typography---heading-four-letter-spacing": "0px",
+   "--_typography---primitives--headings--size-0-size": "1.5rem",
+   "--_typography---primitives--headings--size-0-lh": "1.2em",
+   "--_typography---primitives--headings--size-0-ls": "-.01em",
+   "--_size-and-spacing---primitives--spacers--150": "1.5rem",
+   "--_typography---heading-six-font": "\"Twklausanne 500\", Arial, sans-serif",
+   "--_typography---heading-six-size": "1.5rem",
+   "--_typography---heading-six-line-height": "1.15em",
+   "--_typography---heading-six-letter-spacing": "0px",
+   "--_size-and-spacing---primitives--spacers--100": "1rem",
+   "--_typography---primitives--headings--size-1-size": "1.875rem",
+   "--_typography---primitives--headings--size-1-lh": "1.2em",
+   "--_typography---primitives--headings--size-1-ls": "-.01em",
+   "--_size-and-spacing---tokens--corner-radius--md": "1.5rem",
+   "--_size-and-spacing---tokens--corner-radius--xl": "5rem",
+   "--tokens--surfaces--foreground-idle": "white",
+   "--tokens--surfaces--foreground-hover": "var(--_colour-primitives---primitives--neutral--50)",
+   "--_size-and-spacing---primitives--spacers--075": ".75rem",
+   "--_size-and-spacing---primitives--spacers--050": ".5rem",
+   "--_typography---heading-three-font": "\"Twklausanne 350\", Arial, sans-serif",
+   "--_typography---heading-three-size": "3rem",
+   "--_typography---heading-three-line-height": "1.1em",
+   "--_typography---heading-three-letter-spacing": "0px",
+   "--_size-and-spacing---primitives--spacers--200": "2rem",
+   "--_colour-primitives---primitives--purple--100": "#f9f2fd",
+   "--_size-and-spacing---primitives--spacers--125": "1.25rem",
+   "--tokens--text-colour--text-colour-highlight": "var(--_colour-primitives---primitives--purple--700)",
+   "--_colour-primitives---primitives--purple--300": "#eccffa",
+   "--_size-and-spacing---tokens--corner-radius--full": "1000rem",
+   "--tokens--surfaces--background-hover": "var(--_colour-primitives---primitives--neutral--50)",
+   "--_colour-primitives---primitives--neutral--300": "#d4d1d5",
+   "--_size-and-spacing---tokens--corner-radius--xs": ".25rem",
+   "--tokens--surfaces--background-active": "var(--_colour-primitives---primitives--neutral--50)",
+   "--tokens--tag--tag-border": "var(--_colour-primitives---primitives--neutral--1000)",
+   "--tokens--tag--tag-bg-hover": "var(--_colour-primitives---primitives--neutral--100)",
+   "--tokens--tag--tag-bg-active": "var(--_colour-primitives---primitives--neutral--1000)",
+   "--tokens--tag--tag-text-active": "var(--_colour-primitives---primitives--neutral--25)",
+   "--_size-and-spacing---primitives--section-spacing--section-vertical-spacing-small": "var(--_size-and-spacing---primitives--spacers--150)",
+   "--_colour-primitives---primitives--neutral--25": "#faf9fb",
+   "--_size-and-spacing---primitives--spacers--025": ".25rem",
+   "--_colour-primitives---primitives--purple--600": "#a25fba",
+   "--_colour-primitives---primitives--yellow--200": "#fcf0ca",
+   "--_colour-primitives---primitives--red--600": "#ce5d55",
+   "--_colour-primitives---primitives--red--100": "#faf0f0",
+   "--_typography---primitives--headings--size-4-ls": "-.02em",
+   "--_colour-primitives---get-real--600": "#b96dd5",
+   "--_colour-primitives---primitives--green--700": "#457d4e",
+   "--_colour-primitives---primitives--green--50": "#f9fbf7",
+   "--_colour-primitives---primitives--green--400": "#97da90",
+   "--_colour-primitives---get-real--700": "#a057bb",
+   "--_colour-primitives---primitives--neutral--600": "#837a85",
+   "--_typography---heading-five-font": "\"Twklausanne 500\", Arial, sans-serif",
+   "--_colour-primitives---get-real--800": "#580273",
+   "--_colour-primitives---primitives--yellow--300": "#fbe19d",
+   "--_colour-primitives---primitives--green--300": "#c4e3ba",
+   "--_colour-primitives---primitives--blue--300": "#bdddf9",
+   "--_colour-primitives---primitives--lavender--300": "#ddd6fa",
+   "--_colour-primitives---primitives--purple--200": "#f7edfc",
+   "--_colour-primitives---primitives--lavender--200": "#ece9fb",
+   "--_colour-primitives---primitives--green--200": "#e7f2e4",
+   "--_colour-primitives---primitives--blue--200": "#e2f0fe",
+   "--_colour-primitives---primitives--blue--25": "#fafcff",
+   "--_colour-primitives---primitives--purple--500": "#b66dd5",
+   "--_colour-primitives---primitives--purple--50": "#fcf9fd",
+   "--_colour-primitives---get-real--400": "#f3e4fb",
+   "--_colour-primitives---primitives--lavender--100": "#f2f1fe",
+   "--_colour-primitives---primitives--purple--400": "#ddb7f0",
+   "--_typography---primitives--headings--size-6-size": "7rem",
+   "--_colour-primitives---primitives--lavender--25": "#fbfafe",
+   "--_typography---heading-five-size": "1.875rem",
+   "--_typography---heading-five-line-height": "1.15em",
+   "--_typography---heading-five-letter-spacing": "0px",
+   "--_typography---paragraph-lg-font": "\"Twklausanne 350\", Arial, sans-serif",
+   "--_typography---paragraph-xxs-font": "\"Twklausanne 400\", Arial, sans-serif",
+   "--_typography---paragraph-xxs-size": ".75rem",
+   "--_typography---paragraph-xxs-line-height": "1.3em",
+   "--_typography---paragraph-xxs-letter-spacing": "0px",
+   "--_typography---paragraph-xxs-bold-font": "\"Twklausanne 600\", Arial, sans-serif",
+   "--_typography---paragraph-lg-size": "1.5rem",
+   "--_typography---paragraph-lg-line-height": "1.3em",
+   "--_typography---paragraph-lg-letter-spacing": "0px",
+   "--_typography---paragraph-lg-bold-font": "\"Twklausanne 500\", Arial, sans-serif",
+   "--_typography---heading-one-letter-spacing": "-2px",
+   "--_size-and-spacing---primitives--section-spacing--section-padding-xlarge": "7.5rem",
+   "--tokens--surfaces--highlight-idle": "white",
+   "--_typography---paragraph-sm-font": "\"Twklausanne 400\", Arial, sans-serif",
+   "--_colour-primitives---primitives--neutral--400": "#c5c0c6",
+   "--_size-and-spacing---max-width--large": "96rem",
+   "--_typography---paragraph-xs-font": "\"Twklausanne 400\", Arial, sans-serif",
+   "--_colour-primitives---primitives--purple--900": "#5c2e6b",
+   "--tag--bg-colour-1": "var(--tokens--surfaces--invert-idle)",
+   "--tag--text-colour": "var(--_colour-primitives---primitives--purple--100)",
+   "--tag--bg-colour-2": "var(--tokens--surfaces--invert-idle)",
+   "--tag--shadow-colour": "transparent",
+   "--_colour-primitives---primitives--neutral--800": "#564b58",
+   "--_colour-primitives---primitives--neutral--500": "#a49da6",
+   "--_size-and-spacing---primitives--spacers--0125": ".125rem",
+   "--_typography---action-text-xs-size": ".875rem",
+   "--_typography---action-text-md-size": "1.25rem",
+   "--tokens--surfaces--background-idle<deleted|variable-1058f885-1300-594a-f9d5-ca0b84220ea5>": "var(--primitives--neutral--25\\<deleted\\|variable-ac3fe6d4-2936-6c34-8db6-4a7aeedd2cd3\\>)",
+   "--tokens--text-colour--text-colour-highlight<deleted|variable-cfe1b73d-b606-5d71-99f9-740d6da6646b>": "var(--primitives--purple--600\\<deleted\\|variable-19eebf29-d1a6-885f-3815-1975c0bb4fb9\\>)",
+   "--tokens--text-colour--text-colour-secondary<deleted|variable-aa9067dd-8105-1acf-81dd-97bca96a209d>": "var(--primitives--neutral--700\\<deleted\\|variable-48fe01b8-2b44-db9b-1872-f53a996f3e7e\\>)",
+   "--tokens--text-colour--text-colour-primary<deleted|variable-02aac05a-57f7-44ca-bcd1-7afbe29c4a50>": "var(--primitives--neutral--1000\\<deleted\\|variable-67ac7151-855b-ce77-2ff2-a21a4d29d67b\\>)",
+   "--tokens--text-colour--text-colour-primary-copy": "var(--_colour-primitives---primitives--neutral--1000)",
+   "--_typography---action-text-md-line-height": "1.3em",
+   "--_typography---action-text-md-letter-spacing": "0px",
+   "--_typography---action-text-sm-font": "\"Twklausanne 500\", Arial, sans-serif",
+   "--_typography---action-text-xs-letter-spacing": "1.3em",
+   "--_typography---action-text-xs-line-height": "0px",
+   "--_typography---action-text-xs-font": "\"Twklausanne 500\", Arial, sans-serif",
+   "--_colour-primitives---primitives--lavender--50": "#f9f9fd",
+   "--_colour-primitives---primitives--lavender--400": "#c6b8fe",
+   "--_colour-primitives---primitives--lavender--500": "#a494eb",
+   "--_colour-primitives---primitives--lavender--600": "#8772c0",
+   "--_colour-primitives---primitives--lavender--700": "#7761b3",
+   "--_colour-primitives---primitives--lavender--800": "#564794",
+   "--_colour-primitives---primitives--lavender--900": "#42377b",
+   "--_colour-primitives---primitives--lavender--1000": "#2d2553",
+   "--tokens--tag--tag-text-idle": "var(--_colour-primitives---primitives--neutral--1000)",
+   "--tokens--surfaces--foreground-active": "var(--_colour-primitives---primitives--neutral--100)",
+   "--tokens--logo--invert": "0",
+   "--_colour-primitives---primitives--red--25": "#fdfafa",
+   "--_colour-primitives---primitives--red--50": "#fdf9f8",
+   "--_colour-primitives---primitives--red--200": "#f8e4e3",
+   "--_colour-primitives---primitives--red--300": "#f8cdd8",
+   "--_colour-primitives---primitives--red--400": "#f4a9af",
+   "--_colour-primitives---primitives--red--500": "#e27474",
+   "--_colour-primitives---primitives--red--700": "#c74e43",
+   "--_colour-primitives---primitives--red--800": "#913b21",
+   "--_colour-primitives---primitives--red--900": "#673222",
+   "--_colour-primitives---primitives--red--1000": "#4d2519",
+   "--_colour-primitives---primitives--blue--50": "#f6fafd",
+   "--_colour-primitives---primitives--blue--100": "#ecf5fe",
+   "--_colour-primitives---primitives--blue--400": "#9ac9f4",
+   "--_colour-primitives---primitives--blue--500": "#6badeb",
+   "--_colour-primitives---primitives--blue--600": "#4a85ba",
+   "--_colour-primitives---primitives--blue--700": "#3c73a5",
+   "--_colour-primitives---primitives--blue--800": "#26598c",
+   "--_colour-primitives---primitives--blue--900": "#01487f",
+   "--_colour-primitives---primitives--blue--1000": "#00325f",
+   "--_colour-primitives---primitives--green--25": "#fafcf9",
+   "--_colour-primitives---primitives--green--100": "#f1f7ed",
+   "--_colour-primitives---primitives--green--500": "#6bb878",
+   "--_colour-primitives---primitives--green--600": "#428a47",
+   "--_colour-primitives---primitives--green--800": "#2d6236",
+   "--_colour-primitives---primitives--green--900": "#274e2e",
+   "--_colour-primitives---primitives--green--1000": "#1b3620",
+   "--_colour-primitives---primitives--purple--25": "#fdfbfe",
+   "--_colour-primitives---primitives--purple--1000": "#482050",
+   "--_colour-primitives---primitives--yellow--25": "#fcfbf7",
+   "--_colour-primitives---primitives--yellow--50": "#fcfaf6",
+   "--_colour-primitives---primitives--yellow--100": "#f9f3ec",
+   "--_colour-primitives---primitives--yellow--400": "#e7c97e",
+   "--_colour-primitives---primitives--yellow--500": "#be993a",
+   "--_colour-primitives---primitives--yellow--600": "#9c781c",
+   "--_colour-primitives---primitives--yellow--700": "#8b6a18",
+   "--_colour-primitives---primitives--yellow--800": "#765d1e",
+   "--_colour-primitives---primitives--yellow--900": "#66511a",
+   "--_colour-primitives---primitives--yellow--1000": "#4a3d1c",
+   "--_size-and-spacing---tokens--corner-radius--lg": "3rem",
+   "--_size-and-spacing---primitives--max-width--xl": "96rem",
+   "--_size-and-spacing---primitives--max-width--lg": "0px",
+   "--_size-and-spacing---max-width--medium": "80rem",
+   "--_typography---primitives--headings--size-4-lh": "1.1em",
+   "--_typography---primitives--headings--size-4-size": "4rem",
+   "--_typography---primitives--headings--size-5-lh": "1em",
+   "--_typography---primitives--headings--size-5-ls": "-.03em",
+   "--_typography---primitives--headings--size-5-size": "5rem",
+   "--_typography---primitives--headings--size-6-lh": "1em",
+   "--_typography---primitives--headings--size-6-ls": "-.03em",
+   "--primitives--neutral--25<deleted|variable-ac3fe6d4-2936-6c34-8db6-4a7aeedd2cd3>": "white",
+   "--primitives--purple--600<deleted|variable-19eebf29-d1a6-885f-3815-1975c0bb4fb9>": "#ba6dd7",
+   "--primitives--neutral--700<deleted|variable-48fe01b8-2b44-db9b-1872-f53a996f3e7e>": "#5e5e5e",
+   "--primitives--neutral--1000<deleted|variable-67ac7151-855b-ce77-2ff2-a21a4d29d67b>": "#191919"
+  },
+  "textColors": [
+   [
+    "rgb(250, 249, 251)",
+    183
+   ],
+   [
+    "rgb(212, 209, 213)",
+    34
+   ],
+   [
+    "rgb(42, 34, 43)",
+    30
+   ],
+   [
+    "rgb(60, 50, 62)",
+    21
+   ],
+   [
+    "rgb(255, 255, 255)",
+    9
+   ],
+   [
+    "rgb(249, 242, 253)",
+    9
+   ],
+   [
+    "rgb(170, 170, 170)",
+    4
+   ],
+   [
+    "rgb(236, 207, 250)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(250, 249, 251)",
+    100
+   ],
+   [
+    "rgb(42, 34, 43)",
+    27
+   ],
+   [
+    "rgb(255, 255, 255)",
+    25
+   ],
+   [
+    "rgb(160, 87, 187)",
+    9
+   ],
+   [
+    "rgb(238, 236, 238)",
+    9
+   ],
+   [
+    "rgb(229, 225, 229)",
+    8
+   ],
+   [
+    "rgb(0, 76, 255)",
+    8
+   ],
+   [
+    "rgb(106, 176, 255)",
+    8
+   ]
+  ],
+  "fonts": [
+   [
+    "Twklausanne 400 400",
+    232
+   ],
+   [
+    "Twklausanne 500 400",
+    25
+   ],
+   [
+    "Twklausanne 400 700",
+    15
+   ],
+   [
+    "Tobias 400",
+    12
+   ],
+   [
+    "Arial 400",
+    6
+   ],
+   [
+    "Twklausanne 600 400",
+    5
+   ],
+   [
+    "Twklausanne 350 400",
+    4
+   ],
+   [
+    "WistiaPlayerInter 500",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    173
+   ],
+   [
+    "14px",
+    45
+   ],
+   [
+    "12px",
+    29
+   ],
+   [
+    "24px",
+    13
+   ],
+   [
+    "13.008px",
+    9
+   ],
+   [
+    "28px",
+    8
+   ],
+   [
+    "20px",
+    4
+   ],
+   [
+    "12.96px",
+    4
+   ],
+   [
+    "48px",
+    4
+   ],
+   [
+    "14.4px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "24px",
+    106
+   ],
+   [
+    "16000px",
+    36
+   ],
+   [
+    "12px",
+    24
+   ],
+   [
+    "8px",
+    18
+   ],
+   [
+    "14.011px",
+    8
+   ],
+   [
+    "12.5px",
+    6
+   ],
+   [
+    "2px",
+    6
+   ],
+   [
+    "",
+    5
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(182, 109, 213) 0px 0px 15px 0px",
+    9
+   ],
+   [
+    "rgb(221, 183, 240) 0px 0px 15px 0px",
+    6
+   ],
+   [
+    "",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(173, 158, 177, 0.07) -10px -10px 20px -10px inset, rgb(37, 28, 39) 10px 10px 20px -9px inset",
+    3
+   ],
+   [
+    "rgb(162, 95, 186) 0px 0px 15px 0px",
+    3
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css?family=Inter:300,400,500,600,700"
+  ]
+ },
+ "meta": {
+  "title": "Form Builder with AI Automation | Typeform",
+  "lang": "en",
+  "description": "Build AI-powered forms that get 3.5x more data — then trigger automated workflows to enrich leads, follow up, and grow revenue. No code. Start free.",
+  "h1": [],
+  "nav": [
+   "Form builder",
+   "Survey maker",
+   "Quiz maker",
+   "Test maker",
+   "Poll builder",
+   "Landing page builder",
+   "NPS form builder",
+   "Short form builder",
+   "Choose one →",
+   "Learn more →",
+   "Lead generation",
+   "Employee onboarding",
+   "Employee satisfaction",
+   "Employee engagement"
+  ]
+ },
+ "fontsLoaded": [
+  "Tobias 400",
+  "Twklausanne 350 400",
+  "Twklausanne 500 500",
+  "Twklausanne 400 400",
+  "Twklausanne 600 600",
+  "Inter 300",
+  "Inter 400",
+  "Inter 500",
+  "Inter 600",
+  "Inter 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 13,
+  "canvas": 0,
+  "video": 4,
+  "libs": [
+   "gsap",
+   "ScrollTrigger",
+   "Swiper"
+  ]
+ },
+ "pageHeight": 8745,
+ "mobilePageHeight": 8900,
+ "mobileOverflowX": false
+}

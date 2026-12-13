@@ -1,0 +1,164 @@
+{
+ "id": "s0777",
+ "url": "https://www.zetr.com.au",
+ "capturedAt": "2026-12-11T05:44:08.775Z",
+ "finalUrl": "https://www.zetr.co/us",
+ "tokens": {
+  "title": "ZETR",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--foreground": "#000",
+   "--background": "#fff",
+   "--border": "rgba(0,0,0,.1)",
+   "--scrollbarWidth": "0px",
+   "--vh": "1vh"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    145
+   ],
+   [
+    "rgb(0, 0, 0)",
+    77
+   ],
+   [
+    "rgb(119, 119, 119)",
+    13
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    21
+   ],
+   [
+    "rgba(85, 85, 85, 0.6)",
+    9
+   ],
+   [
+    "rgb(255, 255, 255)",
+    6
+   ],
+   [
+    "",
+    6
+   ],
+   [
+    "rgba(120, 120, 120, 0.4)",
+    3
+   ],
+   [
+    "rgba(201, 198, 197, 0.6)",
+    2
+   ],
+   [
+    "rgb(10, 186, 49)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "__favoritMono_f9aea8 400",
+    100
+   ],
+   [
+    "__favoritMono_f9aea8 333",
+    64
+   ],
+   [
+    "__favorit_407aa0 700",
+    54
+   ],
+   [
+    "__favorit_407aa0 333",
+    16
+   ],
+   [
+    "__tobiasRegular_3163d5 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    165
+   ],
+   [
+    "16px",
+    48
+   ],
+   [
+    "14px",
+    20
+   ],
+   [
+    "20px",
+    1
+   ],
+   [
+    "24px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    19
+   ],
+   [
+    "",
+    6
+   ],
+   [
+    "9999px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    6
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "ZETR",
+  "lang": "en-AU",
+  "description": "ZETR redefines architectural electrical hardware with flush outlets, refined switches, and intuitive controls engineered for seamless integration across materials in residential and commercial spaces across North America.",
+  "h1": [
+   "ARCHITECTURAL ELECTRICAL FOR CONSIDERED SPACES"
+  ],
+  "nav": [
+   "RANGE",
+   "PRODUCTS",
+   "PROJECTS",
+   "SUPPORT",
+   "ABOUT",
+   "LOOKBOOK",
+   "PRODUCTS",
+   "COMPONENTS",
+   "INSTALLATION",
+   "PROJECT GALLERY",
+   "TRADE",
+   "PRODUCT CATALOG",
+   "ABOUT",
+   "SUPPORT"
+  ]
+ },
+ "fontsLoaded": [
+  "__favorit_407aa0 1 999",
+  "__favoritMono_f9aea8 normal",
+  "__tobiasRegular_3163d5 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 3,
+  "libs": []
+ },
+ "pageHeight": 14034,
+ "mobilePageHeight": 13352,
+ "mobileOverflowX": false
+}

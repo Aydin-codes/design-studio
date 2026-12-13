@@ -1,0 +1,120 @@
+{
+ "id": "s0955",
+ "url": "https://socialproofexamples.com",
+ "capturedAt": "2026-12-11T05:48:20.238Z",
+ "finalUrl": "https://socialproofexamples.com/",
+ "tokens": {
+  "title": "191 Social Proof Examples",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    554
+   ],
+   [
+    "rgb(255, 255, 255)",
+    79
+   ]
+  ],
+  "backgrounds": [
+   [
+    "oklch(0.442 0.017 285.786)",
+    191
+   ],
+   [
+    "oklch(0.274 0.006 286.033)",
+    79
+   ],
+   [
+    "rgb(0, 0, 0)",
+    42
+   ],
+   [
+    "oklch(0.585 0.233 277.117)",
+    38
+   ],
+   [
+    "oklch(0.962 0.059 95.617)",
+    20
+   ],
+   [
+    "oklch(0.954 0.038 75.164)",
+    20
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "IBM Plex Sans 400",
+    359
+   ],
+   [
+    "IBM Plex Sans 600",
+    274
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    471
+   ],
+   [
+    "30px",
+    157
+   ],
+   [
+    "20px",
+    4
+   ],
+   [
+    "24px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    79
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.1) 0px 2px 4px -2px",
+    229
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.25) 0px 3px 3px 0px, rgba(255, 255, 255, 0.4) 0px 3px 0px 0px inset, rgb(0, 0, 0) 0px -3px 0px 0px inset",
+    79
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "191 Social Proof Examples",
+  "lang": "en",
+  "description": "Browse social proof examples grounded in psychology, with real-life applications in business and marketing to build trust on your website and in advertising.",
+  "h1": [
+   "191 Social Proof Examples"
+  ],
+  "nav": [
+   "Digital Psychology"
+  ]
+ },
+ "fontsLoaded": [
+  "IBM Plex Sans 400",
+  "IBM Plex Sans 600 italic"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 41217,
+ "mobilePageHeight": 21484,
+ "mobileOverflowX": false
+}

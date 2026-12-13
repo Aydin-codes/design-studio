@@ -1,0 +1,210 @@
+{
+ "id": "s1009",
+ "url": "https://www.davidtrubridge.com",
+ "capturedAt": "2026-12-11T05:49:37.902Z",
+ "finalUrl": "https://davidtrubridge.com/",
+ "tokens": {
+  "title": "David Trubridge | Artisan, Natural, Designer Pendant Lighting",
+  "body": "rgb(246, 246, 246)",
+  "cssVars": {
+   "--plyr-color-main": "#424941",
+   "--swiper-pagination-color": "#F6F2ED",
+   "--btn-primary-color": "white",
+   "--btn-secondary-color": "#000",
+   "--btn-primary-border": "#000",
+   "--ease-out-cubic": "cubic-bezier(.33, 1, .68, 1)",
+   "--ease-out-quad": "cubic-bezier(.32, .72, 0, 1)",
+   "--animation-speed": ".125s",
+   "--animation-speed-slow": ".2s",
+   "--animation-speed-medium": ".15s",
+   "--animation-easing": "ease-in-out",
+   "--animation-slideshow-easing": "cubic-bezier(.4, 0, .2, 1)",
+   "--drawer-animation-speed": ".2s",
+   "--animation-values": "var(--animation-speed) var(--animation-easing)",
+   "--animation-values-allow-discrete": "var(--animation-speed) var(--animation-easing) allow-discrete",
+   "--animation-timing-hover": "cubic-bezier(.25, .46, .45, .94)",
+   "--animation-timing-active": "cubic-bezier(.5, 0, .75, 0)",
+   "--animation-timing-bounce": "cubic-bezier(.34, 1.56, .64, 1)",
+   "--animation-timing-default": "cubic-bezier(0, 0, .2, 1)",
+   "--animation-timing-fade-in": "cubic-bezier(.16, 1, .3, 1)",
+   "--animation-timing-fade-out": "cubic-bezier(.4, 0, .2, 1)",
+   "--view-transition-old-main-content": "var(--animation-speed) var(--animation-easing) both fadeOut",
+   "--view-transition-new-main-content": "var(--animation-speed) var(--animation-easing) both fadeIn, var(--animation-speed) var(--animation-easing) both slideInTopViewTransition",
+   "--burger-width": "26px",
+   "--burger-height": "16px",
+   "--burger-line": "2px",
+   "--mega-menu-timing": "cubic-bezier(.41, .38, .14, 1)",
+   "--mega-menu-close-timing": "cubic-bezier(.82, .22, .65, .87)",
+   "--mega-menu-duration": "1s",
+   "--search-border-color": "#999999",
+   "--swiper-theme-color": "#007aff"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    33
+   ],
+   [
+    "rgb(156, 117, 57)",
+    31
+   ],
+   [
+    "rgb(35, 46, 40)",
+    29
+   ],
+   [
+    "rgb(153, 153, 153)",
+    16
+   ],
+   [
+    "rgb(0, 0, 0)",
+    5
+   ],
+   [
+    "rgb(26, 26, 26)",
+    3
+   ],
+   [
+    "rgb(217, 161, 92)",
+    3
+   ],
+   [
+    "rgb(241, 237, 227)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    9
+   ],
+   [
+    "rgb(246, 242, 237)",
+    4
+   ],
+   [
+    "rgb(236, 229, 216)",
+    3
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "rgb(241, 237, 227)",
+    2
+   ],
+   [
+    "rgb(55, 57, 46)",
+    1
+   ],
+   [
+    "rgb(66, 73, 65)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "ft-system 400",
+    109
+   ],
+   [
+    "sanomat 400",
+    10
+   ],
+   [
+    "sanomat 500",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    85
+   ],
+   [
+    "19px",
+    10
+   ],
+   [
+    "15px",
+    9
+   ],
+   [
+    "12px",
+    6
+   ],
+   [
+    "13px",
+    6
+   ],
+   [
+    "11px",
+    3
+   ],
+   [
+    "36px",
+    2
+   ],
+   [
+    "74px",
+    1
+   ],
+   [
+    "53px",
+    1
+   ],
+   [
+    "44px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    6
+   ],
+   [
+    "6px",
+    3
+   ],
+   [
+    "",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    2
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "David Trubridge | Artisan, Natural, Designer Pendant Lighting",
+  "lang": "en",
+  "description": "David Trubridge designer lighting located from his workshop in Whakatu, Hawkes Bay NZ. Biophilic designed Lighting.",
+  "h1": [
+   "Studio\n& Workshop"
+  ],
+  "nav": [
+   "Shop Kitset Lighting",
+   "Shop Seconds Sale"
+  ]
+ },
+ "fontsLoaded": [
+  "sanomat normal",
+  "ft-system normal",
+  "ft-system normal italic"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 4780,
+ "mobilePageHeight": 5099,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,136 @@
+{
+ "id": "s0558",
+ "url": "https://solar.lowtechmagazine.com",
+ "capturedAt": "2026-12-11T05:39:24.913Z",
+ "finalUrl": "https://solar.lowtechmagazine.com/",
+ "tokens": {
+  "title": "LOW←TECH MAGAZINE",
+  "body": "rgb(255, 245, 209)",
+  "cssVars": {
+   "--color-primary": "black",
+   "--color-sky": "#f0f8ff",
+   "--color-sub": "rgb(130 130 130)",
+   "--color-bg": "#fff5d1",
+   "--color-low": "#162dab",
+   "--color-high": "#d11305",
+   "--color-obs": "#006951",
+   "--highlight": "rgb(220 220 220)",
+   "--pad-small": "0.25rem",
+   "--pad": "0.5rem",
+   "--pad-large": "1rem",
+   "--pad-xlarge": "2rem",
+   "--pad-section": "3rem",
+   "--monospace": "monospace",
+   "--font-less": ".85rem",
+   "--font-xlarge": "2.5rem",
+   "--font-large": "2rem",
+   "--font-medium": "1.4rem",
+   "--font-body": "1rem",
+   "--font-small": "0.7rem",
+   "--max-img-width": "1040px",
+   "--max-content-width": "33rem",
+   "--content-width": "80%"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    85
+   ],
+   [
+    "rgb(130, 130, 130)",
+    13
+   ],
+   [
+    "rgb(22, 45, 171)",
+    1
+   ],
+   [
+    "rgb(209, 19, 5)",
+    1
+   ],
+   [
+    "rgb(0, 105, 81)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(240, 248, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Times New Roman 400",
+    73
+   ],
+   [
+    "monospace 400",
+    28
+   ]
+  ],
+  "fontSizes": [
+   [
+    "20px",
+    52
+   ],
+   [
+    "14px",
+    27
+   ],
+   [
+    "23.4px",
+    16
+   ],
+   [
+    "15px",
+    3
+   ],
+   [
+    "30px",
+    2
+   ],
+   [
+    "50px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "LOW←TECH MAGAZINE",
+  "lang": "en-us",
+  "description": "This is a solar-powered website, which means it sometimes goes offline",
+  "h1": [
+   "LOW←TECH MAGAZINE"
+  ],
+  "nav": [
+   "LOW←TECH MAGAZINE",
+   "English",
+   "Français",
+   "Deutsch",
+   "Nederlands",
+   "Español",
+   "Italiano",
+   "Português",
+   "Polski",
+   "العربية",
+   "Tiếng Việt",
+   "한국어",
+   "Türkçe",
+   "About"
+  ]
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 2471,
+ "mobilePageHeight": 5962,
+ "mobileOverflowX": false
+}

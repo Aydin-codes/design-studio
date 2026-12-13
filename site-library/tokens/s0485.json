@@ -1,0 +1,164 @@
+{
+ "id": "s0485",
+ "url": "https://alaa.works",
+ "capturedAt": "2026-12-11T05:37:52.008Z",
+ "finalUrl": "https://alaa.works/",
+ "tokens": {
+  "title": "Alaa Alnuaimi — Creative Director",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--font-primary": "General Sans, Helvetica, Arial, sans-serif",
+   "--font-accent": "PP Mondwest, Helvetica, Arial, sans-serif",
+   "--font-tiny": "Tiny5, Helvetica, Arial, sans-serif"
+  },
+  "textColors": [
+   [
+    "rgb(212, 46, 32)",
+    152
+   ],
+   [
+    "rgba(0, 0, 0, 0)",
+    76
+   ],
+   [
+    "rgb(255, 255, 255)",
+    27
+   ],
+   [
+    "rgb(242, 242, 242)",
+    13
+   ],
+   [
+    "rgb(17, 17, 17)",
+    6
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(212, 46, 32)",
+    17
+   ],
+   [
+    "rgb(254, 254, 251)",
+    14
+   ],
+   [
+    "rgb(255, 255, 255)",
+    9
+   ],
+   [
+    "rgb(221, 221, 221)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "General Sans 400",
+    193
+   ],
+   [
+    "PP Mondwest 400",
+    71
+   ],
+   [
+    "ui-monospace 400",
+    6
+   ],
+   [
+    "General Sans 700",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "40px",
+    82
+   ],
+   [
+    "32px",
+    55
+   ],
+   [
+    "26px",
+    42
+   ],
+   [
+    "20px",
+    28
+   ],
+   [
+    "11px",
+    17
+   ],
+   [
+    "16.6667px",
+    16
+   ],
+   [
+    "18px",
+    11
+   ],
+   [
+    "54px",
+    9
+   ],
+   [
+    "16px",
+    9
+   ],
+   [
+    "14px",
+    6
+   ]
+  ],
+  "radii": [
+   [
+    "16px",
+    4
+   ],
+   [
+    "40px",
+    3
+   ],
+   [
+    "50%",
+    1
+   ],
+   [
+    "0px 40px 40px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://alaa.works/fonts/GeneralSans-Regular.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Alaa Alnuaimi — Creative Director",
+  "lang": "en",
+  "description": "Creative Director in Amsterdam. Brand, product experience and creative coding for banking, healthcare and retail. Founder of -99®, 100+ industry awards.",
+  "h1": [
+   "Alaa Alnuaimi"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "General Sans 400",
+  "PP Mondwest 400",
+  "Tiny5 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 12,
+  "canvas": 4,
+  "video": 12,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

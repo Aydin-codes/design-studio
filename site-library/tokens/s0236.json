@@ -1,0 +1,191 @@
+{
+ "id": "s0236",
+ "url": "http://protipmarketing.com/en",
+ "capturedAt": "2026-12-11T05:31:39.274Z",
+ "finalUrl": "https://protipmarketing.com/en/",
+ "tokens": {
+  "title": "PROTIP Marketing",
+  "body": "rgb(255, 112, 207)",
+  "cssVars": {
+   "--bar-height": "clamp(40px, 4.1666vw, 600px)",
+   "--text-size": "clamp(32px, 2.916vw, 400px)",
+   "--text-margin": "clamp(32px, 1.667vw, 100px)"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    106
+   ],
+   [
+    "rgb(248, 255, 240)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 112, 207)",
+    16
+   ],
+   [
+    "rgb(255, 255, 255)",
+    11
+   ],
+   [
+    "rgb(248, 255, 240)",
+    10
+   ],
+   [
+    "rgb(0, 0, 0)",
+    9
+   ],
+   [
+    "rgb(24, 155, 220)",
+    7
+   ],
+   [
+    "rgb(13, 17, 23)",
+    6
+   ],
+   [
+    "rgb(5, 83, 240)",
+    5
+   ],
+   [
+    "rgb(35, 22, 13)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "UncutSansBold 700",
+    64
+   ],
+   [
+    "UncutSansMedium 500",
+    47
+   ],
+   [
+    "UncutSansBold 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "24px",
+    52
+   ],
+   [
+    "12px",
+    12
+   ],
+   [
+    "16px",
+    9
+   ],
+   [
+    "28px",
+    7
+   ],
+   [
+    "11.9995px",
+    6
+   ],
+   [
+    "48px",
+    6
+   ],
+   [
+    "14px",
+    6
+   ],
+   [
+    "96px",
+    5
+   ],
+   [
+    "18px",
+    4
+   ],
+   [
+    "32px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    19
+   ],
+   [
+    "999px",
+    13
+   ],
+   [
+    "999px 0px 0px 999px",
+    5
+   ],
+   [
+    "0px 999px 999px 0px",
+    5
+   ],
+   [
+    "4px",
+    4
+   ],
+   [
+    "48px",
+    1
+   ],
+   [
+    "0px 999px 999px",
+    1
+   ],
+   [
+    "999px 0px 999px 999px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(0, 0, 0) 4px 4px 0px 0px",
+    1
+   ],
+   [
+    "rgb(0, 0, 0) 6px 6px 0px 0px",
+    1
+   ],
+   [
+    "rgb(0, 0, 0) 3px 3px 0px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://protipmarketing.com/en/fonts/Uncut-Sans-Bold.otf",
+   "https://protipmarketing.com/en/fonts/Uncut-Sans-Medium.otf"
+  ]
+ },
+ "meta": {
+  "title": "PROTIP Marketing",
+  "lang": "en",
+  "description": "PROTIP Marketing is a Warsaw-based PR & Creative Marketing Agency. We make brands impossible to ignore through PR, Influencer Marketing, Content, YouTube & Podcasts, Ads, Events, and Showroom.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "UncutSansBold normal",
+  "UncutSansMedium normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 13,
+  "libs": [
+   "gsap",
+   "Lenis",
+   "ScrollTrigger"
+  ]
+ },
+ "pageHeight": 9377,
+ "mobilePageHeight": 10347,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,75 @@
+{
+ "id": "s0202",
+ "url": "https://www.superkeen.studio",
+ "capturedAt": "2026-12-11T05:30:39.242Z",
+ "finalUrl": "https://www.superkeen.studio/",
+ "tokens": {
+  "title": "Super Keen",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    27
+   ],
+   [
+    "rgb(208, 208, 208)",
+    9
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "ui-sans-serif 700",
+    29
+   ],
+   [
+    "ui-sans-serif 400",
+    7
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    18
+   ],
+   [
+    "32px",
+    18
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Super Keen",
+  "lang": "en",
+  "description": "An independent creative studio. We use strategy and design to build and transform brands in culture.",
+  "h1": [
+   "Super Keen Studio"
+  ],
+  "nav": [
+   "Super Keen",
+   "Work",
+   "News",
+   "About",
+   "Contact"
+  ]
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 8184,
+ "mobileOverflowX": false
+}

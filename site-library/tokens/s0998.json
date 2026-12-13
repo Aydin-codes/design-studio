@@ -1,0 +1,248 @@
+{
+ "id": "s0998",
+ "url": "http://armarchitecture.com.au",
+ "capturedAt": "2026-12-11T05:49:20.247Z",
+ "finalUrl": "https://arm.studio/",
+ "tokens": {
+  "title": "ARM Architecture",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--grid-max-width": "3600px",
+   "--grid-margin": "1rem",
+   "--grid-columns": "4",
+   "--grid-column-gap": ".375rem",
+   "--scrollbar-width": "0px",
+   "--grid-width-input": "calc(100vw - var(--scrollbar-width) - var(--grid-margin) * 2)",
+   "--grid-width": "min(var(--grid-width-input), var(--grid-max-width))",
+   "--grid-column-gaps-total": "calc(var(--grid-column-gap) * (var(--grid-columns) - 1))",
+   "--grid-column-width": "calc((var(--grid-width) - var(--grid-column-gaps-total)) / var(--grid-columns))",
+   "--block-padding": "3rem",
+   "--block-first-padding": "var(--block-padding)",
+   "--navbar-height": "3.5rem",
+   "--navbar-logo-width": "5rem",
+   "--sticky-navbar-margin-top": ".6rem",
+   "--sticky-navbar-height": "calc(var(--sticky-navbar-margin-top) + var(--navbar-height) + 1rem)",
+   "--card-hover-y": "9px",
+   "--card-hover-transition": "transform .6s cubic-bezier(.165, .84, .44, 1)",
+   "--focus-outline-width": "3px",
+   "--focus-outline-color": "color-mix(in srgb, currentColor 40%, transparent)",
+   "--focus-outline-style": "solid",
+   "--focus-outline-offset": "1px",
+   "--focus-border-radius": "2px",
+   "--form-field-padding-top": "1.2em",
+   "--form-field-padding-bottom": ".4em",
+   "--form-field-padding-left": "0",
+   "--form-field-padding-right": "0",
+   "--form-field-inner-height": "3em",
+   "--outline-stroke-width": "1.2px",
+   "--rich-text-spacing": "1em",
+   "--pagination-height": "var(--navbar-height)",
+   "--grid-columns-desktop": "12",
+   "--grid-columns-mobile": "4",
+   "--aspect-ratio-media-portrait": "0.75",
+   "--aspect-ratio-media-landscape": "1.77",
+   "--breakpoint-desktop": "768px",
+   "--breakpoint-menu": "1024px",
+   "--breakpoint-lenis-scrollbar": "480px",
+   "--media-query-desktop": "(min-width: 769px)",
+   "--media-query-mobile": "(max-width: 768px)",
+   "--media-query-menu": "(max-width: 1024px)",
+   "--media-query-lenis-scrollbar": "(min-width: 480px) and (pointer: fine)",
+   "--media-query-default-scrollbar": "(max-width: 479px), (not (pointer: fine))",
+   "--fluid-scale-root-mobile": "375px",
+   "--fluid-scale-root-desktop": "1512px",
+   "--fluid-scale-min-mobile": "0.75",
+   "--fluid-scale-max-mobile": "1.2",
+   "--fluid-scale-min-desktop": "0.5",
+   "--fluid-scale-max-desktop": "1.2",
+   "--color-black": "#000000",
+   "--color-white": "#ffffff",
+   "--color-gray-10": "#EEEEEE",
+   "--color-gray-20": "#D0D0D0",
+   "--color-gray-40": "#a2a2a2",
+   "--color-gray-60": "#646464",
+   "--color-placeholder": "#EEEEEE",
+   "--z-index-modal": "900",
+   "--z-index-navbar": "800",
+   "--z-index-page-transition": "700",
+   "--z-index-scrollbar": "600",
+   "--z-index-sticky-header": "500",
+   "--z-index-block": "10",
+   "--theme-color": "#EC2121"
+  },
+  "textColors": [
+   [
+    "rgb(236, 33, 33)",
+    67
+   ],
+   [
+    "rgb(255, 255, 255)",
+    17
+   ],
+   [
+    "rgb(100, 100, 100)",
+    3
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    44
+   ],
+   [
+    "rgb(238, 238, 238)",
+    16
+   ],
+   [
+    "rgb(236, 33, 33)",
+    13
+   ],
+   [
+    "",
+    8
+   ],
+   [
+    "rgba(221, 221, 221, 0.5)",
+    3
+   ],
+   [
+    "rgba(255, 255, 255, 0.25)",
+    2
+   ],
+   [
+    "rgba(136, 136, 136, 0.7)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "sansSerifFont 700",
+    44
+   ],
+   [
+    "sansSerifFont 900",
+    20
+   ],
+   [
+    "serifFont 400",
+    13
+   ],
+   [
+    "sansSerifFont 600",
+    8
+   ],
+   [
+    "sansSerifFont 400",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "17.136px",
+    27
+   ],
+   [
+    "11.4336px",
+    16
+   ],
+   [
+    "15.2352px",
+    16
+   ],
+   [
+    "85.7088px",
+    10
+   ],
+   [
+    "38.1024px",
+    8
+   ],
+   [
+    "22.8528px",
+    4
+   ],
+   [
+    "16px",
+    3
+   ],
+   [
+    "9.5184px",
+    3
+   ],
+   [
+    "20.5632px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    8
+   ],
+   [
+    "7.1424px",
+    4
+   ],
+   [
+    "9999px",
+    1
+   ],
+   [
+    "4px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    8
+   ],
+   [
+    "rgba(0, 0, 0, 0.075) 0px 2px 8px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "ARM Architecture",
+  "lang": "en",
+  "description": "ARM Architecture is an award-winning architecture, urban design and interior design practice. We work around Australia and are known for our scholarship and creativity. We enrich our design work by incorporating aspects of each project’s culture, environment, history and character as well as its purpose. The outcomes are individual and distinctive. Each could exist nowhere else, and for nobody else.",
+  "h1": [],
+  "nav": [
+   "WORK",
+   "PEOPLE",
+   "NEWS & IDEAS",
+   "ABOUT",
+   "CONTACT",
+   "WORK",
+   "PEOPLE",
+   "NEWS & IDEAS",
+   "ABOUT",
+   "CONTACT"
+  ]
+ },
+ "fontsLoaded": [
+  "sansSerifFont 600",
+  "sansSerifFont 700",
+  "sansSerifFont 900",
+  "serifFont 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 4,
+  "libs": []
+ },
+ "pageHeight": 8314,
+ "mobilePageHeight": 15443,
+ "mobileOverflowX": false
+}

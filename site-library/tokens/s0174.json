@@ -1,0 +1,260 @@
+{
+ "id": "s0174",
+ "url": "https://www.backgrounds.supply",
+ "capturedAt": "2026-12-11T05:29:25.450Z",
+ "finalUrl": "https://backgrounds.supply/",
+ "tokens": {
+  "title": "Backgrounds Supply | Jaw-Dropping Backgrounds for Your Projects",
+  "body": "rgb(1, 1, 1)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    284
+   ],
+   [
+    "rgba(255, 255, 255, 0.5)",
+    37
+   ],
+   [
+    "rgba(255, 255, 255, 0.78)",
+    29
+   ],
+   [
+    "rgba(255, 255, 255, 0.4)",
+    22
+   ],
+   [
+    "rgba(255, 255, 255, 0.85)",
+    19
+   ],
+   [
+    "rgba(255, 255, 255, 0.6)",
+    19
+   ],
+   [
+    "rgba(255, 255, 255, 0.72)",
+    17
+   ],
+   [
+    "rgb(254, 61, 112)",
+    13
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(3, 6, 17)",
+    53
+   ],
+   [
+    "rgba(255, 255, 255, 0.07)",
+    19
+   ],
+   [
+    "rgba(255, 255, 255, 0.08)",
+    15
+   ],
+   [
+    "rgb(255, 255, 255)",
+    13
+   ],
+   [
+    "rgba(255, 255, 255, 0.06)",
+    13
+   ],
+   [
+    "rgba(255, 255, 255, 0.04)",
+    12
+   ],
+   [
+    "rgb(11, 11, 13)",
+    9
+   ],
+   [
+    "rgb(0, 0, 0)",
+    8
+   ]
+  ],
+  "fonts": [
+   [
+    "Satoshi 400",
+    295
+   ],
+   [
+    "Satoshi 500",
+    116
+   ],
+   [
+    "inter 400",
+    30
+   ],
+   [
+    "outfit 400",
+    23
+   ],
+   [
+    "Satoshi 700",
+    20
+   ],
+   [
+    "editorsNote 500",
+    6
+   ],
+   [
+    "inter 500",
+    6
+   ],
+   [
+    "editorsNote 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    119
+   ],
+   [
+    "24px",
+    66
+   ],
+   [
+    "48px",
+    54
+   ],
+   [
+    "15px",
+    52
+   ],
+   [
+    "20px",
+    37
+   ],
+   [
+    "13px",
+    35
+   ],
+   [
+    "16px",
+    31
+   ],
+   [
+    "80px",
+    25
+   ],
+   [
+    "12px",
+    15
+   ],
+   [
+    "11px",
+    14
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    110
+   ],
+   [
+    "24px",
+    59
+   ],
+   [
+    "10px",
+    48
+   ],
+   [
+    "200px",
+    40
+   ],
+   [
+    "16px",
+    23
+   ],
+   [
+    "50%",
+    23
+   ],
+   [
+    "9px",
+    19
+   ],
+   [
+    "20px",
+    15
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(255, 255, 255, 0.08) 0px 0px 0px 1px inset",
+    30
+   ],
+   [
+    "rgba(255, 255, 255, 0.1) 0px 0px 0px 1px inset",
+    30
+   ],
+   [
+    "rgba(255, 255, 255, 0.07) 0px 0px 0px 1px inset",
+    21
+   ],
+   [
+    "rgba(255, 255, 255, 0.06) 0px 0px 0px 1px inset",
+    7
+   ],
+   [
+    "rgba(255, 255, 255, 0.25) 0px 0px 0px 1.5px inset",
+    7
+   ]
+  ],
+  "fontLinks": [
+   "https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap",
+   "https://api.fontshare.com/",
+   "https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Backgrounds Supply | Jaw-Dropping Backgrounds for Your Projects",
+  "lang": "en",
+  "description": "A huge collection of handcrafted and AI-generated backgrounds, wallpapers, and gradients to elevate your designs, apps, and client projects.",
+  "h1": [
+   "Jaw-dropping backgrounds for your projects"
+  ],
+  "nav": [
+   "Home",
+   "Usecases",
+   "Discover",
+   "Pricing",
+   "Freebies",
+   "Blog",
+   "Tools",
+   "Sign in",
+   "Get now",
+   "Home",
+   "Usecases",
+   "Discover",
+   "Pricing",
+   "Freebies"
+  ]
+ },
+ "fontsLoaded": [
+  "geist 500",
+  "editorsNote 400 italic",
+  "editorsNote 500",
+  "editorsNote 500 italic",
+  "outfit 400",
+  "inter 400 600",
+  "Satoshi 400",
+  "Satoshi 500",
+  "Satoshi 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 21,
+  "canvas": 7,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 18999,
+ "mobilePageHeight": 26125,
+ "mobileOverflowX": false
+}

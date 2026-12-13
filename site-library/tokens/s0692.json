@@ -1,0 +1,248 @@
+{
+ "id": "s0692",
+ "url": "https://www.grapejuicewineshop.com",
+ "capturedAt": "2026-12-11T05:42:11.385Z",
+ "finalUrl": "https://www.grapejuicewineshop.com/",
+ "tokens": {
+  "title": "Grape Juice",
+  "body": "rgb(255, 250, 237)",
+  "cssVars": {
+   "--white": "white",
+   "--black": "black"
+  },
+  "textColors": [
+   [
+    "rgb(51, 51, 51)",
+    37
+   ],
+   [
+    "rgb(0, 0, 0)",
+    13
+   ],
+   [
+    "rgb(34, 34, 34)",
+    5
+   ],
+   [
+    "rgb(33, 33, 33)",
+    5
+   ],
+   [
+    "rgb(255, 255, 255)",
+    4
+   ],
+   [
+    "rgb(0, 130, 243)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 250, 237)",
+    11
+   ],
+   [
+    "rgb(255, 255, 255)",
+    5
+   ],
+   [
+    "rgb(150, 117, 188)",
+    2
+   ],
+   [
+    "rgb(199, 212, 245)",
+    1
+   ],
+   [
+    "rgb(247, 241, 185)",
+    1
+   ],
+   [
+    "rgba(150, 117, 188, 0)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgb(56, 152, 236)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Arial 400",
+    36
+   ],
+   [
+    "Arial 700",
+    9
+   ],
+   [
+    "Affairs 400",
+    8
+   ],
+   [
+    "Affairs 700",
+    8
+   ],
+   [
+    "Affairs mono 400",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18.72px",
+    19
+   ],
+   [
+    "13px",
+    11
+   ],
+   [
+    "29.952px",
+    7
+   ],
+   [
+    "34px",
+    6
+   ],
+   [
+    "14px",
+    6
+   ],
+   [
+    "20.16px",
+    4
+   ],
+   [
+    "14.976px",
+    4
+   ],
+   [
+    "46.08px",
+    3
+   ],
+   [
+    "11.232px",
+    2
+   ],
+   [
+    "18px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "20px",
+    15
+   ],
+   [
+    "3px",
+    6
+   ],
+   [
+    "15px",
+    2
+   ],
+   [
+    "2px",
+    2
+   ],
+   [
+    "19px",
+    2
+   ],
+   [
+    "12px",
+    1
+   ],
+   [
+    "17px",
+    1
+   ],
+   [
+    "11px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.2) 0px 0px 5px 1px",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0.2) 0px 2px 5px 4px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.25) 0px 5px 25px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.2) 2px 2px 5px 1px",
+    1
+   ],
+   [
+    "rgb(228, 235, 243) 0px -1px 0px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css?family=Merriweather:300,300italic,400,400italic,700,700italic,900,900italic%7CVollkorn:400,400italic,700,700italic%7COswald:200,300,400,500,600,700%7CLato:100,100italic,300,300italic,400,400italic,700,700italic,900,900italic"
+  ]
+ },
+ "meta": {
+  "title": "Grape Juice",
+  "lang": "",
+  "description": "",
+  "h1": [
+   "Celebrate with\nNature's Finest",
+   "Natural Wines. No added Sulfites.",
+   "Natural Wines. No added Sulfites."
+  ],
+  "nav": [
+   "Home",
+   "Wine Club",
+   "Wines of the Week",
+   "All Wines",
+   "Wine Sets",
+   "Events"
+  ]
+ },
+ "fontsLoaded": [
+  "Affairs mono 400",
+  "Affairs 400",
+  "Lato 100 italic",
+  "Lato 300 italic",
+  "Lato 400 italic",
+  "Lato 700 italic",
+  "Lato 900 italic",
+  "Lato 100",
+  "Lato 300",
+  "Lato 400",
+  "Lato 700",
+  "Lato 900",
+  "Merriweather 300 italic",
+  "Merriweather 400 italic",
+  "Merriweather 700 italic",
+  "Merriweather 900 italic",
+  "Merriweather 300",
+  "Merriweather 400",
+  "Merriweather 700",
+  "Merriweather 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 2787,
+ "mobilePageHeight": 4936,
+ "mobileOverflowX": false
+}

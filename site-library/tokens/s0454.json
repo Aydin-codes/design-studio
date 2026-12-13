@@ -1,0 +1,68 @@
+{
+ "id": "s0454",
+ "url": "https://gav.space",
+ "capturedAt": "2026-12-11T05:37:15.720Z",
+ "finalUrl": "https://gavinatkinson.com/",
+ "tokens": {
+  "title": "Gavin Atkinson",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--page-padding": "48px",
+   "--label-width": "200px",
+   "--content-width": "600px",
+   "--column-gap": "24px",
+   "--section-gap": "48px",
+   "--row-gap": "16px",
+   "--year-width": "56px"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    28
+   ]
+  ],
+  "backgrounds": [],
+  "fonts": [
+   [
+    "Garamond 400",
+    24
+   ],
+   [
+    "Garamond 500",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18px",
+    28
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Gavin Atkinson",
+  "lang": "en",
+  "description": "Gavin Atkinson is a product designer & engineer.",
+  "h1": [
+   "gavin atkinson"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

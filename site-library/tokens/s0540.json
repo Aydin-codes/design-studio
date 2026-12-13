@@ -1,0 +1,175 @@
+{
+ "id": "s0540",
+ "url": "https://www.theinterviewkit.com",
+ "capturedAt": "2026-12-11T05:39:06.727Z",
+ "finalUrl": "https://www.theinterviewkit.com/",
+ "tokens": {
+  "title": "The Interview Kit — Land a Killer Product Design Job",
+  "body": "rgb(8, 12, 20)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(247, 244, 221)",
+    79
+   ],
+   [
+    "rgb(8, 12, 20)",
+    13
+   ],
+   [
+    "rgb(255, 187, 37)",
+    4
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 187, 37)",
+    5
+   ],
+   [
+    "rgba(8, 12, 20, 0.88)",
+    1
+   ],
+   [
+    "rgba(8, 12, 20, 0.89)",
+    1
+   ],
+   [
+    "rgb(39, 39, 42)",
+    1
+   ],
+   [
+    "rgb(20, 21, 30)",
+    1
+   ],
+   [
+    "rgb(20, 21, 31)",
+    1
+   ],
+   [
+    "rgb(20, 21, 29)",
+    1
+   ],
+   [
+    "rgb(247, 244, 221)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Graphik 400",
+    65
+   ],
+   [
+    "Graphik 500",
+    14
+   ],
+   [
+    "Henrietta 600",
+    14
+   ],
+   [
+    "Kalam 600",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16.8px",
+    45
+   ],
+   [
+    "19.6px",
+    17
+   ],
+   [
+    "56px",
+    8
+   ],
+   [
+    "24.5px",
+    8
+   ],
+   [
+    "14px",
+    7
+   ],
+   [
+    "23.8px",
+    7
+   ],
+   [
+    "17.5px",
+    3
+   ],
+   [
+    "70px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "1px",
+    29
+   ],
+   [
+    "4px",
+    6
+   ],
+   [
+    "24px 24px 0px 0px",
+    1
+   ],
+   [
+    "16px",
+    1
+   ],
+   [
+    "12px 12px 0px 0px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.06) 0px 1px 58px 0px",
+    1
+   ],
+   [
+    "rgba(17, 17, 26, 0.1) 0px -16px 16px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "The Interview Kit — Land a Killer Product Design Job",
+  "lang": "en",
+  "description": "Digital Product Designer in Seattle, WA.",
+  "h1": [
+   "Land a killer job in product design"
+  ],
+  "nav": [
+   "Read a preview",
+   "Purchase · $25"
+  ]
+ },
+ "fontsLoaded": [
+  "Graphik normal",
+  "Graphik 500",
+  "Kalam bold",
+  "Henrietta 600"
+ ],
+ "motionHints": {
+  "runningAnimations": 4,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 10669,
+ "mobilePageHeight": 11080,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,203 @@
+{
+ "id": "s0436",
+ "url": "http://verde.io",
+ "capturedAt": "2026-12-11T05:36:41.298Z",
+ "finalUrl": "https://verde.io/",
+ "tokens": {
+  "title": "VERDE — Digital Design & Development",
+  "body": "rgb(245, 248, 246)",
+  "cssVars": {
+   "--ios-fix": "0px",
+   "--vh": "1vh",
+   "--scrollbar-width": "0px",
+   "--max-width": "2000px",
+   "--small-max-width": "990px",
+   "--menu-bar": "0px",
+   "--media-object-fit": "cover",
+   "--sat": "env(safe-area-inset-top)",
+   "--sar": "env(safe-area-inset-right)",
+   "--sab": "env(safe-area-inset-bottom)",
+   "--sal": "env(safe-area-inset-left)",
+   "--blur-amount": "20px",
+   "--blur-opacity": ".15",
+   "--html-bg": "#222b21",
+   "--body-bg": "rgb(245, 248, 246)",
+   "--text-color": "#222b21",
+   "--light-color": "#fff",
+   "--dark-color": "#222b21",
+   "--highlight-color": "#fff",
+   "--line-color": "rgba(17, 17, 17, .07)",
+   "--green": "#0c0",
+   "--light-green": "#d4ff00",
+   "--dark-green": "var(--dark-color)",
+   "--html-bg-rgb": "34, 43, 33",
+   "--body-bg-rgb": "245, 248, 246",
+   "--text-color-rgb": "34, 43, 33",
+   "--light-color-rgb": "245, 248, 246",
+   "--dark-color-rgb": "34, 43, 33",
+   "--green-rgb": "0, 204, 0",
+   "--dark-green-rgb": "var(--dark-color-rgb)",
+   "--highlight-color-rgb": "255, 255, 255",
+   "--img-bg": "rgba(17, 17, 17, .5)",
+   "--pad": "60px",
+   "--pad-big": "(var(--h-pad) * 2 + var(--logo))",
+   "--h-pad": "60px",
+   "--v-pad": "60px",
+   "--grid-h-pad": "40px",
+   "--grid-v-pad": "calc((var(--h-pad) + var(--grid-h-pad)))",
+   "--button-height": "40px",
+   "--small-button-height": "26px",
+   "--logo": "40px",
+   "--normal": "21px",
+   "--small": "18px",
+   "--tiny": "15px",
+   "--h1": "60px",
+   "--h2": "36px",
+   "--h3": "24px",
+   "--h4": "18px",
+   "--button": "15px",
+   "--big-border-radius": "5px",
+   "--small-border-radius": "3px",
+   "--swiper-theme-color": "#007aff",
+   "--swiper-navigation-size": "44px"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    124
+   ],
+   [
+    "rgb(34, 43, 33)",
+    31
+   ],
+   [
+    "rgba(34, 43, 33, 0.5)",
+    10
+   ],
+   [
+    "rgb(245, 248, 246)",
+    7
+   ],
+   [
+    "rgb(0, 204, 0)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    137
+   ],
+   [
+    "rgb(0, 204, 0)",
+    63
+   ],
+   [
+    "rgb(212, 255, 0)",
+    3
+   ],
+   [
+    "rgb(34, 43, 33)",
+    3
+   ],
+   [
+    "rgba(34, 43, 33, 0.5)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Calibre 400",
+    143
+   ],
+   [
+    "Calibre 700",
+    33
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18px",
+    125
+   ],
+   [
+    "21px",
+    26
+   ],
+   [
+    "15px",
+    12
+   ],
+   [
+    "12px",
+    10
+   ],
+   [
+    "24px",
+    2
+   ],
+   [
+    "60px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    66
+   ],
+   [
+    "3px",
+    61
+   ],
+   [
+    "5px",
+    10
+   ],
+   [
+    "10.5px",
+    10
+   ],
+   [
+    "100%",
+    2
+   ],
+   [
+    "20px",
+    2
+   ],
+   [
+    "40px",
+    1
+   ],
+   [
+    "30px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "VERDE — Digital Design & Development",
+  "lang": "",
+  "description": "The studio of Tudor Prisăcariu, a designer and developer focusing on refined www frontend aesthetics.",
+  "h1": [
+   "VERDE"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Calibre 400",
+  "Calibre 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 137,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 11452,
+ "mobilePageHeight": 6475,
+ "mobileOverflowX": false
+}

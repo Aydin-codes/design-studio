@@ -1,0 +1,202 @@
+{
+ "id": "s0244",
+ "url": "https://locomotive.ca",
+ "capturedAt": "2026-12-11T05:31:49.996Z",
+ "finalUrl": "https://locomotive.ca/en",
+ "tokens": {
+  "title": "Locomotive | Montreal web agency",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--color": "#000000",
+   "--color-bg": "#FFFFFF",
+   "--font-size": "15px",
+   "--spacing-micro-mobile": "8",
+   "--spacing-micro": "14",
+   "--spacing-tiny-mobile": "20",
+   "--spacing-tiny": "20",
+   "--spacing-small-mobile": "30",
+   "--spacing-small": "30",
+   "--spacing-medium-mobile": "40",
+   "--spacing-medium": "40",
+   "--spacing-large-mobile": "52",
+   "--spacing-large": "80",
+   "--spacing-big-mobile": "80",
+   "--spacing-big": "150",
+   "--spacing-huge-mobile": "100",
+   "--spacing-huge": "200",
+   "--spacing-enormous-mobile": "140",
+   "--spacing-enormous": "250",
+   "--border": "solid var(--border-size)",
+   "--grid-columns": "12",
+   "--grid-gutter": "20px",
+   "--grid-margin": "2.6666666667rem",
+   "--header-height": "4rem",
+   "--head-padding-vh": "0.25",
+   "--about-head-content-offset-vh": "0.15",
+   "--menu-color": "#FFFFFF",
+   "--menu-color-bg": "#312DFB",
+   "--font-size-medium": "1.7333333333rem",
+   "--font-size-huge": "7.6388888889vw",
+   "--font-size-h1": "4.6666666667rem",
+   "--font-size-h2": "1.7333333333rem",
+   "--font-size-h3": "1.4666666667rem",
+   "--font-size-h4": "1.3333333333rem",
+   "--font-size-h5": "1.2rem",
+   "--font-size-h6": "1.0666666667rem",
+   "--swiper-theme-color": "#007aff",
+   "--swiper-navigation-size": "44px",
+   "--cc-font-family": "-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\"",
+   "--cc-modal-border-radius": ".5rem",
+   "--cc-btn-border-radius": ".4rem",
+   "--cc-modal-transition-duration": ".25s",
+   "--cc-link-color": "var(--cc-btn-primary-bg)",
+   "--cc-modal-margin": "1rem",
+   "--cc-z-index": "2147483647",
+   "--cc-bg": "#fff",
+   "--cc-primary-color": "#2c2f31",
+   "--cc-secondary-color": "#5e6266",
+   "--cc-btn-primary-bg": "#30363c",
+   "--cc-btn-primary-color": "#fff",
+   "--cc-btn-primary-border-color": "var(--cc-btn-primary-bg)",
+   "--cc-btn-primary-hover-bg": "#000",
+   "--cc-btn-primary-hover-color": "#fff",
+   "--cc-btn-primary-hover-border-color": "var(--cc-btn-primary-hover-bg)",
+   "--cc-btn-secondary-bg": "#eaeff2",
+   "--cc-btn-secondary-color": "var(--cc-primary-color)",
+   "--cc-btn-secondary-border-color": "var(--cc-btn-secondary-bg)",
+   "--cc-btn-secondary-hover-bg": "#d4dae0",
+   "--cc-btn-secondary-hover-color": "#000",
+   "--cc-btn-secondary-hover-border-color": "#d4dae0",
+   "--cc-separator-border-color": "#f0f4f7",
+   "--cc-toggle-on-bg": "var(--cc-btn-primary-bg)",
+   "--cc-toggle-off-bg": "#667481",
+   "--cc-toggle-on-knob-bg": "#fff",
+   "--cc-toggle-off-knob-bg": "var(--cc-toggle-on-knob-bg)",
+   "--cc-toggle-readonly-bg": "#d5dee2",
+   "--cc-toggle-readonly-knob-bg": "#fff",
+   "--cc-toggle-readonly-knob-icon-color": "var(--cc-toggle-readonly-bg)",
+   "--cc-section-category-border": "var(--cc-cookie-category-block-bg)",
+   "--cc-cookie-category-block-bg": "#f0f4f7",
+   "--cc-cookie-category-block-border": "#f0f4f7",
+   "--cc-cookie-category-block-hover-bg": "#e9eff4",
+   "--cc-cookie-category-block-hover-border": "#e9eff4",
+   "--cc-cookie-category-expanded-block-bg": "transparent",
+   "--cc-cookie-category-expanded-block-hover-bg": "#dee4e9",
+   "--cc-overlay-bg": "rgba(0,0,0,.65)",
+   "--cc-footer-bg": "var(--cc-btn-secondary-bg)",
+   "--cc-footer-color": "var(--cc-secondary-color)",
+   "--cc-footer-border-color": "#e4eaed",
+   "--cc-pm-toggle-border-radius": "4em"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    222
+   ],
+   [
+    "rgb(0, 0, 0)",
+    98
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    4
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "HelveticaNowDisplay 400",
+    282
+   ],
+   [
+    "LocomotiveNew 400",
+    38
+   ]
+  ],
+  "fontSizes": [
+   [
+    "26px",
+    268
+   ],
+   [
+    "70px",
+    27
+   ],
+   [
+    "110px",
+    9
+   ],
+   [
+    "0px",
+    8
+   ],
+   [
+    "15px",
+    6
+   ],
+   [
+    "115.2px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    2
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Locomotive | Montreal web agency",
+  "lang": "en",
+  "description": "Locomotive® offers a wide range of creative and strategic services for remarkable brands, companies and organizations. Over the 15 years, Locomotive® has become a go-to for meaningful, innovative, results-driven digital experiences, web design and branding. Freshness guaranteed.",
+  "h1": [
+   "🔶 Locomotive®\nDigital-first Design Agency🍺🔞"
+  ],
+  "nav": [
+   "Locomotive®",
+   "Work",
+   "Agency",
+   "Careers",
+   "Store",
+   "Let's talk",
+   "Work",
+   "Agency",
+   "Careers",
+   "Let's talk",
+   "Store",
+   "Français",
+   "Work",
+   "Agency"
+  ]
+ },
+ "fontsLoaded": [
+  "HelveticaNowDisplay 400",
+  "LocomotiveNew 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 2,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 6598,
+ "mobilePageHeight": 5287,
+ "mobileOverflowX": false
+}

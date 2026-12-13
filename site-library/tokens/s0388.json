@@ -1,0 +1,79 @@
+{
+ "id": "s0388",
+ "url": "https://talent.foam.org",
+ "capturedAt": "2026-12-11T05:35:39.168Z",
+ "finalUrl": "https://www.foam.org/talent-2024",
+ "tokens": {
+  "title": "Talent 2024-2025 – Digital Exhibition | Foam: All about photography",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    42
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "__MONUMENT_GROTESK_FONT_d95056 400",
+    37
+   ],
+   [
+    "PurpleHaze 400",
+    6
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18px",
+    36
+   ],
+   [
+    "130px",
+    6
+   ],
+   [
+    "10px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Talent 2024-2025 – Digital Exhibition | Foam: All about photography",
+  "lang": "en",
+  "description": "Foam proudly presents 20 Talents selected for Foam Talent 2024-2025 in this interactive digital exhibition, highlighting the connections and unique artistic viewpoints.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "PurpleHaze 100 700",
+  "__MONUMENT_GROTESK_FONT_d95056 400",
+  "__MONUMENT_GROTESK_FONT_Fallback_d95056 normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 16,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

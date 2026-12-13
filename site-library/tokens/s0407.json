@@ -1,0 +1,73 @@
+{
+ "id": "s0407",
+ "url": "https://www.jonway.studio",
+ "capturedAt": "2026-12-11T05:36:10.711Z",
+ "finalUrl": "https://www.jonway.studio/",
+ "tokens": {
+  "title": "JW.S",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {
+   "--color-black": "#000000",
+   "--col-w": "calc((100cqi - 2 * 10px - 11 * 10px) / 12)",
+   "--col-gutter": "10px",
+   "--col-margin": "10px"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    7
+   ],
+   [
+    "rgb(114, 114, 114)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "custom-font-54f303a8-0942-4a7c-b6e7-f03743b1ac36 600",
+    8
+   ]
+  ],
+  "fontSizes": [
+   [
+    "9px",
+    8
+   ]
+  ],
+  "radii": [
+   [
+    "0px 486.812px 0px 0px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "JW.S",
+  "lang": "en",
+  "description": "A Los Angeles-based Creative Director / Designer. \n\nBrand. Interactive. Anything in-between.\n\nStrategic Dissonance™",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "custom-font-54f303a8-0942-4a7c-b6e7-f03743b1ac36 normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 200,
+  "video": 0,
+  "libs": [
+   "gsap"
+  ]
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

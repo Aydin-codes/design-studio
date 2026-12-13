@@ -1,0 +1,186 @@
+{
+ "id": "s0287",
+ "url": "https://jonathanmoore.com",
+ "capturedAt": "2026-12-11T05:32:56.246Z",
+ "finalUrl": "https://jonathanmoore.com/",
+ "tokens": {
+  "title": "Jonathan Moore",
+  "body": "rgb(11, 8, 9)",
+  "cssVars": {
+   "--v2-bg": "#0b0809",
+   "--v2-bg-rgb": "11 8 9",
+   "--v2-bg-chrome": "rgb(11 8 9 / .92)",
+   "--v2-text-1": "rgb(255 255 255 / 1)",
+   "--v2-text-2": "rgb(255 255 255 / .8)",
+   "--v2-text-3": "rgb(255 255 255 / .6)",
+   "--v2-text-4": "rgb(255 255 255 / .4)",
+   "--v2-text-5": "rgb(255 255 255 / .2)",
+   "--v2-text-6": "rgb(255 255 255 / .1)",
+   "--v2-accent-primary": "#C84A2D",
+   "--v2-accent-secondary": "#6B8E65",
+   "--v2-status-active": "var(--v2-accent-primary)",
+   "--v2-status-draft": "#5683d2",
+   "--v2-status-archive": "#a14b3a",
+   "--v2-font-sans": "\"ABC Whyte\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Helvetica, Arial, sans-serif",
+   "--v2-font-mono": "\"GT Pressura Mono\", SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", monospace",
+   "--v2-text-h1": "48px",
+   "--v2-text-h2": "32px",
+   "--v2-text-h3": "24px",
+   "--v2-text-h4": "20px",
+   "--v2-text-statement": "18px",
+   "--v2-text-body": "16px",
+   "--v2-text-body-sm": "14px",
+   "--v2-text-label": "12px",
+   "--v2-text-caption": "10px",
+   "--v2-leading-relaxed": "1.6",
+   "--v2-tracking-tight": "-.02em",
+   "--v2-content-width": "640px",
+   "--v2-content-pad": "1.5rem",
+   "--v2-section-gap": "92px",
+   "--v2-role-gap": "64px",
+   "--v2-role-internal-gap": "8px",
+   "--v2-header-margin": "80px",
+   "--v2-space-1": "4px",
+   "--v2-space-2": "8px",
+   "--v2-space-3": "12px",
+   "--v2-space-4": "16px",
+   "--v2-space-5": "24px",
+   "--v2-space-6": "32px",
+   "--v2-space-7": "48px",
+   "--v2-space-8": "64px",
+   "--v2-space-9": "96px",
+   "--v2-radius-0": "0",
+   "--v2-radius-sm": "2px",
+   "--v2-radius-md": "4px",
+   "--v2-radius-lg": "8px",
+   "--v2-radius-pill": "999px",
+   "--v2-radius-circle": "50%",
+   "--v2-elev-0": "none",
+   "--v2-stamp": "inset 0 0 0 1px var(--v2-text-5)",
+   "--v2-border-strong": "var(--v2-text-3)",
+   "--v2-border": "var(--v2-text-5)",
+   "--v2-border-subtle": "var(--v2-text-6)",
+   "--v2-selection-bg": "color-mix(in srgb, var(--v2-accent-secondary) 40%, transparent)"
+  },
+  "textColors": [
+   [
+    "rgba(255, 255, 255, 0.4)",
+    29
+   ],
+   [
+    "rgb(255, 255, 255)",
+    23
+   ],
+   [
+    "rgba(255, 255, 255, 0.2)",
+    15
+   ],
+   [
+    "rgba(255, 255, 255, 0.6)",
+    12
+   ],
+   [
+    "rgb(107, 142, 101)",
+    9
+   ],
+   [
+    "rgba(255, 255, 255, 0.8)",
+    5
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    16
+   ],
+   [
+    "rgb(200, 74, 45)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "GT Pressura Mono 400",
+    74
+   ],
+   [
+    "ABC Whyte 400",
+    14
+   ],
+   [
+    "ABC Whyte 500",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    50
+   ],
+   [
+    "10px",
+    16
+   ],
+   [
+    "20px",
+    9
+   ],
+   [
+    "11px",
+    8
+   ],
+   [
+    "18px",
+    5
+   ],
+   [
+    "14px",
+    5
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    5
+   ]
+  ],
+  "shadows": [
+   [
+    "color(srgb 0.419608 0.556863 0.396078 / 0.4) 0px -1.6px 0px 0px inset",
+    2
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Jonathan Moore",
+  "lang": "en",
+  "description": "Design engineer and entrepreneur at the intersection of creativity, product, and technology since 1999.",
+  "h1": [
+   "JONATHAN MOORE"
+  ],
+  "nav": [
+   "[\nEMAIL\n]",
+   "[\nX\n]",
+   "[\nGITHUB\n]",
+   "[\nLINKEDIN\n]",
+   "Stripe",
+   "Kosas Cosmetics",
+   "Style Hatch"
+  ]
+ },
+ "fontsLoaded": [
+  "ABC Whyte 400",
+  "ABC Whyte 500",
+  "GT Pressura Mono 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 28,
+  "canvas": 2,
+  "video": 8,
+  "libs": []
+ },
+ "pageHeight": 2835,
+ "mobilePageHeight": 2625,
+ "mobileOverflowX": false
+}

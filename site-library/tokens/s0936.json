@@ -1,0 +1,188 @@
+{
+ "id": "s0936",
+ "url": "https://www.vangoghmuseum.nl/en",
+ "capturedAt": "2026-12-11T05:47:58.312Z",
+ "finalUrl": "https://www.vangoghmuseum.nl/en",
+ "tokens": {
+  "title": "The Museum about Vincent van Gogh in Amsterdam - Van Gogh Museum",
+  "body": "rgb(248, 242, 216)",
+  "cssVars": {
+   "--background-color": "#fff",
+   "--sticky-opacity": "1",
+   "--zoom-bar-height": "5rem"
+  },
+  "textColors": [
+   [
+    "rgb(20, 20, 20)",
+    400
+   ],
+   [
+    "rgb(0, 0, 0)",
+    169
+   ],
+   [
+    "rgb(72, 72, 72)",
+    2
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(244, 244, 244)",
+    59
+   ],
+   [
+    "rgb(214, 214, 214)",
+    35
+   ],
+   [
+    "rgb(0, 0, 0)",
+    10
+   ],
+   [
+    "rgb(218, 204, 152)",
+    3
+   ],
+   [
+    "rgb(248, 242, 216)",
+    2
+   ],
+   [
+    "rgb(255, 206, 1)",
+    2
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgb(244, 151, 175)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "sans-serif 700",
+    254
+   ],
+   [
+    "sans-serif 400",
+    203
+   ],
+   [
+    "Gotham Rounded SSm 400",
+    52
+   ],
+   [
+    "sans-serif 600",
+    37
+   ],
+   [
+    "Gotham Rounded SSm 500",
+    27
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15px",
+    459
+   ],
+   [
+    "16.8668px",
+    65
+   ],
+   [
+    "12px",
+    35
+   ],
+   [
+    "15.821px",
+    6
+   ],
+   [
+    "65.3587px",
+    5
+   ],
+   [
+    "82.2255px",
+    1
+   ],
+   [
+    "36.9045px",
+    1
+   ],
+   [
+    "23.1918px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "15px",
+    59
+   ],
+   [
+    "60px",
+    35
+   ],
+   [
+    "7.5px",
+    30
+   ],
+   [
+    "32px",
+    9
+   ],
+   [
+    "3.75px",
+    3
+   ],
+   [
+    "40px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(0, 0, 0) 0px 0px 0px 2px inset",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.15) 0px 4px 16px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://www.vangoghmuseum.nl/statics/fonts/GothamRndSSm-Book_Web.woff2",
+   "https://www.vangoghmuseum.nl/statics/fonts/GothamRndSSm-Medium_Web.woff2"
+  ]
+ },
+ "meta": {
+  "title": "The Museum about Vincent van Gogh in Amsterdam - Van Gogh Museum",
+  "lang": "en",
+  "description": "Be moved by Vincent van Gogh’s extraordinary life story and Van Gogh's iconic masterpieces such as Sunflowers, Almond Blossom, The Bedroom and many more at the Van Gogh Museum in Amsterdam. Enjoy art exhibitions, workshops and tours. Book tickets at tickets.vangoghmuseum.com.",
+  "h1": [
+   "Discover the Life and Work of Vincent van Gogh"
+  ],
+  "nav": [
+   "Home",
+   "Webstore"
+  ]
+ },
+ "fontsLoaded": [
+  "Gotham Rounded SSm 400",
+  "Gotham Rounded SSm 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 15,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 6120,
+ "mobilePageHeight": 5739,
+ "mobileOverflowX": false
+}

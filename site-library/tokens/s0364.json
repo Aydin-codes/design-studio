@@ -1,0 +1,85 @@
+{
+ "id": "s0364",
+ "url": "https://noi.international",
+ "capturedAt": "2026-12-11T05:35:06.521Z",
+ "finalUrl": "https://noi.international/",
+ "tokens": {
+  "title": "NOI — Digital Design Studio",
+  "body": "rgb(17, 17, 17)",
+  "cssVars": {
+   "--paragraph": "21px",
+   "--pad": "60px",
+   "--grid-h-pad": "30px",
+   "--grid-v-pad": "30px",
+   "--menu-pad": "15px",
+   "--work-preview": "20px",
+   "--dot": "16px",
+   "--shadow": "12px",
+   "--ios-fix": "0px",
+   "--scrollbar-width": "0px"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    15
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(221, 221, 221)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Moderat 400",
+    14
+   ],
+   [
+    "Moderat 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "19px",
+    15
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": [
+   "https://noi.international/fonts/Moderat-Regular.woff2",
+   "https://noi.international/fonts/Moderat-Bold.woff2"
+  ]
+ },
+ "meta": {
+  "title": "NOI — Digital Design Studio",
+  "lang": "en",
+  "description": "We create sophisticated design experiences",
+  "h1": [
+   "NOI"
+  ],
+  "nav": [
+   "Studio",
+   "Work",
+   "Contact 🛸"
+  ]
+ },
+ "fontsLoaded": [
+  "Moderat bold",
+  "Moderat normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 0,
+  "libs": [
+   "THREE",
+   "anime"
+  ]
+ },
+ "pageHeight": 11384,
+ "mobilePageHeight": 10705,
+ "mobileOverflowX": false
+}

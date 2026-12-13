@@ -1,0 +1,71 @@
+{
+ "id": "s0975",
+ "url": "https://www.seksyplanety.com",
+ "capturedAt": "2026-12-11T05:48:48.880Z",
+ "finalUrl": "https://www.seksyplanety.com/",
+ "tokens": {
+  "title": "Seksy Planety",
+  "body": "rgb(4, 0, 1)",
+  "cssVars": {
+   "--safe-area-inset-top": "env(safe-area-inset-top)",
+   "--safe-area-inset-right": "env(safe-area-inset-right)",
+   "--safe-area-inset-bottom": "env(safe-area-inset-bottom)",
+   "--safe-area-inset-left": "env(safe-area-inset-left)",
+   "--padding": "2rem"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgb(4, 0, 1)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "HelveticaNeueLTCondensed 400",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "10px",
+    1
+   ],
+   [
+    "20px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Seksy Planety",
+  "lang": "en",
+  "description": "Seksy Planety",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "HelveticaNeueLTCondensed 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

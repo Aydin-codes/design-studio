@@ -1,0 +1,191 @@
+{
+ "id": "s0224",
+ "url": "https://13322566869.com",
+ "capturedAt": "2026-12-11T05:31:18.113Z",
+ "finalUrl": "https://13322566869.com/",
+ "tokens": {
+  "title": "Digital Producer - Specialised in Design",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    75
+   ],
+   [
+    "rgba(0, 0, 0, 0.85)",
+    64
+   ],
+   [
+    "rgb(0, 0, 0)",
+    20
+   ],
+   [
+    "rgb(255, 36, 67)",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.3)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.3)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    7
+   ],
+   [
+    "rgba(255, 255, 255, 0.2)",
+    4
+   ],
+   [
+    "rgb(38, 38, 38)",
+    4
+   ],
+   [
+    "rgb(255, 36, 67)",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.1)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.85)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "FoundersGrotesk-Medium 400",
+    119
+   ],
+   [
+    "FoundersGrotesk-Light 400",
+    23
+   ],
+   [
+    "HelveticaNeue-Thin 400",
+    16
+   ],
+   [
+    "FoundersGrotesk-Semibold 400",
+    4
+   ],
+   [
+    "FoundersGrotesk-Medium 500",
+    2
+   ],
+   [
+    "HelveticaNeue-Thin 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "225px",
+    63
+   ],
+   [
+    "15px",
+    41
+   ],
+   [
+    "48px",
+    15
+   ],
+   [
+    "32px",
+    11
+   ],
+   [
+    "312px",
+    6
+   ],
+   [
+    "26px",
+    6
+   ],
+   [
+    "56px",
+    5
+   ],
+   [
+    "13px",
+    4
+   ],
+   [
+    "12px",
+    4
+   ],
+   [
+    "20px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "112px",
+    15
+   ],
+   [
+    "100%",
+    11
+   ],
+   [
+    "12px",
+    4
+   ],
+   [
+    "16px",
+    1
+   ],
+   [
+    "32px",
+    1
+   ],
+   [
+    "8px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(255, 255, 255, 0.4) 0px 0px 0px 1px inset",
+    5
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Digital Producer - Specialised in Design",
+  "lang": "en",
+  "description": "Navigating your digital transformation through bespoke creative solutions, providing a personal touch.",
+  "h1": [],
+  "nav": [
+   "+13322566869"
+  ]
+ },
+ "fontsLoaded": [
+  "HelveticaNeue-Thin 200",
+  "FoundersGrotesk-Light 300",
+  "FoundersGrotesk-Medium 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 3,
+  "libs": []
+ },
+ "pageHeight": 16168,
+ "mobilePageHeight": 14560,
+ "mobileOverflowX": false
+}

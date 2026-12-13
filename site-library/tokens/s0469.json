@@ -1,0 +1,97 @@
+{
+ "id": "s0469",
+ "url": "https://cameronmcnab.com",
+ "capturedAt": "2026-12-11T05:37:31.121Z",
+ "finalUrl": "https://herei.cam/",
+ "tokens": {
+  "title": "Cameron McNab / Product Designer",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.25)",
+    1
+   ],
+   [
+    "rgb(174, 255, 2)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(16, 8, 33)",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.6)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Blender Bold Italic 701",
+    3
+   ],
+   [
+    "Blender Bold 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "16px",
+    4
+   ],
+   [
+    "28px",
+    1
+   ],
+   [
+    "30px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(255, 255, 255, 0.12) 0px 0px 0px 1px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Cameron McNab / Product Designer",
+  "lang": "en",
+  "description": "IC product designer with a love for code, prototypes, and the latest AI tools. 14 years of experience across tech startups and agencies.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Blender Bold 700",
+  "Blender Bold Italic 701",
+  "Blender Bold Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

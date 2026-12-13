@@ -1,0 +1,214 @@
+{
+ "id": "s1089",
+ "url": "http://pikeriver.co.nz",
+ "capturedAt": "2026-12-11T05:51:34.643Z",
+ "finalUrl": "https://pikeriver.co.nz/",
+ "tokens": {
+  "title": "DegenCity Casino — Welcome Package up to NZ$5,000",
+  "body": "rgb(8, 8, 20)",
+  "cssVars": {
+   "--font": "\"Power Grotesk\",\"Power Grotesk fallback: Arial\",sans-serif"
+  },
+  "textColors": [
+   [
+    "rgba(255, 255, 255, 0.68)",
+    152
+   ],
+   [
+    "rgb(255, 255, 255)",
+    135
+   ],
+   [
+    "rgba(255, 255, 255, 0.78)",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.5)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(16, 16, 41)",
+    21
+   ],
+   [
+    "rgba(255, 255, 255, 0.04)",
+    7
+   ],
+   [
+    "rgb(255, 255, 255)",
+    6
+   ],
+   [
+    "rgba(255, 255, 255, 0.02)",
+    6
+   ],
+   [
+    "rgb(11, 11, 27)",
+    2
+   ],
+   [
+    "rgb(52, 238, 243)",
+    2
+   ],
+   [
+    "rgb(23, 23, 53)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.05)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Power Grotesk 400",
+    153
+   ],
+   [
+    "Power Grotesk 700",
+    83
+   ],
+   [
+    "Power Grotesk 600",
+    31
+   ],
+   [
+    "Space Grotesk 700",
+    13
+   ],
+   [
+    "Power Grotesk 500",
+    9
+   ],
+   [
+    "Power Grotesk 800",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "17px",
+    95
+   ],
+   [
+    "15.2px",
+    47
+   ],
+   [
+    "11.2px",
+    42
+   ],
+   [
+    "18px",
+    37
+   ],
+   [
+    "12.8px",
+    20
+   ],
+   [
+    "13.6px",
+    11
+   ],
+   [
+    "20px",
+    10
+   ],
+   [
+    "22px",
+    9
+   ],
+   [
+    "40px",
+    7
+   ],
+   [
+    "28px",
+    6
+   ]
+  ],
+  "radii": [
+   [
+    "999px",
+    57
+   ],
+   [
+    "12px",
+    20
+   ],
+   [
+    "14px",
+    17
+   ],
+   [
+    "50%",
+    12
+   ],
+   [
+    "10px",
+    8
+   ],
+   [
+    "2px",
+    6
+   ],
+   [
+    "32px",
+    6
+   ],
+   [
+    "24px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.08) 0px 3px 8px -1px",
+    7
+   ],
+   [
+    "rgba(0, 0, 0, 0.25) 0px 8px 24px 0px",
+    1
+   ],
+   [
+    "rgba(52, 238, 243, 0.7) 0px 0px 8px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://pikeriver.co.nz/cabinet042b9976/fonts/c6b6f141e9ff2642.woff2"
+  ]
+ },
+ "meta": {
+  "title": "DegenCity Casino — Welcome Package up to NZ$5,000",
+  "lang": "en-NZ",
+  "description": "Thousands of pokies sit alongside live tables and crypto payments including Bitcoin and USDT. Join DegenCity and claim your first deposit match.",
+  "h1": [
+   "Score Big at DegenCity Casino with NZ$5,000 in Welcome Rewards"
+  ],
+  "nav": [
+   "DegenCity Casino",
+   "DegenCity Casino"
+  ]
+ },
+ "fontsLoaded": [
+  "Power Grotesk 700",
+  "Power Grotesk fallback: Arial 700",
+  "Font Awesome 6 Pro 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 38,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 11279,
+ "mobilePageHeight": 19906,
+ "mobileOverflowX": false
+}

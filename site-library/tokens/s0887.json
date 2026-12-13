@@ -1,0 +1,81 @@
+{
+ "id": "s0887",
+ "url": "http://designfestival.ddays.net",
+ "capturedAt": "2026-12-11T05:46:46.186Z",
+ "finalUrl": "https://www.e-hotels-lyon.com/fr/ddays/designfestival/",
+ "tokens": {
+  "title": "Musées, foires d’art et design à Paris : itinéraire culturel entre Grand Palais, Versailles et Boulogne-Billancourt",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    116
+   ],
+   [
+    "rgb(0, 0, 238)",
+    62
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Times New Roman 400",
+    149
+   ],
+   [
+    "Times New Roman 700",
+    29
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    147
+   ],
+   [
+    "18.72px",
+    19
+   ],
+   [
+    "24px",
+    9
+   ],
+   [
+    "13.3333px",
+    2
+   ],
+   [
+    "32px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Musées, foires d’art et design à Paris : itinéraire culturel entre Grand Palais, Versailles et Boulogne-Billancourt",
+  "lang": "fr",
+  "description": "",
+  "h1": [
+   "Voyage culturel à Paris : musées, foires d’art et design entre Grand Palais, Versailles et l’ouest parisien"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 5333,
+ "mobilePageHeight": 9569,
+ "mobileOverflowX": false
+}

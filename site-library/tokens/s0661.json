@@ -1,0 +1,182 @@
+{
+ "id": "s0661",
+ "url": "https://savor.it",
+ "capturedAt": "2026-12-11T05:41:21.594Z",
+ "finalUrl": "https://savor.it/",
+ "tokens": {
+  "title": "Home",
+  "body": "rgb(255, 249, 235)",
+  "cssVars": {
+   "--form-field-padding-top": "1.2em",
+   "--form-field-padding-bottom": ".4em",
+   "--form-field-padding-left": ".5rem",
+   "--form-field-padding-right": ".5rem",
+   "--form-field-inner-height": "3em",
+   "--nav-bar-height": "5rem",
+   "--nav-bar-logo-width": "10rem",
+   "--bubble-height": "40lvh",
+   "--grid-columns": "12",
+   "--grid-column-gap": "2rem",
+   "--scrollbar-width": "0px",
+   "--grid-max-width": "144rem",
+   "--grid-width-input": "calc(100vw - var(--scrollbar-width) - var(--grid-side-margin) * 2)",
+   "--grid-width": "min(var(--grid-width-input), var(--grid-max-width))",
+   "--grid-gaps-total": "var(--grid-column-gap) * (var(--grid-columns) - 1)",
+   "--grid-column-width": "calc( (var(--grid-width) - (var(--grid-gaps-total))) / var(--grid-columns) )",
+   "--grid-side-margin": "min(calc((2rem) + (4 - 2) * (100vw - 37.5rem) / 106.5), 4rem)"
+  },
+  "textColors": [
+   [
+    "rgb(255, 249, 235)",
+    242
+   ],
+   [
+    "rgb(55, 8, 8)",
+    39
+   ],
+   [
+    "rgb(240, 231, 215)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(240, 231, 215)",
+    12
+   ],
+   [
+    "rgb(55, 8, 8)",
+    4
+   ],
+   [
+    "rgb(0, 0, 0)",
+    3
+   ],
+   [
+    "rgb(255, 249, 235)",
+    3
+   ],
+   [
+    "rgba(255, 255, 255, 0.8)",
+    1
+   ],
+   [
+    "",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.7)",
+    1
+   ],
+   [
+    "rgb(248, 228, 125)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Suisse Intl 400",
+    280
+   ],
+   [
+    "Roslindale Display Condensed 300",
+    2
+   ],
+   [
+    "Suisse Intl 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "22px",
+    235
+   ],
+   [
+    "14px",
+    14
+   ],
+   [
+    "18px",
+    12
+   ],
+   [
+    "16px",
+    12
+   ],
+   [
+    "40px",
+    6
+   ],
+   [
+    "120px",
+    2
+   ],
+   [
+    "21.06px",
+    1
+   ],
+   [
+    "28px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "5px",
+    4
+   ],
+   [
+    "4px",
+    1
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Home",
+  "lang": "en",
+  "description": "Savor makes delightfully rich foods without animals, farmland, fertilizers, hormones, or antibiotics. These are real fats, not a substitute. That means all the calories to carry all the flavor. All they lack is the compromise – on performance, environmental impact, or price.",
+  "h1": [],
+  "nav": [
+   "Home",
+   "Process",
+   "Foods",
+   "Mission",
+   "Journal",
+   "Contact",
+   "Care",
+   "LinkedIn",
+   "Instagram",
+   "Press Kit",
+   "Terms of Service",
+   "Privacy Policy",
+   "Savor",
+   "Process"
+  ]
+ },
+ "fontsLoaded": [
+  "Suisse Intl 400",
+  "Suisse Intl 600",
+  "Roslindale Display Condensed 300"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 5,
+  "video": 2,
+  "libs": []
+ },
+ "pageHeight": 16663,
+ "mobilePageHeight": 12882,
+ "mobileOverflowX": false
+}

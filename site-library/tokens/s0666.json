@@ -1,0 +1,194 @@
+{
+ "id": "s0666",
+ "url": "https://www.thefoundation.house",
+ "capturedAt": "2026-12-11T05:41:29.337Z",
+ "finalUrl": "https://www.thefoundation.house/",
+ "tokens": {
+  "title": "Foundation | Real Estate Investment",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(43, 43, 43)",
+    173
+   ],
+   [
+    "rgb(122, 122, 122)",
+    100
+   ],
+   [
+    "rgb(255, 255, 255)",
+    85
+   ],
+   [
+    "rgb(0, 0, 0)",
+    9
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(0, 0, 0, 0.12)",
+    15
+   ],
+   [
+    "rgba(255, 3, 3, 0.25)",
+    12
+   ],
+   [
+    "rgb(255, 255, 255)",
+    10
+   ],
+   [
+    "rgb(164, 89, 255)",
+    7
+   ],
+   [
+    "rgb(43, 43, 43)",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0.15)",
+    6
+   ],
+   [
+    "",
+    5
+   ],
+   [
+    "rgb(241, 243, 246)",
+    5
+   ]
+  ],
+  "fonts": [
+   [
+    "Helvetica Now Display 400",
+    173
+   ],
+   [
+    "Helvetica Now Display 700",
+    129
+   ],
+   [
+    "Helvetica Now Display 500",
+    65
+   ]
+  ],
+  "fontSizes": [
+   [
+    "17px",
+    276
+   ],
+   [
+    "36px",
+    32
+   ],
+   [
+    "158.4px",
+    20
+   ],
+   [
+    "16px",
+    9
+   ],
+   [
+    "20.8px",
+    9
+   ],
+   [
+    "24px",
+    7
+   ],
+   [
+    "25.6px",
+    6
+   ],
+   [
+    "12.8px",
+    3
+   ],
+   [
+    "100.8px",
+    2
+   ],
+   [
+    "93.6px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "3.2px",
+    15
+   ],
+   [
+    "500px",
+    11
+   ],
+   [
+    "4.8px",
+    11
+   ],
+   [
+    "",
+    5
+   ],
+   [
+    "54px",
+    1
+   ],
+   [
+    "8px",
+    1
+   ],
+   [
+    "41.4px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    5
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Foundation | Real Estate Investment",
+  "lang": "en",
+  "description": "",
+  "h1": [
+   "Unlocking Smart Capital For Data-Driven Investors"
+  ],
+  "nav": [
+   "Contact Us",
+   "Apply Now",
+   "Menu",
+   "Apply",
+   "Close",
+   "About01",
+   "Programs02",
+   "Approach03",
+   "Technology04",
+   "Contact05"
+  ]
+ },
+ "fontsLoaded": [
+  "Helvetica Now Display 400",
+  "Helvetica Now Display 500",
+  "Helvetica Now Display 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 4,
+  "libs": [
+   "gsap",
+   "Lenis",
+   "ScrollTrigger"
+  ]
+ },
+ "pageHeight": 13062,
+ "mobilePageHeight": 13095,
+ "mobileOverflowX": false
+}

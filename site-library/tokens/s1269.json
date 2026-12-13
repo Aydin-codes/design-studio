@@ -1,0 +1,188 @@
+{
+ "id": "s1269",
+ "url": "https://joincobalt.com",
+ "capturedAt": "2026-12-11T05:56:33.419Z",
+ "finalUrl": "https://joincobalt.com/",
+ "tokens": {
+  "title": "Cobalt | Unleash the power of intuitive finance",
+  "body": "rgb(9, 9, 11)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(113, 113, 122)",
+    15
+   ],
+   [
+    "rgb(228, 228, 231)",
+    12
+   ],
+   [
+    "rgb(161, 161, 170)",
+    11
+   ],
+   [
+    "rgba(161, 161, 170, 0.8)",
+    11
+   ],
+   [
+    "rgb(212, 212, 216)",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0)",
+    5
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(9, 9, 11)",
+    26
+   ],
+   [
+    "rgba(24, 24, 27, 0.5)",
+    7
+   ],
+   [
+    "rgb(24, 24, 27)",
+    6
+   ],
+   [
+    "rgb(39, 39, 42)",
+    4
+   ],
+   [
+    "rgb(63, 63, 70)",
+    3
+   ],
+   [
+    "rgba(24, 24, 27, 0.6)",
+    1
+   ],
+   [
+    "rgba(34, 211, 238, 0.1)",
+    1
+   ],
+   [
+    "rgb(8, 145, 178)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "__Inter_f367f3 400",
+    38
+   ],
+   [
+    "__Inter_f367f3 500",
+    16
+   ],
+   [
+    "__Inter_f367f3 700",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13px",
+    20
+   ],
+   [
+    "14px",
+    19
+   ],
+   [
+    "18px",
+    14
+   ],
+   [
+    "48px",
+    3
+   ],
+   [
+    "72px",
+    1
+   ],
+   [
+    "20px",
+    1
+   ],
+   [
+    "32px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "9999px",
+    34
+   ],
+   [
+    "16px",
+    9
+   ],
+   [
+    "6px",
+    7
+   ],
+   [
+    "8px",
+    3
+   ],
+   [
+    "4px",
+    3
+   ],
+   [
+    "12px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 0px, rgba(244, 244, 245, 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    23
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 0px, rgba(255, 255, 255, 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    4
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 0px, rgba(161, 161, 170, 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    4
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 0px, rgb(39, 39, 42) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    3
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 0px inset, rgba(161, 161, 170, 0.1) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    3
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Cobalt | Unleash the power of intuitive finance",
+  "lang": "en",
+  "description": "Cobalt is a financial management platform empowering small business owners. Say goodbye to the outdated financial tools and manage your business with ease.",
+  "h1": [
+   "Unleash the power of intuitive finance"
+  ],
+  "nav": [
+   "Blog"
+  ]
+ },
+ "fontsLoaded": [
+  "__Inter_f367f3 100 900",
+  "__Inter_Fallback_f367f3 normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 5,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 4868,
+ "mobilePageHeight": 6554,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,106 @@
+{
+ "id": "s0877",
+ "url": "https://madebyfew.com",
+ "capturedAt": "2026-12-11T05:46:35.549Z",
+ "finalUrl": "https://next.madebyfew.com/signup",
+ "tokens": {
+  "title": "Made by Few",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(34, 34, 34)",
+    4
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    5
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Lato 700",
+    3
+   ],
+   [
+    "lato 600",
+    1
+   ],
+   [
+    "raleway 400",
+    1
+   ],
+   [
+    "raleway 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15px",
+    3
+   ],
+   [
+    "18px",
+    2
+   ],
+   [
+    "40px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "16px",
+    4
+   ],
+   [
+    "50px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.5) 0px 10px 25px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/css?family=Lato:400,400i,700,700i|Source+Sans+Pro:400,400i,700,700i|Raleway:400,400i,700,700i|Space+Mono:400,400i,700,700i"
+  ]
+ },
+ "meta": {
+  "title": "Made by Few",
+  "lang": "",
+  "description": "",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Lato 400",
+  "Lato 700",
+  "Raleway 400",
+  "Raleway 700",
+  "Source Sans Pro 400",
+  "Space Mono 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 1000,
+ "mobilePageHeight": 1056,
+ "mobileOverflowX": false
+}

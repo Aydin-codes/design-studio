@@ -1,0 +1,78 @@
+{
+ "id": "s0396",
+ "url": "https://www.postnew.xyz",
+ "capturedAt": "2026-12-11T05:35:52.237Z",
+ "finalUrl": "https://www.postnew.xyz/",
+ "tokens": {
+  "title": "PostNew, Moving Image Design",
+  "body": "rgb(26, 26, 26)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(250, 250, 250)",
+    14
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(255, 255, 255, 0.05)",
+    7
+   ],
+   [
+    "rgba(250, 250, 250, 0.3)",
+    6
+   ],
+   [
+    "rgba(43, 43, 43, 0.6)",
+    5
+   ],
+   [
+    "rgb(26, 26, 26)",
+    3
+   ],
+   [
+    "rgb(250, 250, 250)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "ABC Diatype Medium 500",
+    14
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18px",
+    10
+   ],
+   [
+    "22px",
+    4
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "PostNew, Moving Image Design",
+  "lang": "en",
+  "description": "Dutch-born, London-based creative working across Motion, CGI, and Graphic Design.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "ABC Diatype Medium 500",
+  "ABC Diatype Medium Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 4,
+  "libs": []
+ },
+ "pageHeight": 6300,
+ "mobilePageHeight": 2330,
+ "mobileOverflowX": false
+}

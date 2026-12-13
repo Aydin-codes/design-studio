@@ -1,0 +1,72 @@
+{
+ "id": "s0367",
+ "url": "https://posthuman.studio",
+ "capturedAt": "2026-12-11T05:35:11.084Z",
+ "finalUrl": "https://posthuman.studio/",
+ "tokens": {
+  "title": "POSTHUMAN",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {
+   "--lightningcss-light": "",
+   "--lightningcss-dark": "initial",
+   "--background": "#000",
+   "--foreground": "#fff"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    12
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "helvetica 400",
+    12
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    11
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "POSTHUMAN",
+  "lang": "en",
+  "description": "London-based independent creative agency and production studio crafting distinctive visual worlds and narratives for brands across beauty, luxury, technology and culture.",
+  "h1": [
+   "POSTHUMAN"
+  ],
+  "nav": [
+   "INDEX",
+   "ABOUT",
+   "PLAY"
+  ]
+ },
+ "fontsLoaded": [
+  "helvetica 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 3,
+  "canvas": 0,
+  "video": 40,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

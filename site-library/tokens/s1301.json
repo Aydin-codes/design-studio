@@ -1,0 +1,247 @@
+{
+ "id": "s1301",
+ "url": "https://www.billow.so",
+ "capturedAt": "2026-12-11T05:57:17.283Z",
+ "finalUrl": "https://www.billow.so/",
+ "tokens": {
+  "title": "Billow ⋅ From lead to paid. All in one place.",
+  "body": "rgb(252, 253, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(68, 98, 120)",
+    70
+   ],
+   [
+    "rgb(0, 28, 46)",
+    62
+   ],
+   [
+    "oklch(0.18 0.03 268)",
+    33
+   ],
+   [
+    "oklch(0.545 0.015 268)",
+    27
+   ],
+   [
+    "rgb(252, 253, 255)",
+    4
+   ],
+   [
+    "color(display-p3 0.159642 0.489281 0.98374)",
+    4
+   ],
+   [
+    "rgb(18, 18, 18)",
+    2
+   ],
+   [
+    "rgb(117, 117, 117)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    51
+   ],
+   [
+    "rgb(219, 243, 255)",
+    29
+   ],
+   [
+    "rgba(0, 28, 46, 0.08)",
+    26
+   ],
+   [
+    "rgb(252, 253, 255)",
+    16
+   ],
+   [
+    "oklch(0.9911 0.001 268)",
+    15
+   ],
+   [
+    "color(display-p3 0.468015 0.622272 0.853659)",
+    12
+   ],
+   [
+    "color(display-p3 0.159642 0.489281 0.98374)",
+    8
+   ],
+   [
+    "rgba(77, 113, 140, 0.08)",
+    7
+   ]
+  ],
+  "fonts": [
+   [
+    "Open Runde 400",
+    71
+   ],
+   [
+    "Open Runde 500",
+    64
+   ],
+   [
+    "Open Runde 600",
+    27
+   ],
+   [
+    "Lastik Variable Variable Regular 400",
+    27
+   ],
+   [
+    "Inter 600",
+    16
+   ],
+   [
+    "Inter 500",
+    2
+   ],
+   [
+    "Gveret Levin 400",
+    1
+   ],
+   [
+    "Inter 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15px",
+    58
+   ],
+   [
+    "14px",
+    25
+   ],
+   [
+    "11px",
+    23
+   ],
+   [
+    "12px",
+    23
+   ],
+   [
+    "13px",
+    14
+   ],
+   [
+    "17px",
+    13
+   ],
+   [
+    "24px",
+    11
+   ],
+   [
+    "16px",
+    7
+   ],
+   [
+    "56px",
+    7
+   ],
+   [
+    "10px",
+    7
+   ]
+  ],
+  "radii": [
+   [
+    "100px",
+    46
+   ],
+   [
+    "12px",
+    32
+   ],
+   [
+    "32px",
+    28
+   ],
+   [
+    "16px",
+    22
+   ],
+   [
+    "8px",
+    15
+   ],
+   [
+    "6px",
+    13
+   ],
+   [
+    "50px",
+    11
+   ],
+   [
+    "10px",
+    11
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 7, 26, 0.12) 0px 0.602187px 0.602187px -1.25px, rgba(0, 7, 26, 0.11) 0px 2.28853px 2.28853px -2.5px, rgba(0, 7, 26, 0.04) 0px 10px 10px -3.75px",
+    21
+   ],
+   [
+    "rgba(0, 2, 23, 0.26) 0px 0.602187px 0.602187px -1.5px, rgba(0, 2, 23, 0.22) 0px 2.28853px 2.28853px -3px, rgba(0, 2, 23, 0.03) 0px 10px 10px -4.5px",
+    8
+   ],
+   [
+    "rgba(0, 64, 255, 0.22) 0px 0.722625px 2.74597px -1.16667px, rgba(0, 64, 255, 0.19) 0px 2.74624px 10.4357px -2.33333px, rgba(0, 64, 255, 0.1) 0px 12px 45.6px -3.5px",
+    4
+   ],
+   [
+    "rgba(1, 27, 46, 0.16) 0px 0.482901px 0.338031px -1.75px, rgba(1, 27, 46, 0.07) 0px 4px 2.8px -3.5px",
+    4
+   ],
+   [
+    "color(display-p3 0.159642 0.489281 0.98374 / 0.404348) 0px -10px 40px -30px",
+    3
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.gstatic.com/"
+  ]
+ },
+ "meta": {
+  "title": "Billow ⋅ From lead to paid. All in one place.",
+  "lang": "en",
+  "description": "Billow runs your whole client business: Leads, offers, projects, invoices, CRM, and finances, and shows you who's profitable and what's working. One platform, no more guessing.",
+  "h1": [
+   "From Lead To Paid.\nAll In One Place."
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Gveret Levin 400",
+  "Lastik Variable Variable Regular 400",
+  "Inter 700",
+  "Open Runde 500",
+  "Open Runde 400",
+  "Lastik Test Bold 700",
+  "Inter 400",
+  "Inter 600",
+  "Inter 500",
+  "Open Runde 600",
+  "Lastik Variable Variable Regular Placeholder normal",
+  "Inter Placeholder normal",
+  "Lastik Test Bold Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 10363,
+ "mobilePageHeight": 7941,
+ "mobileOverflowX": false
+}

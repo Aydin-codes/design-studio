@@ -1,0 +1,207 @@
+{
+ "id": "s0018",
+ "url": "https://razorpay.com/sprint/26",
+ "capturedAt": "2026-12-11T05:24:11.896Z",
+ "finalUrl": "https://razorpay.com/sprint/26",
+ "tokens": {
+  "title": "Razorpay Sprint 2026: The Age of AI-Native Payments",
+  "body": "rgb(26, 26, 26)",
+  "cssVars": {
+   "--grey": "#2c2c2c",
+   "--rzp-blue2": "#0039ff",
+   "--white": "white",
+   "--black": "#151515",
+   "--rzp-blue": "#305eff",
+   "--yellow": "#e3f51a",
+   "--bodytextcolour2": "#777",
+   "--sky": "#b8cbd1",
+   "--stack-overlap": "100px"
+  },
+  "textColors": [
+   [
+    "rgb(120, 120, 120)",
+    115
+   ],
+   [
+    "rgb(0, 0, 0)",
+    92
+   ],
+   [
+    "rgb(255, 255, 255)",
+    57
+   ],
+   [
+    "rgb(91, 91, 91)",
+    36
+   ],
+   [
+    "rgb(229, 235, 255)",
+    18
+   ],
+   [
+    "rgb(208, 208, 208)",
+    16
+   ],
+   [
+    "rgb(44, 44, 44)",
+    14
+   ],
+   [
+    "rgb(102, 136, 255)",
+    11
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(21, 21, 21)",
+    24
+   ],
+   [
+    "rgb(0, 57, 255)",
+    14
+   ],
+   [
+    "rgb(255, 255, 255)",
+    9
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(240, 240, 240)",
+    2
+   ],
+   [
+    "rgba(14, 14, 14, 0.4)",
+    2
+   ],
+   [
+    "rgb(233, 233, 233)",
+    1
+   ],
+   [
+    "rgb(237, 237, 237)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter_tight 400",
+    157
+   ],
+   [
+    "Tasa_Regular 400",
+    103
+   ],
+   [
+    "Inter_tight 500",
+    77
+   ],
+   [
+    "Geist_mono 400",
+    25
+   ],
+   [
+    "Tasa 500",
+    17
+   ],
+   [
+    "Inter_tight 200",
+    7
+   ],
+   [
+    "Inter_tight 300",
+    6
+   ],
+   [
+    "Inter_tight 700",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    158
+   ],
+   [
+    "10px",
+    68
+   ],
+   [
+    "24px",
+    63
+   ],
+   [
+    "32px",
+    34
+   ],
+   [
+    "48px",
+    20
+   ],
+   [
+    "20px",
+    17
+   ],
+   [
+    "14.4px",
+    8
+   ],
+   [
+    "38.4px",
+    6
+   ],
+   [
+    "18.4px",
+    6
+   ],
+   [
+    "11.2px",
+    6
+   ]
+  ],
+  "radii": [
+   [
+    "999px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.2) 4px 2px 20px 3px",
+    2
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Razorpay Sprint 2026: The Age of AI-Native Payments",
+  "lang": "",
+  "description": "Razorpay Sprint 2026 Unveils 100+ Launches, From AI-native Payment Upgrades to Agentic Business Banking. The Agentic Era Begins Today.",
+  "h1": [
+   "Agentic Stack",
+   "Agentic Payments",
+   "Agentic Platform"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Inter_tight 100 900",
+  "Geist_mono 100 900",
+  "Tasa_Regular 400",
+  "Tasa 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 44,
+  "video": 0,
+  "libs": [
+   "gsap",
+   "ScrollTrigger"
+  ]
+ },
+ "pageHeight": 23873,
+ "mobilePageHeight": 32940,
+ "mobileOverflowX": false
+}

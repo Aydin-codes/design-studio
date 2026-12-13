@@ -1,0 +1,112 @@
+{
+ "id": "s0992",
+ "url": "https://ulyssesdesanti.com",
+ "capturedAt": "2026-12-11T05:49:15.437Z",
+ "finalUrl": "https://ulyssesdesanti.com/",
+ "tokens": {
+  "title": "Ulysses de Santi - Design Dealer and Curator",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--margin": "10rem",
+   "--gap": "10rem",
+   "--column": "calc(var(--rvw)*100/9 - var(--margin)*2/9 - var(--gap)*8/9)"
+  },
+  "textColors": [
+   [
+    "rgb(12, 12, 12)",
+    19
+   ],
+   [
+    "rgb(255, 255, 255)",
+    10
+   ],
+   [
+    "rgba(13, 13, 13, 0)",
+    7
+   ],
+   [
+    "rgba(13, 13, 13, 0.4)",
+    5
+   ],
+   [
+    "rgba(12, 12, 12, 1)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(255, 0, 0, 0.2)",
+    9
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgba(240, 240, 240, 0.6)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "The Future 500",
+    38
+   ],
+   [
+    "Animo 400",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    21
+   ],
+   [
+    "16px",
+    17
+   ],
+   [
+    "40px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "5px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.05) 0px 1px 1px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Ulysses de Santi - Design Dealer and Curator",
+  "lang": "en",
+  "description": "Sourcing Masterpieces, Curating Spaces, Creating Beauty.",
+  "h1": [],
+  "nav": [
+   "Exhibitions",
+   "Spaces",
+   "About"
+  ]
+ },
+ "fontsLoaded": [
+  "The Future 400",
+  "The Future 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 37,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 9031,
+ "mobilePageHeight": 8749,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,72 @@
+{
+ "id": "s0329",
+ "url": "https://gilhuybrecht.com",
+ "capturedAt": "2026-12-11T05:33:55.252Z",
+ "finalUrl": "https://gilhuybrecht.com/",
+ "tokens": {
+  "title": "Gil Huybrecht — Freelance designer & art director",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--size": "390"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    129
+   ],
+   [
+    "rgba(255, 255, 255, 0.4)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(44, 44, 47, 0.6)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "sans 500",
+    131
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16.32px",
+    131
+   ]
+  ],
+  "radii": [
+   [
+    "4.8px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Gil Huybrecht — Freelance designer & art director",
+  "lang": "en",
+  "description": "Independent designer specialised in editorial websites, ecommerce and immersive online experiences.",
+  "h1": [],
+  "nav": [
+   "Profile",
+   "Grid",
+   "Gallery"
+  ]
+ },
+ "fontsLoaded": [
+  "sans 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 4440,
+ "mobilePageHeight": 5174,
+ "mobileOverflowX": false
+}

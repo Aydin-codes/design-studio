@@ -1,0 +1,240 @@
+{
+ "id": "s0774",
+ "url": "https://www.karststonepaper.com",
+ "capturedAt": "2026-12-11T05:44:00.996Z",
+ "finalUrl": "https://karst-goods-hydrogen-da07598423e4ffde70f6.o2.myshopify.dev/",
+ "tokens": {
+  "title": "Karst Goods | Home",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--color-flow-cobalt": "#2F59FF",
+   "--color-burgundy": "#4C2227",
+   "--color-olive": "#616650",
+   "--color-ux-success": "#07cb9c",
+   "--color-friction-stone": "#CFCCC4",
+   "--color-friction-graphite": "#6C685F",
+   "--color-mono-black-10": "#f0f0f0",
+   "--color-marine": "#2C3747",
+   "--color-mono-black-90": "#1e1e1e",
+   "--color-friction-timber": "#8E5C34",
+   "--color-ux-error": "#f75757",
+   "--color-mono-black-80": "#383838",
+   "--color-flow-lilac": "#BEC1E2",
+   "--color-mono-black-70": "#4a4a4a",
+   "--color-flow-canary": "#FFF44A",
+   "--color-mono-black-100": "#000000",
+   "--color-mono-black-60": "#595959",
+   "--color-flow-tangelo": "#F25C2A",
+   "--color-mono-black-30": "#c7c7c7",
+   "--color-light-cream": "#FFFBF2",
+   "--color-friction-charcoal": "#323232",
+   "--color-friction-cream": "#FFF6E2",
+   "--color-mono-black": "#323232",
+   "--color-mono-white": "#ffffff",
+   "--color-mono-black-50": "#787878",
+   "--color-mono-black-20": "#dddee2",
+   "--color-friction-bone": "#EEEEEE",
+   "--color-friction-purple": "#A273BF",
+   "--color-digital-mint": "#EDF3E0",
+   "--color-friction-slate": "#434037",
+   "--color-mono-black-0": "#ffffff",
+   "--color-flow-olive": "#77934A",
+   "--color-flow-sage": "#99A382",
+   "--cubic-easing": "cubic-bezier(0.215, 0.61, 0.355, 1)",
+   "--kl-reviews-color-light-gray": "#e9e9eb"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    113
+   ],
+   [
+    "rgb(50, 50, 50)",
+    51
+   ],
+   [
+    "rgb(118, 118, 118)",
+    44
+   ],
+   [
+    "rgb(255, 255, 255)",
+    39
+   ],
+   [
+    "rgb(30, 30, 30)",
+    20
+   ],
+   [
+    "rgb(255, 246, 226)",
+    11
+   ],
+   [
+    "rgb(108, 104, 95)",
+    8
+   ],
+   [
+    "rgb(120, 120, 120)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(50, 50, 50)",
+    57
+   ],
+   [
+    "rgb(207, 204, 196)",
+    39
+   ],
+   [
+    "rgb(255, 251, 242)",
+    19
+   ],
+   [
+    "rgb(255, 255, 255)",
+    12
+   ],
+   [
+    "rgb(0, 0, 0)",
+    4
+   ],
+   [
+    "rgb(255, 246, 226)",
+    4
+   ],
+   [
+    "rgb(47, 89, 255)",
+    3
+   ],
+   [
+    "rgb(190, 193, 226)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Monument Grotesk 400",
+    280
+   ],
+   [
+    "Tiempos Headline 300",
+    11
+   ],
+   [
+    "Times New Roman 400",
+    4
+   ],
+   [
+    "Monument Grotesk 200",
+    1
+   ],
+   [
+    "Arial 700",
+    1
+   ],
+   [
+    "Arial 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18px",
+    101
+   ],
+   [
+    "14px",
+    93
+   ],
+   [
+    "16px",
+    26
+   ],
+   [
+    "20px",
+    20
+   ],
+   [
+    "12px",
+    18
+   ],
+   [
+    "24px",
+    16
+   ],
+   [
+    "45px",
+    8
+   ],
+   [
+    "10px",
+    8
+   ],
+   [
+    "25px",
+    3
+   ],
+   [
+    "13.889px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    30
+   ],
+   [
+    "49px",
+    11
+   ],
+   [
+    "4px",
+    6
+   ],
+   [
+    "9999px",
+    1
+   ],
+   [
+    "100%",
+    1
+   ],
+   [
+    "4px 0px 0px 4px",
+    1
+   ],
+   [
+    "100px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Karst Goods | Home",
+  "lang": "EN",
+  "description": "We started Karst in 2016, in Sydney with an original idea and a genuine purpose.",
+  "h1": [
+   "Our customers say it best"
+  ],
+  "nav": [
+   "Wholesale",
+   "Co-Brand"
+  ]
+ },
+ "fontsLoaded": [
+  "Monument Grotesk 400",
+  "Tiempos Headline 300"
+ ],
+ "motionHints": {
+  "runningAnimations": 3,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 6788,
+ "mobilePageHeight": 8172,
+ "mobileOverflowX": false
+}

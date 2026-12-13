@@ -1,0 +1,199 @@
+{
+ "id": "s0116",
+ "url": "https://www.interfacecraft.dev",
+ "capturedAt": "2026-12-11T05:27:56.243Z",
+ "finalUrl": "https://www.interfacecraft.dev/",
+ "tokens": {
+  "title": "Interface Craft: design with uncommon care, by Josh Puckett",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--lightningcss-light": "initial",
+   "--lightningcss-dark": "",
+   "--background": "#fff",
+   "--foreground": "#171717",
+   "--gradient-color": "255,255,255",
+   "--interactive-stage-bg": "#fff",
+   "--interactive-stage-stroke": "#0000001a"
+  },
+  "textColors": [
+   [
+    "lab(35.5168 1.08604 4.07829)",
+    17
+   ],
+   [
+    "lab(9.03835 1.15298 1.92955)",
+    16
+   ],
+   [
+    "oklab(0.374 0.00381358 0.00925091 / 0.9)",
+    8
+   ],
+   [
+    "lab(48.1164 2.35701 4.26852)",
+    6
+   ],
+   [
+    "lab(15.0353 1.96067 1.53427)",
+    3
+   ],
+   [
+    "rgba(246, 235, 217, 0.7)",
+    2
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(255, 255, 194)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "oklab(0 0 0 / 0.1)",
+    7
+   ],
+   [
+    "rgb(255, 255, 255)",
+    6
+   ],
+   [
+    "rgb(246, 235, 217)",
+    3
+   ],
+   [
+    "rgb(83, 243, 153)",
+    3
+   ],
+   [
+    "rgb(229, 79, 16)",
+    3
+   ],
+   [
+    "rgb(10, 144, 210)",
+    2
+   ],
+   [
+    "rgb(33, 31, 30)",
+    2
+   ],
+   [
+    "lab(9.03835 1.15298 1.92955)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "system-ui 400",
+    29
+   ],
+   [
+    "system-ui 500",
+    23
+   ],
+   [
+    "Signifier 400",
+    9
+   ],
+   [
+    "system-ui 600",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18px",
+    38
+   ],
+   [
+    "15px",
+    8
+   ],
+   [
+    "16px",
+    6
+   ],
+   [
+    "28px",
+    5
+   ],
+   [
+    "20px",
+    3
+   ],
+   [
+    "17px",
+    2
+   ],
+   [
+    "14px",
+    1
+   ],
+   [
+    "50px",
+    1
+   ],
+   [
+    "12px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    9
+   ],
+   [
+    "16px",
+    8
+   ],
+   [
+    "8px",
+    3
+   ],
+   [
+    "4px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.06) 0px 1px 2px 0px, rgba(0, 0, 0, 0.12) 0px 8px 24px -4px, rgba(0, 0, 0, 0.18) 0px 24px 56px -12px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 1px, rgba(0, 0, 0, 0.04) 0px 1px 2px 0px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.1) 0px 1px 2px -1px",
+    2
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Interface Craft: design with uncommon care, by Josh Puckett",
+  "lang": "en",
+  "description": "A working library for designers and engineers who care about interface design. More than 40 articles, walkthroughs, interactive videos, skill files, and tools.",
+  "h1": [
+   "Interface Craft"
+  ],
+  "nav": [
+   "Login"
+  ]
+ },
+ "fontsLoaded": [
+  "Signifier 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 5,
+  "video": 2,
+  "libs": []
+ },
+ "pageHeight": 6123,
+ "mobilePageHeight": 7091,
+ "mobileOverflowX": false
+}

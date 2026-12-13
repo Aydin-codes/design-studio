@@ -1,0 +1,242 @@
+{
+ "id": "s0009",
+ "url": "https://sort.to",
+ "capturedAt": "2026-12-11T05:23:51.363Z",
+ "finalUrl": "https://sort.to/",
+ "tokens": {
+  "title": "Sort — Your distraction-free reader",
+  "body": "lab(100 0 0)",
+  "cssVars": {
+   "--radius": ".5rem",
+   "--background": "#fff",
+   "--foreground": "#131110",
+   "--card": "#f7f5f3",
+   "--card-foreground": "#131110",
+   "--popover": "#fff",
+   "--popover-foreground": "#131110",
+   "--primary": "#131110",
+   "--primary-foreground": "#fff",
+   "--secondary": "#f3f1f0",
+   "--secondary-foreground": "#131110",
+   "--muted": "#f3f1f0",
+   "--muted-foreground": "#656360",
+   "--accent": "#f3f1f0",
+   "--accent-foreground": "#131110",
+   "--destructive": "#e40014",
+   "--destructive-foreground": "#f8fafc",
+   "--border": "#e6e4e2",
+   "--input": "#e6e4e2",
+   "--ring": "#a19e9b",
+   "--chart-1": "#f05100",
+   "--chart-2": "#009588",
+   "--chart-3": "#104e64",
+   "--chart-4": "#fcbb00",
+   "--chart-5": "#f99c00",
+   "--sidebar": "#f8fafc",
+   "--sidebar-foreground": "#020618",
+   "--sidebar-primary": "#0f172b",
+   "--sidebar-primary-foreground": "#f8fafc",
+   "--sidebar-accent": "#f1f5f9",
+   "--sidebar-accent-foreground": "#0f172b",
+   "--sidebar-border": "#e2e8f0",
+   "--sidebar-ring": "#90a1b9"
+  },
+  "textColors": [
+   [
+    "lab(5.2637 0.388026 0.736707)",
+    25
+   ],
+   [
+    "lab(41.9909 0.841945 1.66371)",
+    21
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.9)",
+    4
+   ],
+   [
+    "oklab(0.18 0.00149813 0.00260216 / 0.8)",
+    3
+   ],
+   [
+    "lab(100 0 0)",
+    2
+   ],
+   [
+    "oklab(0.18 0.00149813 0.00260216 / 0.7)",
+    1
+   ],
+   [
+    "oklab(0.18 0.00149813 0.00260216 / 0.5)",
+    1
+   ],
+   [
+    "oklab(0.18 0.00149813 0.00260216 / 0.6)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "lab(96.5148 0.500023 0.995004)",
+    8
+   ],
+   [
+    "lab(5.2637 0.388026 0.736707)",
+    6
+   ],
+   [
+    "lab(95.3548 0.500023 0.995028)",
+    5
+   ],
+   [
+    "lab(66.9756 -58.27 19.5419)",
+    3
+   ],
+   [
+    "lab(100 0 0)",
+    1
+   ],
+   [
+    "oklab(0.999998 -0.00000980496 0.0000234246 / 0.6)",
+    1
+   ],
+   [
+    "rgb(230, 205, 109)",
+    1
+   ],
+   [
+    "lab(72.7183 31.8672 97.9407)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 400",
+    36
+   ],
+   [
+    "Inter 500",
+    18
+   ],
+   [
+    "STIX Two Text 400",
+    6
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    21
+   ],
+   [
+    "14px",
+    11
+   ],
+   [
+    "15px",
+    7
+   ],
+   [
+    "12px",
+    5
+   ],
+   [
+    "18px",
+    5
+   ],
+   [
+    "40px",
+    4
+   ],
+   [
+    "13px",
+    2
+   ],
+   [
+    "10px",
+    2
+   ],
+   [
+    "72px",
+    2
+   ],
+   [
+    "19px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    18
+   ],
+   [
+    "16px",
+    6
+   ],
+   [
+    "20px",
+    5
+   ],
+   [
+    "4px",
+    2
+   ],
+   [
+    "12px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.5) 0px 20px 40px -10px",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.1) 0px 1px 2px -1px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0 0 0 / 0.05) 0px 0px 0px 1px, rgba(0, 0, 0, 0.6) 0px 40px 120px -20px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=STIX+Two+Text:wght@400;500;600;700&display=swap",
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/"
+  ]
+ },
+ "meta": {
+  "title": "Sort — Your distraction-free reader",
+  "lang": "en",
+  "description": "Add your favorite sources. Save articles to read later. Bringing RSS into the modern age.",
+  "h1": [
+   "Your distraction-free reader"
+  ],
+  "nav": [
+   "Sort",
+   "Features",
+   "Pricing",
+   "Log in",
+   "Roadmap",
+   "Contact",
+   "Legal notice",
+   "Privacy"
+  ]
+ },
+ "fontsLoaded": [
+  "Inter 400",
+  "Inter 500",
+  "STIX Two Text 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 7,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 4502,
+ "mobilePageHeight": 6001,
+ "mobileOverflowX": false
+}

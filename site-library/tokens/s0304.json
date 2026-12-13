@@ -1,0 +1,157 @@
+{
+ "id": "s0304",
+ "url": "https://destroytoday.com",
+ "capturedAt": "2026-12-11T05:33:16.464Z",
+ "finalUrl": "https://destroytoday.com/",
+ "tokens": {
+  "title": "Jonnie Hallman (@destroytoday) - an indie design engineer in Brooklyn",
+  "body": "rgb(0, 0, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(34, 34, 34)",
+    18
+   ],
+   [
+    "rgb(0, 0, 255)",
+    14
+   ],
+   [
+    "rgb(255, 255, 255)",
+    7
+   ],
+   [
+    "rgb(85, 90, 191)",
+    6
+   ],
+   [
+    "rgb(216, 212, 207)",
+    3
+   ],
+   [
+    "rgb(233, 213, 213)",
+    2
+   ],
+   [
+    "rgb(0, 0, 238)",
+    1
+   ],
+   [
+    "rgb(0, 35, 126)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "",
+    3
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgb(0, 0, 255)",
+    1
+   ],
+   [
+    "rgb(44, 43, 40)",
+    1
+   ],
+   [
+    "rgb(18, 19, 17)",
+    1
+   ],
+   [
+    "rgb(52, 152, 219)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgb(255, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "-apple-system 400",
+    53
+   ],
+   [
+    "-apple-system 600",
+    1
+   ],
+   [
+    " ",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    51
+   ],
+   [
+    "24px",
+    3
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.5) 0px 22.8571px 45.7143px -11.4286px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.5) 0px 13.7143px 27.4286px -6.85714px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.5) 0px 32px 64px -16px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Jonnie Hallman (@destroytoday) - an indie design engineer in Brooklyn",
+  "lang": "en",
+  "description": "An indie design engineer based in Brooklyn.",
+  "h1": [
+   "Jonnie Hallman is an independent design engineer in New York.",
+   "That’s all. What now?"
+  ],
+  "nav": [
+   "Blog",
+   "RSS",
+   "LinkedIn",
+   "Email"
+  ]
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 11712,
+ "mobilePageHeight": 10262,
+ "mobileOverflowX": false
+}

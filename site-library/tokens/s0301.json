@@ -1,0 +1,104 @@
+{
+ "id": "s0301",
+ "url": "https://sofaknows.com",
+ "capturedAt": "2026-12-11T05:33:13.402Z",
+ "finalUrl": "https://sofaknows.com/",
+ "tokens": {
+  "title": "SofaKnows: Creative director, CEO, Artist",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    6
+   ],
+   [
+    "rgb(0, 0, 0)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    11
+   ],
+   [
+    "rgb(238, 242, 34)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "an 400",
+    5
+   ],
+   [
+    "dr 400",
+    3
+   ],
+   [
+    "su 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13.3334px",
+    3
+   ],
+   [
+    "17.1429px",
+    2
+   ],
+   [
+    "11.4286px",
+    2
+   ],
+   [
+    "38.0955px",
+    1
+   ],
+   [
+    "0px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": [
+   "https://sofaknows.com/fonts/an-4.woff2",
+   "https://sofaknows.com/fonts/dr-5.woff2",
+   "https://sofaknows.com/fonts/su-4.woff2",
+   "https://sofaknows.com/fonts/su-5.woff2"
+  ]
+ },
+ "meta": {
+  "title": "SofaKnows: Creative director, CEO, Artist",
+  "lang": "en",
+  "description": "SofaKnows is a multidisciplinary artist with no limitations. Her work exists at the intersection of boundaries — tattooing, filmmaking, jewelry design, and creative direction. Each project is a reflection of her vision: to challenge conventions and find new ways to connect through art.",
+  "h1": [
+   "Sofaknows"
+  ],
+  "nav": [
+   "SOFAKNOWS.COM"
+  ]
+ },
+ "fontsLoaded": [
+  "an 400",
+  "dr 700",
+  "su 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 1,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": true
+}

@@ -1,0 +1,176 @@
+{
+ "id": "s0156",
+ "url": "https://whilst.app",
+ "capturedAt": "2026-12-11T05:28:55.112Z",
+ "finalUrl": "https://whilst.app/",
+ "tokens": {
+  "title": "Whilst – A space for writing on the web.",
+  "body": "rgb(255, 253, 247)",
+  "cssVars": {
+   "--text-serif-size": "19px",
+   "--text-serif-line": "33px",
+   "--text-mono-size": "17px",
+   "--text-mono-line": "31px",
+   "--text-sans-size": "18px",
+   "--text-sans-line": "31px",
+   "--text-small-size": "13px",
+   "--text-small-line": "19px",
+   "--image-radius-square": "0px",
+   "--image-radius-rounded": "20px",
+   "--image-radius-extra-rounded": "40px",
+   "--color-text-primary": "#2b2b2b",
+   "--color-text-secondary": "#2b2b2b99",
+   "--color-text-tertiary": "#2b2b2b66",
+   "--color-bg-primary": "#fffdf7",
+   "--color-bg-secondary": "#00000005",
+   "--color-border": "#0000000f",
+   "--color-border-strong": "#0000001a",
+   "--background": "#fffdf7",
+   "--foreground": "#2b2b2b",
+   "--card": "#fffdf7",
+   "--card-foreground": "#2b2b2b",
+   "--popover": "#fffdf7",
+   "--popover-foreground": "#2b2b2b",
+   "--primary": "#2b2b2b",
+   "--primary-foreground": "#fffdf7",
+   "--secondary": "#fffdf7",
+   "--secondary-foreground": "#2b2b2b",
+   "--muted": "#fffdf7",
+   "--muted-foreground": "#2b2b2b",
+   "--accent": "#fffdf7",
+   "--accent-foreground": "#2b2b2b",
+   "--destructive": "#e40014",
+   "--destructive-foreground": "#e40014",
+   "--border": "#0000000f",
+   "--input": "#0000000f",
+   "--ring": "#2b2b2b",
+   "--radius": "0",
+   "--sidebar-tint": "#00000005",
+   "--image-border": "#00000008",
+   "--code-bg": "#00000005",
+   "--code-border": "#0000000f",
+   "--foreground-secondary": "#2b2b2b80",
+   "--foreground-hover": "#2b2b2b",
+   "--sidebar": "#fffdf7",
+   "--sidebar-foreground": "#2b2b2b",
+   "--sidebar-primary": "#2b2b2b",
+   "--sidebar-primary-foreground": "#fffdf7",
+   "--sidebar-accent": "#fffdf7",
+   "--sidebar-accent-foreground": "#2b2b2b",
+   "--sidebar-border": "#0000000f",
+   "--sidebar-ring": "#2b2b2b"
+  },
+  "textColors": [
+   [
+    "rgb(43, 43, 43)",
+    10
+   ],
+   [
+    "rgba(43, 43, 43, 0.5)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 253, 247)",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0.06)",
+    3
+   ],
+   [
+    "rgb(43, 43, 43)",
+    3
+   ],
+   [
+    "oklab(0 0 0 / 0.02)",
+    2
+   ],
+   [
+    "rgba(43, 43, 43, 0.984)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.01)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "GT Standard Mono 400",
+    6
+   ],
+   [
+    "Newsreader 400",
+    6
+   ],
+   [
+    "Newsreader 500",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "28.7px",
+    8
+   ],
+   [
+    "13px",
+    4
+   ],
+   [
+    "15px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    4
+   ],
+   [
+    "6px",
+    2
+   ],
+   [
+    "10px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.06) 0px 0px 0px 1px inset",
+    2
+   ]
+  ],
+  "fontLinks": [
+   "https://whilst.app/fonts/scto-grotesk-a-regular.woff2",
+   "https://whilst.app/fonts/scto-grotesk-a-medium.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Whilst – A space for writing on the web.",
+  "lang": "en",
+  "description": "People use Whilst for journals, photo posts, essays and simple homepages.",
+  "h1": [
+   "Write without friction.",
+   "Write without friction."
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Newsreader 200 800",
+  "Newsreader Fallback normal",
+  "GT Standard Mono 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 3850,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

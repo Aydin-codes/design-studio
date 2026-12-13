@@ -1,0 +1,232 @@
+{
+ "id": "s0117",
+ "url": "https://www.useforma.app",
+ "capturedAt": "2026-12-11T05:28:00.203Z",
+ "finalUrl": "https://www.useforma.app/",
+ "tokens": {
+  "title": "Forma App for Mac — Notes, Tasks & Drawing on One Canvas",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    72
+   ],
+   [
+    "rgb(91, 91, 91)",
+    45
+   ],
+   [
+    "rgb(170, 170, 170)",
+    15
+   ],
+   [
+    "rgb(66, 66, 66)",
+    10
+   ],
+   [
+    "rgb(255, 255, 255)",
+    6
+   ],
+   [
+    "rgb(88, 101, 242)",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0)",
+    4
+   ],
+   [
+    "rgb(155, 155, 155)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    10
+   ],
+   [
+    "rgba(255, 255, 255, 0.5)",
+    5
+   ],
+   [
+    "rgb(88, 101, 242)",
+    4
+   ],
+   [
+    "rgb(47, 46, 45)",
+    3
+   ],
+   [
+    "rgb(236, 236, 236)",
+    3
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    2
+   ],
+   [
+    "rgb(28, 150, 232)",
+    2
+   ],
+   [
+    "rgb(163, 163, 163)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Azeret Mono 500",
+    88
+   ],
+   [
+    "Azeret Mono 400",
+    53
+   ],
+   [
+    "Bueno 400",
+    14
+   ],
+   [
+    "Bueno 900",
+    7
+   ],
+   [
+    "ui-rounded 600",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13px",
+    68
+   ],
+   [
+    "14px",
+    63
+   ],
+   [
+    "56px",
+    9
+   ],
+   [
+    "32px",
+    7
+   ],
+   [
+    "15px",
+    5
+   ],
+   [
+    "12px",
+    5
+   ],
+   [
+    "55.86px",
+    4
+   ],
+   [
+    "14.4588px",
+    3
+   ],
+   [
+    "85px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    3
+   ],
+   [
+    "4px",
+    3
+   ],
+   [
+    "15px",
+    3
+   ],
+   [
+    "20px",
+    3
+   ],
+   [
+    "10px",
+    3
+   ],
+   [
+    "120.49px",
+    3
+   ],
+   [
+    "100px",
+    2
+   ],
+   [
+    "999px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.01) 0px 48px 19px 0px, rgba(0, 0, 0, 0.05) 0px 27px 16px 0px, rgba(0, 0, 0, 0.09) 0px 12px 12px 0px, rgba(0, 0, 0, 0.1) 0px 3px 7px 0px",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 6.0249px 4.81992px 0px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.25) 0px 10px 25px 0px, rgba(255, 255, 255, 0.1) 0px -16px 14px 0px inset, rgba(255, 255, 255, 0.5) 0px -1px 1px 0px inset, rgba(255, 255, 255, 0.45) 0px -3px 8px 0px inset",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 2px 2px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 6.23438px 14.5535px 0px, rgba(0, 0, 0, 0.09) 0px 24.9375px 24.9375px 0px, rgba(0, 0, 0, 0.05) 0px 56.1293px 33.2566px 0px, rgba(0, 0, 0, 0.01) 0px 99.75px 39.501px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://www.useforma.app/fonts/AzeretMono-latin.woff2",
+   "https://www.useforma.app/fonts/Bueno-VF.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Forma App for Mac — Notes, Tasks & Drawing on One Canvas",
+  "lang": "en",
+  "description": "Forma is a native Mac app for notes, tasks, and freehand drawing on one canvas. Local-first, optional iCloud sync, no account — free to download with an optional Pro upgrade.",
+  "h1": [
+   "Notes, tasks and\ndrawing on one canvas"
+  ],
+  "nav": [
+   "Home",
+   "Changelog",
+   "Blog",
+   "Download",
+   "Changelog",
+   "Blog",
+   "Contact",
+   "Discord",
+   "Privacy",
+   "Support"
+  ]
+ },
+ "fontsLoaded": [
+  "Azeret Mono 400 500",
+  "Bueno 1 999"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 8,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 9073,
+ "mobilePageHeight": 8559,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,80 @@
+{
+ "id": "s0918",
+ "url": "https://the-fantasy-dreams.club",
+ "capturedAt": "2026-12-11T05:47:32.137Z",
+ "finalUrl": "https://the-fantasy-dreams.club/",
+ "tokens": {
+  "title": "Fantasy Dreams rockt dich kaputt",
+  "body": "rgb(245, 245, 245)",
+  "cssVars": {
+   "--font-family-sans": "'Inter var experimental', Helvetica, sans-serif",
+   "--fontNormal": "440",
+   "--fontBold": "var(--fontNormal)",
+   "--PageMaxWidth": "2000px",
+   "--BorderWidth": "1px",
+   "--gap": "4rem",
+   "--dark": "black",
+   "--light": "white",
+   "--PageBackground": "whitesmoke"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    42
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    5
+   ],
+   [
+    "rgb(245, 245, 245)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter var experimental 400",
+    42
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    42
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    3
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://the-fantasy-dreams.club/fonts/Inter/Inter-var.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Fantasy Dreams rockt dich kaputt",
+  "lang": "de",
+  "description": "Die  Gitarren  brutzeln,  der  Bass  pumpt,  die 80er  winken  aus  der  Ferne.  R&R,  Punk  und Garage  überlegen  sich  ständig,  ob  sie eigentlich  auch  eingeladen  sind.  Man  einigt sich  dann  meistens  auf  die  reduzierte atlantische Variante. Immer schön geradeaus. Ein dezentes Angebertum in den BRD-Texten  nebst  sexuellen  Anspielungen  und anderen  Schlüpfrigkeiten;  Liebeserklärungen und  Weisheiten  gibt  es  dann  gratis,  falls gewünscht. Muss  das  jetzt  weg  oder  ist  das Kunst? Halt Lieder. Auf jeden Fall lassen es Fantasy Dreams richtig schön KRACHEN.",
+  "h1": [
+   "fantasy dreams\nrockt\ndich\nkaputt"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Inter var experimental 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 1529,
+ "mobilePageHeight": 2239,
+ "mobileOverflowX": false
+}

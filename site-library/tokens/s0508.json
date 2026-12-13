@@ -1,0 +1,192 @@
+{
+ "id": "s0508",
+ "url": "http://cjspencer.com",
+ "capturedAt": "2026-12-11T05:38:28.528Z",
+ "finalUrl": "https://carlspencer.io/",
+ "tokens": {
+  "title": "Carl Spencer — Designer for web, mobile & 3D",
+  "body": "rgb(6, 24, 26)",
+  "cssVars": {
+   "--wp-block-synced-color": "#7a00df",
+   "--wp-block-synced-color--rgb": "122,0,223",
+   "--wp-bound-block-color": "var(--wp-block-synced-color)",
+   "--wp-editor-canvas-background": "#ddd",
+   "--wp-admin-theme-color": "#3858e9",
+   "--wp-admin-theme-color--rgb": "56,88,233",
+   "--wp-admin-theme-color-darker-10": "#2145e6",
+   "--wp-admin-theme-color-darker-10--rgb": "33.0384615385,68.7307692308,230.4615384615",
+   "--wp-admin-theme-color-darker-20": "#183ad6",
+   "--wp-admin-theme-color-darker-20--rgb": "23.6923076923,58.1538461538,214.3076923077",
+   "--wp-admin-border-width-focus": "2px",
+   "--wp--preset--font-size--normal": "16px",
+   "--wp--preset--font-size--huge": "42px",
+   "--wp--preset--aspect-ratio--square": "1",
+   "--wp--preset--aspect-ratio--4-3": "4/3",
+   "--wp--preset--aspect-ratio--3-4": "3/4",
+   "--wp--preset--aspect-ratio--3-2": "3/2",
+   "--wp--preset--aspect-ratio--2-3": "2/3",
+   "--wp--preset--aspect-ratio--16-9": "16/9",
+   "--wp--preset--aspect-ratio--9-16": "9/16",
+   "--wp--preset--color--black": "#000000",
+   "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+   "--wp--preset--color--white": "#ffffff",
+   "--wp--preset--color--pale-pink": "#f78da7",
+   "--wp--preset--color--vivid-red": "#cf2e2e",
+   "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+   "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+   "--wp--preset--color--light-green-cyan": "#7bdcb5",
+   "--wp--preset--color--vivid-green-cyan": "#00d084",
+   "--wp--preset--color--pale-cyan-blue": "#8ed1fc",
+   "--wp--preset--color--vivid-cyan-blue": "#0693e3",
+   "--wp--preset--color--vivid-purple": "#9b51e0",
+   "--wp--preset--color--base": "#06181a",
+   "--wp--preset--color--contrast": "#ddd3d4",
+   "--wp--preset--color--accent-1": "#394a40",
+   "--wp--preset--color--accent-2": "#5b5c4c",
+   "--wp--preset--color--accent-3": "#a3876b",
+   "--wp--preset--color--accent-4": "#baaea4",
+   "--wp--preset--color--accent-5": "#ddd3d48f",
+   "--wp--preset--color--accent-6": "#ddd3d426",
+   "--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple": "linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%)",
+   "--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan": "linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%)",
+   "--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange": "linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%)",
+   "--wp--preset--gradient--luminous-vivid-orange-to-vivid-red": "linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%)",
+   "--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray": "linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%)",
+   "--wp--preset--gradient--cool-to-warm-spectrum": "linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%)",
+   "--wp--preset--gradient--blush-light-purple": "linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%)",
+   "--wp--preset--gradient--blush-bordeaux": "linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%)",
+   "--wp--preset--gradient--luminous-dusk": "linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%)",
+   "--wp--preset--gradient--pale-ocean": "linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%)",
+   "--wp--preset--gradient--electric-grass": "linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%)",
+   "--wp--preset--gradient--midnight": "linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%)",
+   "--wp--preset--gradient--custom-fade-to-dark": "linear-gradient(0deg,rgb(6,24,26) 0%,rgba(6,23,25,0) 100%)",
+   "--wp--preset--gradient--custom-fade-to-light": "linear-gradient(180deg,rgba(222,212,213,0.05) 0%,rgba(222,212,213,0) 100%)",
+   "--wp--preset--font-size--small": "clamp(0.8rem, 0.8rem + ((1vw - 0.2rem) * 0.15), 0.92rem)",
+   "--wp--preset--font-size--medium": "clamp(1rem, 1rem + ((1vw - 0.2rem) * 0.125), 1.1rem)",
+   "--wp--preset--font-size--large": "clamp(1.1rem, 1.1rem + ((1vw - 0.2rem) * 0.5), 1.5rem)",
+   "--wp--preset--font-size--x-large": "clamp(2.5rem, 2.5rem + ((1vw - 0.2rem) * 0.625), 3rem)",
+   "--wp--preset--font-size--xx-large": "clamp(2.5rem, 2.5rem + ((1vw - 0.2rem) * 1.875), 4rem)",
+   "--wp--preset--font-family--fira-code": "\"Fira Code\", monospace",
+   "--wp--preset--font-family--domaine-display": "\"Domaine Display\"",
+   "--wp--preset--font-family--mona-sans": "\"Mona Sans\"",
+   "--wp--preset--text-shadow--light": "0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3)",
+   "--wp--preset--text-shadow--strong": "0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5)",
+   "--wp--preset--spacing--20": "10px",
+   "--wp--preset--spacing--30": "20px",
+   "--wp--preset--spacing--40": "30px",
+   "--wp--preset--spacing--50": "clamp(30px, 5vw, 50px)",
+   "--wp--preset--spacing--60": "clamp(30px, 7vw, 70px)",
+   "--wp--preset--spacing--70": "clamp(50px, 7vw, 90px)",
+   "--wp--preset--spacing--80": "clamp(70px, 10vw, 140px)",
+   "--wp--preset--shadow--natural": "6px 6px 9px rgba(0, 0, 0, 0.2)",
+   "--wp--preset--shadow--deep": "12px 12px 50px rgba(0, 0, 0, 0.4)",
+   "--wp--preset--shadow--sharp": "6px 6px 0px rgba(0, 0, 0, 0.2)",
+   "--wp--preset--shadow--outlined": "6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0)",
+   "--wp--preset--shadow--crisp": "6px 6px 0px rgb(0, 0, 0)",
+   "--wp--style--global--content-size": "95%",
+   "--wp--style--global--wide-size": "95%",
+   "--wp--style--block-gap": "1.25rem"
+  },
+  "textColors": [
+   [
+    "rgb(163, 135, 107)",
+    28
+   ],
+   [
+    "rgb(221, 211, 212)",
+    25
+   ],
+   [
+    "rgb(186, 174, 164)",
+    21
+   ],
+   [
+    "rgba(221, 211, 212, 0.56)",
+    1
+   ]
+  ],
+  "backgrounds": [],
+  "fonts": [
+   [
+    "Mona Sans 500",
+    28
+   ],
+   [
+    "Mona Sans 400",
+    23
+   ],
+   [
+    "Domaine Display 600",
+    22
+   ],
+   [
+    "Mona Sans 300",
+    1
+   ],
+   [
+    "Mona Sans 600",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "17.4px",
+    31
+   ],
+   [
+    "14.48px",
+    21
+   ],
+   [
+    "41.7536px",
+    20
+   ],
+   [
+    "61px",
+    1
+   ],
+   [
+    "23.2px",
+    1
+   ],
+   [
+    "47px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Carl Spencer — Designer for web, mobile & 3D",
+  "lang": "en-GB",
+  "description": "Designer for web, mobile & VR products",
+  "h1": [
+   "Designer for web, mobile & 3D"
+  ],
+  "nav": [
+   "Carl Spencer",
+   "Design",
+   "Web3D",
+   "Photos",
+   "About",
+   "Contact"
+  ]
+ },
+ "fontsLoaded": [
+  "Domaine Display 600",
+  "Mona Sans 300",
+  "Mona Sans 500",
+  "Mona Sans 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 5,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 9188,
+ "mobilePageHeight": 11323,
+ "mobileOverflowX": false
+}

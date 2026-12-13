@@ -1,0 +1,304 @@
+{
+ "id": "s0264",
+ "url": "https://trulytype.com",
+ "capturedAt": "2026-12-11T05:32:21.521Z",
+ "finalUrl": "https://trulytype.com/",
+ "tokens": {
+  "title": "trulytype",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {
+   "--tt-shadow-border": "0 0 0 1px rgba(0,0,0,0.06),0 1px 2px -1px rgba(0,0,0,0.06),0 2px 4px 0 rgba(0,0,0,0.04)",
+   "--tt-shadow-border-hover": "0 0 0 1px rgba(0,0,0,0.08),0 1px 2px -1px rgba(0,0,0,0.08),0 2px 4px 0 rgba(0,0,0,0.06)",
+   "--tt-ease-out": "cubic-bezier(0.33,1,0.68,1)",
+   "--tt-ease": "cubic-bezier(0, 1.0374, 0.63, 1)",
+   "--tt-ease-nav": "cubic-bezier(0.1428, 0.4807, 0.45, 1)",
+   "--tt-ease-open": "cubic-bezier(0, 1.0374, 0.63, 1)",
+   "--tt-ease-close": "cubic-bezier(0.4962, 0.3273, 0.63, 1)",
+   "--tt-ease-slide": "cubic-bezier(0.65, 0, 0.35, 1)",
+   "--tt-ease-page-in": "cubic-bezier(0.3165, 1.0021, 1, 1)",
+   "--tt-ease-page-out": "cubic-bezier(0.849, 0.1131, 1, 0.7428)",
+   "--tt-ease-license-open": "cubic-bezier(0.0903, 0.7883, 0.5, 0.9704)",
+   "--tt-ease-license-close": "cubic-bezier(0.629, 0.0069, 1, 0.6138)",
+   "--tt-ease-cart-open": "cubic-bezier(0.3069, 0.0655, 0.7607, 0.2393)",
+   "--tt-ease-cart-close": "cubic-bezier(0.65, 0, 0.35, 1)",
+   "--tt-stagger": "72ms",
+   "--tt-nav-stagger": "40ms",
+   "--tt-nav-last": "6",
+   "--tt-nav-chip-out": "480ms",
+   "--tt-nav-chip-in": "560ms",
+   "--tt-nav-sweep": "360ms",
+   "--tt-nav-hover": "200ms",
+   "--tt-browse-stagger": "48ms",
+   "--tt-card-stagger": "16ms",
+   "--tt-card-in": "680ms",
+   "--tt-card-out": "560ms",
+   "--tt-card-y": "8px",
+   "--tt-ease-in": "cubic-bezier(0.32,0,0.67,0)",
+   "--tt-browse-in": "480ms",
+   "--tt-browse-out": "300ms",
+   "--tt-duration-fast": "420ms",
+   "--tt-duration": "680ms",
+   "--tt-duration-med": "720ms",
+   "--tt-duration-slow": "780ms",
+   "--tt-duration-page-out": "680ms",
+   "--tt-duration-page-in": "740ms",
+   "--tt-nav-dimmer-top": "6rem",
+   "--background": "#fff",
+   "--foreground": "#111",
+   "--font-accent": "#000",
+   "--tt-ui-weight": "500",
+   "--tt-ui-weight-emphasis": "600",
+   "--tt-ui-font": "Helvetica, Arial, sans-serif",
+   "--tt-mono": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace",
+   "--tt-brand-hairline": "color-mix(in srgb,var(--tt-brand-text,#111) 8%,transparent)",
+   "--tt-footer-overlap": "20px",
+   "--tt-state-idle": "#f2f2f2",
+   "--tt-state-hover": "#e8e8e8",
+   "--tt-state-active": "#111111",
+   "--tt-brand-text": "#111111",
+   "--tt-brand-text-muted": "#666666",
+   "--tt-brand-surface": "#ffffff",
+   "--tt-radius-nav": "20px",
+   "--tt-nav-radius": "20px",
+   "--tt-radius-card": "12px",
+   "--tt-brand-radius": "12px",
+   "--tt-radius-purchase": "999px",
+   "--tt-type-micro": "0.55rem",
+   "--tt-type-caption": "0.75rem",
+   "--tt-type-small": "0.875rem",
+   "--tt-type-body": "1rem",
+   "--license-chip-on": "#e6e6e6",
+   "--license-chip-off": "#f8f8f8",
+   "--license-chip-on-ink": "#111111",
+   "--license-chip-off-ink": "#111111",
+   "--tt-fiu-pill": "#c8c8c8",
+   "--tt-fiu-pill-ink": "#777777",
+   "--tt-fiu-pill-border": "#c8c8c8",
+   "--tt-fiu-pill-custom": "#c8c8c8",
+   "--tt-fiu-pill-custom-ink": "#777777",
+   "--tt-fiu-pill-custom-border": "#c8c8c8",
+   "--tt-fiu-pill-creative": "#c8c8c8",
+   "--tt-fiu-pill-creative-ink": "#777777",
+   "--tt-fiu-pill-creative-border": "#c8c8c8",
+   "--tt-fiu-pill-experiments": "#c8c8c8",
+   "--tt-fiu-pill-experiments-ink": "#777777",
+   "--tt-fiu-pill-experiments-border": "#c8c8c8",
+   "--tt-fiu-cols": "4",
+   "--tt-nav-idle-fill": "#c8c8c8",
+   "--tt-nav-idle-ink": "#777777",
+   "--tt-nav-idle-border": "#c8c8c8",
+   "--tt-nav-current-fill": "#6a6a6a",
+   "--tt-nav-current-ink": "#ffffff",
+   "--tt-nav-current-border": "#6a6a6a",
+   "--tt-nav-dark-idle-fill": "#333333",
+   "--tt-nav-dark-idle-ink": "#999999",
+   "--tt-nav-dark-idle-border": "#333333",
+   "--tt-nav-dark-current-fill": "#d4d4d4",
+   "--tt-nav-dark-current-ink": "#333333",
+   "--tt-nav-dark-current-border": "#d4d4d4",
+   "--tt-cart-fill": "#85bb65",
+   "--tt-cart-ink": "#000000",
+   "--tt-cart-border": "#85bb65",
+   "--tt-cart-remove-fill": "#000000",
+   "--tt-cart-remove-ink": "#ffffff",
+   "--tt-cart-remove-border": "#000000",
+   "--tt-cart-remove-radius": "12px",
+   "--tt-footer-font-line-height": "2.02"
+  },
+  "textColors": [
+   [
+    "rgb(154, 154, 154)",
+    36
+   ],
+   [
+    "rgb(255, 255, 255)",
+    29
+   ],
+   [
+    "rgb(102, 102, 102)",
+    25
+   ],
+   [
+    "rgb(0, 0, 0)",
+    13
+   ],
+   [
+    "rgb(153, 153, 153)",
+    12
+   ],
+   [
+    "rgb(119, 119, 119)",
+    7
+   ],
+   [
+    "rgb(17, 17, 17)",
+    6
+   ],
+   [
+    "rgb(245, 245, 245)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(242, 242, 242)",
+    49
+   ],
+   [
+    "color(srgb 0.407843 0.407843 0.407843)",
+    16
+   ],
+   [
+    "rgb(79, 122, 52)",
+    8
+   ],
+   [
+    "rgb(255, 255, 255)",
+    5
+   ],
+   [
+    "rgb(200, 200, 200)",
+    4
+   ],
+   [
+    "color(srgb 0.564706 0.564706 0.564706)",
+    4
+   ],
+   [
+    "color(srgb 0.228627 0.228627 0.228627)",
+    4
+   ],
+   [
+    "rgb(0, 0, 0)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "Helvetica 500",
+    95
+   ],
+   [
+    "Helvetica 400",
+    37
+   ],
+   [
+    "Helvetica 300",
+    14
+   ],
+   [
+    "Arial 400",
+    1
+   ],
+   [
+    "Helvetica 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    96
+   ],
+   [
+    "16px",
+    39
+   ],
+   [
+    "11.2px",
+    6
+   ],
+   [
+    "0px",
+    2
+   ],
+   [
+    "13.3333px",
+    1
+   ],
+   [
+    "32px",
+    1
+   ],
+   [
+    "18px",
+    1
+   ],
+   [
+    "24px",
+    1
+   ],
+   [
+    "14px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    39
+   ],
+   [
+    "50%",
+    13
+   ],
+   [
+    "999px",
+    6
+   ],
+   [
+    "0px 0px 16px 16px",
+    1
+   ],
+   [
+    "12.5581px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.1) 0px 12px 32px 0px, rgba(0, 0, 0, 0.04) 0px 2px 8px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "trulytype",
+  "lang": "en",
+  "description": "@trulytype is an independent type foundry in Los Angeles. Retail sans, serif, script, and mono fonts to license, plus custom type for film titles, music, architecture, and brands.",
+  "h1": [
+   "@trulytype is a Los Angeles type foundry. Type for titles, music, architecture, and the page."
+  ],
+  "nav": [
+   "CartCartCart"
+  ]
+ },
+ "fontsLoaded": [
+  "Heldane 400",
+  "Heldane 400 italic",
+  "Ordinary Sans normal",
+  "Afrika Sans normal",
+  "Werk Sans normal",
+  "Dooijes Sans normal",
+  "Practice Sans normal",
+  "Tilt Script normal",
+  "Grotex Sans normal",
+  "Everyday Sans normal",
+  "Winona Sans normal",
+  "Blanche Sans normal",
+  "Ulrich Sans normal",
+  "Yoko Mono normal",
+  "Dakota Serif normal",
+  "System Mono normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 6,
+  "canvas": 3,
+  "video": 6,
+  "libs": []
+ },
+ "pageHeight": 5020,
+ "mobilePageHeight": 6857,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,159 @@
+{
+ "id": "s0785",
+ "url": "https://agronomywork.shop",
+ "capturedAt": "2026-12-11T05:44:23.654Z",
+ "finalUrl": "https://agronomywork.shop/",
+ "tokens": {
+  "title": "Agronomy Workshop",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(30, 30, 30)",
+    54
+   ],
+   [
+    "rgb(102, 102, 102)",
+    8
+   ],
+   [
+    "rgb(238, 237, 232)",
+    8
+   ],
+   [
+    "rgb(136, 136, 136)",
+    6
+   ],
+   [
+    "rgb(0, 0, 0)",
+    5
+   ],
+   [
+    "rgb(33, 34, 32)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(238, 237, 232)",
+    25
+   ],
+   [
+    "rgb(255, 255, 255)",
+    9
+   ],
+   [
+    "rgb(0, 118, 255)",
+    8
+   ],
+   [
+    "rgb(29, 37, 64)",
+    4
+   ],
+   [
+    "rgb(195, 215, 238)",
+    2
+   ],
+   [
+    "rgb(122, 104, 85)",
+    2
+   ],
+   [
+    "rgb(83, 63, 51)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Gerstner Programm FSL Regular 400",
+    66
+   ],
+   [
+    "ABC Marfa Mono Unlicensed Trial Regular 400",
+    9
+   ],
+   [
+    "OT Neue Montreal Medium Semi Squeezed 500",
+    6
+   ],
+   [
+    "sans-serif 400",
+    2
+   ],
+   [
+    "Gerstner Programm FSL 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    65
+   ],
+   [
+    "10px",
+    10
+   ],
+   [
+    "54px",
+    5
+   ],
+   [
+    "12px",
+    2
+   ],
+   [
+    "32px",
+    1
+   ],
+   [
+    "18px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "5px",
+    43
+   ],
+   [
+    "20px",
+    15
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Agronomy Workshop",
+  "lang": "en",
+  "description": "Design led, functional golf apparel. Focusing on making life-long products for a life-long sport.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Gerstner Programm FSL Regular 400",
+  "ABC Marfa Mono Unlicensed Trial Regular 400",
+  "OT Neue Montreal Medium Semi Squeezed 500",
+  "ABC Marfa Mono Unlicensed Trial Regular normal",
+  "Gerstner Programm FSL Regular normal",
+  "Gerstner Programm FSL Regular Placeholder normal",
+  "ABC Marfa Mono Unlicensed Trial Regular Placeholder normal",
+  "OT Neue Montreal Medium Semi Squeezed Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 1,
+  "libs": [
+   "lottie"
+  ]
+ },
+ "pageHeight": 9425,
+ "mobilePageHeight": 7715,
+ "mobileOverflowX": false
+}

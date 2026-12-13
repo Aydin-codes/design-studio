@@ -1,0 +1,156 @@
+{
+ "id": "s1109",
+ "url": "https://game.planet-schule.de/mission-biomonitoring",
+ "capturedAt": "2026-12-11T05:52:02.239Z",
+ "finalUrl": "https://game.planet-schule.de/mission-biomonitoring/",
+ "tokens": {
+  "title": "Mission Biomonitoring",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(6, 2, 11)",
+    12
+   ],
+   [
+    "rgb(255, 255, 255)",
+    10
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(230, 204, 178)",
+    6
+   ],
+   [
+    "rgb(206, 48, 18)",
+    4
+   ],
+   [
+    "rgb(237, 224, 212)",
+    3
+   ],
+   [
+    "rgb(170, 170, 170)",
+    1
+   ],
+   [
+    "rgb(127, 85, 57)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "TheSans C5 500",
+    13
+   ],
+   [
+    "TheSans C5 400",
+    5
+   ],
+   [
+    "TheSans C5 700",
+    4
+   ],
+   [
+    "sans-serif 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18px",
+    8
+   ],
+   [
+    "14px",
+    5
+   ],
+   [
+    "20px",
+    4
+   ],
+   [
+    "16px",
+    3
+   ],
+   [
+    "24px",
+    1
+   ],
+   [
+    "30px",
+    1
+   ],
+   [
+    "32px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "30px",
+    9
+   ],
+   [
+    "40px",
+    3
+   ],
+   [
+    "25px",
+    2
+   ],
+   [
+    "6px",
+    2
+   ],
+   [
+    "60px",
+    1
+   ],
+   [
+    "20px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(176, 137, 104) 3px 3px 0px 0px",
+    2
+   ],
+   [
+    "rgb(176, 137, 104) 2px 2px 0px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Mission Biomonitoring",
+  "lang": "",
+  "description": "Als Ranger schützt du vier verschiedene Biotope und beobachtest, wie Flora und Fauna auf Veränderungen reagieren.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "TheSans C5 500",
+  "TheSans C5 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

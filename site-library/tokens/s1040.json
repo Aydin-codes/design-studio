@@ -1,0 +1,119 @@
+{
+ "id": "s1040",
+ "url": "http://electrolight.com",
+ "capturedAt": "2026-12-11T05:50:19.167Z",
+ "finalUrl": "https://electrolight.com/",
+ "tokens": {
+  "title": "Electrolight — Excellence in Lighting Design",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--wp-block-synced-color": "#7a00df",
+   "--wp-block-synced-color--rgb": "122,0,223",
+   "--wp-bound-block-color": "var(--wp-block-synced-color)",
+   "--wp-editor-canvas-background": "#ddd",
+   "--wp-admin-theme-color": "#007cba",
+   "--wp-admin-theme-color--rgb": "0,124,186",
+   "--wp-admin-theme-color-darker-10": "#006ba1",
+   "--wp-admin-theme-color-darker-10--rgb": "0,107,160.5",
+   "--wp-admin-theme-color-darker-20": "#005a87",
+   "--wp-admin-theme-color-darker-20--rgb": "0,90,135",
+   "--wp-admin-border-width-focus": "2px",
+   "--wp--preset--font-size--normal": "16px",
+   "--wp--preset--font-size--huge": "42px"
+  },
+  "textColors": [
+   [
+    "rgb(127, 122, 114)",
+    10
+   ],
+   [
+    "rgb(255, 255, 255)",
+    9
+   ],
+   [
+    "rgb(0, 0, 0)",
+    7
+   ],
+   [
+    "rgb(0, 0, 238)",
+    7
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    15
+   ],
+   [
+    "rgb(255, 255, 255)",
+    3
+   ],
+   [
+    "rgb(50, 25, 0)",
+    1
+   ],
+   [
+    "rgb(125, 75, 25)",
+    1
+   ],
+   [
+    "rgb(125, 100, 75)",
+    1
+   ],
+   [
+    "rgb(25, 25, 25)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "TradeGothicLTPro-Light 400",
+    33
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    29
+   ],
+   [
+    "27px",
+    2
+   ],
+   [
+    "32px",
+    1
+   ],
+   [
+    "36px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Electrolight — Excellence in Lighting Design",
+  "lang": "",
+  "description": "Electrolight is an multi-award-winning independent lighting design consultancy with offices in London, Melbourne, Sydney and San Francisco.",
+  "h1": [],
+  "nav": [
+   "Follow us"
+  ]
+ },
+ "fontsLoaded": [
+  "TradeGothicLTPro-Light normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": [
+   "Swiper"
+  ]
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,201 @@
+{
+ "id": "s0069",
+ "url": "https://www.june.so",
+ "capturedAt": "2026-12-11T05:26:50.680Z",
+ "finalUrl": "https://www.june.so/",
+ "tokens": {
+  "title": "June - Product & Customer Analytics Software for B2B SaaS",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--c1": "#000",
+   "--c2": "#4f5d69",
+   "--c3": "#738696",
+   "--c4": "#919fac",
+   "--c5": "#bcc9d2",
+   "--c6": "#e0e6eb",
+   "--uiBorderColor": "#ecf0f4",
+   "--separator": "#e6ecf0",
+   "--separator-end": "rgba(230,236,240,.01)",
+   "--icons": "#14171a",
+   "--selection": "rgba(29,161,242,.08)",
+   "--selectionHover": "rgba(29,161,242,.2)",
+   "--buttonWhite": "#fff",
+   "--buttonWhiteText": "#3d4851",
+   "--bg0": "#fff",
+   "--bg0_transparent": "hsla(0,0%,100%,0)",
+   "--bg1": "#fcfcfd",
+   "--bg1_transparent": "rgba(252,252,253,0)",
+   "--bg2": "#f9fafb",
+   "--bg3": "#f6f8f9",
+   "--bg4": "#edf0f2",
+   "--tooltip": "#fdfdfe",
+   "--twitter_accent": "#1da1f2",
+   "--accent1": "#6868f7",
+   "--accent2": "#6868f7",
+   "--error": "#f53d3d",
+   "--errorHighlighting": "rgba(255,25,56,.2)",
+   "--success": "#32ae47",
+   "--success-transparent": "rgba(50,174,71,.1)",
+   "--orange": "#ff9029",
+   "--dark-orange": "#f27c0d",
+   "--shadowColor": "rgba(20,61,82,.05)",
+   "--modalBackground": "rgba(0,0,0,.2)",
+   "--gray-800": "#343a40",
+   "--gray-900": "#0d131b"
+  },
+  "textColors": [
+   [
+    "rgb(21, 21, 49)",
+    81
+   ],
+   [
+    "rgb(42, 42, 99)",
+    39
+   ],
+   [
+    "rgb(206, 212, 218)",
+    32
+   ],
+   [
+    "rgb(255, 255, 255)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    8
+   ],
+   [
+    "rgb(255, 163, 64)",
+    8
+   ],
+   [
+    "rgb(250, 250, 250)",
+    2
+   ],
+   [
+    "rgb(240, 240, 254)",
+    1
+   ],
+   [
+    "rgb(104, 104, 247)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "SF Pro Rounded 900",
+    56
+   ],
+   [
+    "SF Pro Rounded 400",
+    56
+   ],
+   [
+    "SF Pro Rounded 700",
+    43
+   ],
+   [
+    "Inter 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    42
+   ],
+   [
+    "18px",
+    40
+   ],
+   [
+    "12px",
+    32
+   ],
+   [
+    "8px",
+    16
+   ],
+   [
+    "40px",
+    10
+   ],
+   [
+    "26px",
+    8
+   ],
+   [
+    "14px",
+    5
+   ],
+   [
+    "24px",
+    2
+   ],
+   [
+    "60px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "12px 0px 0px",
+    8
+   ],
+   [
+    "12px",
+    1
+   ],
+   [
+    "20px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(13, 19, 27, 0.1) 0px 2px 10px 0px, rgba(13, 19, 27, 0.2) 0px 0px 2px 0px",
+    8
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 0px inset, rgba(13, 19, 27, 0.05) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(13, 19, 27, 0.25) 0px 0px 1px 0px, rgba(13, 19, 27, 0.05) 0px 2px 1px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://www.june.so/fonts/inter-ui/Inter-Light.woff2",
+   "https://www.june.so/fonts/inter-ui/Inter-Medium.woff2",
+   "https://www.june.so/fonts/sn-pro/SNPro-Black.woff2"
+  ]
+ },
+ "meta": {
+  "title": "June - Product & Customer Analytics Software for B2B SaaS",
+  "lang": "",
+  "description": "June is product analytics software for B2B SaaS. Through the platform you'll get auto-generated reports for customer analysis focused on how companies use your product",
+  "h1": [
+   "A new chapter for June"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Inter 400",
+  "Inter 700",
+  "SN Pro 900",
+  "SN Pro 700",
+  "SN Pro 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 4132,
+ "mobilePageHeight": 5820,
+ "mobileOverflowX": false
+}

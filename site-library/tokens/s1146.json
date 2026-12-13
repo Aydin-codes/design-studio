@@ -1,0 +1,187 @@
+{
+ "id": "s1146",
+ "url": "https://the-illusion-of-separateness.netlify.app",
+ "capturedAt": "2026-12-11T05:53:01.239Z",
+ "finalUrl": "https://the-illusion-of-separateness.netlify.app/",
+ "tokens": {
+  "title": "The Illusion of Separateness",
+  "body": "rgb(5, 7, 8)",
+  "cssVars": {
+   "--cream": "#f3ede3",
+   "--ink": "#242720",
+   "--gold": "#b08b50",
+   "--ui-font": "\"Helvetica Neue\",Helvetica,Arial,sans-serif",
+   "--ui-text": "#e3e7e8",
+   "--ui-muted": "#a3adb1",
+   "--ui-line": "rgba(211,226,234,.18)",
+   "--ui-gutter": "clamp(24px,4.2vw,80px)"
+  },
+  "textColors": [
+   [
+    "rgb(220, 226, 225)",
+    7
+   ],
+   [
+    "rgb(197, 204, 207)",
+    4
+   ],
+   [
+    "rgb(112, 116, 102)",
+    4
+   ],
+   [
+    "rgb(185, 190, 198)",
+    3
+   ],
+   [
+    "rgb(187, 201, 208)",
+    3
+   ],
+   [
+    "rgb(216, 237, 246)",
+    2
+   ],
+   [
+    "rgb(20, 33, 40)",
+    2
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(208, 214, 214)",
+    6
+   ],
+   [
+    "rgb(8, 9, 11)",
+    1
+   ],
+   [
+    "rgb(186, 98, 61)",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.157)",
+    1
+   ],
+   [
+    "rgb(245, 138, 80)",
+    1
+   ],
+   [
+    "rgb(168, 223, 233)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgb(200, 232, 235)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Instrument Serif 400",
+    22
+   ],
+   [
+    "Cormorant Garamond 400",
+    7
+   ],
+   [
+    "Instrument Serif 300",
+    2
+   ],
+   [
+    "Luxurious Script 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    11
+   ],
+   [
+    "15px",
+    4
+   ],
+   [
+    "12px",
+    4
+   ],
+   [
+    "13px",
+    3
+   ],
+   [
+    "17px",
+    3
+   ],
+   [
+    "20px",
+    1
+   ],
+   [
+    "7px",
+    1
+   ],
+   [
+    "82.08px",
+    1
+   ],
+   [
+    "125.09px",
+    1
+   ],
+   [
+    "18px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "The Illusion of Separateness",
+  "lang": "en",
+  "description": "A journey through the illusion of separateness. An interactive story about the lines we draw, and everything that flows through them.",
+  "h1": [
+   "The illusion\nof separateness."
+  ],
+  "nav": [
+   "The story",
+   "Breathe",
+   "Intro",
+   "The Edge",
+   "The Breath",
+   "The Water",
+   "The Stars",
+   "The Web"
+  ]
+ },
+ "fontsLoaded": [
+  "Luxurious Script 400",
+  "Instrument Serif normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 5,
+  "video": 2,
+  "libs": []
+ },
+ "pageHeight": 49590,
+ "mobilePageHeight": 46504,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,261 @@
+{
+ "id": "s1138",
+ "url": "https://aifordevs.org",
+ "capturedAt": "2026-12-11T05:52:46.816Z",
+ "finalUrl": "https://aifordevs.org/",
+ "tokens": {
+  "title": "AI for Devs: LLM news, deep dives, and guides",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--ink": "#0a0e0c",
+   "--white": "#fff",
+   "--grey-1": "#eff3f0",
+   "--grey-2": "#e1e8e3",
+   "--grey-3": "#c5d1ca",
+   "--grey-4": "#9aa89f",
+   "--text-dim": "#5f6c64",
+   "--grey-5": "#4f5b54",
+   "--grey-6": "#2b332e",
+   "--dot": "#a9b8ae",
+   "--mark": "var(--ink)",
+   "--signal-white": "#f7fce4",
+   "--signal-light": "#e6f8a0",
+   "--signal": "#c6f135",
+   "--signal-dark": "#5e7a00",
+   "--signal-black": "#222b05",
+   "--cobalt-white": "#eef4ff",
+   "--cobalt-light": "#cfe0ff",
+   "--cobalt": "#2f6fff",
+   "--cobalt-dark": "#1546c2",
+   "--cobalt-black": "#0c1b3f",
+   "--violet-white": "#f8f1ff",
+   "--violet-light": "#ead6ff",
+   "--violet": "#a45bff",
+   "--violet-dark": "#6a22c9",
+   "--violet-black": "#230f40",
+   "--mint-white": "#e9fbf5",
+   "--mint-light": "#bdf4e2",
+   "--mint": "#17d69e",
+   "--mint-dark": "#0a7c5c",
+   "--mint-black": "#06291f",
+   "--amber-white": "#fff9e5",
+   "--amber-light": "#ffeaa6",
+   "--amber": "#ffc81f",
+   "--amber-dark": "#8f6200",
+   "--amber-black": "#2b2106",
+   "--font-sans": "var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif",
+   "--font-display": "var(--font-sans)",
+   "--font-mono": "var(--font-geist-mono), ui-monospace, \"SFMono-Regular\", Menlo, monospace",
+   "--columns": "6",
+   "--gutter": "10px",
+   "--gap": "10px",
+   "--max-surface": "1680px",
+   "--nav-height": "64px",
+   "--space-xs": "20px",
+   "--space-s": "48px",
+   "--space-m": "96px",
+   "--space-l": "144px",
+   "--ease-snap": "cubic-bezier(.75, 0, .1, .99)",
+   "--ease-out": "cubic-bezier(.22, 1, .36, 1)",
+   "--dur-1": ".2s",
+   "--dur-2": ".3s",
+   "--dur-3": ".4s",
+   "--dur-4": ".5s",
+   "--paper": "radial-gradient(circle at 1px 1px, var(--dot) .5px, transparent .85px) 0 0 / 10px 10px, radial-gradient(circle at 1px 1px, var(--dot) .5px, transparent .85px) 5px 5px / 10px 10px, var(--white)",
+   "--code-fg": "var(--grey-1)",
+   "--code-rule": "color-mix(in srgb, var(--white) 14%, var(--ink))",
+   "--code-highlight": "color-mix(in srgb, var(--white) 9%, var(--ink))",
+   "--morph-ease": "cubic-bezier(.2, 0, 0, 1)",
+   "--morph-dur": ".56s"
+  },
+  "textColors": [
+   [
+    "rgb(10, 14, 12)",
+    319
+   ],
+   [
+    "rgb(95, 108, 100)",
+    56
+   ],
+   [
+    "rgb(79, 91, 84)",
+    28
+   ],
+   [
+    "rgb(255, 255, 255)",
+    23
+   ],
+   [
+    "rgb(154, 168, 159)",
+    5
+   ],
+   [
+    "rgb(197, 209, 202)",
+    4
+   ],
+   [
+    "rgb(43, 33, 6)",
+    3
+   ],
+   [
+    "rgb(198, 241, 53)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(47, 111, 255)",
+    62
+   ],
+   [
+    "rgb(255, 255, 255)",
+    27
+   ],
+   [
+    "rgb(10, 14, 12)",
+    12
+   ],
+   [
+    "rgb(79, 91, 84)",
+    6
+   ],
+   [
+    "rgb(143, 98, 0)",
+    6
+   ],
+   [
+    "rgb(225, 232, 227)",
+    5
+   ],
+   [
+    "rgb(198, 241, 53)",
+    4
+   ],
+   [
+    "rgb(255, 234, 166)",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "Geist 400",
+    236
+   ],
+   [
+    "Geist Mono 400",
+    82
+   ],
+   [
+    "Geist Mono 350",
+    69
+   ],
+   [
+    "Geist 350",
+    57
+   ],
+   [
+    "Geist 450",
+    6
+   ]
+  ],
+  "fontSizes": [
+   [
+    "40px",
+    203
+   ],
+   [
+    "10px",
+    95
+   ],
+   [
+    "14px",
+    51
+   ],
+   [
+    "11px",
+    32
+   ],
+   [
+    "12px",
+    23
+   ],
+   [
+    "20px",
+    17
+   ],
+   [
+    "16px",
+    7
+   ],
+   [
+    "15px",
+    6
+   ],
+   [
+    "24px",
+    6
+   ],
+   [
+    "103.68px",
+    2
+   ]
+  ],
+  "radii": [],
+  "shadows": [
+   [
+    "rgb(225, 232, 227) 0px 0px 0px 1px inset",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 1px inset",
+    3
+   ],
+   [
+    "rgb(43, 51, 46) 0px -1px 0px 0px inset",
+    3
+   ],
+   [
+    "rgb(198, 241, 53) 16px 0px 0px 0px inset, rgb(198, 241, 53) -16px 0px 0px 0px inset",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "AI for Devs: LLM news, deep dives, and guides",
+  "lang": "en",
+  "description": "AI for developers: LLM news with primary sources, deep dives on coding agents and MCP, runnable guides, and open data on model prices and retirements.",
+  "h1": [
+   "What shipped in AI.\nHow it works underneath."
+  ],
+  "nav": [
+   "AI for Devs",
+   "Articles",
+   "News",
+   "Data",
+   "Platforms",
+   "Glossary",
+   "About",
+   "RSS",
+   "Read the latest",
+   "01Articles",
+   "02News",
+   "03Data",
+   "04Platforms",
+   "05Glossary"
+  ]
+ },
+ "fontsLoaded": [
+  "Geist 100 900",
+  "Geist Mono 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 106,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 6344,
+ "mobilePageHeight": 9005,
+ "mobileOverflowX": false
+}

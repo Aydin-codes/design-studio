@@ -1,0 +1,143 @@
+{
+ "id": "s1270",
+ "url": "https://www.kaiunta.com",
+ "capturedAt": "2026-12-11T05:56:33.718Z",
+ "finalUrl": "https://www.kaiunta.com/",
+ "tokens": {
+  "title": "kaiunta — anonymous voice feedback",
+  "body": "rgb(247, 244, 238)",
+  "cssVars": {
+   "--paper": "#f7f4ee",
+   "--ink": "#1a1a1a",
+   "--ink-mid": "#444",
+   "--ink-faint": "#888",
+   "--rule": "#e0ddd6",
+   "--red": "#c0392b"
+  },
+  "textColors": [
+   [
+    "rgb(68, 68, 68)",
+    52
+   ],
+   [
+    "rgb(136, 136, 136)",
+    28
+   ],
+   [
+    "rgb(26, 26, 26)",
+    23
+   ],
+   [
+    "rgb(247, 244, 238)",
+    4
+   ],
+   [
+    "rgb(224, 221, 214)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(26, 26, 26)",
+    4
+   ],
+   [
+    "rgb(247, 244, 238)",
+    3
+   ],
+   [
+    "rgb(192, 57, 43)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Courier Prime 400",
+    105
+   ],
+   [
+    "Courier Prime 700",
+    6
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14.72px",
+    27
+   ],
+   [
+    "15.2px",
+    15
+   ],
+   [
+    "9.6px",
+    14
+   ],
+   [
+    "9.28px",
+    13
+   ],
+   [
+    "14.08px",
+    11
+   ],
+   [
+    "9.92px",
+    6
+   ],
+   [
+    "48px",
+    4
+   ],
+   [
+    "17.6px",
+    4
+   ],
+   [
+    "64px",
+    4
+   ],
+   [
+    "13.6px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    6
+   ],
+   [
+    "999px",
+    5
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.googleapis.com/css2?family=Courier+Prime:ital@0;1&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "kaiunta — anonymous voice feedback",
+  "lang": "en",
+  "description": "Give your people a voice. Anonymous audio feedback, zero friction. No surveys. No forms. Just honest speech.",
+  "h1": [
+   "give your people\na real voice."
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Courier Prime 400 italic",
+  "Courier Prime 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 4,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 3079,
+ "mobilePageHeight": 4735,
+ "mobileOverflowX": false
+}

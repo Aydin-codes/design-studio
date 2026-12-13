@@ -1,0 +1,88 @@
+{
+ "id": "s0291",
+ "url": "https://www.kyryloorlov.com",
+ "capturedAt": "2026-12-11T05:33:00.100Z",
+ "finalUrl": "https://www.kyryloorlov.com/",
+ "tokens": {
+  "title": "Kyrylo Orlov | Design Engineering",
+  "body": "rgb(6, 6, 6)",
+  "cssVars": {
+   "--white": "#e9e9e9",
+   "--black": "#060606",
+   "--gray": "#5c5c5c",
+   "--nav-surface": "#1c1c1c",
+   "--grid-columns": "12",
+   "--grid-gap": "1.25rem",
+   "--container-margin": "1.25rem",
+   "--custom-grid-columns": "repeat(var(--grid-columns), 1fr)",
+   "--mobile-nav-height": "3.5rem",
+   "--mobile-nav-inset": "1.25rem",
+   "--mobile-nav-clearance": "calc(var(--mobile-nav-height) + var(--mobile-nav-inset) * 2 + env(safe-area-inset-bottom))",
+   "--ease-nav-move": "cubic-bezier(.32, .72, 0, 1)",
+   "--page-motion-duration": ".5s"
+  },
+  "textColors": [
+   [
+    "rgb(233, 233, 233)",
+    43
+   ],
+   [
+    "rgb(92, 92, 92)",
+    10
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(233, 233, 233)",
+    17
+   ],
+   [
+    "rgb(6, 6, 6)",
+    3
+   ],
+   [
+    "rgb(28, 28, 28)",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "Instrument Sans 400",
+    53
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    53
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Kyrylo Orlov | Design Engineering",
+  "lang": "en-US",
+  "description": "Kyrylo Orlov is a designer and developer based in New York City.",
+  "h1": [],
+  "nav": [
+   "Kyrylo Orlov",
+   "Email",
+   "Explorations",
+   "Information"
+  ]
+ },
+ "fontsLoaded": [
+  "Instrument Sans 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,219 @@
+{
+ "id": "s0340",
+ "url": "https://www.eduardbodak.com",
+ "capturedAt": "2026-12-11T05:34:09.464Z",
+ "finalUrl": "https://www.eduardbodak.com/",
+ "tokens": {
+  "title": "Eduard Bodak · Designer & Developer from Cologne",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--black": "hsl(0 0% 0%)",
+   "--beige": "hsl(39 50% 95%)",
+   "--beige-dark": "hsl(39 28% 90%)",
+   "--pink": "hsl(308 100% 64%)",
+   "--color": "var(--black)",
+   "--color-muted": "color-mix(in hsl, var(--color), 60% transparent)",
+   "--color-background": "var(--beige)",
+   "--color-surface": "var(--beige-dark)",
+   "--color-accent": "var(--pink)",
+   "--font-heading": "var(--font-sans)",
+   "--font-body": "var(--font-sans)",
+   "--font-micro": "var(--font-mono)",
+   "--font-size-display": "clamp(4.5rem, 2.4427480916rem + 8.3969vi, 10rem)",
+   "--font-lh-display": "1",
+   "--font-ls-display": "-.08em",
+   "--font-size-h1": "clamp(3.5rem, 2.7051526718rem + 3.2443vi, 5.625rem)",
+   "--font-lh-h1": "1",
+   "--font-ls-h1": "-.08em",
+   "--font-size-h2": "clamp(2rem, 1.5324427481rem + 1.9084vi, 3.25rem)",
+   "--font-lh-h2": "1",
+   "--font-ls-h2": "-.07em",
+   "--font-size-h3": "clamp(1.625rem, 1.4379770992rem + .7634vi, 2.125rem)",
+   "--font-lh-h3": "1",
+   "--font-ls-h3": "-.05em",
+   "--font-size-h4": "1.5rem",
+   "--font-lh-h4": "1",
+   "--font-ls-h4": "-.05em",
+   "--font-size-p1": "1.25rem",
+   "--font-lh-p1": "1",
+   "--font-ls-p1": "-.05em",
+   "--font-size-p2": ".875rem",
+   "--font-lh-p2": "1",
+   "--font-ls-p2": "-.05em",
+   "--font-size-f1": ".6875rem",
+   "--font-lh-f1": "1",
+   "--font-ls-f1": "-.03em",
+   "--grid-margin": "clamp(1rem, .8129770992rem + .7634vi, 1.5rem)",
+   "--grid-columns": "8",
+   "--grid-gutter": "clamp(.5rem, .3129770992rem + .7634vi, 1rem)",
+   "--grid-column-width": "calc( ((var(--vw, 1vw) * 100) - (2 * var(--grid-margin))) / var(--grid-columns) - (var(--grid-gutter) * (var(--grid-columns) - 1) / var(--grid-columns)) )",
+   "--grid": "repeat(var(--grid-columns), minmax(0, 1fr))",
+   "--ease-overshoot-in": "cubic-bezier(.55, -.4, .4, 1)",
+   "--ease-expo-out": "cubic-bezier(.5, .6, 0, 1)",
+   "--animate-spin": "spin 1s linear infinite",
+   "--z-index-header": "1000",
+   "--z-index-cursor": "2000",
+   "--font-sans": "Sans-fb7711f11465baf0,\"Sans-fb7711f11465baf0 fallback: Arial\",sans-serif",
+   "--font-mono": "Mono-7ce404b71f1bf59f,\"Mono-7ce404b71f1bf59f fallback: Arial\",sans-serif"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    115
+   ],
+   [
+    "rgb(249, 244, 236)",
+    35
+   ],
+   [
+    "rgb(255, 71, 231)",
+    14
+   ],
+   [
+    "color(srgb 0.975 0.9575 0.925 / 0.4)",
+    9
+   ],
+   [
+    "color(srgb 0.975 0.9575 0.925 / 0.45)",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0)",
+    5
+   ],
+   [
+    "color(srgb 0.975 0.9575 0.925 / 0.55)",
+    4
+   ],
+   [
+    "color(srgb 0 0 0 / 0.4)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 71, 231)",
+    37
+   ],
+   [
+    "rgb(237, 232, 222)",
+    15
+   ],
+   [
+    "rgb(0, 0, 0)",
+    11
+   ],
+   [
+    "rgb(249, 244, 236)",
+    10
+   ]
+  ],
+  "fonts": [
+   [
+    "Sans-fb7711f11465baf0 600",
+    154
+   ],
+   [
+    "Sans-fb7711f11465baf0 400",
+    28
+   ],
+   [
+    "Mono-7ce404b71f1bf59f 500",
+    7
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    115
+   ],
+   [
+    "20px",
+    30
+   ],
+   [
+    "52px",
+    15
+   ],
+   [
+    "24px",
+    8
+   ],
+   [
+    "11px",
+    7
+   ],
+   [
+    "90px",
+    6
+   ],
+   [
+    "159.999px",
+    5
+   ],
+   [
+    "16.1016px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    17
+   ],
+   [
+    "20px",
+    6
+   ],
+   [
+    "3px",
+    3
+   ],
+   [
+    "50%",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(255, 71, 231) 0px 0px 0px 0.5px",
+    37
+   ]
+  ],
+  "fontLinks": [
+   "https://www.eduardbodak.com/_astro/fonts/11c8859a1aa33116.woff2",
+   "https://www.eduardbodak.com/_astro/fonts/9572b93aabffde25.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Eduard Bodak · Designer & Developer from Cologne",
+  "lang": "en",
+  "description": "Eduard Bodak is a designer and developer from Cologne, crafting websites that feel good — with motion, interaction and an eye for the small details.",
+  "h1": [
+   "Crafting Websites that Feel Good\nCrafting Websites that Feel Good"
+  ],
+  "nav": [
+   "Service\nService\nService",
+   "Work\nWork\nWork",
+   "EN\nEN\nEN",
+   "DE\nDE\nDE",
+   "Service\nService\nService",
+   "Work\nWork\nWork"
+  ]
+ },
+ "fontsLoaded": [
+  "Sans-fb7711f11465baf0 600",
+  "Sans-fb7711f11465baf0 fallback: Arial 600",
+  "Mono-7ce404b71f1bf59f 500",
+  "Mono-7ce404b71f1bf59f fallback: Arial 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 15,
+  "libs": []
+ },
+ "pageHeight": 4842,
+ "mobilePageHeight": 4539,
+ "mobileOverflowX": false
+}

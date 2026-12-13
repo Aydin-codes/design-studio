@@ -1,0 +1,136 @@
+{
+ "id": "s0831",
+ "url": "https://iad-lab.ch",
+ "capturedAt": "2026-12-11T05:45:35.984Z",
+ "finalUrl": "https://iad-lab.ch/",
+ "tokens": {
+  "title": "IAD LAB 2025",
+  "body": "rgb(42, 43, 45)",
+  "cssVars": {
+   "--color-dark": "#2a2b2d",
+   "--color-light": "#f8f8f8",
+   "--color-neutral": "#f8f8f8"
+  },
+  "textColors": [
+   [
+    "rgb(248, 248, 248)",
+    162
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(248, 248, 248)",
+    12
+   ],
+   [
+    "rgba(255, 255, 255, 0.35)",
+    4
+   ],
+   [
+    "rgb(42, 43, 45)",
+    1
+   ],
+   [
+    "rgb(34, 34, 34)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "8000 Round Black 400",
+    81
+   ],
+   [
+    "Neue Haas Unica 400",
+    72
+   ],
+   [
+    "Neue Haas Unica 700",
+    9
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18px",
+    35
+   ],
+   [
+    "16px",
+    28
+   ],
+   [
+    "115.2px",
+    22
+   ],
+   [
+    "24px",
+    18
+   ],
+   [
+    "44px",
+    18
+   ],
+   [
+    "165.312px",
+    9
+   ],
+   [
+    "146.16px",
+    8
+   ],
+   [
+    "211.392px",
+    7
+   ],
+   [
+    "226.08px",
+    7
+   ],
+   [
+    "388.8px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "20px",
+    50
+   ],
+   [
+    "15px",
+    3
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "IAD LAB 2025",
+  "lang": "de",
+  "description": "Jede Innovation beginnt mit einer Vorstellung oder einer Idee. «Imagine» — Interaction Design Lab 2025, 14. November 2025, Bern.",
+  "h1": [
+   "Imagine",
+   "14Nov25"
+  ],
+  "nav": [
+   "Programm",
+   "Tickets",
+   "Info",
+   "Rückblick"
+  ]
+ },
+ "fontsLoaded": [
+  "Neue Haas Unica 400",
+  "Neue Haas Unica 700",
+  "8000 Round Black normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 31910,
+ "mobilePageHeight": 30496,
+ "mobileOverflowX": false
+}

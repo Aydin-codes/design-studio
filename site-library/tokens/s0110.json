@@ -1,0 +1,237 @@
+{
+ "id": "s0110",
+ "url": "https://pairio.app",
+ "capturedAt": "2026-12-11T05:27:44.482Z",
+ "finalUrl": "https://pairio.app/",
+ "tokens": {
+  "title": "Video calling with remote control | Pairio",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "oklch(0.21 0.006 285.885)",
+    81
+   ],
+   [
+    "oklch(0.37 0.013 285.805)",
+    62
+   ],
+   [
+    "oklch(0.705 0.015 286.067)",
+    54
+   ],
+   [
+    "oklch(0.552 0.016 285.938)",
+    53
+   ],
+   [
+    "rgb(255, 255, 255)",
+    26
+   ],
+   [
+    "rgb(55, 53, 47)",
+    24
+   ],
+   [
+    "rgb(160, 161, 167)",
+    21
+   ],
+   [
+    "rgba(0, 0, 0, 0.9)",
+    18
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    40
+   ],
+   [
+    "oklch(0.696 0.17 162.48)",
+    31
+   ],
+   [
+    "oklch(0.936 0.032 17.717)",
+    16
+   ],
+   [
+    "oklch(0.92 0.004 286.32)",
+    8
+   ],
+   [
+    "rgb(255, 95, 87)",
+    8
+   ],
+   [
+    "rgb(254, 188, 46)",
+    8
+   ],
+   [
+    "rgb(40, 200, 64)",
+    8
+   ],
+   [
+    "rgb(245, 244, 241)",
+    8
+   ]
+  ],
+  "fonts": [
+   [
+    "-apple-system 400",
+    96
+   ],
+   [
+    "Poppins 400",
+    88
+   ],
+   [
+    "Poppins 600",
+    72
+   ],
+   [
+    "SF Mono 400",
+    66
+   ],
+   [
+    "Crimson Pro 400",
+    61
+   ],
+   [
+    "Poppins 500",
+    29
+   ],
+   [
+    "-apple-system 600",
+    28
+   ],
+   [
+    "Crimson Pro 300",
+    23
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13px",
+    100
+   ],
+   [
+    "14px",
+    98
+   ],
+   [
+    "20px",
+    48
+   ],
+   [
+    "26px",
+    36
+   ],
+   [
+    "11px",
+    34
+   ],
+   [
+    "12px",
+    27
+   ],
+   [
+    "6.5px",
+    18
+   ],
+   [
+    "18px",
+    17
+   ],
+   [
+    "16px",
+    17
+   ],
+   [
+    "15px",
+    16
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    57
+   ],
+   [
+    "3.35544e+07px",
+    53
+   ],
+   [
+    "8px",
+    33
+   ],
+   [
+    "2px",
+    17
+   ],
+   [
+    "4px",
+    16
+   ],
+   [
+    "16px",
+    14
+   ],
+   [
+    "6px",
+    14
+   ],
+   [
+    "10px",
+    10
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.12) 0px 0px 0px 0.5px inset",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.08) 0px 1px 3px 0px",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0.16) 0px 0px 0px 0.5px, rgba(24, 24, 27, 0.09) 0px 10px 28px 0px",
+    5
+   ],
+   [
+    "rgba(24, 24, 27, 0.08) 0px 0px 0px 1px, rgba(24, 24, 27, 0.06) 0px 1px 2px 0px",
+    4
+   ],
+   [
+    "rgb(0, 122, 255) 0px 1px 0px 0px inset",
+    3
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Video calling with remote control | Pairio",
+  "lang": "en",
+  "description": "Magically use your own mouse and keyboard on each other's screen. One click to call.",
+  "h1": [
+   "Video calling with remote control"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Crimson Pro 200 900",
+  "Poppins 400",
+  "Poppins 500",
+  "Poppins 600",
+  "Poppins 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 8,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 10426,
+ "mobilePageHeight": 14755,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,152 @@
+{
+ "id": "s0208",
+ "url": "https://www.phantom.land",
+ "capturedAt": "2026-12-11T05:30:52.076Z",
+ "finalUrl": "https://www.phantom.land/",
+ "tokens": {
+  "title": "Phantom Studios — Technology Creative Agency — London and Auckland",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    698
+   ],
+   [
+    "rgb(0, 0, 0)",
+    13
+   ],
+   [
+    "rgba(0, 0, 0, 0.4)",
+    2
+   ],
+   [
+    "color(srgb 1 1 1 / 0.3)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.4)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(255, 255, 255, 0.15)",
+    266
+   ],
+   [
+    "rgb(0, 0, 0)",
+    5
+   ],
+   [
+    "rgb(255, 255, 255)",
+    5
+   ],
+   [
+    "rgba(255, 255, 255, 0.533)",
+    2
+   ],
+   [
+    "color(srgb 1 1 1 / 0.25)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "ballinger-mono 400",
+    369
+   ],
+   [
+    "Helvetica Now 500",
+    235
+   ],
+   [
+    "Helvetica Now 700",
+    112
+   ]
+  ],
+  "fontSizes": [
+   [
+    "10.88px",
+    369
+   ],
+   [
+    "16px",
+    233
+   ],
+   [
+    "18px",
+    93
+   ],
+   [
+    "24px",
+    12
+   ],
+   [
+    "48px",
+    4
+   ],
+   [
+    "56px",
+    2
+   ],
+   [
+    "17.92px",
+    2
+   ],
+   [
+    "32px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "14px",
+    359
+   ],
+   [
+    "40px",
+    3
+   ],
+   [
+    "48px",
+    3
+   ],
+   [
+    "32px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Phantom Studios — Technology Creative Agency — London and Auckland",
+  "lang": "en",
+  "description": "Phantom is a technology focused and creatively driven company for the digital age.",
+  "h1": [
+   "Phantom is a technology-led creative agency crafting experiences for global brands."
+  ],
+  "nav": [
+   "Let's Talk",
+   "Work",
+   "About",
+   "Careers"
+  ]
+ },
+ "fontsLoaded": [
+  "Helvetica Now 700",
+  "Helvetica Now 500",
+  "Helvetica Now 400",
+  "ballinger-mono 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 4,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

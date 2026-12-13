@@ -1,0 +1,352 @@
+{
+ "id": "s0608",
+ "url": "https://takeprofit.com",
+ "capturedAt": "2026-12-11T05:40:16.672Z",
+ "finalUrl": "https://charting.com/",
+ "tokens": {
+  "title": "charting.com — Charting & Trading Platform with up to 50% cashback on fees",
+  "body": "color(display-p3 0.039216 0.043137 0.05098)",
+  "cssVars": {
+   "--font-family-sans": "IBM Plex Sans",
+   "--font-family-sansCondensed": "IBM Plex Sans Condensed",
+   "--font-family-serif": "Nib Pro",
+   "--font-family-mono": "IBM Plex Mono",
+   "--font-family-script": "Atomic Marker",
+   "--font-size-9": ".9rem",
+   "--font-size-10": "1rem",
+   "--font-size-11": "1.1rem",
+   "--font-size-12": "1.2rem",
+   "--font-size-14": "1.4rem",
+   "--font-size-16": "1.6rem",
+   "--font-size-18": "1.8rem",
+   "--font-size-20": "2rem",
+   "--font-size-24": "2.4rem",
+   "--font-size-28": "2.8rem",
+   "--font-size-32": "3.2rem",
+   "--font-size-36": "3.6rem",
+   "--font-size-40": "4rem",
+   "--font-size-48": "4.8rem",
+   "--font-size-56": "5.6rem",
+   "--font-size-64": "6.4rem",
+   "--font-size-96": "9.6rem",
+   "--font-weight-light": "300",
+   "--font-weight-normal": "400",
+   "--font-weight-medium": "500",
+   "--font-weight-semibold": "600",
+   "--font-weight-bold": "700",
+   "--font-style-normal": "normal",
+   "--font-style-italic": "italic",
+   "--letter-spacing-thetightest": "-1.5px",
+   "--letter-spacing-tightest": "-1px",
+   "--letter-spacing-tighter": "-.5px",
+   "--letter-spacing-tight": "-.25px",
+   "--letter-spacing-normal": "0px",
+   "--letter-spacing-wide": ".25px",
+   "--letter-spacing-wider": ".5px",
+   "--letter-spacing-widest": "1px",
+   "--line-height-12": "1.2rem",
+   "--line-height-16": "1.6rem",
+   "--line-height-20": "2rem",
+   "--line-height-24": "2.4rem",
+   "--line-height-28": "2.8rem",
+   "--line-height-30": "3rem",
+   "--line-height-32": "3.2rem",
+   "--line-height-36": "3.6rem",
+   "--line-height-40": "4rem",
+   "--line-height-44": "4.4rem",
+   "--line-height-48": "4.8rem",
+   "--line-height-52": "5.2rem",
+   "--line-height-64": "6.4rem",
+   "--spacing-0": "0rem",
+   "--spacing-1": ".1rem",
+   "--spacing-2": ".2rem",
+   "--spacing-4": ".4rem",
+   "--spacing-8": ".8rem",
+   "--spacing-12": "1.2rem",
+   "--spacing-16": "1.6rem",
+   "--spacing-20": "2rem",
+   "--spacing-24": "2.4rem",
+   "--spacing-32": "3.2rem",
+   "--spacing-36": "3.6rem",
+   "--spacing-48": "4.8rem",
+   "--spacing-52": "5.2rem",
+   "--spacing-56": "5.6rem",
+   "--spacing-64": "6.4rem",
+   "--spacing-72": "7.2rem",
+   "--spacing-96": "9.6rem",
+   "--spacing-px": "1px",
+   "--border-radius-none": "0",
+   "--border-radius-xs": "4px",
+   "--border-radius-sm": "8px",
+   "--border-radius": "12px",
+   "--border-radius-md": "24px",
+   "--border-radius-lg": "36px",
+   "--border-radius-full": "9999px",
+   "--border-smooth-none": "0",
+   "--border-smooth-min": ".1",
+   "--border-smooth": ".6",
+   "--border-smooth-max": "1",
+   "--border-width": "1px",
+   "--border-width-md": "2px",
+   "--shadow-s": "0 0 0 1px var(--colors-stroke-heavy)",
+   "--shadow-m": "0 0 0 1px var(--colors-stroke-heavy)",
+   "--shadow-l": "0 0 0 1px var(--colors-stroke-heavy)",
+   "--shadow-xl": "0 0 0 1px var(--colors-stroke-heavy)",
+   "--shadow-2xl": "0 0 0 1px var(--colors-stroke-heavy)",
+   "--opacity-0": "0",
+   "--opacity-4": ".04",
+   "--opacity-8": ".08",
+   "--opacity-12": ".12",
+   "--opacity-20": ".2",
+   "--opacity-24": ".24",
+   "--opacity-32": ".32",
+   "--opacity-40": ".4",
+   "--opacity-48": ".48",
+   "--opacity-50": ".5",
+   "--opacity-56": ".56",
+   "--opacity-64": ".64",
+   "--opacity-72": ".72",
+   "--opacity-88": ".88",
+   "--opacity-100": "1",
+   "--svooltip-index": "1000",
+   "--mobileHeaderScrollOffset": "-12rem",
+   "--svooltip-bg": "var(--colors-background-base-3)",
+   "--svooltip-text": "var(--colors-text-primary)",
+   "--svooltip-text-size": "12px",
+   "--svooltip-roundness": "9999px",
+   "--svooltip-arrow-size": "0px",
+   "--svooltip-padding": "4px 12px",
+   "--svooltip-weight": "var(--font-weight-normal)",
+   "--svooltip-shadow": "var(--shadow-s)"
+  },
+  "textColors": [
+   [
+    "color(display-p3 0.941176 0.952941 0.968627)",
+    189
+   ],
+   [
+    "color(display-p3 0.729412 0.756863 0.8)",
+    123
+   ],
+   [
+    "color(display-p3 0.509804 0.54902 0.6)",
+    72
+   ],
+   [
+    "color(display-p3 0.635294 0.670588 0.721569)",
+    39
+   ],
+   [
+    "color(display-p3 0.921569 0.282353 0.078431)",
+    12
+   ],
+   [
+    "rgba(0, 0, 0, 0)",
+    10
+   ],
+   [
+    "color(display-p3 1 1 1)",
+    7
+   ],
+   [
+    "color(display-p3 0.654902 0.811765 1)",
+    7
+   ]
+  ],
+  "backgrounds": [
+   [
+    "color(display-p3 0.078431 0.086275 0.098039)",
+    58
+   ],
+   [
+    "color(display-p3 0.701961 0.784314 0.878431 / 0.08)",
+    37
+   ],
+   [
+    "color(display-p3 0.039216 0.043137 0.05098)",
+    19
+   ],
+   [
+    "color(display-p3 0.941176 0.952941 0.968627)",
+    17
+   ],
+   [
+    "color(display-p3 0.164706 0.180392 0.203922)",
+    16
+   ],
+   [
+    "color(display-p3 0.466667 0 1)",
+    7
+   ],
+   [
+    "color(display-p3 0.654902 0.811765 1)",
+    6
+   ],
+   [
+    "color(display-p3 0.121569 0.133333 0.14902)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "IBM Plex Sans 400",
+    348
+   ],
+   [
+    "IBM Plex Sans 500",
+    79
+   ],
+   [
+    "IBM Plex Sans Condensed 400",
+    24
+   ],
+   [
+    "Nib Pro 300",
+    14
+   ],
+   [
+    "Nib Pro 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    230
+   ],
+   [
+    "12px",
+    143
+   ],
+   [
+    "20px",
+    48
+   ],
+   [
+    "0px",
+    14
+   ],
+   [
+    "56px",
+    11
+   ],
+   [
+    "32px",
+    5
+   ],
+   [
+    "11px",
+    5
+   ],
+   [
+    "64px",
+    3
+   ],
+   [
+    "16px",
+    3
+   ],
+   [
+    "10px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    114
+   ],
+   [
+    "9999px",
+    103
+   ],
+   [
+    "8px",
+    97
+   ],
+   [
+    "4px",
+    40
+   ],
+   [
+    "50%",
+    36
+   ],
+   [
+    "10px",
+    13
+   ],
+   [
+    "16px",
+    7
+   ],
+   [
+    "",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, color(display-p3 0.701961 0.784314 0.878431 / 0.04) 0px 0px 0px 1px inset",
+    26
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, color(display-p3 0.701961 0.784314 0.878431 / 0.08) 0px 0px 0px 1px inset",
+    12
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "color(display-p3 0.701961 0.784314 0.878431 / 0.12) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.65) 0px 8px 24px -18px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, color(display-p3 0.701961 0.784314 0.878431 / 0.12) 0px 0px 0px 1px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "charting.com — Charting & Trading Platform with up to 50% cashback on fees",
+  "lang": "en",
+  "description": "Chart, script, and automate with AI. Non-expiring cloud alerts, Indie® scripting, and up to 50% cashback on every trade.",
+  "h1": [
+   "Professional Charting.\nFree for Traders."
+  ],
+  "nav": [
+   "Go to workspace",
+   "API",
+   "Pricing",
+   "Charting",
+   "Order Flow",
+   "Indicators",
+   "Cloud Alerts",
+   "Trading Overview",
+   "Chart Trading",
+   "Algo Trading",
+   "DOM Trading",
+   "AI Assistant",
+   "charting.com MCP",
+   "Cashback"
+  ]
+ },
+ "fontsLoaded": [
+  "IBM Plex Sans 100 700",
+  "IBM Plex Mono 400",
+  "IBM Plex Sans Condensed 400",
+  "Nib Pro 400",
+  "Nib Pro 300"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 9897,
+ "mobilePageHeight": 11057,
+ "mobileOverflowX": false
+}

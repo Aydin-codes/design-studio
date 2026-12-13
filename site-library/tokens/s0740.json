@@ -1,0 +1,239 @@
+{
+ "id": "s0740",
+ "url": "https://www.restaurant-moulin-ponceau.fr",
+ "capturedAt": "2026-12-11T05:43:12.371Z",
+ "finalUrl": "https://restaurant-moulin-ponceau.fr/fr/",
+ "tokens": {
+  "title": "→ Le Moulin de Ponceau · Restaurant Gastronomique Chartres",
+  "body": "rgb(248, 247, 245)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    73
+   ],
+   [
+    "rgb(255, 255, 255)",
+    14
+   ],
+   [
+    "rgb(63, 83, 57)",
+    13
+   ],
+   [
+    "rgb(47, 45, 46)",
+    9
+   ],
+   [
+    "rgb(31, 29, 30)",
+    7
+   ],
+   [
+    "rgb(174, 161, 138)",
+    6
+   ],
+   [
+    "rgb(93, 88, 88)",
+    2
+   ],
+   [
+    "rgb(105, 99, 99)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    6
+   ],
+   [
+    "rgba(255, 255, 255, 0.4)",
+    5
+   ],
+   [
+    "rgb(174, 161, 138)",
+    4
+   ],
+   [
+    "rgb(222, 222, 222)",
+    3
+   ],
+   [
+    "rgba(255, 255, 255, 0.886)",
+    2
+   ],
+   [
+    "rgb(248, 247, 245)",
+    1
+   ],
+   [
+    "rgb(63, 83, 57)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.8)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Raleway 400",
+    56
+   ],
+   [
+    "Raleway 600",
+    35
+   ],
+   [
+    "-apple-system 400",
+    13
+   ],
+   [
+    "Raleway 500",
+    12
+   ],
+   [
+    "-apple-system 600",
+    7
+   ],
+   [
+    "DMSerifDisplay 400",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "17px",
+    84
+   ],
+   [
+    "11px",
+    10
+   ],
+   [
+    "16px",
+    9
+   ],
+   [
+    "15px",
+    9
+   ],
+   [
+    "36px",
+    4
+   ],
+   [
+    "12px",
+    3
+   ],
+   [
+    "15.2241px",
+    3
+   ],
+   [
+    "13px",
+    2
+   ],
+   [
+    "19.2px",
+    1
+   ],
+   [
+    "30px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    4
+   ],
+   [
+    "30px",
+    3
+   ],
+   [
+    "28px",
+    1
+   ],
+   [
+    "206px",
+    1
+   ],
+   [
+    "314px",
+    1
+   ],
+   [
+    "203px",
+    1
+   ],
+   [
+    "100%",
+    1
+   ],
+   [
+    "5px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.2) 0px 0px 4px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.2) 0px -2px 5px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://restaurant-moulin-ponceau.fr/bundles/apiciuswebsite/fonts/raleway/raleway-bold.woff2",
+   "https://restaurant-moulin-ponceau.fr/bundles/apiciuswebsite/fonts/icomoon/fonts/icomoon.woff2"
+  ]
+ },
+ "meta": {
+  "title": "→ Le Moulin de Ponceau · Restaurant Gastronomique Chartres",
+  "lang": "fr",
+  "description": "OFFICIEL | Le Moulin de Ponceau · Restaurant Gastronomique à Chartres ✓ Cuisine Raffinée ✓ Produits Locaux & de Saison ✓ Carte & Menus ✓ Réservez votre Table en Ligne",
+  "h1": [
+   "RESTAURANT GASTRONOMIQUE ROMANTIQUE\nÀ CHARTRES"
+  ],
+  "nav": [
+   "ACCUEIL",
+   "UNIVERS",
+   "CARTES & MENUS",
+   "GALERIE PHOTOS",
+   "SITUATION & ACCÈS",
+   "RÉSERVER",
+   "OFFRIR",
+   "CARTE & MENUS",
+   "Email",
+   "Téléphone",
+   "EN",
+   "ACCUEIL",
+   "UNIVERS",
+   "CARTES & MENUS"
+  ]
+ },
+ "fontsLoaded": [
+  "raleway 400",
+  "raleway 500",
+  "raleway 600",
+  "DMSerifDisplay 400",
+  "Font Awesome 5 Free 900",
+  "Font Awesome 5 Brands normal",
+  "icomoon normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 44,
+  "canvas": 0,
+  "video": 0,
+  "libs": [
+   "gsap"
+  ]
+ },
+ "pageHeight": 5215,
+ "mobilePageHeight": 7084,
+ "mobileOverflowX": false
+}

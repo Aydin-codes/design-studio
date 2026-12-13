@@ -1,0 +1,161 @@
+{
+ "id": "s0443",
+ "url": "https://jakedeakin.com",
+ "capturedAt": "2026-12-11T05:36:52.124Z",
+ "finalUrl": "https://jakedeakin.com/",
+ "tokens": {
+  "title": "Jake, mate!",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--bg": "#f7f7f6",
+   "--ink": "#0c0f2e",
+   "--mute": "#565a7a",
+   "--rule": "rgba(12, 15, 46, .1)",
+   "--line": "#d4d4d0",
+   "--mono": "\"Andale Mono\", \"Lucida Console\", Monaco, ui-monospace, Menlo, Consolas, monospace",
+   "--sans": "\"Inter\", ui-sans-serif, -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+   "--accent": "#2448ff",
+   "--pad": "24px",
+   "--bar-h": "44px",
+   "--hero-w": "min(50vw, 760px)",
+   "--hero-h": "calc(var(--hero-w) / 2.2)",
+   "--win-w": "480px",
+   "--stage-l": "36vw"
+  },
+  "textColors": [
+   [
+    "rgb(86, 90, 122)",
+    29
+   ],
+   [
+    "rgb(255, 255, 255)",
+    20
+   ],
+   [
+    "rgb(12, 15, 46)",
+    13
+   ],
+   [
+    "rgb(102, 106, 136)",
+    9
+   ]
+  ],
+  "backgrounds": [],
+  "fonts": [
+   [
+    "Inter 400",
+    27
+   ],
+   [
+    "Andale Mono 400",
+    23
+   ],
+   [
+    "Andale Mono 500",
+    8
+   ],
+   [
+    "Inter 500",
+    7
+   ],
+   [
+    "Andale Mono 600",
+    4
+   ],
+   [
+    "Andale Mono 700",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14.5px",
+    23
+   ],
+   [
+    "11px",
+    21
+   ],
+   [
+    "10.5px",
+    13
+   ],
+   [
+    "12px",
+    12
+   ],
+   [
+    "14px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    6
+   ],
+   [
+    "4px",
+    4
+   ],
+   [
+    "7px",
+    3
+   ],
+   [
+    "10px 10px 8px 8px",
+    1
+   ],
+   [
+    "9px 9px 0px 0px",
+    1
+   ],
+   [
+    "5px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(255, 255, 255, 0.35) 0px 0px 0px 1px inset, rgba(0, 8, 70, 0.35) 0px 1px 1px 0px",
+    3
+   ],
+   [
+    "rgba(255, 255, 255, 0.9) 0px 1px 0px 0px inset, rgba(255, 255, 255, 0.55) 1px 0px 0px 0px inset, rgba(255, 255, 255, 0.35) -1px 0px 0px 0px inset, rgba(20, 30, 110, 0.1) 0px 2px 6px 0px, rgba(20, 30, 110, 0.5) 0px 28px 70px -18px",
+    1
+   ],
+   [
+    "rgba(10, 20, 110, 0.35) 0px -1px 0px 0px inset",
+    1
+   ],
+   [
+    "rgba(8, 18, 80, 0.12) 0px 1px 0px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Jake, mate!",
+  "lang": "en",
+  "description": "Jake Deakin: product design leader at Meta. Résumé, and a phone you can play.",
+  "h1": [
+   "Jake Deakin"
+  ],
+  "nav": [
+   "EMAIL",
+   "LINKEDIN",
+   "PLAY JAKE"
+  ]
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 5,
+  "canvas": 4,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 1854,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,229 @@
+{
+ "id": "s0107",
+ "url": "https://tara.com",
+ "capturedAt": "2026-12-11T05:27:40.213Z",
+ "finalUrl": "https://tara.com/",
+ "tokens": {
+  "title": "Tara — Money on your side",
+  "body": "rgb(248, 248, 248)",
+  "cssVars": {
+   "--color-black": "#0a0a0a",
+   "--color-bg": "#f8f8f8",
+   "--color-body": "#5a5a5a",
+   "--color-muted": "#9ca3af",
+   "--color-border": "#d1d5db",
+   "--color-white": "#ffffff",
+   "--color-vault": "#c3edce",
+   "--color-smart": "#ffc7c7",
+   "--color-spend": "#f8c7c9",
+   "--radius-pill": "100px",
+   "--pad-x": "24px"
+  },
+  "textColors": [
+   [
+    "rgb(248, 248, 248)",
+    83
+   ],
+   [
+    "rgb(10, 10, 10)",
+    43
+   ],
+   [
+    "rgb(34, 34, 34)",
+    17
+   ],
+   [
+    "rgb(255, 255, 255)",
+    7
+   ],
+   [
+    "rgb(96, 96, 96)",
+    7
+   ],
+   [
+    "rgb(49, 49, 49)",
+    6
+   ],
+   [
+    "rgb(239, 68, 68)",
+    2
+   ],
+   [
+    "rgb(90, 90, 90)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    10
+   ],
+   [
+    "rgb(195, 237, 206)",
+    6
+   ],
+   [
+    "rgb(10, 10, 10)",
+    3
+   ],
+   [
+    "rgb(255, 199, 199)",
+    3
+   ],
+   [
+    "rgb(2, 6, 23)",
+    2
+   ],
+   [
+    "rgb(248, 199, 201)",
+    2
+   ],
+   [
+    "rgb(226, 222, 247)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.7)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Herokid 400",
+    119
+   ],
+   [
+    "Herokid Wide 600",
+    37
+   ],
+   [
+    "Herokid 700",
+    4
+   ],
+   [
+    "Herokid Wide 400",
+    3
+   ],
+   [
+    "-apple-system 400",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "33px",
+    83
+   ],
+   [
+    "16px",
+    21
+   ],
+   [
+    "14px",
+    16
+   ],
+   [
+    "30px",
+    11
+   ],
+   [
+    "20px",
+    11
+   ],
+   [
+    "13px",
+    6
+   ],
+   [
+    "17px",
+    6
+   ],
+   [
+    "96px",
+    4
+   ],
+   [
+    "44px",
+    2
+   ],
+   [
+    "72px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "100px",
+    11
+   ],
+   [
+    "50%",
+    9
+   ],
+   [
+    "20px",
+    7
+   ],
+   [
+    "calc(13% + 2px) / calc(6.3% + 2px)",
+    6
+   ],
+   [
+    "10px",
+    4
+   ],
+   [
+    "2px",
+    2
+   ],
+   [
+    "999px",
+    1
+   ],
+   [
+    "14px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.04) 0px 21px 40px 0px",
+    7
+   ],
+   [
+    "rgba(0, 0, 0, 0.13) 0px 10px 20px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://tara.com/fonts/Herokid-SemiBoldWide.woff2",
+   "https://tara.com/fonts/Herokid-RegularWide.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Tara — Money on your side",
+  "lang": "en",
+  "description": "Money on your side. A private vault for your crypto and a spending account with a card — both in one app.",
+  "h1": [
+   "Money on your side"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Herokid 400",
+  "Herokid Wide 400",
+  "Herokid Wide 600"
+ ],
+ "motionHints": {
+  "runningAnimations": 3,
+  "canvas": 4,
+  "video": 5,
+  "libs": [
+   "gsap",
+   "ScrollTrigger"
+  ]
+ },
+ "pageHeight": 18070,
+ "mobilePageHeight": 14945,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,258 @@
+{
+ "id": "s1177",
+ "url": "https://bridgebeauty.com",
+ "capturedAt": "2026-12-11T05:53:45.916Z",
+ "finalUrl": "https://bridgebeauty.com/",
+ "tokens": {
+  "title": "Beauty Salon in Chandler's Ford, near Southampton | Bridge Beauty",
+  "body": "rgb(250, 247, 242)",
+  "cssVars": {
+   "--x-body-scroll-bar-size": "0px",
+   "--x-body-scroll-active-bar-size": "0px",
+   "--x-layout-site-width": "90%",
+   "--x-layout-site-max-width": "1328px",
+   "--x-h1-letter-spacing": "0em",
+   "--x-h2-letter-spacing": "0em",
+   "--x-h3-letter-spacing": "0em",
+   "--x-h4-letter-spacing": "0em",
+   "--x-h5-letter-spacing": "0em",
+   "--x-h6-letter-spacing": "0em",
+   "--surecookie-banner-primary-color": "#262223",
+   "--surecookie-banner-primary-hover-color": "#221f20",
+   "--surecookie-banner-secondary-color": "#faf7f2",
+   "--surecookie-banner-text-color": "#262223",
+   "--surecookie-banner-background-color": "#ffffff",
+   "--surecookie-banner-primary-text-color": "#ffffff",
+   "--surecookie-banner-secondary-text-color": "#111827"
+  },
+  "textColors": [
+   [
+    "rgb(68, 93, 88)",
+    161
+   ],
+   [
+    "rgb(100, 114, 90)",
+    124
+   ],
+   [
+    "rgb(255, 255, 255)",
+    70
+   ],
+   [
+    "rgb(38, 34, 35)",
+    25
+   ],
+   [
+    "rgb(229, 229, 236)",
+    4
+   ],
+   [
+    "rgb(17, 24, 39)",
+    3
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(159, 172, 150)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    53
+   ],
+   [
+    "rgb(250, 247, 242)",
+    27
+   ],
+   [
+    "rgb(200, 189, 176)",
+    8
+   ],
+   [
+    "rgb(38, 34, 35)",
+    7
+   ],
+   [
+    "rgb(68, 93, 88)",
+    2
+   ],
+   [
+    "rgb(159, 172, 150)",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.3)",
+    1
+   ],
+   [
+    "rgba(68, 93, 88, 0.55)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "mundial 400",
+    166
+   ],
+   [
+    "mundial 300",
+    112
+   ],
+   [
+    "Alike 400",
+    93
+   ],
+   [
+    "Mundial 400",
+    9
+   ],
+   [
+    "Mundial 500",
+    6
+   ],
+   [
+    "mundial 600",
+    2
+   ],
+   [
+    "Mundial 600",
+    1
+   ],
+   [
+    "Alike 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13.6px",
+    120
+   ],
+   [
+    "16px",
+    117
+   ],
+   [
+    "24px",
+    75
+   ],
+   [
+    "14.4px",
+    19
+   ],
+   [
+    "17.6px",
+    18
+   ],
+   [
+    "12.8px",
+    16
+   ],
+   [
+    "14px",
+    9
+   ],
+   [
+    "40px",
+    9
+   ],
+   [
+    "20px",
+    4
+   ],
+   [
+    "80px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    45
+   ],
+   [
+    "4px",
+    30
+   ],
+   [
+    "14.4px",
+    4
+   ],
+   [
+    "12px",
+    3
+   ],
+   [
+    "16px",
+    1
+   ],
+   [
+    "1600px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.1) 0px 4px 18px 0px, rgba(0, 0, 0, 0.1) 0px 2px 4px -2px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.4) 0px 0px 50px -12px",
+    1
+   ],
+   [
+    "rgba(38, 34, 35, 0.08) 0px 1px 0px 0px, rgba(38, 34, 35, 0.06) 0px 4px 14px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://bridgebeauty.com/wp-content/cache/perfmatters/bridgebeauty.com/fonts/ac7903cbc108.google-fonts.min.css"
+  ]
+ },
+ "meta": {
+  "title": "Beauty Salon in Chandler's Ford, near Southampton | Bridge Beauty",
+  "lang": "en-GB",
+  "description": "Facials, massage, nails, waxing, brows and lashes from Hannah's team in Chandler's Ford, near Southampton, since 2008. New clients get 10% off.",
+  "h1": [
+   "BEAUTY SALON IN CHANDLER’S FORD"
+  ],
+  "nav": [
+   "Locations",
+   "Chandler’s Ford",
+   "Coming soon!",
+   "Services",
+   "Book now",
+   "Refer a friend",
+   "02380 269992",
+   "LOCATIONS",
+   "Chandler’s Ford",
+   "Coming soon!",
+   "SERVICES",
+   "BOOK NOW",
+   "REFER A FRIEND",
+   "02380 269992"
+  ]
+ },
+ "fontsLoaded": [
+  "Alike 400",
+  "tk-mundial-n3 300",
+  "tk-mundial-n4 400",
+  "tk-mundial-n6 600",
+  "mundial 300",
+  "mundial 400",
+  "mundial 600"
+ ],
+ "motionHints": {
+  "runningAnimations": 5,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 10057,
+ "mobilePageHeight": 13209,
+ "mobileOverflowX": false
+}

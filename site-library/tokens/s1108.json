@@ -1,0 +1,220 @@
+{
+ "id": "s1108",
+ "url": "https://xianzhaoduan.com/undergrad-vis",
+ "capturedAt": "2026-12-11T05:52:01.616Z",
+ "finalUrl": "https://xianzhaoduan.com/undergrad-vis/",
+ "tokens": {
+  "title": "Productivity (2021–2026) | Paul Duan",
+  "body": "rgb(249, 249, 248)",
+  "cssVars": {
+   "--lightningcss-light": "initial",
+   "--lightningcss-dark": "",
+   "--background": "#f9f9f8",
+   "--foreground": "#1c1917",
+   "--color-brand": "#d4442e",
+   "--color-brand-dark": "#b23321",
+   "--color-brand-light": "#f08b79",
+   "--color-surface": "#fff",
+   "--color-text-primary": "#292524",
+   "--color-text-secondary": "#78716c",
+   "--t-display": "var(--font-instrument-serif,Georgia, serif)",
+   "--t-text": "var(--font-newsreader,Georgia, serif)",
+   "--t-label": "var(--font-geist-mono,ui-monospace, monospace)",
+   "--t-size-act": "2rem",
+   "--t-size-deck": "1.25rem",
+   "--t-size-body": "1.0625rem",
+   "--t-size-pull": "1.625rem",
+   "--t-size-kicker": ".6875rem",
+   "--t-size-byline": ".6875rem",
+   "--t-size-note": ".875rem",
+   "--t-measure": "27rem",
+   "--t-rule-length": "2rem",
+   "--t-ink": "var(--color-text-primary)",
+   "--t-ink-soft": "#463e36",
+   "--t-muted": "var(--color-text-secondary)",
+   "--t-accent": "var(--color-brand-700)"
+  },
+  "textColors": [
+   [
+    "rgb(70, 62, 54)",
+    538
+   ],
+   [
+    "rgb(41, 37, 36)",
+    108
+   ],
+   [
+    "rgb(100, 116, 139)",
+    48
+   ],
+   [
+    "rgb(71, 85, 105)",
+    34
+   ],
+   [
+    "lab(65.5349 -2.25151 -14.5072)",
+    24
+   ],
+   [
+    "rgb(120, 113, 108)",
+    18
+   ],
+   [
+    "rgb(178, 51, 33)",
+    13
+   ],
+   [
+    "rgb(28, 25, 23)",
+    13
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(203, 213, 225)",
+    32
+   ],
+   [
+    "rgb(241, 245, 249)",
+    16
+   ],
+   [
+    "rgba(255, 255, 255, 0.18)",
+    16
+   ],
+   [
+    "rgb(212, 68, 46)",
+    12
+   ],
+   [
+    "rgb(124, 42, 31)",
+    9
+   ],
+   [
+    "rgb(247, 181, 56)",
+    8
+   ],
+   [
+    "rgb(219, 124, 38)",
+    8
+   ],
+   [
+    "rgb(216, 87, 42)",
+    8
+   ]
+  ],
+  "fonts": [
+   [
+    "Newsreader 400",
+    548
+   ],
+   [
+    "Roboto Serif 400",
+    167
+   ],
+   [
+    "Geist Mono 400",
+    46
+   ],
+   [
+    "Instrument Serif 400",
+    17
+   ],
+   [
+    "Roboto Serif 700",
+    16
+   ],
+   [
+    "Geist Mono 500",
+    13
+   ],
+   [
+    "Newsreader 500",
+    10
+   ],
+   [
+    "Roboto Serif 300",
+    8
+   ]
+  ],
+  "fontSizes": [
+   [
+    "17px",
+    507
+   ],
+   [
+    "11px",
+    102
+   ],
+   [
+    "14px",
+    51
+   ],
+   [
+    "12px",
+    49
+   ],
+   [
+    "144px",
+    34
+   ],
+   [
+    "10px",
+    32
+   ],
+   [
+    "16px",
+    18
+   ],
+   [
+    "9px",
+    10
+   ],
+   [
+    "30px",
+    9
+   ],
+   [
+    "208px",
+    8
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    34
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Productivity (2021–2026) | Paul Duan",
+  "lang": "en",
+  "description": "A 3D data story of 567 workfiles, 34 courses and five years of undergraduate study (Fall 2021 – Winter 2026), read from OneDrive version history.",
+  "h1": [
+   "Productivity"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Geist 100 900",
+  "Roboto Serif 100 900",
+  "Roboto Serif Fallback normal",
+  "Geist Mono 100 900",
+  "Instrument Serif 400 italic",
+  "Instrument Serif 400",
+  "Instrument Serif Fallback normal",
+  "Newsreader 200 800 italic",
+  "Newsreader 200 800",
+  "Newsreader Fallback normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 2,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,181 @@
+{
+ "id": "s1273",
+ "url": "https://konfekt.studio",
+ "capturedAt": "2026-12-11T05:56:38.023Z",
+ "finalUrl": "https://konfekt.studio/",
+ "tokens": {
+  "title": "konfekt - design studio",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    40
+   ],
+   [
+    "rgba(255, 255, 255, 0.36)",
+    16
+   ],
+   [
+    "rgb(50, 51, 55)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    11
+   ],
+   [
+    "rgb(66, 216, 1)",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.2)",
+    2
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgb(5, 5, 5)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 400",
+    31
+   ],
+   [
+    "Inter Display 500",
+    20
+   ],
+   [
+    "Inter 500",
+    4
+   ],
+   [
+    "Inter Display 400",
+    3
+   ],
+   [
+    "Inter 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "20px",
+    23
+   ],
+   [
+    "16px",
+    19
+   ],
+   [
+    "32px",
+    9
+   ],
+   [
+    "14px",
+    3
+   ],
+   [
+    "24px",
+    2
+   ],
+   [
+    "96px",
+    1
+   ],
+   [
+    "36px",
+    1
+   ],
+   [
+    "19px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    10
+   ],
+   [
+    "16px",
+    5
+   ],
+   [
+    "32px",
+    4
+   ],
+   [
+    "41px",
+    3
+   ],
+   [
+    "10px",
+    2
+   ],
+   [
+    "40px",
+    2
+   ],
+   [
+    "1000px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(255, 255, 255, 0.07) 0px 0px 10px 4px inset",
+    4
+   ],
+   [
+    "rgba(255, 255, 255, 0.18) 0px 0.602187px 0.602187px -1.25px inset, rgba(255, 255, 255, 0.16) 0px 2.28853px 2.28853px -2.5px inset, rgba(255, 255, 255, 0.063) 0px 10px 10px -3.75px inset",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.576) 0px 0.602187px 0.602187px -1.25px, rgba(255, 255, 255, 0.51) 0px 2.28853px 2.28853px -2.5px, rgba(255, 255, 255, 0.2) 0px 10px 10px -3.75px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.72) 0px 0.602187px 0.602187px -1.25px, rgba(0, 0, 0, 0.635) 0px 2.28853px 2.28853px -2.5px, rgba(0, 0, 0, 0.25) 0px 10px 10px -3.75px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "konfekt - design studio",
+  "lang": "en",
+  "description": "UI/UX Design, Landing pages, Branding, Marketing materials, Framer development",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Inter Display 400",
+  "Inter Display 500",
+  "Inter 700",
+  "Inter 400",
+  "Inter 500",
+  "Inter Display Placeholder normal",
+  "Inter Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 5160,
+ "mobilePageHeight": 5713,
+ "mobileOverflowX": false
+}

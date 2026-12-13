@@ -1,0 +1,197 @@
+{
+ "id": "s0201",
+ "url": "https://www.fromanother.love",
+ "capturedAt": "2026-12-11T05:30:39.017Z",
+ "finalUrl": "https://www.fromanother.love/",
+ "tokens": {
+  "title": "fromanother",
+  "body": "rgb(5, 18, 54)",
+  "cssVars": {
+   "--easeOutQuart": "cubic-bezier(0.165,0.84,0.44,1)",
+   "--easeInOutQuart": "cubic-bezier(0.76,0,0.24,1)",
+   "--easeInOutCubic": "cubic-bezier(0.65,0,0.35,1)",
+   "--brand-yellow": "#fffde2",
+   "--brand-dark-blue": "#051236",
+   "--brand-blue": "#1740a9",
+   "--text-secondary": "rgba(255,253,226,0.6)",
+   "--text-disabled": "rgba(255,253,226,0.3)"
+  },
+  "textColors": [
+   [
+    "rgb(255, 253, 226)",
+    298
+   ],
+   [
+    "rgba(255, 253, 226, 0.2)",
+    13
+   ],
+   [
+    "rgba(255, 253, 226, 0.6)",
+    9
+   ],
+   [
+    "rgba(255, 253, 226, 0.92)",
+    7
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(5, 18, 54)",
+    2
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 253, 226)",
+    22
+   ],
+   [
+    "rgba(255, 107, 76, 0.3)",
+    14
+   ],
+   [
+    "rgb(5, 18, 54)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.9)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.8)",
+    1
+   ],
+   [
+    "rgb(210, 228, 244)",
+    1
+   ],
+   [
+    "rgb(255, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "twkFont 400",
+    205
+   ],
+   [
+    "twkFont 600",
+    87
+   ],
+   [
+    "herbikFont 500",
+    33
+   ],
+   [
+    "herbikFont 400",
+    4
+   ],
+   [
+    "twkFont 550",
+    2
+   ],
+   [
+    "twkFont 500",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13.5px",
+    189
+   ],
+   [
+    "66px",
+    54
+   ],
+   [
+    "9px",
+    31
+   ],
+   [
+    "180px",
+    11
+   ],
+   [
+    "24px",
+    11
+   ],
+   [
+    "82.5px",
+    10
+   ],
+   [
+    "10.5px",
+    8
+   ],
+   [
+    "90px",
+    7
+   ],
+   [
+    "12px",
+    4
+   ],
+   [
+    "15px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "1.5px",
+    6
+   ],
+   [
+    "50%",
+    4
+   ],
+   [
+    "100px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.15) 0px 4px 24px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "fromanother",
+  "lang": "en",
+  "description": "We are an Artist - Led Creative Agency/Studio/Collective",
+  "h1": [
+   "WE ARE AN\nARTIST — LED\nCREATIVE\nAGENCY\nSTUDIO\nCOLLECTIVE"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "twkFont 400",
+  "twkFont 600",
+  "herbikFont 400 italic",
+  "herbikFont 500 italic"
+ ],
+ "motionHints": {
+  "runningAnimations": 5,
+  "canvas": 4,
+  "video": 8,
+  "libs": []
+ },
+ "pageHeight": 18942,
+ "mobilePageHeight": 9453,
+ "mobileOverflowX": false
+}

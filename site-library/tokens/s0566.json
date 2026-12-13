@@ -1,0 +1,308 @@
+{
+ "id": "s0566",
+ "url": "http://studiomagazine.co.nz",
+ "capturedAt": "2026-12-11T05:39:34.788Z",
+ "finalUrl": "https://studiomagazine.co.nz/",
+ "tokens": {
+  "title": "New Zealand iGaming studios and technology | Studio Magazine",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--main-font": "\"Public Sans\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+   "--title-font": "\"Inter\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+   "--h-font": "\"Inter\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+   "--nav-font": "\"Poppins\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+   "--body-font": "\"Public Sans\", system-ui, sans-serif",
+   "--ui-font": "var(--body-font)",
+   "--text-font": "var(--body-font)",
+   "--text-size": "14px",
+   "--text-lh": "1.714",
+   "--main-width": "1240px",
+   "--grid-gutter": "36px",
+   "--wrap-padding": "35px",
+   "--boxed-pad": "45px",
+   "--sidebar-width": "33.3333333333%",
+   "--sidebar-c-width": "var(--sidebar-width)",
+   "--sidebar-pad": "38px",
+   "--sidebar-c-pad": "var(--sidebar-pad)",
+   "--c-sidebar-sep": "var(--c-separator2)",
+   "--max-width-md": "680px",
+   "--title-size-xs": "14px",
+   "--title-size-s": "16px",
+   "--title-size-n": "18px",
+   "--title-size-m": "20px",
+   "--title-size-l": "25px",
+   "--title-size-xl": "30px",
+   "--title-fw-semi": "600",
+   "--title-fw-bold": "700",
+   "--grid-p-title": "var(--title-size-m)",
+   "--grid-sm-p-title": "var(--title-size-s)",
+   "--grid-lg-p-title": "var(--title-size-l)",
+   "--list-p-title": "calc(var(--title-size-m) * 1.05)",
+   "--small-p-title": "var(--title-size-xs)",
+   "--feat-grid-title-s": "var(--title-size-n)",
+   "--feat-grid-title-m": "var(--title-size-m)",
+   "--feat-grid-title-l": "var(--title-size-l)",
+   "--excerpt-size": "15px",
+   "--post-content-size": "1.186rem",
+   "--post-content-lh": "1.7",
+   "--post-content-gaps": "1.54em",
+   "--single-content-size": "var(--post-content-size)",
+   "--p-media-margin": "1.867em",
+   "--p-spacious-pad": "0px",
+   "--c-facebook": "#1a6dd4",
+   "--c-twitter": "#55acef",
+   "--c-pinterest": "#e4223e",
+   "--c-linkedin": "#02669a",
+   "--c-tumblr": "#44546b",
+   "--c-instagram": "#c13584",
+   "--c-vk": "#45668e",
+   "--c-vimeo": "#1ab7ea",
+   "--c-youtube": "#ff0000",
+   "--c-dribbble": "#ea4c89",
+   "--c-flickr": "#0063dc",
+   "--c-email": "#080808",
+   "--c-whatsapp": "#23c761",
+   "--c-soundcloud": "#ff8800",
+   "--c-rss": "#f97d1e",
+   "--c-reddit": "#ff4500",
+   "--c-telegram": "#0088cc",
+   "--c-tiktok": "#fe2c55",
+   "--c-discord": "#5865f2",
+   "--c-twitch": "#7b3ed6",
+   "--c-snapchat": "#fffc00",
+   "--c-threads": "#000",
+   "--c-mastodon": "#6364ff",
+   "--c-spotify": "#1db954",
+   "--c-bluesky": "#1285fe",
+   "--block-wrap-mb": "55px",
+   "--btn-height": "38px",
+   "--btn-shadow": "0 2px 7px -4px rgba(0, 0, 0, 0.16)",
+   "--admin-bar-h": "32px",
+   "--c-main": "#e89b2d",
+   "--c-main-rgb": "232,155,45",
+   "--direction-multiplier": "1",
+   "--page-title-display": "block",
+   "--sm-ink": "#172a43",
+   "--sm-copper": "#d18b36",
+   "--sm-paper": "#f7f8fa"
+  },
+  "textColors": [
+   [
+    "rgb(138, 138, 138)",
+    33
+   ],
+   [
+    "rgb(255, 255, 255)",
+    22
+   ],
+   [
+    "rgb(148, 163, 184)",
+    20
+   ],
+   [
+    "rgb(15, 23, 42)",
+    14
+   ],
+   [
+    "rgb(30, 41, 59)",
+    14
+   ],
+   [
+    "rgb(16, 185, 129)",
+    14
+   ],
+   [
+    "rgb(22, 22, 22)",
+    12
+   ],
+   [
+    "rgb(240, 240, 240)",
+    11
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(42, 179, 145)",
+    16
+   ],
+   [
+    "rgba(16, 185, 129, 0.12)",
+    14
+   ],
+   [
+    "rgb(20, 33, 53)",
+    5
+   ],
+   [
+    "rgb(255, 255, 255)",
+    4
+   ],
+   [
+    "rgb(21, 40, 68)",
+    1
+   ],
+   [
+    "rgb(221, 221, 221)",
+    1
+   ],
+   [
+    "rgb(255, 189, 65)",
+    1
+   ],
+   [
+    "rgb(248, 250, 252)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Public Sans 400",
+    68
+   ],
+   [
+    "Inter 600",
+    40
+   ],
+   [
+    "Inter 700",
+    35
+   ],
+   [
+    "Public Sans 700",
+    31
+   ],
+   [
+    "Poppins 600",
+    7
+   ],
+   [
+    "Poppins 400",
+    4
+   ],
+   [
+    "Public Sans 600",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    51
+   ],
+   [
+    "13px",
+    40
+   ],
+   [
+    "11px",
+    31
+   ],
+   [
+    "15px",
+    18
+   ],
+   [
+    "16px",
+    12
+   ],
+   [
+    "14px",
+    10
+   ],
+   [
+    "18px",
+    10
+   ],
+   [
+    "21px",
+    5
+   ],
+   [
+    "17px",
+    4
+   ],
+   [
+    "28px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "5px",
+    44
+   ],
+   [
+    "4px",
+    17
+   ],
+   [
+    "1px",
+    15
+   ],
+   [
+    "2px",
+    2
+   ],
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.16) 0px 2px 7px -4px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 3px 4px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://studiomagazine.co.nz/assets/css/smartmag-fonts.css"
+  ]
+ },
+ "meta": {
+  "title": "New Zealand iGaming studios and technology | Studio Magazine",
+  "lang": "en-NZ",
+  "description": "New Zealand iGaming studios, game releases, technology, market developments and regulation.",
+  "h1": [
+   "Who makes New Zealand iGaming games?"
+  ],
+  "nav": [
+   "Home",
+   "New Zealand",
+   "Contact",
+   "Privacy",
+   "Home",
+   "Studios",
+   "Games & releases",
+   "Technology",
+   "NZ market",
+   "Regulation",
+   "Contact",
+   "HOME",
+   "STUDIOS",
+   "GAMES"
+  ]
+ },
+ "fontsLoaded": [
+  "Inter 600",
+  "Inter 700",
+  "Poppins 400",
+  "Poppins 600",
+  "Public Sans 400",
+  "Public Sans 600",
+  "Public Sans 700",
+  "ts-icons normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 4713,
+ "mobilePageHeight": 7591,
+ "mobileOverflowX": false
+}

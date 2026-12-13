@@ -1,0 +1,166 @@
+{
+ "id": "s0315",
+ "url": "https://meliketurgut.com",
+ "capturedAt": "2026-12-11T05:33:36.551Z",
+ "finalUrl": "https://meliketurgut.com/",
+ "tokens": {
+  "title": "me · like — Melike Turgut",
+  "body": "rgb(234, 236, 229)",
+  "cssVars": {
+   "--paper": "#eaece5",
+   "--site-margin": "3.35vw",
+   "--ink": "#40400c",
+   "--lilac": "#b466eb",
+   "--ease": "cubic-bezier(.22,1,.36,1)"
+  },
+  "textColors": [
+   [
+    "rgb(37, 37, 37)",
+    25
+   ],
+   [
+    "rgb(0, 0, 0)",
+    24
+   ],
+   [
+    "rgba(0, 0, 0, 0.5)",
+    15
+   ],
+   [
+    "rgb(153, 156, 150)",
+    4
+   ],
+   [
+    "rgb(64, 64, 12)",
+    3
+   ],
+   [
+    "rgb(150, 150, 144)",
+    1
+   ],
+   [
+    "rgb(153, 153, 143)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 254, 250)",
+    2
+   ],
+   [
+    "rgba(70, 70, 70, 0.22)",
+    2
+   ],
+   [
+    "rgb(243, 242, 236)",
+    1
+   ],
+   [
+    "rgba(234, 236, 229, 0.18)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "AgrandirTight 400",
+    59
+   ],
+   [
+    "Agrandir 400",
+    12
+   ],
+   [
+    "Arial 400",
+    1
+   ],
+   [
+    "PPEditorialNew 200",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    38
+   ],
+   [
+    "18px",
+    23
+   ],
+   [
+    "20px",
+    6
+   ],
+   [
+    "164.64px",
+    2
+   ],
+   [
+    "16px",
+    2
+   ],
+   [
+    "12px",
+    1
+   ],
+   [
+    "124px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "999px",
+    2
+   ],
+   [
+    "50%",
+    2
+   ],
+   [
+    "4px",
+    2
+   ],
+   [
+    "54.72px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='13' fill='%23eaece5'/%3E%3Ctext x='7' y='34' font-family='Arial,sans-serif' font-size='35' fill='%2340400c'%3Em%3C/text%3E%3C/svg%3E"
+  ]
+ },
+ "meta": {
+  "title": "me · like — Melike Turgut",
+  "lang": "en",
+  "description": "A few things that made me, me. Melike Turgut’s collection of eight little worlds.",
+  "h1": [
+   "Hi, I’mMelike"
+  ],
+  "nav": [
+   "TrickTrick",
+   "✶✶",
+   "LINKEDIN",
+   "X"
+  ]
+ },
+ "fontsLoaded": [
+  "Agrandir 400",
+  "AgrandirTight 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 3,
+  "canvas": 8,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

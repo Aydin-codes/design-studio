@@ -1,0 +1,193 @@
+{
+ "id": "s0522",
+ "url": "https://theoutline.com",
+ "capturedAt": "2026-12-11T05:38:46.483Z",
+ "finalUrl": "https://theoutline.com/",
+ "tokens": {
+  "title": "The Outline",
+  "body": "rgb(173, 12, 39)",
+  "cssVars": {
+   "--container-width": "100%",
+   "--device-orientation-beta": "0",
+   "--device-orientation-gamma": "0",
+   "--device-mouse-x": "0",
+   "--device-mouse-y": "0",
+   "--element-margin": "35px",
+   "--gutter": "20px",
+   "--navigation-height": "44px",
+   "--navigation-width": "60px",
+   "--outer-gutter": "30px",
+   "--paragraph-margin": "35px",
+   "--post-body-container-width": "100%",
+   "--window-height": "100vh",
+   "--window-width-offset": "0px"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    60
+   ],
+   [
+    "rgb(251, 103, 84)",
+    16
+   ],
+   [
+    "rgb(175, 255, 204)",
+    14
+   ],
+   [
+    "rgb(0, 0, 0)",
+    8
+   ],
+   [
+    "rgb(255, 107, 104)",
+    8
+   ],
+   [
+    "rgb(255, 41, 76)",
+    4
+   ],
+   [
+    "rgb(0, 255, 126)",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    34
+   ],
+   [
+    "rgb(4, 40, 74)",
+    3
+   ],
+   [
+    "rgb(102, 31, 79)",
+    2
+   ],
+   [
+    "rgb(20, 70, 74)",
+    2
+   ],
+   [
+    "rgb(255, 41, 76)",
+    2
+   ],
+   [
+    "rgb(104, 38, 140)",
+    1
+   ],
+   [
+    "rgb(125, 60, 158)",
+    1
+   ],
+   [
+    "rgb(136, 25, 16)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Maria 400",
+    79
+   ],
+   [
+    "Eksell 400",
+    32
+   ],
+   [
+    "Fakt 400",
+    5
+   ],
+   [
+    "Portrait 400",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    30
+   ],
+   [
+    "30px",
+    29
+   ],
+   [
+    "24px",
+    15
+   ],
+   [
+    "14px",
+    14
+   ],
+   [
+    "160px",
+    6
+   ],
+   [
+    "100px",
+    6
+   ],
+   [
+    "18px",
+    5
+   ],
+   [
+    "26px",
+    5
+   ],
+   [
+    "13px",
+    2
+   ],
+   [
+    "80px",
+    2
+   ]
+  ],
+  "radii": [],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.25) 0px 5px 7px 0px",
+    30
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "The Outline",
+  "lang": "en",
+  "description": "It's not for everyone. It's for you.",
+  "h1": [
+   "The Outline",
+   "The Outline"
+  ],
+  "nav": [
+   "ABOUT",
+   "LEGAL",
+   "JOBS",
+   "GOT A TIP?"
+  ]
+ },
+ "fontsLoaded": [
+  "TO-Icons normal",
+  "Maria normal",
+  "Fakt normal",
+  "Portrait normal",
+  "Eksell normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

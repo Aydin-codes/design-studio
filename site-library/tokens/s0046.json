@@ -1,0 +1,260 @@
+{
+ "id": "s0046",
+ "url": "https://spek.app",
+ "capturedAt": "2026-12-11T05:25:33.965Z",
+ "finalUrl": "https://spek.app/",
+ "tokens": {
+  "title": "AI ASO Software for App Store & Google Play | Spek",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--aso-conversation-size": ".875rem",
+   "--aso-conversation-font-features": "\"cv05\", \"ss01\"",
+   "--aso-answer-size": ".8125rem",
+   "--aso-chat-gutter": "calc(4 * var(--spacing))",
+   "--aso-chat-answer-inset": "14px",
+   "--aso-answer-tag-padding-y": "calc(.5 * var(--spacing))",
+   "--aso-answer-tag-height": "calc(1lh + 2 * var(--aso-answer-tag-padding-y))",
+   "--aso-answer-button-height": "calc(8 * var(--spacing))",
+   "--aso-component-icon-size": ".9375rem",
+   "--aso-component-icon-ink": "var(--aso-muted)",
+   "--aso-answer-row-height": "calc(11 * var(--spacing))",
+   "--aso-answer-cell-pad": "calc(2 * var(--spacing))",
+   "--aso-answer-section-pad": "calc(3 * var(--spacing))",
+   "--aso-rating-star": "var(--color-amber-400)",
+   "--aso-answer-font-metrics": "var(--aso-answer-size)/1.55 var(--font-inter), sans-serif",
+   "--aso-answer-font": "var(--font-weight-normal) var(--aso-answer-font-metrics)",
+   "--aso-answer-heading-font": "var(--font-weight-medium) var(--aso-answer-font-metrics)",
+   "--spek-page-paper": "#fff",
+   "--spek-page-ink": "#18191b",
+   "--spek-page-muted": "#74747c",
+   "--spek-page-fill": "#f7f7f8",
+   "--spek-page-line": "#ebebf1",
+   "--spek-page-ink-hover": "#242426",
+   "--spek-trust-secondary": "#0000009b",
+   "--spek-trust-tertiary": "#00000072",
+   "--spek-trust-guide": "#00000026",
+   "--spek-trust-positive": "#30a46c",
+   "--spek-trust-blue": "#0090ff",
+   "--spek-trust-blue-ink": "#0086f0fa",
+   "--spek-trust-blue-fill": "#008ff519",
+   "--spek-trust-action": "#000000f2",
+   "--spek-trust-action-hover": "#000c",
+   "--spek-footer-ground": "#17181a",
+   "--spek-footer-muted": "#b7b7be",
+   "--spek-dark-surface": "#212226",
+   "--spek-dark-line": "var(--spek-page-paper)",
+   "--spek-dark-raised": "var(--spek-page-paper)",
+   "--spek-dark-faint": "var(--spek-footer-muted)",
+   "--alive-letter-duration": ".24s",
+   "--alive-letter-stagger": "10ms",
+   "--alive-letter-easing": "cubic-bezier(.22, .7, .2, 1)"
+  },
+  "textColors": [
+   [
+    "rgb(24, 25, 27)",
+    168
+   ],
+   [
+    "rgb(255, 255, 255)",
+    137
+   ],
+   [
+    "rgb(14, 14, 16)",
+    53
+   ],
+   [
+    "rgb(116, 116, 124)",
+    35
+   ],
+   [
+    "rgb(108, 108, 118)",
+    17
+   ],
+   [
+    "rgb(42, 98, 186)",
+    13
+   ],
+   [
+    "rgb(74, 222, 128)",
+    10
+   ],
+   [
+    "rgb(184, 37, 33)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    41
+   ],
+   [
+    "rgb(249, 249, 249)",
+    17
+   ],
+   [
+    "rgb(224, 245, 255)",
+    13
+   ],
+   [
+    "rgb(33, 34, 38)",
+    11
+   ],
+   [
+    "rgba(74, 222, 128, 0.14)",
+    10
+   ],
+   [
+    "rgb(24, 25, 27)",
+    8
+   ],
+   [
+    "rgb(247, 247, 248)",
+    6
+   ],
+   [
+    "rgb(255, 233, 230)",
+    6
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 400",
+    278
+   ],
+   [
+    "landingDisplay 400",
+    78
+   ],
+   [
+    "landingDisplay 500",
+    65
+   ],
+   [
+    "Inter 500",
+    30
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    181
+   ],
+   [
+    "13px",
+    90
+   ],
+   [
+    "48px",
+    71
+   ],
+   [
+    "18px",
+    59
+   ],
+   [
+    "12px",
+    16
+   ],
+   [
+    "15px",
+    12
+   ],
+   [
+    "36px",
+    6
+   ],
+   [
+    "8px",
+    5
+   ],
+   [
+    "19px",
+    4
+   ],
+   [
+    "22px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    97
+   ],
+   [
+    "3.35544e+07px",
+    55
+   ],
+   [
+    "999px",
+    12
+   ],
+   [
+    "12px",
+    7
+   ],
+   [
+    "15px",
+    5
+   ],
+   [
+    "8px 0px 0px",
+    4
+   ],
+   [
+    "50%",
+    3
+   ],
+   [
+    "9999px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.055) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.05) 0px 1px 1px -1px, rgba(0, 0, 0, 0.03) 0px 1px 2px 0px",
+    39
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "AI ASO Software for App Store & Google Play | Spek",
+  "lang": "en",
+  "description": "Research App Store and Google Play keywords, review localized metadata drafts and track rankings with Spek’s AI ASO agents for app teams and agencies.",
+  "h1": [
+   "Grow your app with\nself-learning marketing agents\n\nwith Codex\nwith\nC\no\nd\ne\nx\nC\nh\na\nt\nG\nP\nT\nC\nl\na\nu\nd\ne\nC\nl\na\nu\nd\ne\n \nC\no\nd\ne\nG\nr\no\nk\n \nB\no\nt\nM\nu\ns\ne\nO\np\ne\nn\nA\nI\n \nd\no\nt\ns\nO\np\ne\nn\nC\nl\na\nw\nH\ne\nr\nm\ne\ns\n \nA\ng\ne\nn\nt"
+  ],
+  "nav": [
+   "Spek",
+   "Product",
+   "Customers",
+   "Pricing",
+   "Changelog",
+   "Talk\n \nto\n \nsales",
+   "Sign\n \nin",
+   "ChatGPT",
+   "OpenAI\n \ndots",
+   "Claude",
+   "Claude\n \nDuet",
+   "Claude\n \nCowork",
+   "Claude\n \nCode",
+   "Codex"
+  ]
+ },
+ "fontsLoaded": [
+  "Inter 100 900",
+  "Inter Fallback normal",
+  "landingDisplay 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 53,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 6496,
+ "mobilePageHeight": 8037,
+ "mobileOverflowX": false
+}

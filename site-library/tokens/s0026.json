@@ -1,0 +1,297 @@
+{
+ "id": "s0026",
+ "url": "https://www.101gen.ai",
+ "capturedAt": "2026-12-11T05:24:42.883Z",
+ "finalUrl": "https://www.101gen.ai/",
+ "tokens": {
+  "title": "101 GenAI | Redefining Healthcare Quality with AI",
+  "body": "rgb(251, 250, 248)",
+  "cssVars": {
+   "--brand--white--white-10": "#fbfaf8",
+   "--_typography---font-styles--body": "Laygrotesk,Arial,sans-serif",
+   "--color-scheme-1--text": "var(--_primitives---colors--neutral-darkest)",
+   "--_typography---font-styles--heading": "Laygrotesk,Arial,sans-serif",
+   "--_typography---heading--h1": "4.5rem",
+   "--_typography---heading--h2": "3.5rem",
+   "--_typography---heading--h3": "3rem",
+   "--_typography---heading--h4": "2.5rem",
+   "--_typography---heading--h5": "2rem",
+   "--_typography---heading--h6": "1.75rem",
+   "--_typography---body-text--text-size-medium": "1.125rem",
+   "--_primitives---colors--white": "#fff",
+   "--_typography---body-text--text-size-tiny": ".75rem",
+   "--text-color--text-alternate<deleted|relume-variable-text-color-3>": "var(--base-color-neutral--white\\<deleted\\|relume-variable-color-neutral-2\\>)",
+   "--brand--maroon--maroon-30": "#b72d54",
+   "--_primitives---opacity--transparent": "transparent",
+   "--_primitives---colors--neutral-darkest": "black",
+   "--brand--maroon--maroon-40": "#8e2645",
+   "--brand--maroon--maroon-50": "#90234f",
+   "--brand--maroon--maroon-60": "#8b1538",
+   "--_typography---body-text--text-size-regular": "1rem",
+   "--_primitives---opacity--neutral-darkest-60": "#0009",
+   "--_primitives---opacity--white-60": "#fff9",
+   "--_ui-styles---stroke--border-width": "1px",
+   "--color-scheme-1--border": "var(--_primitives---colors--neutral-darkest)",
+   "--_ui-styles---radius--medium": ".625rem",
+   "--color-scheme-1--foreground": "var(--_primitives---colors--neutral-lightest)",
+   "--_typography---body-text--text-size-small": ".875rem",
+   "--_typography---body-text--text-size-large": "1.25rem",
+   "--background-color--background-secondary<deleted|relume-variable-background-color-2>": "var(--base-color-neutral--neutral-lightest\\<deleted\\|relume-variable-color-neutral-3\\>)",
+   "--border-color--border-primary<deleted|relume-variable-border-color-1>": "var(--base-color-neutral--black\\<deleted\\|relume-variable-color-neutral-1\\>)",
+   "--_ui-styles---radius--small": ".375rem",
+   "--color-scheme-1--background": "var(--_primitives---colors--white)",
+   "--_primitives---colors--neutral-lightest": "#eee",
+   "--_ui-styles---radius--large": "0px",
+   "--color-scheme-1--accent": "var(--_primitives---colors--neutral-darkest)",
+   "--_typography---body-text--text-size-xlarge": "1.5rem",
+   "--brand--peach--peach-20": "#ffead5",
+   "--brand--maroon--maroon-100": "#191a17",
+   "--brand--peach--peach-80": "#ff7873",
+   "--brand--grey--grey-80": "#383835",
+   "--brand--maroon--maroon-90": "#630d26",
+   "--_primitives---opacity--white-10": "#ffffff1a",
+   "--brand--peach--peach-10": "#ffe6d9",
+   "--_primitives---opacity--white-80": "#fffc",
+   "--brand--maroon--maroon-70": "#710f2b",
+   "--brand--maroon--maroon-20": "#c91a4d",
+   "--brand--white--white-20": "#f5f1ea",
+   "--brand--black--black-80": "#200202",
+   "--brand--white--white-30": "#fffaf2",
+   "--_primitives---opacity--white-40": "#fff6",
+   "--brand--peach--peach-60": "#ffaa82",
+   "--_primitives---opacity--neutral-darkest-70": "#000000b3",
+   "--brand--white--white-40": "#fffdf9",
+   "--brand--maroon--maroon-110": "#090909",
+   "--brand--peach--peach-90": "#ff8c69",
+   "--_primitives---opacity--neutral-darkest-30": "#0000004d",
+   "--_primitives---opacity--white-30": "#ffffff4d",
+   "--_primitives---opacity--neutral-darkest-80": "#000c",
+   "--brand--grey--grey-90": "#420014",
+   "--brand--maroon--maroon-80": "#6d0020",
+   "--_primitives---opacity--white-15": "#ffffff26",
+   "--brand--peach--peach-30": "#f6eedf",
+   "--color-scheme-1--red": "#c13333",
+   "--_primitives---colors--neutral-lighter": "#ccc",
+   "--_typography---heading--h1-small": "4rem",
+   "--_primitives---opacity--white-70": "#ffffffb3",
+   "--_typography---heading--h4-small": "2.25rem",
+   "--_primitives---colors--neutral-light": "#aaa",
+   "--_primitives---colors--neutral": "#666",
+   "--_primitives---colors--neutral-dark": "#444",
+   "--_primitives---colors--neutral-darker": "#222",
+   "--_primitives---opacity--white-5": "#ffffff0d",
+   "--_primitives---opacity--white-20": "#fff3",
+   "--_primitives---opacity--white-50": "#ffffff80",
+   "--_primitives---opacity--neutral-darkest-5": "#0000000d",
+   "--_primitives---opacity--neutral-darkest-10": "#0000001a",
+   "--_primitives---opacity--neutral-darkest-15": "#00000026",
+   "--_primitives---opacity--neutral-darkest-20": "#0003",
+   "--_primitives---opacity--neutral-darkest-40": "#0006",
+   "--_primitives---opacity--neutral-darkest-50": "#00000080",
+   "--_ui-styles---stroke--divider-width": "1px",
+   "--base-color-neutral--white<deleted|relume-variable-color-neutral-2>": "white",
+   "--base-color-neutral--neutral-lightest<deleted|relume-variable-color-neutral-3>": "#eee",
+   "--base-color-neutral--black<deleted|relume-variable-color-neutral-1>": "black"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    35
+   ],
+   [
+    "rgb(255, 255, 255)",
+    23
+   ],
+   [
+    "rgba(0, 0, 0, 0.8)",
+    21
+   ],
+   [
+    "rgb(139, 21, 56)",
+    12
+   ],
+   [
+    "rgba(0, 0, 0, 0.7)",
+    9
+   ],
+   [
+    "rgb(66, 0, 20)",
+    9
+   ],
+   [
+    "rgba(255, 255, 255, 0.8)",
+    6
+   ],
+   [
+    "rgba(28, 28, 28, 0.8)",
+    5
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    17
+   ],
+   [
+    "rgb(255, 170, 130)",
+    12
+   ],
+   [
+    "rgb(183, 45, 84)",
+    8
+   ],
+   [
+    "rgb(255, 120, 115)",
+    6
+   ],
+   [
+    "rgb(139, 21, 56)",
+    6
+   ],
+   [
+    "rgb(251, 250, 248)",
+    4
+   ],
+   [
+    "rgb(241, 241, 241)",
+    4
+   ],
+   [
+    "",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "Laygrotesk 400",
+    79
+   ],
+   [
+    "Laygrotesk 500",
+    56
+   ],
+   [
+    "Laygrotesk 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    34
+   ],
+   [
+    "14px",
+    32
+   ],
+   [
+    "18px",
+    21
+   ],
+   [
+    "20px",
+    19
+   ],
+   [
+    "12px",
+    9
+   ],
+   [
+    "56px",
+    8
+   ],
+   [
+    "32px",
+    5
+   ],
+   [
+    "24px",
+    4
+   ],
+   [
+    "40px",
+    3
+   ],
+   [
+    "72px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "100px",
+    32
+   ],
+   [
+    "5px",
+    16
+   ],
+   [
+    "12px",
+    13
+   ],
+   [
+    "6px",
+    12
+   ],
+   [
+    "8px",
+    8
+   ],
+   [
+    "14px",
+    6
+   ],
+   [
+    "20px",
+    5
+   ],
+   [
+    "16px",
+    4
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    4
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "101 GenAI | Redefining Healthcare Quality with AI",
+  "lang": "",
+  "description": "Improve clinical and operational performance to maximize care quality, patient safety, and financial outcomes.",
+  "h1": [
+   "Protect your quality scores. Recover what you're owed."
+  ],
+  "nav": [
+   "HOME",
+   "PLATFORM",
+   "dQM",
+   "MIPS",
+   "RCM",
+   "Schedule Demo"
+  ]
+ },
+ "fontsLoaded": [
+  "webflow-icons 400",
+  "Laygrotesk 400",
+  "Laygrotesk 500",
+  "Laygrotesk 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 4,
+  "libs": [
+   "gsap",
+   "ScrollTrigger",
+   "Swiper"
+  ]
+ },
+ "pageHeight": 10343,
+ "mobilePageHeight": 11758,
+ "mobileOverflowX": false
+}

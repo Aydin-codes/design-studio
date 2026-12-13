@@ -1,0 +1,226 @@
+{
+ "id": "s0197",
+ "url": "https://contra.com/project-rate-hiring-calculator",
+ "capturedAt": "2026-12-11T05:30:29.839Z",
+ "finalUrl": "https://contra.com/project-rate-hiring-calculator/",
+ "tokens": {
+  "title": "Contra | Project Cost Calculator",
+  "body": "rgb(12, 12, 12)",
+  "cssVars": {
+   "--grey-1": "#EAEAEA",
+   "--white-2": "#EFEAE8",
+   "--scrollbar": "#000",
+   "--black": "#000",
+   "--white": "#fff",
+   "--blue-ui": "#D6E9EB",
+   "--grey-ui": "#444444",
+   "--grey-ui-light": "#9E9E9E",
+   "--results-grey": "#787878",
+   "--black-1": "#14171F",
+   "--black-bg": "#111111",
+   "--purple": "#B7ACFC",
+   "--page-background": "#0c0c0c",
+   "--purple-copy": "#AA7BE4",
+   "--gradient-bg": "radial-gradient(112.59% 303.37% at .94% -25.52%, #FFFFFF .2%, #FAF7FD 1.72%, #E2CCF5 10.34%, #CFABEE 18.72%, #C193E9 26.7%, #B985E6 34.09%, #B680E5 40.34%, #B57FE5 40.87%, #946EE4 56.43%, #7D61E3 71.39%, #6F5AE3 85.37%, #6A57E3 97.38%)",
+   "--mobile-results-bg": "#eeffff",
+   "--none": "transparent",
+   "--bp-xsm": "(min-width: 375px)",
+   "--bp-sm": "(min-width: 768px)",
+   "--bp-md": "(min-width: 1024px)",
+   "--bp-lg": "(min-width: 1366px)",
+   "--bp-xlg": "(min-width: 1536px)",
+   "--bp-xxlg": "(min-width: 1921px)",
+   "--bp-touch": "(hover: none) and (pointer: coarse)",
+   "--bp-nottouch": "(hover: hover) and (pointer: fine)",
+   "--bp-ipadpro": "(hover: none) and (pointer: coarse) and (min-width: 1024px)"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    32
+   ],
+   [
+    "rgb(234, 234, 234)",
+    17
+   ],
+   [
+    "rgb(68, 68, 68)",
+    14
+   ],
+   [
+    "rgb(183, 172, 252)",
+    6
+   ],
+   [
+    "rgb(170, 123, 228)",
+    3
+   ],
+   [
+    "rgb(17, 17, 17)",
+    1
+   ],
+   [
+    "rgb(154, 110, 226)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(17, 17, 17)",
+    6
+   ],
+   [
+    "rgb(255, 255, 255)",
+    4
+   ],
+   [
+    "rgba(68, 68, 68, 0.1)",
+    2
+   ],
+   [
+    "rgb(239, 234, 232)",
+    1
+   ],
+   [
+    "rgb(41, 28, 60)",
+    1
+   ],
+   [
+    "rgba(68, 68, 68, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 400",
+    41
+   ],
+   [
+    "Inter 500",
+    17
+   ],
+   [
+    "PP Neue Montreal Mono 500",
+    6
+   ],
+   [
+    "PP Neue Montreal Mono 400",
+    6
+   ],
+   [
+    "Tobias 300",
+    4
+   ],
+   [
+    "Tobias 400",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16.7947px",
+    14
+   ],
+   [
+    "18.6607px",
+    14
+   ],
+   [
+    "22.3929px",
+    13
+   ],
+   [
+    "13.0625px",
+    8
+   ],
+   [
+    "37.3215px",
+    7
+   ],
+   [
+    "44.7858px",
+    3
+   ],
+   [
+    "14.9286px",
+    3
+   ],
+   [
+    "11.5134px",
+    2
+   ],
+   [
+    "27.5418px",
+    2
+   ],
+   [
+    "8.12709px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "100%",
+    21
+   ],
+   [
+    "76.509px",
+    12
+   ],
+   [
+    "2px",
+    3
+   ],
+   [
+    "85.8394px",
+    3
+   ],
+   [
+    "466.518px",
+    1
+   ],
+   [
+    "11.9429px",
+    1
+   ],
+   [
+    "2.70903px",
+    1
+   ],
+   [
+    "73px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Contra | Project Cost Calculator",
+  "lang": "en",
+  "description": "Unlock cost and time savings on your next project. Choose wisely between an independent contractor and a full-time employee to build a budget you can stick to.",
+  "h1": [
+   "The Methodology behind Contra's Project Cost Calculator"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "PP Neue Montreal Mono 500",
+  "Inter 400",
+  "Inter 500",
+  "Tobias 300"
+ ],
+ "motionHints": {
+  "runningAnimations": 19,
+  "canvas": 4,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

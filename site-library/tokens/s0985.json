@@ -1,0 +1,106 @@
+{
+ "id": "s0985",
+ "url": "http://russiklenner.de",
+ "capturedAt": "2026-12-11T05:49:07.059Z",
+ "finalUrl": "https://russiklenner.de/",
+ "tokens": {
+  "title": "Galerie Russi Klenner",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    104
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(241, 212, 13)",
+    2
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "apercu_regular_pro 400",
+    102
+   ],
+   [
+    "SuisseWorks-Regular-WebXL 400",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "40px",
+    45
+   ],
+   [
+    "62px",
+    30
+   ],
+   [
+    "20px",
+    24
+   ],
+   [
+    "104px",
+    3
+   ],
+   [
+    "100px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://russiklenner.de/assets/css/fonts.min.css"
+  ]
+ },
+ "meta": {
+  "title": "Galerie Russi Klenner",
+  "lang": "de",
+  "description": "Galerie Russi Klenner",
+  "h1": [
+   "Galerie Russi Klenner"
+  ],
+  "nav": [
+   "HOME",
+   "Nadine Fecht",
+   "Raphaël Fischer-Dieskau",
+   "Zohar Fraiman",
+   "Oska Gutheil",
+   "Paul Hutchinson",
+   "Miriam Jonas",
+   "David Moses",
+   "Achim Riethmann",
+   "Julian Röder",
+   "Ross Taylor",
+   "Xuejing Wang",
+   "Stella Winter",
+   "Hamid Yaraghchi"
+  ]
+ },
+ "fontsLoaded": [
+  "SuisseWorks-Regular-WebXL normal",
+  "apercu_regular_pro normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 2,
+  "libs": []
+ },
+ "pageHeight": 4967,
+ "mobilePageHeight": 6694,
+ "mobileOverflowX": false
+}

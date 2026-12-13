@@ -1,0 +1,271 @@
+{
+ "id": "s0693",
+ "url": "https://redclayhotsauce.com",
+ "capturedAt": "2026-12-11T05:42:12.620Z",
+ "finalUrl": "https://redclayhotsauce.com/",
+ "tokens": {
+  "title": "Red Clay Hot Sauce – Red Clay | Modern Southern Pantry — Chili Crisp, Hot Honey, Hot Sauce",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--base-black": "#33302d",
+   "--base-red": "#e35d45",
+   "--base-gray": "#c4c6c7",
+   "--base-cream": "#f8f8f1",
+   "--base-green": "#7C7447",
+   "--swiper-theme-color": "#007aff",
+   "--swiper-navigation-size": "44px",
+   "--oke-widget-spaceAbove": "18px",
+   "--oke-widget-spaceBelow": "18px",
+   "--oke-starRating-spaceAbove": "0",
+   "--oke-starRating-spaceBelow": "0",
+   "--oke-button-backgroundColor": "#e35d45",
+   "--oke-button-backgroundColorHover": "#fff",
+   "--oke-button-backgroundColorActive": "#e35d45",
+   "--oke-button-textColor": "#fff",
+   "--oke-button-textColorHover": "#e35d45",
+   "--oke-button-textColorActive": "#fff",
+   "--oke-button-borderColor": "#e35d45",
+   "--oke-button-borderColorHover": "#e35d45",
+   "--oke-button-borderColorActive": "#e35d45",
+   "--oke-button-borderRadius": "0",
+   "--oke-button-borderWidth": "1px",
+   "--oke-button-fontWeight": "700",
+   "--oke-button-fontSize": "var(--oke-text-regular,14px)",
+   "--oke-button-fontFamily": "inherit",
+   "--oke-border-color": "#f8f8f1",
+   "--oke-border-width": "1px",
+   "--oke-text-primaryColor": "#33302d",
+   "--oke-text-secondaryColor": "#33302d",
+   "--oke-text-small": "12px",
+   "--oke-text-regular": "14px",
+   "--oke-text-large": "20px",
+   "--oke-text-fontFamily": "inherit",
+   "--oke-avatar-size": "48px",
+   "--oke-avatar-backgroundColor": "#e5e5eb",
+   "--oke-avatar-placeholderTextColor": "#33302d",
+   "--oke-highlightColor": "#e35d45",
+   "--oke-shadingColor": "#f8f8f1",
+   "--oke-productImageSize": "48px",
+   "--oke-attributeBar-shadingColor": "#b0b0b0",
+   "--oke-attributeBar-borderColor": "undefined",
+   "--oke-attributeBar-backgroundColor": "#dedede",
+   "--oke-attributeBar-markerColor": "#e35d45",
+   "--oke-filter-backgroundColor": "#fff",
+   "--oke-filter-backgroundColorActive": "#878787",
+   "--oke-filter-borderColor": "#dbdde4",
+   "--oke-filter-borderColorActive": "#878787",
+   "--oke-filter-textColor": "#33302d",
+   "--oke-filter-textColorActive": "#33302d",
+   "--oke-filter-borderRadius": "100px",
+   "--oke-filter-searchHighlightColor": "#f4beb5",
+   "--oke-mediaGrid-chevronColor": "#676986",
+   "--oke-stars-foregroundColor": "#e35d45",
+   "--oke-stars-backgroundColor": "#fff",
+   "--oke-stars-borderWidth": "1",
+   "--oke-stars-borderColor": "#e35d45",
+   "--kl-reviews-color-light-gray": "#e9e9eb"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    143
+   ],
+   [
+    "rgb(51, 48, 45)",
+    134
+   ],
+   [
+    "rgb(227, 93, 69)",
+    19
+   ],
+   [
+    "rgb(0, 0, 0)",
+    7
+   ],
+   [
+    "rgb(255, 0, 0)",
+    5
+   ],
+   [
+    "rgb(248, 248, 248)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    18
+   ],
+   [
+    "rgb(227, 93, 69)",
+    14
+   ],
+   [
+    "rgb(248, 248, 241)",
+    11
+   ],
+   [
+    "rgb(51, 48, 45)",
+    5
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "rgba(255, 254, 245, 0.87)",
+    2
+   ],
+   [
+    "rgb(124, 116, 71)",
+    1
+   ],
+   [
+    "rgb(255, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "WindsorW01-LightCondens 400",
+    141
+   ],
+   [
+    "PIXymbolsHGC2002 W05 Regular 400",
+    64
+   ],
+   [
+    "PIXymbolsHGF2002 W05 Regular 400",
+    43
+   ],
+   [
+    "WindsorBTW01-Elongated 400",
+    30
+   ],
+   [
+    "Windsor W01 Roman 400",
+    15
+   ],
+   [
+    "OrangesLemons-Regular 400",
+    5
+   ],
+   [
+    "Windsor-Elongated 400",
+    3
+   ],
+   [
+    "PIXymbolsHGB2002 W05 Regular 400",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "20px",
+    103
+   ],
+   [
+    "28px",
+    50
+   ],
+   [
+    "110px",
+    33
+   ],
+   [
+    "15px",
+    27
+   ],
+   [
+    "22px",
+    13
+   ],
+   [
+    "18px",
+    13
+   ],
+   [
+    "21px",
+    13
+   ],
+   [
+    "24px",
+    10
+   ],
+   [
+    "16px",
+    8
+   ],
+   [
+    "64px",
+    7
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    9
+   ],
+   [
+    "10px 10px 0px 0px",
+    3
+   ],
+   [
+    "",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    2
+   ]
+  ],
+  "fontLinks": [
+   "https://fast.fonts.net/cssapi/4eae0516-e623-4ebb-bbd7-c5bcc33f7dc8.css",
+   "https://use.fontawesome.com/releases/v5.3.1/css/all.css"
+  ]
+ },
+ "meta": {
+  "title": "Red Clay Hot Sauce – Red Clay | Modern Southern Pantry — Chili Crisp, Hot Honey, Hot Sauce",
+  "lang": "en",
+  "description": "Red Clay is a modern Southern pantry, made in small batches in the Carolinas by a chef. Southern Chili Crisp, hot honey, jams, hot sauces and finishing salts — built to enhance a dish, not mask it. We like them on oysters, fried chicken and family recipes.",
+  "h1": [],
+  "nav": [
+   "Shop All",
+   "Hot Sauce",
+   "Original Hot Sauce",
+   "Carolina Hot Sauce",
+   "Habanero Hot Sauce",
+   "Original + Carolina Duo",
+   "Honey",
+   "Hot Honey",
+   "Salted Bourbon Honey",
+   "Hot Honey 2-Pack",
+   "Chef's Reserve Duo",
+   "Chef Sets",
+   "The Oyster Trio",
+   "Red Clay Classics"
+  ]
+ },
+ "fontsLoaded": [
+  "PIXymbolsHGB2002 W05 Regular normal",
+  "PIXymbolsHGC2002 W05 Regular normal",
+  "PIXymbolsHGF2002 W05 Regular normal",
+  "Windsor W01 Roman normal",
+  "WindsorBTW01-Elongated normal",
+  "WindsorW01-LightCondens normal",
+  "OrangesLemons-Regular normal",
+  "Windsor-Elongated normal",
+  "WindsorBT 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 3,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 7964,
+ "mobilePageHeight": 7957,
+ "mobileOverflowX": false
+}

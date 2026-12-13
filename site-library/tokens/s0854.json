@@ -1,0 +1,275 @@
+{
+ "id": "s0854",
+ "url": "https://www.pixelpushers.fyi",
+ "capturedAt": "2026-12-11T05:46:04.270Z",
+ "finalUrl": "https://www.pixelpushers.fyi/",
+ "tokens": {
+  "title": "Pixel Pushers | Greenville’s Creative Meetup for Designers, Developers & Makers",
+  "body": "rgb(26, 28, 27)",
+  "cssVars": {
+   "--colors--background": "var(--_color---neutral--black)",
+   "--_typography---paragraph-body--font": "var(--_typography---fonts--primary-font)",
+   "--_color---neutral--black": "#1a1c1b",
+   "--_responsive---font-size--body": "1.25rem",
+   "--_typography---paragraph-body--line-height": "1.3",
+   "--_typography---paragraph-body--font-weight": "500",
+   "--_typography---paragraph-body--letter-spacing": "-.02em",
+   "--_typography---h1--bottom-margin": "0em",
+   "--_typography---h1--font": "var(--_typography---fonts--secondary-font)",
+   "--_typography---h1--line-height": ".76",
+   "--_typography---h1--font-weight": "900",
+   "--_typography---h1--letter-spacing": "0px",
+   "--_typography---h2--bottom-margin": "0em",
+   "--_typography---h2--font": "var(--_typography---fonts--secondary-font)",
+   "--_typography---h2--line-height": ".76",
+   "--_typography---h2--font-weight": "900",
+   "--_typography---h2--letter-spacing": "0px",
+   "--_typography---h3--bottom-margin": "0em",
+   "--_typography---h3--font": "var(--_typography---fonts--secondary-font)",
+   "--_typography---h3--line-height": ".76",
+   "--_typography---h3--font-weight": "900",
+   "--_typography---h3--letter-spacing": "0px",
+   "--_typography---h4--bottom-margin": "0em",
+   "--_typography---fonts--primary-font": "Inter,Arial,sans-serif",
+   "--_responsive---font-size--h4": "1.5rem",
+   "--_typography---h4--line-height": ".76",
+   "--_typography---h4--font-weight": "900",
+   "--_typography---h4--letter-spacing": "0px",
+   "--_typography---h5--bottom-margin": "0em",
+   "--_responsive---font-size--h5": "1.2rem",
+   "--_typography---h5--line-height": ".76",
+   "--_typography---h5--font-weight": "900",
+   "--_typography---h5--letter-spacing": "0px",
+   "--_typography---h6--bottom-margin": "0em",
+   "--_responsive---font-size--h6": "1rem",
+   "--_typography---h6--line-height": ".76",
+   "--_typography---h6--font-weight": "900",
+   "--_typography---h6--letter-spacing": "0px",
+   "--_typography---paragraph-body--bottom-margin": "0em",
+   "--colors--primary-accent": "var(--_color---primary--lime)",
+   "--_typography---h4--font": "var(--_typography---fonts--secondary-font)",
+   "--_typography---h5--font": "var(--_typography---fonts--secondary-font)",
+   "--_typography---h6--font": "var(--_typography---fonts--secondary-font)",
+   "--colors--text": "var(--_color---primary--lime)",
+   "--_color---neutral--light-gray": "#dfddd6",
+   "--_color---neutral--dark-gray": "#302f2c",
+   "--_color---neutral--white": "white",
+   "--_size---4rem": "4rem",
+   "--_size---2rem": "2rem",
+   "--_layout---container--max-width": "87.5rem",
+   "--_size---1rem": "1rem",
+   "--_size---0-5rem": ".5rem",
+   "--_layout---grid--gap-main": "var(--_responsive---padding--gap-main)",
+   "--_size---0rem": "0rem",
+   "--_layout---grid--gap-md": "20px",
+   "--_layout---grid--gap-sm": "8px",
+   "--_components---button--vertical-padding": "1em",
+   "--_components---button--horizontal-padding": "1.5em",
+   "--_components---button--border-radius": "10rem",
+   "--_components---button--font": "var(--_typography---fonts--primary-font)",
+   "--_components---button--font-size": "1rem",
+   "--_components---button--line-height": "1.1em",
+   "--_components---button--font-weight": "600",
+   "--_components---button--letter-spacing": "-.04em",
+   "--_color---primary--lime": "#d9fb06",
+   "--colors--border": "var(--_color---secondary--olive)",
+   "--_components---card--border-radius": "var(--_size---0-5rem)",
+   "--_components---card--padding<deleted|variable-12c78f20-b42d-ee21-4562-703fb2189cac>": "24px",
+   "--_components---input--bottom-margin": "1rem",
+   "--_color---neutral--mid-gray": "#888680",
+   "--_components---input--border-radius": ".5rem",
+   "--_components---input--font": "var(--_typography---fonts--primary-font)",
+   "--_components---input--font-size": "1rem",
+   "--_components---input--line-height": "1.5em",
+   "--_components---input--font-weight": "400",
+   "--_components---input--letter-spacing": "0em",
+   "--_components---input-label--font": "var(--_typography---fonts--primary-font)",
+   "--_components---input-label--font-size": ".9rem",
+   "--_components---input-label--line-height": "1em",
+   "--_components---input-label--font-weight": "500",
+   "--_components---input-label--letter-spacing": "0em",
+   "--_typography---eyebrow--bottom-margin": "1.5em",
+   "--_typography---eyebrow--font": "var(--_typography---fonts--primary-font)",
+   "--_responsive---font-size--eyebrow": ".8rem",
+   "--_typography---eyebrow--line-height": "1.2",
+   "--_typography---eyebrow--font-weight": "500",
+   "--_typography---paragraph-sm--bottom-margin": "0em",
+   "--_typography---paragraph-sm--font": "var(--_typography---fonts--primary-font)",
+   "--_responsive---font-size--paragraph-sm": "1rem",
+   "--_typography---paragraph-sm--line-height": "1.2",
+   "--_typography---paragraph-sm--font-weight": "500",
+   "--_typography---paragraph-sm--letter-spacing": "-.04em",
+   "--_typography---paragraph-lg--bottom-margin": "1em",
+   "--_typography---paragraph-lg--font": "var(--_typography---fonts--primary-font)",
+   "--_responsive---font-size--paragraph-lg": "1.25rem",
+   "--_typography---paragraph-lg--line-height": "1.5",
+   "--_typography---paragraph-lg--font-weight": "500",
+   "--_typography---paragraph-lg--letter-spacing": "0em",
+   "--_typography---paragraph-xl--bottom-margin": "1em",
+   "--_typography---paragraph-xl--font": "var(--_typography---fonts--primary-font)",
+   "--_responsive---font-size--paragraph-xl": "1.5rem",
+   "--_typography---paragraph-xl--line-height": "1.4",
+   "--_typography---paragraph-xl--font-weight": "500",
+   "--_layout---spacing--margin-md": "2em",
+   "--_layout---spacing--margin-lg": "3em",
+   "--_layout---spacing--margin-sm": "1em",
+   "--_typography---type-paragraph-lg--font-size-md<deleted|variable-cdbe9950-9272-2284-ccf6-60cab96acd5f>": "1.25rem",
+   "--_typography---type-paragraph-lg--font-size-sm<deleted|variable-841c9cf1-74b8-7850-db1d-b82cdc8d3013>": "1.1rem",
+   "--_typography---type-paragraph-lg--font-size-xs<deleted|variable-dab72a89-1875-a2f7-1d85-bd05f81dd817>": "1.1rem",
+   "--_size---spacing-utility-em--1em<deleted|variable-24fe3751-5502-3b27-82f9-faa460d521d3>": "1em",
+   "--_size---spacing-utility-em--2em<deleted|variable-742de17a-686c-7202-bd6d-c1f5bb7c5526>": "2em",
+   "--_typography---type-paragraph-sm--font-size-md<deleted|variable-94c5336e-6e13-9026-329b-a7b4ba64e183>": ".9rem",
+   "--_typography---type-paragraph-sm--font-size-sm<deleted|variable-dce65071-f183-75c5-98aa-d8afc83560a0>": ".9rem",
+   "--_typography---type-paragraph-sm--font-size-xs<deleted|variable-5ffbcc90-83d8-60d2-b7ba-601684d03f16>": ".9rem",
+   "--_layout---spacing--margin-xs": ".5em",
+   "--_components---card--card-body-padding-sm<deleted|variable-886aa6f6-843b-26b9-170b-96cc08ca36e2>": "20px",
+   "--_size---1-25rem": "1.25rem",
+   "--_size---5rem": "5rem",
+   "--_size---0-25rem": ".25rem",
+   "--_size---3rem": "3rem",
+   "--_size---0-75rem": ".75rem",
+   "--_size---1-5rem": "1.5rem",
+   "--_color---secondary--yellow": "#f8d47a",
+   "--_color---secondary--blue": "#0073e6",
+   "--_color---secondary--olive": "#3f4816",
+   "--_responsive---padding--gap-main": "40px",
+   "--_typography---fonts--secondary-font": "\"PP Right Grotesk\",Arial,sans-serif",
+   "--_responsive---font-size--h1": "8rem",
+   "--_responsive---font-size--h2": "3.8rem",
+   "--_responsive---font-size--h3": "2.3rem",
+   "--_responsive---padding--section": "var(--_size---6rem)",
+   "--_responsive---padding--card": "var(--_size---1-5rem)",
+   "--_typography---paragraph-xl--letter-spacing": "0em",
+   "--_typography---eyebrow--letter-spacing": ".1em",
+   "--_size---0-125rem": ".125rem",
+   "--_size---2-5rem": "2.5rem",
+   "--_size---3-5rem": "3.5rem",
+   "--_size---4-5rem": "4.5rem",
+   "--_size---5-5rem": "5.5rem",
+   "--_size---6rem": "6rem",
+   "--_size---6-5rem": "6.5rem",
+   "--_size---7rem": "7rem",
+   "--_size---7-5rem": "7.5rem",
+   "--_size---8rem": "8rem",
+   "--_size---8-5rem": "8.5rem",
+   "--_size---9rem": "9rem",
+   "--_size---9-5rem": "9.5rem",
+   "--_size---10rem": "10rem",
+   "--_size---11rem": "11rem",
+   "--_size---12rem": "12rem"
+  },
+  "textColors": [
+   [
+    "rgb(217, 251, 6)",
+    46
+   ],
+   [
+    "rgb(26, 28, 27)",
+    16
+   ],
+   [
+    "rgb(63, 72, 22)",
+    5
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(217, 251, 6)",
+    11
+   ],
+   [
+    "rgb(63, 72, 22)",
+    8
+   ],
+   [
+    "rgb(26, 28, 27)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 500",
+    30
+   ],
+   [
+    "Inter 600",
+    22
+   ],
+   [
+    "PP Right Grotesk 900",
+    14
+   ],
+   [
+    "Inter 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "20px",
+    27
+   ],
+   [
+    "16px",
+    26
+   ],
+   [
+    "117.961px",
+    6
+   ],
+   [
+    "423.53px",
+    5
+   ],
+   [
+    "127.999px",
+    2
+   ],
+   [
+    "480px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "160px",
+    10
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(63, 72, 22) 0px 0px 0px 0.5px",
+    20
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px inset",
+    10
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Pixel Pushers | Greenville’s Creative Meetup for Designers, Developers & Makers",
+  "lang": "en",
+  "description": "Join Greenville’s top creatives at Pixel Pushers—monthly meetups for designers, developers, and artists. Connect, collaborate, and get inspired.",
+  "h1": [
+   "GREENVILLE’S PREMIER CREATIVE MEETUP",
+   "CREATE NEW CONNECTIONS"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Inter 300",
+  "Inter 600",
+  "PP Right Grotesk 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 9603,
+ "mobilePageHeight": 11587,
+ "mobileOverflowX": false
+}

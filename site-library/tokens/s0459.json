@@ -1,0 +1,119 @@
+{
+ "id": "s0459",
+ "url": "https://onur.design",
+ "capturedAt": "2026-12-11T05:37:18.375Z",
+ "finalUrl": "https://onur.design/",
+ "tokens": {
+  "title": "Onur Çoban",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    40
+   ],
+   [
+    "rgb(157, 158, 160)",
+    7
+   ],
+   [
+    "rgb(255, 255, 255)",
+    7
+   ],
+   [
+    "rgb(172, 176, 183)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    8
+   ],
+   [
+    "rgb(172, 176, 183)",
+    7
+   ]
+  ],
+  "fonts": [
+   [
+    "NHaasGroteskTXPro-65Md 400",
+    55
+   ]
+  ],
+  "fontSizes": [
+   [
+    "24px",
+    21
+   ],
+   [
+    "48px",
+    17
+   ],
+   [
+    "72px",
+    8
+   ],
+   [
+    "12px",
+    8
+   ],
+   [
+    "20px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "25px",
+    50
+   ],
+   [
+    "50%",
+    4
+   ],
+   [
+    "10000px",
+    2
+   ],
+   [
+    "3px",
+    2
+   ],
+   [
+    "1045px 1045px 1045px 0px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.25) 0px 20px 40px 0px",
+    2
+   ]
+  ],
+  "fontLinks": [
+   "https://onur.design/dist/fonts/font.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Onur Çoban",
+  "lang": "en",
+  "description": "I’m Onur Çoban, a designer of systems and experiences, passionate about making things to make/allow people to learn, share and connect. Currently at Apple based in San Francisco, CA.",
+  "h1": [
+   "I’m Onur Çoban, a designer of systems and experiences, passionate about making things to make/allow people to learn, share and connect. Currently at Apple based in Cupertino, CA.\n 10:37 PM"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "NHaasGroteskTXPro-65Md normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 9,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 54604,
+ "mobilePageHeight": 18495,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,230 @@
+{
+ "id": "s0628",
+ "url": "https://www.las-art.foundation",
+ "capturedAt": "2026-12-11T05:40:39.092Z",
+ "finalUrl": "https://www.las-art.foundation/",
+ "tokens": {
+  "title": "LAS Art Foundation",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--color-primary-1": "#fcfcfc",
+   "--color-primary-2": "#f9f9f9",
+   "--color-primary-3": "#f0f0f0",
+   "--color-primary-4": "#e8e8e8",
+   "--color-primary-5": "#e0e0e0",
+   "--color-primary-6": "#d9d9d9",
+   "--color-primary-7": "#cecece",
+   "--color-primary-8": "#bbbbbb",
+   "--color-primary-9": "#8d8d8d",
+   "--color-primary-10": "#838383",
+   "--color-primary-11": "#646464",
+   "--color-primary-12": "#202020",
+   "--color-secondary-1": "#06fff0",
+   "--color-secondary-2": "#5efd94",
+   "--color-secondary-3": "#deff17",
+   "--color-secondary-4": "#ff8900",
+   "--color-neutral": "#fff",
+   "--color-success": "#5efd94",
+   "--media-object-fit": "cover",
+   "--media-object-position": "center",
+   "--nav-bg-color": "var(--color-neutral)",
+   "--nav-text-color": "var(--color-primary-12)",
+   "--nav-inverse-text-color": "var(--color-neutral)",
+   "--nav-position": "sticky",
+   "--nav-ui-backdrop-blur": "none",
+   "--nav-ui-bg-color": "var(--color-primary-5)",
+   "--nav-press-color": "var(--color-secondary-3)",
+   "--nav-programme-color": "var(--color-secondary-3)",
+   "--nav-visit-color": "var(--color-secondary-2)",
+   "--nav-online-color": "var(--color-secondary-1)",
+   "--nav-explore-color": "var(--color-secondary-4)",
+   "--grid-columns": "6",
+   "--grid-margin": "20px",
+   "--grid-gutter": "20px",
+   "--grid-width": "calc(100vw - var(--grid-margin) * 2)"
+  },
+  "textColors": [
+   [
+    "rgb(32, 32, 32)",
+    34
+   ],
+   [
+    "rgb(100, 100, 100)",
+    26
+   ],
+   [
+    "rgb(255, 255, 255)",
+    20
+   ],
+   [
+    "rgb(252, 252, 252)",
+    1
+   ],
+   [
+    "rgb(131, 131, 131)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "",
+    14
+   ],
+   [
+    "rgb(240, 240, 240)",
+    11
+   ],
+   [
+    "rgb(100, 100, 100)",
+    5
+   ],
+   [
+    "rgba(184, 184, 184, 0.3)",
+    4
+   ],
+   [
+    "rgb(255, 255, 255)",
+    3
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(239, 255, 141)",
+    2
+   ],
+   [
+    "rgb(224, 224, 224)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "ABCDiatypeMono 400",
+    44
+   ],
+   [
+    "OSGrotesktype 400",
+    20
+   ],
+   [
+    "ABCDiatype 400",
+    11
+   ],
+   [
+    "ui-sans-serif 400",
+    7
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    41
+   ],
+   [
+    "16px",
+    13
+   ],
+   [
+    "28px",
+    8
+   ],
+   [
+    "54px",
+    6
+   ],
+   [
+    "21px",
+    5
+   ],
+   [
+    "10px",
+    5
+   ],
+   [
+    "12px",
+    3
+   ],
+   [
+    "82px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    33
+   ],
+   [
+    "",
+    14
+   ],
+   [
+    "12px",
+    13
+   ],
+   [
+    "3px",
+    2
+   ],
+   [
+    "9999px",
+    2
+   ],
+   [
+    "4px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    14
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 0px, rgb(217, 217, 217) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "LAS Art Foundation",
+  "lang": "en",
+  "description": "LAS Art Foundation is a Berlin-based non-profit art foundation, working at the intersection of art, new technology and science.",
+  "h1": [
+   "Reflect the present, imagine the future"
+  ],
+  "nav": [
+   "PROGRAMME",
+   "VISIT",
+   "DISCOVER",
+   "ABOUT",
+   "PRESS",
+   "SUPPORT US",
+   "SEARCH",
+   "Programme",
+   "Visit",
+   "Discover",
+   "Search",
+   "Working at LAS",
+   "Partnerships & Support",
+   "Get in touch"
+  ]
+ },
+ "fontsLoaded": [
+  "OSGrotesktype 400",
+  "ABCDiatype 400",
+  "ABCDiatypeMono 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 7,
+  "libs": []
+ },
+ "pageHeight": 6610,
+ "mobilePageHeight": 6442,
+ "mobileOverflowX": false
+}

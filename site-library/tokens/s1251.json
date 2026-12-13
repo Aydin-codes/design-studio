@@ -1,0 +1,402 @@
+{
+ "id": "s1251",
+ "url": "https://www.theresonance.studio",
+ "capturedAt": "2026-12-11T05:56:14.739Z",
+ "finalUrl": "https://www.theresonance.studio/",
+ "tokens": {
+  "title": "The Resonance Studio | From bold ideas to brands and products that resonate.",
+  "body": "rgb(17, 34, 32)",
+  "cssVars": {
+   "--swatch--neutral-xdark": "#112220",
+   "--font--secondary-family": "Ritual, Arial, sans-serif",
+   "--swatch--neutral-light": "#eef1ea",
+   "--body--font-size": "16px",
+   "--line-height--md": "1.75",
+   "--size--0px": "0rem",
+   "--size--16px": "1rem",
+   "--size--80px": "5rem",
+   "--size--64px": "4rem",
+   "--size--48px": "3rem",
+   "--size--32px": "2rem",
+   "--size--10px": ".625rem",
+   "--size--24px": "1.5rem",
+   "--size--18px": "1.125rem",
+   "--swatch--shade-light-75": "#eef1eabf",
+   "--size--40px": "2.5rem",
+   "--size--8px": ".5rem",
+   "--size--6px": ".375rem",
+   "--radius--sm": "var(--size--8px)",
+   "--size--2px": ".125rem",
+   "--size--12px": ".75rem",
+   "--size--14px": ".875rem",
+   "--swatch--shade-light-10": "#eef1ea1a",
+   "--radius--md": "var(--size--14px)",
+   "--swatch--shade-light-5": "#eef1ea0d",
+   "--swatch--utility-focus": "var(--swatch--primary-yellow)",
+   "--radius--xs": "var(--size--4px)",
+   "--swatch--black": "black",
+   "--swatch--neutral-dark": "#17312f",
+   "--swatch--neutral-tan": "#777d67",
+   "--radius--xl": "100vw",
+   "--swatch--neutral-slate": "#6a7a7f",
+   "--swatch--primary-yellow": "#cbff54",
+   "--font--primary-family": "\"Ritual Mono\", sans-serif",
+   "--swatch--shade-xdark-80": "#112220cc",
+   "--radius--lg": "var(--size--8px)",
+   "--heading-2xl--font-size": "var(--size--56px)",
+   "--swatch--neutral-xxdark": "#0c1615",
+   "--swatch--shade-dark-80": "#17312fcc",
+   "--padding-vertical--lg": "var(--size--136px)",
+   "--swatch--primary-pink": "#f784e3",
+   "--swatch--shade-light-25": "#eef1ea40",
+   "--swatch--shade-dark-50": "#17312f80",
+   "--gap--lg": "var(--size--64px)",
+   "--gap--md": "var(--size--32px)",
+   "--line-height--md<deleted|variable-ba832bc4-a3c6-39c6-7959-88d8719d38f0>": "1.55em",
+   "--line-height--sm": "1",
+   "--swatch--primary-ltyellow": "#d8ff85",
+   "--padding-horizontal--sm": "var(--size--24px)",
+   "--swatch--white": "white",
+   "--max-width--sm": "1128px",
+   "--padding-horizontal--md": "var(--size--40px)",
+   "--swatch--shade-xdark-10": "#1122201a",
+   "--size--4px": ".25rem",
+   "--swatch--shade-xdark-50": "#11222080",
+   "--swatch--utility-error": "#ff3131",
+   "--swatch--utility-default": "var(--swatch--shade-light-10)",
+   "--font--inherit": "inherit",
+   "--font--primary-regular": "var(--font-weight--400)",
+   "--font--primary-medium": "var(--font-weight--500)",
+   "--font--primary-bold": "var(--font-weight--500)",
+   "--font-weight--inherit": "inherit",
+   "--font-weight--100": "100",
+   "--font-weight--200": "200",
+   "--font-weight--300": "300",
+   "--font-weight--400": "400",
+   "--font-weight--500": "500",
+   "--font-weight--600": "600",
+   "--font-weight--700": "700",
+   "--font-weight--800": "800",
+   "--font-weight--900": "900",
+   "--letter-spacing--sm": "-.02em",
+   "--letter-spacing--md": "0em",
+   "--letter-spacing--lg": "1em",
+   "--line-height--lg": "2",
+   "--text-transform--inherit": "inherit",
+   "--text-transform--none": "none",
+   "--text-transform--uppercase": "uppercase",
+   "--text-transform--capitalize": "capitalize",
+   "--text-transform--lowercase": "lowercase",
+   "--theme--background": "white",
+   "--theme--text": "white",
+   "--theme--border": "white",
+   "--body--font-family": "var(--font--primary-family)",
+   "--body--font-weight": "var(--font--primary-regular)",
+   "--body--letter-spacing": "var(--size--0px)",
+   "--body--line-height": "var(--line-height--md)",
+   "--max-width--md": "1440px",
+   "--max-width--lg": "1680px",
+   "--padding-horizontal--none": "var(--size--0px)",
+   "--padding-vertical--none": "var(--size--0px)",
+   "--padding-vertical--sm": "var(--size--24px)",
+   "--padding-vertical--md": "var(--size--80px)",
+   "--gap--sm": "var(--size--16px)",
+   "--gap--xl": "var(--size--80px)",
+   "--heading-display--font-size": "var(--size--128px)",
+   "--heading-display--font-weight": "var(--font--primary-medium)",
+   "--heading-display--font-family": "var(--font--secondary-family)",
+   "--heading-display--letter-spacing": "var(--letter-spacing--sm)",
+   "--heading-display--text-transform": "var(--text-transform--inherit)",
+   "--heading-display--margin": "var(--size--24px)",
+   "--heading-display--line-height": "var(--line-height--sm)",
+   "--heading-4xl--font-size": "var(--size--80px)",
+   "--heading-4xl--font-weight": "var(--font--primary-medium)",
+   "--heading-4xl--font-family": "var(--font--secondary-family)",
+   "--heading-4xl--letter-spacing": "var(--letter-spacing--sm)",
+   "--heading-4xl--text-transform": "var(--text-transform--inherit)",
+   "--heading-4xl--margin": "var(--size--24px)",
+   "--heading-4xl--line-height": "var(--line-height--sm)",
+   "--heading-3xl--font-size": "var(--size--64px)",
+   "--heading-3xl--font-weight": "var(--font--primary-medium)",
+   "--heading-3xl--font-family": "var(--font--secondary-family)",
+   "--heading-3xl--letter-spacing": "var(--letter-spacing--sm)",
+   "--heading-3xl--text-transform": "var(--text-transform--inherit)",
+   "--heading-3xl--margin": "var(--size--24px)",
+   "--heading-3xl--line-height": "var(--line-height--sm)",
+   "--heading-2xl--font-weight": "var(--font--primary-medium)",
+   "--heading-2xl--font-family": "var(--font--secondary-family)",
+   "--heading-2xl--letter-spacing": "var(--letter-spacing--sm)",
+   "--heading-2xl--text-transform": "var(--text-transform--inherit)",
+   "--heading-2xl--margin": "var(--size--24px)",
+   "--heading-2xl--line-height": "var(--line-height--sm)",
+   "--heading-xl--font-size": "var(--size--48px)",
+   "--heading-xl--font-weight": "var(--font--primary-medium)",
+   "--heading-xl--font-family": "var(--font--secondary-family)",
+   "--heading-xl--letter-spacing": "var(--letter-spacing--sm)",
+   "--heading-xl--text-transform": "var(--text-transform--inherit)",
+   "--heading-xl--margin": "var(--size--24px)",
+   "--heading-xl--line-height": "var(--line-height--sm)",
+   "--heading-lg--font-size": "var(--size--40px)",
+   "--heading-lg--font-weight": "var(--font--primary-medium)",
+   "--heading-lg--font-family": "var(--font--secondary-family)",
+   "--heading-lg--letter-spacing": "var(--letter-spacing--sm)",
+   "--heading-lg--text-transform": "var(--text-transform--inherit)",
+   "--heading-lg--margin": "var(--size--16px)",
+   "--heading-lg--line-height": "var(--line-height--sm)",
+   "--heading-md--font-size": "var(--size--32px)",
+   "--heading-md--font-weight": "var(--font--primary-medium)",
+   "--heading-md--font-family": "var(--font--secondary-family)",
+   "--heading-md--letter-spacing": "var(--letter-spacing--sm)",
+   "--heading-md--text-transform": "var(--text-transform--inherit)",
+   "--heading-md--margin": "var(--size--16px)",
+   "--heading-md--line-height": "var(--line-height--sm)",
+   "--heading-sm--font-size": "var(--size--24px)",
+   "--heading-sm--font-weight": "var(--font--primary-medium)",
+   "--heading-sm--font-family": "var(--font--secondary-family)",
+   "--heading-sm--letter-spacing": "var(--letter-spacing--sm)",
+   "--heading-sm--text-transform": "var(--text-transform--inherit)",
+   "--heading-sm--margin": "var(--size--14px)",
+   "--heading-sm--line-height": "var(--line-height--sm)",
+   "--heading-xs--font-size": "var(--size--18px)",
+   "--heading-xs--font-weight": "var(--font--primary-medium)",
+   "--heading-xs--font-family": "var(--font--secondary-family)",
+   "--heading-xs--letter-spacing": "var(--letter-spacing--sm)",
+   "--heading-xs--text-transform": "var(--text-transform--inherit)",
+   "--heading-xs--margin": "var(--size--8px)",
+   "--heading-xs--line-height": "var(--line-height--sm)",
+   "--paragraph-lg--font-size": "var(--size--18px)",
+   "--paragraph-lg--font-weight": "var(--font--primary-regular)",
+   "--paragraph-lg--font-family": "var(--font--secondary-family)",
+   "--paragraph-lg--letter-spacing": "var(--letter-spacing--md)",
+   "--paragraph-lg--line-height": "var(--line-height--md)",
+   "--paragraph-sm--font-size": "var(--size--14px)",
+   "--paragraph-sm--font-weight": "var(--font--primary-regular)",
+   "--paragraph-sm--font-family": "var(--font--secondary-family)",
+   "--paragraph-sm--letter-spacing": "var(--letter-spacing--md)",
+   "--paragraph-sm--line-height": "var(--line-height--md)",
+   "--paragraph-xs--font-size": "var(--size--12px)",
+   "--paragraph-xs--font-weight": "var(--font--primary-regular)",
+   "--paragraph-xs--font-family": "var(--font--secondary-family)",
+   "--paragraph-xs--letter-spacing": "var(--letter-spacing--md)",
+   "--paragraph-xs--line-height": "var(--line-height--md)",
+   "--size--56px": "3.5rem",
+   "--size--72px": "4.5rem",
+   "--size--88px": "5.5rem",
+   "--size--96px": "6rem",
+   "--size--104px": "6.5rem",
+   "--size--112px": "7rem",
+   "--size--120px": "7.5rem",
+   "--size--128px": "8rem",
+   "--size--136px": "8.5rem",
+   "--size--144px": "9rem",
+   "--size--152px": "9.5rem",
+   "--size--160px": "10rem",
+   "--size--168px": "10.5rem",
+   "--size--176px": "11rem",
+   "--size--184px": "11.5rem",
+   "--size--192px": "12rem",
+   "--size--200px": "12.5rem",
+   "--responsive-txt": "1.1111111111111112vw",
+   "--swatch--currentcolor": "currentColor",
+   "--swatch--inherit": "inherit"
+  },
+  "textColors": [
+   [
+    "rgb(238, 241, 234)",
+    270
+   ],
+   [
+    "rgb(17, 34, 32)",
+    55
+   ],
+   [
+    "rgba(238, 241, 234, 0.75)",
+    49
+   ],
+   [
+    "rgb(23, 49, 47)",
+    15
+   ],
+   [
+    "rgb(203, 255, 84)",
+    14
+   ],
+   [
+    "rgba(238, 241, 234, 0.25)",
+    11
+   ],
+   [
+    "rgb(106, 122, 127)",
+    6
+   ],
+   [
+    "rgb(12, 22, 21)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(238, 241, 234, 0.1)",
+    33
+   ],
+   [
+    "rgba(238, 241, 234, 0.05)",
+    25
+   ],
+   [
+    "rgb(203, 255, 84)",
+    22
+   ],
+   [
+    "rgb(17, 34, 32)",
+    19
+   ],
+   [
+    "rgba(17, 34, 32, 0.1)",
+    8
+   ],
+   [
+    "rgb(12, 22, 21)",
+    7
+   ],
+   [
+    "rgb(23, 49, 47)",
+    7
+   ],
+   [
+    "rgba(17, 34, 32, 0.8)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "Ritual Mono 500",
+    261
+   ],
+   [
+    "Ritual 500",
+    79
+   ],
+   [
+    "Ritual 400",
+    54
+   ],
+   [
+    "Ritual Mono 400",
+    28
+   ],
+   [
+    "Ritual 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    178
+   ],
+   [
+    "10px",
+    111
+   ],
+   [
+    "14px",
+    74
+   ],
+   [
+    "18px",
+    19
+   ],
+   [
+    "48px",
+    15
+   ],
+   [
+    "32px",
+    10
+   ],
+   [
+    "128px",
+    9
+   ],
+   [
+    "64px",
+    3
+   ],
+   [
+    "56px",
+    3
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    54
+   ],
+   [
+    "8px",
+    22
+   ],
+   [
+    "1440px",
+    12
+   ],
+   [
+    "5px",
+    10
+   ],
+   [
+    "100%",
+    3
+   ],
+   [
+    "3.5px",
+    1
+   ],
+   [
+    "9px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "The Resonance Studio | From bold ideas to brands and products that resonate.",
+  "lang": "en",
+  "description": "Resonance is a brand and product studio helping startups and founders create brands, products, and experiences that resonate. We combine deep AI expertise with world-class design to launch faster and smarter.",
+  "h1": [
+   "The human creative studio for the AI era.",
+   "Brand Sprint",
+   "Launch a project crafted for resonance."
+  ],
+  "nav": [
+   "WORK",
+   "CONTACT"
+  ]
+ },
+ "fontsLoaded": [
+  "Ritual 500",
+  "Ritual Mono 500",
+  "Ritual 400",
+  "Ritual 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 3,
+  "canvas": 0,
+  "video": 4,
+  "libs": [
+   "gsap",
+   "Lenis",
+   "ScrollTrigger",
+   "Swiper"
+  ]
+ },
+ "pageHeight": 7921,
+ "mobilePageHeight": 9601,
+ "mobileOverflowX": false
+}

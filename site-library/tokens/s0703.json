@@ -1,0 +1,162 @@
+{
+ "id": "s0703",
+ "url": "http://kurokawawonderland.jp",
+ "capturedAt": "2026-12-11T05:42:24.627Z",
+ "finalUrl": "https://kurokawawonderland.jp/",
+ "tokens": {
+  "title": "KUROKAWA WONDERLAND",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    171
+   ],
+   [
+    "rgb(102, 102, 102)",
+    79
+   ],
+   [
+    "rgb(94, 94, 94)",
+    29
+   ],
+   [
+    "rgb(152, 152, 152)",
+    11
+   ],
+   [
+    "rgb(173, 173, 173)",
+    5
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    17
+   ],
+   [
+    "rgba(0, 0, 0, 0.6)",
+    14
+   ],
+   [
+    "rgba(0, 0, 0, 0.9)",
+    7
+   ],
+   [
+    "rgb(95, 201, 201)",
+    6
+   ],
+   [
+    "rgb(0, 0, 0)",
+    4
+   ],
+   [
+    "rgb(15, 15, 15)",
+    2
+   ],
+   [
+    "rgb(102, 102, 102)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Trade Gothic W01 500",
+    128
+   ],
+   [
+    "Trade Gothic W01 200",
+    81
+   ],
+   [
+    "Trade Gothic W01 300",
+    62
+   ],
+   [
+    "Trade Gothic W01 400",
+    21
+   ],
+   [
+    "icon 400",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    92
+   ],
+   [
+    "10px",
+    91
+   ],
+   [
+    "35px",
+    36
+   ],
+   [
+    "14px",
+    34
+   ],
+   [
+    "11px",
+    18
+   ],
+   [
+    "13px",
+    9
+   ],
+   [
+    "25px",
+    6
+   ],
+   [
+    "15px",
+    6
+   ],
+   [
+    "20px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "90px",
+    14
+   ],
+   [
+    "100%",
+    13
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fast.fonts.net/t/1.css?apiType=js&projectid=afe39f71-5cf0-42ba-ae10-b3d550df263b"
+  ]
+ },
+ "meta": {
+  "title": "KUROKAWA WONDERLAND",
+  "lang": "",
+  "description": "This project was collaboration, largely aimed at foreign audiences, between the residents of Kurokawa and Minami Oguni, a town that lies at the foot of Mt. Aso and a group of creators from all kinds of genres and mediums that are currently active in Tokyo.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "icon normal",
+  "Trade Gothic W01 400",
+  "Trade Gothic W01 200",
+  "Trade Gothic W01 300",
+  "Trade Gothic W01 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 5,
+  "video": 0,
+  "libs": [
+   "THREE"
+  ]
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

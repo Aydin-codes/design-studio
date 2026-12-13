@@ -1,0 +1,245 @@
+{
+ "id": "s1258",
+ "url": "https://tranched.fi",
+ "capturedAt": "2026-12-11T05:56:18.674Z",
+ "finalUrl": "https://www.tranched.fi/",
+ "tokens": {
+  "title": "Tranched",
+  "body": "rgb(247, 249, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(95, 101, 99)",
+    508
+   ],
+   [
+    "rgb(26, 33, 30)",
+    373
+   ],
+   [
+    "rgb(255, 255, 255)",
+    38
+   ],
+   [
+    "rgb(184, 188, 186)",
+    28
+   ],
+   [
+    "rgb(247, 249, 255)",
+    10
+   ],
+   [
+    "rgb(0, 144, 255)",
+    4
+   ],
+   [
+    "rgb(31, 45, 92)",
+    1
+   ],
+   [
+    "rgb(100, 168, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    23
+   ],
+   [
+    "rgb(26, 33, 30)",
+    12
+   ],
+   [
+    "rgb(95, 101, 99)",
+    5
+   ],
+   [
+    "rgb(184, 188, 186)",
+    5
+   ],
+   [
+    "rgba(244, 251, 246, 0.2)",
+    4
+   ],
+   [
+    "rgb(247, 249, 255)",
+    3
+   ],
+   [
+    "rgb(235, 237, 242)",
+    3
+   ],
+   [
+    "rgba(255, 255, 255, 0.5)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Geist 400",
+    484
+   ],
+   [
+    "DM Sans 500",
+    271
+   ],
+   [
+    "Geist 600",
+    83
+   ],
+   [
+    "DM Sans 400",
+    47
+   ],
+   [
+    "Geist 500",
+    37
+   ],
+   [
+    "DM Mono 400",
+    28
+   ],
+   [
+    "Inter 500",
+    8
+   ],
+   [
+    "DM Sans 600",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    471
+   ],
+   [
+    "48px",
+    269
+   ],
+   [
+    "20px",
+    85
+   ],
+   [
+    "24px",
+    44
+   ],
+   [
+    "12px",
+    20
+   ],
+   [
+    "10.5px",
+    19
+   ],
+   [
+    "14px",
+    15
+   ],
+   [
+    "9.5px",
+    11
+   ],
+   [
+    "10px",
+    9
+   ],
+   [
+    "13px",
+    5
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    15
+   ],
+   [
+    "16px",
+    11
+   ],
+   [
+    "3px",
+    9
+   ],
+   [
+    "2px 2px 0px 0px",
+    6
+   ],
+   [
+    "0px 0px 2px 2px",
+    6
+   ],
+   [
+    "2px",
+    6
+   ],
+   [
+    "14px",
+    3
+   ],
+   [
+    "999px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(255, 255, 255, 0.35) 0px 1px 0px 0px inset, rgba(148, 160, 181, 0) 0px 8px 20px -6px, rgba(255, 255, 255, 0) -4px -4px 12px 0px",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.7) 0px 1px 1px 0px inset, rgba(0, 0, 0, 0.06) 0px -1px 1.5px 0px inset",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0) 0px 1px 1px 0px inset, rgba(148, 160, 181, 0) 0px 8px 20px -6px, rgba(255, 255, 255, 0) -4px -4px 12px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.gstatic.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=DM+Sans:wght@500&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Tranched",
+  "lang": "en",
+  "description": "Introducing real-time on-chain securitisation. Fintech Lenders and Professional Investors can now launch an institutional-grade transaction up to 90% faster than before.",
+  "h1": [
+   "The Real Economy,\non-chain.",
+   "One protocol,\nconnecting Yield to Liquidity,\nand vice versa.",
+   "Our on-chain credit"
+  ],
+  "nav": [
+   "Contact us"
+  ]
+ },
+ "fontsLoaded": [
+  "Bricolage Grotesque 600",
+  "Geist 500",
+  "Geist 600",
+  "DM Mono 400",
+  "DM Sans 600",
+  "DM Sans 500",
+  "Geist 400",
+  "DM Sans 400",
+  "Inter 500",
+  "Geist Placeholder normal",
+  "Bricolage Grotesque Placeholder normal",
+  "DM Sans Placeholder normal",
+  "Inter Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 10,
+  "canvas": 1,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 6065,
+ "mobilePageHeight": 7233,
+ "mobileOverflowX": false
+}

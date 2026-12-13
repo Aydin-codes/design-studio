@@ -1,0 +1,176 @@
+{
+ "id": "s0967",
+ "url": "https://www.rhiannin.com",
+ "capturedAt": "2026-12-11T05:48:32.085Z",
+ "finalUrl": "https://www.rhiannin.com/",
+ "tokens": {
+  "title": "RHIANNIN - official website",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(244, 238, 235)",
+    147
+   ],
+   [
+    "rgb(3, 24, 71)",
+    24
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(0, 0, 0, 0.44)",
+    25
+   ],
+   [
+    "rgb(3, 24, 71)",
+    3
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Inika 400",
+    95
+   ],
+   [
+    "Oswald Variablefont Wght 400",
+    38
+   ],
+   [
+    "Oswald Variablefont Wght 300",
+    38
+   ],
+   [
+    "Oswald Variablefont Wght 700",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "30.4px",
+    94
+   ],
+   [
+    "12.8px",
+    25
+   ],
+   [
+    "30px",
+    11
+   ],
+   [
+    "241.6px",
+    6
+   ],
+   [
+    "17.6px",
+    6
+   ],
+   [
+    "56px",
+    5
+   ],
+   [
+    "24px",
+    5
+   ],
+   [
+    "136px",
+    3
+   ],
+   [
+    "64px",
+    3
+   ],
+   [
+    "20px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "7px 0px 0px",
+    25
+   ],
+   [
+    "8px",
+    12
+   ],
+   [
+    "0px 8px 8px 0px",
+    9
+   ],
+   [
+    "8px 0px 0px 8px",
+    9
+   ],
+   [
+    "16px",
+    3
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "20px",
+    1
+   ],
+   [
+    "12px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    2
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "RHIANNIN - official website",
+  "lang": "en",
+  "description": "Singer song-writer, painter and 3D artist",
+  "h1": [
+   "RHIANNIN"
+  ],
+  "nav": [
+   "RHIANNITY",
+   "ALBUM",
+   "Calendar",
+   "aBOUT",
+   "cONTACT"
+  ]
+ },
+ "fontsLoaded": [
+  "Oswald Variablefont Wght 200 700",
+  "Inika 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 1,
+  "libs": [
+   "gsap",
+   "ScrollTrigger",
+   "Swiper"
+  ]
+ },
+ "pageHeight": 12069,
+ "mobilePageHeight": 9104,
+ "mobileOverflowX": false
+}

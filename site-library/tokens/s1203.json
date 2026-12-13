@@ -1,0 +1,109 @@
+{
+ "id": "s1203",
+ "url": "https://salusbody.com.au",
+ "capturedAt": "2026-12-11T05:54:19.340Z",
+ "finalUrl": "https://salusbody.com.au/",
+ "tokens": {
+  "title": "Salus Body",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(26, 26, 26)",
+    103
+   ],
+   [
+    "rgb(128, 128, 128)",
+    10
+   ],
+   [
+    "rgb(255, 255, 255)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(243, 242, 241)",
+    6
+   ],
+   [
+    "rgb(26, 26, 26)",
+    3
+   ],
+   [
+    "rgb(51, 51, 51)",
+    2
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "UntitledSans 400",
+    116
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    57
+   ],
+   [
+    "24px",
+    30
+   ],
+   [
+    "32px",
+    15
+   ],
+   [
+    "20px",
+    9
+   ],
+   [
+    "22px",
+    5
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Salus Body",
+  "lang": "en",
+  "description": "Salus Body products are made in Australia using natural plant extracts, powerful botanicals and 100% pure essential oils.",
+  "h1": [],
+  "nav": [
+   "0",
+   "All Products",
+   "Moisturise",
+   "Wash",
+   "Scrub & Bathe",
+   "Hands",
+   "Face",
+   "Haircare",
+   "Heat Pillows",
+   "Home",
+   "Sets & Travel",
+   "Refills & Bundles",
+   "Gift Cards",
+   "Our story"
+  ]
+ },
+ "fontsLoaded": [
+  "UntitledSans 400",
+  "salus 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 11,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 6185,
+ "mobilePageHeight": 5134,
+ "mobileOverflowX": false
+}

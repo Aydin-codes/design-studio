@@ -1,0 +1,143 @@
+{
+ "id": "s1238",
+ "url": "https://2025.oceanx.org",
+ "capturedAt": "2026-12-11T05:55:30.179Z",
+ "finalUrl": "https://2025.oceanx.org/",
+ "tokens": {
+  "title": "OceanX 2025 Year in Review",
+  "body": "rgb(0, 13, 21)",
+  "cssVars": {
+   "--spacing": "1.3rem",
+   "--vw": "1vw",
+   "--nuxt-devtools-safe-area-top": "env(safe-area-inset-top,0px)",
+   "--nuxt-devtools-safe-area-right": "env(safe-area-inset-right,0px)",
+   "--nuxt-devtools-safe-area-bottom": "env(safe-area-inset-bottom,0px)",
+   "--nuxt-devtools-safe-area-left": "env(safe-area-inset-left,0px)",
+   "--svw": "1vw",
+   "--vh": "calc(var(--vh, 1vh)*1)",
+   "--svh": "calc(var(--svh, 1svh)*1)",
+   "--dvh": "calc(var(--dvh, 1dvh)*1)",
+   "--lvh": "calc(var(--lvh, 1lvh)*1)"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    42
+   ],
+   [
+    "rgb(144, 224, 239)",
+    32
+   ],
+   [
+    "rgb(0, 0, 0)",
+    5
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(144, 224, 239)",
+    7
+   ],
+   [
+    "rgb(255, 255, 255)",
+    3
+   ],
+   [
+    "rgb(255, 116, 56)",
+    2
+   ],
+   [
+    "rgb(0, 13, 21)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "DM 500",
+    32
+   ],
+   [
+    "Zeist 610",
+    31
+   ],
+   [
+    "Zeist 500",
+    9
+   ],
+   [
+    "Zeist 700",
+    6
+   ],
+   [
+    "Zeist 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "160px",
+    31
+   ],
+   [
+    "12.8px",
+    27
+   ],
+   [
+    "11.2px",
+    13
+   ],
+   [
+    "9.6px",
+    6
+   ],
+   [
+    "8px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    5
+   ],
+   [
+    "100%",
+    5
+   ],
+   [
+    "80px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(255, 255, 255, 0.5) 0px 0px 10px 0px",
+    2
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "OceanX 2025 Year in Review",
+  "lang": "en",
+  "description": "Relive OceanX’s 2025 missions, exploring Africa’s deep-sea frontiers and the Coral Triangle, where curiosity sparked discovery and lasting ocean impact.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Zeist 500",
+  "Zeist 700",
+  "Zeist 600",
+  "Zeist 610",
+  "DM 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,333 @@
+{
+ "id": "s0106",
+ "url": "https://resurf.so",
+ "capturedAt": "2026-12-11T05:27:39.350Z",
+ "finalUrl": "https://resurf.so/",
+ "tokens": {
+  "title": "Resurf: Personal Knowledge Base & Bookmark Manager for Mac",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--box-shadow-2xs": "0 0 0 .5px oklch(0% 0 0/.1)",
+   "--box-shadow-xs": "0 4px 10px -3px oklch(0% 0 0/.018),0 0 0 .5px oklch(0% 0 0/.1)",
+   "--box-shadow-sm": "0 8px 20px -5px oklch(0% 0 0/.022),0 0 0 .5px oklch(0% 0 0/.1)",
+   "--box-shadow-md": "0 16px 36px -10px oklch(0% 0 0/.028),0 32px 64px -18px oklch(0% 0 0/.02),0 0 0 .5px oklch(0% 0 0/.1)",
+   "--box-shadow-lg": "0 24px 56px -14px oklch(0% 0 0/.034),0 48px 96px -26px oklch(0% 0 0/.024),0 0 0 .5px oklch(0% 0 0/.1)",
+   "--box-shadow-xl": "0 36px 80px -18px oklch(0% 0 0/.04),0 72px 140px -34px oklch(0% 0 0/.03),0 0 0 .5px oklch(0% 0 0/.1)",
+   "--box-shadow-2xl": "0 48px 110px -22px oklch(0% 0 0/.048),0 96px 200px -42px oklch(0% 0 0/.034),0 0 0 .5px oklch(0% 0 0/.1)",
+   "--popover-shadow": "#00000006 0px 18px 28px 0px,#00000004 0px 40px 56px 0px,#00000002 0px 72px 96px 0px,#0000001a 0px 0px 0px .5px",
+   "--button-shadow": "#00000005 0px 12px 22px -4px,#0000001c 0px 0px 0px .5px",
+   "--card-shadow": "#00000005 0px 6px 14px -2px,#00000003 0px 18px 32px -8px,#0000001a 0px 0px 0px .5px",
+   "--page-shadow": "#00000004 0px 8px 20px -4px,#0000001a 0px 0px 0px .5px",
+   "--oklch-zinc-100": "98% 0 78",
+   "--oklch-zinc-150": "97% 0 78",
+   "--oklch-zinc-200": "95% 0 78",
+   "--oklch-zinc-300": "91% 0 78",
+   "--oklch-zinc-400": "88% 0 78",
+   "--oklch-zinc-500": "70% .004 78",
+   "--oklch-zinc-600": "60% .004 78",
+   "--oklch-zinc-700": "55% .004 78",
+   "--oklch-zinc-800": "32% .004 78",
+   "--oklch-zinc-900": "20% .004 78",
+   "--oklch-brand": "60% .18 262",
+   "--oklch-brand-foreground": "100% .01 0",
+   "--oklch-dark": "20.54% .003 241.23",
+   "--oklch-light": "100% 0 95.8",
+   "--oklch-inverse": "100% 0 95.8",
+   "--oklch-popover": "99% .004 78",
+   "--oklch-white": "100% .004 78",
+   "--oklch-accent-2": "57% .17 263",
+   "--oklch-accent": "60% .18 262",
+   "--oklch-accent-foreground": "58% .18 262",
+   "--oklch-accent-hover": "64% .18 262",
+   "--oklch-highlight-bg": "85% .2 93",
+   "--oklch-highlight-foreground": "45.1% .056 76.5",
+   "--oklch-accent-shadow": "51% .17 263",
+   "--oklch-accent-hover-shadow": "42% .17 263",
+   "--oklch-destructive": "55.2% .22 17",
+   "--oklch-destructive-hover": "45.0% .22 17",
+   "--oklch-destructive-shadow": "49.0% .22 17",
+   "--oklch-destructive-hover-shadow": "39.0% .22 17",
+   "--oklch-success": "86% .34 143",
+   "--oklch-selection": "56% .17 262",
+   "--oklch-comment-highlight": "82% .15 96",
+   "--oklch-comment-highlight-deep": "66% .14 92",
+   "--color-base-background": "oklch(var(--oklch-white))",
+   "--color-primary": "oklch(var(--oklch-zinc-900))",
+   "--color-web-background": "oklch(var(--oklch-zinc-150))",
+   "--color-dark": "oklch(var(--oklch-dark))",
+   "--color-light": "oklch(var(--oklch-light))",
+   "--color-inverse": "oklch(var(--oklch-inverse))",
+   "--color-brand": "oklch(var(--oklch-brand))",
+   "--color-brand-foreground": "oklch(var(--oklch-brand-foreground))",
+   "--color-primary-foreground": "oklch(var(--oklch-zinc-200))",
+   "--color-background": "oklch(var(--oklch-zinc-100))",
+   "--color-foreground": "oklch(var(--oklch-zinc-900))",
+   "--color-secondary": "oklch(var(--oklch-zinc-200))",
+   "--color-secondary-foreground": "oklch(var(--oklch-zinc-800))",
+   "--color-tertiary": "oklch(var(--oklch-zinc-300))",
+   "--color-quaternary": "oklch(var(--oklch-zinc-400))",
+   "--color-highlight-bg": "oklch(var(--oklch-highlight-bg))",
+   "--color-highlight-foreground": "oklch(var(--oklch-highlight-foreground))",
+   "--color-muted": "oklch(var(--oklch-zinc-600))",
+   "--color-muted-foreground": "oklch(var(--oklch-zinc-700))",
+   "--color-accent": "oklch(var(--oklch-accent))",
+   "--color-accent-foreground": "oklch(var(--oklch-accent-foreground))",
+   "--color-accent-hover": "oklch(var(--oklch-accent-hover))",
+   "--color-accent-shadow": "oklch(var(--oklch-accent-shadow))",
+   "--color-accent-hover-shadow": "oklch(var(--oklch-accent-hover-shadow))",
+   "--color-popover": "oklch(var(--oklch-popover))",
+   "--color-accent-2": "oklch(var(--oklch-accent-2))",
+   "--color-popover-foreground": "oklch(var(--oklch-zinc-900))",
+   "--color-card": "oklch(var(--oklch-zinc-100))",
+   "--color-border": "oklch(var(--oklch-zinc-900)/.08)",
+   "--color-soft": "oklch(var(--oklch-zinc-300))",
+   "--color-hard": "oklch(var(--oklch-zinc-800))",
+   "--color-input": "oklch(var(--oklch-zinc-200))",
+   "--color-selection": "oklch(var(--oklch-selection))",
+   "--color-ring": "oklch(var(--oklch-zinc-600))",
+   "--color-success": "oklch(var(--oklch-success))",
+   "--color-destructive": "oklch(var(--oklch-destructive))",
+   "--color-destructive-hover": "oklch(var(--oklch-destructive-hover))",
+   "--color-destructive-shadow": "oklch(var(--oklch-destructive-shadow))",
+   "--color-destructive-hover-shadow": "oklch(var(--oklch-destructive-hover-shadow))",
+   "--color-comment-highlight-bg": "oklch(var(--oklch-comment-highlight)/.42)",
+   "--color-comment-highlight-bg-hover": "oklch(var(--oklch-comment-highlight)/.55)",
+   "--color-comment-highlight-stroke": "oklch(var(--oklch-comment-highlight-deep)/.78)",
+   "--color-comment-highlight-bar": "oklch(var(--oklch-comment-highlight-deep)/.96)",
+   "--hero-line-in": ".6s",
+   "--hero-line-out": ".4s",
+   "--font-kalam": "var(--font-kalam)"
+  },
+  "textColors": [
+   [
+    "oklab(0.2 0.000831647 0.00391259 / 0.75)",
+    27
+   ],
+   [
+    "oklab(0.2 0.000831647 0.00391259 / 0.55)",
+    26
+   ],
+   [
+    "oklab(0.2 0.000831647 0.00391259 / 0.9)",
+    18
+   ],
+   [
+    "oklab(0.2 0.000831647 0.00391259 / 0.8)",
+    16
+   ],
+   [
+    "oklch(0.2 0.004 78)",
+    14
+   ],
+   [
+    "oklab(0.2 0.000831647 0.00391259 / 0.6)",
+    14
+   ],
+   [
+    "oklch(0.55 0.004 78)",
+    12
+   ],
+   [
+    "oklab(0.2 0.000831647 0.00391259 / 0.7)",
+    11
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    34
+   ],
+   [
+    "oklab(0.95 0 0 / 0.55)",
+    20
+   ],
+   [
+    "oklab(0.2 0.000831647 0.00391259 / 0.5)",
+    20
+   ],
+   [
+    "oklab(0.2 0.000831647 0.00391259 / 0.1)",
+    17
+   ],
+   [
+    "oklab(0.2 0.000831647 0.00391259 / 0.04)",
+    15
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.85)",
+    11
+   ],
+   [
+    "oklab(0.2 0.000831647 0.00391259 / 0.05)",
+    7
+   ],
+   [
+    "rgb(28, 28, 30)",
+    6
+   ]
+  ],
+  "fonts": [
+   [
+    "interVariable 500",
+    81
+   ],
+   [
+    "interVariable 400",
+    63
+   ],
+   [
+    "signifier 300",
+    10
+   ],
+   [
+    "interVariable 450",
+    7
+   ],
+   [
+    "geistMono 400",
+    5
+   ],
+   [
+    "interVariable 600",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13px",
+    82
+   ],
+   [
+    "16px",
+    20
+   ],
+   [
+    "12px",
+    12
+   ],
+   [
+    "10.5px",
+    10
+   ],
+   [
+    "10px",
+    8
+   ],
+   [
+    "11.5px",
+    8
+   ],
+   [
+    "14px",
+    6
+   ],
+   [
+    "45px",
+    5
+   ],
+   [
+    "40px",
+    5
+   ],
+   [
+    "11px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    60
+   ],
+   [
+    "6px",
+    22
+   ],
+   [
+    "12px",
+    21
+   ],
+   [
+    "11px",
+    19
+   ],
+   [
+    "16px",
+    18
+   ],
+   [
+    "8px",
+    6
+   ],
+   [
+    "9px",
+    5
+   ],
+   [
+    "14px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(255, 255, 255) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0.07) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.12) 0px 6px 18px -8px",
+    21
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.2 0.000831647 0.00391259 / 0.1) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    10
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.06) 0px 1px 2px 0px, rgba(0, 0, 0, 0.12) 0px 4px 12px -4px",
+    9
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(255, 255, 255) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0.07) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.03) 0px 1px 1.5px 0px",
+    9
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.85) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0.12) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.05) 0px 1px 2px 0px",
+    6
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Resurf: Personal Knowledge Base & Bookmark Manager for Mac",
+  "lang": "en",
+  "description": "Save notes, bookmarks, screenshots, and PDFs in one local library on Mac, iPhone, and iPad. Search offline, hand context to Claude or Cursor over MCP.",
+  "h1": [
+   "A Personal Context Library"
+  ],
+  "nav": [
+   "Download for Mac",
+   "iPhone and iPad",
+   "Chrome extension",
+   "Pricing",
+   "Manage license",
+   "vs mymind",
+   "vs Raindrop.io",
+   "vs Anybox",
+   "vs Eagle",
+   "mymind alternatives",
+   "All comparisons",
+   "Guides",
+   "FAQ",
+   "Blog"
+  ]
+ },
+ "fontsLoaded": [
+  "interVariable 100 900",
+  "geistMono 100 900",
+  "signifier 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 40,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 6416,
+ "mobilePageHeight": 9541,
+ "mobileOverflowX": false
+}

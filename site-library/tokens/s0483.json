@@ -1,0 +1,74 @@
+{
+ "id": "s0483",
+ "url": "https://stefanivujic.com",
+ "capturedAt": "2026-12-11T05:37:48.954Z",
+ "finalUrl": "https://stefanivujic.com/",
+ "tokens": {
+  "title": "Stefani Vujic - Senior Danish and English freelance copywriter and UX writer.",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(225, 52, 170)",
+    44
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(220, 243, 75)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "EuropaGroNr2SH-Rom 400",
+    22
+   ],
+   [
+    "EuropaGroNr2SH-Bol 400",
+    22
+   ]
+  ],
+  "fontSizes": [
+   [
+    "273.6px",
+    22
+   ],
+   [
+    "17px",
+    15
+   ],
+   [
+    "28px",
+    7
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Stefani Vujic - Senior Danish and English freelance copywriter and UX writer.",
+  "lang": "EN",
+  "description": "Copenhagen based freelance copywriter, UX writer, content strategist and consultant at your service. Level up your words and stories - remote or on-site.",
+  "h1": [
+   "COPY \nIS \nBLAH. \nUNLESS \nYOU \nMAKE \nAN \nEFFORT. \nAND \nMAKE \nPEOPLE \nWANT \nTO \nSCROLL \nFOR \nMORE."
+  ],
+  "nav": [
+   "Get in touch"
+  ]
+ },
+ "fontsLoaded": [
+  "EuropaGroNr2SH-Rom 200",
+  "EuropaGroNr2SH-Bol 800"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 4237,
+ "mobilePageHeight": 2494,
+ "mobileOverflowX": false
+}

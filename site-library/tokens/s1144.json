@@ -1,0 +1,254 @@
+{
+ "id": "s1144",
+ "url": "https://onegrain.world",
+ "capturedAt": "2026-12-11T05:52:57.255Z",
+ "finalUrl": "https://onegrain.world/#granite",
+ "tokens": {
+  "title": "One Grain",
+  "body": "rgb(13, 24, 28)",
+  "cssVars": {
+   "--intro-stretch": "125%",
+   "--intro-weight": "300",
+   "--intro-size": "clamp(3rem,9vw,8.5rem)",
+   "--intro-track": "-.01em",
+   "--intro-line-size": "1.15rem",
+   "--intro-line-opacity": ".75",
+   "--sans": "\"Archivo Variable\",\"Archivo Fallback\",system-ui,-apple-system,\"Segoe UI\",sans-serif",
+   "--serif": "\"Newsreader Variable\",\"Newsreader Fallback\",Georgia,\"Times New Roman\",serif",
+   "--wdth": "125",
+   "--wght": "330",
+   "--title-size": "clamp(2.2rem,4.6vw,4rem)",
+   "--title-line": ".92",
+   "--title-track": "-.005em",
+   "--title-gap": ".55rem",
+   "--final-title-size": "clamp(2.2rem,4.6vw,4.2rem)",
+   "--final-title-line": "1",
+   "--final-title-measure": "16ch",
+   "--body-size": "clamp(1.1rem,.55vw + .82rem,1.32rem)",
+   "--body-line": "1.5",
+   "--body-opacity": ".92",
+   "--body-measure": "38ch",
+   "--body-opsz": "16",
+   "--micro-size": "clamp(.95rem,1.1vw,1.02rem)",
+   "--micro-opacity": ".62",
+   "--micro-gap": ".7rem",
+   "--hint-size": ".9rem",
+   "--hint-gap": ".9rem",
+   "--hint-track": ".01em",
+   "--signature-size": "1.0625rem",
+   "--signature-opacity": ".9",
+   "--clock-years": "clamp(1.8rem,3.4vw,3rem)",
+   "--clock-label": "clamp(1.2rem,2.2vw,1.8rem)",
+   "--clock-prod": "clamp(2rem,3.8vw,3.4rem)",
+   "--clock-now": "clamp(2.8rem,6vw,5.2rem)",
+   "--clock-unit-size": "1.05rem",
+   "--clock-unit-opacity": ".86",
+   "--brand-stretch": "125%",
+   "--brand-weight": "500",
+   "--brand-track": ".01em",
+   "--cut-weight": "300",
+   "--cut-size": "clamp(2.6rem,7vw,6rem)",
+   "--cut-opsz": "72",
+   "--rail-size": "clamp(.8125rem,.22vw + .6rem,.9375rem)",
+   "--rail-track": ".01em",
+   "--ui-size": "clamp(.8125rem,.22vw + .6rem,.9375rem)",
+   "--ui-small": "clamp(.8125rem,.16vw + .62rem,.9rem)",
+   "--stage": "#0d181c",
+   "--ink": "#ece3d3",
+   "--muted": "#8d9d99",
+   "--rule": "#ece3d338",
+   "--lightningcss-light": "",
+   "--lightningcss-dark": "initial"
+  },
+  "textColors": [
+   [
+    "rgb(236, 227, 211)",
+    100
+   ],
+   [
+    "rgb(141, 157, 153)",
+    45
+   ],
+   [
+    "rgba(236, 227, 211, 0.84)",
+    14
+   ],
+   [
+    "rgba(236, 227, 211, 0.8)",
+    3
+   ],
+   [
+    "rgba(236, 227, 211, 0.95)",
+    2
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgba(236, 227, 211, 0.97)",
+    1
+   ],
+   [
+    "rgba(236, 227, 211, 0.75)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(236, 227, 211, 0.62)",
+    13
+   ],
+   [
+    "rgb(11, 18, 21)",
+    7
+   ],
+   [
+    "rgb(236, 227, 211)",
+    6
+   ],
+   [
+    "rgb(141, 157, 153)",
+    4
+   ],
+   [
+    "rgba(236, 227, 211, 0.22)",
+    2
+   ],
+   [
+    "rgba(236, 227, 211, 0.38)",
+    1
+   ],
+   [
+    "rgba(13, 24, 28, 0.35)",
+    1
+   ],
+   [
+    "rgba(236, 227, 211, 0.984)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Archivo Variable 400",
+    84
+   ],
+   [
+    "Archivo Variable 500",
+    41
+   ],
+   [
+    "Newsreader Variable 400",
+    37
+   ],
+   [
+    "Archivo Variable 300",
+    2
+   ],
+   [
+    "Archivo Variable 700",
+    1
+   ],
+   [
+    "Newsreader Variable 300",
+    1
+   ],
+   [
+    "Newsreader Variable 500",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13px",
+    35
+   ],
+   [
+    "11.2px",
+    26
+   ],
+   [
+    "13.6px",
+    26
+   ],
+   [
+    "21.04px",
+    24
+   ],
+   [
+    "33.6px",
+    15
+   ],
+   [
+    "10.56px",
+    8
+   ],
+   [
+    "15.68px",
+    7
+   ],
+   [
+    "64px",
+    5
+   ],
+   [
+    "19.2px",
+    4
+   ],
+   [
+    "15.84px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "1px",
+    8
+   ],
+   [
+    "50%",
+    5
+   ],
+   [
+    "999px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(236, 227, 211, 0.42) 0px 0px 0px 1px, rgba(0, 0, 0, 0.55) 0px 14px 44px 0px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.55) 0px 0px 0px 1.5px, rgba(0, 0, 0, 0.35) 0px 0px 0px 1px inset",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "One Grain",
+  "lang": "en",
+  "description": "One grain of sand, 300 million years: an interactive journey from magma to now.",
+  "h1": [
+   "One Grain"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Archivo Fallback normal",
+  "Newsreader Fallback normal italic",
+  "Archivo Variable 100 900",
+  "Newsreader Variable 200 800",
+  "Newsreader Variable 200 800 italic"
+ ],
+ "motionHints": {
+  "runningAnimations": 6,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 40347,
+ "mobilePageHeight": 19340,
+ "mobileOverflowX": false
+}

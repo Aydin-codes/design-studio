@@ -1,0 +1,165 @@
+{
+ "id": "s0471",
+ "url": "http://brettbergeron.com",
+ "capturedAt": "2026-12-11T05:37:32.788Z",
+ "finalUrl": "https://brettbergeron.com/",
+ "tokens": {
+  "title": "Brett Bergeron, Designer",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {
+   "--paper": "#fff",
+   "--ink": "#000",
+   "--face": "silver",
+   "--hilite": "#fff",
+   "--light": "#dfdfdf",
+   "--shadow": "gray",
+   "--dark": "#000",
+   "--text": "#000",
+   "--field": "#fff",
+   "--disabled": "gray",
+   "--etch": "#fff",
+   "--w95": "\"Microsoft Sans Serif\", \"MS Sans Serif\", Tahoma, Geneva, sans-serif",
+   "--raised": "inset -1px -1px var(--dark), inset 1px 1px var(--light), inset -2px -2px var(--shadow), inset 2px 2px var(--hilite)",
+   "--button": "inset -1px -1px var(--dark), inset 1px 1px var(--hilite), inset -2px -2px var(--shadow), inset 2px 2px var(--light)",
+   "--pushed": "inset -1px -1px var(--hilite), inset 1px 1px var(--dark), inset -2px -2px var(--light), inset 2px 2px var(--shadow)",
+   "--sunken": "inset -1px -1px var(--hilite), inset 1px 1px var(--shadow), inset -2px -2px var(--light), inset 2px 2px var(--dark)",
+   "--cell": "28px",
+   "--cols": "22",
+   "--gap": "4px",
+   "--bar-pad": "6px",
+   "--bar-width": "calc(var(--cols) * var(--cell) + (var(--cols) - 1) * var(--gap) + 2 * var(--bar-pad))",
+   "--bar-columns": "repeat(var(--cols), var(--cell))",
+   "--muted": "#6e6e73",
+   "--sans": "\"Helvetica Neue\", Helvetica, Arial, sans-serif",
+   "--lightningcss-light": "initial",
+   "--lightningcss-dark": ""
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    5
+   ],
+   [
+    "rgb(242, 242, 242)",
+    1
+   ],
+   [
+    "rgb(138, 138, 138)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(58, 58, 58)",
+    8
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgb(128, 128, 128)",
+    1
+   ],
+   [
+    "rgb(128, 0, 0)",
+    1
+   ],
+   [
+    "rgb(255, 0, 0)",
+    1
+   ],
+   [
+    "rgb(128, 128, 0)",
+    1
+   ],
+   [
+    "rgb(255, 255, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Helvetica Neue 400",
+    3
+   ],
+   [
+    "Microsoft Sans Serif 400",
+    2
+   ],
+   [
+    "Helvetica Neue 700",
+    1
+   ],
+   [
+    "Microsoft Sans Serif 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    4
+   ],
+   [
+    "32px",
+    1
+   ],
+   [
+    "12px",
+    1
+   ],
+   [
+    "13px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [
+   [
+    "rgb(118, 118, 118) -1px -1px 0px 0px inset, rgb(30, 30, 30) 1px 1px 0px 0px inset, rgb(78, 78, 78) -2px -2px 0px 0px inset, rgb(0, 0, 0) 2px 2px 0px 0px inset",
+    17
+   ],
+   [
+    "rgb(0, 0, 0) -1px -1px 0px 0px inset, rgb(118, 118, 118) 1px 1px 0px 0px inset, rgb(30, 30, 30) -2px -2px 0px 0px inset, rgb(78, 78, 78) 2px 2px 0px 0px inset",
+    5
+   ],
+   [
+    "rgb(0, 0, 0) -1px -1px 0px 0px inset, rgb(78, 78, 78) 1px 1px 0px 0px inset, rgb(30, 30, 30) -2px -2px 0px 0px inset, rgb(118, 118, 118) 2px 2px 0px 0px inset",
+    2
+   ],
+   [
+    "rgb(30, 30, 30) 1px 0px 0px 0px inset, rgb(118, 118, 118) -1px 0px 0px 0px inset",
+    2
+   ],
+   [
+    "rgb(118, 118, 118) -1px -1px 0px 0px inset, rgb(0, 0, 0) 1px 1px 0px 0px inset, rgb(78, 78, 78) -2px -2px 0px 0px inset, rgb(30, 30, 30) 2px 2px 0px 0px inset",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Brett Bergeron, Designer",
+  "lang": "en",
+  "description": "Digital product designer in Portland, Oregon. Ask me anything and watch the answer get drawn by hand, one pencil stroke at a time.",
+  "h1": [
+   "Brett Bergeron, digital product designer"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

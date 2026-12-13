@@ -1,0 +1,130 @@
+{
+ "id": "s0347",
+ "url": "https://www.dantase.com",
+ "capturedAt": "2026-12-11T05:34:18.841Z",
+ "finalUrl": "https://www.dantase.com/",
+ "tokens": {
+  "title": "Dan Tase - Founding Product Designer",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--col-left": "38%"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    35
+   ],
+   [
+    "rgba(0, 0, 0, 0.6)",
+    8
+   ],
+   [
+    "rgba(0, 0, 0, 0.4)",
+    4
+   ],
+   [
+    "rgb(148, 145, 139)",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.45)",
+    2
+   ],
+   [
+    "rgb(59, 56, 179)",
+    1
+   ],
+   [
+    "rgb(121, 111, 95)",
+    1
+   ],
+   [
+    "rgb(30, 87, 81)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(176, 176, 190, 0.1)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Graphik Regular 400",
+    47
+   ],
+   [
+    "Signifier Light 300",
+    8
+   ],
+   [
+    "Graphik Medium 500",
+    1
+   ],
+   [
+    "Graphik Medium 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "20px",
+    37
+   ],
+   [
+    "46.08px",
+    12
+   ],
+   [
+    "100px",
+    6
+   ],
+   [
+    "86.4px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    4
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://www.dantase.com/fonts/signifier-light.woff2",
+   "https://www.dantase.com/fonts/signifier-light-italic.woff2",
+   "https://www.dantase.com/fonts/Graphik-Regular.woff2",
+   "https://www.dantase.com/fonts/Graphik-Medium.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Dan Tase - Founding Product Designer",
+  "lang": "en",
+  "description": "Founding Product Designer with over 20 years of experience in launching and scaling companies.",
+  "h1": [
+   "Founding Product Designer for startups learning to walk"
+  ],
+  "nav": [
+   "Home",
+   "About me",
+   "Updates"
+  ]
+ },
+ "fontsLoaded": [
+  "Signifier Light 300",
+  "Signifier Light 300 italic",
+  "Graphik Regular 400",
+  "Graphik Medium 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 8,
+  "libs": []
+ },
+ "pageHeight": 9413,
+ "mobilePageHeight": 6399,
+ "mobileOverflowX": false
+}

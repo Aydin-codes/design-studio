@@ -1,0 +1,137 @@
+{
+ "id": "s0509",
+ "url": "https://presence.supply",
+ "capturedAt": "2026-12-11T05:38:30.103Z",
+ "finalUrl": "https://presence.supply/",
+ "tokens": {
+  "title": "Presence.supply",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--font-primary": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif",
+   "--font-mono": "SFMono-Regular, \"Roboto Mono\", \"IBM Plex Mono\", \"Source Code Pro\", monospace",
+   "--text-primary": "hsl(0,0%,25%)",
+   "--text-secondary": "hsl(0,0%,50%)",
+   "--bg-primary": "hsl(0,0%,100%)",
+   "--bg-secondary": "hsl(0,0%,98%)",
+   "--border": "hsl(0,0%,94%)",
+   "--border-darker": "hsl(0,0%,92%)",
+   "--font-size-small": "12px",
+   "--font-size-regular": "14px",
+   "--font-size-large": "22px",
+   "--radius-large": "24px",
+   "--radius-regular": "16px",
+   "--radius-small": "8px",
+   "--gutter": "15px",
+   "--spacer-small": "5vh",
+   "--spacer-medium": "8vh",
+   "--spacer-large": "16vh"
+  },
+  "textColors": [
+   [
+    "rgb(128, 128, 128)",
+    29
+   ],
+   [
+    "rgb(64, 64, 64)",
+    10
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(64, 64, 64)",
+    3
+   ],
+   [
+    "rgb(238, 240, 239)",
+    1
+   ],
+   [
+    "rgb(250, 250, 250)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "-apple-system 300",
+    36
+   ],
+   [
+    "-apple-system 450",
+    2
+   ],
+   [
+    "-apple-system 400",
+    1
+   ],
+   [
+    "-apple-system 500",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    25
+   ],
+   [
+    "12px",
+    12
+   ],
+   [
+    "32px",
+    2
+   ],
+   [
+    "22px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "24px",
+    7
+   ],
+   [
+    "16px",
+    3
+   ],
+   [
+    "999px",
+    1
+   ],
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Presence.supply",
+  "lang": "en",
+  "description": "15 titanium beads on a rope. Give your mind a break and your fingers something to feel.",
+  "h1": [
+   "Let your mind wander,\nyour fingers wonder"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 7459,
+ "mobilePageHeight": 6842,
+ "mobileOverflowX": false
+}

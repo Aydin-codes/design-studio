@@ -1,0 +1,189 @@
+{
+ "id": "s0336",
+ "url": "https://matvoyce.tv",
+ "capturedAt": "2026-12-11T05:34:01.093Z",
+ "finalUrl": "https://matvoyce.tv/",
+ "tokens": {
+  "title": "Mat Voyce",
+  "body": "rgb(255, 254, 248)",
+  "cssVars": {
+   "--easeOutQuart": "cubic-bezier(0.165,0.84,0.44,1)",
+   "--easeInOutQuart": "cubic-bezier(0.76,0,0.24,1)",
+   "--color-body": "#fffef8",
+   "--red": "#00d3ff",
+   "--green": "#dfff6b",
+   "--font-f37": "\"F37Judge\",sans-serif",
+   "--font-f37-extended": "\"F37Judge-Extended\",sans-serif",
+   "--font-f37-condensed": "\"F37Judge-Condensed\",sans-serif",
+   "--black": "#000",
+   "--white": "#fff",
+   "--light-white": "#f6f6f6",
+   "--dark": "#1f1f1f",
+   "--black-08": "rgba(0,0,0,.08)",
+   "--black-20": "rgba(0,0,0,.2)",
+   "--black-32": "rgba(0,0,0,.32)",
+   "--blue": "#d1e5f1",
+   "--sp-section": "8.3333333333vh",
+   "--sp-220": "22rem",
+   "--sp-120": "12rem",
+   "--sp-80": "8rem",
+   "--sp-64": "6.4rem",
+   "--sp-54": "5.4rem",
+   "--sp-32": "3.2rem",
+   "--sp-24": "2.4rem",
+   "--sp-14": "1.4rem",
+   "--sp-8": "0.8rem",
+   "--sp-4": "0.4rem",
+   "--line-height-variable-masking": "70%",
+   "--ball-size": "13.6rem",
+   "--extendTop": "17rem",
+   "--paddingNextWork": "8rem",
+   "--yThumbnail": "10rem",
+   "--paddingTop": "17rem",
+   "--simplePaddingTop": "14rem"
+  },
+  "textColors": [
+   [
+    "rgb(31, 31, 31)",
+    290
+   ],
+   [
+    "rgb(0, 211, 255)",
+    89
+   ],
+   [
+    "rgb(223, 255, 107)",
+    27
+   ],
+   [
+    "rgba(0, 0, 0, 0.32)",
+    11
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(223, 255, 107)",
+    6
+   ],
+   [
+    "rgb(0, 211, 255)",
+    3
+   ],
+   [
+    "rgb(255, 254, 248)",
+    2
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(188, 243, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "F37Judge 500",
+    303
+   ],
+   [
+    "F37Judge 700",
+    76
+   ],
+   [
+    "F37Judge-Extended 500",
+    38
+   ]
+  ],
+  "fontSizes": [
+   [
+    "150px",
+    157
+   ],
+   [
+    "48px",
+    86
+   ],
+   [
+    "412.5px",
+    62
+   ],
+   [
+    "36px",
+    56
+   ],
+   [
+    "13.5px",
+    34
+   ],
+   [
+    "21px",
+    12
+   ],
+   [
+    "135px",
+    10
+   ]
+  ],
+  "radii": [
+   [
+    "18px",
+    9
+   ],
+   [
+    "50%",
+    4
+   ],
+   [
+    "6px",
+    2
+   ],
+   [
+    "37.5px",
+    1
+   ],
+   [
+    "187.5px",
+    1
+   ],
+   [
+    "5.25px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(31, 31, 31) 0px 0px 0px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Mat Voyce",
+  "lang": "en",
+  "description": "Mat is your friendly neighbourhood type designer & animator.",
+  "h1": [],
+  "nav": [
+   "Instagram",
+   "Behance",
+   "Linkedin",
+   "GIPHY",
+   "W\nW\nO\nO\nR\nR\nK\nK"
+  ]
+ },
+ "fontsLoaded": [
+  "F37Judge 100 900",
+  "F37Judge-Extended 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 4,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 7245,
+ "mobilePageHeight": 3998,
+ "mobileOverflowX": false
+}

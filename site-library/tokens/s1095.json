@@ -1,0 +1,220 @@
+{
+ "id": "s1095",
+ "url": "https://www.lifetime.life",
+ "capturedAt": "2026-12-11T05:51:42.065Z",
+ "finalUrl": "https://www.lifetime.life/",
+ "tokens": {
+  "title": "Life Time Healthy Way of Life | Join Life Time",
+  "body": "rgb(242, 237, 230)",
+  "cssVars": {
+   "--kpl-breakpoint-xs": "0",
+   "--kpl-breakpoint-sm": "576px",
+   "--kpl-breakpoint-md": "768px",
+   "--kpl-breakpoint-lg": "992px",
+   "--kpl-breakpoint-xl": "1200px",
+   "--kpl-breakpoint-xxl": "1440px"
+  },
+  "textColors": [
+   [
+    "rgb(49, 49, 49)",
+    91
+   ],
+   [
+    "rgb(251, 247, 242)",
+    38
+   ],
+   [
+    "rgb(255, 255, 255)",
+    6
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(85, 85, 85)",
+    2
+   ],
+   [
+    "rgba(251, 247, 242, 0.7)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(251, 247, 242, 0.1)",
+    38
+   ],
+   [
+    "rgb(49, 49, 49)",
+    23
+   ],
+   [
+    "rgba(25, 25, 25, 0.3)",
+    13
+   ],
+   [
+    "",
+    11
+   ],
+   [
+    "rgb(242, 237, 230)",
+    8
+   ],
+   [
+    "color(srgb 0.984314 0.968628 0.94902 / 0.15)",
+    3
+   ],
+   [
+    "rgb(219, 209, 195)",
+    3
+   ],
+   [
+    "rgb(236, 232, 225)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "LTSans 400",
+    116
+   ],
+   [
+    "LTSerif 400",
+    9
+   ],
+   [
+    "LTSans 700",
+    7
+   ],
+   [
+    "LTSerif 300",
+    4
+   ],
+   [
+    "LTSans 600",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    37
+   ],
+   [
+    "12px",
+    29
+   ],
+   [
+    "17px",
+    26
+   ],
+   [
+    "16px",
+    11
+   ],
+   [
+    "12.992px",
+    6
+   ],
+   [
+    "15px",
+    5
+   ],
+   [
+    "13px",
+    5
+   ],
+   [
+    "13.12px",
+    5
+   ],
+   [
+    "20px",
+    4
+   ],
+   [
+    "14.4px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "800px",
+    51
+   ],
+   [
+    "",
+    11
+   ],
+   [
+    "4px",
+    10
+   ],
+   [
+    "8px",
+    10
+   ],
+   [
+    "2px",
+    10
+   ],
+   [
+    "16px",
+    5
+   ],
+   [
+    "12px",
+    4
+   ],
+   [
+    "20px",
+    4
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    11
+   ],
+   [
+    "rgba(0, 0, 0, 0.2) 0px 0px 18px 0px",
+    1
+   ],
+   [
+    "rgb(199, 197, 199) 0px 0px 12px 2px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+  ]
+ },
+ "meta": {
+  "title": "Life Time Healthy Way of Life | Join Life Time",
+  "lang": "en-US",
+  "description": "From upscale athletic country clubs and well-appointed work spaces to chic living options and 24-hour digital access, live the Life Time way.",
+  "h1": [
+   "Going beyond a gym with over 190 Athletic Country Club locations across the nation.\n\nThere is a special energy in our communities. Visit some of our largest markets."
+  ],
+  "nav": [
+   "SKIP TO MAIN CONTENT"
+  ]
+ },
+ "fontsLoaded": [
+  "bootstrap-icons normal",
+  "LTSans 400",
+  "LTSans 700",
+  "LTSerif 300",
+  "LTSerif 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 11,
+  "libs": []
+ },
+ "pageHeight": 11477,
+ "mobilePageHeight": 12468,
+ "mobileOverflowX": false
+}

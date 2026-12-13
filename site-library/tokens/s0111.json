@@ -1,0 +1,153 @@
+{
+ "id": "s0111",
+ "url": "https://poly.app",
+ "capturedAt": "2026-12-11T05:27:48.178Z",
+ "finalUrl": "https://poly.app/",
+ "tokens": {
+  "title": "Poly: The Intelligent Cloud File Browser",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(244, 244, 244)",
+    117
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgb(41, 41, 48)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(9, 9, 9)",
+    6
+   ],
+   [
+    "rgb(244, 244, 244)",
+    4
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(30, 30, 32)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Haffer Variable 450",
+    49
+   ],
+   [
+    "Haffer 400",
+    26
+   ],
+   [
+    "Bogue 400",
+    18
+   ],
+   [
+    "Inter 400",
+    17
+   ],
+   [
+    "Inter 600",
+    9
+   ]
+  ],
+  "fontSizes": [
+   [
+    "24px",
+    36
+   ],
+   [
+    "12px",
+    22
+   ],
+   [
+    "45px",
+    22
+   ],
+   [
+    "15px",
+    17
+   ],
+   [
+    "21px",
+    12
+   ],
+   [
+    "30px",
+    8
+   ],
+   [
+    "52.5px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    12
+   ],
+   [
+    "8px",
+    6
+   ],
+   [
+    "7.5px",
+    5
+   ],
+   [
+    "10px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.2) 2px 2px 5px 0px, rgba(0, 0, 0, 0.15) -2px -2px 4px 0px inset, rgba(255, 255, 255, 0.15) 2px 2px 4px 0px inset",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0.2) 2px 2px 5px 0px, rgba(0, 0, 0, 0.15) -2px -2px 4px 0px inset, rgb(255, 255, 255) 2px 2px 4px 0px inset",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.1) 0px 1px 2px -1px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://poly.app/fonts/Bogue-Thin.otf",
+   "https://poly.app/fonts/Haffer-Regular.otf",
+   "https://poly.app/fonts/HafferVF.ttf"
+  ]
+ },
+ "meta": {
+  "title": "Poly: The Intelligent Cloud File Browser",
+  "lang": "en",
+  "description": "Poly is an intelligent file browser & cloud hosting service for your personal files and media, that lets you search in intuitive natural language, chat about your files with AI, and sync with your local file system. All with a platform that's privacy-first and secure. Available on web and desktop.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Bogue 400",
+  "Haffer 400",
+  "Haffer Variable 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 7,
+  "canvas": 2,
+  "video": 13,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,163 @@
+{
+ "id": "s0860",
+ "url": "https://pitchforkmusicfestival.fr",
+ "capturedAt": "2026-12-11T05:46:15.784Z",
+ "finalUrl": "https://pitchforkmusicfestival.fr/",
+ "tokens": {
+  "title": "Pitchfork Music Festival Paris — Du 02 au 08 novembre 2026",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--colorGradient1": "#7889f5",
+   "--colorGradient2": "#b0ba32",
+   "--colorGradient3": "#b0ba32",
+   "--colorGradient4": "#feff00",
+   "--mainColor": "#000",
+   "--firstColor": "",
+   "--jaune": "var(--secondColor)F00",
+   "--or": "#b48956",
+   "--ft166": "6vw",
+   "--ft20": "1.389vw",
+   "--ft25": "1.736vw",
+   "--ft18": "1.25vw",
+   "--ft30": "2.083vw",
+   "--ft60": "4.167vw",
+   "--ft80": "5.556vw",
+   "--marge40": "2.778vw",
+   "--ft3": "1.476vw",
+   "--ft4": "4.774vw",
+   "--wrap-full": "81.0764vw",
+   "--wrap-2": "27.6042vw",
+   "--wrap-3": "31.069vw",
+   "--wrap-4": "37.6042vw",
+   "--marginLD": "9.46181vw",
+   "--margin90": "7.8125vw",
+   "--FortyTwo": "2.778vw",
+   "--wp-internal-comment": "\"Placeholder for wp_hoist_late_printed_styles() to replace with the global-styles printed at wp_footer.\""
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    116
+   ],
+   [
+    "rgb(255, 255, 255)",
+    40
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    26
+   ],
+   [
+    "rgb(255, 255, 255)",
+    15
+   ],
+   [
+    "rgb(255, 147, 240)",
+    4
+   ],
+   [
+    "rgb(167, 130, 255)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Forum 400",
+    98
+   ],
+   [
+    "Walfork-Heavy 400",
+    35
+   ],
+   [
+    "Walfork-Demi 700",
+    12
+   ],
+   [
+    "Walfork-Heavy 700",
+    7
+   ],
+   [
+    "Walfork-Regular 400",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "25px",
+    98
+   ],
+   [
+    "20.0016px",
+    16
+   ],
+   [
+    "18px",
+    15
+   ],
+   [
+    "57.6px",
+    10
+   ],
+   [
+    "24.9984px",
+    7
+   ],
+   [
+    "86.4px",
+    4
+   ],
+   [
+    "12px",
+    4
+   ],
+   [
+    "16px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    1
+   ],
+   [
+    "10px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Pitchfork Music Festival Paris — Du 02 au 08 novembre 2026",
+  "lang": "fr-FR",
+  "description": "Rendez-vous au Pitchfork Music Festival Paris du 02 au 08 novembre 2026 dans tout Paris! Une semaine d’évènements pour découvrir les artistes les plus excitants du moment.",
+  "h1": [
+   "Pitchfork Music Festival Paris — Du 02 au 08 novembre 2026",
+   "Pitchfork\nMusic Festival\nParis"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Forum 400",
+  "Walfork-Regular normal",
+  "Walfork-Demi normal",
+  "Walfork-Heavy normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": [
+   "gsap",
+   "ScrollTrigger",
+   "Swiper"
+  ]
+ },
+ "pageHeight": 2589,
+ "mobilePageHeight": 3907,
+ "mobileOverflowX": false
+}

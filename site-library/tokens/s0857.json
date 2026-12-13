@@ -1,0 +1,81 @@
+{
+ "id": "s0857",
+ "url": "https://temporaryliveness.org",
+ "capturedAt": "2026-12-11T05:46:08.949Z",
+ "finalUrl": "https://temporaryliveness.org/",
+ "tokens": {
+  "title": "Document",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(200, 200, 200)",
+    8
+   ],
+   [
+    "rgb(0, 0, 0)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "CenturyEx 400",
+    6
+   ],
+   [
+    "Helvetica 400",
+    3
+   ],
+   [
+    "HelveticaBlack 400",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "48px",
+    8
+   ],
+   [
+    "16px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "10px",
+    4
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Document",
+  "lang": "en",
+  "description": "",
+  "h1": [
+   "The School for Temporary Liveness"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "CenturyEx normal",
+  "HelveticaBlack 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

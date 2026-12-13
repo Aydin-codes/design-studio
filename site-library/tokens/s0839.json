@@ -1,0 +1,209 @@
+{
+ "id": "s0839",
+ "url": "http://typeparis.com",
+ "capturedAt": "2026-12-11T05:45:45.511Z",
+ "finalUrl": "https://typeparis.com/",
+ "tokens": {
+  "title": "TypeParis: Intensive Type Design Courses & Now Conference",
+  "body": "rgb(239, 242, 255)",
+  "cssVars": {
+   "--whitepaletp": "#eff2ff",
+   "--bluetp": "#23315b",
+   "--bluepale24": "#9bb7fc",
+   "--blue25": "#0057ff",
+   "--pink26": "#faacfc",
+   "--pink23": "#ff9db9",
+   "--green23": "#5efac5",
+   "--white": "white",
+   "--bluenow24": "#0c3758",
+   "--redpink24": "#ff9994",
+   "--yellowpale25": "#ffe87d",
+   "--gray26": "#56677a",
+   "--blue24": "#0640d5",
+   "--blueroyal24": "#4560b3",
+   "--red24": "#ff0c00",
+   "--yellow25": "#fbe05e",
+   "--green27": "#00ee98",
+   "--brown27": "#513a19",
+   "--lavendertp": "#dae0f7",
+   "--now24-intro-mid": "1.8rem",
+   "--yellowdarkb25": "#bfad59",
+   "--bluedarkb25": "#22305f",
+   "--small": "5px",
+   "--greendark27": "#00b898",
+   "--yellowdarka25": "#eec603"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    73
+   ],
+   [
+    "rgb(35, 49, 91)",
+    65
+   ],
+   [
+    "rgb(81, 58, 25)",
+    19
+   ],
+   [
+    "rgb(0, 238, 152)",
+    9
+   ],
+   [
+    "rgb(218, 224, 247)",
+    4
+   ],
+   [
+    "rgb(34, 34, 34)",
+    3
+   ],
+   [
+    "rgb(239, 242, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(155, 183, 252)",
+    50
+   ],
+   [
+    "rgba(35, 49, 91, 0.8)",
+    36
+   ],
+   [
+    "rgb(218, 224, 247)",
+    9
+   ],
+   [
+    "rgba(221, 221, 221, 0)",
+    4
+   ],
+   [
+    "rgb(255, 255, 255)",
+    4
+   ],
+   [
+    "rgb(35, 49, 91)",
+    4
+   ],
+   [
+    "rgb(81, 58, 25)",
+    2
+   ],
+   [
+    "rgb(0, 238, 152)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "LeMondeJournal 400",
+    59
+   ],
+   [
+    "Astronef 800",
+    51
+   ],
+   [
+    "Astronef 400",
+    22
+   ],
+   [
+    "Astronef 700",
+    20
+   ],
+   [
+    "Astronef Compress 700",
+    9
+   ],
+   [
+    "LeMondeJournal 700",
+    8
+   ],
+   [
+    "Astronef Large 300",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "19.2px",
+    97
+   ],
+   [
+    "14.4px",
+    36
+   ],
+   [
+    "25.6px",
+    9
+   ],
+   [
+    "64px",
+    8
+   ],
+   [
+    "17.6px",
+    7
+   ],
+   [
+    "35.2px",
+    6
+   ],
+   [
+    "22px",
+    3
+   ],
+   [
+    "54.4px",
+    3
+   ],
+   [
+    "22.4px",
+    3
+   ],
+   [
+    "38.4px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "TypeParis: Intensive Type Design Courses & Now Conference",
+  "lang": "en",
+  "description": "TypeParis offers intensive type‑design courses, the Now conference, expert instructors, attendees typefaces and news—learn font design in Europe with leading professionals.",
+  "h1": [
+   "Q&A Mário Feliciano"
+  ],
+  "nav": [
+   "EVENTS",
+   "COURSES",
+   "NEWS"
+  ]
+ },
+ "fontsLoaded": [
+  "LeMondeJournal 400",
+  "LeMondeJournal 400 italic",
+  "LeMondeJournal 700",
+  "Astronef Compress 700",
+  "Astronef Large 300",
+  "Astronef 400",
+  "Astronef 700",
+  "Astronef 700 italic",
+  "Astronef 800"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 8746,
+ "mobilePageHeight": 17078,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,283 @@
+{
+ "id": "s0737",
+ "url": "https://www.laliste.com",
+ "capturedAt": "2026-12-11T05:43:09.675Z",
+ "finalUrl": "https://www.laliste.com/",
+ "tokens": {
+  "title": "LaListe – The World’s Most Selective Restaurant & Hotel Guide",
+  "body": "rgb(245, 242, 236)",
+  "cssVars": {
+   "--canvas": "#f5f2ec",
+   "--background": "var(--canvas)",
+   "--foreground": "#000",
+   "--ink": "#0d0d0e",
+   "--border-illustration": "#0d0d0e17",
+   "--gold": "#a8833d",
+   "--champagne": "#d9bf86",
+   "--app-banner-height": "4rem",
+   "--peach": "#f1e5cf",
+   "--peach-deep": "#b8954f",
+   "--peach-ink": "#6e5420",
+   "--blush": "#fbe2df",
+   "--blush-deep": "#e48d86",
+   "--blush-ink": "#8c3b37",
+   "--sage": "#e6eed9",
+   "--sage-deep": "#98b47c",
+   "--sage-ink": "#45592f",
+   "--mist": "#e6e8f8",
+   "--mist-deep": "#8e97d9",
+   "--mist-ink": "#39408a",
+   "--butter": "#faefcd",
+   "--butter-deep": "#e2bb52",
+   "--butter-ink": "#765a10",
+   "--berry": "#f8e1e6",
+   "--berry-deep": "#d2556e",
+   "--berry-ink": "#692a37",
+   "--warm-gradient": "linear-gradient(90deg, var(--gold), var(--peach-deep))",
+   "--highlight-gradient": "linear-gradient(90deg, #96753a, #ad8a48)",
+   "--card": "#fff",
+   "--card-foreground": "#000",
+   "--popover": "#fff",
+   "--popover-foreground": "#000",
+   "--primary": "#000",
+   "--primary-foreground": "#fff",
+   "--secondary": "#efebe3",
+   "--secondary-foreground": "#000",
+   "--muted": "#efebe3",
+   "--muted-foreground": "#5c5853",
+   "--accent": "#ebe6dc",
+   "--accent-foreground": "#000",
+   "--destructive": "#e40014",
+   "--border": "#0d0d0e13",
+   "--input": "#d9d3c8",
+   "--ring": "#000",
+   "--radius": ".375rem"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    103
+   ],
+   [
+    "rgb(92, 88, 83)",
+    74
+   ],
+   [
+    "oklab(0.999994 0.0000455677 0.0000200868 / 0.8)",
+    31
+   ],
+   [
+    "oklab(0 0 0 / 0.7)",
+    30
+   ],
+   [
+    "oklab(0 0 0 / 0.8)",
+    24
+   ],
+   [
+    "rgb(255, 255, 255)",
+    19
+   ],
+   [
+    "rgb(110, 84, 32)",
+    18
+   ],
+   [
+    "rgb(118, 90, 16)",
+    8
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(168, 131, 61)",
+    317
+   ],
+   [
+    "rgb(255, 255, 255)",
+    36
+   ],
+   [
+    "oklab(0 0 0 / 0.15)",
+    24
+   ],
+   [
+    "rgb(241, 229, 207)",
+    20
+   ],
+   [
+    "rgb(245, 242, 236)",
+    18
+   ],
+   [
+    "rgb(13, 13, 14)",
+    17
+   ],
+   [
+    "rgb(239, 235, 227)",
+    17
+   ],
+   [
+    "rgb(184, 149, 79)",
+    12
+   ]
+  ],
+  "fonts": [
+   [
+    "Manrope 400",
+    105
+   ],
+   [
+    "Instrument Serif 400",
+    96
+   ],
+   [
+    "Manrope 500",
+    85
+   ],
+   [
+    "Inter Tight 500",
+    30
+   ],
+   [
+    "Manrope 600",
+    19
+   ],
+   [
+    "Inter Tight 600",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    127
+   ],
+   [
+    "16px",
+    39
+   ],
+   [
+    "12px",
+    32
+   ],
+   [
+    "22.4px",
+    31
+   ],
+   [
+    "144px",
+    30
+   ],
+   [
+    "11.2px",
+    30
+   ],
+   [
+    "18px",
+    17
+   ],
+   [
+    "11px",
+    6
+   ],
+   [
+    "48px",
+    5
+   ],
+   [
+    "53.76px",
+    5
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    482
+   ],
+   [
+    "13.2px",
+    45
+   ],
+   [
+    "2px",
+    43
+   ],
+   [
+    "10.8px",
+    26
+   ],
+   [
+    "8.4px",
+    22
+   ],
+   [
+    "32px",
+    9
+   ],
+   [
+    "9.6px",
+    6
+   ],
+   [
+    "4.8px",
+    6
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(255, 255, 255) 0px 0px 0px 1.5px",
+    317
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.1) 0px 1px 2px -1px",
+    12
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(250, 239, 205) 0px 0px 0px 2px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    11
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.04) 0px 1px 2px 0px, rgba(90, 50, 20, 0.16) 0px 16px 40px -16px",
+    10
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(90, 45, 15, 0.45) 0px 30px 60px -25px",
+    6
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "LaListe – The World’s Most Selective Restaurant & Hotel Guide",
+  "lang": "en",
+  "description": "LaListe ranks the world’s best restaurants, hotels and pastry shops from thousands of publications, guidebooks and millions of online reviews.",
+  "h1": [
+   "The world’s most selective guide"
+  ],
+  "nav": [
+   "Method",
+   "EN",
+   "FR",
+   "Download the app",
+   "EN",
+   "FR"
+  ]
+ },
+ "fontsLoaded": [
+  "Inter Tight 500",
+  "Inter Tight 600",
+  "Instrument Serif 400 italic",
+  "Instrument Serif Fallback normal",
+  "Manrope 200 800",
+  "Manrope Fallback normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 357,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 8149,
+ "mobilePageHeight": 12800,
+ "mobileOverflowX": false
+}

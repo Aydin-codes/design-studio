@@ -1,0 +1,203 @@
+{
+ "id": "s1114",
+ "url": "http://www.elevenplantsfordumdums.com",
+ "capturedAt": "2026-12-11T05:52:07.029Z",
+ "finalUrl": "https://www.elevenplantsfordumdums.com/",
+ "tokens": {
+  "title": "Eleven Plants for Dum-Dums & Cool Ppl",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(50, 86, 55)",
+    102
+   ],
+   [
+    "rgb(68, 113, 74)",
+    57
+   ],
+   [
+    "rgb(39, 51, 38)",
+    55
+   ],
+   [
+    "rgb(250, 243, 211)",
+    13
+   ],
+   [
+    "rgb(255, 255, 255)",
+    12
+   ],
+   [
+    "rgb(98, 177, 111)",
+    8
+   ],
+   [
+    "rgb(185, 225, 191)",
+    6
+   ],
+   [
+    "rgb(0, 0, 238)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    6
+   ],
+   [
+    "rgb(98, 177, 111)",
+    2
+   ],
+   [
+    "rgb(250, 243, 211)",
+    2
+   ],
+   [
+    "rgb(39, 51, 38)",
+    2
+   ],
+   [
+    "rgb(185, 225, 191)",
+    1
+   ],
+   [
+    "rgb(223, 240, 226)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Styrenea web 400",
+    111
+   ],
+   [
+    "Styrenea web 700",
+    104
+   ],
+   [
+    "Dum dum 400",
+    18
+   ],
+   [
+    "brush-script-std 400",
+    4
+   ],
+   [
+    "Inknut Antiqua 400",
+    3
+   ],
+   [
+    "Snake 400",
+    3
+   ],
+   [
+    "bookmania 400",
+    2
+   ],
+   [
+    "Lydian 400",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "11px",
+    69
+   ],
+   [
+    "15px",
+    29
+   ],
+   [
+    "10px",
+    25
+   ],
+   [
+    "16px",
+    22
+   ],
+   [
+    "13px",
+    22
+   ],
+   [
+    "30px",
+    22
+   ],
+   [
+    "18px",
+    22
+   ],
+   [
+    "120px",
+    18
+   ],
+   [
+    "36px",
+    4
+   ],
+   [
+    "140px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "200px",
+    2
+   ],
+   [
+    "100px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(68, 113, 74, 0.3) 14px 14px 0px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/css?family=Ultra:regular%7CInknut+Antiqua:regular"
+  ]
+ },
+ "meta": {
+  "title": "Eleven Plants for Dum-Dums & Cool Ppl",
+  "lang": "",
+  "description": "🌱🍃🌿 Simple Minimal one-page plant website with a ton of animations showing off some of what Webflow can do. Each of the eleven plants is paired with a nice typeface to express its leafy personality. Plants include: 1. Swiss Cheese Plant, Monstera deliciosa 2. Fiddleleaf Fig, Ficus lyrata 3. Rubber Plant, Ficus elastica 4. Parlor Palm, Chamaedorea elegans 5. Spider Plant, Chlorophytum comosum 6. Staghorn Fern, Platycerium alcicorne 7. Heart-Leaf Philodendron, Philodendron hederaceum 8. Pulido's Echeveria, Echeveria pulidonis 9. Snake Plant, Sansevieria trifasciata 10. Air Plant, Tillandsia xerographica 11. Shiitake Mushroom, Lentinula edodeOh yeah, there's a few hot tips on how to care for some pretty fashionable houseplants too! #1 Bookmania by Mark Simonson. Available through Adobe Typekit #2 LYDIAN by Warren Chappell. Available through MyFonts #3 RUBBEr by Morris Fuller Benton. Modified via wobblescan & FontRapid #4 Brush Script by Robert E. Smith. Available through Typekit #5 Inknut Antiqua by Claus Eggers Sørensen. Available through Google Fonts #6 Gastromond by James Todd. Available through Typekit #7 Windsor Elongated by Stephenson Blake. Available through MyFonts #8 ULTRA by Astigmatic. Available through Google Fonts #9 sansevieria by Paul Renner. Modified via Bic pen & FontRapid #10 Chromaletter by Dan Gneiding. Available through Lost Type #11 Styrene A by Berton Hasebe. Available through Commercial Type",
+  "h1": [
+   "Bookmania",
+   "Lydian",
+   "RUBBEr"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Styrenea web 700",
+  "Styrenea web 400",
+  "Lydian 400",
+  "Windsor 400",
+  "Rubber 400",
+  "Snake 400",
+  "Dum dum 400",
+  "Chromaletter left 400",
+  "Chromaletter right 400",
+  "Inknut Antiqua 400",
+  "Ultra 400",
+  "brush-script-std 400",
+  "bookmania 300",
+  "bookmania 400",
+  "gastromond 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 14573,
+ "mobilePageHeight": 12724,
+ "mobileOverflowX": false
+}

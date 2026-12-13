@@ -1,0 +1,252 @@
+{
+ "id": "s0586",
+ "url": "https://www.inputmag.com",
+ "capturedAt": "2026-12-11T05:39:56.914Z",
+ "finalUrl": "https://www.inverse.com/input",
+ "tokens": {
+  "title": "Input",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--colorPrimary": "#ff6060",
+   "--colorSecondary": "#5d358c",
+   "--viewportHeight": "100vh",
+   "--metaColor": "#D0A8FF",
+   "--navColor": "#D0A8FF",
+   "--imageBackgroundColor": "rgba(225, 225, 225, .25)",
+   "--adBackgroundColor": "rgba(175, 175, 175, .1)",
+   "--colorFacebook": "#3b5998",
+   "--fontFamilyMain": "AktivGrotesk, Helvetica, Arial, sans-serif",
+   "--fontFamilyAccent": "AktivGroteskExtended, \"Arial Black\", Helvetica, Arial, sans-serif",
+   "--fontFamilyHeading": "Monument, \"Arial Black\", Arial, sans-serif",
+   "--fontFamilySerif": "Redaction, \"Lucida Bright\", Georgia, \"Times New Roman\"",
+   "--fontFamilySponsored": "Work, Verdana, Arial, sans-serif",
+   "--fontWeightLight": "300",
+   "--fontWeightRegular": "400",
+   "--fontWeightBold": "700",
+   "--lineHeightStandard": "1.7",
+   "--fontSizeEyebrow": ".95rem",
+   "--fontSizeImgAttribution": ".6rem",
+   "--headerHeight": "60px",
+   "--headerMetaHeight": "calc(var(--headerHeight) + 30px + .75rem)",
+   "--pageGutter": "1rem",
+   "--maxContainerWidth": "1200px",
+   "--maxContentWidth": "1000px",
+   "--maxStandardBodyWidth": "656px",
+   "--maxFeatureBodyWidth": "760px",
+   "--minAdSpacing": "2.5rem",
+   "--minAdHeight": "calc(var(--minAdSpacing) * 2 + 250px)",
+   "--minAdHeightVideo": "188px",
+   "--headerHeightStickyScrollableAd": "var(--headerHeight)",
+   "--feedSpacing": "4rem",
+   "--verticalCardSpacing": "3rem",
+   "--transitionHover": ".35s",
+   "--easeOutQuart": "cubic-bezier(.25, .46, .45, .94)",
+   "--zIndexNeg": "-1",
+   "--zIndexBackground": "0",
+   "--zIndexContent": "100",
+   "--zIndexOverContent": "200",
+   "--zIndexFloatAd": "300",
+   "--zIndexNav": "600",
+   "--zIndexOverlay": "700",
+   "--gridWidth": "100%",
+   "--gridColumns": "4",
+   "--gridGutter": "8px",
+   "--gridPadding": "16px",
+   "--gridTemplate": "repeat(var(--gridColumns), 1fr)",
+   "--gridFullTemplate": "[full-start] minmax(var(--gridPadding), 1fr) [main-start] calc(var(--gridWidth) - 2 * var(--gridPadding)) [main-end] minmax(var(--gridPadding), 1fr) [full-end]",
+   "--paletteColorA": "#fff",
+   "--paletteColorB": "#FF5C5C",
+   "--paletteColorC": "#311C4A",
+   "--paletteColorD": "#D0A8FF",
+   "--paletteColorE": "#000",
+   "--paletteColorF": "#9058D0",
+   "--paletteColorG": "#000",
+   "--paletteColorH": "#311C4A",
+   "--cardBlendMode1": "none",
+   "--cardBlendMode2": "screen",
+   "--slot1": "#000",
+   "--slot2": "#fff",
+   "--slot3": "#311C4A",
+   "--slot4": "#FF5C5C",
+   "--slot5": "#311C4A",
+   "--slot6": "#FF5C5C",
+   "--slot7": "#000",
+   "--slot8": "#311C4A",
+   "--slot9": "#fff",
+   "--slot10": "#fff",
+   "--slot11": "#FF5C5C",
+   "--slot12": "#fff",
+   "--slot13": "#D0A8FF",
+   "--slot14": "#D0A8FF",
+   "--slot15": "#D0A8FF",
+   "--slot16": "#D0A8FF",
+   "--slot17": "#9058D0",
+   "--slot18": "#000",
+   "--slot20": "#000",
+   "--slot21": "#000",
+   "--slot22": "#311C4A",
+   "--cardBackgroundColor": "var(--slot1)"
+  },
+  "textColors": [
+   [
+    "rgb(213, 56, 247)",
+    99
+   ],
+   [
+    "rgb(55, 66, 92)",
+    63
+   ],
+   [
+    "rgb(255, 96, 96)",
+    48
+   ],
+   [
+    "rgb(255, 255, 255)",
+    3
+   ],
+   [
+    "rgb(43, 193, 238)",
+    2
+   ],
+   [
+    "rgb(0, 0, 238)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(225, 225, 225, 0.25)",
+    8
+   ],
+   [
+    "rgb(255, 255, 255)",
+    6
+   ],
+   [
+    "",
+    5
+   ],
+   [
+    "rgb(93, 53, 140)",
+    3
+   ],
+   [
+    "rgb(255, 96, 96)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "AktivGrotesk 400",
+    166
+   ],
+   [
+    "Monument 400",
+    41
+   ],
+   [
+    "Monument 600",
+    10
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    68
+   ],
+   [
+    "12.8px",
+    40
+   ],
+   [
+    "28px",
+    30
+   ],
+   [
+    "14.4px",
+    30
+   ],
+   [
+    "24px",
+    30
+   ],
+   [
+    "32px",
+    7
+   ],
+   [
+    "11.2px",
+    4
+   ],
+   [
+    "17.92px",
+    3
+   ],
+   [
+    "16px",
+    2
+   ],
+   [
+    "48px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    5
+   ],
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    5
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Input",
+  "lang": "en",
+  "description": "Input highlights the latest in upcoming product releases, reviews, and guides in gear and technology.",
+  "h1": [],
+  "nav": [
+   "Input",
+   "TECH",
+   "NEWS",
+   "TRANSPORTATION",
+   "APPS",
+   "CRYPTO",
+   "SEE ALL",
+   "CULTURE",
+   "AMPLIFYING OUR VOICES",
+   "SOCIAL MEDIA",
+   "CLIMATE CHANGE",
+   "STREAMING",
+   "ENTERTAINMENT",
+   "SEE ALL"
+  ]
+ },
+ "fontsLoaded": [
+  "AktivGrotesk normal",
+  "AktivGroteskExtended normal",
+  "Monument normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 6,
+  "libs": []
+ },
+ "pageHeight": 11468,
+ "mobilePageHeight": 15417,
+ "mobileOverflowX": false
+}

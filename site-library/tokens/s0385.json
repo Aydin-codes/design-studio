@@ -1,0 +1,62 @@
+{
+ "id": "s0385",
+ "url": "https://anyother.name",
+ "capturedAt": "2026-12-11T05:35:34.450Z",
+ "finalUrl": "https://anyother.name/",
+ "tokens": {
+  "title": "Home | Any Other Name",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--chakra-vh": "100vh"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Monument Grotesk 400",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15px",
+    3
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Home | Any Other Name",
+  "lang": "",
+  "description": "",
+  "h1": [],
+  "nav": [
+   "Information",
+   "Index"
+  ]
+ },
+ "fontsLoaded": [
+  "Monument Grotesk 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

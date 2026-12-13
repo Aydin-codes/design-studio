@@ -1,0 +1,206 @@
+{
+ "id": "s1249",
+ "url": "https://2024.liquidink.design",
+ "capturedAt": "2026-12-11T05:56:07.401Z",
+ "finalUrl": "https://2024.liquidink.design/",
+ "tokens": {
+  "title": "Lookback 2024 - LIquidink Design Studio",
+  "body": "rgb(29, 33, 32)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(125, 125, 125)",
+    178
+   ],
+   [
+    "rgb(237, 237, 237)",
+    152
+   ],
+   [
+    "rgb(227, 227, 227)",
+    144
+   ],
+   [
+    "rgb(0, 0, 0)",
+    131
+   ],
+   [
+    "rgb(209, 209, 209)",
+    131
+   ],
+   [
+    "rgb(204, 204, 204)",
+    87
+   ],
+   [
+    "rgb(255, 255, 255)",
+    17
+   ],
+   [
+    "rgb(97, 97, 97)",
+    5
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(35, 35, 38)",
+    17
+   ],
+   [
+    "rgb(255, 255, 255)",
+    7
+   ],
+   [
+    "rgb(177, 177, 177)",
+    5
+   ],
+   [
+    "rgb(29, 33, 32)",
+    4
+   ],
+   [
+    "rgb(222, 218, 215)",
+    2
+   ],
+   [
+    "rgb(255, 252, 242)",
+    2
+   ],
+   [
+    "rgb(222, 218, 216)",
+    1
+   ],
+   [
+    "rgb(239, 253, 206)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Barlow Condensed 400",
+    806
+   ],
+   [
+    "Barlow Condensed 600",
+    25
+   ],
+   [
+    "Barlow Condensed 500",
+    22
+   ],
+   [
+    "Medula One 400",
+    2
+   ],
+   [
+    "Manrope 600",
+    2
+   ],
+   [
+    "Barlow Condensed 700",
+    1
+   ],
+   [
+    "Raleway 600",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "34px",
+    383
+   ],
+   [
+    "32px",
+    197
+   ],
+   [
+    "40px",
+    131
+   ],
+   [
+    "26px",
+    111
+   ],
+   [
+    "60px",
+    12
+   ],
+   [
+    "91px",
+    7
+   ],
+   [
+    "200px",
+    4
+   ],
+   [
+    "30px",
+    2
+   ],
+   [
+    "16px",
+    2
+   ],
+   [
+    "27.42px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "20px",
+    4
+   ],
+   [
+    "24px",
+    3
+   ],
+   [
+    "28px",
+    1
+   ],
+   [
+    "687px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.25) 0px 4px 4px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.gstatic.com/"
+  ]
+ },
+ "meta": {
+  "title": "Lookback 2024 - LIquidink Design Studio",
+  "lang": "en",
+  "description": "“Reflection on the journey”  the People, the collabation  - woven with passion and purpose, As we Embrace a new year of possibilites",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Barlow Condensed 500 italic",
+  "Barlow Condensed 600 italic",
+  "Barlow Condensed 400",
+  "Barlow Condensed 500",
+  "Barlow Condensed 600",
+  "Barlow Condensed 700",
+  "Manrope 600",
+  "Raleway 600",
+  "Big Shoulders Display 400",
+  "Medula One 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 3,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 33780,
+ "mobilePageHeight": 16320,
+ "mobileOverflowX": false
+}

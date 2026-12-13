@@ -1,0 +1,169 @@
+{
+ "id": "s0348",
+ "url": "http://www.davideparere.com",
+ "capturedAt": "2026-12-11T05:34:21.795Z",
+ "finalUrl": "http://www.davideparere.com/",
+ "tokens": {
+  "title": "Davideparere.com",
+  "body": "rgb(245, 247, 248)",
+  "cssVars": {
+   "--primary-color": "#1a4a5a",
+   "--secondary-color": "#f7a072",
+   "--accent-color": "#d1495b",
+   "--background-color": "#f5f7f8",
+   "--text-color": "#2e3532",
+   "--white": "#ffffff"
+  },
+  "textColors": [
+   [
+    "rgb(46, 53, 50)",
+    66
+   ],
+   [
+    "rgb(255, 255, 255)",
+    12
+   ],
+   [
+    "rgb(26, 74, 90)",
+    7
+   ],
+   [
+    "rgb(209, 73, 91)",
+    4
+   ],
+   [
+    "rgb(247, 160, 114)",
+    3
+   ],
+   [
+    "rgb(255, 215, 0)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    12
+   ],
+   [
+    "rgb(26, 74, 90)",
+    2
+   ],
+   [
+    "rgb(209, 73, 91)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.95)",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.1)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Segoe UI 700",
+    45
+   ],
+   [
+    "Segoe UI 400",
+    40
+   ],
+   [
+    "Segoe UI 600",
+    8
+   ],
+   [
+    "Arial 600",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "17.6px",
+    63
+   ],
+   [
+    "14px",
+    8
+   ],
+   [
+    "40px",
+    8
+   ],
+   [
+    "16px",
+    6
+   ],
+   [
+    "48px",
+    4
+   ],
+   [
+    "18.72px",
+    3
+   ],
+   [
+    "19.2px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "15px",
+    9
+   ],
+   [
+    "8px",
+    6
+   ],
+   [
+    "10px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.05) 0px 10px 20px 0px",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 15px 30px 0px",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 4px 20px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Davideparere.com",
+  "lang": "en",
+  "description": "",
+  "h1": [],
+  "nav": [
+   "ABOUT",
+   "SERVICES",
+   "REVIEWS",
+   "STATISTICS",
+   "PRIVACY POLICY",
+   "DISCLAIMER",
+   "CONTACT",
+   "UNSUBSCRIBE"
+  ]
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 15,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 9908,
+ "mobilePageHeight": 16627,
+ "mobileOverflowX": false
+}

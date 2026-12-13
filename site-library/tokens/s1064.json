@@ -1,0 +1,191 @@
+{
+ "id": "s1064",
+ "url": "http://newenham.com.au",
+ "capturedAt": "2026-12-11T05:50:51.930Z",
+ "finalUrl": "https://newenham.com.au/",
+ "tokens": {
+  "title": "Newenham Adelaide Hills",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--primary-color": "#414042",
+   "--green-color": "#455c59",
+   "--purple-color": "#403845",
+   "--offwhite-color": "#f5efe0",
+   "--grey-color": "#edf0ee",
+   "--brown-color": "#a99c95",
+   "--swiper-theme-color": "#007aff"
+  },
+  "textColors": [
+   [
+    "rgb(69, 92, 89)",
+    60
+   ],
+   [
+    "rgb(245, 239, 224)",
+    46
+   ],
+   [
+    "rgb(255, 255, 255)",
+    22
+   ],
+   [
+    "rgb(0, 0, 238)",
+    16
+   ],
+   [
+    "rgb(65, 64, 66)",
+    5
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(64, 56, 69)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(245, 239, 224)",
+    13
+   ],
+   [
+    "rgba(0, 0, 0, 0.8)",
+    6
+   ],
+   [
+    "rgb(65, 64, 66)",
+    5
+   ],
+   [
+    "rgb(255, 255, 255)",
+    5
+   ],
+   [
+    "rgb(169, 156, 149)",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.7)",
+    1
+   ],
+   [
+    "rgb(69, 92, 89)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "area-normal 700",
+    72
+   ],
+   [
+    "area-normal 400",
+    50
+   ],
+   [
+    "ivypresto-display 300",
+    17
+   ],
+   [
+    "area-normal 500",
+    11
+   ],
+   [
+    "area-normal 800",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    61
+   ],
+   [
+    "19.2px",
+    55
+   ],
+   [
+    "18px",
+    16
+   ],
+   [
+    "57.6px",
+    9
+   ],
+   [
+    "48px",
+    7
+   ],
+   [
+    "15px",
+    3
+   ],
+   [
+    "192px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    19
+   ],
+   [
+    "2px",
+    11
+   ],
+   [
+    "8px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.1) 0px 2px 4px -2px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Newenham Adelaide Hills",
+  "lang": "en",
+  "description": "Bigger blocks and beautiful surrounds are just the beginning at Newenham Adelaide Hills – Premium land now selling.",
+  "h1": [
+   "Life in flow"
+  ],
+  "nav": [
+   "Home",
+   "About Us",
+   "Lifestyle",
+   "Masterplan",
+   "Neighbourhoods",
+   "Now Selling",
+   "Land For Sale",
+   "House & Land Packages",
+   "Construction Updates",
+   "Design Essentials",
+   "Stories",
+   "Enquire",
+   "Book site tour",
+   "Contact"
+  ]
+ },
+ "fontsLoaded": [
+  "ivypresto-display 300 italic",
+  "area-normal 700",
+  "area-normal 400",
+  "area-normal 800"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 10101,
+ "mobilePageHeight": 11089,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,222 @@
+{
+ "id": "s0971",
+ "url": "https://iventions.com",
+ "capturedAt": "2026-12-11T05:48:36.678Z",
+ "finalUrl": "https://iventions.com/",
+ "tokens": {
+  "title": "International Event Agency | Events, Exhibits & Sports | Iventions",
+  "body": "rgb(243, 239, 235)",
+  "cssVars": {
+   "--easeOutQuart": "cubic-bezier(0.165,0.84,0.44,1)",
+   "--easeInOutQuart": "cubic-bezier(0.76,0,0.24,1)",
+   "--easeInQuart": "cubic-bezier(0.895,0.03,0.685,0.22)",
+   "--easeOutQuad": "cubic-bezier(0.5,1,0.89,1)",
+   "--easeInOutQuad": "cubic-bezier(0.45,0,0.55,1)",
+   "--easeOutCubic": "cubic-bezier(0.33,1,0.68,1)",
+   "--easeInOutCubic": "cubic-bezier(0.65,0,0.35,1)",
+   "--black": "#000",
+   "--primary-black": "#1e1e1e",
+   "--black-20": "rgba(30,30,30,0.2)",
+   "--black-40": "rgba(30,30,30,0.4)",
+   "--black-60": "rgba(30,30,30,0.6)",
+   "--white": "#fff",
+   "--primary-white": "#f3efeb",
+   "--primary-yellow": "#e0ff98",
+   "--primary-purple": "#8072ff",
+   "--purple": "#9c93e8",
+   "--primary-purple-50": "#ddd9ff80",
+   "--primary-pink": "#bfb8ff",
+   "--primary-blue": "#d1f3f5",
+   "--primary-orange": "#ffddc4",
+   "--primary-yellow-light": "#f7ffdc",
+   "--header-menu-text-color": "#141415",
+   "--header-project-text-color": "#404040",
+   "--about-talent-text-color": "rgba(30,30,30,0.2)",
+   "--article-text-color": "rgba(2,2,2,0.7)"
+  },
+  "textColors": [
+   [
+    "rgb(30, 30, 30)",
+    129
+   ],
+   [
+    "rgb(224, 255, 152)",
+    77
+   ],
+   [
+    "rgb(255, 255, 255)",
+    38
+   ],
+   [
+    "rgb(243, 239, 235)",
+    31
+   ],
+   [
+    "rgb(16, 20, 23)",
+    8
+   ],
+   [
+    "rgb(20, 20, 21)",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    12
+   ],
+   [
+    "rgb(224, 255, 152)",
+    9
+   ],
+   [
+    "rgb(30, 30, 30)",
+    5
+   ],
+   [
+    "rgb(20, 20, 20)",
+    4
+   ],
+   [
+    "rgba(229, 226, 255, 0.2)",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.32)",
+    2
+   ],
+   [
+    "rgb(156, 147, 232)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Soehne 500",
+    216
+   ],
+   [
+    "Soehne 300",
+    29
+   ],
+   [
+    "ABCArizonaMix 300",
+    12
+   ],
+   [
+    "ABCArizonaMix 400",
+    11
+   ],
+   [
+    "Soehne 400",
+    10
+   ],
+   [
+    "ABCArizonaMix 500",
+    6
+   ],
+   [
+    "Soehne 600",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "120px",
+    155
+   ],
+   [
+    "60px",
+    38
+   ],
+   [
+    "18px",
+    24
+   ],
+   [
+    "27px",
+    20
+   ],
+   [
+    "36px",
+    18
+   ],
+   [
+    "9px",
+    17
+   ],
+   [
+    "10.5px",
+    8
+   ],
+   [
+    "13.5px",
+    8
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    20
+   ],
+   [
+    "50%",
+    9
+   ],
+   [
+    "30px",
+    8
+   ],
+   [
+    "0px 0px 18px",
+    1
+   ],
+   [
+    "0px 0px 0px 18px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "International Event Agency | Events, Exhibits & Sports | Iventions",
+  "lang": "en",
+  "description": "Looking for an international event agency? One partner for events, exhibitions, congresses and sports experiences worldwide. Reach out.",
+  "h1": [
+   "Step into\nthe Spotlight"
+  ],
+  "nav": [
+   "About",
+   "Events",
+   "Exhibits",
+   "Congresses",
+   "Sports",
+   "Projects",
+   "Insights",
+   "Contact"
+  ]
+ },
+ "fontsLoaded": [
+  "ABCArizonaMix 300",
+  "Soehne 400",
+  "Soehne 300"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 15015,
+ "mobilePageHeight": 12963,
+ "mobileOverflowX": false
+}

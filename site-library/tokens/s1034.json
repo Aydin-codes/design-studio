@@ -1,0 +1,130 @@
+{
+ "id": "s1034",
+ "url": "https://verointernational.com",
+ "capturedAt": "2026-12-11T05:50:09.601Z",
+ "finalUrl": "https://verointernational.com/",
+ "tokens": {
+  "title": "Vero International – Vero International s.r.l.",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(52, 52, 52)",
+    36
+   ],
+   [
+    "rgb(255, 255, 255)",
+    34
+   ],
+   [
+    "rgb(81, 225, 164)",
+    1
+   ],
+   [
+    "rgb(114, 114, 113)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(247, 247, 247)",
+    47
+   ],
+   [
+    "rgb(255, 255, 255)",
+    24
+   ],
+   [
+    "",
+    4
+   ],
+   [
+    "rgb(52, 52, 52)",
+    2
+   ],
+   [
+    "rgb(114, 114, 113)",
+    1
+   ],
+   [
+    "rgb(81, 225, 164)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Neue Haas Unica 700",
+    70
+   ],
+   [
+    "Neue Haas Unica 400",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14.256px",
+    58
+   ],
+   [
+    "29.952px",
+    12
+   ],
+   [
+    "72px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    4
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(255, 255, 255) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Vero International – Vero International s.r.l.",
+  "lang": "en",
+  "description": "Vero creates furniture and objects that arise from Italian know-how with the aim of transforming homes into contemporary places.",
+  "h1": [],
+  "nav": [
+   "Account",
+   "Account",
+   "Products",
+   "About",
+   "Journal",
+   "Instagram",
+   "Instagram",
+   "Facebook",
+   "LinkedIn",
+   "YouTube",
+   "Shipping",
+   "Returns",
+   "Terms and conditions",
+   "Privacy policy"
+  ]
+ },
+ "fontsLoaded": [
+  "Neue Haas Unica 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 2,
+  "libs": []
+ },
+ "pageHeight": 3408,
+ "mobilePageHeight": 4661,
+ "mobileOverflowX": false
+}

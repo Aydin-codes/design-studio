@@ -1,0 +1,114 @@
+{
+ "id": "s0796",
+ "url": "http://www.kuum.jp",
+ "capturedAt": "2026-12-11T05:44:34.294Z",
+ "finalUrl": "http://www.kuum.jp/",
+ "tokens": {
+  "title": "kuum.jp - 売り出し中のドメイン名です",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(21, 150, 197)",
+    8
+   ],
+   [
+    "rgb(47, 50, 48)",
+    5
+   ],
+   [
+    "rgb(40, 40, 40)",
+    4
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(23, 64, 152)",
+    1
+   ],
+   [
+    "rgb(0, 0, 238)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    8
+   ],
+   [
+    "rgb(247, 104, 52)",
+    2
+   ],
+   [
+    "rgb(224, 247, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Arial 700",
+    11
+   ],
+   [
+    "Arial 400",
+    10
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    13
+   ],
+   [
+    "16px",
+    4
+   ],
+   [
+    "20px",
+    2
+   ],
+   [
+    "40px",
+    1
+   ],
+   [
+    "12px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "5px",
+    6
+   ],
+   [
+    "8px",
+    4
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "kuum.jp - 売り出し中のドメイン名です",
+  "lang": "",
+  "description": "",
+  "h1": [
+   "kuum.jpは売り出し中です"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 1612,
+ "mobilePageHeight": 3333,
+ "mobileOverflowX": false
+}

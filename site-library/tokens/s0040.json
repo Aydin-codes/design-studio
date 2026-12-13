@@ -1,0 +1,228 @@
+{
+ "id": "s0040",
+ "url": "https://rig.ai",
+ "capturedAt": "2026-12-11T05:25:15.669Z",
+ "finalUrl": "https://rig.ai/",
+ "tokens": {
+  "title": "Rig | Defend Your Apps Against AI Agents and Swarms",
+  "body": "rgb(21, 30, 29)",
+  "cssVars": {
+   "--ink": "#151e1d",
+   "--ink-deep": "#0a0a0a",
+   "--ide-bg": "#101214",
+   "--ide-bar": "#171a1e",
+   "--ide-panel": "#15181b",
+   "--ide-card": "#1c2026",
+   "--ide-border": "#363a3e",
+   "--paper": "#dedad1",
+   "--paper-hi": "#f0ede6",
+   "--paper-75": "rgba(240, 237, 230, 0.75)",
+   "--paper-55": "rgba(240, 237, 230, 0.55)",
+   "--paper-35": "rgba(240, 237, 230, 0.35)",
+   "--paper-18": "rgba(240, 237, 230, 0.18)",
+   "--paper-12": "rgba(240, 237, 230, 0.12)",
+   "--paper-06": "rgba(240, 237, 230, 0.06)",
+   "--paper-04": "rgba(240, 237, 230, 0.04)",
+   "--primary": "#2981e0",
+   "--primary-dim": "rgba(41, 129, 224, 0.18)",
+   "--secondary": "#cc8f33",
+   "--secondary-dim": "rgba(204, 143, 51, 0.16)",
+   "--danger": "#ed462d",
+   "--danger-dim": "rgba(237, 70, 45, 0.15)",
+   "--green": "#67d589",
+   "--green-dim": "rgba(103, 213, 137, 0.13)",
+   "--twin": "#c4b2ec",
+   "--twin-dim": "rgba(196, 178, 236, 0.15)",
+   "--chamfer": "13px",
+   "--chamfer-sm": "9px",
+   "--display": "\"Avenir Next\", \"Helvetica Neue\", Inter, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+   "--sans": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Inter, Roboto, Helvetica, Arial, sans-serif",
+   "--mono": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", monospace"
+  },
+  "textColors": [
+   [
+    "rgb(240, 237, 230)",
+    42
+   ],
+   [
+    "rgba(240, 237, 230, 0.55)",
+    38
+   ],
+   [
+    "rgb(222, 218, 209)",
+    34
+   ],
+   [
+    "rgba(240, 237, 230, 0.35)",
+    21
+   ],
+   [
+    "rgb(103, 213, 137)",
+    12
+   ],
+   [
+    "rgba(240, 237, 230, 0.75)",
+    10
+   ],
+   [
+    "rgba(10, 10, 10, 0.78)",
+    6
+   ],
+   [
+    "rgb(237, 70, 45)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(240, 237, 230, 0.04)",
+    37
+   ],
+   [
+    "rgb(16, 18, 20)",
+    17
+   ],
+   [
+    "rgb(41, 129, 224)",
+    4
+   ],
+   [
+    "rgba(10, 10, 10, 0.88)",
+    4
+   ],
+   [
+    "rgb(103, 213, 137)",
+    4
+   ],
+   [
+    "rgba(10, 10, 10, 0.85)",
+    4
+   ],
+   [
+    "rgba(240, 237, 230, 0.12)",
+    3
+   ],
+   [
+    "rgb(21, 30, 29)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "ui-monospace 700",
+    86
+   ],
+   [
+    "ui-monospace 400",
+    41
+   ],
+   [
+    "ui-monospace 800",
+    38
+   ],
+   [
+    "-apple-system 400",
+    15
+   ],
+   [
+    "Avenir Next 700",
+    9
+   ],
+   [
+    "-apple-system 600",
+    3
+   ],
+   [
+    "monospace 400",
+    2
+   ],
+   [
+    "-apple-system 500",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "11px",
+    80
+   ],
+   [
+    "10.5px",
+    20
+   ],
+   [
+    "12.5px",
+    13
+   ],
+   [
+    "12px",
+    12
+   ],
+   [
+    "9px",
+    12
+   ],
+   [
+    "19px",
+    9
+   ],
+   [
+    "11.5px",
+    9
+   ],
+   [
+    "10px",
+    8
+   ],
+   [
+    "13px",
+    6
+   ],
+   [
+    "18px",
+    5
+   ]
+  ],
+  "radii": [],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.35) 0px 18px 48px 0px",
+    4
+   ],
+   [
+    "rgb(237, 70, 45) 0px 2px 0px 0px inset",
+    1
+   ],
+   [
+    "rgb(103, 213, 137) 0px 2px 0px 0px inset",
+    1
+   ],
+   [
+    "rgb(41, 129, 224) 0px 2px 0px 0px inset",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Rig | Defend Your Apps Against AI Agents and Swarms",
+  "lang": "en",
+  "description": "Rig sits in front of your APIs and stops AI-driven attacks as they happen, from outside attackers or your own internal agents. Watch it live: can an AI agent rob this app?",
+  "h1": [
+   "Defend your apps against AI agents and swarms."
+  ],
+  "nav": [
+   "BOOK A CALL"
+  ]
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 1314,
+ "mobilePageHeight": 2670,
+ "mobileOverflowX": false
+}

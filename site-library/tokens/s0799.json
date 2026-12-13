@@ -1,0 +1,206 @@
+{
+ "id": "s0799",
+ "url": "https://lepuzz.com",
+ "capturedAt": "2026-12-11T05:44:35.799Z",
+ "finalUrl": "https://lepuzz.com/",
+ "tokens": {
+  "title": "Le Puzz - Jigsaw Puzzles",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--junipOutlineColor": "#637381",
+   "--junipPrimaryColor": "#ffd931",
+   "--junipButtonColor": "#ffd931",
+   "--junipButtonOutlineColor": "#ffd93180",
+   "--junipStarColor": "#ffd931",
+   "--junipButtonTextColor": "#000",
+   "--junipBorderColor": "rgba(0, 0, 0, 0.08)"
+  },
+  "textColors": [
+   [
+    "rgb(35, 31, 32)",
+    298
+   ],
+   [
+    "rgb(0, 0, 0)",
+    88
+   ],
+   [
+    "rgb(255, 217, 49)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 217, 49)",
+    70
+   ],
+   [
+    "rgb(200, 203, 205)",
+    12
+   ],
+   [
+    "rgb(35, 31, 32)",
+    3
+   ],
+   [
+    "rgb(166, 168, 170)",
+    3
+   ],
+   [
+    "rgba(35, 31, 32, 0.3)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Helvetica Neue 400",
+    231
+   ],
+   [
+    "Times Now 400",
+    72
+   ],
+   [
+    "Helvetica 400",
+    45
+   ],
+   [
+    "Helvetica 100",
+    21
+   ],
+   [
+    "Helvetica 300",
+    12
+   ],
+   [
+    "Times New Roman 400",
+    3
+   ],
+   [
+    "Times Now 100",
+    3
+   ],
+   [
+    "Helvetica Neue 100",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "11px",
+    261
+   ],
+   [
+    "16px",
+    86
+   ],
+   [
+    "40px",
+    12
+   ],
+   [
+    "13px",
+    7
+   ],
+   [
+    "23px",
+    7
+   ],
+   [
+    "27px",
+    5
+   ],
+   [
+    "14px",
+    4
+   ],
+   [
+    "20px",
+    2
+   ],
+   [
+    "22px",
+    1
+   ],
+   [
+    "47px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    58
+   ],
+   [
+    "10px",
+    14
+   ],
+   [
+    "100px",
+    7
+   ],
+   [
+    "25px",
+    5
+   ],
+   [
+    "55px",
+    4
+   ],
+   [
+    "35px",
+    2
+   ],
+   [
+    "11px",
+    1
+   ],
+   [
+    "40px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Le Puzz - Jigsaw Puzzles",
+  "lang": "en",
+  "description": "We’re Le Puzz and we love jigsaw puzzles! We collect them, we do them with friends and family, we give them away and trade them when we’re finished. We especially love collecting vintage puzzles from the 60s, 70s and 80s with an odd sense of humor.",
+  "h1": [
+   "Welcome to the Wonderfully Whimsical Weirdo Wigsaw Wuzzle Wumpany.\nYou're gonna love it to pieces."
+  ],
+  "nav": [
+   "Shop All",
+   "Merch",
+   "Gift Card",
+   "Store Locator",
+   "Bits + Pieces",
+   "About",
+   "Sign in",
+   "FAQ",
+   "Contact",
+   "Shop All",
+   "Merch",
+   "Gift Card",
+   "Store Locator",
+   "Bits + Pieces"
+  ]
+ },
+ "fontsLoaded": [
+  "Times Now 300",
+  "Times Now 300 italic",
+  "Helvetica Neue 300",
+  "Helvetica 300"
+ ],
+ "motionHints": {
+  "runningAnimations": 4,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 12413,
+ "mobilePageHeight": 17549,
+ "mobileOverflowX": false
+}

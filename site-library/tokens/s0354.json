@@ -1,0 +1,127 @@
+{
+ "id": "s0354",
+ "url": "https://www.minwookshin.com",
+ "capturedAt": "2026-12-11T05:34:34.881Z",
+ "finalUrl": "https://www.minwookshin.com/",
+ "tokens": {
+  "title": "Minwook Shin",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--lightningcss-light": "initial",
+   "--lightningcss-dark": "",
+   "--bg-base": "#fff",
+   "--text-primary": "#0d0d0d",
+   "--text-muted": "#737373",
+   "--text-underline-muted": "#737373",
+   "--selection-bg": "#0d0d0d1a",
+   "--control-hover-background": "#f9f9f9",
+   "--control-active-background": "#f9f9f9",
+   "--device-stage-fill": "#f1f1f1",
+   "--demo-stage-background": "var(--device-stage-fill)",
+   "--device-frame-fill": "linear-gradient(150deg, #ffffffa3, #ffffff6b 48%, #ffffff47)",
+   "--font-sans": "\"Inter\", system-ui, -apple-system, sans-serif",
+   "--font-mono": "\"Geist Mono\", \"SF Mono\", SFMono-Regular, Menlo, Monaco, Consolas, monospace",
+   "--type-0": "15px",
+   "--leading-body": "1.4667",
+   "--leading-heading": "1.16",
+   "--measure": "65ch",
+   "--space-1": ".5rem",
+   "--space-3": "1.5rem",
+   "--space-4": "2rem",
+   "--space-5": "2.5rem",
+   "--space-6": "3rem",
+   "--document-column": "640px",
+   "--md-primary": "#737373",
+   "--md-shape-sm": "4px",
+   "--motion-duration-fast": ".18s",
+   "--motion-duration-base": ".25s",
+   "--motion-ease-standard": "cubic-bezier(.22, 1, .36, 1)",
+   "--cursor-rest": "#1c202829",
+   "--cursor-interactive": "#1c20281a",
+   "--cursor-pressed": "#1c202838"
+  },
+  "textColors": [
+   [
+    "rgb(17, 17, 17)",
+    80
+   ],
+   [
+    "rgba(0, 0, 0, 0.4)",
+    25
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    3
+   ],
+   [
+    "rgb(253, 253, 252)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 460",
+    103
+   ],
+   [
+    "Inter 500",
+    1
+   ],
+   [
+    "Inter 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    105
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    3
+   ],
+   [
+    "4px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.04) 0px 3px 12px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Minwook Shin",
+  "lang": "en",
+  "description": "Minwook Shin is a founder and design engineer in Pooler, Georgia. His product design work spans websites, native apps, design systems, and interactive prototypes.",
+  "h1": [
+   "Minwook Shin"
+  ],
+  "nav": [
+   "Minwook Shin",
+   "LinkedIn",
+   "X",
+   "Instagram"
+  ]
+ },
+ "fontsLoaded": [
+  "Inter 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 1020,
+ "mobilePageHeight": 1132,
+ "mobileOverflowX": false
+}

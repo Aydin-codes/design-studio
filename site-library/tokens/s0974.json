@@ -1,0 +1,189 @@
+{
+ "id": "s0974",
+ "url": "http://marvinkuehner.com",
+ "capturedAt": "2026-12-11T05:48:48.558Z",
+ "finalUrl": "https://vimeo.com/marvinkuehner",
+ "tokens": {
+  "title": "Marvin Kuehner",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    69
+   ],
+   [
+    "rgb(0, 0, 0)",
+    39
+   ],
+   [
+    "rgb(104, 114, 124)",
+    14
+   ],
+   [
+    "rgb(14, 18, 22)",
+    6
+   ],
+   [
+    "rgb(228, 233, 239)",
+    4
+   ],
+   [
+    "rgb(249, 250, 251)",
+    2
+   ],
+   [
+    "rgb(61, 71, 81)",
+    1
+   ],
+   [
+    "rgb(151, 161, 173)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(246, 248, 250)",
+    13
+   ],
+   [
+    "rgb(104, 114, 124)",
+    12
+   ],
+   [
+    "rgb(255, 255, 255)",
+    7
+   ],
+   [
+    "rgba(26, 54, 93, 0.08)",
+    3
+   ],
+   [
+    "rgb(14, 18, 22)",
+    2
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "rgb(3, 193, 235)",
+    1
+   ],
+   [
+    "rgb(196, 244, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "ABCRepro-Regular 400",
+    51
+   ],
+   [
+    "ABCRepro-Regular 350",
+    39
+   ],
+   [
+    "ABCRepro-Medium 500",
+    27
+   ],
+   [
+    "Helvetica Neue 400",
+    14
+   ],
+   [
+    "ABCRepro-Medium 400",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    51
+   ],
+   [
+    "12px",
+    51
+   ],
+   [
+    "14px",
+    33
+   ],
+   [
+    "24px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    35
+   ],
+   [
+    "16px",
+    29
+   ],
+   [
+    "4px",
+    14
+   ],
+   [
+    "100%",
+    7
+   ],
+   [
+    "50%",
+    2
+   ],
+   [
+    "8px",
+    2
+   ],
+   [
+    "6px",
+    2
+   ],
+   [
+    "",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.15) 0px 2px 8px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Marvin Kuehner",
+  "lang": "en",
+  "description": "Marvin Kuehner is a member of Vimeo, the home for high quality videos and the people who love them.",
+  "h1": [
+   "Marvin Kuehner"
+  ],
+  "nav": [
+   "Pricing",
+   "Join"
+  ]
+ },
+ "fontsLoaded": [
+  "ABCRepro-Medium 500",
+  "ABCRepro-Regular 350"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 6,
+  "libs": []
+ },
+ "pageHeight": 2168,
+ "mobilePageHeight": 4161,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,156 @@
+{
+ "id": "s0764",
+ "url": "https://chylak.com",
+ "capturedAt": "2026-12-11T05:43:50.683Z",
+ "finalUrl": "https://chylak.com/us/en/",
+ "tokens": {
+  "title": "Chylak",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--top-promo-height": "0px",
+   "--top-promo-offset": "0px"
+  },
+  "textColors": [
+   [
+    "rgb(17, 17, 17)",
+    350
+   ],
+   [
+    "rgb(0, 0, 0)",
+    27
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    48
+   ],
+   [
+    "rgb(17, 17, 17)",
+    4
+   ],
+   [
+    "rgb(243, 243, 243)",
+    1
+   ],
+   [
+    "",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.3)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "europa 400",
+    210
+   ],
+   [
+    "adobe-caslon-pro 400",
+    127
+   ],
+   [
+    "Arial 400",
+    27
+   ],
+   [
+    "big-caslon-fb 400",
+    15
+   ]
+  ],
+  "fontSizes": [
+   [
+    "10px",
+    117
+   ],
+   [
+    "18px",
+    96
+   ],
+   [
+    "11px",
+    87
+   ],
+   [
+    "13.3333px",
+    27
+   ],
+   [
+    "16px",
+    25
+   ],
+   [
+    "44px",
+    10
+   ],
+   [
+    "14px",
+    7
+   ],
+   [
+    "12px",
+    3
+   ],
+   [
+    "32px",
+    3
+   ],
+   [
+    "13px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(204, 204, 204) 0px -1px 0px 0px inset",
+    1
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Chylak",
+  "lang": "en",
+  "description": "Handbags made from the highest quality Italian leather. The designs combine different textures, patterns, and shades.",
+  "h1": [
+   "Chylak — handbags, shoes and jewellery"
+  ],
+  "nav": [
+   "CHYLAK",
+   "TOGGLE\nMENU",
+   "BAG"
+  ]
+ },
+ "fontsLoaded": [
+  "adobe-caslon-pro 400",
+  "adobe-caslon-pro 400 italic",
+  "europa 400",
+  "big-caslon-fb 400",
+  "big-caslon-fb 400 italic"
+ ],
+ "motionHints": {
+  "runningAnimations": 6,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 18111,
+ "mobilePageHeight": 15805,
+ "mobileOverflowX": false
+}

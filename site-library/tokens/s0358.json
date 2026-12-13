@@ -1,0 +1,206 @@
+{
+ "id": "s0358",
+ "url": "https://www.stellar.work",
+ "capturedAt": "2026-12-11T05:34:46.352Z",
+ "finalUrl": "https://www.stellar.work/",
+ "tokens": {
+  "title": "Stellar — Blazing fast design sprints",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    107
+   ],
+   [
+    "rgb(136, 136, 136)",
+    93
+   ],
+   [
+    "rgb(243, 243, 243)",
+    65
+   ],
+   [
+    "rgb(233, 233, 233)",
+    46
+   ],
+   [
+    "rgb(158, 158, 158)",
+    8
+   ],
+   [
+    "rgb(0, 0, 0)",
+    4
+   ],
+   [
+    "rgb(104, 104, 104)",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0.8)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(23, 23, 24)",
+    88
+   ],
+   [
+    "rgb(106, 72, 242)",
+    18
+   ],
+   [
+    "rgb(242, 244, 247)",
+    18
+   ],
+   [
+    "rgb(44, 44, 46)",
+    8
+   ],
+   [
+    "rgb(255, 219, 0)",
+    6
+   ],
+   [
+    "rgb(136, 100, 242)",
+    5
+   ],
+   [
+    "rgb(0, 0, 0)",
+    4
+   ],
+   [
+    "rgb(243, 243, 243)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Neue Montreal 400",
+    282
+   ],
+   [
+    "Neue Montreal 500",
+    48
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15px",
+    107
+   ],
+   [
+    "21px",
+    71
+   ],
+   [
+    "18px",
+    55
+   ],
+   [
+    "104px",
+    43
+   ],
+   [
+    "16px",
+    24
+   ],
+   [
+    "14px",
+    12
+   ],
+   [
+    "70.4px",
+    6
+   ],
+   [
+    "10.4px",
+    4
+   ],
+   [
+    "12.8px",
+    2
+   ],
+   [
+    "72px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    110
+   ],
+   [
+    "10px",
+    64
+   ],
+   [
+    "100%",
+    37
+   ],
+   [
+    "50px",
+    11
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "4px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(255, 219, 0) 0px 0px 16px 0px",
+    3
+   ],
+   [
+    "",
+    2
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css?family=Inter:regular,500,600,700"
+  ]
+ },
+ "meta": {
+  "title": "Stellar — Blazing fast design sprints",
+  "lang": "en",
+  "description": "Stellar is a collective of designers who design brands and websites in ultra-fast, 2-week sprints.",
+  "h1": [
+   "Your brand or website, delivered at lightspeed.",
+   "Your brand or website,",
+   "delivered at lightspeed."
+  ],
+  "nav": [
+   "Tools for designers",
+   "Reserve your sprint",
+   "Login"
+  ]
+ },
+ "fontsLoaded": [
+  "Neue Montreal 400",
+  "Neue Montreal 500",
+  "Inter 400",
+  "Inter 500",
+  "Inter 600",
+  "Inter 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 98,
+  "canvas": 0,
+  "video": 1,
+  "libs": [
+   "anime"
+  ]
+ },
+ "pageHeight": 8399,
+ "mobilePageHeight": 8648,
+ "mobileOverflowX": false
+}

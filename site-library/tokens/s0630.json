@@ -1,0 +1,163 @@
+{
+ "id": "s0630",
+ "url": "http://www.bookofbeards.com/#home",
+ "capturedAt": "2026-12-11T05:40:47.416Z",
+ "finalUrl": "http://www.bookofbeards.com/#home",
+ "tokens": {
+  "title": "A Book of Beards - Justin James Muir - Stop Cancer",
+  "body": "rgb(1, 1, 1)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    42
+   ],
+   [
+    "rgb(103, 224, 225)",
+    12
+   ],
+   [
+    "rgb(0, 0, 0)",
+    8
+   ],
+   [
+    "rgb(12, 12, 12)",
+    4
+   ],
+   [
+    "rgb(170, 170, 170)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    6
+   ],
+   [
+    "rgb(103, 224, 225)",
+    3
+   ],
+   [
+    "rgb(1, 1, 1)",
+    1
+   ],
+   [
+    "rgb(12, 12, 12)",
+    1
+   ],
+   [
+    "rgb(13, 13, 13)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "ltc-bodoni-175 400",
+    40
+   ],
+   [
+    "Neuton 200",
+    12
+   ],
+   [
+    "Cardo 400",
+    10
+   ],
+   [
+    "Arial 400",
+    6
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    17
+   ],
+   [
+    "36px",
+    13
+   ],
+   [
+    "18px",
+    11
+   ],
+   [
+    "13px",
+    6
+   ],
+   [
+    "13.3333px",
+    6
+   ],
+   [
+    "64px",
+    5
+   ],
+   [
+    "11px",
+    3
+   ],
+   [
+    "49px",
+    2
+   ],
+   [
+    "20px",
+    1
+   ],
+   [
+    "10px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "30px",
+    7
+   ],
+   [
+    "120px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.5) 0px 0px 15px 0px",
+    13
+   ],
+   [
+    "rgba(0, 0, 0, 0.25) 0px 0px 5px 0px",
+    2
+   ]
+  ],
+  "fontLinks": [
+   "http://fonts.googleapis.com/css?family=Neuton:200",
+   "http://fonts.googleapis.com/css?family=Cardo:400italic"
+  ]
+ },
+ "meta": {
+  "title": "A Book of Beards - Justin James Muir - Stop Cancer",
+  "lang": "en-US",
+  "description": "",
+  "h1": [
+   "A Book of\nBEARDS\nBy Justin James Muir"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Neuton 200",
+  "Cardo 400 italic",
+  "ltc-bodoni-175 400 italic",
+  "ltc-bodoni-175 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 9417,
+ "mobileOverflowX": false
+}

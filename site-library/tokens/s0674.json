@@ -1,0 +1,152 @@
+{
+ "id": "s0674",
+ "url": "http://www.thecuppingroom.com.au",
+ "capturedAt": "2026-12-11T05:41:45.056Z",
+ "finalUrl": "https://www.thecuppingroom.com.au/",
+ "tokens": {
+  "title": "The Cupping Room | Brunch Cafe Canberra | Coffee Near Me | Cafe Near Me | Brunch Near Me | Breakfast Canberra | Brunch Canberra | Coffee House | Takeaway Coffee Canberra",
+  "body": "rgb(245, 241, 233)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(149, 64, 32)",
+    40
+   ],
+   [
+    "rgb(0, 0, 0)",
+    15
+   ],
+   [
+    "rgb(255, 255, 255)",
+    8
+   ],
+   [
+    "rgb(245, 241, 233)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(149, 64, 32)",
+    12
+   ],
+   [
+    "rgb(245, 241, 233)",
+    9
+   ],
+   [
+    "rgba(0, 0, 0, 0.5)",
+    9
+   ]
+  ],
+  "fonts": [
+   [
+    "Epilogue 400",
+    35
+   ],
+   [
+    "Quincy 400",
+    25
+   ],
+   [
+    "Helvetica Neue 400",
+    3
+   ],
+   [
+    "sans-serif 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    32
+   ],
+   [
+    "24px",
+    22
+   ],
+   [
+    "14.272px",
+    2
+   ],
+   [
+    "10px",
+    1
+   ],
+   [
+    "45.16px",
+    1
+   ],
+   [
+    "38px",
+    1
+   ],
+   [
+    "47.6px",
+    1
+   ],
+   [
+    "89px",
+    1
+   ],
+   [
+    "45.5px",
+    1
+   ],
+   [
+    "77.4px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "300px",
+    3
+   ],
+   [
+    "50%",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "The Cupping Room | Brunch Cafe Canberra | Coffee Near Me | Cafe Near Me | Brunch Near Me | Breakfast Canberra | Brunch Canberra | Coffee House | Takeaway Coffee Canberra",
+  "lang": "en-AU",
+  "description": "",
+  "h1": [
+   "Welcome to The Cupping Room"
+  ],
+  "nav": [
+   "SKIP TO CONTENT",
+   "Battle of the Drinks",
+   "Home",
+   "About",
+   "Menu",
+   "Gift Cards",
+   "Our Coffee",
+   "What's On",
+   "Careers",
+   "Gallery",
+   "Contact",
+   "Order Online",
+   "RESERVATIONS",
+   "reservations"
+  ]
+ },
+ "fontsLoaded": [
+  "Epilogue 400",
+  "Quincy normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 5378,
+ "mobilePageHeight": 6363,
+ "mobileOverflowX": true
+}

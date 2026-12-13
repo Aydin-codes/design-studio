@@ -1,0 +1,231 @@
+{
+ "id": "s0261",
+ "url": "https://gusta.studio",
+ "capturedAt": "2026-12-11T05:32:16.989Z",
+ "finalUrl": "https://gusta.studio/",
+ "tokens": {
+  "title": "Gusta – Digital design studio in Valencia",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(8, 10, 12)",
+    61
+   ],
+   [
+    "rgb(255, 255, 255)",
+    47
+   ],
+   [
+    "rgb(145, 148, 143)",
+    12
+   ],
+   [
+    "rgb(113, 116, 112)",
+    4
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(102, 102, 102)",
+    1
+   ],
+   [
+    "rgb(11, 165, 189)",
+    1
+   ],
+   [
+    "rgb(80, 84, 81)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    22
+   ],
+   [
+    "rgba(40, 42, 40, 0.18)",
+    12
+   ],
+   [
+    "rgb(8, 10, 12)",
+    5
+   ],
+   [
+    "rgb(171, 232, 232)",
+    4
+   ],
+   [
+    "rgb(252, 193, 19)",
+    4
+   ],
+   [
+    "rgb(221, 196, 196)",
+    3
+   ],
+   [
+    "rgb(36, 61, 102)",
+    3
+   ],
+   [
+    "rgb(212, 198, 186)",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "Universal Sans Display 538 500",
+    73
+   ],
+   [
+    "Universal Sans Display 385 400",
+    46
+   ],
+   [
+    "Universal Sans Display 538 400",
+    10
+   ],
+   [
+    "Universal Sans Display 693 700",
+    3
+   ],
+   [
+    "sans-serif 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "20px",
+    38
+   ],
+   [
+    "128px",
+    28
+   ],
+   [
+    "60px",
+    19
+   ],
+   [
+    "14px",
+    15
+   ],
+   [
+    "22px",
+    12
+   ],
+   [
+    "23px",
+    6
+   ],
+   [
+    "26px",
+    5
+   ],
+   [
+    "44px",
+    4
+   ],
+   [
+    "18px",
+    3
+   ],
+   [
+    "40px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    25
+   ],
+   [
+    "31px",
+    24
+   ],
+   [
+    "12px",
+    15
+   ],
+   [
+    "23px",
+    14
+   ],
+   [
+    "72px",
+    13
+   ],
+   [
+    "153px",
+    6
+   ],
+   [
+    "48px",
+    6
+   ],
+   [
+    "121px",
+    6
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.23) 0px 0.629214px 1.25843px 0px",
+    18
+   ],
+   [
+    "rgba(0, 0, 0, 0.03) 0px 1px 3px 0px, rgba(0, 0, 0, 0.05) 0px 2px 2px 0px, rgba(0, 0, 0, 0.05) 0px 5px 10px 0px, rgba(0, 0, 0, 0.08) 0px 12px 31px 0px",
+    9
+   ],
+   [
+    "rgba(0, 0, 0, 0.08) 0px 2px 4px 0px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.gstatic.com/"
+  ]
+ },
+ "meta": {
+  "title": "Gusta – Digital design studio in Valencia",
+  "lang": "en",
+  "description": "Gusta is a design studio rooted in craft, curiosity, and care. We design products, brands, and websites that people love, helping ambitious businesses thrive.",
+  "h1": [
+   "Forward through digital design",
+   "”"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Universal Sans Display 538 500",
+  "Universal Sans Display 385 400",
+  "Universal Sans Display 385 normal",
+  "Universal Sans Display 538 normal",
+  "Universal Sans Display 693 700",
+  "Universal Sans Display 538 Placeholder normal",
+  "Universal Sans Display 385 Placeholder normal",
+  "Universal Sans Display 693 Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 36,
+  "libs": []
+ },
+ "pageHeight": 10339,
+ "mobilePageHeight": 10296,
+ "mobileOverflowX": false
+}

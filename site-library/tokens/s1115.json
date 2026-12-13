@@ -1,0 +1,258 @@
+{
+ "id": "s1115",
+ "url": "https://www.vaishaliayurveda.com",
+ "capturedAt": "2026-12-11T05:52:07.158Z",
+ "finalUrl": "https://www.vaishaliayurveda.com/",
+ "tokens": {
+  "title": "Vaidya Vaishali - Ancient wisdom for lasting vitality",
+  "body": "rgb(233, 227, 225)",
+  "cssVars": {
+   "--background": "#e9e3e1",
+   "--brown": "#604d47",
+   "--color-scheme-1--text<deleted|relume-variable-color-scheme-1-text>": "var(--_primitives---colors--neutral-darkest)",
+   "--_primitives---colors--neutral-darkest": "black",
+   "--_primitives---colors--white": "#fff",
+   "--_primitives---opacity--neutral-darkest-60": "#0009",
+   "--_ui-styles---stroke--border-width<deleted|relume-variable-border-width>": "1px",
+   "--color-scheme-1--border<deleted|relume-variable-color-scheme-1-border>": "var(--_primitives---colors--neutral-darkest)",
+   "--_ui-styles---radius--medium<deleted|relume-variable-radius-medium>": "0px",
+   "--color-scheme-1--foreground<deleted|relume-variable-color-scheme-1-foreground>": "var(--_primitives---colors--neutral-lightest)",
+   "--white-30": "#f1f1f14d",
+   "--white": "#f1f1f1",
+   "--brown-40": "#604d4766",
+   "--dark-brown": "#3a3331",
+   "--green": "#2d372b",
+   "--_primitives---colors--neutral-dark": "#444",
+   "--_primitives---colors--neutral-lighter": "#ccc",
+   "--_primitives---opacity--neutral-darkest-40": "#0006",
+   "--_primitives---colors--neutral-lightest": "#eee",
+   "--white-cream": "#f0edec",
+   "--brown-30": "#604d474d",
+   "--dark-blue": "#141937",
+   "--white-10": "#f1f1f11a",
+   "--brown-10": "#604d471a",
+   "--_primitives---colors--neutral-light": "#aaa",
+   "--_primitives---colors--neutral": "#666",
+   "--_primitives---colors--neutral-darker": "#222",
+   "--_primitives---opacity--transparent": "transparent",
+   "--_primitives---opacity--white-5": "#ffffff0d",
+   "--_primitives---opacity--white-10": "#ffffff1a",
+   "--_primitives---opacity--white-15": "#ffffff26",
+   "--_primitives---opacity--white-20": "#fff3",
+   "--_primitives---opacity--white-30": "#ffffff4d",
+   "--_primitives---opacity--white-40": "#fff6",
+   "--_primitives---opacity--white-50": "#ffffff80",
+   "--_primitives---opacity--white-60": "#fff9",
+   "--_primitives---opacity--neutral-darkest-5": "#0000000d",
+   "--_primitives---opacity--neutral-darkest-10": "#0000001a",
+   "--_primitives---opacity--neutral-darkest-15": "#00000026",
+   "--_primitives---opacity--neutral-darkest-20": "#0003",
+   "--_primitives---opacity--neutral-darkest-30": "#0000004d",
+   "--_primitives---opacity--neutral-darkest-50": "#00000080"
+  },
+  "textColors": [
+   [
+    "rgb(241, 241, 241)",
+    185
+   ],
+   [
+    "rgb(96, 77, 71)",
+    45
+   ],
+   [
+    "rgb(58, 51, 49)",
+    8
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(241, 241, 241)",
+    35
+   ],
+   [
+    "rgba(233, 227, 225, 0.2)",
+    19
+   ],
+   [
+    "rgba(0, 0, 0, 0.4)",
+    14
+   ],
+   [
+    "rgba(241, 241, 241, 0.1)",
+    10
+   ],
+   [
+    "rgb(58, 51, 49)",
+    8
+   ],
+   [
+    "rgb(240, 237, 236)",
+    6
+   ],
+   [
+    "",
+    6
+   ],
+   [
+    "rgb(96, 77, 71)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "Satoshi 400",
+    104
+   ],
+   [
+    "Satoshi 500",
+    70
+   ],
+   [
+    "Satoshi 700",
+    46
+   ],
+   [
+    "Fraunces 400",
+    12
+   ],
+   [
+    "Satoshi 300",
+    5
+   ],
+   [
+    "Fraunces 300",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14.94px",
+    77
+   ],
+   [
+    "17.928px",
+    47
+   ],
+   [
+    "22.41px",
+    36
+   ],
+   [
+    "13.446px",
+    35
+   ],
+   [
+    "44.82px",
+    11
+   ],
+   [
+    "16.434px",
+    11
+   ],
+   [
+    "74.7px",
+    7
+   ],
+   [
+    "29.88px",
+    6
+   ],
+   [
+    "11.952px",
+    5
+   ],
+   [
+    "89.64px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "50px",
+    29
+   ],
+   [
+    "11.952px",
+    26
+   ],
+   [
+    "100px",
+    13
+   ],
+   [
+    "5.976px",
+    11
+   ],
+   [
+    "10px",
+    7
+   ],
+   [
+    "",
+    6
+   ],
+   [
+    "2.988px",
+    2
+   ],
+   [
+    "8.964px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    6
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Vaidya Vaishali - Ancient wisdom for lasting vitality",
+  "lang": "en",
+  "description": "Vaidya Vaishali offers personalized Ayurvedic consultations grounded in over 12 years of clinical experience, guiding clients across the USA and Canada toward lasting balance, energy, and wellbeing.",
+  "h1": [
+   "Ancient wisdom\nfor lasting vitality"
+  ],
+  "nav": [
+   "About",
+   "Ayurvedic Approach",
+   "Areas of Focus",
+   "Work With Me",
+   "Journal",
+   "Contact",
+   "Book Consultation",
+   "Menu",
+   "Close",
+   "About",
+   "Ayurvedic Approach",
+   "Areas of Focus",
+   "Work With Me",
+   "Journal"
+  ]
+ },
+ "fontsLoaded": [
+  "Fraunces 400 italic",
+  "Fraunces 300 italic",
+  "Satoshi 500",
+  "Satoshi 300",
+  "Satoshi 400",
+  "Satoshi 400 italic",
+  "Satoshi 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 6,
+  "libs": [
+   "gsap",
+   "Lenis",
+   "ScrollTrigger",
+   "Swiper"
+  ]
+ },
+ "pageHeight": 16500,
+ "mobilePageHeight": 15159,
+ "mobileOverflowX": false
+}

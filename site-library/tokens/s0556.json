@@ -1,0 +1,282 @@
+{
+ "id": "s0556",
+ "url": "https://com.manychat.com",
+ "capturedAt": "2026-12-11T05:39:24.147Z",
+ "finalUrl": "https://com.manychat.com/",
+ "tokens": {
+  "title": "Chronically Online Magazine",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {
+   "--base--black": "black",
+   "--co--accent-1": "var(--dark--blue)",
+   "--co--accent-2": "var(--base--white)",
+   "--co--text-10": "var(--base--white-10)",
+   "--co--border-radius--m": "3.2rem",
+   "--co--bg": "var(--base--black)",
+   "--co--text": "var(--base--white)",
+   "--grey--500": "#949d94",
+   "--grey--100": "#edf2ed",
+   "--grey--200": "#d9e4d9",
+   "--grey--600": "#6e796e",
+   "--grey--900": "#313631",
+   "--base--white": "white",
+   "--text<deleted|variable-cbb99dff-a728-26df-af73-63856594e002>": "var(--base--black)",
+   "--dark--cobalt": "#3b42c4",
+   "--beyond--pink": "#fa0cf7",
+   "--base--transparent": "transparent",
+   "--beyond--orange": "#ff4b00",
+   "--dark--amethyst": "#7b34ce",
+   "--light--thistle": "#d2b6de",
+   "--dark--currant": "#bc1e5d",
+   "--light--dusk": "#e5bdbe",
+   "--dark--gold": "#c18900",
+   "--light--ecru": "#e1e090",
+   "--beyond--yellow": "#fff100",
+   "--dark--kelp": "#007232",
+   "--light--hazel": "#98e891",
+   "--beyond--green": "#00f613",
+   "--light--powder": "#96dae2",
+   "--beyond--cyan": "#00f6ff",
+   "--co--heading-animate-1": "#ffffff80",
+   "--co--heading-animate-2": "#0057ff",
+   "--_theme---text": "var(--co--text)",
+   "--co--sizes--screen-width": "40rem",
+   "--co--border-radius--l": "4.2rem",
+   "--co--sizes--padding-m": "var(--co--sizes--m)",
+   "--co--sizes--xxl": "4.8rem",
+   "--co--border-radius--s": "2rem",
+   "--co--menu--bg": "var(--co--accent-1)",
+   "--co--sizes--padding-s": "var(--co--sizes--s)",
+   "--co--bg-10": "var(--base--black-10)",
+   "--_theme---bg": "var(--co--bg)",
+   "--co--sizes--l": "2.4rem",
+   "--mc-w-ds---beyond--orange": "#ff4b00",
+   "--co--sizes--s": ".8rem",
+   "--_theme---text-10": "var(--co--text-10)",
+   "--co--sizes--xxxl": "5.6rem",
+   "--co--sizes--m": "1.6rem",
+   "--co--text-60": "var(--base--white-60)",
+   "--co--bg-90": "var(--base--black-90)",
+   "--co--bg-60": "var(--base--black-60)",
+   "--co--sizes--xl": "3.2rem",
+   "--_theme---text-90": "var(--co--text-90)",
+   "--co--sizes--xs": ".4rem",
+   "--co--text-20": "var(--base--white-20)",
+   "--dark--blue": "#0057ff",
+   "--base--white-10": "#ffffff1a",
+   "--base--black-10": "#0000001a",
+   "--base--black-5": "#0000000d",
+   "--base--black-20": "#0003",
+   "--co--bg-20": "var(--base--black-20)",
+   "--_theme---text-60": "var(--co--text-60)",
+   "--mc-w-ds---base--transparent": "transparent",
+   "--co--text-90": "var(--base--white-90)",
+   "--mc-w-ds---base--white": "white",
+   "--co--sizes--padding-l": "var(--co--sizes--l)",
+   "--co--menu--fg-open": "var(--co--bg)",
+   "--_theme---bg-90": "var(--co--bg-90)",
+   "--mc-w-ds---link": "var(--mc-w-ds---dark--cobalt)",
+   "--_test-collection---test-size": "0px",
+   "--_theme---text-20": "var(--co--text-20)",
+   "--_theme---bg-10": "var(--co--bg-10)",
+   "--_theme---bg-20": "var(--co--bg-20)",
+   "--_theme---bg-60": "var(--co--bg-60)",
+   "--mc-w-ds---accents--headline-span": "var(--mc-w-ds---dark--amethyst)",
+   "--mc-w-ds---accents--headline-span-text": "var(--mc-w-ds---base--white)",
+   "--mc-w-ds---accents--headline-span-bg": "white",
+   "--co--menu--fg": "var(--co--text)",
+   "--co--menu--bg-open": "var(--co--text)",
+   "--base--white-90": "#ffffffe6",
+   "--base--white-60": "#ffffffb0",
+   "--base--white-20": "#fff3",
+   "--base--white-5": "white",
+   "--mc-w-ds---base--black": "black",
+   "--base--black-90": "#000000e6",
+   "--base--black-60": "#0009",
+   "--mc-w-ds---beyond--pink": "#fa0cf7",
+   "--mc-w-ds---beyond--yellow": "#fff100",
+   "--mc-w-ds---beyond--green": "#00f613",
+   "--mc-w-ds---beyond--cyan": "#00f6ff",
+   "--mc-w-ds---dark--amethyst": "#7b34ce",
+   "--mc-w-ds---dark--currant": "#bc1e5d",
+   "--mc-w-ds---dark--gold": "#c18900",
+   "--mc-w-ds---dark--kelp": "#007232",
+   "--mc-w-ds---dark--cobalt": "#3b42c4",
+   "--mc-w-ds---grey--100": "#edf2ed",
+   "--mc-w-ds---grey--500": "#949d94",
+   "--mc-w-ds---grey--900": "#313631",
+   "--mc-w-ds---grey--200": "#d9e4d9",
+   "--mc-w-ds---grey--600": "#6e796e",
+   "--mc-w-ds---light--thistle": "#d2b6de",
+   "--mc-w-ds---light--dusk": "#e5bdbe",
+   "--mc-w-ds---light--ecru": "#e1e090",
+   "--mc-w-ds---light--hazel": "#98e891",
+   "--mc-w-ds---light--powder": "#96dae2",
+   "--font-size-0": "0.5625",
+   "--font-size-1": "0.625",
+   "--font-size-2": "0.5625",
+   "--font-size-3": "0.5625",
+   "--font-size-4": "0.625",
+   "--font-size-5": "0.6875",
+   "--font-size-6": "0.6875",
+   "--cobalt": "rgba(59, 66, 196, 1)",
+   "--kelp": "rgba(0, 114, 50, 1)",
+   "--gold": "rgba(193, 137, 0, 1)",
+   "--currant": "rgba(188, 30, 93, 1)",
+   "--amethyst": "rgba(123, 52, 206, 1)",
+   "--powder": "rgba(150, 218, 226, 1)",
+   "--hazel": "rgba(152, 232, 145, 1)",
+   "--ecru": "rgba(225, 224, 144, 1)",
+   "--dusk": "rgba(229, 189, 190, 1)",
+   "--thistle": "rgba(210, 182, 222, 1)",
+   "--electric--cyan": "rgba(0, 246, 255, 1)",
+   "--sharp--green": "rgba(0, 246, 19, 1)",
+   "--hyper--yellow": "rgba(255, 241, 0, 1)",
+   "--vivid--orange": "rgba(255, 75, 0, 1)",
+   "--neon--pink": "rgba(250, 12, 247, 1)",
+   "--black": "rgba(0, 0, 0, 1)",
+   "--gray": "rgba(237, 242, 237, 1)",
+   "--white": "rgba(255, 255, 255, 1)",
+   "--transparent": "rgba(0, 0, 0, 0)",
+   "--icon-s": "1.6rem",
+   "--icon-m": "2rem",
+   "--icon-l": "2.4rem"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    772
+   ],
+   [
+    "rgb(0, 0, 0)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    12
+   ],
+   [
+    "rgb(0, 87, 255)",
+    10
+   ],
+   [
+    "rgb(255, 75, 0)",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0.2)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.1)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "CoFo Sans Mono 400",
+    771
+   ],
+   [
+    "Rooftop 400",
+    6
+   ],
+   [
+    "Rooftop 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "30.6px",
+    408
+   ],
+   [
+    "15.3px",
+    146
+   ],
+   [
+    "12.6px",
+    86
+   ],
+   [
+    "16.2px",
+    70
+   ],
+   [
+    "115.2px",
+    44
+   ],
+   [
+    "13.5px",
+    21
+   ],
+   [
+    "19.8px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "28.8px",
+    138
+   ],
+   [
+    "7.2px",
+    21
+   ],
+   [
+    "18px",
+    18
+   ],
+   [
+    "50%",
+    15
+   ],
+   [
+    "37.8px",
+    14
+   ],
+   [
+    "100px",
+    8
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css?family=Inconsolata:400,700%7CJetBrains+Mono:400&subset=latin,latin-ext"
+  ]
+ },
+ "meta": {
+  "title": "Chronically Online Magazine",
+  "lang": "en",
+  "description": "Chronically Online Mag (COM) is a passion project started by the writers, artists and creators who work at Manychat.com, an automation platform focused on helping creators and social media marketers achieve their growth and money goals.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "CoFo Sans Mono 400",
+  "Rooftop 700",
+  "Rooftop 400",
+  "Inconsolata 400",
+  "Inconsolata 700",
+  "JetBrains Mono 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 24,
+  "canvas": 1,
+  "video": 0,
+  "libs": [
+   "gsap",
+   "ScrollTrigger",
+   "Swiper"
+  ]
+ },
+ "pageHeight": 14079,
+ "mobilePageHeight": 39993,
+ "mobileOverflowX": false
+}

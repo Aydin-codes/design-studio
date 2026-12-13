@@ -1,0 +1,239 @@
+{
+ "id": "s0097",
+ "url": "https://fourmula.ai",
+ "capturedAt": "2026-12-11T05:27:29.196Z",
+ "finalUrl": "https://fourmula.ai/",
+ "tokens": {
+  "title": "AI Product Generation — Fourmula.ai",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--mainbg": "#020108",
+   "--_font-family---font-family": "\"Sf Pro Display\", Arial, sans-serif",
+   "--_fonts---h1": "5.5rem",
+   "--_font-family---regular": "400",
+   "--_fonts---h2": "7.5rem",
+   "--_fonts---h3": "3.25rem",
+   "--_font-family---medium": "500",
+   "--_fonts---h4": "2.25rem",
+   "--_fonts---body-1": "1.125rem",
+   "--_fonts---body-2": "1rem",
+   "--_fonts---tag": "1.125rem",
+   "--_fonts---tag-small": "1.125rem",
+   "--_fonts---title-1": "1rem",
+   "--_fonts---title-2": ".875rem",
+   "--_fonts---small-text-1": ".75rem",
+   "--_fonts---small-text-2": ".625rem",
+   "--_fonts---body-3": "1.25rem",
+   "--_fonts---btn": "1.0625rem",
+   "--fonts-100": "white",
+   "--menu": "#272727",
+   "--menu-colors": "#fff3",
+   "--secondbg": "#111",
+   "--fonts-50": "#ffffff80",
+   "--lines": "#2a2a30",
+   "--fonts-30": "#ffffff4d",
+   "--fonts-64": "#ffffffa3",
+   "--mainbg-gradient": "#02010800",
+   "--fonts-20": "#fff3",
+   "--dots-pattern": "#1a1a1a",
+   "--_fonts---title-3": "1.5rem",
+   "--_fonts---h2-5": "4rem",
+   "--_font-family---size": "0px",
+   "--user-zoom": "1"
+  },
+  "textColors": [
+   [
+    "rgb(2, 1, 8)",
+    474
+   ],
+   [
+    "rgb(255, 255, 255)",
+    98
+   ],
+   [
+    "rgba(2, 1, 8, 0.5)",
+    87
+   ],
+   [
+    "rgba(255, 255, 255, 0.5)",
+    4
+   ],
+   [
+    "rgb(0, 0, 0)",
+    3
+   ],
+   [
+    "rgba(2, 1, 8, 0.64)",
+    3
+   ],
+   [
+    "rgba(2, 1, 8, 0.3)",
+    2
+   ],
+   [
+    "rgb(0, 0, 238)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(2, 1, 8)",
+    733
+   ],
+   [
+    "rgb(255, 255, 255)",
+    39
+   ],
+   [
+    "rgb(247, 247, 247)",
+    29
+   ],
+   [
+    "rgb(217, 217, 217)",
+    8
+   ],
+   [
+    "rgb(215, 215, 214)",
+    8
+   ],
+   [
+    "rgb(20, 110, 245)",
+    4
+   ],
+   [
+    "rgba(2, 1, 8, 0.3)",
+    3
+   ],
+   [
+    "",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "Sf Pro Display 500",
+    440
+   ],
+   [
+    "Sf Pro Display 400",
+    224
+   ],
+   [
+    "Arial 400",
+    10
+   ]
+  ],
+  "fontSizes": [
+   [
+    "11.6449px",
+    274
+   ],
+   [
+    "14.1402px",
+    146
+   ],
+   [
+    "13.3084px",
+    85
+   ],
+   [
+    "19.9626px",
+    74
+   ],
+   [
+    "99.8131px",
+    23
+   ],
+   [
+    "43.2523px",
+    14
+   ],
+   [
+    "53.2336px",
+    14
+   ],
+   [
+    "73.1963px",
+    10
+   ],
+   [
+    "14.4px",
+    10
+   ],
+   [
+    "16.6355px",
+    6
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    729
+   ],
+   [
+    "6.65421px",
+    32
+   ],
+   [
+    "1317.53px",
+    16
+   ],
+   [
+    "39.9252px",
+    10
+   ],
+   [
+    "19.9626px",
+    9
+   ],
+   [
+    "33.271px",
+    8
+   ],
+   [
+    "1.33084px",
+    8
+   ],
+   [
+    "4.65794px",
+    4
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.06) 0px 1px 6px 0px, rgba(0, 0, 0, 0.16) 0px 2px 32px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "AI Product Generation — Fourmula.ai",
+  "lang": "en",
+  "description": "Generate professional product shots, lifestyle images, and videos instantly with AI. Transform your catalog with on-brand visual assets in seconds.",
+  "h1": [
+   "Your catalog, instantly re-shot."
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Sf Pro Display 500",
+  "Sf Pro Display 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 7,
+  "canvas": 0,
+  "video": 3,
+  "libs": [
+   "gsap",
+   "ScrollTrigger"
+  ]
+ },
+ "pageHeight": 9893,
+ "mobilePageHeight": 8988,
+ "mobileOverflowX": false
+}

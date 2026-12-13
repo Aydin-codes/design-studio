@@ -1,0 +1,77 @@
+{
+ "id": "s0542",
+ "url": "https://pawelszczypinski.com",
+ "capturedAt": "2026-12-11T05:39:09.979Z",
+ "finalUrl": "https://pawelszczypinski.com/",
+ "tokens": {
+  "title": "Pawel Szczypinski",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    66
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.04)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "UniversLT 400",
+    66
+   ]
+  ],
+  "fontSizes": [
+   [
+    "31.5px",
+    66
+   ]
+  ],
+  "radii": [
+   [
+    "21px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 2px 2px 8px 0px",
+    47
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 1px 1px 2px 0px inset",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Pawel Szczypinski",
+  "lang": "en-US",
+  "description": "",
+  "h1": [
+   "Pawel Szczypinski"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "UniversLT 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 13436,
+ "mobilePageHeight": 10515,
+ "mobileOverflowX": false
+}

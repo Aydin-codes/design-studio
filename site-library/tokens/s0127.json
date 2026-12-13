@@ -1,0 +1,162 @@
+{
+ "id": "s0127",
+ "url": "https://theunholyproject.com",
+ "capturedAt": "2026-12-11T05:28:13.675Z",
+ "finalUrl": "https://theunholyproject.com/",
+ "tokens": {
+  "title": "The Unholy Project",
+  "body": "rgb(1, 6, 8)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(184, 188, 191)",
+    12
+   ],
+   [
+    "rgb(1, 6, 8)",
+    8
+   ],
+   [
+    "rgb(226, 226, 226)",
+    6
+   ],
+   [
+    "rgb(155, 0, 0)",
+    5
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    11
+   ],
+   [
+    "rgba(0, 0, 0, 0.7)",
+    6
+   ],
+   [
+    "rgb(1, 6, 8)",
+    3
+   ],
+   [
+    "rgb(219, 217, 213)",
+    3
+   ],
+   [
+    "rgb(155, 0, 0)",
+    2
+   ],
+   [
+    "rgba(187, 187, 187, 0.15)",
+    2
+   ],
+   [
+    "rgb(209, 206, 201)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Fira Mono 400",
+    20
+   ],
+   [
+    "Fira Mono 500",
+    6
+   ],
+   [
+    "Gloock 400",
+    5
+   ],
+   [
+    "sans-serif 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    10
+   ],
+   [
+    "16px",
+    6
+   ],
+   [
+    "19.2px",
+    6
+   ],
+   [
+    "13px",
+    5
+   ],
+   [
+    "75.2px",
+    3
+   ],
+   [
+    "32px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    6
+   ],
+   [
+    "2px",
+    3
+   ],
+   [
+    "16px",
+    2
+   ],
+   [
+    "20px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.05) 3px 9px 16px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/css2?family=Special+Elite&display=swap",
+   "https://fonts.gstatic.com/",
+   "https://fonts.gstatic.com/"
+  ]
+ },
+ "meta": {
+  "title": "The Unholy Project",
+  "lang": "en-US",
+  "description": "Co-Op horror ARPG genre-defining PC game, made by Xebra Lab team.",
+  "h1": [
+   "Are you scared\nto turn off\nthe lights?",
+   "TURN OFF\nTHE LIGHT"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Fira Mono 400",
+  "Fira Mono 500",
+  "Gloock 400",
+  "Inter 400",
+  "Gloock Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 4,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 2801,
+ "mobilePageHeight": 3021,
+ "mobileOverflowX": false
+}

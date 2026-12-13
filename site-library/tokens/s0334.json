@@ -1,0 +1,138 @@
+{
+ "id": "s0334",
+ "url": "https://clarissemichard.com",
+ "capturedAt": "2026-12-11T05:34:00.592Z",
+ "finalUrl": "https://clarissemichard.com/",
+ "tokens": {
+  "title": "Clarisse Michard | Freelance Webdesigner - Creation of custom websites",
+  "body": "rgb(237, 232, 228)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    75
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    3
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Pp Neue Montreal Regular 400",
+    72
+   ],
+   [
+    "Pp Neue Montreal Bold 400",
+    2
+   ],
+   [
+    "Pp Neue Montreal Regular 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "45.792px",
+    26
+   ],
+   [
+    "13.104px",
+    16
+   ],
+   [
+    "13px",
+    12
+   ],
+   [
+    "16.56px",
+    9
+   ],
+   [
+    "11.664px",
+    4
+   ],
+   [
+    "41.616px",
+    3
+   ],
+   [
+    "24.48px",
+    2
+   ],
+   [
+    "12px",
+    1
+   ],
+   [
+    "15px",
+    1
+   ],
+   [
+    "18px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    2
+   ],
+   [
+    "30px",
+    1
+   ],
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    2
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Clarisse Michard | Freelance Webdesigner - Creation of custom websites",
+  "lang": "fr",
+  "description": "Creative webdesign for a better digital experience. I'm Clarisse, french webdesigner and co-founder of Okey Studio.",
+  "h1": [],
+  "nav": [
+   "CONTACT",
+   "Instagram",
+   "Dribbble",
+   "Linkedin"
+  ]
+ },
+ "fontsLoaded": [
+  "Pp Neue Montreal Regular normal",
+  "Pp Neue Montreal Medium normal",
+  "Pp Neue Montreal Bold normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 2,
+  "libs": []
+ },
+ "pageHeight": 11184,
+ "mobilePageHeight": 2977,
+ "mobileOverflowX": false
+}

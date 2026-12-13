@@ -1,0 +1,150 @@
+{
+ "id": "s0520",
+ "url": "https://joost.design",
+ "capturedAt": "2026-12-11T05:38:43.154Z",
+ "finalUrl": "https://joost.design/",
+ "tokens": {
+  "title": "Joost Damhuis",
+  "body": "rgb(13, 13, 13)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgba(255, 255, 255, 0.42)",
+    64
+   ],
+   [
+    "rgb(255, 255, 255)",
+    34
+   ],
+   [
+    "rgb(0, 153, 255)",
+    11
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(255, 255, 255, 0.42)",
+    64
+   ],
+   [
+    "rgb(0, 153, 255)",
+    11
+   ],
+   [
+    "rgba(255, 255, 255, 0.027)",
+    2
+   ],
+   [
+    "color(srgb 0 0.6 1 / 0.09)",
+    2
+   ],
+   [
+    "rgb(13, 13, 13)",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.07)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter Variable 500",
+    74
+   ],
+   [
+    "Flux Variable 400",
+    28
+   ],
+   [
+    "Geist Mono 400",
+    5
+   ],
+   [
+    "Inter Variable 600",
+    2
+   ],
+   [
+    "sans-serif 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "10px",
+    74
+   ],
+   [
+    "159.42px",
+    28
+   ],
+   [
+    "13px",
+    6
+   ],
+   [
+    "24px",
+    1
+   ],
+   [
+    "11px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "9px",
+    4
+   ],
+   [
+    "5px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(255, 255, 255, 0.07) -1px 0px 0px 0px inset",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Joost Damhuis",
+  "lang": "en-US",
+  "description": "Joost Damhuis is a designer at Framer",
+  "h1": [
+   "Joost Damhuis, junior visual designer at Framer"
+  ],
+  "nav": [
+   "linkedin",
+   "email",
+   "x (twitter)"
+  ]
+ },
+ "fontsLoaded": [
+  "Geist Mono 400",
+  "SquishInkoku37y0 700 700",
+  "SquishInkoku37y2 700 700",
+  "SquishInkoku37y3 700 700",
+  "SquishInkoku37y4 700 700",
+  "SquishInkoku37y5 700 700",
+  "SquishInkoku37y1 700 700",
+  "Flux Variable 1 1000"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

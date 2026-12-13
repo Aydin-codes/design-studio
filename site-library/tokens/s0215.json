@@ -1,0 +1,153 @@
+{
+ "id": "s0215",
+ "url": "https://loveandmoney.agency/work",
+ "capturedAt": "2026-12-11T05:31:04.669Z",
+ "finalUrl": "https://loveandmoney.com/work",
+ "tokens": {
+  "title": "Love and Money | Work",
+  "body": "rgb(234, 235, 229)",
+  "cssVars": {
+   "--radius": ".625rem",
+   "--background": "oklch(100% 0 0)",
+   "--foreground": "oklch(14.5% 0 0)",
+   "--card": "oklch(100% 0 0)",
+   "--card-foreground": "oklch(14.5% 0 0)",
+   "--popover": "oklch(100% 0 0)",
+   "--popover-foreground": "oklch(14.5% 0 0)",
+   "--primary": "oklch(20.5% 0 0)",
+   "--primary-foreground": "oklch(98.5% 0 0)",
+   "--secondary": "oklch(97% 0 0)",
+   "--secondary-foreground": "oklch(20.5% 0 0)",
+   "--muted": "oklch(97% 0 0)",
+   "--muted-foreground": "oklch(55.6% 0 0)",
+   "--accent": "oklch(97% 0 0)",
+   "--accent-foreground": "oklch(20.5% 0 0)",
+   "--destructive": "oklch(57.7% .245 27.325)",
+   "--border": "oklch(92.2% 0 0)",
+   "--input": "oklch(92.2% 0 0)",
+   "--ring": "oklch(70.8% 0 0)",
+   "--chart-1": "oklch(64.6% .222 41.116)",
+   "--chart-2": "oklch(60% .118 184.704)",
+   "--chart-3": "oklch(39.8% .07 227.392)",
+   "--chart-4": "oklch(82.8% .189 84.429)",
+   "--chart-5": "oklch(76.9% .188 70.08)",
+   "--sidebar": "oklch(98.5% 0 0)",
+   "--sidebar-foreground": "oklch(14.5% 0 0)",
+   "--sidebar-primary": "oklch(20.5% 0 0)",
+   "--sidebar-primary-foreground": "oklch(98.5% 0 0)",
+   "--sidebar-accent": "oklch(97% 0 0)",
+   "--sidebar-accent-foreground": "oklch(20.5% 0 0)",
+   "--sidebar-border": "oklch(92.2% 0 0)",
+   "--sidebar-ring": "oklch(70.8% 0 0)"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    89
+   ],
+   [
+    "rgb(234, 235, 229)",
+    32
+   ]
+  ],
+  "backgrounds": [
+   [
+    "",
+    16
+   ],
+   [
+    "rgb(4, 28, 36)",
+    1
+   ],
+   [
+    "rgb(220, 251, 220)",
+    1
+   ],
+   [
+    "rgb(252, 244, 28)",
+    1
+   ],
+   [
+    "rgb(67, 57, 58)",
+    1
+   ],
+   [
+    "rgb(222, 210, 214)",
+    1
+   ],
+   [
+    "rgb(107, 52, 7)",
+    1
+   ],
+   [
+    "rgb(104, 46, 30)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "ABCDiatype-Bold 400",
+    121
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    114
+   ],
+   [
+    "28px",
+    7
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    16
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    16
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Love and Money | Work",
+  "lang": "en",
+  "description": "A design consultancy. Melbourne, London, Los Angeles and Vancouver.",
+  "h1": [
+   "LOVE AND MONEY | BRAND AND PRODUCT DESIGN CASE STUDIES"
+  ],
+  "nav": [
+   "IDEALWORKS",
+   "IDEALWORKS",
+   "IDEALWORKS",
+   "IDEALWORKS",
+   "IDEALWORKS",
+   "IDEALWORKS",
+   "IDEALWORKS",
+   "IDEALWORKS",
+   "IDEALWORKS",
+   "TELEPATHIC INSTRUMENTS",
+   "TELEPATHIC INSTRUMENTS",
+   "TELEPATHIC INSTRUMENTS",
+   "TELEPATHIC INSTRUMENTS",
+   "TELEPATHIC INSTRUMENTS"
+  ]
+ },
+ "fontsLoaded": [
+  "ABCDiatype-Bold 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 14,
+  "libs": []
+ },
+ "pageHeight": 3934,
+ "mobilePageHeight": 9075,
+ "mobileOverflowX": false
+}

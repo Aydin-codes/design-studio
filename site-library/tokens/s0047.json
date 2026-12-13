@@ -1,0 +1,284 @@
+{
+ "id": "s0047",
+ "url": "https://safebox.life",
+ "capturedAt": "2026-12-11T05:25:40.273Z",
+ "finalUrl": "https://safebox.life/",
+ "tokens": {
+  "title": "Safebox - Protect Your Wealth",
+  "body": "rgb(250, 247, 232)",
+  "cssVars": {
+   "--bg": "#faf7e8",
+   "--bg-2": "#f4f0dc",
+   "--bg-solution": "#ecedde",
+   "--bg-reviews": "#f1f1e8",
+   "--bg-portfolio": "#060b14",
+   "--bg-portfolio-2": "#0b1320",
+   "--green-50": "#e7f0e7",
+   "--green-100": "#d9e8de",
+   "--green-200": "#b0d4b9",
+   "--green-300": "#54a38a",
+   "--green-400": "#2e8156",
+   "--green-500": "#007550",
+   "--green-600": "#093e22",
+   "--green-700": "#053018",
+   "--gold": "#d9b967",
+   "--gold-200": "#efd89a",
+   "--mint": "#82f0c8",
+   "--mint-2": "#bff6dc",
+   "--ink": "#1a4439",
+   "--ink-2": "#1f3a30",
+   "--ink-3": "#2c4a3e",
+   "--muted": "#787878",
+   "--muted-2": "#94a09a",
+   "--hairline": "#ececec",
+   "--hairline-2": "#dad4bc",
+   "--serif": "\"PHMedium\",sans-serif,Georgia,serif",
+   "--sans": "\"Manrope\",system-ui,-apple-system,sans-serif",
+   "--maxw": "1536px",
+   "--gutter": "clamp(20px,4vw,56px)",
+   "--radius-lg": "28px",
+   "--radius-md": "20px",
+   "--radius-sm": "14px"
+  },
+  "textColors": [
+   [
+    "rgb(26, 68, 57)",
+    58
+   ],
+   [
+    "rgb(255, 255, 255)",
+    30
+   ],
+   [
+    "rgb(120, 120, 120)",
+    26
+   ],
+   [
+    "rgb(0, 117, 80)",
+    23
+   ],
+   [
+    "rgb(44, 54, 66)",
+    18
+   ],
+   [
+    "rgba(255, 255, 255, 0.6)",
+    11
+   ],
+   [
+    "rgb(217, 185, 103)",
+    10
+   ],
+   [
+    "rgb(158, 158, 158)",
+    9
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    18
+   ],
+   [
+    "rgb(230, 241, 238)",
+    6
+   ],
+   [
+    "rgb(255, 253, 246)",
+    4
+   ],
+   [
+    "rgb(217, 232, 222)",
+    4
+   ],
+   [
+    "rgba(217, 185, 103, 0.25)",
+    4
+   ],
+   [
+    "rgba(26, 102, 53, 0.25)",
+    3
+   ],
+   [
+    "rgb(212, 175, 55)",
+    2
+   ],
+   [
+    "rgb(254, 252, 247)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Manrope 500",
+    75
+   ],
+   [
+    "PHMedium 500",
+    49
+   ],
+   [
+    "Manrope 400",
+    41
+   ],
+   [
+    "Manrope 600",
+    37
+   ],
+   [
+    "Manrope 700",
+    18
+   ],
+   [
+    "DM Sans 500",
+    5
+   ],
+   [
+    "PHItalic 400",
+    2
+   ],
+   [
+    "Manrope 900",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    60
+   ],
+   [
+    "18px",
+    32
+   ],
+   [
+    "15px",
+    26
+   ],
+   [
+    "56px",
+    24
+   ],
+   [
+    "20px",
+    20
+   ],
+   [
+    "14px",
+    10
+   ],
+   [
+    "22px",
+    10
+   ],
+   [
+    "24px",
+    9
+   ],
+   [
+    "30px",
+    8
+   ],
+   [
+    "28px",
+    8
+   ]
+  ],
+  "radii": [
+   [
+    "20px",
+    15
+   ],
+   [
+    "50%",
+    15
+   ],
+   [
+    "24px",
+    14
+   ],
+   [
+    "32px",
+    9
+   ],
+   [
+    "12px",
+    8
+   ],
+   [
+    "999px",
+    7
+   ],
+   [
+    "16px",
+    4
+   ],
+   [
+    "3.35544e+07px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(15, 42, 34, 0.16) 0px 30px 60px -32px",
+    2
+   ],
+   [
+    "rgba(15, 42, 34, 0.016) 0px 0.786768px 1.91072px -0.899164px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 8px 24px -4px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.05) 0px 4px 8px 0px",
+    1
+   ],
+   [
+    "rgba(10, 13, 18, 0.45) 0px 18px 40px -12px, rgba(10, 13, 18, 0.18) 0px 2px 8px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Fraunces:ital,wght@0,300;1,300&family=Instrument+Serif:ital,wght@0,400;1,400&family=Manrope:wght@400;500;600;700;800&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Safebox - Protect Your Wealth",
+  "lang": "en",
+  "description": "Your mutual funds, stocks, bank accounts and loans, kept up to date for you. You control who sees it. Regulated by SEBI as an RIA.",
+  "h1": [
+   "You know where your wealth is.\nYour family doesn't."
+  ],
+  "nav": [
+   "About Us",
+   "Security",
+   "Blog",
+   "Download",
+   "Download Safebox"
+  ]
+ },
+ "fontsLoaded": [
+  "DM Sans 400",
+  "DM Sans 500",
+  "Manrope 400",
+  "Manrope 500",
+  "Manrope 600",
+  "Manrope 700",
+  "Manrope 800",
+  "PHItalic 400",
+  "PHMedium 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 10,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 11290,
+ "mobilePageHeight": 11797,
+ "mobileOverflowX": false
+}

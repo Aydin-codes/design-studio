@@ -1,0 +1,234 @@
+{
+ "id": "s0753",
+ "url": "https://www.spykercars.com",
+ "capturedAt": "2026-12-11T05:43:38.265Z",
+ "finalUrl": "https://spykercars.com/",
+ "tokens": {
+  "title": "Hand-Built Super Sports Cars Since 1880 | Spyker Cars",
+  "body": "oklch(1 0 0)",
+  "cssVars": {
+   "--background": "oklch(100% 0 0)",
+   "--foreground": "oklch(14.5% 0 0)",
+   "--card": "oklch(96.5% .005 265)",
+   "--card-foreground": "oklch(14.5% 0 0)",
+   "--popover": "oklch(100% 0 0)",
+   "--popover-foreground": "oklch(14.5% 0 0)",
+   "--primary": "oklch(20.5% 0 0)",
+   "--primary-foreground": "oklch(98.5% 0 0)",
+   "--secondary": "oklch(97% 0 0)",
+   "--secondary-foreground": "oklch(20.5% 0 0)",
+   "--muted": "oklch(97% 0 0)",
+   "--muted-foreground": "oklch(55.6% 0 0)",
+   "--accent": "oklch(97% 0 0)",
+   "--accent-foreground": "oklch(20.5% 0 0)",
+   "--destructive": "oklch(57.7% .245 27.325)",
+   "--destructive-foreground": "oklch(57.7% .245 27.325)",
+   "--border": "oklch(92.2% 0 0)",
+   "--input": "oklch(92.2% 0 0)",
+   "--ring": "oklch(70.8% 0 0)",
+   "--chart-1": "oklch(64.6% .222 41.116)",
+   "--chart-2": "oklch(60% .118 184.704)",
+   "--chart-3": "oklch(39.8% .07 227.392)",
+   "--chart-4": "oklch(82.8% .189 84.429)",
+   "--chart-5": "oklch(76.9% .188 70.08)",
+   "--radius": ".625rem",
+   "--sidebar": "oklch(98.5% 0 0)",
+   "--sidebar-foreground": "oklch(14.5% 0 0)",
+   "--sidebar-primary": "oklch(20.5% 0 0)",
+   "--sidebar-primary-foreground": "oklch(98.5% 0 0)",
+   "--sidebar-accent": "oklch(97% 0 0)",
+   "--sidebar-accent-foreground": "oklch(20.5% 0 0)",
+   "--sidebar-border": "oklch(92.2% 0 0)",
+   "--sidebar-ring": "oklch(70.8% 0 0)",
+   "--success": "oklch(78% .08 200)",
+   "--warning": "oklch(89% .1 75)",
+   "--error": "oklch(75% .15 25)"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    218
+   ],
+   [
+    "rgb(0, 0, 0)",
+    125
+   ],
+   [
+    "rgb(16, 16, 16)",
+    47
+   ],
+   [
+    "oklab(0.999994 0.0000455677 0.0000200868 / 0.8)",
+    35
+   ],
+   [
+    "oklab(0 0 0 / 0.5)",
+    29
+   ],
+   [
+    "oklch(0.145 0 0)",
+    22
+   ],
+   [
+    "oklab(0.173042 -7.45058e-9 1.49012e-8 / 0.8)",
+    6
+   ],
+   [
+    "rgba(16, 16, 16, 0.8)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    12
+   ],
+   [
+    "rgb(0, 0, 0)",
+    6
+   ],
+   [
+    "rgb(240, 240, 240)",
+    6
+   ],
+   [
+    "oklab(0 0 0 / 0.1)",
+    4
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    1
+   ],
+   [
+    "oklab(0 0 0 / 0.2)",
+    1
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.2)",
+    1
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.35)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "futura-pt-condensed 500",
+    331
+   ],
+   [
+    "swiss721 400",
+    137
+   ],
+   [
+    "futura-pt-condensed 450",
+    12
+   ],
+   [
+    "swiss721 450",
+    6
+   ],
+   [
+    "futura-pt-condensed 400",
+    4
+   ],
+   [
+    "PT Serif 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    284
+   ],
+   [
+    "12px",
+    71
+   ],
+   [
+    "56px",
+    67
+   ],
+   [
+    "38px",
+    33
+   ],
+   [
+    "120px",
+    22
+   ],
+   [
+    "20px",
+    11
+   ],
+   [
+    "16px",
+    2
+   ],
+   [
+    "15px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    19
+   ],
+   [
+    "3.35544e+07px",
+    4
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    7
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Hand-Built Super Sports Cars Since 1880 | Spyker Cars",
+  "lang": "en",
+  "description": "Spyker builds highly exclusive, hand-built super sports cars in the Netherlands. Discover the C8 Preliator XXV Coupé and the marque's story since 1880.",
+  "h1": [
+   "THE NEXT CHAPTER OF\nSPYKER"
+  ],
+  "nav": [
+   "Home",
+   "C8 Preliator XXV Coupé",
+   "Heritage",
+   "Boutique",
+   "News",
+   "Contact",
+   "Get in touch",
+   "info@spykercars.com",
+   "press@spykercars.com",
+   "Tel: +31 (0)85 800 8587",
+   "By The Brink Agency",
+   "Home",
+   "C8 Preliator XXV Coupé",
+   "Heritage"
+  ]
+ },
+ "fontsLoaded": [
+  "swiss721 400",
+  "swiss721 500",
+  "swiss721 Fallback normal",
+  "PT Serif 400",
+  "futura-pt-condensed 400",
+  "futura-pt-condensed 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 4,
+  "canvas": 0,
+  "video": 5,
+  "libs": []
+ },
+ "pageHeight": 10024,
+ "mobilePageHeight": 9380,
+ "mobileOverflowX": false
+}

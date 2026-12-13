@@ -1,0 +1,373 @@
+{
+ "id": "s0041",
+ "url": "https://ploy.ai",
+ "capturedAt": "2026-12-11T05:25:18.176Z",
+ "finalUrl": "https://ploy.ai/",
+ "tokens": {
+  "title": "AI Marketing Platform for Website Growth | Ploy",
+  "body": "rgb(244, 244, 244)",
+  "cssVars": {
+   "--ploy-neutral-primary": "#fff",
+   "--ploy-neutral-secondary": "#f7f7f7",
+   "--ploy-neutral-inverse": "#000",
+   "--ploy-neutral-light": "#fff",
+   "--ploy-neutral-dark": "#000",
+   "--ploy-accent-primary": "#000",
+   "--ploy-accent-secondary": "#fff",
+   "--ploy-accent-tertiary": "#000",
+   "--ploy-text-primary": "#212121",
+   "--ploy-text-secondary": "#555",
+   "--ploy-text-inverse": "#fff",
+   "--ploy-text-inverse-secondary": "#fff9",
+   "--ploy-text-on-accent-primary": "#fff",
+   "--ploy-text-on-accent-secondary": "#fff",
+   "--ploy-text-on-accent-tertiary": "#000",
+   "--ploy-button-primary-background": "#212121",
+   "--ploy-button-primary-text": "#fff",
+   "--ploy-button-primary-border": "#000",
+   "--ploy-button-secondary-background": "#fff",
+   "--ploy-button-secondary-text": "#000",
+   "--ploy-button-secondary-border": "#b3b3b3",
+   "--ploy-background-primary": "#f4f4f4",
+   "--ploy-background-secondary": "#fff",
+   "--ploy-background-accent-primary": "#000",
+   "--ploy-background-accent-secondary": "#fff",
+   "--ploy-background-accent-tertiary": "#000",
+   "--ploy-background-inverse": "#000",
+   "--ploy-border-primary": "#e3e3e3",
+   "--ploy-border-inverse": "#0003",
+   "--ploy-input-background": "#fff",
+   "--ploy-input-border": "#c4c4c4",
+   "--ploy-neutral-primary-50": "#fff",
+   "--ploy-neutral-primary-100": "#f5f5f5",
+   "--ploy-neutral-primary-200": "#e5e5e5",
+   "--ploy-neutral-primary-300": "#d4d4d4",
+   "--ploy-neutral-primary-400": "#bfbfbf",
+   "--ploy-neutral-primary-500": "#a3a3a3",
+   "--ploy-neutral-primary-600": "#8a8a8a",
+   "--ploy-neutral-primary-700": "#6e6e6e",
+   "--ploy-neutral-primary-800": "#525252",
+   "--ploy-neutral-primary-900": "#383838",
+   "--ploy-neutral-primary-950": "#232323",
+   "--ploy-neutral-inverse-50": "#fafafa",
+   "--ploy-neutral-inverse-100": "#ededed",
+   "--ploy-neutral-inverse-200": "#d9d9d9",
+   "--ploy-neutral-inverse-300": "#bfbfbf",
+   "--ploy-neutral-inverse-400": "#a3a3a3",
+   "--ploy-neutral-inverse-500": "#838383",
+   "--ploy-neutral-inverse-600": "#636363",
+   "--ploy-neutral-inverse-700": "#444",
+   "--ploy-neutral-inverse-800": "#282828",
+   "--ploy-neutral-inverse-900": "#121212",
+   "--ploy-neutral-inverse-950": "#000",
+   "--ploy-accent-primary-50": "#fafafa",
+   "--ploy-accent-primary-100": "#ededed",
+   "--ploy-accent-primary-200": "#d9d9d9",
+   "--ploy-accent-primary-300": "#bfbfbf",
+   "--ploy-accent-primary-400": "#a3a3a3",
+   "--ploy-accent-primary-500": "#838383",
+   "--ploy-accent-primary-600": "#636363",
+   "--ploy-accent-primary-700": "#444",
+   "--ploy-accent-primary-800": "#282828",
+   "--ploy-accent-primary-900": "#121212",
+   "--ploy-accent-primary-950": "#000",
+   "--ploy-accent-secondary-50": "#fff",
+   "--ploy-accent-secondary-100": "#f5f5f5",
+   "--ploy-accent-secondary-200": "#e5e5e5",
+   "--ploy-accent-secondary-300": "#d4d4d4",
+   "--ploy-accent-secondary-400": "#bfbfbf",
+   "--ploy-accent-secondary-500": "#a3a3a3",
+   "--ploy-accent-secondary-600": "#8a8a8a",
+   "--ploy-accent-secondary-700": "#6e6e6e",
+   "--ploy-accent-secondary-800": "#525252",
+   "--ploy-accent-secondary-900": "#383838",
+   "--ploy-accent-secondary-950": "#232323",
+   "--text": "#000",
+   "--ploy-brand-yellow": "#fffa64",
+   "--ploy-brand-yellow-warm": "#f4ef4c",
+   "--ploy-accent-orange": "#f6891f",
+   "--ploy-brand-pink": "#ffb8fc",
+   "--ploy-brand-blue": "#c3dbff",
+   "--ploy-brand-blue-light": "#e7f1ff",
+   "--ploy-brand-green": "#d1f48c",
+   "--ploy-brand-green-bright": "#d1f864",
+   "--ploy-data-blue": "#5b8def",
+   "--ploy-data-green": "#7cb518",
+   "--ploy-ink-yellow": "#441f16",
+   "--ploy-ink-green": "#273416",
+   "--ploy-ink-blue": "#0a0d27",
+   "--ploy-ink-pink": "#9a0103",
+   "--ploy-text-placeholder": "#21212180",
+   "--ploy-text-tertiary": "#212121ad",
+   "--ploy-border-subtle": "#21212114",
+   "--ploy-background-hover": "#2121210a",
+   "--ploy-text-faded": "#2121211f",
+   "--ploy-surface-dark": "#3c3c3c",
+   "--font-heading": "FK Screamer",
+   "--font-body": "Geist",
+   "--font-mono": "ui-monospace,monospace",
+   "--font-eyebrow": "Geist,system-ui,sans-serif",
+   "--font-button": "Geist,system-ui,sans-serif",
+   "--font-size-9xl": "8rem",
+   "--font-size-8xl": "6rem",
+   "--font-size-7xl": "4.5rem",
+   "--font-size-6xl": "3.75rem",
+   "--font-size-5xl": "3rem",
+   "--font-size-4xl": "2.25rem",
+   "--font-size-3xl": "1.875rem",
+   "--font-size-2xl": "1.3rem",
+   "--font-size-xl": "1.25rem",
+   "--font-size-lg": "1.125rem",
+   "--font-size-base": "1rem",
+   "--font-size-sm": ".875rem",
+   "--font-size-xs": ".76rem",
+   "--font-heading-weight": "700",
+   "--font-heading-bold-weight": "800",
+   "--font-heading-letter-spacing": "normal",
+   "--font-heading-line-height": ".86",
+   "--font-body-weight": "400",
+   "--font-body-bold-weight": "600",
+   "--font-body-letter-spacing": "-.02em",
+   "--font-body-line-height": "1.5",
+   "--font-button-weight": "600",
+   "--font-button-letter-spacing": "normal",
+   "--font-button-line-height": "1",
+   "--radius": ".625rem",
+   "--radius-button": "100rem",
+   "--radius-card": ".75rem",
+   "--radius-input": ".375rem",
+   "--border-width": "1px",
+   "--swiper-theme-color": "#007aff",
+   "--swiper-navigation-size": "44px"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    734
+   ],
+   [
+    "rgb(33, 33, 33)",
+    509
+   ],
+   [
+    "oklab(0.247757 0.0000112653 0.00000496209 / 0.55)",
+    28
+   ],
+   [
+    "oklab(0.247757 0.0000112653 0.00000496209 / 0.7)",
+    14
+   ],
+   [
+    "oklab(0.247757 0.0000112653 0.00000496209 / 0.78)",
+    7
+   ],
+   [
+    "rgba(0, 0, 0, 0)",
+    6
+   ],
+   [
+    "oklab(0.247757 0.0000112653 0.00000496209 / 0.72)",
+    5
+   ],
+   [
+    "rgb(85, 85, 85)",
+    5
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    124
+   ],
+   [
+    "rgba(33, 33, 33, 0.08)",
+    49
+   ],
+   [
+    "rgb(231, 241, 255)",
+    47
+   ],
+   [
+    "rgb(33, 33, 33)",
+    45
+   ],
+   [
+    "rgb(244, 244, 244)",
+    12
+   ],
+   [
+    "",
+    12
+   ],
+   [
+    "rgb(255, 184, 252)",
+    11
+   ],
+   [
+    "rgb(255, 250, 100)",
+    7
+   ]
+  ],
+  "fonts": [
+   [
+    "Geist 400",
+    756
+   ],
+   [
+    "Geist 600",
+    352
+   ],
+   [
+    "Geist 700",
+    194
+   ],
+   [
+    "FK Screamer 700",
+    23
+   ],
+   [
+    "ui-monospace 400",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    752
+   ],
+   [
+    "14px",
+    225
+   ],
+   [
+    "20.8px",
+    157
+   ],
+   [
+    "72px",
+    60
+   ],
+   [
+    "30px",
+    47
+   ],
+   [
+    "28px",
+    28
+   ],
+   [
+    "144px",
+    12
+   ],
+   [
+    "12.16px",
+    12
+   ],
+   [
+    "20px",
+    11
+   ],
+   [
+    "18.4px",
+    8
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    104
+   ],
+   [
+    "8px",
+    59
+   ],
+   [
+    "1600px",
+    29
+   ],
+   [
+    "",
+    12
+   ],
+   [
+    "12px",
+    10
+   ],
+   [
+    "4px",
+    10
+   ],
+   [
+    "16px",
+    8
+   ],
+   [
+    "44px",
+    8
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    12
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(33, 33, 33, 0.08) 0px 2px 8px 0px",
+    8
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.247757 0.0000112653 0.00000496209 / 0.1) 0px 0px 0px 2px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.999994 0.0000455677 0.0000200868 / 0.8) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.6) 0px 22px 60px -12px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(255, 255, 255) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://ploy.ai/fonts/geist-variable-latin-ext-1.woff2",
+   "https://ploy.ai/fonts/geist-variable-latin-1.woff2"
+  ]
+ },
+ "meta": {
+  "title": "AI Marketing Platform for Website Growth | Ploy",
+  "lang": "en",
+  "description": "Ploy is an AI marketing platform for website growth. Build on-brand pages, identify visitors, automate SEO and outreach, and improve conversion.",
+  "h1": [
+   "YOUR WEBSITE SHOULD BE WORKING HARDER THAN YOU ARE."
+  ],
+  "nav": [
+   "Pricing",
+   "Get Demo",
+   "Log in",
+   "Start Free",
+   "Website Builder",
+   "Agentic CMS",
+   "Hosting",
+   "SEO/AEO",
+   "ABM",
+   "Pricing",
+   "Go to workspaces",
+   "L\no\ng\n \ni\nn",
+   "G\ne\nt\n \nD\ne\nm\no",
+   "ChatGPT"
+  ]
+ },
+ "fontsLoaded": [
+  "FK Screamer 100 900",
+  "Geist 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 16,
+  "canvas": 2,
+  "video": 6,
+  "libs": []
+ },
+ "pageHeight": 11227,
+ "mobilePageHeight": 14733,
+ "mobileOverflowX": false
+}

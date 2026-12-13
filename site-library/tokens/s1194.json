@@ -1,0 +1,196 @@
+{
+ "id": "s1194",
+ "url": "https://nervana.reformcollective.com",
+ "capturedAt": "2026-12-11T05:54:12.477Z",
+ "finalUrl": "https://nervana.reformcollective.com/",
+ "tokens": {
+  "title": "Nervana",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(57, 49, 38)",
+    61
+   ],
+   [
+    "rgb(249, 240, 225)",
+    22
+   ],
+   [
+    "rgb(156, 144, 125)",
+    6
+   ],
+   [
+    "rgb(255, 255, 255)",
+    5
+   ],
+   [
+    "rgb(132, 118, 96)",
+    3
+   ],
+   [
+    "rgb(242, 239, 234)",
+    2
+   ],
+   [
+    "rgb(15, 15, 15)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(222, 215, 202, 0.13)",
+    14
+   ],
+   [
+    "rgb(255, 255, 255)",
+    6
+   ],
+   [
+    "rgb(47, 66, 91)",
+    4
+   ],
+   [
+    "rgb(249, 240, 225)",
+    3
+   ],
+   [
+    "rgb(231, 221, 204)",
+    3
+   ],
+   [
+    "rgb(199, 199, 199)",
+    3
+   ],
+   [
+    "rgb(57, 49, 38)",
+    2
+   ],
+   [
+    "rgba(169, 154, 125, 0.208)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "gtPlanar 300",
+    59
+   ],
+   [
+    "ppFraktionMono 400",
+    25
+   ],
+   [
+    "gtPlanar 400",
+    11
+   ],
+   [
+    "gtPlanar 500",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12.6px",
+    27
+   ],
+   [
+    "14.4px",
+    25
+   ],
+   [
+    "18px",
+    22
+   ],
+   [
+    "57.6px",
+    12
+   ],
+   [
+    "225px",
+    4
+   ],
+   [
+    "9px",
+    3
+   ],
+   [
+    "97.2px",
+    2
+   ],
+   [
+    "21.6px",
+    2
+   ],
+   [
+    "200.707px",
+    1
+   ],
+   [
+    "32.4px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    6
+   ],
+   [
+    "8999.11px",
+    6
+   ],
+   [
+    "7.2px",
+    3
+   ],
+   [
+    "18px",
+    3
+   ],
+   [
+    "10.8px",
+    3
+   ],
+   [
+    "5.4px",
+    3
+   ],
+   [
+    "176px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Nervana",
+  "lang": "en",
+  "description": "Nervana: Making your world a pain free experience.",
+  "h1": [
+   "The Pain Free Era",
+   "PAIN MANAGEMENT",
+   "PAIN MANAGEMENT"
+  ],
+  "nav": [
+   "Shop",
+   "Contact"
+  ]
+ },
+ "fontsLoaded": [
+  "gtPlanar 400",
+  "gtPlanar 300",
+  "gtPlanar 500",
+  "ppFraktionMono 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 6,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 13814,
+ "mobilePageHeight": 12960,
+ "mobileOverflowX": false
+}

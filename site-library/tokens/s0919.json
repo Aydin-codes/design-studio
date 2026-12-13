@@ -1,0 +1,140 @@
+{
+ "id": "s0919",
+ "url": "https://allagi.music",
+ "capturedAt": "2026-12-11T05:47:32.487Z",
+ "finalUrl": "https://allagi.webflow.io/",
+ "tokens": {
+  "title": "Allagi",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(204, 204, 204)",
+    42
+   ],
+   [
+    "rgba(0, 0, 0, 0.3)",
+    42
+   ],
+   [
+    "rgb(255, 255, 255)",
+    14
+   ],
+   [
+    "rgb(0, 0, 0)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    14
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 500",
+    44
+   ],
+   [
+    "Interstate 100",
+    42
+   ],
+   [
+    "Arial 400",
+    14
+   ],
+   [
+    "Inter 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "10px",
+    42
+   ],
+   [
+    "13px",
+    29
+   ],
+   [
+    "12px",
+    15
+   ],
+   [
+    "14px",
+    15
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    42
+   ],
+   [
+    "16px",
+    28
+   ],
+   [
+    "4px",
+    14
+   ],
+   [
+    "999px",
+    2
+   ],
+   [
+    "3px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.12) 0px 0px 0px 1px",
+    1
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 2px, rgb(0, 0, 0) 0px 0px 0px 4px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0.1) 0px 1px 3px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css?family=Inter:400,500,600,700"
+  ]
+ },
+ "meta": {
+  "title": "Allagi",
+  "lang": "en",
+  "description": "",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Inter 400",
+  "Inter 500",
+  "Inter 600",
+  "Inter 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": [
+   "gsap"
+  ]
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

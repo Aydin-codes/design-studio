@@ -1,0 +1,235 @@
+{
+ "id": "s1195",
+ "url": "https://heureka.health",
+ "capturedAt": "2026-12-11T05:54:12.904Z",
+ "finalUrl": "https://heureka.health/",
+ "tokens": {
+  "title": "Heureka Health",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(19, 56, 130)",
+    276
+   ],
+   [
+    "rgb(123, 30, 242)",
+    31
+   ],
+   [
+    "rgb(76, 130, 236)",
+    26
+   ],
+   [
+    "rgb(255, 255, 255)",
+    6
+   ],
+   [
+    "rgb(35, 73, 150)",
+    3
+   ],
+   [
+    "rgb(214, 228, 255)",
+    2
+   ],
+   [
+    "rgba(19, 56, 130, 0.5)",
+    1
+   ],
+   [
+    "rgb(216, 71, 75)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    185
+   ],
+   [
+    "rgb(76, 130, 236)",
+    119
+   ],
+   [
+    "rgb(104, 220, 227)",
+    50
+   ],
+   [
+    "rgb(123, 30, 242)",
+    46
+   ],
+   [
+    "rgba(19, 56, 129, 0.1)",
+    14
+   ],
+   [
+    "rgb(247, 247, 247)",
+    11
+   ],
+   [
+    "rgba(75, 129, 236, 0)",
+    10
+   ],
+   [
+    "rgb(19, 56, 130)",
+    10
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 500",
+    172
+   ],
+   [
+    "Inter 400",
+    104
+   ],
+   [
+    "Noto Sans Mono 500",
+    36
+   ],
+   [
+    "Inter 600",
+    23
+   ],
+   [
+    "Inter Display 400",
+    8
+   ],
+   [
+    "Inter Display 500",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18px",
+    111
+   ],
+   [
+    "16px",
+    55
+   ],
+   [
+    "14px",
+    40
+   ],
+   [
+    "48px",
+    36
+   ],
+   [
+    "20px",
+    29
+   ],
+   [
+    "15px",
+    26
+   ],
+   [
+    "40px",
+    16
+   ],
+   [
+    "17px",
+    16
+   ],
+   [
+    "62px",
+    8
+   ],
+   [
+    "13px",
+    5
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    180
+   ],
+   [
+    "200px",
+    131
+   ],
+   [
+    "10px",
+    96
+   ],
+   [
+    "9px",
+    69
+   ],
+   [
+    "500px",
+    55
+   ],
+   [
+    "15px",
+    51
+   ],
+   [
+    "8px",
+    36
+   ],
+   [
+    "20px",
+    33
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.05) 0px 1px 3px -1px",
+    73
+   ],
+   [
+    "rgba(19, 56, 129, 0.08) 0px 1px 4px -1px",
+    19
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0.361312px 0.505837px -1.08333px, rgba(0, 0, 0, 0) 0px 1.37312px 1.92237px -2.16667px, rgba(0, 0, 0, 0) 0px 6px 8.4px -3.25px",
+    12
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 1px 3px -1px",
+    12
+   ],
+   [
+    "rgba(19, 56, 129, 0.165) 0px 0.796192px 2.0701px -1.0625px, rgba(19, 56, 129, 0.153) 0px 2.41451px 6.27772px -2.125px, rgba(19, 56, 129, 0.125) 0px 6.38265px 16.5949px -3.1875px, rgba(19, 56, 129, 0.03) 0px 20px 52px -4.25px",
+    6
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.gstatic.com/"
+  ]
+ },
+ "meta": {
+  "title": "Heureka Health",
+  "lang": "de-CH",
+  "description": "Als Initiative von Ärzten für Ärzte ermöglicht es Heureka ambulant tätigen Ärzt:innen ihre Praxisdaten einfach und sicher mit Anwendungen ihrer Wahl zu verbinden.",
+  "h1": [
+   "Verbinde deine Praxisdaten einfach und sicher mit Anwendungen für integrierte Versorgung."
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Noto Sans Mono 500",
+  "Inter 400",
+  "Inter 500",
+  "Inter 600",
+  "Inter Display 500",
+  "Inter Display 400",
+  "Noto Sans Mono Placeholder normal",
+  "Inter Placeholder normal",
+  "Inter Display Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 4,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 13606,
+ "mobilePageHeight": 15193,
+ "mobileOverflowX": false
+}

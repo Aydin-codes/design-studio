@@ -1,0 +1,105 @@
+{
+ "id": "s0889",
+ "url": "http://aninterestingday.com",
+ "capturedAt": "2026-12-11T05:46:47.138Z",
+ "finalUrl": "https://2018.aninterestingday.com/",
+ "tokens": {
+  "title": "An Interesting Day 2018 - Amsterdam",
+  "body": "rgb(249, 248, 245)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(14, 14, 34)",
+    59
+   ],
+   [
+    "rgb(249, 248, 245)",
+    45
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 240, 157)",
+    49
+   ],
+   [
+    "rgb(14, 14, 34)",
+    32
+   ],
+   [
+    "rgb(249, 248, 245)",
+    18
+   ],
+   [
+    "rgb(255, 209, 201)",
+    16
+   ],
+   [
+    "rgb(240, 225, 206)",
+    9
+   ],
+   [
+    "",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "GT America Extended 400",
+    103
+   ],
+   [
+    "GT America Expanded 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "28px",
+    103
+   ],
+   [
+    "96.48px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    3
+   ]
+  ],
+  "fontLinks": [
+   "https://2018.aninterestingday.com/fonts/GT-America-Expanded-Regular-subset.woff2",
+   "https://2018.aninterestingday.com/fonts/GT-America-Extended-Regular-subset.woff2"
+  ]
+ },
+ "meta": {
+  "title": "An Interesting Day 2018 - Amsterdam",
+  "lang": "en",
+  "description": "On August 16th, we invited the most interesting people from the tech and design field to talk about their flagship projects, random daydreams and serendipitous strategies.",
+  "h1": [
+   "An Interesting Day"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "GT America Extended 400",
+  "GT America Expanded 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 29,
+  "libs": []
+ },
+ "pageHeight": 7362,
+ "mobilePageHeight": 6258,
+ "mobileOverflowX": false
+}

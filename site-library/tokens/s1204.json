@@ -1,0 +1,195 @@
+{
+ "id": "s1204",
+ "url": "https://menkind.co",
+ "capturedAt": "2026-12-11T05:54:20.603Z",
+ "finalUrl": "https://menkind.co/",
+ "tokens": {
+  "title": "Menkind | Persoonlijke online zorg voor mannen",
+  "body": "rgb(255, 252, 245)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(24, 24, 24)",
+    99
+   ],
+   [
+    "rgb(255, 252, 245)",
+    47
+   ],
+   [
+    "rgba(24, 24, 24, 0.6)",
+    16
+   ],
+   [
+    "rgb(128, 126, 123)",
+    9
+   ],
+   [
+    "rgb(33, 33, 33)",
+    3
+   ],
+   [
+    "rgb(0, 0, 0)",
+    3
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(24, 24, 24)",
+    71
+   ],
+   [
+    "rgb(255, 252, 245)",
+    50
+   ],
+   [
+    "rgb(255, 255, 255)",
+    11
+   ],
+   [
+    "rgba(22, 35, 27, 0)",
+    4
+   ],
+   [
+    "rgba(255, 255, 255, 0.16)",
+    2
+   ],
+   [
+    "rgba(35, 31, 32, 0.2)",
+    1
+   ],
+   [
+    "rgba(24, 24, 24, 0.1)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "GT Ultra Median Light 300",
+    74
+   ],
+   [
+    "GT Standard Mono Regular 400",
+    65
+   ],
+   [
+    "GT Standard L Regular 400",
+    31
+   ],
+   [
+    "sans-serif 400",
+    5
+   ],
+   [
+    "sans-serif 500",
+    2
+   ],
+   [
+    "sans-serif 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    35
+   ],
+   [
+    "15px",
+    35
+   ],
+   [
+    "24px",
+    31
+   ],
+   [
+    "14px",
+    24
+   ],
+   [
+    "20px",
+    21
+   ],
+   [
+    "74px",
+    14
+   ],
+   [
+    "13px",
+    13
+   ],
+   [
+    "112px",
+    4
+   ],
+   [
+    "18px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    12
+   ],
+   [
+    "6px",
+    2
+   ],
+   [
+    "2px",
+    2
+   ],
+   [
+    "0px 0px 6px 6px",
+    1
+   ],
+   [
+    "10px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(172, 171, 171, 0.3) 0px -1px 10px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Menkind | Persoonlijke online zorg voor mannen",
+  "lang": "nl-NL",
+  "description": "Medisch afvallen, haaruitval, erectieproblemen of te snel klaarkomen? Online zorg voor mannen met Nederlandse artsen en gratis bezorging van medicatie.",
+  "h1": [
+   "Start een online intake, een Nederlandse arts beoordeelt je aanvraag en je medicatie wordt gratis en discreet thuisbezorgd. Niet geschikt? Geld terug."
+  ],
+  "nav": [
+   "KENNIS",
+   "MEDIA",
+   "OVER MENKIND",
+   "LOGIN"
+  ]
+ },
+ "fontsLoaded": [
+  "GT Standard Mono Regular 400",
+  "GT Ultra Median Light 300",
+  "GT Standard L Regular 400",
+  "GT Standard Mono Regular Placeholder normal",
+  "GT Ultra Median Light Placeholder normal",
+  "GT Standard L Regular Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 6,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 8246,
+ "mobilePageHeight": 7405,
+ "mobileOverflowX": false
+}

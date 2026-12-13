@@ -1,0 +1,291 @@
+{
+ "id": "s0027",
+ "url": "https://canopyseo.com",
+ "capturedAt": "2026-12-11T05:24:46.608Z",
+ "finalUrl": "https://canopyseo.com/",
+ "tokens": {
+  "title": "Canopy | AI Content Strategy + SEO for Squarespace",
+  "body": "rgb(237, 240, 233)",
+  "cssVars": {
+   "--bg-primary": "#111714",
+   "--bg-secondary": "#1a1f1c",
+   "--bg-tertiary": "#232926",
+   "--row-hover": "var(--bg-tertiary)",
+   "--nav-hover": "var(--bg-secondary)",
+   "--dot-color": "color-mix(in srgb, var(--text-tertiary) 70%, transparent)",
+   "--green-glow": "#4fd196",
+   "--surface": "var(--bg-secondary)",
+   "--surface-inset": "var(--bg-primary)",
+   "--scrim-bg": "color-mix(in srgb, var(--bg-primary) 82%, transparent)",
+   "--btn-secondary-bg": "var(--bg-tertiary)",
+   "--app-surface-end": "#0a130d",
+   "--app-frame-end": "#12160f",
+   "--border": "#2a2d2b",
+   "--mid": "#424f48",
+   "--text-primary": "#f1efe5",
+   "--text-secondary": "#99978f",
+   "--text-tertiary": "#7d7b74",
+   "--text-body": "color-mix(in srgb, var(--text-primary) 85%, var(--bg-primary))",
+   "--green": "#3d9e6e",
+   "--green-deep": "#0a2e1a",
+   "--green-soft": "#1f3f2a",
+   "--green-border-subtle": "#3d9e6e24",
+   "--button-bg": "#266948",
+   "--button-fg": "#f1efe5",
+   "--green-tint-faint": "#3d9e6e0f",
+   "--green-tint-soft": "#3d9e6e14",
+   "--green-tint": "#3d9e6e26",
+   "--green-tint-border": "#3d9e6e33",
+   "--green-tint-border-strong": "#3d9e6e4d",
+   "--green-tint-deep": "#24543d59",
+   "--accent-blue": "#60a5fa",
+   "--accent-blue-bg": "#60a5fa26",
+   "--accent-blue-bg-soft": "#60a5fa14",
+   "--accent-blue-bg-faint": "#60a5fa0f",
+   "--accent-blue-border": "#60a5fa33",
+   "--accent-purple": "#c084fc",
+   "--accent-purple-bg": "#6060ff1a",
+   "--accent-purple-2": "#7c7cff",
+   "--accent-amber": "#eab308",
+   "--accent-amber-warm": "#d97706",
+   "--accent-amber-bright": "#fbbf24",
+   "--accent-amber-bg": "#eab30814",
+   "--accent-amber-bg-warm": "#d977060f",
+   "--accent-amber-bg-faint": "#fbbf240f",
+   "--accent-amber-border": "#eab30833",
+   "--accent-amber-border-warm": "#d9770633",
+   "--accent-amber-border-faint": "#fbbf2433",
+   "--accent-amber-feature-bg": "#f59e0b1a",
+   "--accent-red": "#fca5a5",
+   "--accent-red-bg": "#ef44440d",
+   "--accent-red-border": "#ef44444d",
+   "--accent-red-solid": "#c0392b",
+   "--neutral-pill-bg": "#a1a1aa26",
+   "--neutral-pill-fg": "#a1a1aa",
+   "--green-highlight-fg": "#86cea8f2",
+   "--green-highlight-fg-dim": "#86cea8b8",
+   "--chart-green": "#5dbe8a",
+   "--chart-blue": "#60a5fa",
+   "--chart-purple": "#c084fc",
+   "--chart-gray": "#a1a1aa",
+   "--chart-blue-deep": "#1f2a6e",
+   "--chart-purple-deep": "#4a2068",
+   "--accent-amber-deep": "#6e4c18",
+   "--gauge-visibility": "#4dcfb6",
+   "--gauge-visibility-deep": "#1f5c50",
+   "--gauge-engagement": "#f57b6b",
+   "--gauge-engagement-deep": "#6e2a22",
+   "--gauge-content": "#5b75f0",
+   "--gauge-content-deep": "#1f2a6e",
+   "--gauge-fill": "#23603d"
+  },
+  "textColors": [
+   [
+    "rgb(111, 126, 100)",
+    151
+   ],
+   [
+    "rgb(50, 58, 44)",
+    106
+   ],
+   [
+    "rgb(162, 171, 154)",
+    35
+   ],
+   [
+    "rgb(36, 171, 103)",
+    21
+   ],
+   [
+    "rgb(241, 239, 229)",
+    6
+   ],
+   [
+    "color(srgb 0.7 0.730118 0.672078)",
+    4
+   ],
+   [
+    "rgb(19, 84, 53)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(237, 240, 233)",
+    18
+   ],
+   [
+    "rgb(215, 222, 209)",
+    16
+   ],
+   [
+    "rgba(36, 171, 103, 0.06)",
+    12
+   ],
+   [
+    "rgba(36, 171, 103, 0.13)",
+    11
+   ],
+   [
+    "rgb(253, 253, 252)",
+    4
+   ],
+   [
+    "rgb(60, 163, 112)",
+    4
+   ],
+   [
+    "rgb(241, 239, 229)",
+    3
+   ],
+   [
+    "rgb(36, 171, 103)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "PP Neue Montreal 500",
+    277
+   ],
+   [
+    "PP Neue Montreal 600",
+    23
+   ],
+   [
+    "Martina Plantijn 500",
+    11
+   ],
+   [
+    "ui-monospace 600",
+    11
+   ],
+   [
+    "ui-monospace 500",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15px",
+    94
+   ],
+   [
+    "14px",
+    92
+   ],
+   [
+    "16px",
+    62
+   ],
+   [
+    "12.8px",
+    25
+   ],
+   [
+    "10.4px",
+    10
+   ],
+   [
+    "36px",
+    6
+   ],
+   [
+    "10px",
+    5
+   ],
+   [
+    "18px",
+    4
+   ],
+   [
+    "13px",
+    4
+   ],
+   [
+    "10.5px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    12
+   ],
+   [
+    "9999px",
+    8
+   ],
+   [
+    "8px",
+    8
+   ],
+   [
+    "16px",
+    6
+   ],
+   [
+    "14px",
+    5
+   ],
+   [
+    "12px",
+    5
+   ],
+   [
+    "7px",
+    2
+   ],
+   [
+    "15px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.42) 0px 28px 56px -34px, rgba(0, 0, 0, 0.26) 0px 6px 16px -12px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://canopyseo.com/fonts/PPNeueMontreal-Medium.woff2",
+   "https://canopyseo.com/fonts/PPNeueMontreal-Regular.woff2",
+   "https://canopyseo.com/fonts/MartinaPlantijn-Medium.woff2",
+   "https://canopyseo.com/fonts/MartinaPlantijn-Bold.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Canopy | AI Content Strategy + SEO for Squarespace",
+  "lang": "en",
+  "description": "Canopy builds your content strategy, writes every post from your real search data, and publishes to Squarespace in one click. Get found in Google and in AI answers.",
+  "h1": [
+   "Blog on autopilot."
+  ],
+  "nav": [
+   "Canopy",
+   "Pricing",
+   "FAQ",
+   "Sign in",
+   "Start free",
+   "Pricing",
+   "FAQ",
+   "Sign in",
+   "Start free"
+  ]
+ },
+ "fontsLoaded": [
+  "PP Neue Montreal 500",
+  "PP Neue Montreal 600",
+  "Martina Plantijn 500",
+  "PP Neue Montreal Fallback normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 7,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 7374,
+ "mobilePageHeight": 9495,
+ "mobileOverflowX": false
+}

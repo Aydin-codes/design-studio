@@ -1,0 +1,255 @@
+{
+ "id": "s0028",
+ "url": "https://motion.dev/plus",
+ "capturedAt": "2026-12-11T05:24:47.245Z",
+ "finalUrl": "https://motion.dev/plus",
+ "tokens": {
+  "title": "Motion+ (Motion Plus): premium animation examples, components and AI Kit",
+  "body": "rgb(8, 8, 8)",
+  "cssVars": {
+   "--foreground": "#ededec",
+   "--foreground-feint": "#7a8180",
+   "--background": "#0d1111",
+   "--layer": "#13181a",
+   "--border": "#1e2427",
+   "--accent": "#e8eeee",
+   "--accent-light": "rgba(232, 238, 238, .08)",
+   "--accent-feint": "rgba(232, 238, 238, .04)",
+   "--surface-deep": "#060607",
+   "--surface-deepest": "#030304",
+   "--motion-plus-accent": "oklch(.76 .15 155)",
+   "--accent-2": "var(--motion-plus-accent)",
+   "--accent-3": "#a5b4fc",
+   "--code-bg": "#111112",
+   "--code-border": "#1e1e20",
+   "--font-sans": "\"TASA Orbiter\", sans-serif",
+   "--font-mono": "\"Geist Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+   "--max-width": "980px",
+   "--bg-hue": "0deg",
+   "--bg-grayscale": "0",
+   "--dossier-stripe-angle": "119deg",
+   "--dossier-stripe-color": "color-mix(in srgb, var(--foreground) 10%, transparent)",
+   "--dossier-stripe-stroke": "1.5px",
+   "--dossier-stripe-period": "8px",
+   "--error": "#ff5f57",
+   "--on-accent": "#fff",
+   "--kicker-tracking-tight": ".1em",
+   "--kicker-tracking-loose": ".18em",
+   "--lab-yellow": "oklch(.88 .18 96)",
+   "--lab-rind": "oklch(.76 .15 155)",
+   "--lab-blueberry": "oklch(.68 .18 255)",
+   "--lab-blackcurrant": "oklch(.64 .18 302)",
+   "--lab-dragonfruit": "oklch(.72 .2 345)",
+   "--lab-watermelon": "oklch(.67 .22 26.43)",
+   "--tier-s": "var(--lab-yellow)",
+   "--tier-s-bg": "color-mix(in oklch, var(--lab-yellow) 10%, transparent)",
+   "--tier-a": "var(--lab-rind)",
+   "--tier-a-bg": "color-mix(in oklch, var(--lab-rind) 10%, transparent)",
+   "--tier-b": "var(--lab-blueberry)",
+   "--tier-b-bg": "color-mix(in oklch, var(--lab-blueberry) 10%, transparent)",
+   "--tier-c": "var(--lab-blackcurrant)",
+   "--tier-c-bg": "color-mix(in oklch, var(--lab-blackcurrant) 10%, transparent)",
+   "--tier-d": "var(--lab-dragonfruit)",
+   "--tier-d-bg": "color-mix(in oklch, var(--lab-dragonfruit) 10%, transparent)",
+   "--tier-f": "var(--lab-watermelon)",
+   "--tier-f-bg": "color-mix(in oklch, var(--lab-watermelon) 10%, transparent)",
+   "--site-ink": "#080808"
+  },
+  "textColors": [
+   [
+    "oklch(0.76 0.15 155)",
+    213
+   ],
+   [
+    "oklch(0.94 0.008 96)",
+    116
+   ],
+   [
+    "oklch(0.69 0.012 148)",
+    69
+   ],
+   [
+    "rgb(8, 8, 8)",
+    51
+   ],
+   [
+    "rgb(26, 26, 28)",
+    33
+   ],
+   [
+    "color(srgb 0.927453 0.922291 0.899187 / 0.24)",
+    24
+   ],
+   [
+    "rgb(10, 14, 11)",
+    8
+   ],
+   [
+    "rgb(110, 106, 100)",
+    8
+   ]
+  ],
+  "backgrounds": [
+   [
+    "oklch(0.76 0.15 155)",
+    45
+   ],
+   [
+    "rgb(20, 18, 20)",
+    41
+   ],
+   [
+    "rgb(8, 8, 8)",
+    25
+   ],
+   [
+    "oklch(0.94 0.008 96)",
+    18
+   ],
+   [
+    "rgb(0, 0, 0)",
+    14
+   ],
+   [
+    "color(srgb 0.927453 0.922291 0.899187 / 0.08)",
+    10
+   ],
+   [
+    "color(srgb 0.927453 0.922291 0.899187 / 0.16)",
+    5
+   ],
+   [
+    "color(srgb 0.0744136 0.0881862 0.0743742)",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "TASA Orbiter 400",
+    413
+   ],
+   [
+    "Geist Mono 400",
+    90
+   ],
+   [
+    "TASA Orbiter 700",
+    19
+   ],
+   [
+    "-apple-system 500",
+    3
+   ],
+   [
+    "Geist Mono 700",
+    2
+   ],
+   [
+    "-apple-system 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "40px",
+    216
+   ],
+   [
+    "15px",
+    104
+   ],
+   [
+    "11px",
+    79
+   ],
+   [
+    "16px",
+    63
+   ],
+   [
+    "20px",
+    21
+   ],
+   [
+    "12px",
+    15
+   ],
+   [
+    "30px",
+    11
+   ],
+   [
+    "10px",
+    10
+   ],
+   [
+    "13px",
+    3
+   ],
+   [
+    "34.56px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    51
+   ],
+   [
+    "3px",
+    3
+   ],
+   [
+    "6px",
+    2
+   ],
+   [
+    "4px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.gstatic.com/",
+   "https://fonts.gstatic.com/s/tasaorbiter/v2/3XFtErw3860rsdSUVZx78hP2QtzZ9v5Cbw.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Motion+ (Motion Plus): premium animation examples, components and AI Kit",
+  "lang": "en",
+  "description": "Motion+ (Motion Plus) is a one-time payment for 580+ premium animation examples, Motion UI and the AI Kit, from the makers of Motion.",
+  "h1": [
+   "Motion+ (Motion Plus):\nBuild exceptional animations. Ship them faster."
+  ],
+  "nav": [
+   "Motion",
+   "DOCS\nDOCS",
+   "EXAMPLES\nEXAMPLES",
+   "AI KIT\nAI KIT",
+   "GET MOTION+\nGET MOTION+",
+   "About",
+   "Changelog",
+   "Docs",
+   "Examples",
+   "Magazine",
+   "Made with Motion",
+   "Partners",
+   "Troubleshooting",
+   "AI Kit"
+  ]
+ },
+ "fontsLoaded": [
+  "Geist Mono 100 900",
+  "TASA Orbiter 400 800"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 9015,
+ "mobilePageHeight": 10410,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,139 @@
+{
+ "id": "s0377",
+ "url": "https://bureau-va.com",
+ "capturedAt": "2026-12-11T05:35:20.057Z",
+ "finalUrl": "https://www.bureau-va.com/",
+ "tokens": {
+  "title": "Bureau for Visual Affairs",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--layout-item-padding": "calc(20rem / 16)",
+   "--dark-grey": "#DBDBDB",
+   "--light-grey": "#F2F2F2",
+   "--background": "#DBDBDB",
+   "--foreground": "#F2F2F2"
+  },
+  "textColors": [
+   [
+    "rgb(51, 53, 58)",
+    56
+   ],
+   [
+    "rgb(255, 255, 255)",
+    7
+   ],
+   [
+    "rgb(51, 51, 51)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(242, 242, 242)",
+    20
+   ],
+   [
+    "rgb(0, 0, 0)",
+    7
+   ],
+   [
+    "rgb(255, 255, 255)",
+    3
+   ],
+   [
+    "rgb(219, 219, 219)",
+    2
+   ],
+   [
+    "rgb(249, 255, 198)",
+    1
+   ],
+   [
+    "rgb(40, 255, 192)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Saans 400",
+    35
+   ],
+   [
+    "Saans 380",
+    24
+   ],
+   [
+    "Saans Medium 570",
+    8
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    35
+   ],
+   [
+    "18px",
+    20
+   ],
+   [
+    "100px",
+    5
+   ],
+   [
+    "138.5px",
+    3
+   ],
+   [
+    "14px",
+    2
+   ],
+   [
+    "27px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    21
+   ],
+   [
+    "10px",
+    11
+   ],
+   [
+    "24px",
+    8
+   ],
+   [
+    "0px 0px 0px 10px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Bureau for Visual Affairs",
+  "lang": "en",
+  "description": "",
+  "h1": [
+   "Bureau for\nVisual Affairs"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Saans 380",
+  "Saans Medium 380"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 5,
+  "libs": []
+ },
+ "pageHeight": 6657,
+ "mobilePageHeight": 9201,
+ "mobileOverflowX": false
+}

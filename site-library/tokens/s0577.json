@@ -1,0 +1,83 @@
+{
+ "id": "s0577",
+ "url": "http://www.brut-magazin.de",
+ "capturedAt": "2026-12-11T05:39:47.323Z",
+ "finalUrl": "http://www.brut-magazin.de/",
+ "tokens": {
+  "title": "STRATO - Domain not available",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(51, 51, 51)",
+    6
+   ],
+   [
+    "rgb(119, 119, 119)",
+    6
+   ],
+   [
+    "rgb(0, 0, 238)",
+    2
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(243, 243, 243)",
+    1
+   ],
+   [
+    "rgb(255, 136, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Open Sans 400",
+    9
+   ],
+   [
+    "Open Sans 700",
+    6
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18px",
+    6
+   ],
+   [
+    "14px",
+    6
+   ],
+   [
+    "16px",
+    3
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "STRATO - Domain not available",
+  "lang": "",
+  "description": "",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 1081,
+ "mobilePageHeight": 2121,
+ "mobileOverflowX": false
+}

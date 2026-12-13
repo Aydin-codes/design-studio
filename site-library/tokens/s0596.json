@@ -1,0 +1,141 @@
+{
+ "id": "s0596",
+ "url": "https://www.jasonpontin.com",
+ "capturedAt": "2026-12-11T05:40:05.243Z",
+ "finalUrl": "https://www.jasonpontin.com/",
+ "tokens": {
+  "title": "Home | Jason Pontin",
+  "body": "rgb(255, 71, 46)",
+  "cssVars": {
+   "--swiper-theme-color": "#007aff",
+   "--cursor-x": "0",
+   "--cursor-y": "0",
+   "--cursor-z": "0",
+   "--cursor-scale": "1",
+   "--scrollbar-width": "16px"
+  },
+  "textColors": [
+   [
+    "rgb(255, 71, 46)",
+    26
+   ],
+   [
+    "rgb(0, 0, 0)",
+    25
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    13
+   ],
+   [
+    "rgb(235, 235, 232)",
+    12
+   ],
+   [
+    "rgb(255, 71, 46)",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "Haas Grot Disp Web 600",
+    18
+   ],
+   [
+    "Haas Grot Text Web 700",
+    15
+   ],
+   [
+    "Haas Grot Text Web 400",
+    9
+   ],
+   [
+    "Haas Grot Disp Web 700",
+    6
+   ],
+   [
+    "miller-text 400",
+    2
+   ],
+   [
+    "Haas Grot Text Web 800",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    18
+   ],
+   [
+    "64px",
+    9
+   ],
+   [
+    "36px",
+    9
+   ],
+   [
+    "150px",
+    6
+   ],
+   [
+    "16px",
+    4
+   ],
+   [
+    "12px",
+    2
+   ],
+   [
+    "20px",
+    2
+   ],
+   [
+    "12.8px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    24
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Home | Jason Pontin",
+  "lang": "en-US",
+  "description": "lkjasdlfkjalsdkjfasdf",
+  "h1": [
+   "Home"
+  ],
+  "nav": [
+   "Home",
+   "Essays",
+   "Investing",
+   "Journalism",
+   "Speaking",
+   "About"
+  ]
+ },
+ "fontsLoaded": [
+  "Haas Grot Text Web 700",
+  "Haas Grot Text Web 400",
+  "Haas Grot Disp Web 600",
+  "miller-text 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 4734,
+ "mobilePageHeight": 4167,
+ "mobileOverflowX": false
+}

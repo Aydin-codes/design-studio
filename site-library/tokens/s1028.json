@@ -1,0 +1,216 @@
+{
+ "id": "s1028",
+ "url": "https://www.saintkatearts.com",
+ "capturedAt": "2026-12-11T05:49:59.365Z",
+ "finalUrl": "https://www.saintkatearts.com/",
+ "tokens": {
+  "title": "Saint Kate – The Arts Hotel | Boutique Milwaukee Hotel",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    99
+   ],
+   [
+    "rgb(255, 255, 255)",
+    43
+   ],
+   [
+    "rgb(20, 20, 20)",
+    26
+   ],
+   [
+    "rgb(231, 0, 0)",
+    14
+   ],
+   [
+    "rgb(237, 12, 0)",
+    7
+   ],
+   [
+    "rgb(167, 167, 165)",
+    4
+   ],
+   [
+    "rgb(253, 0, 0)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    17
+   ],
+   [
+    "rgb(30, 30, 30)",
+    4
+   ],
+   [
+    "rgb(253, 0, 0)",
+    3
+   ],
+   [
+    "rgb(238, 250, 253)",
+    2
+   ],
+   [
+    "rgb(237, 12, 0)",
+    2
+   ],
+   [
+    "rgb(237, 12, 1)",
+    1
+   ],
+   [
+    "rgb(240, 240, 240)",
+    1
+   ],
+   [
+    "rgb(240, 240, 237)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Ogg 400",
+    55
+   ],
+   [
+    "Archivo 400",
+    48
+   ],
+   [
+    "Archivo 700",
+    41
+   ],
+   [
+    "Archivo 200",
+    35
+   ],
+   [
+    "Archivo 500",
+    14
+   ],
+   [
+    "Metropolis 500",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13px",
+    52
+   ],
+   [
+    "16px",
+    42
+   ],
+   [
+    "14px",
+    28
+   ],
+   [
+    "24px",
+    23
+   ],
+   [
+    "10px",
+    17
+   ],
+   [
+    "12px",
+    6
+   ],
+   [
+    "72px",
+    6
+   ],
+   [
+    "15px",
+    5
+   ],
+   [
+    "32px",
+    5
+   ],
+   [
+    "28px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    7
+   ],
+   [
+    "8px",
+    3
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 56, 255, 0.22) 0px 0px 0px 4px",
+    3
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://saintkatearts.com/dist/fonts/Archivo_Expanded-Bold.woff2",
+   "https://saintkatearts.com/dist/fonts/Archivo_Expanded-Medium.woff2",
+   "https://saintkatearts.com/dist/fonts/Archivo_Expanded-Regular.woff2",
+   "https://saintkatearts.com/dist/fonts/Ogg-Italic.woff2",
+   "https://saintkatearts.com/dist/fonts/Ogg-Roman.woff2",
+   "https://www.thehotelsnetwork.com/_/fonts?family=ogg____01jd9tnhs8tm1ek274asyba3ey,gt__america__01jd9tnhs8tm1ek274asyba3ey"
+  ]
+ },
+ "meta": {
+  "title": "Saint Kate – The Arts Hotel | Boutique Milwaukee Hotel",
+  "lang": "en-US",
+  "description": "Discover an artfully stylish experience in the heart of Milwaukee's Theater District. Indulge in unique accommodation, creative cuisine and luxe amenities.",
+  "h1": [
+   "“One of the Absolute Coolest Hotels\nin Wisconsin”"
+  ],
+  "nav": [
+   "BOOK NOW",
+   "BOOK NOW",
+   "Holidays",
+   "Link",
+   "Accommodations",
+   "Amenities",
+   "Packages",
+   "Business Travel",
+   "Food & Drink",
+   "the Bar",
+   "Upper Bar",
+   "Proof Pizza",
+   "The Dark Room",
+   "Art & Music"
+  ]
+ },
+ "fontsLoaded": [
+  "Ogg 400",
+  "Ogg 400 italic",
+  "Archivo 700",
+  "Archivo 500",
+  "GT America 01JD9TNHS8TM1EK274ASYBA3EY 400",
+  "Ogg  01JD9TNHS8TM1EK274ASYBA3EY 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 3,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 10175,
+ "mobilePageHeight": 11912,
+ "mobileOverflowX": false
+}

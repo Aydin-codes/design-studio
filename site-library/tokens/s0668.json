@@ -1,0 +1,177 @@
+{
+ "id": "s0668",
+ "url": "https://stateofaidesign.com",
+ "capturedAt": "2026-12-11T05:41:36.011Z",
+ "finalUrl": "https://stateofaidesign.com/",
+ "tokens": {
+  "title": "AI in Design Report 2026",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    131
+   ],
+   [
+    "rgb(255, 255, 255)",
+    34
+   ],
+   [
+    "rgb(43, 43, 43)",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0.6)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.6)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    55
+   ],
+   [
+    "rgb(255, 255, 255)",
+    54
+   ],
+   [
+    "rgb(205, 171, 254)",
+    34
+   ],
+   [
+    "rgb(254, 113, 65)",
+    11
+   ],
+   [
+    "rgb(209, 221, 211)",
+    4
+   ],
+   [
+    "rgb(153, 238, 255)",
+    1
+   ],
+   [
+    "rgb(240, 255, 28)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Beausite Classic Medium 500",
+    102
+   ],
+   [
+    "Beausite Classic Regular 400",
+    57
+   ],
+   [
+    "Geist Mono 500",
+    12
+   ],
+   [
+    "sans-serif 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    40
+   ],
+   [
+    "18px",
+    34
+   ],
+   [
+    "40px",
+    18
+   ],
+   [
+    "14px",
+    15
+   ],
+   [
+    "80px",
+    12
+   ],
+   [
+    "13px",
+    12
+   ],
+   [
+    "15px",
+    9
+   ],
+   [
+    "24px",
+    7
+   ],
+   [
+    "120px",
+    6
+   ],
+   [
+    "12px",
+    5
+   ]
+  ],
+  "radii": [
+   [
+    "100%",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.gstatic.com/"
+  ]
+ },
+ "meta": {
+  "title": "AI in Design Report 2026",
+  "lang": "en-US",
+  "description": "The second annual report by Designer Fund and Foundation Capital on how design teams are adapting to AI across tooling, craft, and org.",
+  "h1": [
+   "AI in Design Report 2026",
+   "In 2025, designers were experimenting with AI. In 2026, they’re rebuilding around it.",
+   "The great toolstack shakeup"
+  ],
+  "nav": [
+   "About\n\nAbout",
+   "Tools\n\n01",
+   "Craft\n\n02",
+   "Teams\n\n03",
+   "Sierra\n\n01",
+   "Linear\n\n02",
+   "Shopify\n\n03",
+   "Stripe\n\n04",
+   "Anthropic\n\n05",
+   "Notion\n\n06",
+   "Framer\n\n07\n\nComing soon",
+   "About\n\nAbout",
+   "Tools\n\n01",
+   "Craft\n\n02"
+  ]
+ },
+ "fontsLoaded": [
+  "Geist Mono 500",
+  "Beausite Classic Medium 500",
+  "Beausite Classic Regular 400",
+  "Inter 400",
+  "Beausite Classic Medium Placeholder normal",
+  "Beausite Classic Regular Placeholder normal",
+  "Inter Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 6,
+  "libs": []
+ },
+ "pageHeight": 11209,
+ "mobilePageHeight": 10577,
+ "mobileOverflowX": false
+}

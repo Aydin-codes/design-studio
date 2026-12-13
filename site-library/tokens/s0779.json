@@ -1,0 +1,188 @@
+{
+ "id": "s0779",
+ "url": "https://madebyhusk.com",
+ "capturedAt": "2026-12-11T05:44:13.810Z",
+ "finalUrl": "https://madebyhusk.com/",
+ "tokens": {
+  "title": "HUSK · Custom kitchen fronts for IKEA, Howdens & DIY Kitchens cabinets",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--swiper-theme-color": "#{$themeColor}"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    253
+   ],
+   [
+    "rgb(255, 255, 255)",
+    38
+   ],
+   [
+    "rgb(18, 18, 18)",
+    2
+   ],
+   [
+    "rgb(51, 51, 51)",
+    1
+   ],
+   [
+    "rgb(49, 49, 49)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(253, 252, 243)",
+    11
+   ],
+   [
+    "rgba(0, 0, 0, 0.2)",
+    9
+   ],
+   [
+    "rgb(235, 234, 223)",
+    7
+   ],
+   [
+    "rgb(0, 0, 0)",
+    6
+   ],
+   [
+    "rgb(222, 223, 212)",
+    3
+   ],
+   [
+    "rgba(244, 240, 232, 0.5)",
+    1
+   ],
+   [
+    "rgb(236, 227, 211)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Suisse Intl Regular 400",
+    269
+   ],
+   [
+    "Suisse Intl Medium 400",
+    14
+   ],
+   [
+    "Chap Light 400",
+    9
+   ],
+   [
+    "Suisse Intl Regular 500",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    120
+   ],
+   [
+    "20px",
+    84
+   ],
+   [
+    "13px",
+    34
+   ],
+   [
+    "30px",
+    32
+   ],
+   [
+    "47px",
+    18
+   ],
+   [
+    "14px",
+    2
+   ],
+   [
+    "18px",
+    2
+   ],
+   [
+    "7.8px",
+    1
+   ],
+   [
+    "9.6px",
+    1
+   ],
+   [
+    "12px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "9999px",
+    42
+   ],
+   [
+    "2px",
+    8
+   ],
+   [
+    "8px",
+    7
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(172, 171, 171, 0.3) 0px -1px 10px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) -17px 0px 35px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "HUSK · Custom kitchen fronts for IKEA, Howdens & DIY Kitchens cabinets",
+  "lang": "en-GB",
+  "description": "We pair handcrafted kitchen fronts with cabinet systems from IKEA and other high-street suppliers.\n\nThat might mean choosing HUSK fronts for your new kitchen plans, designing bespoke cabinetry, or blending the two for something completely unique.",
+  "h1": [
+   "Custom kitchen fronts & bespoke cabinetry.\nDesigned & made in Bristol"
+  ],
+  "nav": [
+   "Case Studies",
+   "Journal",
+   "REQUEST A QUOTE",
+   "Request a Quote",
+   "Case Studies",
+   "Journal",
+   "Request a Quote",
+   "Discover Planning",
+   "How it Works",
+   "Request Samples",
+   "Pricing Examples",
+   "Visit Showroom",
+   "Pick your Pathway",
+   "Essential"
+  ]
+ },
+ "fontsLoaded": [
+  "Chap Light normal",
+  "Suisse Intl Regular normal",
+  "Suisse Intl Medium normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 4,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 11291,
+ "mobilePageHeight": 12108,
+ "mobileOverflowX": false
+}

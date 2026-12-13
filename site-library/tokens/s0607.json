@@ -1,0 +1,131 @@
+{
+ "id": "s0607",
+ "url": "https://non-standard.studio",
+ "capturedAt": "2026-12-11T05:40:15.698Z",
+ "finalUrl": "https://non-standard.studio/",
+ "tokens": {
+  "title": "NON — STANDARD",
+  "body": "rgb(19, 19, 19)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(210, 211, 214)",
+    388
+   ],
+   [
+    "rgb(88, 89, 91)",
+    275
+   ],
+   [
+    "rgb(255, 255, 255)",
+    37
+   ],
+   [
+    "rgb(148, 150, 153)",
+    29
+   ],
+   [
+    "rgb(19, 19, 19)",
+    10
+   ],
+   [
+    "rgb(248, 248, 249)",
+    6
+   ],
+   [
+    "rgb(65, 64, 66)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(248, 248, 249)",
+    14
+   ],
+   [
+    "rgba(40, 40, 41, 0.5)",
+    10
+   ],
+   [
+    "",
+    8
+   ],
+   [
+    "rgb(19, 19, 19)",
+    2
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgb(148, 150, 153)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "ABC Diatype 400",
+    739
+   ],
+   [
+    "ABC Diatype Mono 400",
+    9
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    738
+   ],
+   [
+    "10px",
+    10
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    8
+   ],
+   [
+    "9999px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    8
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "NON — STANDARD",
+  "lang": "en",
+  "description": "NON — STANDARD is a design studio founded in collaboration. We partner with brands and individuals to uncover core values and translate them into contextually driven experiences: visual identities, websites, and generative systems.",
+  "h1": [],
+  "nav": [
+   "Studio",
+   "Opportunities",
+   "News",
+   "Contact"
+  ]
+ },
+ "fontsLoaded": [
+  "ABC Diatype normal",
+  "ABC Diatype Mono normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 6,
+  "libs": [
+   "Swiper"
+  ]
+ },
+ "pageHeight": 6611,
+ "mobilePageHeight": 6003,
+ "mobileOverflowX": false
+}

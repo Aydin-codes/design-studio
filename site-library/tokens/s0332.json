@@ -1,0 +1,141 @@
+{
+ "id": "s0332",
+ "url": "https://giorgospapadakis.com",
+ "capturedAt": "2026-12-11T05:33:59.876Z",
+ "finalUrl": "https://giorgospapadakis.com/",
+ "tokens": {
+  "title": "Giorgos Papadakis",
+  "body": "rgb(24, 24, 24)",
+  "cssVars": {
+   "--cc-font-family": "\"neue-haas-unica\",ui-sans-serif,system-ui,-apple-system,\"Segoe UI\",\"Helvetica Neue\",Arial,\"Noto Sans\",sans-serif",
+   "--cc-modal-border-radius": ".5rem",
+   "--cc-btn-border-radius": "3px",
+   "--cc-modal-transition-duration": ".25s",
+   "--cc-link-color": "#d0d0d0",
+   "--cc-modal-margin": "1rem",
+   "--cc-z-index": "2147483647",
+   "--cc-bg": "#181818",
+   "--cc-primary-color": "#2c2f31",
+   "--cc-secondary-color": "#e9e9e9",
+   "--cc-btn-primary-bg": "#ffffff70",
+   "--cc-btn-primary-color": "#fff",
+   "--cc-btn-primary-border-color": "none",
+   "--cc-btn-primary-hover-bg": "#ffffffea",
+   "--cc-btn-primary-hover-color": "#0f0f10",
+   "--cc-btn-primary-hover-border-color": "var(--cc-btn-primary-hover-bg)",
+   "--cc-btn-secondary-bg": "#70707050",
+   "--cc-btn-secondary-color": "var(--cc-primary-color)",
+   "--cc-btn-secondary-border-color": "var(--cc-btn-secondary-bg)",
+   "--cc-btn-secondary-hover-bg": "#ffffffc3",
+   "--cc-btn-secondary-hover-color": "#0f0f10",
+   "--cc-btn-secondary-hover-border-color": "#d4dae0",
+   "--cc-separator-border-color": "#f0f4f7",
+   "--cc-toggle-on-bg": "#707070",
+   "--cc-toggle-off-bg": "#707070",
+   "--cc-toggle-on-knob-bg": "#ffffffd5",
+   "--cc-toggle-off-knob-bg": "var(--cc-toggle-on-knob-bg)",
+   "--cc-toggle-enabled-icon-color": "var(--cc-bg)",
+   "--cc-toggle-disabled-icon-color": "var(--cc-bg)",
+   "--cc-toggle-readonly-bg": "#707070",
+   "--cc-toggle-readonly-knob-bg": "#ffffffd5",
+   "--cc-toggle-readonly-knob-icon-color": "var(--cc-toggle-readonly-bg)",
+   "--cc-section-category-border": "var(--cc-cookie-category-block-bg)",
+   "--cc-cookie-category-block-bg": "#fff0",
+   "--cc-cookie-category-block-border": "#707070c9",
+   "--cc-cookie-category-block-hover-bg": "#707070c9",
+   "--cc-cookie-category-block-hover-border": "#e9eff4",
+   "--cc-cookie-category-expanded-block-bg": "transparent",
+   "--cc-cookie-category-expanded-block-hover-bg": "#dee4e9",
+   "--cc-overlay-bg": "#181818",
+   "--cc-webkit-scrollbar-bg": "var(--cc-section-category-border)",
+   "--cc-webkit-scrollbar-hover-bg": "var(--cc-btn-primary-hover-bg)",
+   "--cc-footer-bg": "var(--cc-btn-secondary-bg)",
+   "--cc-footer-color": "var(--cc-secondary-color)",
+   "--cc-footer-border-color": "#e4eaed",
+   "--cc-pm-toggle-border-radius": "3px",
+   "--selection-bg": "none",
+   "--selection-fg": "#d3d3d3",
+   "--cc-btn-padding": "10px 16px 13px 16px",
+   "--cc-btn-font-size": "14px",
+   "--cc-toggle-bg-off": "#2b2b2c",
+   "--cc-toggle-bg-on": "#d0d0d0",
+   "--cc-toggle-knob-bg": "#0f0f10",
+   "--cc-toggle-text": "#0f0f10",
+   "--cc-border-color": "var(--cc-separator-color)",
+   "--cc-title-color": "#f5f5f5",
+   "--cc-subtitle-color": "#bdbdbd",
+   "--cc-link-color-hover": "#fff",
+   "--cc-text": "#e9e9e9",
+   "--cc-btn-primary-text": "#0f0f10",
+   "--cc-btn-secondary-text": "#e9e9e9",
+   "--cc-toggle-border-radius": "3px",
+   "--cc-separator-color": "#e9e9e9"
+  },
+  "textColors": [
+   [
+    "rgb(112, 112, 112)",
+    12
+   ],
+   [
+    "rgb(233, 233, 233)",
+    4
+   ],
+   [
+    "rgb(27, 27, 27)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(24, 24, 24)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "neue-haas-unica 500",
+    17
+   ]
+  ],
+  "fontSizes": [
+   [
+    "20px",
+    17
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=DM+Mono:ital@0;1&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Giorgos Papadakis",
+  "lang": "en",
+  "description": "Giorgos Papadakis is an independent graphic designer & art director specializing in branding, visual identities and creative narratives.",
+  "h1": [],
+  "nav": [
+   "Work",
+   "Flow",
+   "About",
+   "Giorgos Papadakis",
+   "work",
+   "flow",
+   "about"
+  ]
+ },
+ "fontsLoaded": [
+  "neue-haas-unica 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 901,
+ "mobilePageHeight": 845,
+ "mobileOverflowX": false
+}

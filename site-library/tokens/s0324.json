@@ -1,0 +1,182 @@
+{
+ "id": "s0324",
+ "url": "https://www.bleibtgleich.com",
+ "capturedAt": "2026-12-11T05:33:49.475Z",
+ "finalUrl": "https://www.bleibtgleich.com/",
+ "tokens": {
+  "title": "Bleibt Gleich — Unterhaltung mit Haltung – immer auf Kurs",
+  "body": "rgb(26, 26, 46)",
+  "cssVars": {
+   "--primary": "#F5C842",
+   "--secondary": "#C8B98A",
+   "--accent": "#F08030",
+   "--bg": "#1A1A2E",
+   "--text": "#EDEDED"
+  },
+  "textColors": [
+   [
+    "rgb(237, 237, 237)",
+    24
+   ],
+   [
+    "rgb(245, 200, 66)",
+    20
+   ],
+   [
+    "color(srgb 0.929412 0.929412 0.929412 / 0.55)",
+    20
+   ],
+   [
+    "color(srgb 0.929412 0.929412 0.929412 / 0.35)",
+    20
+   ],
+   [
+    "color(srgb 0.929412 0.929412 0.929412 / 0.45)",
+    1
+   ],
+   [
+    "color(srgb 0.929412 0.929412 0.929412 / 0.6)",
+    1
+   ],
+   [
+    "rgb(240, 128, 48)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "color(srgb 0.135059 0.135059 0.210353)",
+    20
+   ],
+   [
+    "color(srgb 0.960784 0.784314 0.258824 / 0.15)",
+    20
+   ],
+   [
+    "color(srgb 0.151608 0.151608 0.225333)",
+    19
+   ],
+   [
+    "color(srgb 0.929412 0.929412 0.929412 / 0.05)",
+    2
+   ],
+   [
+    "color(srgb 0.929412 0.929412 0.929412 / 0.12)",
+    1
+   ],
+   [
+    "rgb(245, 200, 66)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Bebas Neue 400",
+    24
+   ],
+   [
+    "Barlow 400",
+    22
+   ],
+   [
+    "Barlow 500",
+    21
+   ],
+   [
+    "Barlow 700",
+    20
+   ],
+   [
+    "Bebas Neue 700",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    20
+   ],
+   [
+    "19.2px",
+    20
+   ],
+   [
+    "14.4px",
+    20
+   ],
+   [
+    "12.48px",
+    20
+   ],
+   [
+    "16px",
+    3
+   ],
+   [
+    "28px",
+    1
+   ],
+   [
+    "12.8px",
+    1
+   ],
+   [
+    "88px",
+    1
+   ],
+   [
+    "16.8px",
+    1
+   ],
+   [
+    "22.4px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    43
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Bleibt Gleich — Unterhaltung mit Haltung – immer auf Kurs",
+  "lang": "de",
+  "description": "Unterhaltung mit Haltung – immer auf Kurs",
+  "h1": [
+   "Bleibt Gleich"
+  ],
+  "nav": [
+   "Bleibt Gleich",
+   "1",
+   "2",
+   "Next →"
+  ]
+ },
+ "fontsLoaded": [
+  "Barlow 400",
+  "Barlow 500",
+  "Barlow 700",
+  "Bebas Neue 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 6450,
+ "mobilePageHeight": 9902,
+ "mobileOverflowX": false
+}

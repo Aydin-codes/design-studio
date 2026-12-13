@@ -1,0 +1,182 @@
+{
+ "id": "s1107",
+ "url": "http://www.species-in-pieces.com",
+ "capturedAt": "2026-12-11T05:51:59.004Z",
+ "finalUrl": "http://www.species-in-pieces.com/",
+ "tokens": {
+  "title": "In Pieces - 30 Endangered Species, 30 Pieces.",
+  "body": "rgb(26, 26, 29)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    97
+   ],
+   [
+    "rgb(240, 50, 82)",
+    68
+   ],
+   [
+    "rgb(112, 110, 110)",
+    30
+   ],
+   [
+    "rgb(187, 187, 187)",
+    29
+   ],
+   [
+    "rgb(68, 68, 68)",
+    27
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    24
+   ],
+   [
+    "rgb(27, 27, 28)",
+    11
+   ],
+   [
+    "rgb(120, 120, 120)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(100, 100, 100, 0.07)",
+    3
+   ],
+   [
+    "rgb(37, 37, 40)",
+    2
+   ],
+   [
+    "rgb(19, 19, 21)",
+    2
+   ],
+   [
+    "rgb(17, 17, 19)",
+    2
+   ],
+   [
+    "rgb(26, 26, 29)",
+    1
+   ],
+   [
+    "rgb(36, 36, 39)",
+    1
+   ],
+   [
+    "rgb(36, 36, 38)",
+    1
+   ],
+   [
+    "rgb(35, 35, 38)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "BlocExtCond 300",
+    322
+   ],
+   [
+    "courier 300",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "10.5px",
+    60
+   ],
+   [
+    "14.175px",
+    54
+   ],
+   [
+    "17.85px",
+    32
+   ],
+   [
+    "45.675px",
+    31
+   ],
+   [
+    "21.525px",
+    23
+   ],
+   [
+    "15.75px",
+    22
+   ],
+   [
+    "10.206px",
+    11
+   ],
+   [
+    "13.23px",
+    9
+   ],
+   [
+    "26.25px",
+    9
+   ],
+   [
+    "11.025px",
+    8
+   ]
+  ],
+  "radii": [
+   [
+    "3px",
+    46
+   ],
+   [
+    "100px",
+    41
+   ],
+   [
+    "4px",
+    4
+   ],
+   [
+    "20px",
+    2
+   ],
+   [
+    "40px",
+    1
+   ],
+   [
+    "7px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "In Pieces - 30 Endangered Species, 30 Pieces.",
+  "lang": "",
+  "description": "30 species, 30 pieces. In Pieces is an interactive exhibition of 30 of the world’s most interesting but unfortunately endangered species — their survivals laying literally, in pieces.",
+  "h1": [
+   "In Pieces",
+   "IN",
+   "In Pieces"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "BlocExtCond normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 69,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 2250,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

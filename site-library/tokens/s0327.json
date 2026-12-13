@@ -1,0 +1,119 @@
+{
+ "id": "s0327",
+ "url": "https://tiffanydevos.be",
+ "capturedAt": "2026-12-11T05:33:51.923Z",
+ "finalUrl": "https://tiffanydevos.be/",
+ "tokens": {
+  "title": "Tiffany Devos • Graphic Designer",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    5
+   ],
+   [
+    "rgb(255, 73, 33)",
+    3
+   ],
+   [
+    "rgb(0, 69, 248)",
+    3
+   ],
+   [
+    "rgb(27, 205, 144)",
+    3
+   ],
+   [
+    "rgb(247, 188, 58)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 240, 215)",
+    22
+   ],
+   [
+    "rgb(247, 188, 58)",
+    21
+   ],
+   [
+    "rgb(255, 188, 208)",
+    16
+   ],
+   [
+    "rgb(194, 184, 255)",
+    15
+   ],
+   [
+    "rgb(0, 69, 248)",
+    15
+   ],
+   [
+    "rgb(255, 73, 33)",
+    14
+   ],
+   [
+    "rgb(105, 9, 9)",
+    5
+   ],
+   [
+    "rgb(27, 205, 144)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "Geist 500",
+    11
+   ],
+   [
+    "Geist 400",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    11
+   ],
+   [
+    "48px",
+    4
+   ],
+   [
+    "20px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Tiffany Devos • Graphic Designer",
+  "lang": "EN",
+  "description": "Want to make your brand look good? You've come to the right place! I'm a senior brand and graphic designer who dabbles in copywriting and a bit of strategy.",
+  "h1": [
+   "Tiffany Devos"
+  ],
+  "nav": [
+   "EMAIL ME",
+   "INSTAGRAM",
+   "LINKEDIN"
+  ]
+ },
+ "fontsLoaded": [
+  "Geist 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 2121,
+ "mobileOverflowX": false
+}

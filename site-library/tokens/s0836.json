@@ -1,0 +1,188 @@
+{
+ "id": "s0836",
+ "url": "http://silotheatre.co.nz",
+ "capturedAt": "2026-12-11T05:45:40.367Z",
+ "finalUrl": "https://silotheatre.co.nz/",
+ "tokens": {
+  "title": "Silo Theatre",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {
+   "--swiper-theme-color": "#007aff",
+   "--swiper-navigation-size": "44px"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    93
+   ],
+   [
+    "rgb(255, 255, 255)",
+    49
+   ],
+   [
+    "rgb(255, 244, 234)",
+    6
+   ],
+   [
+    "rgb(0, 37, 25)",
+    3
+   ],
+   [
+    "rgb(237, 237, 239)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    10
+   ],
+   [
+    "rgb(0, 0, 0)",
+    7
+   ],
+   [
+    "rgb(237, 237, 239)",
+    4
+   ],
+   [
+    "rgb(255, 244, 234)",
+    3
+   ],
+   [
+    "rgb(0, 37, 25)",
+    1
+   ],
+   [
+    "rgb(215, 44, 36)",
+    1
+   ],
+   [
+    "rgb(240, 221, 23)",
+    1
+   ],
+   [
+    "rgb(243, 117, 32)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "suisse-regular 400",
+    89
+   ],
+   [
+    "founders 400",
+    47
+   ],
+   [
+    "suisse-medium 400",
+    8
+   ],
+   [
+    "suisse-light 400",
+    8
+   ],
+   [
+    "suisse-regular 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "20px",
+    55
+   ],
+   [
+    "74px",
+    37
+   ],
+   [
+    "38px",
+    13
+   ],
+   [
+    "48px",
+    11
+   ],
+   [
+    "50px",
+    8
+   ],
+   [
+    "24px",
+    6
+   ],
+   [
+    "30px",
+    6
+   ],
+   [
+    "22px",
+    6
+   ],
+   [
+    "12px",
+    4
+   ],
+   [
+    "60px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "52px",
+    5
+   ],
+   [
+    "50%",
+    4
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Silo Theatre",
+  "lang": "en",
+  "description": "Discover the latest from Silo Theatre, including upcoming productions and announcements. ",
+  "h1": [
+   "SILO THEATRE – SUPER PASSES AVAILABLE NOW",
+   "SILO THEATRE – SUPER PASSES AVAILABLE NOW",
+   "SILO THEATRE – SUPER PASSES AVAILABLE NOW"
+  ],
+  "nav": [
+   "SILO",
+   "SUPER PASS INFO",
+   "Home",
+   "What's On",
+   "Receive Updates",
+   "Who we are",
+   "Support",
+   "Partners",
+   "News",
+   "Gifts",
+   "Contact",
+   "Login",
+   "Signup",
+   "Instagram"
+  ]
+ },
+ "fontsLoaded": [
+  "founders 400",
+  "sohne 400",
+  "suisse-medium 400",
+  "suisse-regular 400",
+  "suisse-light 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 6,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 11135,
+ "mobilePageHeight": 4729,
+ "mobileOverflowX": false
+}

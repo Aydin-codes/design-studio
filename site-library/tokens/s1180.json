@@ -1,0 +1,383 @@
+{
+ "id": "s1180",
+ "url": "https://inne.io",
+ "capturedAt": "2026-12-11T05:53:54.195Z",
+ "finalUrl": "https://inne.io/",
+ "tokens": {
+  "title": "inne | Hormone-free contraception - CE-certified",
+  "body": "rgb(252, 250, 247)",
+  "cssVars": {
+   "--swiper-theme-color": "#007aff",
+   "--swiper-navigation-size": "44px",
+   "--spacing-0-5": "0.125rem",
+   "--spacing-1": "0.25rem",
+   "--spacing-1-5": "0.375rem",
+   "--spacing-2": "0.5rem",
+   "--spacing-2-5": "0.625rem",
+   "--spacing-3": "0.75rem",
+   "--spacing-3-5": "0.875rem",
+   "--spacing-4": "1rem",
+   "--spacing-4-5": "1.125rem",
+   "--spacing-5": "1.25rem",
+   "--spacing-5-5": "1.375rem",
+   "--spacing-6": "1.5rem",
+   "--spacing-6-5": "1.625rem",
+   "--spacing-7": "1.75rem",
+   "--spacing-7-5": "1.875rem",
+   "--spacing-8": "2rem",
+   "--spacing-8-5": "2.125rem",
+   "--spacing-9": "2.25rem",
+   "--spacing-9-5": "2.375rem",
+   "--spacing-10": "2.5rem",
+   "--spacing-11": "2.75rem",
+   "--spacing-12": "3rem",
+   "--spacing-14": "3.5rem",
+   "--spacing-16": "4rem",
+   "--spacing-18": "4.5rem",
+   "--spacing-20": "5rem",
+   "--spacing-24": "6rem",
+   "--spacing-28": "7rem",
+   "--spacing-32": "8rem",
+   "--spacing-36": "9rem",
+   "--spacing-40": "10rem",
+   "--spacing-44": "11rem",
+   "--spacing-48": "12rem",
+   "--spacing-52": "13rem",
+   "--spacing-56": "14rem",
+   "--spacing-60": "15rem",
+   "--spacing-64": "16rem",
+   "--spacing-72": "18rem",
+   "--spacing-80": "20rem",
+   "--spacing-96": "24rem",
+   "--container-max-width": "1600px",
+   "--container-narrow-max-width": "1350px",
+   "--container-gutter": "var(--spacing-5)",
+   "--section-outer-spacing-block": "var(--spacing-14)",
+   "--section-inner-max-spacing-block": "var(--spacing-12)",
+   "--section-inner-spacing-inline": "var(--container-gutter)",
+   "--section-stack-spacing-block": "var(--spacing-10)",
+   "--grid-gutter": "var(--spacing-5)",
+   "--product-list-row-gap": "var(--spacing-8)",
+   "--product-list-column-gap": "var(--grid-gutter)",
+   "--input-gap": "var(--spacing-2)",
+   "--input-height": "2.625rem",
+   "--input-padding-inline": "var(--spacing-4)",
+   "--sticky-area-height": "calc(var(--sticky-announcement-bar-enabled, 0) * var(--announcement-bar-height, 0px) + var(--sticky-header-enabled, 0) * var(--header-height, 0px))",
+   "--transform-logical-flip": "1",
+   "--transform-origin-start": "left",
+   "--transform-origin-end": "right",
+   "--heading-font-family": "Fraunces, serif",
+   "--heading-font-weight": "400",
+   "--heading-font-style": "normal",
+   "--heading-text-transform": "normal",
+   "--heading-letter-spacing": "-0.02em",
+   "--text-font-family": "Jost, sans-serif",
+   "--text-font-weight": "400",
+   "--text-font-style": "normal",
+   "--text-letter-spacing": "0.0em",
+   "--text-h0": "3rem",
+   "--text-h1": "2.5rem",
+   "--text-h2": "2rem",
+   "--text-h3": "1.5rem",
+   "--text-h4": "1.375rem",
+   "--text-h5": "1.125rem",
+   "--text-h6": "1rem",
+   "--text-xs": "0.6875rem",
+   "--text-sm": "0.75rem",
+   "--text-base": "0.875rem",
+   "--text-lg": "1.125rem",
+   "--accent": "255 153 84",
+   "--text-primary": "77 39 14",
+   "--background-primary": "252 250 247",
+   "--dialog-background": "250 246 240",
+   "--border-color": "var(--text-color, var(--text-primary)) / 0.12",
+   "--button-background-primary": "255 153 84",
+   "--button-text-primary": "77 39 14",
+   "--button-background-secondary": "240 196 23",
+   "--button-text-secondary": "26 26 26",
+   "--success-background": "224 244 232",
+   "--success-text": "0 163 65",
+   "--warning-background": "255 246 233",
+   "--warning-text": "255 183 74",
+   "--error-background": "254 231 231",
+   "--error-text": "248 58 58",
+   "--on-sale-text": "248 58 58",
+   "--on-sale-badge-background": "248 58 58",
+   "--on-sale-badge-text": "255 255 255",
+   "--sold-out-badge-background": "0 0 0",
+   "--sold-out-badge-text": "255 255 255",
+   "--primary-badge-background": "128 60 238",
+   "--primary-badge-text": "255 255 255",
+   "--star-color": "255 183 74",
+   "--product-card-background": "255 255 255",
+   "--product-card-text": "26 26 26",
+   "--header-background": "250 246 240",
+   "--header-text": "77 39 14",
+   "--footer-background": "252 250 247",
+   "--footer-text": "77 39 14",
+   "--rounded-xs": "0.25rem",
+   "--rounded-sm": "0.9375rem",
+   "--rounded": "1.875rem",
+   "--rounded-lg": "3.75rem",
+   "--rounded-full": "9999px",
+   "--rounded-button": "3.75rem",
+   "--rounded-input": "0.5rem",
+   "--shadow-sm": "0 2px 8px rgb(var(--text-primary) / 0.1)",
+   "--shadow": "0 5px 15px rgb(var(--text-primary) / 0.1)",
+   "--shadow-md": "0 5px 30px rgb(var(--text-primary) / 0.1)",
+   "--shadow-block": "0px 18px 50px rgb(var(--text-primary) / 0.1)",
+   "--stagger-products-reveal-opacity": "0",
+   "--cursor-close-svg-url": "url(//inne.io/cdn/shop/t/33/assets/cursor-close.svg?v=147174565022153725511784546736)",
+   "--cursor-zoom-in-svg-url": "url(//inne.io/cdn/shop/t/33/assets/cursor-zoom-in.svg?v=154953035094101115921784546736)",
+   "--cursor-zoom-out-svg-url": "url(//inne.io/cdn/shop/t/33/assets/cursor-zoom-out.svg?v=16155520337305705181784546736)",
+   "--checkmark-svg-url": "url(//inne.io/cdn/shop/t/33/assets/checkmark.svg?v=130252845782177262741784546736)",
+   "--rc-color": "#040404",
+   "--rc-active-bg": "#efefef",
+   "--rc-active-color": "#000000",
+   "--sticky-announcement-bar-enabled": "0",
+   "--sticky-header-enabled": "1",
+   "--nm-accent-color": "#FF9954",
+   "--nm-accent-dark": "#FF9954",
+   "--nm-bg-light": "#fff2e7",
+   "--nm-text-ink": "#4D270E",
+   "--nm-text-gray": "#859191",
+   "--nm-surface": "#ffffff",
+   "--nm-overlay": "rgba(0,0,0,.45)",
+   "--nm-border-radius": "20px",
+   "--nm-shadow": "0 20px 50px rgba(0,0,0,.25)"
+  },
+  "textColors": [
+   [
+    "rgb(77, 39, 14)",
+    665
+   ],
+   [
+    "rgb(102, 105, 102)",
+    82
+   ],
+   [
+    "rgb(242, 133, 60)",
+    52
+   ],
+   [
+    "rgb(133, 145, 157)",
+    52
+   ],
+   [
+    "rgb(58, 58, 58)",
+    48
+   ],
+   [
+    "rgb(176, 168, 159)",
+    32
+   ],
+   [
+    "rgb(140, 123, 108)",
+    31
+   ],
+   [
+    "rgb(90, 45, 17)",
+    30
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    75
+   ],
+   [
+    "rgb(242, 133, 60)",
+    62
+   ],
+   [
+    "rgb(255, 153, 84)",
+    61
+   ],
+   [
+    "rgb(252, 250, 247)",
+    60
+   ],
+   [
+    "rgb(228, 217, 204)",
+    44
+   ],
+   [
+    "rgb(250, 245, 238)",
+    34
+   ],
+   [
+    "rgb(236, 230, 220)",
+    34
+   ],
+   [
+    "rgb(255, 154, 77)",
+    20
+   ]
+  ],
+  "fonts": [
+   [
+    "GT America Inne 400",
+    529
+   ],
+   [
+    "GT America Inne 700",
+    250
+   ],
+   [
+    "GT America Inne 600",
+    102
+   ],
+   [
+    "Oceanic Text 400",
+    66
+   ],
+   [
+    "GT America Inne 500",
+    62
+   ],
+   [
+    "GT America Inne 800",
+    40
+   ],
+   [
+    "GT America Inne 450",
+    22
+   ],
+   [
+    "Oceanic Text 700",
+    16
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    397
+   ],
+   [
+    "14px",
+    180
+   ],
+   [
+    "13px",
+    89
+   ],
+   [
+    "12px",
+    70
+   ],
+   [
+    "18px",
+    62
+   ],
+   [
+    "15px",
+    59
+   ],
+   [
+    "22px",
+    51
+   ],
+   [
+    "20px",
+    43
+   ],
+   [
+    "26px",
+    41
+   ],
+   [
+    "11px",
+    40
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    108
+   ],
+   [
+    "50%",
+    92
+   ],
+   [
+    "12px",
+    88
+   ],
+   [
+    "999px",
+    60
+   ],
+   [
+    "16px",
+    41
+   ],
+   [
+    "14px",
+    28
+   ],
+   [
+    "4px",
+    22
+   ],
+   [
+    "50px",
+    20
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0.25) 0px 20px 50px 0px",
+    2
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.shopifycdn.com/",
+   "https://fonts.googleapis.com/",
+   "https://inne.io/cdn/fonts/fraunces/fraunces_n4.8e6986daad4907c36a536fb8d55aaf5318c974ca.woff2",
+   "https://inne.io/cdn/fonts/jost/jost_n4.d47a1b6347ce4a4c9f437608011273009d91f2b7.woff2"
+  ]
+ },
+ "meta": {
+  "title": "inne | Hormone-free contraception - CE-certified",
+  "lang": "en",
+  "description": "The inne minilab: CE-certified, hormone-free contraception. Measure your progesterone at home from one drop of saliva and understand your cycle in the inne app.",
+  "h1": [
+   "Contraception, reimagined. Now 15% off."
+  ],
+  "nav": [
+   "Search",
+   "minilab",
+   "contraception",
+   "fertility",
+   "how it works",
+   "blog",
+   "science",
+   "certification",
+   "Am I eligible?",
+   "inne app",
+   "inne shop",
+   "Buy Now",
+   "Login",
+   "Search"
+  ]
+ },
+ "fontsLoaded": [
+  "GT America Inne normal",
+  "Oceanic Text normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 2,
+  "libs": [
+   "Swiper"
+  ]
+ },
+ "pageHeight": 14226,
+ "mobilePageHeight": 16602,
+ "mobileOverflowX": false
+}

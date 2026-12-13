@@ -1,0 +1,156 @@
+{
+ "id": "s0871",
+ "url": "https://www.sottosopracastelfranco.com",
+ "capturedAt": "2026-12-11T05:46:28.851Z",
+ "finalUrl": "https://sottosopra.com/",
+ "tokens": {
+  "title": "Sottosopra Festival 2026 — Castelfranco Veneto",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--font-display": "\"SoSo26\", \"Arial Narrow\", sans-serif",
+   "--font-body": "\"Inter Variable\", \"Inter\", system-ui, sans-serif",
+   "--pad-x": "clamp(20px, 4vw, 56px)",
+   "--sec-pad": "clamp(48px, 7vh, 88px)",
+   "--sec-pad-big": "clamp(64px, 9vh, 116px)",
+   "--spacing-section": "clamp(4.5rem, 9vw, 8rem)",
+   "--text-display-xl": "clamp(3.5rem, 12vw, 13rem)",
+   "--text-display-l": "clamp(2.5rem, 7vw, 6rem)",
+   "--bg": "#fff",
+   "--fg": "#000",
+   "--muted": "#6b6b6b",
+   "--line": "#e4e4e4",
+   "--bg-elev": "#f4f4f4"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    127
+   ],
+   [
+    "rgb(255, 255, 255)",
+    42
+   ],
+   [
+    "rgb(107, 107, 107)",
+    11
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    13
+   ],
+   [
+    "color(srgb 1 1 1 / 0.88)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "SoSo26 400",
+    121
+   ],
+   [
+    "Inter Variable 600",
+    35
+   ],
+   [
+    "Inter Variable 700",
+    12
+   ],
+   [
+    "Inter Variable 400",
+    8
+   ],
+   [
+    "SoSo26 600",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13px",
+    30
+   ],
+   [
+    "48px",
+    24
+   ],
+   [
+    "64.8px",
+    24
+   ],
+   [
+    "96px",
+    21
+   ],
+   [
+    "17px",
+    19
+   ],
+   [
+    "15px",
+    13
+   ],
+   [
+    "160px",
+    11
+   ],
+   [
+    "14.4px",
+    8
+   ],
+   [
+    "54.4px",
+    6
+   ],
+   [
+    "35.2px",
+    5
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Sottosopra Festival 2026 — Castelfranco Veneto",
+  "lang": "it",
+  "description": "Quattro serate di musica, talk, workshop, arte e cibo nei Giardini del Castello di Castelfranco Veneto. 30 e 31 luglio, 1 e 2 agosto 2026.",
+  "h1": [
+   "NON\nÈ\nSOLO\nUN\nFESTIVAL.\nÈ\nANCHE\nUN\nMODO\nDI\nSTARE"
+  ],
+  "nav": [
+   "PROGRAMMA",
+   "DOVE SIAMO",
+   "CHI SIAMO",
+   "DUBBI?",
+   "Programma",
+   "Dove siamo",
+   "Chi siamo",
+   "Dubbi?",
+   "PROGRAMMA",
+   "DOVE SIAMO",
+   "CHI SIAMO",
+   "DUBBI?",
+   "Programma"
+  ]
+ },
+ "fontsLoaded": [
+  "Inter Variable 100 900",
+  "SoSo26 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 4790,
+ "mobilePageHeight": 4943,
+ "mobileOverflowX": false
+}

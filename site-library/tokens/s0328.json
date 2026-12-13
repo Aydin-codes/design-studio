@@ -1,0 +1,105 @@
+{
+ "id": "s0328",
+ "url": "https://honest.fi",
+ "capturedAt": "2026-12-11T05:33:53.174Z",
+ "finalUrl": "https://honest.fi/",
+ "tokens": {
+  "title": "Samuel Räikkönen — Creative Director",
+  "body": "rgb(10, 10, 10)",
+  "cssVars": {
+   "--paper": "#0a0a0a",
+   "--ink": "#fff",
+   "--sans": "\"Inter\", sans-serif",
+   "--serif": "\"Hedvig Letters Serif\", serif",
+   "--ease-out-expo": "cubic-bezier(0.16, 1, 0.3, 1)",
+   "--ease-fade": "cubic-bezier(0.35, 0, 0.15, 1)",
+   "--edge": "clamp(20px, 2vw, 40px)"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    62
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(22, 22, 22)",
+    17
+   ],
+   [
+    "rgb(10, 10, 10)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Times New Roman 400",
+    39
+   ],
+   [
+    "Times New Roman 700",
+    18
+   ],
+   [
+    "Inter 400",
+    4
+   ],
+   [
+    "Hedvig Letters Serif 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    56
+   ],
+   [
+    "13px",
+    4
+   ],
+   [
+    "28px",
+    1
+   ],
+   [
+    "24px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    17
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&family=Hedvig+Letters+Serif:opsz@12..24&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Samuel Räikkönen — Creative Director",
+  "lang": "en",
+  "description": "Samuel Räikkönen is a Creative Director with nearly 20 years of experience building iconic Finnish and Nordic brands people actually talk about.",
+  "h1": [
+   "Samuel Räikkönen"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Hedvig Letters Serif 400",
+  "Inter 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 6,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

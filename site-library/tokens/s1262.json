@@ -1,0 +1,130 @@
+{
+ "id": "s1262",
+ "url": "https://velacapitals.com",
+ "capturedAt": "2026-12-11T05:56:26.407Z",
+ "finalUrl": "https://velacapitals.com/",
+ "tokens": {
+  "title": "Vela Capitals",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--swiper-theme-color": "#007aff",
+   "--swiper-navigation-size": "44px"
+  },
+  "textColors": [
+   [
+    "rgb(244, 236, 215)",
+    62
+   ],
+   [
+    "rgb(25, 24, 16)",
+    43
+   ],
+   [
+    "rgb(248, 90, 62)",
+    16
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(248, 90, 62)",
+    22
+   ],
+   [
+    "rgb(25, 24, 16)",
+    12
+   ],
+   [
+    "rgba(25, 24, 16, 0.1)",
+    4
+   ],
+   [
+    "rgb(244, 236, 215)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "PP Mori 400",
+    82
+   ],
+   [
+    "PP Mori 600",
+    22
+   ],
+   [
+    "PP Mori 700",
+    17
+   ]
+  ],
+  "fontSizes": [
+   [
+    "22.3028px",
+    34
+   ],
+   [
+    "16px",
+    16
+   ],
+   [
+    "25.7372px",
+    16
+   ],
+   [
+    "181.997px",
+    15
+   ],
+   [
+    "14.5759px",
+    13
+   ],
+   [
+    "26.0274px",
+    10
+   ],
+   [
+    "104.726px",
+    3
+   ],
+   [
+    "27.4542px",
+    3
+   ],
+   [
+    "24px",
+    3
+   ],
+   [
+    "207.754px",
+    3
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Vela Capitals",
+  "lang": "en-US",
+  "description": "Vela Capitals offer services related to trade, with a particular focus on vegetable oils.",
+  "h1": [
+   "Vela Capitals"
+  ],
+  "nav": [
+   "中文",
+   "中文"
+  ]
+ },
+ "fontsLoaded": [
+  "PP Mori 400",
+  "PP Mori 600"
+ ],
+ "motionHints": {
+  "runningAnimations": 21,
+  "canvas": 0,
+  "video": 4,
+  "libs": []
+ },
+ "pageHeight": 8762,
+ "mobilePageHeight": 6209,
+ "mobileOverflowX": false
+}

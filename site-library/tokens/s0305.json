@@ -1,0 +1,184 @@
+{
+ "id": "s0305",
+ "url": "https://gaspardcourrier.com",
+ "capturedAt": "2026-12-11T05:33:18.731Z",
+ "finalUrl": "https://gaspardcourrier.com/",
+ "tokens": {
+  "title": "Gaspard Courrier - Motion Designer",
+  "body": "rgb(10, 10, 10)",
+  "cssVars": {
+   "--gc-ink": "#0A0A0A",
+   "--gc-accent": "#FFFFFF",
+   "--gc-accent-hover": "#EFEFEF",
+   "--gc-on-accent": "#0A0A0A",
+   "--gc-yellow": "#FF1FCB",
+   "--gc-paper": "#E3E3E3",
+   "--gc-paper-light": "#F0F0F0",
+   "--gc-muted": "#5C5C5C",
+   "--gc-white": "#FAFAFA"
+  },
+  "textColors": [
+   [
+    "rgb(10, 10, 10)",
+    78
+   ],
+   [
+    "rgb(255, 255, 255)",
+    29
+   ],
+   [
+    "rgba(255, 255, 255, 0.5)",
+    23
+   ],
+   [
+    "rgba(10, 10, 10, 0.72)",
+    6
+   ],
+   [
+    "rgba(10, 10, 10, 0.85)",
+    4
+   ],
+   [
+    "rgba(10, 10, 10, 0.96)",
+    4
+   ],
+   [
+    "rgb(237, 237, 237)",
+    2
+   ],
+   [
+    "rgb(255, 31, 203)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(10, 10, 10)",
+    29
+   ],
+   [
+    "rgba(255, 255, 255, 0.04)",
+    23
+   ],
+   [
+    "rgba(8, 8, 8, 0.2)",
+    23
+   ],
+   [
+    "rgba(10, 10, 10, 0.6)",
+    23
+   ],
+   [
+    "rgb(255, 31, 203)",
+    7
+   ],
+   [
+    "rgb(169, 172, 180)",
+    5
+   ],
+   [
+    "rgb(21, 146, 255)",
+    4
+   ],
+   [
+    "rgba(10, 10, 10, 0.45)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "Archivo 400",
+    66
+   ],
+   [
+    "Archivo 700",
+    60
+   ],
+   [
+    "Archivo 600",
+    17
+   ],
+   [
+    "Archivo 800",
+    8
+   ],
+   [
+    "Archivo 500",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "23.04px",
+    27
+   ],
+   [
+    "11.52px",
+    26
+   ],
+   [
+    "10.368px",
+    26
+   ],
+   [
+    "10.8px",
+    12
+   ],
+   [
+    "72px",
+    11
+   ],
+   [
+    "15.12px",
+    8
+   ],
+   [
+    "12.24px",
+    8
+   ],
+   [
+    "27.36px",
+    4
+   ],
+   [
+    "10.08px",
+    4
+   ],
+   [
+    "24.48px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    24
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://gaspardcourrier.com/_ext/fonts/css2?family=Archivo:wdth,wght@62..125,300..800&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Gaspard Courrier - Motion Designer",
+  "lang": "en",
+  "description": "Paris-based 2D/3D motion designer.",
+  "h1": [
+   "Gaspard Courrier - Motion Designer"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Archivo 300 800"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 24,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,579 @@
+{
+ "id": "s0062",
+ "url": "https://www.withremark.com",
+ "capturedAt": "2026-12-11T05:26:33.136Z",
+ "finalUrl": "https://remark.ai/",
+ "tokens": {
+  "title": "Remark – The Only Agent Built for Elevated Brands",
+  "body": "rgb(253, 251, 251)",
+  "cssVars": {
+   "--_semantic-colors---background--page": "#fdfbfb",
+   "--_typography---font-families--circular": "Circular, Arial, sans-serif",
+   "--_semantic-colors---text--secondary": "var(--_brand-colors---barcode-black--60)",
+   "--_typography---body--m": "1.25rem",
+   "--_typography---font-families--gelica": "Gelica, Georgia, sans-serif",
+   "--_semantic-colors---text--primary": "var(--_brand-colors---barcode-black--100)",
+   "--_typography---heading--xxl": "4.5rem",
+   "--_layout---spacing--sm": "var(--core--32)",
+   "--_semantic-colors---border--accent": "var(--_brand-colors---cart-orange--100)",
+   "--_layout---spacing--2xs": "var(--core--16)",
+   "--_layout---spacing--3xs": "var(--core--12)",
+   "--_corner-radii---xs": "16px",
+   "--_brand-colors---barcode-black--100": "#141414",
+   "--_semantic-colors---background--banner-hover": "var(--_brand-colors---cart-orange--100)",
+   "--_corner-radii---round": "9999px",
+   "--_component-colors---pill--background": "var(--_neutral-colors---white--50)",
+   "--_component-colors---pill--primary": "var(--_brand-colors---barcode-black--100)",
+   "--_component-colors---pill--accent": "var(--_brand-colors---cart-orange--100)",
+   "--_typography---body--xs": "1rem",
+   "--_supporting-colors---red--100": "#f15156",
+   "--_layout---spacing--7xl": "var(--core--224)",
+   "--_layout---gutter--horizontal": "var(--core--96)",
+   "--_layout---spacing--xl": "var(--core--72)",
+   "--_layout---spacing--4xl": "var(--core--144)",
+   "--_corner-radii---m": "24px",
+   "--_semantic-colors---section--accent": "var(--_brand-colors---cart-orange--100)",
+   "--_layout---spacing--6xl": "var(--core--192)",
+   "--_layout---spacing--2xl": "var(--core--96)",
+   "--_layout---max-widths--xl": "1440px",
+   "--_layout---spacing--l": "var(--core--64)",
+   "--_layout---spacing--4xs": "var(--core--8)",
+   "--_layout---spacing--s": "var(--core--24)",
+   "--_corner-radii---sm": "20px",
+   "--_component-colors---input--background": "var(--_neutral-colors---white--100)",
+   "--_neutral-colors---black--0": "transparent",
+   "--_component-colors---input--placeholder": "var(--_brand-colors---barcode-black--50)",
+   "--_layout---spacing--xs": "var(--core--20)",
+   "--_component-colors---button--primary--background-default": "var(--_brand-colors---cart-orange--100)",
+   "--_typography---buttons--large": "1.25rem",
+   "--_component-colors---button--primary--background-hover": "#e85031",
+   "--_typography---buttons--medium": "1rem",
+   "--_corner-radii---3xs": "12px",
+   "--_typography---buttons--small": ".875rem",
+   "--_component-colors---button--neutral--background-default": "var(--_neutral-colors---white--100)",
+   "--_component-colors---button--neutral--text": "var(--_brand-colors---barcode-black--100)",
+   "--_component-colors---button--neutral--background-hover": "#f0f0f0",
+   "--_component-colors---button--secondary--background-default": "#efe6de",
+   "--_component-colors---button--secondary--text": "var(--_brand-colors---barcode-black--100)",
+   "--_component-colors---button--secondary--background-hover": "#e9ddd2",
+   "--_brand-colors---barcode-black--5": "#1414140d",
+   "--_typography---heading--xl": "3.75rem",
+   "--_typography---body--l": "1.5rem",
+   "--_layout---max-widths--2xl": "1536px",
+   "--_component-colors---nav-link--text": "var(--_semantic-colors---text--emphasis)",
+   "--core--0": "0rem",
+   "--_layout---spacing--3xl": "var(--core--128)",
+   "--_layout---spacing--5xl": "var(--core--160)",
+   "--_layout---spacing--m": "var(--core--48)",
+   "--_component-colors---badge--border": "var(--_brand-colors---cart-orange--10)",
+   "--_component-colors---badge--background": "var(--_brand-colors---cart-orange--5)",
+   "--_component-colors---badge--text": "var(--_brand-colors---cart-orange--100)",
+   "--_typography---misc--badge": "1rem",
+   "--_typography---heading--l": "3rem",
+   "--_typography---heading--xs": "1.5rem",
+   "--_semantic-colors---border--separator": "var(--_brand-colors---barcode-black--10)",
+   "--_corner-radii---l": "32px",
+   "--_semantic-colors---surface--elevated": "#f7f3f1",
+   "--_semantic-colors---surface--secondary": "var(--_neutral-colors---white--50)",
+   "--core--56": "3.5rem",
+   "--_neutral-colors---white--100": "white",
+   "--_neutral-colors---white--50": "#ffffff80",
+   "--_neutral-colors---white--90": "#ffffffe6",
+   "--_corner-radii---2xs": "14px",
+   "--_neutral-colors---white--20": "#fff3",
+   "--_component-colors---link--text-default": "var(--_brand-colors---cart-orange--100)",
+   "--_component-colors---link--text-hover": "#e85031",
+   "--_typography---body--s": "1.125rem",
+   "--_semantic-colors---text--emphasis": "var(--_brand-colors---barcode-black--80)",
+   "--_semantic-colors---section--default": "var(--_neutral-colors---white--100)",
+   "--_neutral-colors---white--3": "#ffffff08",
+   "--_semantic-colors---surface--default": "var(--_neutral-colors---white--100)",
+   "--_neutral-colors---white--0": "#fff0",
+   "--_neutral-colors---black--100": "black",
+   "--_layout---max-widths--s": "768px",
+   "--_layout---max-widths--sm": "960px",
+   "--_layout---max-widths--xs": "640px",
+   "--_neutral-colors---black--60": "#0009",
+   "--_neutral-colors---black--80": "#000c",
+   "--_layout---spacing--5xs": "var(--core--4)",
+   "--_typography---misc--subtitle": "1.25rem",
+   "--_typography---heading--s": "1.75rem",
+   "--_corner-radii---4xs": "10px",
+   "--_semantic-colors---background--footer": "var(--_brand-colors---barcode-black--100)",
+   "--_layout---max-widths--3xl": "1632px",
+   "--_neutral-colors---white--80": "#fffc",
+   "--_corner-radii---s": "18px",
+   "--_brand-colors---cart-orange--60": "#eb684e99",
+   "--core--12": ".75rem",
+   "--_brand-colors---barcode-black--3": "#14141408",
+   "--core--8": ".5rem",
+   "--_brand-colors---barcode-black--60": "#14141499",
+   "--_brand-colors---barcode-black--80": "#141414cc",
+   "--core--16": "1rem",
+   "--_layout---max-widths--l": "1280px",
+   "--_layout---max-widths--m": "1024px",
+   "--_semantic-colors---icon--accent": "var(--_brand-colors---cart-orange--100)",
+   "--_typography---heading--m": "2.5rem",
+   "--_semantic-colors---text--accent": "var(--_brand-colors---cart-orange--100)",
+   "--core--48": "3rem",
+   "--_semantic-colors---border--default": "var(--_brand-colors---barcode-black--20)",
+   "--core--64": "4rem",
+   "--_component-colors---input--border": "var(--_neutral-colors---white--100)",
+   "--_neutral-colors---white--10": "#ffffff1a",
+   "--_component-colors---badge--inactive": "var(--_brand-colors---barcode-black--3)",
+   "--_component-colors---badge--icon-inactive": "var(--_brand-colors---barcode-black--20)",
+   "--_layout---gutter--vertical": "var(--core--128)",
+   "--core--40": "2.5rem",
+   "--_typography---body--xl": "1.75rem",
+   "--_layout---announcement-banner--height": "59px",
+   "--_neutral-colors---black--90": "#000000e6",
+   "--core--24": "1.5rem",
+   "--core--32": "2rem",
+   "--_brand-colors---barcode-black--10": "#1414141a",
+   "--_brand-colors---receipt-beige--100": "#f6eee8",
+   "--_semantic-colors---surface--tint": "var(--_brand-colors---barcode-black--3)",
+   "--_semantic-colors---border--outline": "var(--_neutral-colors---white--50)",
+   "--core--36": "2.25rem",
+   "--_typography---font-families--geist-mono": "\"Geist Mono\", sans-serif",
+   "--_neutral-colors---white--1": "#ffffff03",
+   "--core--72": "4.5rem",
+   "--core--28": "1.75rem",
+   "--core--4": ".25rem",
+   "--_brand-colors---cart-orange--100": "#eb684e",
+   "--_semantic-colors---icon--secondary": "var(--_brand-colors---barcode-black--50)",
+   "--_layout---gutter--gap": "var(--core--160)",
+   "--_semantic-colors---surface--premium": "#f7f3f1",
+   "--_semantic-colors---icon--primary": "var(--_brand-colors---barcode-black--100)",
+   "--_component-colors---button--primary--icon": "var(--_neutral-colors---white--100)",
+   "--_brand-colors---cart-orange--10": "#eb684e1a",
+   "--core--112": "7rem",
+   "--_supporting-colors---red--90": "#f15156e6",
+   "--_component-colors---button--primary--text": "var(--_neutral-colors---white--100)",
+   "--_brand-colors---receipt-beige--90": "#f6eee8e6",
+   "--_supporting-colors---red--80": "#f15156cc",
+   "--_semantic-colors---text--tertiary": "var(--_brand-colors---barcode-black--30)",
+   "--_neutral-colors---black--70": "#000000b3",
+   "--_supporting-colors---red--70": "#f15156b3",
+   "--_brand-colors---receipt-beige--80": "#f6eee8cc",
+   "--_supporting-colors---red--60": "#f1515699",
+   "--_brand-colors---receipt-beige--70": "#f6eee8b3",
+   "--_neutral-colors---black--50": "#00000080",
+   "--_supporting-colors---red--50": "#f1515680",
+   "--_semantic-colors---background--banner-default": "var(--_brand-colors---barcode-black--100)",
+   "--_component-colors---button--secondary--icon": "var(--_brand-colors---barcode-black--100)",
+   "--core--20": "1.25rem",
+   "--_brand-colors---receipt-beige--60": "#f6eee899",
+   "--_neutral-colors---black--40": "#0006",
+   "--_supporting-colors---red--40": "#f1515666",
+   "--_brand-colors---receipt-beige--50": "#f6eee880",
+   "--_neutral-colors---black--30": "#0000004d",
+   "--_supporting-colors---red--30": "#f151564d",
+   "--_brand-colors---receipt-beige--40": "#f6eee866",
+   "--_neutral-colors---black--20": "#0003",
+   "--_supporting-colors---red--20": "#f1515633",
+   "--_component-colors---button--neutral--icon": "var(--_brand-colors---barcode-black--100)",
+   "--_component-colors---button--neutral--button": "white",
+   "--_component-colors---button--navigation--background-default": "var(--_brand-colors---cart-orange--100)",
+   "--_component-colors---button--navigation--background-hover": "#e85031",
+   "--_component-colors---button--navigation--text": "var(--_neutral-colors---white--100)",
+   "--_brand-colors---receipt-beige--30": "#f6eee84d",
+   "--_neutral-colors---black--10": "#0000001a",
+   "--_supporting-colors---red--10": "#f151561a",
+   "--_brand-colors---receipt-beige--20": "#f6eee833",
+   "--_neutral-colors---black--5": "#0000000d",
+   "--_supporting-colors---red--5": "#f151560d",
+   "--_component-colors---link--icon-default": "var(--_brand-colors---cart-orange--100)",
+   "--_component-colors---link--icon-hover": "#e85031",
+   "--_brand-colors---receipt-beige--10": "#f6eee81a",
+   "--_neutral-colors---black--3": "#00000008",
+   "--_supporting-colors---red--3": "#f1515608",
+   "--_component-colors---nav-link--background": "var(--_brand-colors---barcode-black--20)",
+   "--_brand-colors---receipt-beige--5": "#f6eee80d",
+   "--_neutral-colors---black--1": "#00000003",
+   "--_supporting-colors---red--1": "#f1515603",
+   "--_brand-colors---receipt-beige--3": "#f6eee808",
+   "--_supporting-colors---red--0": "#f1515600",
+   "--_component-colors---nav-link--icon": "var(--_semantic-colors---text--emphasis)",
+   "--_brand-colors---receipt-beige--1": "#f6eee803",
+   "--_supporting-colors---orange--100": "#f85",
+   "--_semantic-colors---fill--tint": "var(--_brand-colors---barcode-black--10)",
+   "--_brand-colors---receipt-beige--0": "#f6eee800",
+   "--_supporting-colors---orange--90": "#ff8855e6",
+   "--core--80": "5rem",
+   "--_supporting-colors---orange--80": "#f85c",
+   "--_component-colors---badge--active": "var(--_brand-colors---cart-orange--5)",
+   "--core--96": "6rem",
+   "--_layout---tooltips--max-width": "400px",
+   "--_brand-colors---cart-orange--90": "#eb684ee6",
+   "--_neutral-colors---white--70": "#ffffffb3",
+   "--_supporting-colors---orange--70": "#ff8855b3",
+   "--_semantic-colors---border--solid": "var(--_brand-colors---receipt-beige--100)",
+   "--_semantic-colors---border--tint": "var(--_brand-colors---cart-orange--10)",
+   "--_brand-colors---cart-orange--80": "#eb684ecc",
+   "--_neutral-colors---white--60": "#fff9",
+   "--_supporting-colors---orange--60": "#f859",
+   "--core--128": "8rem",
+   "--_brand-colors---cart-orange--70": "#eb684eb3",
+   "--_supporting-colors---orange--50": "#ff885580",
+   "--core--144": "9rem",
+   "--_neutral-colors---white--40": "#fff6",
+   "--_supporting-colors---orange--40": "#f856",
+   "--_component-colors---pill--secondary": "var(--_brand-colors---barcode-black--50)",
+   "--core--160": "10rem",
+   "--_brand-colors---cart-orange--50": "#eb684e80",
+   "--_neutral-colors---white--30": "#ffffff4d",
+   "--_supporting-colors---orange--30": "#ff88554d",
+   "--_semantic-colors---icon--tertiary": "var(--_brand-colors---barcode-black--30)",
+   "--core--192": "12rem",
+   "--_brand-colors---cart-orange--40": "#eb684e66",
+   "--_supporting-colors---orange--20": "#f853",
+   "--core--224": "14rem",
+   "--_brand-colors---cart-orange--30": "#eb684e4d",
+   "--_supporting-colors---orange--10": "#ff88551a",
+   "--_brand-colors---cart-orange--20": "#eb684e33",
+   "--_neutral-colors---white--5": "#ffffff0d",
+   "--_supporting-colors---orange--5": "#ff88550d",
+   "--_component-colors---input--text": "var(--_brand-colors---barcode-black--100)",
+   "--_supporting-colors---orange--3": "#ff885508",
+   "--_component-colors---input--icon": "var(--_brand-colors---barcode-black--100)",
+   "--_layout---page-widths--standard": "1728px",
+   "--_brand-colors---cart-orange--5": "#eb684e0d",
+   "--_supporting-colors---orange--1": "#ff885503",
+   "--_component-colors---heading--accented-word-background": "var(--_brand-colors---cart-orange--100)",
+   "--_brand-colors---cart-orange--3": "#eb684e08",
+   "--_supporting-colors---orange--0": "#f850",
+   "--_component-colors---heading--text": "var(--_neutral-colors---white--100)",
+   "--_brand-colors---cart-orange--1": "#eb684e03",
+   "--_supporting-colors---purple--100": "#9d6bff",
+   "--_brand-colors---cart-orange--0": "#eb684e00",
+   "--_supporting-colors---purple--90": "#9d6bffe6",
+   "--_supporting-colors---purple--80": "#9d6bffcc",
+   "--_brand-colors---barcode-black--90": "#141414e6",
+   "--_supporting-colors---purple--70": "#9d6bffb3",
+   "--_supporting-colors---purple--60": "#9d6bff99",
+   "--_brand-colors---barcode-black--70": "#141414b3",
+   "--_supporting-colors---purple--50": "#9d6bff80",
+   "--_supporting-colors---purple--40": "#9d6bff66",
+   "--_brand-colors---barcode-black--50": "#14141480",
+   "--_supporting-colors---purple--30": "#9d6bff4d",
+   "--_brand-colors---barcode-black--40": "#14141466",
+   "--_supporting-colors---purple--20": "#9d6bff33",
+   "--_brand-colors---barcode-black--30": "#1414144d",
+   "--_supporting-colors---purple--10": "#9d6bff1a",
+   "--_brand-colors---barcode-black--20": "#14141433",
+   "--_supporting-colors---purple--5": "#9d6bff0d",
+   "--_typography---misc--nav-dropdown-title": ".9375rem",
+   "--_supporting-colors---purple--3": "#9d6bff08",
+   "--_supporting-colors---purple--1": "#9d6bff03",
+   "--_supporting-colors---purple--0": "#9d6bff00",
+   "--_brand-colors---barcode-black--1": "#14141403",
+   "--_supporting-colors---blue--100": "#3e8fff",
+   "--_brand-colors---barcode-black--0": "#14141400",
+   "--_supporting-colors---blue--90": "#3e8fffe6",
+   "--_supporting-colors---blue--80": "#3e8fffcc",
+   "--_supporting-colors---blue--70": "#3e8fffb3",
+   "--_supporting-colors---blue--60": "#3e8fff99",
+   "--_supporting-colors---blue--50": "#3e8fff80",
+   "--_supporting-colors---blue--40": "#3e8fff66",
+   "--_supporting-colors---blue--30": "#3e8fff4d",
+   "--_supporting-colors---blue--20": "#3e8fff33",
+   "--_supporting-colors---blue--10": "#3e8fff1a",
+   "--_supporting-colors---blue--5": "#3e8fff0d",
+   "--_supporting-colors---blue--3": "#3e8fff08",
+   "--_supporting-colors---blue--1": "#3e8fff03",
+   "--_supporting-colors---blue--0": "#3e8fff00",
+   "--_supporting-colors---green--100": "#7bcb55",
+   "--_supporting-colors---green--90": "#7bcb55e6",
+   "--_supporting-colors---green--80": "#7bcb55cc",
+   "--_supporting-colors---green--70": "#7bcb55b3",
+   "--_supporting-colors---green--60": "#7bcb5599",
+   "--_supporting-colors---green--50": "#7bcb5580",
+   "--_supporting-colors---green--40": "#7bcb5566",
+   "--_supporting-colors---green--30": "#7bcb554d",
+   "--_supporting-colors---green--20": "#7bcb5533",
+   "--_supporting-colors---green--10": "#7bcb551a",
+   "--_supporting-colors---green--5": "#7bcb550d",
+   "--_supporting-colors---green--3": "#7bcb5508",
+   "--_supporting-colors---green--1": "#7bcb5503",
+   "--_supporting-colors---green--0": "#7bcb5500",
+   "--_supporting-colors---yellow--100": "#ffd465",
+   "--_supporting-colors---yellow--90": "#ffd465e6",
+   "--_supporting-colors---yellow--80": "#ffd465cc",
+   "--_supporting-colors---yellow--70": "#ffd465b3",
+   "--_supporting-colors---yellow--60": "#ffd46599",
+   "--_supporting-colors---yellow--50": "#ffd46580",
+   "--_supporting-colors---yellow--40": "#ffd46566",
+   "--_supporting-colors---yellow--30": "#ffd4654d",
+   "--_supporting-colors---yellow--20": "#ffd46533",
+   "--_supporting-colors---yellow--10": "#ffd4651a",
+   "--_supporting-colors---yellow--5": "#ffd4650d",
+   "--_supporting-colors---yellow--3": "white",
+   "--_supporting-colors---yellow--1": "#ffd46503",
+   "--_supporting-colors---yellow--0": "#ffd46500",
+   "--rmk-accent": "#DB7056",
+   "--rmk-accent-dark": "#CB6149",
+   "--rmk-ink": "#141414",
+   "--rmk-bg": "#FFFFFF",
+   "--rmk-muted": "#6E6C6A",
+   "--rmk-edge-strong": "#757371",
+   "--rmk-edge-soft": "#C9C7C5",
+   "--rmk-display": "Gelica, Georgia, serif",
+   "--rmk-body": "Circular, Arial, sans-serif",
+   "--font-size-0": "0.875",
+   "--font-size-2": "0.9375",
+   "--font-size-3": "0.9375",
+   "--font-from-1": "14",
+   "--font-to-1": "15",
+   "--vw-from-1": "calc(479 / 100)",
+   "--vw-to-1": "calc(1440 / 100)",
+   "--coefficient-1": "calc((var(--font-to-1) - var(--font-from-1)) / (var(--vw-to-1) - var(--vw-from-1)))",
+   "--base-1": "calc((var(--font-from-1) - var(--vw-from-1) * var(--coefficient-1)) / 16)"
+  },
+  "textColors": [
+   [
+    "rgb(20, 20, 20)",
+    111
+   ],
+   [
+    "rgba(20, 20, 20, 0.6)",
+    84
+   ],
+   [
+    "rgb(235, 104, 78)",
+    25
+   ],
+   [
+    "rgba(20, 20, 20, 0.8)",
+    21
+   ],
+   [
+    "rgb(255, 255, 255)",
+    15
+   ],
+   [
+    "rgb(0, 0, 0)",
+    14
+   ],
+   [
+    "rgba(20, 20, 20, 0.72)",
+    7
+   ],
+   [
+    "rgba(255, 255, 255, 0.7)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    62
+   ],
+   [
+    "rgb(235, 104, 78)",
+    25
+   ],
+   [
+    "rgba(20, 20, 20, 0.1)",
+    10
+   ],
+   [
+    "rgb(247, 243, 241)",
+    7
+   ],
+   [
+    "rgba(20, 20, 20, 0.4)",
+    6
+   ],
+   [
+    "rgb(0, 0, 0)",
+    4
+   ],
+   [
+    "rgba(20, 20, 20, 0.03)",
+    4
+   ],
+   [
+    "rgba(235, 104, 78, 0.12)",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "Circular 400",
+    148
+   ],
+   [
+    "Gelica 400",
+    51
+   ],
+   [
+    "Circular 500",
+    29
+   ],
+   [
+    "Inter 400",
+    24
+   ],
+   [
+    "Inter 500",
+    18
+   ],
+   [
+    "-apple-system 400",
+    10
+   ],
+   [
+    "Circular 600",
+    3
+   ],
+   [
+    "-apple-system 500",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15px",
+    99
+   ],
+   [
+    "14.0625px",
+    40
+   ],
+   [
+    "16.875px",
+    33
+   ],
+   [
+    "37.5px",
+    14
+   ],
+   [
+    "18.75px",
+    9
+   ],
+   [
+    "13.125px",
+    8
+   ],
+   [
+    "8.94639px",
+    7
+   ],
+   [
+    "45px",
+    6
+   ],
+   [
+    "10.2883px",
+    6
+   ],
+   [
+    "8.57362px",
+    6
+   ]
+  ],
+  "radii": [
+   [
+    "9999px",
+    58
+   ],
+   [
+    "11.25px",
+    32
+   ],
+   [
+    "12px",
+    31
+   ],
+   [
+    "50%",
+    13
+   ],
+   [
+    "5.96426px",
+    12
+   ],
+   [
+    "6.528px",
+    10
+   ],
+   [
+    "16px",
+    7
+   ],
+   [
+    "14px",
+    6
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.04) 0px 2px 2px 0px, rgba(0, 0, 0, 0.04) 0px 0px 0px 1px",
+    31
+   ],
+   [
+    "rgba(250, 250, 250, 0.25) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.04) 0px 2px 2px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 1px",
+    8
+   ],
+   [
+    "rgba(0, 0, 0, 0.04) 0px 2px 2px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 1px, rgba(250, 250, 250, 0.25) 0px 0px 0px 1px inset",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0.08) 0px 1.98809px 3.97617px 0px, rgba(0, 0, 0, 0.12) 0px 11.9285px 23.857px 0px",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0.04) 0px 2.616px 2.616px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 0.872px, rgba(250, 250, 250, 0.25) 0px 0px 0px 1.308px inset",
+    3
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css?family=Geist+Mono:300,400,500,600,700%7CInter:300,400,500"
+  ]
+ },
+ "meta": {
+  "title": "Remark – The Only Agent Built for Elevated Brands",
+  "lang": "en",
+  "description": "Remark helps prestige retailers guide clients from consideration to decision with collection expertise, curated edits, virtual try-on, and advisor-led support.",
+  "h1": [
+   "The only agent built\nfor elevated brands",
+   "An open letter from\nour founders"
+  ],
+  "nav": [
+   "Integrations",
+   "Sign in",
+   "Request access",
+   "Sign in",
+   "Request access"
+  ]
+ },
+ "fontsLoaded": [
+  "Gelica 400 italic",
+  "Gelica 300",
+  "Circular 500",
+  "Circular 400 italic",
+  "Circular 400",
+  "Gelica 400",
+  "Geist Mono 300",
+  "Geist Mono 400",
+  "Geist Mono 500",
+  "Geist Mono 600",
+  "Geist Mono 700",
+  "Inter 300",
+  "Inter 400",
+  "Inter 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 48,
+  "canvas": 0,
+  "video": 3,
+  "libs": []
+ },
+ "pageHeight": 9196,
+ "mobilePageHeight": 7520,
+ "mobileOverflowX": false
+}

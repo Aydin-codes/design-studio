@@ -1,0 +1,138 @@
+{
+ "id": "s0805",
+ "url": "https://terminal27.com",
+ "capturedAt": "2026-12-11T05:44:47.610Z",
+ "finalUrl": "https://terminal27.com/",
+ "tokens": {
+  "title": "Emerging designers & luxury fashion | Terminal 27",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    63
+   ],
+   [
+    "rgb(255, 255, 255)",
+    50
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    10
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.3)",
+    2
+   ],
+   [
+    "rgb(64, 91, 40)",
+    1
+   ],
+   [
+    "rgb(120, 36, 27)",
+    1
+   ],
+   [
+    "rgb(7, 0, 0)",
+    1
+   ],
+   [
+    "rgb(117, 26, 21)",
+    1
+   ],
+   [
+    "rgb(247, 247, 247)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Syndicat Grotesk 400",
+    112
+   ],
+   [
+    "Syndicat Grotesk 500",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14.1667px",
+    52
+   ],
+   [
+    "11.6667px",
+    35
+   ],
+   [
+    "17.7083px",
+    9
+   ],
+   [
+    "50px",
+    8
+   ],
+   [
+    "158.4px",
+    4
+   ],
+   [
+    "10px",
+    2
+   ],
+   [
+    "21px",
+    2
+   ],
+   [
+    "75px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "30px",
+    6
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://terminal27.com/fonts/fonts.css"
+  ]
+ },
+ "meta": {
+  "title": "Emerging designers & luxury fashion | Terminal 27",
+  "lang": "",
+  "description": "Shop from 100+ luxury labels, emerging designers and streetwear brands for both men and women. MM6 Maison Margiela, Rick Owens, Yohji Yamamoto and more. Shipping globally.",
+  "h1": [],
+  "nav": [
+   "EVENTS",
+   "EDITORIAL",
+   "Events",
+   "Editorial"
+  ]
+ },
+ "fontsLoaded": [
+  "Syndicat Grotesk 400",
+  "Syndicat Grotesk 400 italic",
+  "Syndicat Grotesk 500",
+  "Syndicat Grotesk 500 italic",
+  "Syndicat Grotesk 700",
+  "Syndicat Grotesk 700 italic"
+ ],
+ "motionHints": {
+  "runningAnimations": 44,
+  "canvas": 0,
+  "video": 3,
+  "libs": []
+ },
+ "pageHeight": 4059,
+ "mobilePageHeight": 4594,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,274 @@
+{
+ "id": "s1143",
+ "url": "http://www.documenta.de",
+ "capturedAt": "2026-12-11T05:52:57.133Z",
+ "finalUrl": "https://documenta.de/en",
+ "tokens": {
+  "title": "documenta | documenta",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--swiper-theme-color": "#007aff",
+   "--transition-time": "0.2s",
+   "--main-padding": "2rem",
+   "--text-width": "75ch",
+   "--content-width": "1728px",
+   "--black": "#101010",
+   "--dark-grey": "#494949",
+   "--mid-grey": "#484848",
+   "--line-grey": "#bebebe",
+   "--mini-grey": "#e5e5e5",
+   "--tiny-grey": "#e6e6e6",
+   "--white": "#ffffff",
+   "--gray-000": "light-dark(#ffffff, #1a1a1a)",
+   "--gray-100": "light-dark(#e5e5e5, #333333)",
+   "--gray-200": "light-dark(#cccccc, #4d4d4d)",
+   "--gray-300": "light-dark(#b2b2b2, #666666)",
+   "--gray-400": "light-dark(#999999, #808080)",
+   "--gray-500": "light-dark(#7f7f7f, #999999)",
+   "--gray-600": "light-dark(#666666, #b2b2b2)",
+   "--gray-700": "light-dark(#4d4d4d, #cccccc)",
+   "--gray-800": "light-dark(#333333, #e5e5e5)",
+   "--gray-900": "light-dark(#1a1a1a, #ffffff)",
+   "--light-bg": "var(--white)",
+   "--light-color": "var(--black)",
+   "--dark-bg": "rgb(13, 17, 23)",
+   "--dark-color": "rgb(240, 246, 252)",
+   "--icon-stroke": "currentColor",
+   "--icon-fill": "currentColor",
+   "--notification-bar-height": "0px",
+   "--cc-font-family": "-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\"",
+   "--cc-modal-border-radius": ".5rem",
+   "--cc-btn-border-radius": ".4rem",
+   "--cc-modal-transition-duration": ".25s",
+   "--cc-link-color": "var(--cc-btn-primary-bg)",
+   "--cc-modal-margin": "1rem",
+   "--cc-z-index": "2147480000",
+   "--cc-bg": "#fff",
+   "--cc-primary-color": "#2c2f31",
+   "--cc-secondary-color": "#5e6266",
+   "--cc-btn-primary-bg": "#30363c",
+   "--cc-btn-primary-color": "#fff",
+   "--cc-btn-primary-border-color": "var(--cc-btn-primary-bg)",
+   "--cc-btn-primary-hover-bg": "#000",
+   "--cc-btn-primary-hover-color": "#fff",
+   "--cc-btn-primary-hover-border-color": "var(--cc-btn-primary-hover-bg)",
+   "--cc-btn-secondary-bg": "#eaeff2",
+   "--cc-btn-secondary-color": "var(--cc-primary-color)",
+   "--cc-btn-secondary-border-color": "var(--cc-btn-secondary-bg)",
+   "--cc-btn-secondary-hover-bg": "#d4dae0",
+   "--cc-btn-secondary-hover-color": "#000",
+   "--cc-btn-secondary-hover-border-color": "#d4dae0",
+   "--cc-separator-border-color": "#f0f4f7",
+   "--cc-toggle-on-bg": "var(--cc-btn-primary-bg)",
+   "--cc-toggle-off-bg": "#667481",
+   "--cc-toggle-on-knob-bg": "#fff",
+   "--cc-toggle-off-knob-bg": "var(--cc-toggle-on-knob-bg)",
+   "--cc-toggle-enabled-icon-color": "var(--cc-bg)",
+   "--cc-toggle-disabled-icon-color": "var(--cc-bg)",
+   "--cc-toggle-readonly-bg": "#d5dee2",
+   "--cc-toggle-readonly-knob-bg": "#fff",
+   "--cc-toggle-readonly-knob-icon-color": "var(--cc-toggle-readonly-bg)",
+   "--cc-section-category-border": "var(--cc-cookie-category-block-bg)",
+   "--cc-cookie-category-block-bg": "#f0f4f7",
+   "--cc-cookie-category-block-border": "#f0f4f7",
+   "--cc-cookie-category-block-hover-bg": "#e9eff4",
+   "--cc-cookie-category-block-hover-border": "#e9eff4",
+   "--cc-cookie-category-expanded-block-bg": "transparent",
+   "--cc-cookie-category-expanded-block-hover-bg": "#dee4e9",
+   "--cc-overlay-bg": "#000000a6",
+   "--cc-webkit-scrollbar-bg": "var(--cc-section-category-border)",
+   "--cc-webkit-scrollbar-hover-bg": "var(--cc-btn-primary-hover-bg)",
+   "--cc-footer-bg": "var(--cc-btn-secondary-bg)",
+   "--cc-footer-color": "var(--cc-secondary-color)",
+   "--cc-footer-border-color": "#e4eaed",
+   "--cc-pm-toggle-border-radius": "4em"
+  },
+  "textColors": [
+   [
+    "rgb(16, 16, 16)",
+    122
+   ],
+   [
+    "rgb(72, 72, 72)",
+    30
+   ],
+   [
+    "rgb(26, 26, 26)",
+    24
+   ],
+   [
+    "rgb(255, 255, 255)",
+    8
+   ],
+   [
+    "rgb(153, 153, 153)",
+    4
+   ],
+   [
+    "rgb(234, 234, 234)",
+    3
+   ],
+   [
+    "rgb(77, 77, 77)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(229, 229, 229)",
+    14
+   ],
+   [
+    "rgb(26, 26, 26)",
+    5
+   ],
+   [
+    "rgb(178, 178, 178)",
+    5
+   ],
+   [
+    "rgb(255, 255, 255)",
+    3
+   ],
+   [
+    "rgb(190, 190, 190)",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.5)",
+    2
+   ],
+   [
+    "rgb(30, 0, 30)",
+    1
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "OPS documenta variable 400",
+    102
+   ],
+   [
+    "OPS documenta grotesk 400",
+    86
+   ],
+   [
+    "Degree Twothousandtwentysix 400",
+    4
+   ],
+   [
+    "OPS documenta grotesk 600",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    71
+   ],
+   [
+    "28.8px",
+    65
+   ],
+   [
+    "20px",
+    22
+   ],
+   [
+    "30px",
+    15
+   ],
+   [
+    "56px",
+    5
+   ],
+   [
+    "15px",
+    4
+   ],
+   [
+    "72px",
+    4
+   ],
+   [
+    "12px",
+    3
+   ],
+   [
+    "14px",
+    2
+   ],
+   [
+    "216px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "44px",
+    25
+   ],
+   [
+    "50%",
+    4
+   ],
+   [
+    "16px",
+    2
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "documenta | documenta",
+  "lang": "en",
+  "description": "documenta und Museum Fridericianum gGmbH unites the artistically independent institutions Fridericianum and documenta archiv as well as the documenta exhibitions in a joint organizational structure.",
+  "h1": [],
+  "nav": [
+   "de",
+   "en",
+   "News",
+   "Events",
+   "Exhibitions",
+   "documenta 16",
+   "Retrospective",
+   "Publications",
+   "Works of art in Kassel",
+   "Institutions",
+   "Team",
+   "Sustainability",
+   "Accessibility",
+   "Visit"
+  ]
+ },
+ "fontsLoaded": [
+  "OPS documenta grotesk 400",
+  "OPS documenta grotesk 600",
+  "OPS documenta geometric 400",
+  "OPS documenta variable 400",
+  "Degree Twothousandtwentysix 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 7,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 5875,
+ "mobilePageHeight": 4653,
+ "mobileOverflowX": false
+}

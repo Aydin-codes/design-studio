@@ -1,0 +1,96 @@
+{
+ "id": "s0551",
+ "url": "http://sanfranciscointernationalbookclub.com",
+ "capturedAt": "2026-12-11T05:39:17.780Z",
+ "finalUrl": "http://sanfranciscointernationalbookclub.com/",
+ "tokens": {
+  "title": "SF Book Club",
+  "body": "rgb(246, 234, 228)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(242, 159, 157)",
+    18
+   ],
+   [
+    "rgb(243, 79, 75)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(243, 79, 75)",
+    1
+   ],
+   [
+    "rgb(246, 234, 228)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "bau 300",
+    22
+   ],
+   [
+    "bau 700",
+    1
+   ],
+   [
+    "bau 100",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "50px",
+    18
+   ],
+   [
+    "17px",
+    3
+   ],
+   [
+    "34px",
+    1
+   ],
+   [
+    "23px",
+    1
+   ],
+   [
+    "120px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "10px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "SF Book Club",
+  "lang": "",
+  "description": "",
+  "h1": [
+   "The SF International Book Club"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "bau 300"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

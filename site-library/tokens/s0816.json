@@ -1,0 +1,232 @@
+{
+ "id": "s0816",
+ "url": "https://www.ditiswatt.nl",
+ "capturedAt": "2026-12-11T05:45:07.636Z",
+ "finalUrl": "https://www.ditiswatt.nl/",
+ "tokens": {
+  "title": "Dit is Watt",
+  "body": "rgb(255, 250, 229)",
+  "cssVars": {
+   "--background-color": "#fffae5",
+   "--text-color": "#000879",
+   "--z-index-menu": "10",
+   "--z-index-sticky": "10"
+  },
+  "textColors": [
+   [
+    "rgb(20, 20, 20)",
+    29654
+   ],
+   [
+    "rgb(42, 78, 239)",
+    3074
+   ],
+   [
+    "rgb(0, 8, 121)",
+    272
+   ],
+   [
+    "rgb(255, 255, 255)",
+    88
+   ],
+   [
+    "rgba(0, 0, 0, 0)",
+    66
+   ],
+   [
+    "rgb(255, 237, 224)",
+    58
+   ],
+   [
+    "rgb(16, 50, 207)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(244, 244, 244)",
+    1118
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1034
+   ],
+   [
+    "rgb(16, 50, 207)",
+    382
+   ],
+   [
+    "rgb(214, 214, 214)",
+    29
+   ],
+   [
+    "rgb(251, 242, 218)",
+    26
+   ],
+   [
+    "rgb(255, 250, 229)",
+    11
+   ],
+   [
+    "rgb(227, 217, 219)",
+    9
+   ],
+   [
+    "rgb(20, 20, 20)",
+    7
+   ]
+  ],
+  "fonts": [
+   [
+    "sans-serif 400",
+    20113
+   ],
+   [
+    "sans-serif 700",
+    8406
+   ],
+   [
+    "sans-serif 600",
+    4214
+   ],
+   [
+    "DM Sans 300",
+    154
+   ],
+   [
+    "Inter Tight 400",
+    90
+   ],
+   [
+    "DM Sans 500",
+    73
+   ],
+   [
+    "Arial 500",
+    35
+   ],
+   [
+    "Inter Tight 700",
+    28
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15px",
+    32328
+   ],
+   [
+    "13.125px",
+    376
+   ],
+   [
+    "40px",
+    164
+   ],
+   [
+    "18px",
+    80
+   ],
+   [
+    "24px",
+    70
+   ],
+   [
+    "16px",
+    54
+   ],
+   [
+    "104px",
+    44
+   ],
+   [
+    "12px",
+    41
+   ],
+   [
+    "32px",
+    19
+   ],
+   [
+    "64px",
+    14
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    1449
+   ],
+   [
+    "15px",
+    1124
+   ],
+   [
+    "16px",
+    37
+   ],
+   [
+    "60px",
+    29
+   ],
+   [
+    "8px",
+    22
+   ],
+   [
+    "32px",
+    9
+   ],
+   [
+    "3.75px",
+    9
+   ],
+   [
+    "7.5px",
+    5
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.3) 0px 32px 68px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 0px 10px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Dit is Watt",
+  "lang": "nl",
+  "description": "Slim met stroom. Zonder gedoe. Sla je eigen zonne-energie op en gebruik 'm wanneer jij wilt. Zo hou jij de regie én de kosten in de hand.",
+  "h1": [
+   "Slim met stroom.\nZonder gedoe."
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Inter Tight 200",
+  "Inter Tight 300",
+  "Inter Tight 400",
+  "Inter Tight 500",
+  "Inter Tight 700",
+  "Inter Tight Fallback normal",
+  "DM Sans 300",
+  "DM Sans 400",
+  "DM Sans 500",
+  "Inter 500",
+  "Geist Mono 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 15365,
+ "mobilePageHeight": 15795,
+ "mobileOverflowX": false
+}

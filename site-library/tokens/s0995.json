@@ -1,0 +1,105 @@
+{
+ "id": "s0995",
+ "url": "http://www.nelsondesign.co.uk",
+ "capturedAt": "2026-12-11T05:49:19.435Z",
+ "finalUrl": "https://www.nelsondesign.co.uk/",
+ "tokens": {
+  "title": "Nelson Design Studio",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    65
+   ],
+   [
+    "rgb(165, 165, 165)",
+    10
+   ],
+   [
+    "rgb(105, 100, 96)",
+    3
+   ],
+   [
+    "rgb(175, 134, 85)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(242, 242, 242)",
+    61
+   ],
+   [
+    "rgb(56, 34, 29)",
+    61
+   ],
+   [
+    "rgb(165, 165, 165)",
+    5
+   ],
+   [
+    "rgb(216, 210, 202)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Folio Bk BT 400",
+    80
+   ]
+  ],
+  "fontSizes": [
+   [
+    "17px",
+    61
+   ],
+   [
+    "19px",
+    15
+   ],
+   [
+    "34px",
+    4
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Nelson Design Studio",
+  "lang": "",
+  "description": "Nelson Design is a residential and commercial architectural interior design company based in Central London.",
+  "h1": [
+   "Nelson Design"
+  ],
+  "nav": [
+   "Studio",
+   "Recent Work",
+   "News",
+   "Join our Studio",
+   "Nelson Design",
+   "Studio",
+   "Recent Work",
+   "News",
+   "Join our Studio"
+  ]
+ },
+ "fontsLoaded": [
+  "Folio Bk BT 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 5322,
+ "mobilePageHeight": 9333,
+ "mobileOverflowX": false
+}

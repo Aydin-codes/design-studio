@@ -1,0 +1,195 @@
+{
+ "id": "s1245",
+ "url": "https://www.bigdirty.agency",
+ "capturedAt": "2026-12-11T05:56:00.181Z",
+ "finalUrl": "https://www.bigdirty.agency/",
+ "tokens": {
+  "title": "Creative Branding | bigdirty.agency",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--slide-height": "100vh",
+   "--orange": "#ef642d",
+   "--tan": "#faf3e7",
+   "--yellow": "#ebbf58",
+   "--black": "#1c1c1c",
+   "--border-width": "4px",
+   "--slide-width-60-d": "660px",
+   "--slide-width-100-d": "1045px",
+   "--slide-width-total-d": "1045px"
+  },
+  "textColors": [
+   [
+    "rgb(28, 28, 28)",
+    39
+   ],
+   [
+    "rgb(250, 243, 231)",
+    29
+   ],
+   [
+    "rgb(239, 100, 45)",
+    7
+   ],
+   [
+    "rgb(0, 0, 0)",
+    4
+   ],
+   [
+    "rgb(235, 191, 88)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(239, 100, 45)",
+    24
+   ],
+   [
+    "rgb(28, 28, 28)",
+    18
+   ],
+   [
+    "rgb(250, 243, 231)",
+    14
+   ],
+   [
+    "rgb(235, 191, 88)",
+    5
+   ],
+   [
+    "rgba(250, 243, 231, 0.2)",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "Roboto 400",
+    34
+   ],
+   [
+    "Tayroadrunner 400",
+    30
+   ],
+   [
+    "Daily Spark Script 400",
+    8
+   ],
+   [
+    "Tayroadrunner 700",
+    4
+   ],
+   [
+    "Roboto 500",
+    2
+   ],
+   [
+    "Roboto 700",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "19.2px",
+    31
+   ],
+   [
+    "38.4px",
+    19
+   ],
+   [
+    "32.64px",
+    7
+   ],
+   [
+    "17.28px",
+    7
+   ],
+   [
+    "15.36px",
+    6
+   ],
+   [
+    "51.84px",
+    5
+   ],
+   [
+    "23.04px",
+    4
+   ],
+   [
+    "60px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "0px 0px 60px",
+    8
+   ],
+   [
+    "0px 0px 0px 60px",
+    8
+   ],
+   [
+    "0px 60px 0px 0px",
+    8
+   ],
+   [
+    "60px 0px 0px",
+    8
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css?family=Montserrat:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic%7CRoboto:300,400,500,600,700"
+  ]
+ },
+ "meta": {
+  "title": "Creative Branding | bigdirty.agency",
+  "lang": "",
+  "description": "I help build brands that stand out. Turn your story into a brand worth talking about. Free 15-min consult.",
+  "h1": [
+   "Intentional\nbranding  \nfor\npassionate\nbusinesses."
+  ],
+  "nav": [
+   "BIGDIRTY.AGENCY",
+   "PROCESS",
+   "Pricing",
+   "Capabilities",
+   "Contact"
+  ]
+ },
+ "fontsLoaded": [
+  "webflow-icons normal",
+  "Tayroadrunner 400",
+  "Daily Spark Script 400",
+  "Montserrat 100 italic",
+  "Montserrat 200 italic",
+  "Montserrat 300 italic",
+  "Montserrat 400 italic",
+  "Montserrat 500 italic",
+  "Montserrat 600 italic",
+  "Montserrat 700 italic",
+  "Montserrat 800 italic",
+  "Montserrat 900 italic",
+  "Montserrat 100",
+  "Montserrat 200",
+  "Montserrat 300",
+  "Montserrat 400",
+  "Montserrat 500",
+  "Montserrat 600",
+  "Montserrat 700",
+  "Montserrat 800"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 12630,
+ "mobilePageHeight": 8806,
+ "mobileOverflowX": false
+}

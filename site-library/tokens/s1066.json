@@ -1,0 +1,88 @@
+{
+ "id": "s1066",
+ "url": "https://groepddeco.be",
+ "capturedAt": "2026-12-11T05:50:52.866Z",
+ "finalUrl": "https://groepddeco.be/",
+ "tokens": {
+  "title": "Groep D-Deco",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    64
+   ],
+   [
+    "rgb(255, 255, 255)",
+    19
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(21, 71, 52)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "sofia-pro 700",
+    42
+   ],
+   [
+    "sofia-pro 400",
+    39
+   ],
+   [
+    "Arial 400",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "11px",
+    68
+   ],
+   [
+    "12px",
+    10
+   ],
+   [
+    "14px",
+    2
+   ],
+   [
+    "0px",
+    2
+   ],
+   [
+    "18px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Groep D-Deco",
+  "lang": "nl",
+  "description": "Groep D-deco, fijne schilderwerken, decoratieve afwerkingen op maat en restauratie. Texturen met kalk, cement, klei en marmerpoeder voor interieur en exterieur.",
+  "h1": [
+   "UNIQUE FINE PAINTERS"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "sofia-pro 700",
+  "sofia-pro 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 2121,
+ "mobileOverflowX": false
+}

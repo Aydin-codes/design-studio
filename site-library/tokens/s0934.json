@@ -1,0 +1,118 @@
+{
+ "id": "s0934",
+ "url": "https://chiaraluzzana.com",
+ "capturedAt": "2026-12-11T05:47:54.064Z",
+ "finalUrl": "https://chiaraluzzana.com/",
+ "tokens": {
+  "title": "Chiara Luzzana — Sound Designer",
+  "body": "rgb(229, 227, 220)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(10, 10, 10)",
+    12
+   ],
+   [
+    "rgb(226, 226, 221)",
+    12
+   ],
+   [
+    "rgb(229, 227, 220)",
+    8
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(10, 10, 10)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Roslindale Display Condensed 500",
+    13
+   ],
+   [
+    "Ayer 500",
+    9
+   ],
+   [
+    "Neue Montreal 400",
+    6
+   ],
+   [
+    "Roslindale Display Condensed 400",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "108px",
+    10
+   ],
+   [
+    "21.6px",
+    7
+   ],
+   [
+    "36px",
+    4
+   ],
+   [
+    "172.8px",
+    4
+   ],
+   [
+    "144px",
+    3
+   ],
+   [
+    "28.8px",
+    2
+   ],
+   [
+    "14.4px",
+    2
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Chiara Luzzana — Sound Designer",
+  "lang": "en",
+  "description": "Chiara Luzzana is an award-winning Sound Designer focused on Sound Design, Music Composition, Sound Branding, Soundtrack and Audio Installations collaborating with companies and agencies all over the world.",
+  "h1": [
+   "NOISE",
+   "SOUND"
+  ],
+  "nav": [
+   "index",
+   "work",
+   "about",
+   "Speaker",
+   "Blog",
+   "Contact",
+   "Credits"
+  ]
+ },
+ "fontsLoaded": [
+  "Roslindale Display Condensed 400",
+  "Ayer 500",
+  "Neue Montreal 400",
+  "Roslindale Display Condensed 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 5,
+  "video": 0,
+  "libs": [
+   "gsap",
+   "THREE"
+  ]
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

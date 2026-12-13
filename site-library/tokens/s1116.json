@@ -1,0 +1,201 @@
+{
+ "id": "s1116",
+ "url": "http://scienceonscreen.org",
+ "capturedAt": "2026-12-11T05:52:11.060Z",
+ "finalUrl": "https://scienceonscreen.org/",
+ "tokens": {
+  "title": "Science on Screen (en-US)",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(5, 213, 196)",
+    33
+   ],
+   [
+    "rgb(61, 61, 61)",
+    29
+   ],
+   [
+    "rgb(128, 128, 128)",
+    16
+   ],
+   [
+    "rgb(255, 255, 255)",
+    7
+   ],
+   [
+    "rgb(0, 238, 182)",
+    3
+   ],
+   [
+    "rgb(245, 70, 59)",
+    2
+   ],
+   [
+    "rgb(192, 192, 190)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    13
+   ],
+   [
+    "rgb(235, 227, 4)",
+    2
+   ],
+   [
+    "rgb(248, 248, 248)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgb(5, 213, 197)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Roboto 500",
+    60
+   ],
+   [
+    "Roboto 400",
+    18
+   ],
+   [
+    "Helvetica Neue 700",
+    5
+   ],
+   [
+    "Helvetica Neue 400",
+    3
+   ],
+   [
+    "Helvetica Neue 600",
+    2
+   ],
+   [
+    "Roboto 700",
+    1
+   ],
+   [
+    "Helvetica Neue 500",
+    1
+   ],
+   [
+    "Arial 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    52
+   ],
+   [
+    "21px",
+    24
+   ],
+   [
+    "18px",
+    6
+   ],
+   [
+    "24px",
+    3
+   ],
+   [
+    "14px",
+    2
+   ],
+   [
+    "11px",
+    2
+   ],
+   [
+    "75px",
+    1
+   ],
+   [
+    "28px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "3px",
+    4
+   ],
+   [
+    "100%",
+    2
+   ],
+   [
+    "5px",
+    1
+   ],
+   [
+    "2px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.1) 0px 1px 2px 0px inset",
+    3
+   ],
+   [
+    "rgb(128, 128, 128) 0px 0px 5px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/css?family=Roboto:300,400,700,300italic,400italic,700italic,500,500italic%7CRoboto+Mono:500,500italic&subset=latin,latin"
+  ]
+ },
+ "meta": {
+  "title": "Science on Screen (en-US)",
+  "lang": "en",
+  "description": "",
+  "h1": [
+   "Science on Screen (en-US)",
+   "Upcoming Programs",
+   "Featured Programs"
+  ],
+  "nav": [
+   "Programs",
+   "Films",
+   "Grants",
+   "News",
+   "Blog",
+   "About"
+  ]
+ },
+ "fontsLoaded": [
+  "Roboto 300 italic",
+  "Roboto 400 italic",
+  "Roboto 500 italic",
+  "Roboto 700 italic",
+  "Roboto 300",
+  "Roboto 400",
+  "Roboto 500",
+  "Roboto 700",
+  "Roboto Mono 500 italic",
+  "Roboto Mono 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 4953,
+ "mobilePageHeight": 5664,
+ "mobileOverflowX": false
+}

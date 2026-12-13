@@ -1,0 +1,160 @@
+{
+ "id": "s0401",
+ "url": "http://grafik.co.nz",
+ "capturedAt": "2026-12-11T05:35:58.212Z",
+ "finalUrl": "https://grafik.co.nz/",
+ "tokens": {
+  "title": "Grafik® — Digital Brand Studio | Award-Winning Websites Made in NZ",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--body": "15px",
+   "--body-l": "1.25",
+   "--heading": "66px",
+   "--heading-l": ".75",
+   "--huge": "108px",
+   "--huge-l": ".75",
+   "--palette-white": "#fff",
+   "--palette-white-mute": "#ece0dc80",
+   "--palette-black": "#000",
+   "--palette-black-mute": "#17171780",
+   "--palette-grey": "#dad9d5",
+   "--palette-grey-canvas": "#dad9d5f2",
+   "--palette-orange": "#ff4f00",
+   "--palette-purple": "#6320ee",
+   "--color-background": "var(--palette-white)",
+   "--color-background-reverse": "var(--palette-black)",
+   "--color-text": "var(--palette-black)",
+   "--color-border": "var(--palette-black-mute)",
+   "--color-reverse": "var(--palette-white)",
+   "--color-text-reverse": "var(--palette-white)",
+   "--gutter": ".75rem",
+   "--gutter-2": "calc(var(--gutter)*2)",
+   "--gutter-3": "calc(var(--gutter)*3)",
+   "--gutter-4": "calc(var(--gutter)*4)",
+   "--gutter-5": "calc(var(--gutter)*5)",
+   "--gutter-6": "calc(var(--gutter)*6)",
+   "--gutter-7": "calc(var(--gutter)*7)",
+   "--gutter-8": "calc(var(--gutter)*8)",
+   "--gutter-9": "calc(var(--gutter)*9)",
+   "--gutter-10": "calc(var(--gutter)*10)",
+   "--gutter-12": "calc(var(--gutter)*12)",
+   "--gutter-half": "calc(var(--gutter)/2)",
+   "--gutter-quarter": "calc(var(--gutter)/4)",
+   "--gutter-three-quarters": "calc(var(--gutter)*1.5)",
+   "--safe-top": "env(safe-area-inset-top,0px)",
+   "--safe-right": "env(safe-area-inset-right,0px)",
+   "--safe-bottom": "env(safe-area-inset-bottom,0px)",
+   "--safe-left": "env(safe-area-inset-left,0px)",
+   "--top-padding": "calc(42.75px + var(--safe-top))"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    105
+   ],
+   [
+    "rgb(255, 255, 255)",
+    30
+   ],
+   [
+    "rgb(255, 79, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    3
+   ],
+   [
+    "rgb(0, 0, 0)",
+    3
+   ],
+   [
+    "rgb(218, 217, 213)",
+    2
+   ],
+   [
+    "rgb(255, 79, 0)",
+    1
+   ],
+   [
+    "rgb(99, 32, 238)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Die Grotesk A Regular 700",
+    79
+   ],
+   [
+    "Die Grotesk A Regular 400",
+    35
+   ],
+   [
+    "Die Grotesk A Medium 700",
+    18
+   ],
+   [
+    "Founders Grotesk X Condensed Semibold 700",
+    3
+   ],
+   [
+    "Die Grotesk A Medium 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15px",
+    133
+   ],
+   [
+    "66px",
+    2
+   ],
+   [
+    "108px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "0px 30px 30px 0px",
+    1
+   ],
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Grafik® — Digital Brand Studio | Award-Winning Websites Made in NZ",
+  "lang": "en-NZ",
+  "description": "Grafik is a New Zealand digital brand studio creating award-winning websites that define brands. Identity, design, motion and code by Nick de Jardine.",
+  "h1": [
+   "GRAFIK, DESIGN & DEVELOPMENT\n\nWELLINGTON, NEW ZEALAND"
+  ],
+  "nav": [
+   "GRAFIK®"
+  ]
+ },
+ "fontsLoaded": [
+  "Founders Grotesk X Condensed Semibold 700",
+  "Die Grotesk A Regular 700",
+  "Die Grotesk A Medium 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 2,
+  "video": 10,
+  "libs": []
+ },
+ "pageHeight": 29298,
+ "mobilePageHeight": 21701,
+ "mobileOverflowX": false
+}

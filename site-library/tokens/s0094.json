@@ -1,0 +1,333 @@
+{
+ "id": "s0094",
+ "url": "https://www.monologue.to",
+ "capturedAt": "2026-12-11T05:27:23.166Z",
+ "finalUrl": "https://www.monologue.to/",
+ "tokens": {
+  "title": "Monologue — Dictation, voice notes, and bot-free meeting notes",
+  "body": "rgb(18, 18, 18)",
+  "cssVars": {
+   "--lightningcss-light": "",
+   "--lightningcss-dark": "initial",
+   "--background": "#282828",
+   "--foreground": "#f2f0ed",
+   "--card": "#313131",
+   "--card-foreground": "#f2f0ed",
+   "--popover": "var(--card)",
+   "--popover-foreground": "#f2f0ed",
+   "--primary": "#19d0e8",
+   "--primary-foreground": "#06282d",
+   "--secondary": "#3a3a3a",
+   "--secondary-foreground": "#f2f0ed",
+   "--muted": "#3a3a3a",
+   "--muted-foreground": "#ffffff9e",
+   "--accent": "#3a3a3a",
+   "--accent-foreground": "#f2f0ed",
+   "--destructive": "#ff535c",
+   "--border": "#ffffff1a",
+   "--input": "#ffffff21",
+   "--ring": "#19d0e8",
+   "--radius": ".75rem",
+   "--sidebar": "#1f1f1f",
+   "--sidebar-foreground": "#d9d9d8",
+   "--sidebar-primary": "#19d0e8",
+   "--sidebar-primary-foreground": "#06282d",
+   "--sidebar-accent": "var(--card)",
+   "--sidebar-accent-foreground": "#f2f0ed",
+   "--sidebar-border": "var(--border)",
+   "--sidebar-ring": "#19d0e8",
+   "--elevation-sm": "0 1px 2px #0009",
+   "--elevation-md": "0 4px 8px #00000029, 0 15px 15px #00000024, 0 34px 21px #00000014",
+   "--elevation-lg": "0 4px 8px #00000029, 0 15px 15px #00000024, 0 34px 21px #00000014, 0 61px 24px #00000005",
+   "--glow-primary": "0 0 8px var(--primary)",
+   "--bevel-raised": "1px 1px 1px #fff3, 0 4px 2px #0000003d",
+   "--page": "#121212",
+   "--faint": "#ffffff7a",
+   "--black-line": "#0009",
+   "--text-bright": "#ffffffd1",
+   "--text-dim": "#ffffff9e",
+   "--text-ghost": "#ffffff47",
+   "--tint-white-05": "#ffffff0d",
+   "--tint-white-20": "#fff3",
+   "--scrim-black": "#0000003d",
+   "--scrim-charcoal": "#1f1f1fb8",
+   "--tone-meetings": "#dcbb15",
+   "--status-green-start": "#b4d61f",
+   "--mono": "var(--font-geist-mono), \"SFMono-Regular\", Consolas, monospace",
+   "--display": "var(--font-monologue-serif-book), Georgia, serif",
+   "--wordmark": "var(--font-instrument-serif), Georgia, serif",
+   "--wordmark-italic": "var(--font-instrument-serif-italic), Georgia, serif",
+   "--type-title-size": "80px",
+   "--type-heading-size": "48px",
+   "--type-subheading-size": "24px",
+   "--type-lead-size": "18px",
+   "--type-body-size": "16px",
+   "--type-body-small-size": "14px",
+   "--type-caption-size": "12px",
+   "--type-label-size": "12px",
+   "--type-action-size": "14px",
+   "--type-label-case": "uppercase",
+   "--content-rail-max": "1200px",
+   "--horizontal-divider-shadow": "0 1px .5px var(--tint-white-20)",
+   "--horizontal-divider-shadow-reverse": "0 -1px 1px var(--tint-white-20)",
+   "--horizontal-divider-shadow-inset-top": "inset 0 1px .5px var(--tint-white-20)",
+   "--horizontal-divider-shadow-inset-bottom": "inset 0 -1px .5px var(--tint-white-20)",
+   "--vertical-divider-shadow": "-1px 0 1px var(--tint-white-20), 1px 0 1px var(--tint-white-20)",
+   "--card-shadow": "0 0 .5px 1px #0009",
+   "--glass-blur": "16px",
+   "--glass-blur-elevated": "25.475px",
+   "--button-height": "64px",
+   "--button-primary-shadow": "inset 0 1px var(--text-bright), 0 2px 4px #0000007a, 0 8px 18px #0000002e",
+   "--button-primary-shadow-hover": "inset 0 1px #ffffffeb, 0 5px 8px #00000085, 0 16px 30px #00000057",
+   "--button-secondary-shadow": "inset 0 1px var(--border), 0 2px 4px #0000007a, 0 8px 18px #0003",
+   "--button-secondary-shadow-hover": "inset 0 1px #ffffff29, 0 5px 8px #0000008f, 0 16px 30px #0000005c",
+   "--accent-surface-mix": "30%"
+  },
+  "textColors": [
+   [
+    "rgba(255, 255, 255, 0.82)",
+    96
+   ],
+   [
+    "rgb(242, 240, 237)",
+    62
+   ],
+   [
+    "rgb(255, 255, 255)",
+    45
+   ],
+   [
+    "rgba(255, 255, 255, 0.62)",
+    38
+   ],
+   [
+    "rgba(0, 0, 0, 0)",
+    32
+   ],
+   [
+    "rgba(255, 255, 255, 0.48)",
+    24
+   ],
+   [
+    "rgba(0, 0, 0, 0.3)",
+    23
+   ],
+   [
+    "rgb(40, 40, 40)",
+    9
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(17, 17, 17)",
+    102
+   ],
+   [
+    "rgb(40, 40, 40)",
+    61
+   ],
+   [
+    "rgb(18, 18, 18)",
+    34
+   ],
+   [
+    "rgb(255, 255, 255)",
+    29
+   ],
+   [
+    "rgba(255, 255, 255, 0.1)",
+    27
+   ],
+   [
+    "rgb(49, 49, 49)",
+    11
+   ],
+   [
+    "rgb(254, 253, 251)",
+    9
+   ],
+   [
+    "rgb(27, 27, 27)",
+    8
+   ]
+  ],
+  "fonts": [
+   [
+    "geistMono 400",
+    180
+   ],
+   [
+    "geistMono 500",
+    76
+   ],
+   [
+    "monologueSerifBook 400",
+    47
+   ],
+   [
+    "-apple-system 700",
+    27
+   ],
+   [
+    "-apple-system 400",
+    11
+   ],
+   [
+    "Arial 400",
+    11
+   ],
+   [
+    "Arial 700",
+    5
+   ],
+   [
+    "geistMono 600",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    103
+   ],
+   [
+    "16px",
+    77
+   ],
+   [
+    "12px",
+    29
+   ],
+   [
+    "24px",
+    25
+   ],
+   [
+    "48px",
+    22
+   ],
+   [
+    "18px",
+    18
+   ],
+   [
+    "20px",
+    14
+   ],
+   [
+    "13.008px",
+    12
+   ],
+   [
+    "7px",
+    11
+   ],
+   [
+    "10.84px",
+    11
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    107
+   ],
+   [
+    "8px",
+    66
+   ],
+   [
+    "999px",
+    46
+   ],
+   [
+    "4px",
+    25
+   ],
+   [
+    "12px",
+    23
+   ],
+   [
+    "6px",
+    19
+   ],
+   [
+    "22px",
+    12
+   ],
+   [
+    "14px",
+    12
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(255, 255, 255, 0.12) 0px 1px 0px 0px inset, rgba(255, 255, 255, 0.09) 0px 1px 0px 0px",
+    102
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.2) 0px 1px 0.5px 0px",
+    33
+   ],
+   [
+    "rgba(255, 255, 255, 0.2) -1px 0px 1px 0px, rgba(255, 255, 255, 0.2) 1px 0px 1px 0px",
+    25
+   ],
+   [
+    "rgba(0, 0, 0, 0.03) 0px 95.532px 38.213px 0px, rgba(0, 0, 0, 0.1) 0px 54.135px 31.844px 0px, rgba(0, 0, 0, 0.17) 0px 23.883px 23.883px 0px, rgba(0, 0, 0, 0.19) 0px 6.369px 12.738px 0px",
+    21
+   ],
+   [
+    "rgba(255, 255, 255, 0.1) 0px 0px 0.5px 1px",
+    20
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Monologue — Dictation, voice notes, and bot-free meeting notes",
+  "lang": "en",
+  "description": "Monologue brings voice dictation, voice notes, and bot-free meeting transcription together in one app for Mac, iPhone, iPad, and Apple Watch.",
+  "h1": [
+   "Think out loud."
+  ],
+  "nav": [
+   "Monologue",
+   "Download brand assets",
+   "Pricing",
+   "Download for iOS",
+   "Download for Mac",
+   "Download",
+   "Pricing",
+   "Docs",
+   "Guides",
+   "Blog",
+   "Changelog",
+   "Contact",
+   "All",
+   "Monologue vs Wispr Flow"
+  ]
+ },
+ "fontsLoaded": [
+  "geistMono 400",
+  "geistMono 500",
+  "geistMono 600",
+  "geistMono Fallback normal",
+  "monologueSerifBook 400",
+  "instrumentSerif 400",
+  "instrumentSerif Fallback normal",
+  "instrumentSerifItalic 400 italic",
+  "instrumentSerifItalic Fallback normal",
+  "monologueSerifBookItalic 400 italic"
+ ],
+ "motionHints": {
+  "runningAnimations": 33,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 14925,
+ "mobilePageHeight": 16183,
+ "mobileOverflowX": false
+}

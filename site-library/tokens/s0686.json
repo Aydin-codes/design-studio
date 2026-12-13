@@ -1,0 +1,150 @@
+{
+ "id": "s0686",
+ "url": "https://nkora.co.uk",
+ "capturedAt": "2026-12-11T05:42:02.318Z",
+ "finalUrl": "https://nkora.co.uk/",
+ "tokens": {
+  "title": "NKORA — Speciality coffee",
+  "body": "rgb(36, 32, 26)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(254, 245, 179)",
+    71
+   ],
+   [
+    "rgb(36, 32, 26)",
+    21
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgb(111, 117, 49)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(254, 245, 179)",
+    22
+   ],
+   [
+    "rgb(36, 32, 26)",
+    7
+   ],
+   [
+    "rgb(111, 117, 49)",
+    2
+   ],
+   [
+    "rgba(254, 245, 179, 0.75)",
+    2
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgb(162, 80, 40)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "NKORA V4 Regular 400",
+    88
+   ],
+   [
+    "Quicksand 500",
+    6
+   ]
+  ],
+  "fontSizes": [
+   [
+    "92px",
+    23
+   ],
+   [
+    "56.2px",
+    21
+   ],
+   [
+    "80px",
+    14
+   ],
+   [
+    "15px",
+    12
+   ],
+   [
+    "40px",
+    11
+   ],
+   [
+    "19px",
+    6
+   ],
+   [
+    "18px",
+    4
+   ],
+   [
+    "32px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "306px",
+    12
+   ],
+   [
+    "50%",
+    8
+   ],
+   [
+    "20px",
+    2
+   ],
+   [
+    "40px",
+    2
+   ],
+   [
+    "50px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "NKORA — Speciality coffee",
+  "lang": "en",
+  "description": "Discover NKORA — a collective of specialty coffee shops across London & beyond. Quality crafted coffee, independent roasters, and spaces that invite pause. Visit our Mayfair, Shoreditch & other locations.",
+  "h1": [
+   "CONSIDERED CUPS",
+   "HUMAN",
+   "INDEPENDENT"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "NKORA V4 Regular 400",
+  "NKORA V4 Regular normal",
+  "Quicksand 500",
+  "NKORA V4 Regular Placeholder normal",
+  "Quicksand Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 5409,
+ "mobilePageHeight": 5014,
+ "mobileOverflowX": false
+}

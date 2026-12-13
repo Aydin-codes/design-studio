@@ -1,0 +1,93 @@
+{
+ "id": "s0323",
+ "url": "https://markojotic.com",
+ "capturedAt": "2026-12-11T05:33:47.301Z",
+ "finalUrl": "https://markojotic.com/",
+ "tokens": {
+  "title": "Marko Jotic - Design generalist crafting user experiences, interfaces, animations, and visual interactions.",
+  "body": "rgb(8, 8, 8)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(250, 250, 250)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "",
+    14
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 400",
+    5
+   ],
+   [
+    "Inter 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    4
+   ],
+   [
+    "216px",
+    1
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "16px",
+    31
+   ],
+   [
+    "",
+    14
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    14
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Marko Jotic - Design generalist crafting user experiences, interfaces, animations, and visual interactions.",
+  "lang": "en",
+  "description": "Design generalist crafting user experiences, interfaces, animations, and visual interactions.",
+  "h1": [
+   "MARKO JOTIC"
+  ],
+  "nav": [
+   "Email",
+   "LinkedIn",
+   "X"
+  ]
+ },
+ "fontsLoaded": [
+  "Inter 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 12,
+  "canvas": 0,
+  "video": 14,
+  "libs": []
+ },
+ "pageHeight": 13931,
+ "mobilePageHeight": 14033,
+ "mobileOverflowX": false
+}

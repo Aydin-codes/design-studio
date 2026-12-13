@@ -1,0 +1,183 @@
+{
+ "id": "s0114",
+ "url": "https://peterhintondesign.co.uk/triple-kingdom",
+ "capturedAt": "2026-12-11T05:27:51.774Z",
+ "finalUrl": "https://peterhintondesign.co.uk/triple-kingdom/",
+ "tokens": {
+  "title": "Triple Kingdom — Match, Merge, and Build Your City",
+  "body": "rgb(0, 55, 0)",
+  "cssVars": {
+   "--bg": "#003700",
+   "--cell": "#002c00",
+   "--yellow": "#ffd017",
+   "--yellow-bright": "#fdde18",
+   "--lime": "#cdf53a",
+   "--ink": "#1f1103",
+   "--white": "#fff",
+   "--font": "'Londrina Solid', sans-serif"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    42
+   ],
+   [
+    "rgb(31, 17, 3)",
+    12
+   ],
+   [
+    "rgb(255, 208, 23)",
+    9
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(0, 0, 0, 0.1)",
+    18
+   ],
+   [
+    "rgb(0, 0, 0)",
+    6
+   ],
+   [
+    "rgb(255, 255, 255)",
+    3
+   ],
+   [
+    "rgb(255, 208, 23)",
+    2
+   ],
+   [
+    "rgb(0, 31, 0)",
+    1
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Londrina Solid 400",
+    63
+   ]
+  ],
+  "fontSizes": [
+   [
+    "78px",
+    12
+   ],
+   [
+    "31px",
+    8
+   ],
+   [
+    "66px",
+    6
+   ],
+   [
+    "88px",
+    6
+   ],
+   [
+    "28px",
+    5
+   ],
+   [
+    "30px",
+    4
+   ],
+   [
+    "20px",
+    4
+   ],
+   [
+    "16px",
+    3
+   ],
+   [
+    "27px",
+    3
+   ],
+   [
+    "58px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "40px",
+    7
+   ],
+   [
+    "14px",
+    6
+   ],
+   [
+    "17px",
+    6
+   ],
+   [
+    "27px",
+    3
+   ],
+   [
+    "28px",
+    3
+   ],
+   [
+    "50%",
+    2
+   ],
+   [
+    "5px",
+    1
+   ],
+   [
+    "18px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.25) 0px 6px 0px 0px",
+    1
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Triple Kingdom — Match, Merge, and Build Your City",
+  "lang": "en",
+  "description": "Match, merge, and build your city. One tile at a time, merge wood and stone into a growing city... but can you outsmart the pesky fox, dodge the lightning, and survive the whirlwind?",
+  "h1": [
+   "Match, merge, and build your city.\nMatch, merge, and build your city.\nMatch, merge, and build your city.\nMatch, merge, and build your city.\nMatch, merge, and build your city.\nMatch, merge, and build your city."
+  ],
+  "nav": [
+   "Web",
+   "Apple",
+   "Android",
+   "Web",
+   "Apple",
+   "Android",
+   "Privacy Policy",
+   "Support"
+  ]
+ },
+ "fontsLoaded": [
+  "Londrina Solid 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 13,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 9646,
+ "mobilePageHeight": 7526,
+ "mobileOverflowX": false
+}

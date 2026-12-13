@@ -1,0 +1,74 @@
+{
+ "id": "s1077",
+ "url": "https://www.portalkandydata.pw.edu.pl",
+ "capturedAt": "2026-12-11T05:51:10.777Z",
+ "finalUrl": "https://www.portalkandydata.pw.edu.pl/",
+ "tokens": {
+  "title": "Politechnika Warszawska",
+  "body": "rgb(247, 245, 246)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(60, 60, 76)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgb(254, 213, 66)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "adagio_slab 400",
+    3
+   ],
+   [
+    "radikal_wutbold 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12.1333px",
+    2
+   ],
+   [
+    "33.3333px",
+    1
+   ],
+   [
+    "20.8px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Politechnika Warszawska",
+  "lang": "",
+  "description": "",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "adagio_slab normal",
+  "radikal_wutbold normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

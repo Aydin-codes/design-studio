@@ -1,0 +1,216 @@
+{
+ "id": "s0754",
+ "url": "https://www.sandbar.com",
+ "capturedAt": "2026-12-11T05:43:38.449Z",
+ "finalUrl": "https://www.sandbar.com/",
+ "tokens": {
+  "title": "Stream: Private Voice Ring — Notes, Chat, Dictation",
+  "body": "rgb(250, 248, 240)",
+  "cssVars": {
+   "--background": "#faf8f0",
+   "--rock": "#0c0b0b",
+   "--soft": "#6f6e6e",
+   "--border": "#e0dfdc",
+   "--white": "white",
+   "--cashew": "#f2f0e6",
+   "--transparent": "transparent",
+   "--cotton": "#fcfbf5",
+   "--linen": "#dddbca",
+   "--dark-fill": "#f3f2e6",
+   "--sand": "#fcfae9"
+  },
+  "textColors": [
+   [
+    "rgb(12, 11, 11)",
+    68
+   ],
+   [
+    "rgb(111, 110, 110)",
+    21
+   ],
+   [
+    "rgb(255, 255, 255)",
+    9
+   ],
+   [
+    "rgb(252, 0, 0)",
+    3
+   ],
+   [
+    "rgb(242, 240, 230)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgb(188, 16, 16)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    8
+   ],
+   [
+    "rgb(12, 11, 11)",
+    7
+   ],
+   [
+    "rgb(250, 248, 240)",
+    3
+   ],
+   [
+    "rgba(239, 239, 239, 0)",
+    2
+   ],
+   [
+    "rgb(39, 39, 39)",
+    1
+   ],
+   [
+    "rgb(239, 237, 225)",
+    1
+   ],
+   [
+    "rgb(76, 75, 74)",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.4)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Messina Sans 500",
+    88
+   ],
+   [
+    "Messina Sans 400",
+    10
+   ],
+   [
+    "Messina Sans 600",
+    3
+   ],
+   [
+    "Messina Sans 700",
+    2
+   ],
+   [
+    "Messina Sans 300",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    77
+   ],
+   [
+    "18px",
+    9
+   ],
+   [
+    "22px",
+    8
+   ],
+   [
+    "14px",
+    4
+   ],
+   [
+    "28px",
+    3
+   ],
+   [
+    "76px",
+    2
+   ],
+   [
+    "13px",
+    1
+   ],
+   [
+    "30px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    10
+   ],
+   [
+    "50%",
+    6
+   ],
+   [
+    "32px",
+    6
+   ],
+   [
+    "10px",
+    5
+   ],
+   [
+    "100px",
+    4
+   ],
+   [
+    "20px",
+    2
+   ],
+   [
+    "80px",
+    2
+   ],
+   [
+    "48px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.08) 0px 4px 26px 0px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.2) 0px 1px 5px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Stream: Private Voice Ring — Notes, Chat, Dictation",
+  "lang": "en",
+  "description": "Experience Stream — the private voice ring for everything on your mind. Pre-order today",
+  "h1": [
+   "Think free"
+  ],
+  "nav": [
+   "Download",
+   "Shop"
+  ]
+ },
+ "fontsLoaded": [
+  "Messina Sans 1 1000"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 7,
+  "libs": [
+   "gsap",
+   "ScrollTrigger",
+   "Swiper"
+  ]
+ },
+ "pageHeight": 7730,
+ "mobilePageHeight": 8185,
+ "mobileOverflowX": false
+}

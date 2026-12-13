@@ -1,0 +1,200 @@
+{
+ "id": "s1298",
+ "url": "https://equatorcompany.com",
+ "capturedAt": "2026-12-11T05:57:13.626Z",
+ "finalUrl": "https://equatorcompany.com/",
+ "tokens": {
+  "title": "The Equator Company",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--margin-page": "50px",
+   "--font-size-headline1": "6rem",
+   "--font-line-headline1": ".98",
+   "--font-spacing-headline1": "-.03em",
+   "--font-weight-headline1": "500",
+   "--font-size-headline2": "4.5rem",
+   "--font-line-headline2": "1.1",
+   "--font-spacing-headline2": "-.04em",
+   "--font-weight-headline2": "500",
+   "--font-size-headline3": "3.75rem",
+   "--font-line-headline3": "1",
+   "--font-spacing-headline3": "-.03em",
+   "--font-size-headline4": "2.25rem",
+   "--font-line-headline4": "1.1",
+   "--font-spacing-headline4": "-.02em",
+   "--font-weight-headline4": "500",
+   "--font-size-body-l": "1.5rem",
+   "--font-line-body-l": "1.2",
+   "--font-spacing-body-l": "-.03em",
+   "--font-size-body-m": "1.3125rem",
+   "--font-line-body-m": "1.2",
+   "--font-spacing-body-m": "-.02em",
+   "--font-size-body-s": "1.125rem",
+   "--font-line-body-s": "1.18",
+   "--font-spacing-body-s": "-.02em",
+   "--font-size-caption": "1rem",
+   "--font-spacing-caption": "-.03em",
+   "--color-white": "#fff",
+   "--color-oat": "#fcf8f0",
+   "--color-lime": "#c8fdab",
+   "--color-earth": "#3e2002",
+   "--color-earth-light": "#3e2002b3",
+   "--color-coral": "#ff9d69",
+   "--vc-clr-primary": "#000",
+   "--vc-clr-secondary": "#090f207f",
+   "--vc-clr-white": "#fff",
+   "--vc-icn-width": "100%",
+   "--vc-nav-background": "transparent",
+   "--vc-nav-border-radius": "0",
+   "--vc-nav-color": "var(--vc-clr-primary)",
+   "--vc-nav-color-hover": "var(--vc-clr-secondary)",
+   "--vc-nav-height": "30px",
+   "--vc-nav-width": "30px",
+   "--vc-pgn-active-color": "var(--vc-clr-primary)",
+   "--vc-pgn-background-color": "var(--vc-clr-secondary)",
+   "--vc-pgn-border-radius": "0",
+   "--vc-pgn-gap": "6px",
+   "--vc-pgn-height": "4px",
+   "--vc-png-bottom": "10px",
+   "--vc-png-left": "auto",
+   "--vc-png-right": "10px",
+   "--vc-pgn-width": "16px"
+  },
+  "textColors": [
+   [
+    "rgb(62, 32, 2)",
+    157
+   ],
+   [
+    "rgb(252, 248, 240)",
+    6
+   ],
+   [
+    "rgb(157, 140, 121)",
+    5
+   ],
+   [
+    "rgb(109, 84, 60)",
+    3
+   ],
+   [
+    "rgba(62, 32, 2, 0.7)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(252, 248, 240)",
+    52
+   ],
+   [
+    "rgb(200, 253, 171)",
+    31
+   ],
+   [
+    "rgb(255, 255, 255)",
+    30
+   ],
+   [
+    "rgb(255, 157, 105)",
+    21
+   ],
+   [
+    "rgb(62, 32, 2)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "National 400",
+    145
+   ],
+   [
+    "National 500",
+    28
+   ]
+  ],
+  "fontSizes": [
+   [
+    "72px",
+    60
+   ],
+   [
+    "16px",
+    33
+   ],
+   [
+    "21px",
+    25
+   ],
+   [
+    "60px",
+    15
+   ],
+   [
+    "36px",
+    14
+   ],
+   [
+    "18px",
+    12
+   ],
+   [
+    "96px",
+    6
+   ],
+   [
+    "24px",
+    5
+   ],
+   [
+    "14px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "5px",
+    59
+   ],
+   [
+    "60px 60px 0px 0px",
+    28
+   ],
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "The Equator Company",
+  "lang": "en",
+  "description": "Interdisciplinary sustainability consultancy with 45 years of experience. Designed to provide a structured full-service ESG offer for your organisation and community.",
+  "h1": [
+   "Enabling the\nInfrastructure\nof Change"
+  ],
+  "nav": [
+   "Our Story",
+   "What we stand for",
+   "Capabilities",
+   "Our Work",
+   "Team"
+  ]
+ },
+ "fontsLoaded": [
+  "National 400",
+  "National 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 7,
+  "video": 2,
+  "libs": []
+ },
+ "pageHeight": 14521,
+ "mobilePageHeight": 14023,
+ "mobileOverflowX": false
+}

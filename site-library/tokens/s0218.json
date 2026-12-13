@@ -1,0 +1,152 @@
+{
+ "id": "s0218",
+ "url": "https://www.jp.works",
+ "capturedAt": "2026-12-11T05:31:12.662Z",
+ "finalUrl": "https://www.jp.works/",
+ "tokens": {
+  "title": "about",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--gray-500": "#202020",
+   "--gray-400": "#555",
+   "--gray-200": "#e2e1e1",
+   "--light-grey": "#f5f5f5",
+   "--black-2": "#111",
+   "--lime-green<deleted|variable-b39e972b>": "#5ed84b",
+   "--lawn-green-2<deleted|variable-9855b4b4>": "#97ff6a",
+   "--medium-purple": "#817ec7",
+   "--gray-100": "#e6e6e6",
+   "--dim-grey": "#838383",
+   "--gray-900": "#202020",
+   "--grey-3": "#757575",
+   "--gray-300": "#666"
+  },
+  "textColors": [
+   [
+    "rgb(85, 85, 85)",
+    17
+   ],
+   [
+    "rgb(17, 17, 17)",
+    3
+   ],
+   [
+    "rgb(70, 70, 70)",
+    1
+   ],
+   [
+    "rgb(117, 117, 117)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(65, 65, 65)",
+    1
+   ],
+   [
+    "rgba(255, 56, 51, 0.9)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Ppneuemontreal 500",
+    19
+   ],
+   [
+    "Ppneuemontreal 400",
+    2
+   ],
+   [
+    "Exposure 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    12
+   ],
+   [
+    "14px",
+    7
+   ],
+   [
+    "28px",
+    1
+   ],
+   [
+    "22px",
+    1
+   ],
+   [
+    "11px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "100px",
+    5
+   ],
+   [
+    "50%",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.15) 0px 5px 38px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.23) 0px 1px 1px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css?family=Merriweather:300,300italic,400,400italic,700,700italic,900,900italic"
+  ]
+ },
+ "meta": {
+  "title": "about",
+  "lang": "",
+  "description": "Our unique Webflow development approach helps global companies achieve their business goals.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Ppneuemontreal 500",
+  "Ppneuemontreal 400",
+  "Exposure 400",
+  "Merriweather 300 italic",
+  "Merriweather 400 italic",
+  "Merriweather 700 italic",
+  "Merriweather 900 italic",
+  "Merriweather 300",
+  "Merriweather 400",
+  "Merriweather 700",
+  "Merriweather 900",
+  "sharktooth 400",
+  "sharktooth 700",
+  "cubano 400 italic",
+  "cubano 400",
+  "cubano-sharp 400",
+  "cubano-sharp 400 italic",
+  "aktiv-grotesk 400",
+  "aktiv-grotesk 400 italic",
+  "aktiv-grotesk 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 1495,
+ "mobilePageHeight": 1212,
+ "mobileOverflowX": false
+}

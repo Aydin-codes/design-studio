@@ -1,0 +1,260 @@
+{
+ "id": "s0663",
+ "url": "https://jjettas.com",
+ "capturedAt": "2026-12-11T05:41:24.116Z",
+ "finalUrl": "https://jjettas.com/",
+ "tokens": {
+  "title": "Justin Jefferson",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--theme-bg": "var(--color-ink)",
+   "--theme-fg": "var(--color-bone)",
+   "--theme-accent": "var(--color-gold)",
+   "--theme-surface": "var(--color-smoke)",
+   "--logo-color": "#f6f3ef",
+   "--hamburger-halo": "drop-shadow(0 1px 5px #0b0a0f8c)",
+   "--pebble-multiply-opacity": "1",
+   "--pebble-screen-opacity": "0",
+   "--marquee-opacity": "0",
+   "--min-h": "700px",
+   "--min-h-phone": "640px",
+   "--content-max": "1728px",
+   "--page-w": "min(100vw,var(--content-max))",
+   "--page-x": "max(0px,calc((100vw - var(--content-max)) / 2))",
+   "--vu": "min(calc(var(--page-w) / 100),calc(1.8 * max(1vh, var(--min-h) / 100)))",
+   "--pu": "min(1vw,calc(.5 * max(1lvh, var(--min-h-phone) / 100)))",
+   "--vu-fit": "min(calc(var(--page-w) / 100),1.8vh)",
+   "--pebble-tile": "480px",
+   "--leather-tile": "560px",
+   "--footer-fade": ".8s",
+   "--footer-desktop-height": "var(--footer-comp-h)",
+   "--mat": "12px",
+   "--wipe-pane": "100vh",
+   "--sm-plvh": "max(1lvh,calc(var(--min-h-phone) / 100))",
+   "--ht-u": "1svh",
+   "--home-foundation-nav-clip": "polygon(0% calc(100svh * (1 - var(--p-nav-wipe,0) * 1.2)),100% calc(100svh * (1 - var(--p-nav-wipe,0) * 1.8)),100% 100svh,0% 100svh)",
+   "--ht-fnd-h": "max(100svh,var(--min-h),calc(var(--page-w) / 1.8))",
+   "--footer-comp-h": "max(560px,min(max(100svh,var(--min-h)),calc(var(--page-w) * .625)))",
+   "--of-lvh-p": "max(1lvh,calc(var(--min-h-phone) / 100))",
+   "--of-vh": "max(1vh,calc(var(--min-h) / 100))",
+   "--of-svh": "max(1svh,calc(var(--min-h) / 100))",
+   "--of-pvh": "max(1vh,calc(var(--min-h-phone) / 100))",
+   "--of-psvh": "max(1svh,calc(var(--min-h-phone) / 100))",
+   "--of-vw": "calc(var(--page-w) / 100)"
+  },
+  "textColors": [
+   [
+    "rgb(23, 18, 32)",
+    236
+   ],
+   [
+    "rgb(244, 239, 230)",
+    54
+   ],
+   [
+    "rgb(240, 228, 212)",
+    7
+   ],
+   [
+    "rgb(238, 172, 26)",
+    7
+   ],
+   [
+    "rgb(176, 168, 157)",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0)",
+    3
+   ],
+   [
+    "rgb(44, 19, 82)",
+    2
+   ],
+   [
+    "rgba(246, 243, 239, 0.55)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(244, 239, 230)",
+    305
+   ],
+   [
+    "color(srgb 0.54902 0.487843 0.570196)",
+    78
+   ],
+   [
+    "rgb(23, 18, 32)",
+    9
+   ],
+   [
+    "rgba(246, 243, 239, 0.35)",
+    6
+   ],
+   [
+    "oklab(0.837888 0.00629261 0.0219173)",
+    2
+   ],
+   [
+    "rgb(238, 172, 26)",
+    2
+   ],
+   [
+    "oklab(0.148542 0.00441968 -0.00981536)",
+    1
+   ],
+   [
+    "rgb(158, 109, 233)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "fontBody 400",
+    272
+   ],
+   [
+    "fontBody 800",
+    18
+   ],
+   [
+    "fontMono 400",
+    10
+   ],
+   [
+    "beachwood-variable 300",
+    9
+   ],
+   [
+    "beachwood-variable 700",
+    7
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    119
+   ],
+   [
+    "14.4231px",
+    115
+   ],
+   [
+    "15px",
+    32
+   ],
+   [
+    "30.96px",
+    14
+   ],
+   [
+    "129.6px",
+    9
+   ],
+   [
+    "13.68px",
+    5
+   ],
+   [
+    "11.232px",
+    5
+   ],
+   [
+    "12px",
+    5
+   ],
+   [
+    "15.12px",
+    3
+   ],
+   [
+    "432.964px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    25
+   ],
+   [
+    "4%",
+    18
+   ],
+   [
+    "4px",
+    3
+   ],
+   [
+    "9999px",
+    2
+   ],
+   [
+    "50% 50% 0px 0px / 42% 42% 0px 0px",
+    2
+   ],
+   [
+    "12px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(10, 4, 24, 0.6) 0px 34px 90px -28px",
+    32
+   ],
+   [
+    "rgba(255, 255, 255, 0) 0px 0px 0px 1px inset, rgba(255, 255, 255, 0) 0px 0px 0px 0px inset",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.45) 0px 30px 80px 0px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.6) 0px 26px 60px -24px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.75) 0px 34px 80px -26px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Justin Jefferson",
+  "lang": "en",
+  "description": "Justin Jefferson, wide receiver for the Minnesota Vikings. Records, career stats, partnerships, the JJets Foundation and his journal.",
+  "h1": [
+   "Justin Jefferson"
+  ],
+  "nav": [
+   "Home\nHome",
+   "On-Field\nOn-Field",
+   "Off-Field\nOff-Field",
+   "Foundation\nFoundation",
+   "Journal\nJournal",
+   "Inquiries\nInquiries"
+  ]
+ },
+ "fontsLoaded": [
+  "fontBody 400",
+  "fontBody 800",
+  "fontMono 500",
+  "beachwood-variable 200 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 19,
+  "canvas": 6,
+  "video": 1,
+  "libs": [
+   "lottie"
+  ]
+ },
+ "pageHeight": 17158,
+ "mobilePageHeight": 7016,
+ "mobileOverflowX": false
+}

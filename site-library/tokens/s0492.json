@@ -1,0 +1,56 @@
+{
+ "id": "s0492",
+ "url": "https://stephanfriedli.com",
+ "capturedAt": "2026-12-11T05:38:11.073Z",
+ "finalUrl": "https://stephanfriedli.com/",
+ "tokens": {
+  "title": "Stephan Friedli",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    3
+   ],
+   [
+    "rgb(0, 0, 238)",
+    2
+   ]
+  ],
+  "backgrounds": [],
+  "fonts": [
+   [
+    "Times New Roman 400",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    5
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Stephan Friedli",
+  "lang": "en",
+  "description": "Stephan Friedli. Designer and creative developer.",
+  "h1": [
+   "Stephan Friedli"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

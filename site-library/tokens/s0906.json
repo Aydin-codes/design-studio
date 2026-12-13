@@ -1,0 +1,213 @@
+{
+ "id": "s0906",
+ "url": "https://www.povbudapest.com",
+ "capturedAt": "2026-12-11T05:47:12.949Z",
+ "finalUrl": "https://www.povbudapest.com/",
+ "tokens": {
+  "title": "POV Budapest",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--text--orange": "#ff451c",
+   "--text--white": "white",
+   "--padding--64": "64px",
+   "--padding--40": "40px",
+   "--bg--beige": "#fdf7ec",
+   "--padding--48": "48px",
+   "--padding--32": "32px",
+   "--padding--8": "8px",
+   "--bg--orange": "#ff451c",
+   "--gap--24": "24px",
+   "--bg--white": "white",
+   "--padding--24": "24px",
+   "--gap--40": "40px",
+   "--white": "white",
+   "--gap--8": "8px",
+   "--gap--12": "12px",
+   "--gap--64": "64px",
+   "--gap--32": "32px",
+   "--border--darkbeige": "#efe0c4",
+   "--300": "#ff8f77",
+   "--400": "#ff6a49",
+   "--black": "black",
+   "--hover--orange": "#cc3716",
+   "--padding--164": "0px"
+  },
+  "textColors": [
+   [
+    "rgb(255, 69, 28)",
+    126
+   ],
+   [
+    "rgb(255, 255, 255)",
+    28
+   ],
+   [
+    "rgb(0, 0, 0)",
+    5
+   ],
+   [
+    "rgb(255, 227, 221)",
+    1
+   ],
+   [
+    "rgb(250, 250, 250)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 69, 28)",
+    16
+   ],
+   [
+    "rgb(255, 255, 255)",
+    10
+   ],
+   [
+    "rgb(253, 247, 236)",
+    8
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    2
+   ],
+   [
+    "rgb(239, 224, 196)",
+    1
+   ],
+   [
+    "rgb(29, 47, 181)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Stabilgrotesk 400",
+    141
+   ],
+   [
+    "Abcvariable 400",
+    9
+   ],
+   [
+    "Abcgravity Semicondensed 400",
+    4
+   ],
+   [
+    "Stabilgrotesk 500",
+    3
+   ],
+   [
+    "Abcgravity Extracondensed 400",
+    2
+   ],
+   [
+    "Stabilgrotesk 700",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    76
+   ],
+   [
+    "24px",
+    47
+   ],
+   [
+    "20px",
+    13
+   ],
+   [
+    "56px",
+    6
+   ],
+   [
+    "80px",
+    5
+   ],
+   [
+    "40px",
+    4
+   ],
+   [
+    "14px",
+    3
+   ],
+   [
+    "13px",
+    3
+   ],
+   [
+    "15px",
+    2
+   ],
+   [
+    "18px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    87
+   ],
+   [
+    "16px",
+    36
+   ],
+   [
+    "4px",
+    18
+   ],
+   [
+    "40px",
+    6
+   ],
+   [
+    "6px",
+    3
+   ],
+   [
+    "32px",
+    2
+   ],
+   [
+    "5px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(128, 128, 128) 0px 0px 5px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "POV Budapest",
+  "lang": "en",
+  "description": "A conference for visual practices in the heart of Europe. Join us September 16–20, 2026, for world-class talks, workshops, and vibrant side events across Budapest.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Stabilgrotesk 400",
+  "Abcvariable 900",
+  "Abcgravity Semicondensed 400",
+  "Abcgravity Extracondensed 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 1,
+  "libs": [
+   "Swiper"
+  ]
+ },
+ "pageHeight": 12629,
+ "mobilePageHeight": 13489,
+ "mobileOverflowX": false
+}

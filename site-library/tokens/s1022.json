@@ -1,0 +1,131 @@
+{
+ "id": "s1022",
+ "url": "http://www.artifactproperty.co.nz",
+ "capturedAt": "2026-12-11T05:49:51.831Z",
+ "finalUrl": "https://artifactproperty.co.nz/",
+ "tokens": {
+  "title": "Artifact Property — Contemporary Architectural Developers",
+  "body": "rgb(233, 233, 233)",
+  "cssVars": {
+   "--small": ".75rem",
+   "--small-l": "1.4",
+   "--body": ".875rem",
+   "--body-l": "1.45",
+   "--bodyAlt": ".9375rem",
+   "--bodyAlt-l": "1.4",
+   "--medium": "1.125rem",
+   "--medium-l": "1.3",
+   "--heading": "1.125rem",
+   "--heading-l": "1.1",
+   "--headingLarge": "2rem",
+   "--headingLarge-l": ".9",
+   "--headingMobile": "1.5rem",
+   "--headingMobile-l": "1.1",
+   "--white": "#e9e9e9",
+   "--black": "#000",
+   "--darkGrey": "#212220",
+   "--lightGrey": "#d5d5d2",
+   "--sage": "#d3cdc6",
+   "--eggshell": "#f0ebe5",
+   "--brown": "#684b29",
+   "--gold": "#5f4724",
+   "--russet": "#ab6148",
+   "--gutter": "1.125rem",
+   "--gutter-2": "calc(var(--gutter)*2)",
+   "--gutter-3": "calc(var(--gutter)*3)",
+   "--gutter-4": "calc(var(--gutter)*4)",
+   "--gutter-5": "calc(var(--gutter)*5)",
+   "--gutter-6": "calc(var(--gutter)*6)",
+   "--gutter-7": "calc(var(--gutter)*7)",
+   "--gutter-8": "calc(var(--gutter)*8)",
+   "--gutter-half": "calc(var(--gutter)/2)",
+   "--gutter-quarter": "calc(var(--gutter)/4)",
+   "--gutter-three-quarters": "calc(var(--gutter)*3/4)",
+   "--workItemHeight": "60vh",
+   "--projectHeaderWidth": "calc(15.6vw + var(--gutter))",
+   "--swiper-theme-color": "#007aff",
+   "--swiper-navigation-size": "44px"
+  },
+  "textColors": [
+   [
+    "rgb(104, 75, 41)",
+    18
+   ],
+   [
+    "rgb(0, 0, 0)",
+    11
+   ],
+   [
+    "rgb(33, 34, 32)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(171, 97, 72)",
+    5
+   ],
+   [
+    "rgb(240, 235, 229)",
+    3
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Monument Grotesk Medium 400",
+    19
+   ],
+   [
+    "Takt 400",
+    14
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15px",
+    15
+   ],
+   [
+    "18px",
+    7
+   ],
+   [
+    "32px",
+    6
+   ],
+   [
+    "24px",
+    5
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Artifact Property — Contemporary Architectural Developers",
+  "lang": "en-GB",
+  "description": "Description to go here",
+  "h1": [
+   "Contemporary Architectural Developers"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Monument Grotesk Medium 400",
+  "Takt 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 3260,
+ "mobilePageHeight": 1678,
+ "mobileOverflowX": false
+}

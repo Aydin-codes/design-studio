@@ -1,0 +1,108 @@
+{
+ "id": "s0594",
+ "url": "http://saturdaysmagazine.com",
+ "capturedAt": "2026-12-11T05:40:02.776Z",
+ "finalUrl": "http://saturdaysmagazine.com/",
+ "tokens": {
+  "title": "SATURDAYS MAGAZINE",
+  "body": "rgb(243, 243, 243)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(51, 51, 51)",
+    35
+   ],
+   [
+    "rgb(0, 0, 238)",
+    2
+   ],
+   [
+    "rgb(119, 119, 119)",
+    1
+   ],
+   [
+    "rgb(153, 153, 153)",
+    1
+   ]
+  ],
+  "backgrounds": [],
+  "fonts": [
+   [
+    "Miller Display Light 400",
+    17
+   ],
+   [
+    "Miller Display Light Italic 400",
+    16
+   ],
+   [
+    "proxima-nova 400",
+    5
+   ],
+   [
+    "Miller Display Roman 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15.36px",
+    16
+   ],
+   [
+    "18px",
+    11
+   ],
+   [
+    "16px",
+    5
+   ],
+   [
+    "13px",
+    3
+   ],
+   [
+    "34px",
+    2
+   ],
+   [
+    "124px",
+    1
+   ],
+   [
+    "9px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "SATURDAYS MAGAZINE",
+  "lang": "",
+  "description": "Saturdays Magazine",
+  "h1": [
+   "Saturdays Magazine"
+  ],
+  "nav": [
+   "Saturdays Magazine"
+  ]
+ },
+ "fontsLoaded": [
+  "Miller Display Light normal",
+  "Miller Display Roman normal",
+  "Miller Display Light Italic normal",
+  "proxima-nova 600",
+  "proxima-nova 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 14664,
+ "mobilePageHeight": 6142,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,389 @@
+{
+ "id": "s0393",
+ "url": "https://www.cosmos.so",
+ "capturedAt": "2026-12-11T05:35:47.180Z",
+ "finalUrl": "https://www.cosmos.so/",
+ "tokens": {
+  "title": "Cosmos",
+  "body": "lab(100 0 0)",
+  "cssVars": {
+   "--lightningcss-light": "initial",
+   "--lightningcss-dark": "",
+   "--font-weight-light": "300",
+   "--font-weight-book": "350",
+   "--font-weight-normal": "400",
+   "--font-weight-medium": "500",
+   "--font-weight-bold": "700",
+   "--prose-line-height": "1.277",
+   "--layout-header-height": "56px",
+   "--layout-header-outer-height": "92px",
+   "--layout-landing-mobile-header-height": "68px",
+   "--layout-padding-horizontal": "32px",
+   "--nav-padding-horizontal": "28px",
+   "--color-black": "#000",
+   "--color-gray-1000": "#0d0d0d",
+   "--color-gray-975": "#141414",
+   "--color-gray-950": "#212020",
+   "--color-gray-900": "#323131",
+   "--color-gray-850": "#242424",
+   "--color-gray-800": "#434242",
+   "--color-gray-700": "#5a5a5a",
+   "--color-gray-600": "#757575",
+   "--color-gray-500": "#919191",
+   "--color-gray-400": "#adadad",
+   "--color-gray-300": "#d0cdcd",
+   "--color-gray-200": "#dedede",
+   "--color-gray-100": "#f2f1f0",
+   "--color-gray-50": "#fcfbfa",
+   "--color-gray-0": "#fff",
+   "--color-white": "#fff",
+   "--color-warm-gray-light-600": "#6e6a69",
+   "--color-warm-gray-light-400": "#9a9796",
+   "--color-warm-gray-dark-400": "#aeabab",
+   "--color-warm-gray-dark-600": "#918f8f",
+   "--color-red-600": "#bd3c1f",
+   "--color-red-400": "#ef7759",
+   "--color-green-600": "#007a3b",
+   "--color-green-500": "#2f673c",
+   "--color-green-400": "#00af5d",
+   "--color-green-300": "#b1d2b9",
+   "--color-blue-300": "#2965f6",
+   "--color-blue-400": "#316af4",
+   "--color-blue-500": "#4e3dff",
+   "--color-blue-600": "#0700ff",
+   "--color-orange-400": "#ef7759",
+   "--color-orange-600": "#bd3c1f",
+   "--color-amber-400": "#cf9200",
+   "--color-amber-600": "#956400",
+   "--color-pinterest": "#e60023",
+   "--color-tumblr": "#001935",
+   "--color-arena": "var(--color-black)",
+   "--color-paper": "#f7f5f3",
+   "--light-text-primary": "var(--color-gray-1000)",
+   "--dark-text-primary": "var(--color-gray-0)",
+   "--light-text-secondary": "var(--color-warm-gray-light-600)",
+   "--dark-text-secondary": "var(--color-warm-gray-dark-400)",
+   "--light-text-tertiary": "var(--color-warm-gray-light-400)",
+   "--dark-text-tertiary": "var(--color-warm-gray-dark-600)",
+   "--light-text-quaternary": "var(--color-gray-300)",
+   "--dark-text-quaternary": "var(--color-gray-800)",
+   "--light-text-inverted": "var(--color-gray-0)",
+   "--dark-text-inverted": "var(--color-gray-1000)",
+   "--light-text-critical": "var(--color-orange-600)",
+   "--dark-text-critical": "var(--color-orange-400)",
+   "--light-text-warning": "var(--color-amber-600)",
+   "--dark-text-warning": "var(--color-amber-400)",
+   "--light-text-link": "var(--color-blue-600)",
+   "--dark-text-link": "#3384fc",
+   "--light-text-disabled": "var(--color-gray-300)",
+   "--dark-text-disabled": "#3a3838",
+   "--light-button-primary": "var(--color-gray-1000)",
+   "--dark-button-primary": "var(--color-gray-0)",
+   "--light-button-accent": "var(--color-blue-600)",
+   "--dark-button-accent": "#1437ff",
+   "--light-button-secondary": "var(--color-gray-100)",
+   "--dark-button-secondary": "var(--color-gray-900)",
+   "--light-button-floating": "var(--color-gray-0)",
+   "--dark-button-floating": "var(--color-gray-700)",
+   "--light-hover-primary": "#232323",
+   "--dark-hover-primary": "#e8e6e4",
+   "--light-hover-accent": "#1f18fe",
+   "--dark-hover-accent": "#1434e8",
+   "--light-hover-secondary": "#e8e6e4",
+   "--dark-hover-secondary": "#3e3d3d",
+   "--light-hover-tertiary": "#f9f8f8",
+   "--dark-hover-tertiary": "#181818",
+   "--light-hover-border": "#5c57542e",
+   "--dark-hover-border": "#f8f5f233",
+   "--light-background-paper": "#f7f5f3",
+   "--dark-background-paper": "var(--color-gray-975)",
+   "--light-background-primary": "var(--color-gray-0)",
+   "--dark-background-primary": "var(--color-gray-975)",
+   "--light-background-light-elevation": "var(--color-gray-50)",
+   "--dark-background-light-elevation": "var(--color-gray-950)",
+   "--light-background-elevation": "var(--color-gray-100)",
+   "--dark-background-elevation": "var(--color-gray-900)",
+   "--light-background-card": "var(--color-gray-0)",
+   "--dark-background-card": "var(--color-gray-950)",
+   "--light-background-cell": "var(--color-gray-0)",
+   "--dark-background-cell": "var(--color-gray-900)",
+   "--light-background-floating": "var(--color-gray-0)",
+   "--dark-background-floating": "var(--color-gray-950)",
+   "--light-background-inverted": "var(--color-gray-1000)",
+   "--dark-background-inverted": "var(--color-gray-0)",
+   "--light-background-critical": "var(--color-orange-600)",
+   "--dark-background-critical": "var(--color-orange-400)",
+   "--light-background-warning": "var(--color-amber-600)",
+   "--dark-background-warning": "var(--color-amber-400)",
+   "--light-background-toast": "var(--color-white)",
+   "--dark-background-toast": "var(--color-gray-850)",
+   "--light-background-badge": "var(--color-blue-600)",
+   "--dark-background-badge": "#1437ff",
+   "--light-background-neutral": "var(--color-gray-500)",
+   "--dark-background-neutral": "var(--color-gray-200)",
+   "--light-border-primary": "var(--color-gray-1000)",
+   "--dark-border-primary": "#f7f5f31f",
+   "--light-border-secondary": "var(--color-gray-1000)",
+   "--dark-border-secondary": "var(--color-gray-0)",
+   "--light-border-active": "var(--color-gray-1000)",
+   "--dark-border-active": "var(--color-gray-0)",
+   "--light-border-floating": "var(--color-gray-1000)",
+   "--dark-border-floating": "var(--color-gray-0)",
+   "--light-border-critical": "var(--color-orange-600)",
+   "--dark-border-critical": "var(--color-orange-400)",
+   "--light-border-warning": "var(--color-amber-600)",
+   "--dark-border-warning": "var(--color-amber-400)",
+   "--light-border-inverted": "var(--color-gray-0)",
+   "--dark-border-inverted": "var(--color-gray-1000)",
+   "--light-shadow-primary": "var(--color-black)",
+   "--dark-shadow-primary": "var(--color-black)",
+   "--light-shadow-secondary": "var(--color-black)",
+   "--dark-shadow-secondary": "var(--color-black)",
+   "--light-shadow-tertiary": "var(--color-black)",
+   "--dark-shadow-tertiary": "var(--color-black)",
+   "--color-text-primary": "var(--lightningcss-light,var(--light-text-primary))var(--lightningcss-dark,var(--dark-text-primary))",
+   "--color-text-secondary": "var(--lightningcss-light,var(--light-text-secondary))var(--lightningcss-dark,var(--dark-text-secondary))",
+   "--color-text-tertiary": "var(--lightningcss-light,var(--light-text-tertiary))var(--lightningcss-dark,var(--dark-text-tertiary))",
+   "--color-text-quaternary": "var(--lightningcss-light,var(--light-text-quaternary))var(--lightningcss-dark,var(--dark-text-quaternary))",
+   "--color-text-inverted": "var(--lightningcss-light,var(--light-text-inverted))var(--lightningcss-dark,var(--dark-text-inverted))",
+   "--color-text-onmedia": "var(--color-gray-0)",
+   "--color-text-critical": "var(--lightningcss-light,var(--light-text-critical))var(--lightningcss-dark,var(--dark-text-critical))",
+   "--color-text-success": "var(--color-green-400)",
+   "--color-text-warning": "var(--lightningcss-light,var(--light-text-warning))var(--lightningcss-dark,var(--dark-text-warning))",
+   "--color-text-link": "var(--lightningcss-light,var(--light-text-link))var(--lightningcss-dark,var(--dark-text-link))",
+   "--color-text-disabled": "var(--lightningcss-light,var(--light-text-disabled))var(--lightningcss-dark,var(--dark-text-disabled))",
+   "--color-button-primary": "var(--lightningcss-light,var(--light-button-primary))var(--lightningcss-dark,var(--dark-button-primary))",
+   "--color-button-accent": "var(--lightningcss-light,var(--light-button-accent))var(--lightningcss-dark,var(--dark-button-accent))",
+   "--color-button-secondary": "var(--lightningcss-light,var(--light-button-secondary))var(--lightningcss-dark,var(--dark-button-secondary))",
+   "--color-button-floating": "var(--lightningcss-light,var(--light-button-floating))var(--lightningcss-dark,var(--dark-button-floating))",
+   "--color-button-onmedia": "var(--color-gray-0)",
+   "--color-hover-primary": "var(--lightningcss-light,var(--light-hover-primary))var(--lightningcss-dark,var(--dark-hover-primary))",
+   "--color-hover-accent": "var(--lightningcss-light,var(--light-hover-accent))var(--lightningcss-dark,var(--dark-hover-accent))",
+   "--color-hover-secondary": "var(--lightningcss-light,var(--light-hover-secondary))var(--lightningcss-dark,var(--dark-hover-secondary))",
+   "--color-hover-tertiary": "var(--lightningcss-light,var(--light-hover-tertiary))var(--lightningcss-dark,var(--dark-hover-tertiary))",
+   "--color-hover-border": "var(--lightningcss-light,var(--light-hover-border))var(--lightningcss-dark,var(--dark-hover-border))",
+   "--color-background-paper": "var(--lightningcss-light,var(--light-background-paper))var(--lightningcss-dark,var(--dark-background-paper))",
+   "--color-background-primary": "var(--lightningcss-light,var(--light-background-primary))var(--lightningcss-dark,var(--dark-background-primary))",
+   "--color-background-light-elevation": "var(--lightningcss-light,var(--light-background-light-elevation))var(--lightningcss-dark,var(--dark-background-light-elevation))",
+   "--color-background-elevation": "var(--lightningcss-light,var(--light-background-elevation))var(--lightningcss-dark,var(--dark-background-elevation))",
+   "--color-background-card": "var(--lightningcss-light,var(--light-background-card))var(--lightningcss-dark,var(--dark-background-card))",
+   "--color-background-cell": "var(--lightningcss-light,var(--light-background-cell))var(--lightningcss-dark,var(--dark-background-cell))",
+   "--color-background-floating": "var(--lightningcss-light,var(--light-background-floating))var(--lightningcss-dark,var(--dark-background-floating))",
+   "--color-background-inverted": "var(--lightningcss-light,var(--light-background-inverted))var(--lightningcss-dark,var(--dark-background-inverted))",
+   "--color-background-scrim": "var(--color-gray-1000)",
+   "--color-background-image-overlay": "var(--color-gray-800)",
+   "--color-background-critical": "var(--lightningcss-light,var(--light-background-critical))var(--lightningcss-dark,var(--dark-background-critical))",
+   "--color-background-warning": "var(--lightningcss-light,var(--light-background-warning))var(--lightningcss-dark,var(--dark-background-warning))",
+   "--color-background-toast": "var(--lightningcss-light,var(--light-background-toast))var(--lightningcss-dark,var(--dark-background-toast))",
+   "--color-background-badge": "var(--lightningcss-light,var(--light-background-badge))var(--lightningcss-dark,var(--dark-background-badge))",
+   "--color-background-neutral": "var(--lightningcss-light,var(--light-background-neutral))var(--lightningcss-dark,var(--dark-background-neutral))",
+   "--color-border-primary": "var(--lightningcss-light,var(--light-border-primary))var(--lightningcss-dark,var(--dark-border-primary))",
+   "--color-border-secondary": "var(--lightningcss-light,var(--light-border-secondary))var(--lightningcss-dark,var(--dark-border-secondary))",
+   "--color-border-active": "var(--lightningcss-light,var(--light-border-active))var(--lightningcss-dark,var(--dark-border-active))",
+   "--color-border-floating": "var(--lightningcss-light,var(--light-border-floating))var(--lightningcss-dark,var(--dark-border-floating))",
+   "--color-border-critical": "var(--lightningcss-light,var(--light-border-critical))var(--lightningcss-dark,var(--dark-border-critical))",
+   "--color-border-warning": "var(--lightningcss-light,var(--light-border-warning))var(--lightningcss-dark,var(--dark-border-warning))",
+   "--color-border-inverted": "var(--lightningcss-light,var(--light-border-inverted))var(--lightningcss-dark,var(--dark-border-inverted))",
+   "--color-shadow-primary": "var(--lightningcss-light,var(--light-shadow-primary))var(--lightningcss-dark,var(--dark-shadow-primary))",
+   "--color-shadow-secondary": "var(--lightningcss-light,var(--light-shadow-secondary))var(--lightningcss-dark,var(--dark-shadow-secondary))",
+   "--color-shadow-tertiary": "var(--lightningcss-light,var(--light-shadow-tertiary))var(--lightningcss-dark,var(--dark-shadow-tertiary))",
+   "--gradient-nav-left": "var(--lightningcss-light,linear-gradient(90deg, #ffffff80 0%, #fff0 92.36%))var(--lightningcss-dark,linear-gradient(90deg, #0d0d0d80 0%, #0d0d0d00 92.36%))",
+   "--gradient-nav-right": "var(--lightningcss-light,linear-gradient(90deg, #fff0 7.64%, #ffffff80 100%))var(--lightningcss-dark,linear-gradient(90deg, #0d0d0d00 7.64%, #0d0d0d80 100%))"
+  },
+  "textColors": [
+   [
+    "lab(3.63782 -0.00000745058 0)",
+    51
+   ],
+   [
+    "lab(100 0 0)",
+    27
+   ],
+   [
+    "lab(62.6934 0.986487 0.930774)",
+    23
+   ],
+   [
+    "lab(45.1621 1.47596 1.15491)",
+    10
+   ],
+   [
+    "lab(82.6468 1.06323 0.382411)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "lab(95.1978 0.212193 0.601578)",
+    82
+   ],
+   [
+    "lab(100 0 0)",
+    50
+   ],
+   [
+    "lab(3.63782 -0.00000745058 0)",
+    28
+   ],
+   [
+    "lab(96.648 0.426352 1.20401)",
+    10
+   ],
+   [
+    "oklab(0 0 0 / 0.02)",
+    7
+   ],
+   [
+    "oklch(0.999998 0.0000253939 none / 0.4)",
+    4
+   ],
+   [
+    "lab(98.6778 0.212163 0.601566)",
+    4
+   ],
+   [
+    "oklab(0.958598 0.000632644 0.00159627 / 0.9)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "cosmosOracle 500",
+    77
+   ],
+   [
+    "cosmosOracle 400",
+    29
+   ],
+   [
+    "cosmosOracle 700",
+    11
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    39
+   ],
+   [
+    "20px",
+    34
+   ],
+   [
+    "16px",
+    14
+   ],
+   [
+    "72px",
+    10
+   ],
+   [
+    "15px",
+    8
+   ],
+   [
+    "26px",
+    6
+   ],
+   [
+    "48px",
+    3
+   ],
+   [
+    "12px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    61
+   ],
+   [
+    "3px",
+    21
+   ],
+   [
+    "16px",
+    20
+   ],
+   [
+    "12px",
+    14
+   ],
+   [
+    "8px",
+    8
+   ],
+   [
+    "999px",
+    6
+   ],
+   [
+    "25%",
+    2
+   ],
+   [
+    "24px 24px 0px 0px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 1px 8px 0px",
+    18
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 3px 12px 0px",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.02) 0px 2px 12px 0px, rgba(0, 0, 0, 0.1) 0px 4px 16px 0px",
+    3
+   ],
+   [
+    "rgba(255, 255, 255, 0.7) 0px 1px 1.5px 0px inset, rgba(0, 0, 0, 0.03) 0px -1px 1.5px 0px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Cosmos",
+  "lang": "en",
+  "description": "Your space for inspiration",
+  "h1": [
+   "Find your next\nlamp with character"
+  ],
+  "nav": [
+   "Explore",
+   "Sequence",
+   "Shop",
+   "Log in",
+   "Sign up",
+   "Sequence",
+   "Instagram",
+   "TikTok",
+   "X",
+   "Careers",
+   "Terms",
+   "Privacy",
+   "Copyright",
+   "Contact"
+  ]
+ },
+ "fontsLoaded": [
+  "cosmosOracle 400",
+  "cosmosOracle 500",
+  "cosmosOracle 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 5,
+  "canvas": 1,
+  "video": 5,
+  "libs": []
+ },
+ "pageHeight": 3661,
+ "mobilePageHeight": 3331,
+ "mobileOverflowX": false
+}

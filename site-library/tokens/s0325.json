@@ -1,0 +1,118 @@
+{
+ "id": "s0325",
+ "url": "https://jsnrynlds.xyz",
+ "capturedAt": "2026-12-11T05:33:49.796Z",
+ "finalUrl": "https://jsnrynlds.com/",
+ "tokens": {
+  "title": "Jason Reynolds — Digital Designer",
+  "body": "rgb(250, 249, 246)",
+  "cssVars": {
+   "--color-cream": "#faf9f6",
+   "--color-ink": "#2d2d2b",
+   "--color-stone": "#73736f",
+   "--color-sand": "#f0efea",
+   "--color-ash": "#eeeeee",
+   "--color-border": "rgba(45, 45, 43, .08)",
+   "--font-sans": "\"Archivo\", system-ui, -apple-system, sans-serif",
+   "--font-serif": "\"Lock Serif\", Georgia, \"Times New Roman\", serif",
+   "--space-4": "4px",
+   "--space-8": "8px",
+   "--space-12": "12px",
+   "--space-16": "16px",
+   "--space-24": "24px",
+   "--space-32": "32px",
+   "--space-48": "48px",
+   "--space-96": "96px",
+   "--content-max": "528px"
+  },
+  "textColors": [
+   [
+    "rgb(45, 45, 43)",
+    26
+   ],
+   [
+    "rgb(115, 115, 111)",
+    4
+   ],
+   [
+    "rgb(250, 249, 246)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(240, 239, 234)",
+    14
+   ],
+   [
+    "rgb(45, 45, 43)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Lock Serif 300",
+    13
+   ],
+   [
+    "Archivo 400",
+    9
+   ],
+   [
+    "Archivo 500",
+    9
+   ]
+  ],
+  "fontSizes": [
+   [
+    "22px",
+    12
+   ],
+   [
+    "14px",
+    11
+   ],
+   [
+    "12px",
+    7
+   ],
+   [
+    "28px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    5
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://jsnrynlds.com/fonts/Archivo-Variable.woff2",
+   "https://jsnrynlds.com/fonts/LockSerif-Light.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Jason Reynolds — Digital Designer",
+  "lang": "en",
+  "description": "Jason Reynolds is a digital designer working with teams building places, products, and brands.",
+  "h1": [
+   "Jason Reynolds is a digital designer working with teams building places, products, and brands."
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Archivo 100 900",
+  "Lock Serif 300"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 5771,
+ "mobilePageHeight": 5061,
+ "mobileOverflowX": false
+}

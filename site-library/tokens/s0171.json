@@ -1,0 +1,176 @@
+{
+ "id": "s0171",
+ "url": "https://khanhnguyen.design",
+ "capturedAt": "2026-12-11T05:29:17.959Z",
+ "finalUrl": "https://khanhnguyen.design/",
+ "tokens": {
+  "title": "Khanh Nguyen ─ Independent Designer",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--scale": "calc(100vw / 39)"
+  },
+  "textColors": [
+   [
+    "rgb(250, 249, 246)",
+    28
+   ],
+   [
+    "rgb(46, 43, 40)",
+    24
+   ],
+   [
+    "rgb(243, 238, 232)",
+    20
+   ],
+   [
+    "rgb(204, 204, 204)",
+    10
+   ],
+   [
+    "rgba(250, 249, 246, 0.9)",
+    5
+   ],
+   [
+    "rgba(250, 249, 246, 0.85)",
+    3
+   ],
+   [
+    "rgb(144, 140, 136)",
+    2
+   ],
+   [
+    "rgb(200, 192, 184)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(250, 249, 246)",
+    7
+   ],
+   [
+    "rgb(46, 43, 40)",
+    5
+   ],
+   [
+    "rgba(31, 29, 27, 0.7)",
+    4
+   ],
+   [
+    "rgb(237, 234, 230)",
+    3
+   ],
+   [
+    "rgb(184, 179, 172)",
+    3
+   ],
+   [
+    "rgb(217, 217, 217)",
+    2
+   ],
+   [
+    "rgb(154, 152, 148)",
+    1
+   ],
+   [
+    "rgb(138, 129, 120)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "PP Editorial Old 400",
+    46
+   ],
+   [
+    "PP Neue Montreal 400",
+    28
+   ],
+   [
+    "PP Neue Montreal 500",
+    21
+   ]
+  ],
+  "fontSizes": [
+   [
+    "181px",
+    21
+   ],
+   [
+    "16px",
+    14
+   ],
+   [
+    "11px",
+    13
+   ],
+   [
+    "64px",
+    10
+   ],
+   [
+    "32px",
+    9
+   ],
+   [
+    "23px",
+    6
+   ],
+   [
+    "54px",
+    4
+   ],
+   [
+    "180px",
+    4
+   ],
+   [
+    "24px",
+    4
+   ],
+   [
+    "90px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Khanh Nguyen ─ Independent Designer",
+  "lang": "en",
+  "description": "Independent designer crafting digital products, brand experiences, and thoughtful interactions.",
+  "h1": [
+   "KHANH\nNGUYEN"
+  ],
+  "nav": [
+   "01.    Home",
+   "02.    About",
+   "03.    Works",
+   "04.    Contact",
+   "Instagram",
+   "Behance",
+   "Linkedin"
+  ]
+ },
+ "fontsLoaded": [
+  "PP Editorial Old 400",
+  "PP Neue Montreal 400",
+  "PP Neue Montreal 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 6,
+  "canvas": 0,
+  "video": 2,
+  "libs": []
+ },
+ "pageHeight": 11364,
+ "mobilePageHeight": 8132,
+ "mobileOverflowX": false
+}

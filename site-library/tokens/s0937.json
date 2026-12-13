@@ -1,0 +1,147 @@
+{
+ "id": "s0937",
+ "url": "https://www.ntgent.be/en",
+ "capturedAt": "2026-12-11T05:47:59.318Z",
+ "finalUrl": "https://www.ntgent.be/en",
+ "tokens": {
+  "title": "NTGent – Belgian City Theatre | Performances, Tickets & News | NTGent – Belgian City Theatre",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--color-highlight": "#FFEB00",
+   "--swiper-theme-color": "#007aff"
+  },
+  "textColors": [
+   [
+    "rgb(82, 82, 79)",
+    113
+   ],
+   [
+    "rgb(255, 255, 255)",
+    20
+   ],
+   [
+    "rgb(33, 33, 33)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(82, 82, 79)",
+    22
+   ],
+   [
+    "rgb(255, 255, 255)",
+    11
+   ],
+   [
+    "rgb(237, 237, 237)",
+    4
+   ],
+   [
+    "rgb(252, 239, 79)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "diatype 400",
+    118
+   ],
+   [
+    "gtAlpina 400",
+    9
+   ],
+   [
+    "diatype 500",
+    8
+   ],
+   [
+    "diatype 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    113
+   ],
+   [
+    "12px",
+    8
+   ],
+   [
+    "54px",
+    7
+   ],
+   [
+    "14px",
+    4
+   ],
+   [
+    "32px",
+    2
+   ],
+   [
+    "18px",
+    1
+   ],
+   [
+    "10px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    33
+   ],
+   [
+    "2px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(172, 171, 171, 0.3) 0px -1px 10px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "NTGent – Belgian City Theatre | Performances, Tickets & News | NTGent – Belgian City Theatre",
+  "lang": "en",
+  "description": "Welcome to NTGent, Ghent's city theatre. Here you will find a varied programme of theatre performances in different languages. Radical imagination and creating a sense of community are our driving forces. Stay up to date with our latest news, buy tickets easily online and learn more about our mission.",
+  "h1": [
+   "A start to the season like no other, following a summer unlike any before – devastating heat, terrifying indifference. Can theatre create space for mourning whilst, at the same time, giving us the strength to act? Can melancholy be the stepping stone to resistance? Welcome to season 26–27!"
+  ],
+  "nav": [
+   "Program",
+   "Plan your visit",
+   "About us",
+   "Subscriptions",
+   "Rent our halls"
+  ]
+ },
+ "fontsLoaded": [
+  "diatype 400",
+  "diatype 400 italic",
+  "diatype 500",
+  "diatype Fallback normal",
+  "gtAlpina 400",
+  "gtAlpina Fallback normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 9,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 3872,
+ "mobilePageHeight": 4916,
+ "mobileOverflowX": false
+}

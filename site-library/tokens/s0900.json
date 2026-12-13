@@ -1,0 +1,147 @@
+{
+ "id": "s0900",
+ "url": "http://greenman.net",
+ "capturedAt": "2026-12-11T05:47:03.871Z",
+ "finalUrl": "https://www.greenman.net/",
+ "tokens": {
+  "title": "Green Man Festival 2027 | Music, Arts & Science in Wales",
+  "body": "rgb(241, 140, 116)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(32, 22, 58)",
+    45
+   ],
+   [
+    "rgb(17, 17, 17)",
+    2
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "",
+    2
+   ],
+   [
+    "rgb(253, 198, 83)",
+    1
+   ],
+   [
+    "rgb(32, 22, 58)",
+    1
+   ],
+   [
+    "rgb(241, 140, 116)",
+    1
+   ],
+   [
+    "rgb(248, 248, 248)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "green_manplain 400",
+    43
+   ],
+   [
+    "Helvetica 400",
+    2
+   ],
+   [
+    "larish_neue 400",
+    2
+   ],
+   [
+    "Helvetica 700",
+    1
+   ],
+   [
+    "Arial 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "22.4px",
+    24
+   ],
+   [
+    "33.6px",
+    11
+   ],
+   [
+    "19.2px",
+    8
+   ],
+   [
+    "16px",
+    3
+   ],
+   [
+    "14.4px",
+    1
+   ],
+   [
+    "24px",
+    1
+   ],
+   [
+    "13.3333px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    2
+   ],
+   [
+    "500px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    2
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Green Man Festival 2027 | Music, Arts & Science in Wales",
+  "lang": "en-GB",
+  "description": "Experience Green Man Festival 2027 in Bannau Brycheiniog (Brecon Beacons), Wales. Four days of independent music, science, comedy, art and camping.",
+  "h1": [],
+  "nav": [
+   "MENU",
+   "TICKETS"
+  ]
+ },
+ "fontsLoaded": [
+  "green_manplain normal",
+  "larish_neue normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 1522,
+ "mobilePageHeight": 1682,
+ "mobileOverflowX": false
+}

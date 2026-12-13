@@ -1,0 +1,161 @@
+{
+ "id": "s0634",
+ "url": "https://www.terrasetclimate.org",
+ "capturedAt": "2026-12-11T05:40:50.199Z",
+ "finalUrl": "https://www.terrasetclimate.org/",
+ "tokens": {
+  "title": "Terraset – Climate solutions, funded faster.",
+  "body": "rgb(238, 235, 230)",
+  "cssVars": {
+   "--ash": "#2c2c2c",
+   "--primary-flurry": "#eeebe6",
+   "--red": "#d60027",
+   "--green": "#277a00",
+   "--white": "white",
+   "--clay": "#c36622",
+   "--light-grey": "#e5e3de",
+   "--_colors---2c2c2c": "white",
+   "--med-grey": "#d9d7d2"
+  },
+  "textColors": [
+   [
+    "rgb(44, 44, 44)",
+    116
+   ],
+   [
+    "rgb(238, 235, 230)",
+    34
+   ],
+   [
+    "rgb(214, 0, 39)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(44, 44, 44)",
+    26
+   ],
+   [
+    "rgb(238, 235, 230)",
+    20
+   ],
+   [
+    "",
+    10
+   ],
+   [
+    "rgb(83, 82, 81)",
+    3
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    1
+   ],
+   [
+    "rgb(56, 152, 236)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Suisseintl webxl 400",
+    72
+   ],
+   [
+    "Suisseintl webxl 300",
+    59
+   ],
+   [
+    "Suisse Works 400",
+    20
+   ]
+  ],
+  "fontSizes": [
+   [
+    "11.2px",
+    33
+   ],
+   [
+    "19.2px",
+    31
+   ],
+   [
+    "16px",
+    22
+   ],
+   [
+    "14.4px",
+    18
+   ],
+   [
+    "18px",
+    16
+   ],
+   [
+    "24px",
+    15
+   ],
+   [
+    "32px",
+    11
+   ],
+   [
+    "14px",
+    4
+   ],
+   [
+    "48px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    22
+   ],
+   [
+    "",
+    10
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    10
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Terraset – Climate solutions, funded faster.",
+  "lang": "en",
+  "description": "A nonprofit that deploys philanthropic capital to high-impact, under-resourced climate solutions.",
+  "h1": [
+   "Climate solutions, funded faster."
+  ],
+  "nav": [
+   "brand link",
+   "DONATE",
+   "brand link",
+   "DONATE"
+  ]
+ },
+ "fontsLoaded": [
+  "Suisseintl webxl 400",
+  "Suisseintl webxl 300",
+  "Suisse Works 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 5,
+  "libs": [
+   "gsap",
+   "Swiper"
+  ]
+ },
+ "pageHeight": 12657,
+ "mobilePageHeight": 13034,
+ "mobileOverflowX": false
+}

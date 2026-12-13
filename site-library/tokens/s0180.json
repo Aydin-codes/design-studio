@@ -1,0 +1,216 @@
+{
+ "id": "s0180",
+ "url": "https://workos.com/atlas",
+ "capturedAt": "2026-12-11T05:29:51.115Z",
+ "finalUrl": "https://workos.com/atlas",
+ "tokens": {
+  "title": "WorkOS Atlas",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(41, 41, 47)",
+    57
+   ],
+   [
+    "rgb(119, 119, 128)",
+    53
+   ],
+   [
+    "oklab(0 0 0 / 0.45)",
+    33
+   ],
+   [
+    "rgb(101, 107, 138)",
+    32
+   ],
+   [
+    "rgb(41, 54, 61)",
+    21
+   ],
+   [
+    "oklab(0.999994 0.0000455677 0.0000200868 / 0.7)",
+    12
+   ],
+   [
+    "rgb(255, 255, 255)",
+    10
+   ],
+   [
+    "rgb(23, 23, 25)",
+    10
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    46
+   ],
+   [
+    "rgb(239, 240, 242)",
+    38
+   ],
+   [
+    "rgba(17, 24, 39, 0.07)",
+    26
+   ],
+   [
+    "rgba(17, 24, 39, 0.14)",
+    24
+   ],
+   [
+    "rgb(151, 151, 151)",
+    20
+   ],
+   [
+    "rgb(65, 107, 136)",
+    17
+   ],
+   [
+    "rgba(30, 40, 70, 0.12)",
+    16
+   ],
+   [
+    "rgb(231, 243, 237)",
+    15
+   ]
+  ],
+  "fonts": [
+   [
+    "untitledSans 400",
+    225
+   ],
+   [
+    "untitledSans 500",
+    101
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    66
+   ],
+   [
+    "12px",
+    51
+   ],
+   [
+    "13px",
+    49
+   ],
+   [
+    "17px",
+    32
+   ],
+   [
+    "8px",
+    18
+   ],
+   [
+    "16px",
+    15
+   ],
+   [
+    "11px",
+    14
+   ],
+   [
+    "28px",
+    10
+   ],
+   [
+    "8.5px",
+    10
+   ],
+   [
+    "52px",
+    8
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    206
+   ],
+   [
+    "32.65px",
+    38
+   ],
+   [
+    "15.5854px",
+    35
+   ],
+   [
+    "4px",
+    33
+   ],
+   [
+    "0.65px",
+    32
+   ],
+   [
+    "3px",
+    22
+   ],
+   [
+    "6px",
+    20
+   ],
+   [
+    "9.332px",
+    16
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(255, 255, 255, 0.08) 0px 1.5px 0px 0px inset, rgba(255, 255, 255, 0.05) 0px 0px 0px 1px inset",
+    38
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 0.6px inset, rgba(255, 255, 255, 0.4) -1.00206px 0px 1.00206px 0px inset, rgba(255, 255, 255, 0.4) 1.00206px 0px 1.00206px 0px inset, rgba(0, 0, 0, 0.35) 0px 0.827807px 0.662245px 0px inset, rgba(0, 0, 0, 0.2) 0px -0.662245px 0.745026px 0px inset, rgba(31, 45, 99, 0.05) 0px 0px 0px 0.5px, rgba(31, 45, 99, 0.27) 0px 9.10587px 17.3839px -7.86416px, rgba(31, 45, 99, 0.06) 0px 1.24171px 3.72513px 0px",
+    35
+   ],
+   [
+    "rgba(17, 24, 39, 0.06) 0px 0px 0px 1px, rgba(31, 45, 99, 0.3) 0px 10px 24px -12px",
+    10
+   ],
+   [
+    "rgba(31, 45, 99, 0.18) 0px 1.08px 3.24px 0px",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(17, 24, 39, 0.1) 0px 0px 0px 0.75px, rgba(17, 24, 39, 0.08) 0px 1px 2px 0px",
+    5
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "WorkOS Atlas",
+  "lang": "en",
+  "description": "Build internal software with AI. Atlas secures every app with SSO, role-based access and audit logs.",
+  "h1": [
+   "Vibe-code anything.\nSecure everything."
+  ],
+  "nav": [
+   "Docs",
+   "Customers",
+   "Pricing",
+   "Sign in"
+  ]
+ },
+ "fontsLoaded": [
+  "untitledSans 400",
+  "untitledSans 500",
+  "untitledSans Fallback normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 4,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 7564,
+ "mobilePageHeight": 7976,
+ "mobileOverflowX": false
+}

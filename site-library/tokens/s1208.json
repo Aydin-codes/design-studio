@@ -1,0 +1,197 @@
+{
+ "id": "s1208",
+ "url": "https://andermatt-realestate.ch",
+ "capturedAt": "2026-12-11T05:54:27.996Z",
+ "finalUrl": "https://andermatt-realestate.ch/",
+ "tokens": {
+  "title": "Home - Andermatt",
+  "body": "rgb(214, 208, 200)",
+  "cssVars": {
+   "--six-pen-color": "#2c2c2c",
+   "--six-paper-color": "#f0eee9",
+   "--six-cols": "12",
+   "--six-site-margin": "20px",
+   "--six-gutter": "10px",
+   "--six-site-max-width": "2300px"
+  },
+  "textColors": [
+   [
+    "rgb(44, 44, 44)",
+    55
+   ],
+   [
+    "rgb(255, 255, 255)",
+    40
+   ],
+   [
+    "rgb(138, 131, 123)",
+    40
+   ],
+   [
+    "rgb(213, 42, 30)",
+    18
+   ],
+   [
+    "rgb(0, 0, 0)",
+    4
+   ],
+   [
+    "rgb(249, 223, 221)",
+    1
+   ],
+   [
+    "rgb(223, 223, 223)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "",
+    22
+   ],
+   [
+    "rgb(225, 220, 214)",
+    15
+   ],
+   [
+    "rgb(255, 255, 255)",
+    10
+   ],
+   [
+    "rgb(240, 238, 233)",
+    5
+   ],
+   [
+    "rgba(255, 255, 255, 0.3)",
+    4
+   ],
+   [
+    "rgb(209, 209, 209)",
+    2
+   ],
+   [
+    "rgb(213, 42, 30)",
+    2
+   ],
+   [
+    "rgb(44, 44, 44)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "SuisseIntl 400",
+    76
+   ],
+   [
+    "SuisseIntl Book 350",
+    60
+   ],
+   [
+    "SuisseIntl Book 400",
+    15
+   ],
+   [
+    "Arial 400",
+    4
+   ],
+   [
+    "Reckless 300",
+    2
+   ],
+   [
+    "SuisseIntl 700",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15.2276px",
+    101
+   ],
+   [
+    "35.3655px",
+    16
+   ],
+   [
+    "17.2276px",
+    15
+   ],
+   [
+    "12px",
+    13
+   ],
+   [
+    "14px",
+    6
+   ],
+   [
+    "13.3333px",
+    4
+   ],
+   [
+    "45.9585px",
+    2
+   ],
+   [
+    "44.5724px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    22
+   ],
+   [
+    "4px",
+    8
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    22
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Home - Andermatt",
+  "lang": "en-GB",
+  "description": "Andermatt is a mystical mountain destination that stirs the soul. A place that combines stunning natural beauty with the ultimate Alpine lifestyle.",
+  "h1": [
+   "A vision for Swiss\nAlpine living"
+  ],
+  "nav": [
+   "ENG",
+   "DEU",
+   "eng",
+   "deu",
+   "Andermatt",
+   "Overview",
+   "A Unique Opportunity",
+   "Location",
+   "Experiences",
+   "Winter",
+   "Summer",
+   "Cuisine",
+   "Culture",
+   "Retail"
+  ]
+ },
+ "fontsLoaded": [
+  "Reckless 300",
+  "SuisseIntl Book 350",
+  "SuisseIntl 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 19,
+  "canvas": 0,
+  "video": 11,
+  "libs": []
+ },
+ "pageHeight": 11147,
+ "mobilePageHeight": 9869,
+ "mobileOverflowX": false
+}

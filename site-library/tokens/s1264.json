@@ -1,0 +1,118 @@
+{
+ "id": "s1264",
+ "url": "https://ninesixty.co.uk",
+ "capturedAt": "2026-12-11T05:56:29.309Z",
+ "finalUrl": "https://ninesixty.co.uk/",
+ "tokens": {
+  "title": "Design Studio Manchester | Digital Studio Manchester | Nine Sixty",
+  "body": "rgb(46, 88, 194)",
+  "cssVars": {
+   "--wp--preset--font-size--normal": "16px",
+   "--wp--preset--font-size--huge": "42px"
+  },
+  "textColors": [
+   [
+    "rgb(61, 61, 61)",
+    323
+   ],
+   [
+    "rgb(0, 0, 0)",
+    3
+   ],
+   [
+    "rgb(60, 115, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(61, 61, 61)",
+    24
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgb(60, 115, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "ABC Favorit 400",
+    319
+   ],
+   [
+    "ABC Whyte Inktrap 400",
+    8
+   ]
+  ],
+  "fontSizes": [
+   [
+    "24px",
+    184
+   ],
+   [
+    "18px",
+    82
+   ],
+   [
+    "58px",
+    21
+   ],
+   [
+    "48px",
+    17
+   ],
+   [
+    "36px",
+    10
+   ],
+   [
+    "200px",
+    8
+   ],
+   [
+    "16px",
+    5
+   ]
+  ],
+  "radii": [
+   [
+    "9999px",
+    10
+   ],
+   [
+    "12px",
+    3
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Design Studio Manchester | Digital Studio Manchester | Nine Sixty",
+  "lang": "en-US",
+  "description": "We’re a design and digital studio based in Manchester and Chester. We deliver beautifully crafted brands and websites that help you grow.",
+  "h1": [
+   "We’re a design and digital studio.\nWe deliver beautifully crafted brands and websites that help you grow."
+  ],
+  "nav": [
+   "Say Hello"
+  ]
+ },
+ "fontsLoaded": [
+  "ABC Favorit 350",
+  "ABC Whyte Inktrap 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 5,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 6565,
+ "mobilePageHeight": 6154,
+ "mobileOverflowX": false
+}

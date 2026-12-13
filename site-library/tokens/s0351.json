@@ -1,0 +1,138 @@
+{
+ "id": "s0351",
+ "url": "https://www.caffe.design",
+ "capturedAt": "2026-12-11T05:34:22.406Z",
+ "finalUrl": "https://www.caffe.design/",
+ "tokens": {
+  "title": "Caffè Design",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    17
+   ],
+   [
+    "rgb(255, 255, 255)",
+    3
+   ],
+   [
+    "rgb(255, 84, 90)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 179, 212)",
+    9
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(254, 254, 254)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "GT Haptik 400",
+    13
+   ],
+   [
+    "GT Haptik 700",
+    5
+   ],
+   [
+    "GT Haptik 500",
+    1
+   ],
+   [
+    "Argent Pixel CF 500",
+    1
+   ],
+   [
+    "Argent Pixel CF 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    10
+   ],
+   [
+    "18px",
+    3
+   ],
+   [
+    "13px",
+    3
+   ],
+   [
+    "35px",
+    2
+   ],
+   [
+    "25px",
+    2
+   ],
+   [
+    "24px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "20px",
+    9
+   ],
+   [
+    "2px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 2px inset, rgb(0, 0, 0) 0px 0px 0px 5px inset",
+    9
+   ],
+   [
+    "rgb(128, 128, 128) 0px 0px 5px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Caffè Design",
+  "lang": "it",
+  "description": "La tua gang di Designer preferita 😈 Parliamo di design in modo facile.Facciamo il design che ti fa discutere.",
+  "h1": [
+   "Se ti piace quello che facciamo, significa che puoi collaborare con noi.",
+   "Lascia qui sotto i tuoi dati così ci sentiamo."
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "GT Haptik 700",
+  "Argent Pixel CF 400 italic",
+  "Argent Pixel CF 400",
+  "GT Haptik 500",
+  "GT Haptik 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 9,
+  "canvas": 2,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

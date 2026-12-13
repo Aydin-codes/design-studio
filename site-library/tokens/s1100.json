@@ -1,0 +1,133 @@
+{
+ "id": "s1100",
+ "url": "https://www.makingsoftware.co",
+ "capturedAt": "2026-12-11T05:51:52.575Z",
+ "finalUrl": "https://www.makingsoftware.com/",
+ "tokens": {
+  "title": "Making Software",
+  "body": "rgb(251, 251, 251)",
+  "cssVars": {
+   "--background": "#fbfbfb",
+   "--foreground": "#171717",
+   "--font-scale": "1",
+   "--animate-delay": "0s",
+   "--animate-duration": ".25s",
+   "--lb-vt-open-duration": ".4s",
+   "--lb-vt-close-duration": ".2s",
+   "--lb-vt-ease": "cubic-bezier(.32,.72,0,1)",
+   "--lb-vt-duration": "var(--lb-vt-open-duration)"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    139
+   ],
+   [
+    "oklab(0 0 0 / 0.5)",
+    52
+   ],
+   [
+    "oklch(0.5058 0.2886 264.84)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(251, 251, 251)",
+    17
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.5)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "arizona 400",
+    103
+   ],
+   [
+    "departureMono 400",
+    77
+   ],
+   [
+    "arizona 600",
+    8
+   ],
+   [
+    "arizona 500",
+    3
+   ],
+   [
+    "arizona 700",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    72
+   ],
+   [
+    "10px",
+    53
+   ],
+   [
+    "16px",
+    52
+   ],
+   [
+    "12px",
+    15
+   ],
+   [
+    "60px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(255, 255, 255, 0.75) 1px 1px 0px 2px inset, rgba(0, 0, 0, 0.1) -1px -1px 0px 2px inset",
+    2
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Making Software",
+  "lang": "en",
+  "description": "A reference manual for people who design and build software.",
+  "h1": [
+   "Making Software"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "arizona 400",
+  "arizona 700",
+  "arizona 400 italic",
+  "arizona 500",
+  "arizona Fallback normal",
+  "departureMono 500",
+  "departureMono Fallback normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 3,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 7122,
+ "mobilePageHeight": 9229,
+ "mobileOverflowX": false
+}

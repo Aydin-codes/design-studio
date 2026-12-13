@@ -1,0 +1,144 @@
+{
+ "id": "s0527",
+ "url": "https://teardwn.com",
+ "capturedAt": "2026-12-11T05:38:52.772Z",
+ "finalUrl": "https://teardwn.com/",
+ "tokens": {
+  "title": "Teardwn: Fractional Chief of Copy for DTC & eCommerce brands",
+  "body": "rgb(224, 224, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    61
+   ],
+   [
+    "rgb(255, 255, 255)",
+    7
+   ],
+   [
+    "rgb(0, 0, 238)",
+    2
+   ],
+   [
+    "rgb(255, 254, 254)",
+    2
+   ],
+   [
+    "rgb(255, 93, 252)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(224, 224, 255)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Space Mono 400",
+    49
+   ],
+   [
+    "Space Mono 700",
+    6
+   ],
+   [
+    "VT323 400",
+    5
+   ],
+   [
+    "Zilla Slab Highlight 400",
+    4
+   ],
+   [
+    "Lato 400",
+    3
+   ],
+   [
+    "Lato 700",
+    2
+   ],
+   [
+    "Monofett 400",
+    1
+   ],
+   [
+    "Nanum Pen Script 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    36
+   ],
+   [
+    "18px",
+    13
+   ],
+   [
+    "12.8px",
+    9
+   ],
+   [
+    "17.6px",
+    8
+   ],
+   [
+    "22px",
+    3
+   ],
+   [
+    "20px",
+    2
+   ],
+   [
+    "13.247px",
+    2
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&family=Monofett:ital,wght@0,400&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Nanum+Pen+Script:ital,wght@0,400&family=BIZ+UDMincho:ital,wght@0,400;0,700&family=Zilla+Slab+Highlight:ital,wght@0,400;0,700&family=VT323:ital,wght@0,400&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Roboto+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap",
+   "https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&family=Monofett:ital,wght@0,400&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Nanum+Pen+Script:ital,wght@0,400&family=BIZ+UDMincho:ital,wght@0,400;0,700&family=Zilla+Slab+Highlight:ital,wght@0,400;0,700&family=VT323:ital,wght@0,400&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Roboto+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Teardwn: Fractional Chief of Copy for DTC & eCommerce brands",
+  "lang": "",
+  "description": "Two days a week with Miguel Ferreira from teardwn.com as your Fractional Copy Chief isn’t extra time, it’s borrowed unfair advantage.",
+  "h1": [
+   "Teardwn: Fractional Chief of Copy for DTC & eCommerce brands"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "BIZ UDMincho 400",
+  "Lato 400",
+  "Lato 700",
+  "Monofett 400",
+  "Nanum Pen Script 400",
+  "Open Sans 400",
+  "Roboto Mono 400",
+  "Roboto Mono 700",
+  "Space Mono 400 italic",
+  "Space Mono 400",
+  "Space Mono 700",
+  "VT323 400",
+  "Zilla Slab Highlight 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 8981,
+ "mobilePageHeight": 5837,
+ "mobileOverflowX": false
+}

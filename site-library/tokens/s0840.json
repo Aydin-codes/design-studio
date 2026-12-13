@@ -1,0 +1,98 @@
+{
+ "id": "s0840",
+ "url": "https://www.gogigify.com",
+ "capturedAt": "2026-12-11T05:45:46.737Z",
+ "finalUrl": "https://www.gogigify.com/",
+ "tokens": {
+  "title": "GoGigify.",
+  "body": "rgb(9, 9, 9)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(179, 179, 179)",
+    9
+   ],
+   [
+    "rgb(0, 0, 0)",
+    3
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(9, 9, 9, 0.9)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgb(29, 185, 84)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "-apple-system 400",
+    13
+   ],
+   [
+    "-apple-system 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "40px",
+    5
+   ],
+   [
+    "30px",
+    3
+   ],
+   [
+    "16px",
+    3
+   ],
+   [
+    "20px",
+    2
+   ],
+   [
+    "14px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "70px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "GoGigify.",
+  "lang": "en",
+  "description": "Connect with Spotify and find all the upcoming gigs for your favourite artists.",
+  "h1": [],
+  "nav": [
+   "GoGigify."
+  ]
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 874,
+ "mobileOverflowX": false
+}

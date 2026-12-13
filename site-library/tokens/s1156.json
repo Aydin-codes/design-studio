@@ -1,0 +1,181 @@
+{
+ "id": "s1156",
+ "url": "https://schekorr.com",
+ "capturedAt": "2026-12-11T05:53:17.380Z",
+ "finalUrl": "https://schekorr.com/",
+ "tokens": {
+  "title": "Nils Schekorr • Organizational Change, Innovation, Leadership",
+  "body": "rgb(250, 249, 245)",
+  "cssVars": {
+   "--size-25": "0.1rem",
+   "--size-50": "0.25rem",
+   "--size-100": "0.5rem",
+   "--size-200": "0.64rem",
+   "--size-300": "0.8rem",
+   "--size-400": "1rem",
+   "--size-500": "1.25rem",
+   "--size-600": "1.563rem",
+   "--size-700": "1.953rem",
+   "--size-800": "2.441rem",
+   "--size-900": "3.052rem",
+   "--size-1000": "3.815rem",
+   "--size-1100": "4.768rem",
+   "--size-1200": "5.1rem",
+   "--size-1300": "7.451rem",
+   "--size-1400": "9.313rem",
+   "--body-p": "0.6rem",
+   "--text-box-align": "-0.5ex",
+   "--container-m": "calc((100vw - var(--container-w))/2)",
+   "--grid-rows": "16",
+   "--cluster-gap": "0px",
+   "--trans-x": "1rem",
+   "--trans-y": "2rem",
+   "--text-indent": "1.85rem",
+   "--measure": "42ex",
+   "--card-w": "17rem",
+   "--card-ratio": "1.5",
+   "--slider-p": "3rem",
+   "--card-offset-x": "0rem",
+   "--card-offset-y": "0rem",
+   "--card-flash": "2rem",
+   "--card-body-transform": "translate3d(0,-0.2rem,0) rotate(-5deg)",
+   "--tag-h": "0.8rem",
+   "--tag-p": "0.2rem",
+   "--logo-scale": "2",
+   "--path-length": "650",
+   "--animation-duration": "0.5s",
+   "--animation-delay": "0s",
+   "--cta-transform": "rotate(-12deg)",
+   "--section-transform": "4vh",
+   "--text-default": "#000",
+   "--text-highlight": "#0413ea",
+   "--text-tag": "#6b6961",
+   "--text-tag-highlight": "#000",
+   "--bg-default": "#faf9f5",
+   "--bg-highlight": "#f36e22",
+   "--bg-fond": "#efede4",
+   "--border-default": "#bfbeb7",
+   "--border-highlight": "#2e1705",
+   "--border-radius-s": "0.3rem",
+   "--border-radius-m": "0.8rem",
+   "--box-shadow-m": "0.15rem 0.2rem 0.4rem #0000001a",
+   "--box-shadow-l": "0.3rem 0.4rem 1rem #0000004d"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    68
+   ],
+   [
+    "rgb(4, 19, 234)",
+    26
+   ],
+   [
+    "rgb(107, 105, 97)",
+    21
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(239, 237, 228)",
+    7
+   ],
+   [
+    "rgb(243, 110, 34)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Atak 400",
+    115
+   ]
+  ],
+  "fontSizes": [
+   [
+    "17.6px",
+    45
+   ],
+   [
+    "27.5088px",
+    34
+   ],
+   [
+    "14.08px",
+    25
+   ],
+   [
+    "89.76px",
+    8
+   ],
+   [
+    "67.144px",
+    2
+   ],
+   [
+    "110.035px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "21.12px",
+    24
+   ],
+   [
+    "14.08px",
+    8
+   ],
+   [
+    "5.28px 0px 0px 5.28px",
+    2
+   ],
+   [
+    "35.2px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.1) 2.64px 3.52px 7.04px 0px",
+    7
+   ],
+   [
+    "rgba(0, 0, 0, 0.3) 5.28px 7.04px 17.6px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://schekorr.com/assets/fonts/AtakRegular.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Nils Schekorr • Organizational Change, Innovation, Leadership",
+  "lang": "en",
+  "description": "Nils Schekorr is a systemic consultant and coach for organizational change, innovation and leadership.",
+  "h1": [
+   "Nils Schekorr is a systemic consultant and coach for organizational change, innovation and leadership."
+  ],
+  "nav": [
+   "Skip to Main Content",
+   "Nils Schekorr",
+   "Contact",
+   "Challenges",
+   "Services",
+   "About",
+   "Contact"
+  ]
+ },
+ "fontsLoaded": [
+  "Atak 200"
+ ],
+ "motionHints": {
+  "runningAnimations": 28,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 8883,
+ "mobilePageHeight": 8797,
+ "mobileOverflowX": false
+}

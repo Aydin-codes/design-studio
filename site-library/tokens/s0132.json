@@ -1,0 +1,219 @@
+{
+ "id": "s0132",
+ "url": "https://onlook.cam",
+ "capturedAt": "2026-12-11T05:28:20.336Z",
+ "finalUrl": "https://onlook.cam/",
+ "tokens": {
+  "title": "Onlook: Bring your Ring cameras to your Mac.",
+  "body": "rgb(16, 17, 18)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    16
+   ],
+   [
+    "rgb(234, 235, 236)",
+    15
+   ],
+   [
+    "rgb(136, 140, 144)",
+    13
+   ],
+   [
+    "color(display-p3 1 1 1)",
+    7
+   ],
+   [
+    "color(display-p3 1 1 1 / 0.4)",
+    3
+   ],
+   [
+    "rgb(135, 140, 146)",
+    3
+   ],
+   [
+    "rgba(255, 255, 255, 0.7)",
+    2
+   ],
+   [
+    "rgb(122, 127, 134)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "color(display-p3 0.9608 0.8039 0.1804)",
+    170
+   ],
+   [
+    "rgba(15, 15, 15, 0.8)",
+    9
+   ],
+   [
+    "rgb(16, 17, 18)",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0.4)",
+    4
+   ],
+   [
+    "rgba(255, 255, 255, 0.2)",
+    4
+   ],
+   [
+    "color(display-p3 0.093 0.1 0.107)",
+    3
+   ],
+   [
+    "rgba(255, 255, 255, 0.1)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.05)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "SF Pro 400",
+    21
+   ],
+   [
+    "SF Pro 500",
+    16
+   ],
+   [
+    "SF Pro 440",
+    14
+   ],
+   [
+    "SF Pro 590",
+    10
+   ],
+   [
+    "SF Pro 480",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    13
+   ],
+   [
+    "15px",
+    13
+   ],
+   [
+    "16px",
+    8
+   ],
+   [
+    "13px",
+    7
+   ],
+   [
+    "18px",
+    6
+   ],
+   [
+    "17px",
+    5
+   ],
+   [
+    "14px",
+    4
+   ],
+   [
+    "11px",
+    3
+   ],
+   [
+    "80px",
+    1
+   ],
+   [
+    "48px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    179
+   ],
+   [
+    "8px",
+    8
+   ],
+   [
+    "6px",
+    7
+   ],
+   [
+    "4px",
+    7
+   ],
+   [
+    "10px",
+    7
+   ],
+   [
+    "20px",
+    6
+   ],
+   [
+    "12px",
+    5
+   ],
+   [
+    "16px",
+    4
+   ]
+  ],
+  "shadows": [
+   [
+    "color(display-p3 0 0 0 / 0.1) 0px 0px 0px 1.5px inset",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0.55) 0px 0px 0px 1px, rgba(0, 0, 0, 0.42) 0px 8px 40px 0px, rgba(255, 255, 255, 0.12) 0px 0px 3px 1px inset, rgba(255, 255, 255, 0.12) 0px 1px 0px 0px inset",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.2) 0px 2px 6px -1px, rgba(0, 0, 0, 0.14) -1px 0px 0px 0px, rgba(0, 0, 0, 0.14) 1px 0px 0px 0px, rgba(255, 255, 255, 0.1) 0px -1px 0px 0px inset, rgba(255, 255, 255, 0.2) 0px 1px 0px 0px inset",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.04) 0px 1px 2px 0px inset",
+    1
+   ],
+   [
+    "rgba(13, 13, 13, 0.5) 0px 0px 0px 1px, rgba(255, 255, 255, 0.05) 0px 1px 0px 0px inset",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Onlook: Bring your Ring cameras to your Mac.",
+  "lang": "en",
+  "description": "Bring your Ring devices to your Mac's menu bar.",
+  "h1": [
+   "Ring in your\nmenu bar"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 177,
+  "canvas": 1,
+  "video": 3,
+  "libs": []
+ },
+ "pageHeight": 3443,
+ "mobilePageHeight": 3929,
+ "mobileOverflowX": false
+}

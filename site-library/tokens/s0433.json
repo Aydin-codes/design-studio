@@ -1,0 +1,66 @@
+{
+ "id": "s0433",
+ "url": "http://number04.com",
+ "capturedAt": "2026-12-11T05:36:39.636Z",
+ "finalUrl": "https://www.number04.com/",
+ "tokens": {
+  "title": "Number 04",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    8
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "radikalmedium 400",
+    8
+   ]
+  ],
+  "fontSizes": [
+   [
+    "23px",
+    8
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": [
+   "https://www.number04.com/wp-content/plugins/wp-font-face/fonts/brown/stylesheet.css?ver=4.4.2",
+   "https://www.number04.com/wp-content/plugins/wp-font-face/fonts/daniel/stylesheet.css?ver=4.4.2",
+   "https://www.number04.com/wp-content/plugins/wp-font-face/fonts/radikal/stylesheet.css?ver=4.4.2",
+   "https://www.number04.com/wp-content/plugins/wp-font-face/generated.css?ver=4.4.2",
+   "https://www.number04.com/wp-content/plugins/wp-font-face/additional.css?ver=4.4.2",
+   "https://www.number04.com/wp-content/themes/hi-response-full/fonts/hi-responsewebicons/stylesheet.css?ver=4.4.2"
+  ]
+ },
+ "meta": {
+  "title": "Number 04",
+  "lang": "en",
+  "description": "",
+  "h1": [
+   "Number 04"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "radikalmedium normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 1046,
+ "mobilePageHeight": 992,
+ "mobileOverflowX": false
+}

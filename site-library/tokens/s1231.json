@@ -1,0 +1,271 @@
+{
+ "id": "s1231",
+ "url": "https://2025.unseen.co",
+ "capturedAt": "2026-12-11T05:55:08.935Z",
+ "finalUrl": "https://2025.unseen.co/",
+ "tokens": {
+  "title": "Year in Review 2025 - Unseen Studio",
+  "body": "rgb(226, 226, 226)",
+  "cssVars": {
+   "--white": "#fff",
+   "--scrollbar": "#000",
+   "--black": "#000",
+   "--text": "#332F22",
+   "--main-bg": "#0A0901",
+   "--site-background": "#E2E2E2",
+   "--yellow": "#9D6E46",
+   "--yellow-light": "#E8B900",
+   "--story-intro": "#E2E2E2",
+   "--story-colored-light": "#B7B09C",
+   "--story-colored-light-text": "#332F22",
+   "--story-colored-dark": "#090A02",
+   "--story-colored-dark-text": "#CCC4B6",
+   "--story-dot": "#332F22",
+   "--vintage-text": "#E2E2E2",
+   "--vintage-bg": "#0A0901",
+   "--vintage-highlight": "#9D6E46",
+   "--vintage-year-border": "#9C6E49",
+   "--vintage-line-main": "#9D6E46",
+   "--vintage-line-bg": "#CCC4B5",
+   "--header-logo-light": "#E2E2E2",
+   "--header-logo-dark": "#322E21",
+   "--header-chevron-light": "#9D6E46",
+   "--header-chevron-dark": "#9D6E46",
+   "--header-light": "#E2E2E2",
+   "--header-dark": "#322E21",
+   "--menu-bg": "#090A02",
+   "--menu-text": "#E2E2E2",
+   "--menu-link-active": "#9D6E46",
+   "--menu-accent": "#9D6E46",
+   "--default-page-primary": "#322e21",
+   "--tooltip-bg": "#fff",
+   "--tooltip-title": "#322E21",
+   "--tooltip-text": "#332F22",
+   "--button-page": "#3F3838",
+   "--button-dark": "#3F3838",
+   "--button-light": "#F6F4F1",
+   "--button-light-hover": "#F6F4F1",
+   "--button-text": "#E2E2E2",
+   "--chevron-light": "#E2E2E2",
+   "--chevron-dark": "#322E21",
+   "--end-chapter-text": "#141204",
+   "--grey": "#ABABAB",
+   "--grey-dark": "#5E5E5E",
+   "--home-subtitle": "#CCC4B5",
+   "--netflix": "#151515",
+   "--klook": "#B88CD7",
+   "--sov": "#151515",
+   "--kikk": "#FF98FC",
+   "--oceanx": "#051F33",
+   "--end": "#111",
+   "--bp-xsm": "(min-width: 375px)",
+   "--bp-sm": "(min-width: 768px)",
+   "--bp-md": "(min-width: 1024px)",
+   "--bp-lg": "(min-width: 1366px)",
+   "--bp-xlg": "(min-width: 1536px)",
+   "--bp-xxlg": "(min-width: 1921px)",
+   "--bp-touch": "(pointer: coarse)",
+   "--bp-nottouch": "(hover: hover) and (pointer: fine)",
+   "--bp-ipadpro": "(hover: none) and (pointer: coarse) and (min-width: 1024px)",
+   "--bp-horizontal": "(hover: hover) and (pointer: fine) and (min-width: 1024px)",
+   "--bp-landscape": "(orientation: landscape)",
+   "--bp-portrait": "(orientation: portrait)",
+   "--lvh": "1vh"
+  },
+  "textColors": [
+   [
+    "rgb(51, 47, 34)",
+    245
+   ],
+   [
+    "rgb(255, 255, 255)",
+    63
+   ],
+   [
+    "rgb(171, 171, 171)",
+    20
+   ],
+   [
+    "rgb(120, 120, 120)",
+    16
+   ],
+   [
+    "rgb(232, 185, 0)",
+    12
+   ],
+   [
+    "rgb(184, 184, 184)",
+    12
+   ],
+   [
+    "rgb(60, 60, 60)",
+    5
+   ],
+   [
+    "rgb(229, 9, 19)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "",
+    31
+   ],
+   [
+    "rgb(10, 9, 1)",
+    3
+   ],
+   [
+    "rgb(21, 21, 21)",
+    3
+   ],
+   [
+    "rgb(226, 226, 226)",
+    2
+   ],
+   [
+    "rgb(232, 185, 0)",
+    2
+   ],
+   [
+    "rgb(17, 17, 17)",
+    2
+   ],
+   [
+    "rgb(184, 140, 215)",
+    1
+   ],
+   [
+    "rgb(255, 152, 252)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "New Icon Serif 100",
+    166
+   ],
+   [
+    "DM Mono 400",
+    51
+   ],
+   [
+    "Neue Montreal 400",
+    46
+   ],
+   [
+    "Times New Roman 400",
+    32
+   ],
+   [
+    "New Icon Script 100",
+    32
+   ],
+   [
+    "DM Mono 100",
+    28
+   ],
+   [
+    "Bootzy Condensed TM 100",
+    16
+   ],
+   [
+    "Neue Montreal 500",
+    9
+   ]
+  ],
+  "fontSizes": [
+   [
+    "156.667px",
+    198
+   ],
+   [
+    "13.3333px",
+    109
+   ],
+   [
+    "56.6667px",
+    32
+   ],
+   [
+    "250px",
+    16
+   ],
+   [
+    "41.6667px",
+    16
+   ],
+   [
+    "16.6667px",
+    12
+   ],
+   [
+    "333.333px",
+    6
+   ],
+   [
+    "20px",
+    3
+   ],
+   [
+    "230.4px",
+    2
+   ],
+   [
+    "23.3333px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "8.33333px",
+    45
+   ],
+   [
+    "",
+    31
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    31
+   ],
+   [
+    "rgb(226, 226, 226) 72px 0px 288px 216px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Year in Review 2025 - Unseen Studio",
+  "lang": "en-US",
+  "description": "",
+  "h1": [
+   "STAY TUNED"
+  ],
+  "nav": [
+   "Unseen Studio®",
+   "[X]",
+   "[IG]",
+   "[LI]"
+  ]
+ },
+ "fontsLoaded": [
+  "DM Mono 500",
+  "Bootzy Condensed TM 400",
+  "New Icon Script 400",
+  "New Icon Serif 400",
+  "Neue Montreal 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 33,
+  "canvas": 1,
+  "video": 32,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

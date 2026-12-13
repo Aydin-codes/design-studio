@@ -1,0 +1,245 @@
+{
+ "id": "s0603",
+ "url": "https://apossible.com",
+ "capturedAt": "2026-12-11T05:40:12.467Z",
+ "finalUrl": "https://apossible.com/",
+ "tokens": {
+  "title": "Welcome to New Possibilities",
+  "body": "rgb(241, 241, 238)",
+  "cssVars": {
+   "--font-sans": "\"Neue Haas Unica W04 Regular\", -apple-system, BlinkMacSystemFont, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+   "--font-serif": "Georgia, serif",
+   "--font-mono": "\"IBM Plex Mono\", \"Courier New\", Courier, monospace",
+   "--font-system": "-apple-system, BlinkMacSystemFont, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+   "--size-s": "12px",
+   "--line-s": "17px",
+   "--size-m": "16px",
+   "--line-m": "21px",
+   "--size-l": "25px",
+   "--line-l": "30px",
+   "--size-ml": "38px",
+   "--line-ml": "40px",
+   "--size-xl": "60px",
+   "--line-xl": "60px",
+   "--bg-black": "hsla(51, 0%, 12%, 1)",
+   "--bg-black-transparent": "hsla(51, 0%, 12%, 0.8)",
+   "--border-off-white": "hsla(51, 33%, 94%, 1)",
+   "--bg-off-white": "hsla(51, 9%, 94%, 1)",
+   "--bg-off-white-dark": "hsla(51, 3%, 80%, 1)",
+   "--path-off-white": "hsla(51, 33%, 94%, 0.4)",
+   "--slight-off-white": "hsla(51, 33%, 94%, 1)",
+   "--button-border": "hsla(0, 0%, 50%, 0.25)",
+   "--bg-white": "#FFFFFF",
+   "--text-white": "#FFFFFF",
+   "--text-black": "#333",
+   "--text-grey": "#999",
+   "--text-light-grey": "#aaa",
+   "--text-darken": "rgba(0,0,0,95)",
+   "--grid-stroke": "hsla(51, 33%, 94%, 0.21)",
+   "--colour-1": "#797d62",
+   "--colour-2": "#9b9b7a",
+   "--colour-3": "#d9ae94",
+   "--colour-4": "#f1dca7",
+   "--colour-5": "#ffcb69",
+   "--colour-6": "#e8ac65",
+   "--colour-7": "#d08c60",
+   "--colour-8": "#997b66",
+   "--margin": "50px",
+   "--text-margin": "15px",
+   "--column-gap": "15px",
+   "--content-container-margin": "clamp(45px, 3.5vw, 70px)",
+   "--content-width": "480px",
+   "--content-container-width": "calc(var(--content-width) + var(--content-container-margin) + var(--content-container-margin))",
+   "--outer-border-radius": "4px",
+   "--inner-border-radius": "3px",
+   "--tiny-border-radius": "2px",
+   "--image-border": "6px",
+   "--shadow": "0 0 20px rgba(0,0,0,0.1)",
+   "--menu-title-height": "40px",
+   "--menu-width": "260px",
+   "--controls-height": "25px",
+   "--grid-size": "130px",
+   "--grid-line-size": "1px",
+   "--bounce": "cubic-bezier(0,0.73,0.12,1.71)",
+   "--fast-easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    334
+   ],
+   [
+    "rgb(51, 51, 51)",
+    88
+   ],
+   [
+    "rgb(17, 17, 17)",
+    17
+   ],
+   [
+    "rgb(204, 202, 189)",
+    8
+   ],
+   [
+    "rgb(153, 153, 153)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(31, 31, 31, 0.8)",
+    10
+   ],
+   [
+    "rgb(244, 208, 164)",
+    8
+   ],
+   [
+    "rgb(255, 219, 153)",
+    8
+   ],
+   [
+    "rgba(245, 243, 235, 0.4)",
+    7
+   ],
+   [
+    "rgb(213, 213, 195)",
+    7
+   ],
+   [
+    "rgb(255, 255, 255)",
+    5
+   ],
+   [
+    "rgb(234, 198, 174)",
+    5
+   ],
+   [
+    "rgb(215, 202, 193)",
+    5
+   ]
+  ],
+  "fonts": [
+   [
+    "IBM Plex Mono 400",
+    213
+   ],
+   [
+    "Neue Haas Unica W04 Regular 400",
+    212
+   ],
+   [
+    "Arial 400",
+    11
+   ],
+   [
+    "Apossible 400",
+    9
+   ],
+   [
+    "Neue Haas Unica W04 Regular 700",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    228
+   ],
+   [
+    "25px",
+    164
+   ],
+   [
+    "16px",
+    33
+   ],
+   [
+    "0px",
+    11
+   ],
+   [
+    "23px",
+    9
+   ],
+   [
+    "14px",
+    2
+   ],
+   [
+    "10px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    262
+   ],
+   [
+    "3px",
+    218
+   ],
+   [
+    "2px",
+    98
+   ],
+   [
+    "50%",
+    12
+   ],
+   [
+    "1px",
+    7
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.1) 0px 0px 20px 0px",
+    1
+   ],
+   [
+    "rgba(10, 10, 10, 0.2) 0px 0px 30px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Welcome to New Possibilities",
+  "lang": "en",
+  "description": "We’re a non-profit assembling a new ethos for technology, rooted in psychological and aesthetic principles that support human flourishing.",
+  "h1": [
+   "A\nP\nO\nS\nS\nI\nB\nL\nE"
+  ],
+  "nav": [
+   "A\nP\nO\nS\nS\nI\nB\nL\nE",
+   "Mission",
+   "Library",
+   "Applied Experiments",
+   "Interviews",
+   "Partnerships",
+   "Journal",
+   "About Us",
+   "Contact Us",
+   "Policies"
+  ]
+ },
+ "fontsLoaded": [
+  "Neue Haas Unica W04 Regular normal",
+  "Apossible normal",
+  "IBM Plex Mono normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 12,
+  "canvas": 0,
+  "video": 0,
+  "libs": [
+   "gsap",
+   "ScrollTrigger"
+  ]
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 1935,
+ "mobileOverflowX": false
+}

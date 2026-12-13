@@ -1,0 +1,69 @@
+{
+ "id": "s0414",
+ "url": "http://onlystudio.co.uk",
+ "capturedAt": "2026-12-11T05:36:16.361Z",
+ "finalUrl": "https://www.onlystudio.com/",
+ "tokens": {
+  "title": "Only: Award-winning branding agency UK | Research, strategy and design",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {
+   "--foreground-rgb": "0,0,0",
+   "--background-start-rgb": "214,219,220",
+   "--background-end-rgb": "255,255,255"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    9
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    23
+   ],
+   [
+    "rgb(255, 255, 255)",
+    9
+   ],
+   [
+    "rgb(21, 21, 21)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "__hass_783256 300",
+    9
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    9
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Only: Award-winning branding agency UK | Research, strategy and design",
+  "lang": "en",
+  "description": "Only is an award-winning branding agency in the UK, specialising in research-driven strategy and design. We craft impactful brands that deliver lasting change.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "__hass_783256 normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 6,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

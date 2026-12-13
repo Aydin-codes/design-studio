@@ -1,0 +1,160 @@
+{
+ "id": "s1030",
+ "url": "https://panelkinostalgia.com",
+ "capturedAt": "2026-12-11T05:50:02.527Z",
+ "finalUrl": "https://panelkinostalgia.com/",
+ "tokens": {
+  "title": "panelki",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(246, 246, 246)",
+    41
+   ],
+   [
+    "rgb(42, 42, 42)",
+    31
+   ],
+   [
+    "rgb(226, 224, 224)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(221, 115, 87)",
+    7
+   ],
+   [
+    "rgb(42, 42, 42)",
+    4
+   ],
+   [
+    "rgb(255, 247, 5)",
+    2
+   ],
+   [
+    "rgb(3, 17, 18)",
+    1
+   ],
+   [
+    "rgb(245, 245, 245)",
+    1
+   ],
+   [
+    "rgb(246, 246, 246)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 400",
+    25
+   ],
+   [
+    "Inter 800",
+    15
+   ],
+   [
+    "Inter 900",
+    12
+   ],
+   [
+    "MS 300",
+    12
+   ],
+   [
+    "Inter 700",
+    10
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    25
+   ],
+   [
+    "100px",
+    12
+   ],
+   [
+    "22px",
+    10
+   ],
+   [
+    "27px",
+    10
+   ],
+   [
+    "337px",
+    3
+   ],
+   [
+    "40px",
+    3
+   ],
+   [
+    "50px",
+    3
+   ],
+   [
+    "55px",
+    3
+   ],
+   [
+    "48px",
+    3
+   ],
+   [
+    "60px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "3000px",
+    7
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&subset=latin,cyrillic"
+  ]
+ },
+ "meta": {
+  "title": "panelki",
+  "lang": "",
+  "description": "architectural monuments or buildings that need to be demolished?",
+  "h1": [],
+  "nav": [
+   "History",
+   "Now",
+   "Culture",
+   "Nostalgia",
+   "History",
+   "now",
+   "culture",
+   "nostalgia",
+   "summarize",
+   "summarize",
+   "demolish or rebuild?",
+   "demolish or rebuild?"
+  ]
+ },
+ "fontsLoaded": [
+  "MS 300",
+  "Inter 400",
+  "Inter 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 8,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 6721,
+ "mobilePageHeight": 3567,
+ "mobileOverflowX": false
+}

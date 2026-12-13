@@ -1,0 +1,144 @@
+{
+ "id": "s0490",
+ "url": "https://drksananthakrishna.com",
+ "capturedAt": "2026-12-11T05:38:05.808Z",
+ "finalUrl": "https://drksananthakrishna.com/",
+ "tokens": {
+  "title": "Dr. KS Anantha Krishna",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    643
+   ],
+   [
+    "rgb(255, 255, 255)",
+    53
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    5
+   ],
+   [
+    "rgb(255, 252, 244)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 600",
+    417
+   ],
+   [
+    "Adamina 400",
+    107
+   ],
+   [
+    "PT Serif 400",
+    65
+   ],
+   [
+    "Inter 400",
+    49
+   ],
+   [
+    "PT Serif Caption 400",
+    30
+   ],
+   [
+    "Barlow Semi Condensed 700",
+    17
+   ],
+   [
+    "Barlow Condensed 700",
+    5
+   ],
+   [
+    "Public Sans 700",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    519
+   ],
+   [
+    "75px",
+    107
+   ],
+   [
+    "12px",
+    30
+   ],
+   [
+    "53px",
+    13
+   ],
+   [
+    "15px",
+    11
+   ],
+   [
+    "60px",
+    4
+   ],
+   [
+    "18px",
+    3
+   ],
+   [
+    "30px",
+    2
+   ],
+   [
+    "160.964px",
+    2
+   ],
+   [
+    "14px",
+    2
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.gstatic.com/"
+  ]
+ },
+ "meta": {
+  "title": "Dr. KS Anantha Krishna",
+  "lang": "en",
+  "description": "Digital bio for Dr. KS Anantha Krishna | Architect, Academic Visionary, Institution Builder, Hard Core Teacher, Curriculum Shaper, Faculty Developer.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Adamina 400",
+  "Barlow Condensed 700",
+  "Barlow Semi Condensed 700",
+  "PT Serif 400 italic",
+  "PT Serif Caption 400 italic",
+  "Inter Display 700",
+  "Inter 400",
+  "Inter 600",
+  "Inter 700",
+  "Public Sans 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 14379,
+ "mobilePageHeight": 13811,
+ "mobileOverflowX": false
+}

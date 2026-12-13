@@ -1,0 +1,195 @@
+{
+ "id": "s1016",
+ "url": "http://sastairs.com.au",
+ "capturedAt": "2026-12-11T05:49:45.735Z",
+ "finalUrl": "https://sastairs.com.au/",
+ "tokens": {
+  "title": "S&A Stairs – S&A Stairs",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--viewport-height": "100vh",
+   "--viewport-height-first-section": "100vh",
+   "--nav-height": "0",
+   "--payment-terms-background-color": "#ffffff"
+  },
+  "textColors": [
+   [
+    "rgb(70, 70, 84)",
+    51
+   ],
+   [
+    "rgb(255, 255, 255)",
+    31
+   ],
+   [
+    "rgb(30, 43, 65)",
+    28
+   ],
+   [
+    "rgb(236, 238, 239)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    123
+   ],
+   [
+    "rgb(236, 238, 239)",
+    3
+   ],
+   [
+    "rgba(255, 255, 255, 0.9)",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.05)",
+    2
+   ],
+   [
+    "rgb(142, 148, 159)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgb(104, 124, 149)",
+    1
+   ],
+   [
+    "rgb(245, 245, 245)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "larsseit new 400",
+    74
+   ],
+   [
+    "larsseit new 500",
+    32
+   ],
+   [
+    "larsseit new 600",
+    4
+   ],
+   [
+    "Figtree 400",
+    1
+   ],
+   [
+    "larsseit light 600",
+    1
+   ],
+   [
+    "larsseit new 580",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13px",
+    31
+   ],
+   [
+    "11.375px",
+    19
+   ],
+   [
+    "14px",
+    15
+   ],
+   [
+    "20px",
+    15
+   ],
+   [
+    "26px",
+    12
+   ],
+   [
+    "11.05px",
+    6
+   ],
+   [
+    "24px",
+    4
+   ],
+   [
+    "15px",
+    3
+   ],
+   [
+    "10px",
+    2
+   ],
+   [
+    "18px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    3
+   ],
+   [
+    "100px",
+    1
+   ],
+   [
+    "2px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.shopify.com/",
+   "https://sastairs.com.au/cdn/fonts/figtree/figtree_n4.3c0838aba1701047e60be6a99a1b0a40ce9b8419.woff2",
+   "https://sastairs.com.au/cdn/fonts/figtree/figtree_n4.3c0838aba1701047e60be6a99a1b0a40ce9b8419.woff2",
+   "https://sastairs.com.au/cdn/fonts/fraunces/fraunces_n6.69791a9f00600e5a1e56a6f64efc9d10a28b9c92.woff2",
+   "https://sastairs.com.au/cdn/fonts/jost/jost_n4.d47a1b6347ce4a4c9f437608011273009d91f2b7.woff2"
+  ]
+ },
+ "meta": {
+  "title": "S&A Stairs – S&A Stairs",
+  "lang": "en",
+  "description": "S&A Stairs",
+  "h1": [],
+  "nav": [
+   "Close navigation",
+   "About Us",
+   "Projects",
+   "Products",
+   "Stair Types",
+   "Balustrade",
+   "Posts",
+   "Handrail",
+   "Accessories",
+   "Careers",
+   "Contact",
+   "Quote Requests",
+   "Resources"
+  ]
+ },
+ "fontsLoaded": [
+  "Figtree 400",
+  "larsseit new normal",
+  "larsseit light normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 21,
+  "canvas": 0,
+  "video": 0,
+  "libs": [
+   "Swiper"
+  ]
+ },
+ "pageHeight": 7488,
+ "mobilePageHeight": 4561,
+ "mobileOverflowX": false
+}

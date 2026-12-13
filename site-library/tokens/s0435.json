@@ -1,0 +1,121 @@
+{
+ "id": "s0435",
+ "url": "https://concreterep.com",
+ "capturedAt": "2026-12-11T05:36:41.238Z",
+ "finalUrl": "https://concreterep.com/",
+ "tokens": {
+  "title": "Concrete Rep.",
+  "body": "rgb(48, 48, 48)",
+  "cssVars": {
+   "--magic-drawer-height": "75svh",
+   "--magic-drawer-max-height": "none",
+   "--magic-drawer-width": "100%",
+   "--magic-drawer-max-width": "none",
+   "--magic-drawer-justify-content": "center",
+   "--magic-drawer-align-items": "flex-end",
+   "--magic-drawer-enter-animation": "slide-btt-in .3s ease",
+   "--magic-drawer-leave-animation": "slide-btt-out .3s ease",
+   "--magic-drawer-drag-overshoot": "4rem",
+   "--magic-toast-view-transition": "all var(--magic-toast-animation-duration) var(--ease-in-out)",
+   "--magic-toast-padding-y": "1rem",
+   "--magic-toast-padding-x": "1rem",
+   "--magic-toast-gap": ".75rem",
+   "--magic-toast-animation-duration": ".175s",
+   "--magic-toast-scale-factor": ".05",
+   "--magic-toast-overlap-y": "1rem",
+   "--mt-multiplier-y": "0px",
+   "--mt-align-items": "center",
+   "--mt-justify-content": "flex-end",
+   "--mt-flex-direction": "column",
+   "--mt-enter-animation": "unset",
+   "--mt-leave-animation": "unset",
+   "--magic-player-timeline-track-height": ".25rem",
+   "--magic-player-video-controls-left": "1.5rem",
+   "--magic-player-video-controls-height": "3rem",
+   "--magic-player-audio-controls-height": "3rem"
+  },
+  "textColors": [
+   [
+    "rgb(253, 61, 42)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    25
+   ],
+   [
+    "rgb(214, 214, 214)",
+    4
+   ],
+   [
+    "rgb(31, 25, 25)",
+    4
+   ],
+   [
+    "rgba(253, 61, 42, 0.22)",
+    4
+   ],
+   [
+    "rgb(48, 48, 48)",
+    3
+   ],
+   [
+    "rgb(55, 35, 31)",
+    3
+   ],
+   [
+    "rgb(226, 221, 218)",
+    3
+   ],
+   [
+    "rgb(102, 98, 115)",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "Interface 500",
+    5
+   ],
+   [
+    "ITC Garamond Std 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15px",
+    5
+   ],
+   [
+    "18px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Concrete Rep.",
+  "lang": "",
+  "description": "Concrete Rep is an agency representing artists working in the art, fashion, editorial and advertising sectors worldwide.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Interface 100 900",
+  "ITC Garamond Std 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 6,
+  "libs": []
+ },
+ "pageHeight": 51299,
+ "mobilePageHeight": 38121,
+ "mobileOverflowX": false
+}

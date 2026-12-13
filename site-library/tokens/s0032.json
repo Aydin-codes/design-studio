@@ -1,0 +1,246 @@
+{
+ "id": "s0032",
+ "url": "https://timespent.so",
+ "capturedAt": "2026-12-11T05:24:59.996Z",
+ "finalUrl": "https://timespent.so/",
+ "tokens": {
+  "title": "timespent | Activity Timer & Habit Tracker",
+  "body": "rgb(252, 252, 252)",
+  "cssVars": {
+   "--color-missing-texture": "#FF00FF",
+   "--bg-color": "hsl(0 0% 99.0%)",
+   "--text-color": "hsl(0 0% 12.0%)",
+   "--link-color": "#111",
+   "--border-color": "#eee",
+   "--font-mono": "\"SF Mono\", -apple-system-ui-monospace, ui-monospace, monospace",
+   "--shadow-prominent-1": "rgba(17, 17, 17, 0.14)",
+   "--shadow-prominent-2": "rgba(17, 17, 17, 0.11)",
+   "--shadow-subtle-1": "rgba(17, 17, 17, 0.11)",
+   "--shadow-subtle-2": "rgba(17, 17, 17, 0.08)",
+   "--blue": "#0088ff",
+   "--yellow": "#ffcc00",
+   "--red": "#ff383c",
+   "--green": "#34c759",
+   "--orange": "#ff8d28",
+   "--mint": "#00c8b3",
+   "--teal": "#00c3d0",
+   "--cyan": "#00c0e8",
+   "--indigo": "#6155f5",
+   "--purple": "#cb30e0",
+   "--pink": "#ff2d55",
+   "--brown": "#ac7f5e",
+   "--highlight-bg": "#ffd600",
+   "--accent": "var(--orange)"
+  },
+  "textColors": [
+   [
+    "rgb(31, 31, 31)",
+    77
+   ],
+   [
+    "rgb(252, 252, 252)",
+    46
+   ],
+   [
+    "rgb(17, 17, 17)",
+    9
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(252, 252, 252)",
+    19
+   ],
+   [
+    "rgb(31, 31, 31)",
+    13
+   ],
+   [
+    "rgb(0, 195, 208)",
+    6
+   ],
+   [
+    "rgb(17, 17, 17)",
+    5
+   ],
+   [
+    "rgb(75, 0, 130)",
+    3
+   ],
+   [
+    "rgb(255, 204, 0)",
+    2
+   ],
+   [
+    "rgb(0, 0, 128)",
+    2
+   ],
+   [
+    "rgb(255, 69, 0)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "-apple-system 400",
+    35
+   ],
+   [
+    "Bricolage Grotesque 500",
+    24
+   ],
+   [
+    "Bricolage Grotesque 700",
+    21
+   ],
+   [
+    "SF Mono 400",
+    15
+   ],
+   [
+    "Bricolage Grotesque 400",
+    12
+   ],
+   [
+    "-apple-system 600",
+    10
+   ],
+   [
+    "-apple-system 700",
+    7
+   ],
+   [
+    "Bricolage Grotesque 600",
+    6
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    31
+   ],
+   [
+    "14px",
+    18
+   ],
+   [
+    "20px",
+    18
+   ],
+   [
+    "18px",
+    17
+   ],
+   [
+    "12px",
+    16
+   ],
+   [
+    "28px",
+    15
+   ],
+   [
+    "10px",
+    5
+   ],
+   [
+    "56px",
+    5
+   ],
+   [
+    "13px",
+    4
+   ],
+   [
+    "24px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "24px",
+    17
+   ],
+   [
+    "12px",
+    16
+   ],
+   [
+    "38px",
+    12
+   ],
+   [
+    "36px",
+    8
+   ],
+   [
+    "999px",
+    7
+   ],
+   [
+    "18px",
+    4
+   ],
+   [
+    "40px",
+    2
+   ],
+   [
+    "10px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(17, 17, 17, 0.11) 0px 2px 8px 0px, rgba(17, 17, 17, 0.08) 0px 1px 3px 0px",
+    14
+   ],
+   [
+    "rgba(17, 17, 17, 0.11) 0px 4px 8px 0px, rgba(17, 17, 17, 0.08) 0px 2px 4px 0px",
+    12
+   ],
+   [
+    "rgba(17, 17, 17, 0.14) 0px 8px 8px 0px, rgba(17, 17, 17, 0.11) 0px 4px 4px 0px",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0.15) 0px 8px 24px 0px, rgba(0, 0, 0, 0.1) 0px 4px 8px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&display=swap",
+   "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "timespent | Activity Timer & Habit Tracker",
+  "lang": "en",
+  "description": "The all-in-one anything tracker for iPhone, iPad, Mac, and Apple Watch. Goals, routines, progress—if you can do it, timespent can track it.",
+  "h1": [
+   "Focus. Flourish.\nGo timespent."
+  ],
+  "nav": [
+   "timespent",
+   "Blog",
+   "Get timespent"
+  ]
+ },
+ "fontsLoaded": [
+  "Bricolage Grotesque 400",
+  "Bricolage Grotesque 500",
+  "Bricolage Grotesque 600",
+  "Bricolage Grotesque 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 16,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 4339,
+ "mobilePageHeight": 4554,
+ "mobileOverflowX": false
+}

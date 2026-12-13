@@ -1,0 +1,112 @@
+{
+ "id": "s0952",
+ "url": "https://www.drinksumwtr.com",
+ "capturedAt": "2026-12-11T05:48:17.839Z",
+ "finalUrl": "https://www.drinksumwtr.com/",
+ "tokens": {
+  "title": "drink sum wtr",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    75
+   ],
+   [
+    "rgb(117, 117, 117)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    15
+   ],
+   [
+    "",
+    1
+   ],
+   [
+    "rgb(230, 230, 230)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Gerstner Programm FSL 400",
+    40
+   ],
+   [
+    "Gerstner Programm FSL 700",
+    33
+   ],
+   [
+    "Untitled Serif 400",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    57
+   ],
+   [
+    "18px",
+    18
+   ],
+   [
+    "28px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    2
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://www.drinksumwtr.com/fonts/Gerstner-ProgrammRegular.woff2",
+   "https://www.drinksumwtr.com/fonts/Gerstner-ProgrammMedium.woff2",
+   "https://www.drinksumwtr.com/fonts/untitled-serif-regular.woff2",
+   "https://www.drinksumwtr.com/fonts/untitled-serif-regular-italic.woff2"
+  ]
+ },
+ "meta": {
+  "title": "drink sum wtr",
+  "lang": "",
+  "description": "drink sum wtr develops singular voices across genres. With roots in R&B and hip-hop, the record label looks beyond tags and trends to invest in a new cultural legacy.",
+  "h1": [
+   "drink sum wtr"
+  ],
+  "nav": [
+   "CircleInfo",
+   "CircleArtists"
+  ]
+ },
+ "fontsLoaded": [
+  "Gerstner Programm FSL 400",
+  "Gerstner Programm FSL 700",
+  "Untitled Serif 400",
+  "Untitled Serif 400 italic"
+ ],
+ "motionHints": {
+  "runningAnimations": 13,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 5809,
+ "mobilePageHeight": 10241,
+ "mobileOverflowX": false
+}

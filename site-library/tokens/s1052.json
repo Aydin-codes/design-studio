@@ -1,0 +1,533 @@
+{
+ "id": "s1052",
+ "url": "https://www.hotel-gilbert.at",
+ "capturedAt": "2026-12-11T05:50:40.476Z",
+ "finalUrl": "https://www.hotel-gilbert.at/",
+ "tokens": {
+  "title": "Hotel Gilbert – das wohl charmanteste Hotel im Herzen Wiens",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--direction-multiplier": "1",
+   "--page-title-display": "block",
+   "--wp--preset--aspect-ratio--square": "1",
+   "--wp--preset--aspect-ratio--4-3": "4/3",
+   "--wp--preset--aspect-ratio--3-4": "3/4",
+   "--wp--preset--aspect-ratio--3-2": "3/2",
+   "--wp--preset--aspect-ratio--2-3": "2/3",
+   "--wp--preset--aspect-ratio--16-9": "16/9",
+   "--wp--preset--aspect-ratio--9-16": "9/16",
+   "--wp--preset--color--black": "#000000",
+   "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+   "--wp--preset--color--white": "#fefefe",
+   "--wp--preset--color--pale-pink": "#f78da7",
+   "--wp--preset--color--vivid-red": "#cf2e2e",
+   "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+   "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+   "--wp--preset--color--light-green-cyan": "#7bdcb5",
+   "--wp--preset--color--vivid-green-cyan": "#00d084",
+   "--wp--preset--color--pale-cyan-blue": "#8ed1fc",
+   "--wp--preset--color--vivid-cyan-blue": "#0693e3",
+   "--wp--preset--color--vivid-purple": "#9b51e0",
+   "--wp--preset--color--dark-blue": "#0039a6",
+   "--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple": "linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%)",
+   "--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan": "linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%)",
+   "--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange": "linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%)",
+   "--wp--preset--gradient--luminous-vivid-orange-to-vivid-red": "linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%)",
+   "--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray": "linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%)",
+   "--wp--preset--gradient--cool-to-warm-spectrum": "linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%)",
+   "--wp--preset--gradient--blush-light-purple": "linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%)",
+   "--wp--preset--gradient--blush-bordeaux": "linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%)",
+   "--wp--preset--gradient--luminous-dusk": "linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%)",
+   "--wp--preset--gradient--pale-ocean": "linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%)",
+   "--wp--preset--gradient--electric-grass": "linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%)",
+   "--wp--preset--gradient--midnight": "linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%)",
+   "--wp--preset--font-size--small": "13px",
+   "--wp--preset--font-size--medium": "clamp(14px, 0.875rem + ((1vw - 3.2px) * 0.469), 20px)",
+   "--wp--preset--font-size--large": "clamp(22.041px, 1.378rem + ((1vw - 3.2px) * 1.091), 36px)",
+   "--wp--preset--font-size--x-large": "clamp(25.014px, 1.563rem + ((1vw - 3.2px) * 1.327), 42px)",
+   "--wp--preset--font-size--15": "clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.469), 1.25rem)",
+   "--wp--preset--font-size--18": "clamp(0.984rem, 0.984rem + ((1vw - 0.2rem) * 0.645), 1.5rem)",
+   "--wp--preset--font-size--20": "clamp(1.075rem, 1.075rem + ((1vw - 0.2rem) * 0.74), 1.667rem)",
+   "--wp--preset--font-size--24": "clamp(1.25rem, 1.25rem + ((1vw - 0.2rem) * 0.938), 2rem)",
+   "--wp--preset--font-size--28": "clamp(17.905px, 1.119rem + ((1vw - 3.2px) * 0.789), 28px)",
+   "--wp--preset--font-size--36": "clamp(22.041px, 1.378rem + ((1vw - 3.2px) * 1.091), 36px)",
+   "--wp--preset--font-size--42": "clamp(1.976rem, 1.976rem + ((1vw - 0.2rem) * 1.905), 3.5rem)",
+   "--wp--preset--font-size--60": "clamp(2.629rem, 2.629rem + ((1vw - 0.2rem) * 2.964), 5rem)",
+   "--wp--preset--font-size--80": "clamp(42.068px, 2.629rem + ((1vw - 3.2px) * 2.963), 80px)",
+   "--wp--preset--font-size--90": "clamp(3.615rem, 3.615rem + ((1vw - 0.2rem) * 4.856), 7.5rem)",
+   "--wp--preset--font-size--110": "clamp(4.219rem, 4.219rem + ((1vw - 0.2rem) * 6.185), 9.167rem)",
+   "--wp--preset--font-family--knockout-feather": "KnockoutJuniorFeather",
+   "--wp--preset--font-family--knockout-heviwt": "KnockoutJuniorHeviwt",
+   "--wp--preset--font-family--knockout-bantwt": "KnockoutJuniorBantamwt",
+   "--wp--preset--font-family--prestige": "PrestigeEliteStd",
+   "--wp--preset--font-family--prestige-bold": "PrestigeEliteStd-Bd",
+   "--wp--preset--spacing--20": "0.44rem",
+   "--wp--preset--spacing--30": "0.67rem",
+   "--wp--preset--spacing--40": "1rem",
+   "--wp--preset--spacing--50": "1.5rem",
+   "--wp--preset--spacing--60": "2.25rem",
+   "--wp--preset--spacing--70": "3.38rem",
+   "--wp--preset--spacing--80": "5.06rem",
+   "--wp--preset--shadow--natural": "6px 6px 9px rgba(0, 0, 0, 0.2)",
+   "--wp--preset--shadow--deep": "12px 12px 50px rgba(0, 0, 0, 0.4)",
+   "--wp--preset--shadow--sharp": "6px 6px 0px rgba(0, 0, 0, 0.2)",
+   "--wp--preset--shadow--outlined": "6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0)",
+   "--wp--preset--shadow--crisp": "6px 6px 0px rgb(0, 0, 0)",
+   "--wp--style--global--content-size": "1364px",
+   "--wp--style--global--wide-size": "100%",
+   "--brlbs-tw-border-spacing-x": "0",
+   "--brlbs-tw-border-spacing-y": "0",
+   "--brlbs-tw-translate-x": "0",
+   "--brlbs-tw-translate-y": "0",
+   "--brlbs-tw-rotate": "0",
+   "--brlbs-tw-skew-x": "0",
+   "--brlbs-tw-skew-y": "0",
+   "--brlbs-tw-scale-x": "1",
+   "--brlbs-tw-scale-y": "1",
+   "--brlbs-tw-pan-x": "",
+   "--brlbs-tw-pan-y": "",
+   "--brlbs-tw-pinch-zoom": "",
+   "--brlbs-tw-scroll-snap-strictness": "proximity",
+   "--brlbs-tw-gradient-from-position": "",
+   "--brlbs-tw-gradient-via-position": "",
+   "--brlbs-tw-gradient-to-position": "",
+   "--brlbs-tw-ordinal": "",
+   "--brlbs-tw-slashed-zero": "",
+   "--brlbs-tw-numeric-figure": "",
+   "--brlbs-tw-numeric-spacing": "",
+   "--brlbs-tw-numeric-fraction": "",
+   "--brlbs-tw-ring-inset": "",
+   "--brlbs-tw-ring-offset-width": "0px",
+   "--brlbs-tw-ring-offset-color": "#fff",
+   "--brlbs-tw-ring-color": "rgba(59,130,246,.5)",
+   "--brlbs-tw-ring-offset-shadow": "0 0 #0000",
+   "--brlbs-tw-ring-shadow": "0 0 #0000",
+   "--brlbs-tw-shadow": "0 0 #0000",
+   "--brlbs-tw-shadow-colored": "0 0 #0000",
+   "--brlbs-tw-blur": "",
+   "--brlbs-tw-brightness": "",
+   "--brlbs-tw-contrast": "",
+   "--brlbs-tw-grayscale": "",
+   "--brlbs-tw-hue-rotate": "",
+   "--brlbs-tw-invert": "",
+   "--brlbs-tw-saturate": "",
+   "--brlbs-tw-sepia": "",
+   "--brlbs-tw-drop-shadow": "",
+   "--brlbs-tw-backdrop-blur": "",
+   "--brlbs-tw-backdrop-brightness": "",
+   "--brlbs-tw-backdrop-contrast": "",
+   "--brlbs-tw-backdrop-grayscale": "",
+   "--brlbs-tw-backdrop-hue-rotate": "",
+   "--brlbs-tw-backdrop-invert": "",
+   "--brlbs-tw-backdrop-opacity": "",
+   "--brlbs-tw-backdrop-saturate": "",
+   "--brlbs-tw-backdrop-sepia": "",
+   "--brlbs-tw-contain-size": "",
+   "--brlbs-tw-contain-layout": "",
+   "--brlbs-tw-contain-paint": "",
+   "--brlbs-tw-contain-style": "",
+   "--dialog-animation-delay": "2s",
+   "--dialog-animation-duration": "1s",
+   "--dialog-backdrop-background-color": "#000",
+   "--dialog-background-color": "#fff",
+   "--dialog-button-accept-all-color": "#1624b6",
+   "--dialog-button-accept-all-color-hover": "#000000",
+   "--dialog-button-accept-all-text-color": "#fff",
+   "--dialog-button-accept-all-text-color-hover": "#fff",
+   "--dialog-button-accept-only-essential-color": "#1624b6",
+   "--dialog-button-accept-only-essential-color-hover": "#000000",
+   "--dialog-button-accept-only-essential-text-color": "#fff",
+   "--dialog-button-accept-only-essential-text-color-hover": "#fff",
+   "--dialog-button-close-color": "#1624b6",
+   "--dialog-button-close-color-hover": "#000000",
+   "--dialog-button-close-text-color": "#fff",
+   "--dialog-button-close-text-color-hover": "#fff",
+   "--dialog-button-preferences-color": "#1624b6",
+   "--dialog-button-preferences-color-hover": "#000000",
+   "--dialog-button-preferences-text-color": "#fff",
+   "--dialog-button-preferences-text-color-hover": "#fff",
+   "--dialog-button-save-consent-color": "#1624b6",
+   "--dialog-button-save-consent-color-hover": "#000000",
+   "--dialog-button-save-consent-text-color": "#fff",
+   "--dialog-button-save-consent-text-color-hover": "#fff",
+   "--dialog-button-selection-color": "#000",
+   "--dialog-button-selection-color-hover": "#262626",
+   "--dialog-button-selection-text-color": "#fff",
+   "--dialog-button-selection-text-color-hover": "#fff",
+   "--dialog-checkbox-background-color-active": "#1624b6",
+   "--dialog-checkbox-background-color-disabled": "#e6e6e6",
+   "--dialog-checkbox-background-color-inactive": "#fff",
+   "--dialog-checkbox-border-color-active": "#1624b6",
+   "--dialog-checkbox-border-color-disabled": "#e6e6e6",
+   "--dialog-checkbox-border-color-inactive": "#1624b6",
+   "--dialog-checkbox-check-mark-color-active": "#fff",
+   "--dialog-checkbox-check-mark-color-disabled": "#999",
+   "--dialog-card-background-color": "#f7f7f7",
+   "--dialog-card-control-element-color": "#1624b6",
+   "--dialog-card-control-element-color-hover": "#000000",
+   "--dialog-card-separator-color": "#e5e5e5",
+   "--dialog-card-text-color": "#555",
+   "--dialog-control-element-color": "#1624b6",
+   "--dialog-control-element-color-hover": "#000000",
+   "--dialog-footer-background-color": "#f5f5f5",
+   "--dialog-footer-text-color": "#404040",
+   "--dialog-link-primary-color": "#1624b6",
+   "--dialog-link-primary-color-hover": "#000000",
+   "--dialog-link-secondary-color": "#404040",
+   "--dialog-link-secondary-color-hover": "#000fb5",
+   "--dialog-list-item-background-color-even": "#fff",
+   "--dialog-list-item-background-color-odd": "#fff",
+   "--dialog-list-item-text-color-even": "#555",
+   "--dialog-list-item-text-color-odd": "#555",
+   "--dialog-list-item-control-element-color": "#262626",
+   "--dialog-list-item-control-element-color-hover": "#262626",
+   "--dialog-list-item-control-element-separator-color": "#262626",
+   "--dialog-list-item-separator-color": "#e5e5e5",
+   "--dialog-search-bar-input-background-color": "#fff",
+   "--dialog-search-bar-input-border-color-default": "#ccc",
+   "--dialog-search-bar-input-border-color-focus": "#1624b6",
+   "--dialog-search-bar-input-text-color": "#555",
+   "--dialog-separator-color": "#e5e5e5",
+   "--dialog-switch-button-background-color-active": "#1624b6",
+   "--dialog-switch-button-background-color-inactive": "#bdc1c8",
+   "--dialog-switch-button-color-active": "#fff",
+   "--dialog-switch-button-color-inactive": "#fff",
+   "--dialog-tab-bar-tab-background-color-active": "#1624b6",
+   "--dialog-tab-bar-tab-background-color-inactive": "#fff",
+   "--dialog-tab-bar-tab-border-color-bottom-active": "#1624b6",
+   "--dialog-tab-bar-tab-border-color-bottom-inactive": "#e6e6e6",
+   "--dialog-tab-bar-tab-border-color-left-active": "#1624b6",
+   "--dialog-tab-bar-tab-border-color-left-inactive": "#e6e6e6",
+   "--dialog-tab-bar-tab-border-color-right-active": "#1624b6",
+   "--dialog-tab-bar-tab-border-color-right-inactive": "#e6e6e6",
+   "--dialog-tab-bar-tab-border-color-top-active": "#1624b6",
+   "--dialog-tab-bar-tab-border-color-top-inactive": "#e6e6e6",
+   "--dialog-tab-bar-tab-text-color-active": "#fff",
+   "--dialog-tab-bar-tab-text-color-inactive": "#555",
+   "--dialog-table-row-background-color-even": "#fcfcfc",
+   "--dialog-table-row-background-color-odd": "#fafafa",
+   "--dialog-table-row-text-color-even": "#555",
+   "--dialog-table-row-text-color-odd": "#555",
+   "--dialog-table-row-border-color": "#e5e5e5",
+   "--dialog-text-color": "#555",
+   "--dialog-font-family": "inherit",
+   "--dialog-border-radius-bottom-left": "4px",
+   "--dialog-border-radius-bottom-right": "4px",
+   "--dialog-border-radius-top-left": "4px",
+   "--dialog-border-radius-top-right": "4px",
+   "--dialog-button-border-radius-bottom-left": "4px",
+   "--dialog-button-border-radius-bottom-right": "4px",
+   "--dialog-button-border-radius-top-left": "4px",
+   "--dialog-button-border-radius-top-right": "4px",
+   "--dialog-card-border-radius-bottom-left": "4px",
+   "--dialog-card-border-radius-bottom-right": "4px",
+   "--dialog-card-border-radius-top-left": "4px",
+   "--dialog-card-border-radius-top-right": "4px",
+   "--dialog-card-list-padding-medium-screen-bottom": "24px",
+   "--dialog-card-list-padding-medium-screen-left": "24px",
+   "--dialog-card-list-padding-medium-screen-right": "24px",
+   "--dialog-card-list-padding-medium-screen-top": "0px",
+   "--dialog-card-list-padding-small-screen-bottom": "16px",
+   "--dialog-card-list-padding-small-screen-left": "16px",
+   "--dialog-card-list-padding-small-screen-right": "16px",
+   "--dialog-card-list-padding-small-screen-top": "0px",
+   "--dialog-checkbox-border-radius-bottom-left": "4px",
+   "--dialog-checkbox-border-radius-bottom-right": "4px",
+   "--dialog-checkbox-border-radius-top-left": "4px",
+   "--dialog-checkbox-border-radius-top-right": "4px",
+   "--dialog-font-size": "14px",
+   "--dialog-list-border-radius-bottom-left": "4px",
+   "--dialog-list-border-radius-bottom-right": "4px",
+   "--dialog-list-border-radius-top-left": "4px",
+   "--dialog-list-border-radius-top-right": "4px",
+   "--dialog-list-item-separator-width": "1px",
+   "--dialog-list-padding-medium-screen-bottom": "12px",
+   "--dialog-list-padding-medium-screen-left": "12px",
+   "--dialog-list-padding-medium-screen-right": "12px",
+   "--dialog-list-padding-medium-screen-top": "12px",
+   "--dialog-list-padding-small-screen-bottom": "8px",
+   "--dialog-list-padding-small-screen-left": "8px",
+   "--dialog-list-padding-small-screen-right": "8px",
+   "--dialog-list-padding-small-screen-top": "8px",
+   "--dialog-search-bar-input-border-radius-bottom-left": "4px",
+   "--dialog-search-bar-input-border-radius-bottom-right": "4px",
+   "--dialog-search-bar-input-border-radius-top-left": "4px",
+   "--dialog-search-bar-input-border-radius-top-right": "4px",
+   "--dialog-search-bar-input-border-width-bottom": "1px",
+   "--dialog-search-bar-input-border-width-left": "1px",
+   "--dialog-search-bar-input-border-width-right": "1px",
+   "--dialog-search-bar-input-border-width-top": "1px",
+   "--dialog-tab-bar-tab-border-width-bottom-active": "2px",
+   "--dialog-tab-bar-tab-border-width-left-active": "0px",
+   "--dialog-tab-bar-tab-border-width-right-active": "0px",
+   "--dialog-tab-bar-tab-border-width-top-active": "0px",
+   "--dialog-tab-bar-tab-border-width-bottom-inactive": "2px",
+   "--dialog-tab-bar-tab-border-width-left-inactive": "0px",
+   "--dialog-tab-bar-tab-border-width-right-inactive": "0px",
+   "--dialog-tab-bar-tab-border-width-top-inactive": "0px",
+   "--dialog-tab-bar-tab-border-radius-bottom-left-active": "0px",
+   "--dialog-tab-bar-tab-border-radius-bottom-right-active": "0px",
+   "--dialog-tab-bar-tab-border-radius-top-left-active": "4px",
+   "--dialog-tab-bar-tab-border-radius-top-right-active": "4px",
+   "--dialog-tab-bar-tab-border-radius-bottom-left-inactive": "0px",
+   "--dialog-tab-bar-tab-border-radius-bottom-right-inactive": "0px",
+   "--dialog-tab-bar-tab-border-radius-top-left-inactive": "4px",
+   "--dialog-tab-bar-tab-border-radius-top-right-inactive": "4px",
+   "--dialog-table-border-radius-bottom-left": "0px",
+   "--dialog-table-border-radius-bottom-right": "0px",
+   "--dialog-table-border-radius-top-left": "0px",
+   "--dialog-table-border-radius-top-right": "0px",
+   "--dialog-table-cell-padding-bottom": "8px",
+   "--dialog-table-cell-padding-left": "8px",
+   "--dialog-table-cell-padding-right": "8px",
+   "--dialog-table-cell-padding-top": "8px",
+   "--dialog-backdrop-background-opacity": "0.8",
+   "--widget-position": "bottom-left",
+   "--widget-color": "#1624b6",
+   "--content-blocker-background-color": "#fafafa",
+   "--content-blocker-button-color": "#1624b6",
+   "--content-blocker-button-color-hover": "#000000",
+   "--content-blocker-button-text-color": "#fff",
+   "--content-blocker-button-text-color-hover": "#fff",
+   "--content-blocker-font-family": "inherit",
+   "--content-blocker-link-color": "#1624b6",
+   "--content-blocker-link-color-hover": "#000000",
+   "--content-blocker-separator-color": "#e5e5e5",
+   "--content-blocker-text-color": "#555",
+   "--content-blocker-border-radius-top-left": "4px",
+   "--content-blocker-border-radius-top-right": "4px",
+   "--content-blocker-border-radius-bottom-left": "4px",
+   "--content-blocker-border-radius-bottom-right": "4px",
+   "--content-blocker-button-border-radius-top-left": "4px",
+   "--content-blocker-button-border-radius-top-right": "4px",
+   "--content-blocker-button-border-radius-bottom-left": "4px",
+   "--content-blocker-button-border-radius-bottom-right": "4px",
+   "--content-blocker-font-size": "14px",
+   "--content-blocker-separator-width": "1px",
+   "--content-blocker-background-opacity": "0.85",
+   "--content-blocker-background": "rgba(250, 250, 250 ,0.85)",
+   "--swiper-navigation-size": "22px"
+  },
+  "textColors": [
+   [
+    "rgb(22, 36, 182)",
+    94
+   ],
+   [
+    "rgb(85, 85, 85)",
+    19
+   ],
+   [
+    "rgb(255, 255, 255)",
+    17
+   ],
+   [
+    "rgb(64, 64, 64)",
+    3
+   ],
+   [
+    "rgb(12, 13, 14)",
+    1
+   ],
+   [
+    "rgb(254, 254, 254)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(22, 36, 182)",
+    55
+   ],
+   [
+    "rgb(255, 255, 255)",
+    45
+   ],
+   [
+    "rgb(84, 80, 65)",
+    3
+   ],
+   [
+    "rgb(150, 149, 148)",
+    2
+   ],
+   [
+    "rgb(134, 129, 127)",
+    2
+   ],
+   [
+    "rgb(81, 72, 67)",
+    2
+   ],
+   [
+    "rgb(128, 115, 88)",
+    2
+   ],
+   [
+    "rgb(93, 81, 70)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "PrestigeEliteStd 400",
+    60
+   ],
+   [
+    "KnockoutJuniorWelter 400",
+    29
+   ],
+   [
+    "PrestigeEliteStd-Bd 400",
+    21
+   ],
+   [
+    "KnockoutJuniorFeather 400",
+    10
+   ],
+   [
+    "PrestigeEliteStd 600",
+    8
+   ],
+   [
+    "SaolDisplay-Regular 400",
+    3
+   ],
+   [
+    "KnockoutJuniorBantamwt 400",
+    2
+   ],
+   [
+    "KnockoutJuniorFeather 600",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    30
+   ],
+   [
+    "12.25px",
+    19
+   ],
+   [
+    "15px",
+    16
+   ],
+   [
+    "30px",
+    14
+   ],
+   [
+    "18px",
+    11
+   ],
+   [
+    "21px",
+    11
+   ],
+   [
+    "60px",
+    10
+   ],
+   [
+    "17.328px",
+    8
+   ],
+   [
+    "39px",
+    6
+   ],
+   [
+    "24px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    45
+   ],
+   [
+    "2px",
+    14
+   ],
+   [
+    "4px",
+    5
+   ],
+   [
+    "3px",
+    4
+   ],
+   [
+    "42px",
+    2
+   ],
+   [
+    "12px",
+    1
+   ],
+   [
+    "9999px",
+    1
+   ],
+   [
+    "100%",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.25) 0px 25px 50px -12px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://www.hotel-gilbert.at/wp-content/plugins/pojo-accessibility/assets/build/fonts.css?ver=4.1.3"
+  ]
+ },
+ "meta": {
+  "title": "Hotel Gilbert – das wohl charmanteste Hotel im Herzen Wiens",
+  "lang": "de-DE",
+  "description": "Im Hotel Gilbert ist man einfach gut aufgehoben: individueller Service, entspannte Atmosphäre, ansprechendes Design und ausgezeichnete Kulinarik.",
+  "h1": [
+   "SAYS HELLO",
+   "WAITING FOR YOU."
+  ],
+  "nav": [
+   "Zum Inhalt springen",
+   "ZIMMER",
+   "HOTELHIGHLIGHTS",
+   "GRÜN & SOCIAL",
+   "&FLORA",
+   "UMGEBUNG & FRIENDS",
+   "GUTSCHEINE",
+   "EVENTS & MEETINGS",
+   "KONTAKT & ANREISE",
+   "NEWS & PRESSE",
+   "WORK @ GILBERT",
+   "FAQS",
+   "DE",
+   "EN"
+  ]
+ },
+ "fontsLoaded": [
+  "KnockoutJuniorFeather 400",
+  "KnockoutJuniorBantamwt 400",
+  "KnockoutJuniorWelter 400",
+  "PrestigeEliteStd normal",
+  "PrestigeEliteStd-Bd normal",
+  "SaolDisplay-Regular normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 11961,
+ "mobilePageHeight": 8419,
+ "mobileOverflowX": false
+}

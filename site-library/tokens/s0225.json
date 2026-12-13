@@ -1,0 +1,197 @@
+{
+ "id": "s0225",
+ "url": "https://thepatchsystem.com",
+ "capturedAt": "2026-12-11T05:31:19.956Z",
+ "finalUrl": "https://thepatchsystem.com/",
+ "tokens": {
+  "title": "Patch - the easiest way to get more patients | Patch",
+  "body": "rgb(211, 211, 211)",
+  "cssVars": {
+   "--app-height": "100%"
+  },
+  "textColors": [
+   [
+    "rgb(31, 0, 255)",
+    169
+   ],
+   [
+    "rgb(211, 211, 211)",
+    72
+   ],
+   [
+    "rgb(255, 255, 255)",
+    63
+   ],
+   [
+    "rgb(236, 236, 236)",
+    4
+   ],
+   [
+    "rgb(244, 244, 244)",
+    2
+   ],
+   [
+    "rgb(33, 33, 33)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    57
+   ],
+   [
+    "rgb(31, 0, 255)",
+    11
+   ],
+   [
+    "rgb(255, 98, 43)",
+    10
+   ],
+   [
+    "rgb(33, 33, 33)",
+    7
+   ],
+   [
+    "rgb(242, 242, 242)",
+    4
+   ],
+   [
+    "rgb(236, 236, 236)",
+    1
+   ],
+   [
+    "rgb(175, 169, 220)",
+    1
+   ],
+   [
+    "rgb(248, 248, 248)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "PP Right 400",
+    192
+   ],
+   [
+    "Archivo 400",
+    116
+   ],
+   [
+    "PP Right 800",
+    2
+   ],
+   [
+    "Archivo 300",
+    1
+   ],
+   [
+    "Archivo 600",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "38.0952px",
+    58
+   ],
+   [
+    "17.1429px",
+    57
+   ],
+   [
+    "19.0476px",
+    39
+   ],
+   [
+    "14.2857px",
+    31
+   ],
+   [
+    "23.8095px",
+    19
+   ],
+   [
+    "133.333px",
+    19
+   ],
+   [
+    "90.4762px",
+    15
+   ],
+   [
+    "13.3333px",
+    14
+   ],
+   [
+    "152.381px",
+    10
+   ],
+   [
+    "61.9048px",
+    8
+   ]
+  ],
+  "radii": [
+   [
+    "4.7619px",
+    76
+   ],
+   [
+    "50%",
+    20
+   ],
+   [
+    "9.52381px",
+    8
+   ],
+   [
+    "6.66667px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Archivo:wght@100..900&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Patch - the easiest way to get more patients | Patch",
+  "lang": "en",
+  "description": "Automate your marketing with our custom-built CRM systems for clinic owners. The easiest done-for-marketing solution.",
+  "h1": [
+   "THE EASIEST WAY TO \nGET MORE PATIENTS"
+  ],
+  "nav": [
+   "BOOK A CALL\nBOOK A CALL",
+   "WHAT WE DO",
+   "PROCESS",
+   "CASE STUDIES",
+   "SERVICES",
+   "WHY PATCH?",
+   "PATCH AI",
+   "FREE GOODIES",
+   "GET IN TOUCH",
+   "Instagram",
+   "LinkedIn"
+  ]
+ },
+ "fontsLoaded": [
+  "PP Right 700",
+  "Archivo 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 3,
+  "video": 1,
+  "libs": [
+   "Lenis"
+  ]
+ },
+ "pageHeight": 14658,
+ "mobilePageHeight": 12838,
+ "mobileOverflowX": false
+}

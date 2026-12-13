@@ -1,0 +1,180 @@
+{
+ "id": "s1211",
+ "url": "https://amaterasu.ai",
+ "capturedAt": "2026-12-11T05:54:34.855Z",
+ "finalUrl": "https://amaterasu.ai/",
+ "tokens": {
+  "title": "Amaterasu - Empower your mental health journey",
+  "body": "rgb(24, 57, 105)",
+  "cssVars": {
+   "--color-black": "#000",
+   "--color-white": "#fff",
+   "--color-downy": "#75cdd6",
+   "--color-biscay": "#183969",
+   "--color-midnight-blue": "#1b2978",
+   "--color-catskill-white": "#f1f6f8",
+   "--ease-in-out-quart": "cubic-bezier(.77,0,.175,1)",
+   "--ease-in-out-cubic": "cubic-bezier(.645,.045,.355,1)",
+   "--ease-in-out-quad": "cubic-bezier(.455,.03,.515,.955)",
+   "--ease-out-quart": "cubic-bezier(.165,.84,.44,1)",
+   "--ease-out-cubic": "cubic-bezier(.215,.61,.355,1)",
+   "--ease-out-quad": "cubic-bezier(.25,.46,.45,.94)",
+   "--ease-none": "cubic-bezier(.25,.25,.75,.75)",
+   "--font-f-twk-lausanne-250": "\"TWKLausanne-250\"",
+   "--font-f-twk-lausanne-200": "\"TWKLausanne-200\"",
+   "--font-f-neo-sans-pro-medium": "\"NeoSansPro-Medium\"",
+   "--font-s-heading-xl": "44.8vw",
+   "--font-lh-heading-xl": "44.8vw",
+   "--font-ls-heading-xl": "-.005952381em",
+   "--font-s-heading-l": "21.3333333333vw",
+   "--font-lh-heading-l": "21.3333333333vw",
+   "--font-ls-heading-l": "-.025em",
+   "--font-s-heading-m": "16vw",
+   "--font-lh-heading-m": "16vw",
+   "--font-ls-heading-m": "-.0333333333em",
+   "--font-s-heading-s": "13.3333333333vw",
+   "--font-lh-heading-s": "13.3333333333vw",
+   "--font-ls-heading-s": "-.04em",
+   "--font-s-body-xl": "10.6666666667vw",
+   "--font-lh-body-xl": "11.7333333333vw",
+   "--font-ls-body-xl": "0em",
+   "--font-s-body-l": "8.5333333333vw",
+   "--font-lh-body-l": "9.6vw",
+   "--font-ls-body-l": "0em",
+   "--font-s-body-m": "6.9333333333vw",
+   "--font-lh-body-m": "8.5333333333vw",
+   "--font-ls-body-m": "0em",
+   "--font-s-body-r": "5.3333333333vw",
+   "--font-lh-body-r": "7.4666666667vw",
+   "--font-ls-body-r": "0em",
+   "--font-s-body-s": "4.2666666667vw",
+   "--font-lh-body-s": "6.4vw",
+   "--font-ls-body-s": ".03125em",
+   "--font-s-body-xs": "3.7333333333vw",
+   "--font-lh-body-xs": "5.3333333333vw",
+   "--font-ls-body-xs": ".02em",
+   "--font-s-title-r": "2.6666666667vw",
+   "--font-lh-title-r": "4vw",
+   "--font-ls-title-r": ".16em",
+   "--font-s-title-s": "2.1333333333vw",
+   "--font-lh-title-s": "3.7333333333vw",
+   "--font-ls-title-s": ".15em",
+   "--font-s-m-heading-s": "12.8vw",
+   "--font-lh-m-heading-s": "12.8vw",
+   "--font-ls-m-heading-s": "-.0229166667em",
+   "--font-s-m-body-m": "6.4vw",
+   "--font-lh-m-body-m": "7.4666666667vw",
+   "--font-ls-m-body-m": "0em"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    193
+   ],
+   [
+    "rgb(27, 41, 120)",
+    14
+   ],
+   [
+    "rgba(255, 255, 255, 0.6)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(117, 205, 214)",
+    8
+   ],
+   [
+    "rgb(255, 255, 255)",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "TWKLausanne-250 400",
+    116
+   ],
+   [
+    "NeoSansPro-Medium 400",
+    89
+   ],
+   [
+    "TWKLausanne-200 400",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "26px",
+    111
+   ],
+   [
+    "10px",
+    83
+   ],
+   [
+    "20px",
+    7
+   ],
+   [
+    "5px",
+    3
+   ],
+   [
+    "50px",
+    2
+   ],
+   [
+    "60px",
+    1
+   ],
+   [
+    "12px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "100%",
+    9
+   ],
+   [
+    "20px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 1px inset",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.2) 0px 0px 0px 1px inset",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Amaterasu - Empower your mental health journey",
+  "lang": "en",
+  "description": "Amaterasu is a physics cognition lab working at the intersection of technology and nature to transform mental health.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "NeoSansPro-Medium 400",
+  "TWKLausanne-250 400",
+  "TWKLausanne-200 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 6,
+  "canvas": 2,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

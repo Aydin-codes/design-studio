@@ -1,0 +1,286 @@
+{
+ "id": "s0728",
+ "url": "https://goodmeat.co",
+ "capturedAt": "2026-12-11T05:42:56.026Z",
+ "finalUrl": "https://www.goodmeat.co/",
+ "tokens": {
+  "title": "GOOD Meat | The future of meat",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--grid-columns": "16",
+   "--grid-columns-cookies": "16",
+   "--grid-column-gap": "0px",
+   "--grid-side-margin": "0px",
+   "--scrollbar-width": "0px",
+   "--grid-max-width": "1523.5px",
+   "--grid-width-input": "calc(100vw - var(--scrollbar-width) - var(--grid-side-margin)*2)",
+   "--grid-width": "min(var(--grid-width-input),var(--grid-max-width))",
+   "--grid-column-width": "calc(var(--grid-width)/var(--grid-columns))",
+   "--vh100max": "100vh",
+   "--vh100": "100vh",
+   "--vh100min": "100vh",
+   "--jsvh100min": "100vh",
+   "--roughMin": "calc(100vh - 30vw)",
+   "--safe100min": "max(var(--roughMin),var(--jsvh100min))",
+   "--cl-black": "#000",
+   "--cl-black-rgb": "0,0,0",
+   "--cl-white": "#fff",
+   "--cl-white-rgb": "255,255,255",
+   "--cl-charcoal": "#0f0f0f",
+   "--cl-charcoal-rgb": "15,15,15",
+   "--cl-milk": "#fffdfa",
+   "--cl-milk-rgb": "255,253,250",
+   "--cl-warm-white": "#fef5ea",
+   "--cl-warm-white-rgb": "254,245,234",
+   "--cl-red": "#ff411d",
+   "--cl-red-rgb": "255,65,29",
+   "--cl-dark-grey": "#807f7d",
+   "--cl-black-transparent": "rgba(0,0,0,0.2)",
+   "--cl-white-transparent": "hsla(0,0%,100%,0.2)",
+   "--cl-primary": "var(--cl-charcoal)",
+   "--cl-primary-rgb": "var(--cl-charcoal-rgb)",
+   "--cl-secondary": "var(--cl-milk)",
+   "--cl-secondary-rgb": "var(--cl-milk-rgb)",
+   "--cl-tertiary": "var(--cl-warm-white)",
+   "--cl-tertiary-rgb": "var(--cl-warm-white-rgb)",
+   "--cl-accent": "var(--cl-red)",
+   "--cl-accent-rgb": "var(--cl-red-rgb)",
+   "--cl-typo-primary": "var(--cl-milk)",
+   "--cl-typo-primary-rgb": "var(--cl-milk-rgb)",
+   "--cl-typo-secondary": "var(--cl-charcoal)",
+   "--cl-typo-secondary-rgb": "var(--cl-charcoal-rgb)",
+   "--cl-typo-tertiary": "var(--cl-charcoal)",
+   "--cl-typo-tertiary-rgb": "var(--cl-charcoal-rgb)",
+   "--cl-typo-accent": "var(--cl-milk)",
+   "--cl-typo-accent-rgb": "var(--cl-milk-rgb)",
+   "--cl-typo-white": "var(--cl-white)",
+   "--cl-typo-white-rgb": "var(--cl-white-rgb)",
+   "--cl-typo-red": "var(--cl-red)",
+   "--cl-typo-black": "var(--cl-charcoal)",
+   "--cl-typo-anchor-primary-opacity": "0.7",
+   "--cl-typo-anchor-accent-opacity": "0.7",
+   "--cl-ba1-typo-primary": "var(--cl-typo-white)",
+   "--cl-ba1-typo-secondary": "var(--cl-typo-black)",
+   "--cl-ba1-typo-tertiary": "var(--cl-typo-red)",
+   "--cl-bc1-primary": "var(--cl-accent)",
+   "--cl-bc1-secondary": "var(--cl-primary)",
+   "--cl-bc1-typo-primary": "var(--cl-typo-white)",
+   "--cl-bar": "var(--cl-red)",
+   "--cl-bar-rgb": "var(--cl-red-rgb)",
+   "--cl-cf3-divider": "var(--cl-white-transparent)",
+   "--cl-sidecard-primary": "var(--cl-milk)",
+   "--cl-sidecard-primary-rgb": "var(--cl-milk-rgb)",
+   "--cl-sidecard-typo-primary": "var(--cl-charcoal)",
+   "--cl-sidecard-typo-primary-rgb": "var(--cl-charcoal-rgb)",
+   "--cl-tk1-primary": "var(--cl-red)",
+   "--cl-tk1-primary-rgb": "var(--cl-red-rgb)",
+   "--cl-tk1-secondary": "var(--cl-milk)",
+   "--cl-tk1-secondary-rgb": "var(--cl-milk-rgb)",
+   "--cl-tk1-tertiary": "var(--cl-warm-white)",
+   "--cl-tk1-tertiary-rgb": "var(--cl-warm-white-rgb)",
+   "--cl-tk1-typo-primary": "var(--cl-milk)",
+   "--cl-tk1-typo-primary-rgb": "var(--cl-milk-rgb)",
+   "--cl-tk1-typo-secondary": "var(--cl-black)",
+   "--cl-tk1-typo-rgb": "var(--cl-black-rgb)",
+   "--cl-tk1-typo-tertiary": "var(--cl-red)",
+   "--cl-tk1-typo-tertiary-rgb": "var(--cl-red-rgb)",
+   "--cl-footer-underlay-primary": "var(--cl-milk)",
+   "--cl-footer-underlay-typo-primary": "var(--cl-charcoal)",
+   "--cl-footer-underlay-typo-secondary": "var(--cl-charcoal)",
+   "--cl-st1-primary-link": "var(--cl-red)",
+   "--cl-st1-typo-primary": "var(--cl-milk)",
+   "--cl-st1-secondary-link": "var(--cl-red)",
+   "--cl-st1-tertiary-link": "var(--cl-red)",
+   "--cl-st1-accent-link": "var(--cl-milk)",
+   "--cl-st1-typo-accent": "var(--cl-charcoal)",
+   "--cl-fc1-nav-background-bg": "var(--cl-charcoal)",
+   "--cl-nav-menu-primary": "var(--cl-charcoal)",
+   "--cl-nav-menu-mobile-primary": "var(--cl-milk)",
+   "--cl-nav-typo-menu": "var(--cl-milk)",
+   "--cl-nav-typo-menu-hover": "var(--cl-red)",
+   "--cl-nav-typo-menu-mobile": "var(--cl-black)",
+   "--cl-cookie-banner-primary": "#222",
+   "--cl-cookie-banner-typo": "var(--cl-typo-white)",
+   "--cl-cookie-banner-typo-rgb": "var(--cl-typo-white-rgb)",
+   "--cl-video-player-primary": "var(--cl-red)",
+   "--cl-cursor-primary": "var(--cl-red)",
+   "--cl-lang-selector-bg": "#222",
+   "--cl-lang-selector-button-bg": "var(--cl-red)",
+   "--cl-lang-selector-typo": "var(--cl-white)",
+   "--cl-forms-typo-error-accent": "var(--cl-typo-white)",
+   "--cl-forms-accent-opacity": "0.6",
+   "--cl-custom-scrollbar-thumb": "var(--cl-red)",
+   "--asset-tick-primary": "url(/_nuxt/f5942c63600ce0398f438981f715786b.svg)",
+   "--asset-tick-secondary": "url(/_nuxt/d0dfa367b4d169e4694af01e3c086317.svg)",
+   "--asset-tick-tertiary": "url(/_nuxt/d0dfa367b4d169e4694af01e3c086317.svg)",
+   "--asset-tick-accent": "url(/_nuxt/f5942c63600ce0398f438981f715786b.svg)",
+   "--cl-alt-secondary": "var(--cl-charcoal)",
+   "--cl-alt-secondary-rgb": "var(--cl-charcoal-rgb)",
+   "--cl-typo-alt-secondary": "var(--cl-milk)",
+   "--cl-typo-alt-secondary-rgb": "var(--cl-milk-rgb)",
+   "--cursor-circle-width": "15rem",
+   "--cursor-circle-height": "13rem",
+   "--cursor-icon-width": "4.8rem",
+   "--cursor-icon-height": "5.4rem",
+   "--cursor-icon-offset": "0.9rem",
+   "--cursor-bg-colour": "var(--cl-cursor-primary)"
+  },
+  "textColors": [
+   [
+    "rgb(255, 253, 250)",
+    50
+   ],
+   [
+    "rgb(255, 255, 255)",
+    30
+   ],
+   [
+    "rgb(15, 15, 15)",
+    11
+   ],
+   [
+    "rgb(0, 0, 0)",
+    9
+   ],
+   [
+    "rgba(0, 0, 0, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    14
+   ],
+   [
+    "rgb(0, 0, 0)",
+    10
+   ],
+   [
+    "rgb(255, 253, 250)",
+    10
+   ],
+   [
+    "rgb(15, 15, 15)",
+    6
+   ],
+   [
+    "rgb(255, 65, 29)",
+    2
+   ],
+   [
+    "rgb(254, 245, 234)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Haas Grot Disp R Roman 400",
+    49
+   ],
+   [
+    "Sharp Grotesk Medium 25 400",
+    25
+   ],
+   [
+    "Haas Grot Disp R Medium 400",
+    18
+   ],
+   [
+    "Sharp Grotesk Book 25 400",
+    9
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    23
+   ],
+   [
+    "16.2px",
+    22
+   ],
+   [
+    "57.6px",
+    19
+   ],
+   [
+    "28.8px",
+    11
+   ],
+   [
+    "118.8px",
+    11
+   ],
+   [
+    "12.6px",
+    6
+   ],
+   [
+    "43.2px",
+    4
+   ],
+   [
+    "9px",
+    3
+   ],
+   [
+    "32.4px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    2
+   ],
+   [
+    "3px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "GOOD Meat | The future of meat",
+  "lang": "en-US",
+  "description": "GOOD Meat is real meat made without tearing down a forest or taking a life. Meat without slaughter.",
+  "h1": [
+   "GOOD Meat\nat the\nbutchery.",
+   "Join our mailing list.",
+   "Thanks, we’ll keep in touch."
+  ],
+  "nav": [
+   "Home",
+   "Eat",
+   "United States",
+   "Singapore",
+   "Learn",
+   "Purpose",
+   "Process",
+   "Stories",
+   "FAQ",
+   "About",
+   "About us",
+   "Contact",
+   "Newsroom",
+   "Careers"
+  ]
+ },
+ "fontsLoaded": [
+  "Haas Grot Disp R Roman 400",
+  "Haas Grot Disp R Medium 400",
+  "Sharp Grotesk Book 25 400",
+  "Sharp Grotesk Medium 25 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 2,
+  "libs": []
+ },
+ "pageHeight": 9832,
+ "mobilePageHeight": 11057,
+ "mobileOverflowX": false
+}

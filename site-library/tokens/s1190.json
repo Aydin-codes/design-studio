@@ -1,0 +1,264 @@
+{
+ "id": "s1190",
+ "url": "http://www.menshealthweek.com.au",
+ "capturedAt": "2026-12-11T05:54:02.793Z",
+ "finalUrl": "https://www.menshealthweek.com.au/",
+ "tokens": {
+  "title": "Men's Health Week 2026 | 101 Reasons to See Your GP",
+  "body": "rgb(77, 38, 34)",
+  "cssVars": {
+   "--themes--dark": "var(--swatches--cocoa)",
+   "--global--font-family-1": "\"Grold Rounded Slim\",Arial,sans-serif",
+   "--global--font-size": "1rem",
+   "--global--letter-spacing": "0em",
+   "--empty-space--desktop-24px": "1.5rem",
+   "--paragraph-large--font-size<deleted|variable-3c6a4d82-c86e-362d-5cff-dab94f2c7210>": "var(--size--1-25rem\\<deleted\\|variable-1ae11985-a3f4-f5f2-941a-6909487afed3\\>)",
+   "--paragraph-large--line-height<deleted|variable-809db6be-cc52-77bb-aef4-68d9bf58d943>": "var(--line-height--1-3em\\<deleted\\|variable-b0a7272b-202e-22ba-19f8-dc2d702663ee\\>)",
+   "--padding--24px": "1.5rem",
+   "--horizontal-container-padding--desktop": "2rem",
+   "--swatches--cream": "#f2ecd1",
+   "--padding--96px": "6rem",
+   "--padding--16px": "1rem",
+   "--padding--56px": "3.5rem",
+   "--utility-swatches--black-100": "color-mix(in srgb, var(--swatches--black) 100%, transparent)",
+   "--utility-swatches--black-90": "color-mix(in srgb, var(--swatches--black) 90%,  transparent)",
+   "--utility-swatches--white-95": "color-mix(in srgb, var(--swatches--white) 95%,  transparent)",
+   "--global--font-family-2": "\"Ott Herbus\",Arial,sans-serif",
+   "--utility-swatches--white-100": "color-mix(in srgb, var(--swatches--white) 100%, transparent)",
+   "--global--mobile-window-height": "64rem",
+   "--swatches--cocoa": "#4d2622",
+   "--swatches--cocoa-dark": "#3e1e1b",
+   "--utility-swatches--transparent": "#fff0",
+   "--themes--light": "var(--swatches--cream)",
+   "--swatches--cream-dark": "#e7e1ca",
+   "--global--nav-height": "5rem",
+   "--utility-swatches--white-90": "color-mix(in srgb, var(--swatches--white) 90%,  transparent)",
+   "--utility-swatches--white-85": "color-mix(in srgb, var(--swatches--white) 85%,  transparent)",
+   "--utility-swatches--white-80": "color-mix(in srgb, var(--swatches--white) 80%,  transparent)",
+   "--utility-swatches--white-75": "color-mix(in srgb, var(--swatches--white) 75%,  transparent)",
+   "--utility-swatches--white-70": "color-mix(in srgb, var(--swatches--white) 70%,  transparent)",
+   "--utility-swatches--white-65": "color-mix(in srgb, var(--swatches--white) 65%,  transparent)",
+   "--utility-swatches--white-60": "color-mix(in srgb, var(--swatches--white) 60%,  transparent)",
+   "--utility-swatches--white-55": "color-mix(in srgb, var(--swatches--white) 55%,  transparent)",
+   "--utility-swatches--white-50": "color-mix(in srgb, var(--swatches--white) 50%,  transparent)",
+   "--utility-swatches--white-45": "color-mix(in srgb, var(--swatches--white) 45%,  transparent)",
+   "--utility-swatches--white-40": "color-mix(in srgb, var(--swatches--white) 40%,  transparent)",
+   "--utility-swatches--white-35": "color-mix(in srgb, var(--swatches--white) 35%,  transparent)",
+   "--utility-swatches--white-30": "color-mix(in srgb, var(--swatches--white) 30%,  transparent)",
+   "--utility-swatches--white-25": "color-mix(in srgb, var(--swatches--white) 25%,  transparent)",
+   "--utility-swatches--white-20": "color-mix(in srgb, var(--swatches--white) 20%,  transparent)",
+   "--utility-swatches--white-15": "color-mix(in srgb, var(--swatches--white) 15%,  transparent)",
+   "--utility-swatches--white-10": "color-mix(in srgb, var(--swatches--white) 10%,  transparent)",
+   "--utility-swatches--white-05": "color-mix(in srgb, var(--swatches--white) 5%,   transparent)",
+   "--utility-swatches--white-00": "color-mix(in srgb, var(--swatches--white) 0%,   transparent)",
+   "--utility-swatches--black-95": "color-mix(in srgb, var(--swatches--black) 95%,  transparent)",
+   "--utility-swatches--black-85": "color-mix(in srgb, var(--swatches--black) 85%,  transparent)",
+   "--utility-swatches--black-80": "color-mix(in srgb, var(--swatches--black) 80%,  transparent)",
+   "--utility-swatches--black-75": "color-mix(in srgb, var(--swatches--black) 75%,  transparent)",
+   "--utility-swatches--black-70": "color-mix(in srgb, var(--swatches--black) 70%,  transparent)",
+   "--utility-swatches--black-65": "color-mix(in srgb, var(--swatches--black) 65%,  transparent)",
+   "--utility-swatches--black-60": "color-mix(in srgb, var(--swatches--black) 60%,  transparent)",
+   "--utility-swatches--black-55": "color-mix(in srgb, var(--swatches--black) 55%,  transparent)",
+   "--utility-swatches--black-50": "color-mix(in srgb, var(--swatches--black) 50%,  transparent)",
+   "--utility-swatches--black-45": "color-mix(in srgb, var(--swatches--black) 45%,  transparent)",
+   "--utility-swatches--black-40": "color-mix(in srgb, var(--swatches--black) 40%,  transparent)",
+   "--utility-swatches--black-35": "color-mix(in srgb, var(--swatches--black) 35%,  transparent)",
+   "--utility-swatches--black-30": "color-mix(in srgb, var(--swatches--black) 30%,  transparent)",
+   "--utility-swatches--black-25": "color-mix(in srgb, var(--swatches--black) 25%,  transparent)",
+   "--utility-swatches--black-20": "color-mix(in srgb, var(--swatches--black) 20%,  transparent)",
+   "--utility-swatches--black-15": "color-mix(in srgb, var(--swatches--black) 15%,  transparent)",
+   "--utility-swatches--black-10": "color-mix(in srgb, var(--swatches--black) 10%,  transparent)",
+   "--utility-swatches--black-05": "color-mix(in srgb, var(--swatches--black) 5%,   transparent)",
+   "--utility-swatches--note": "#00ff94",
+   "--global--font-weight": "0px",
+   "--global--line-height": "1rem",
+   "--border-width--desktop-1-5px": "1.5px",
+   "--empty-space--desktop-12px": ".75rem",
+   "--empty-space--desktop-48px": "3rem",
+   "--empty-space--desktop-64px": "4rem",
+   "--horizontal-container-padding--tablet": "1.5rem",
+   "--horizontal-container-padding--mobile": "1.25rem",
+   "--padding--8px": ".5rem",
+   "--padding--32px": "2rem",
+   "--size--1-25rem<deleted|variable-1ae11985-a3f4-f5f2-941a-6909487afed3>": "1.25rem",
+   "--line-height--1-3em<deleted|variable-b0a7272b-202e-22ba-19f8-dc2d702663ee>": "1.3em",
+   "--fold-radius-speed": "0ms",
+   "--flip-tooltip-gap": "0.875rem",
+   "--utility-swatches--black-00": "color-mix(in srgb, var(--swatches--black) 0%,   transparent)"
+  },
+  "textColors": [
+   [
+    "rgb(242, 236, 209)",
+    887
+   ],
+   [
+    "rgb(77, 38, 34)",
+    708
+   ],
+   [
+    "rgba(0, 0, 0, 0)",
+    7
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(242, 236, 209)",
+    214
+   ],
+   [
+    "rgb(62, 30, 27)",
+    101
+   ],
+   [
+    "rgb(77, 38, 34)",
+    71
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    32
+   ],
+   [
+    "rgb(231, 225, 202)",
+    20
+   ],
+   [
+    "rgba(242, 236, 209, 0.2)",
+    1
+   ],
+   [
+    "",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.2)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Grold Rounded Slim 700",
+    652
+   ],
+   [
+    "Grold Rounded Slim 800",
+    437
+   ],
+   [
+    "Grold Rounded Slim 400",
+    296
+   ],
+   [
+    "Ott Herbus 700",
+    217
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    545
+   ],
+   [
+    "22px",
+    403
+   ],
+   [
+    "17.6px",
+    309
+   ],
+   [
+    "44px",
+    169
+   ],
+   [
+    "112px",
+    83
+   ],
+   [
+    "88px",
+    52
+   ],
+   [
+    "28px",
+    22
+   ],
+   [
+    "36px",
+    19
+   ]
+  ],
+  "radii": [
+   [
+    "720px",
+    327
+   ],
+   [
+    "12px",
+    239
+   ],
+   [
+    "8px",
+    144
+   ],
+   [
+    "14px",
+    120
+   ],
+   [
+    "22px 22px 0px",
+    101
+   ],
+   [
+    "22px 0px 0px",
+    101
+   ],
+   [
+    "22px",
+    101
+   ],
+   [
+    "10px",
+    22
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(77, 38, 34) -3px 6px 0px 0px",
+    21
+   ],
+   [
+    "",
+    1
+   ],
+   [
+    "rgb(242, 236, 209) -3px 6px 0px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Men's Health Week 2026 | 101 Reasons to See Your GP",
+  "lang": "en",
+  "description": "101 real reasons Australian men should book a GP appointment. From mental health to preventative care, find your reason and take action during Men's Health Week.",
+  "h1": [
+   "WHAT MADE YOU ACTUALLY BOOK IN? DROP YOUR REASON — IT MIGHT HELP ANOTHER BLOKE DO THE SAME."
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Ott Herbus 700",
+  "Grold Rounded Slim 700",
+  "Grold Rounded Slim 800"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 1,
+  "libs": [
+   "Lenis"
+  ]
+ },
+ "pageHeight": 13077,
+ "mobilePageHeight": 12560,
+ "mobileOverflowX": false
+}

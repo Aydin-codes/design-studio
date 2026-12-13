@@ -1,0 +1,230 @@
+{
+ "id": "s1213",
+ "url": "https://midlife.engineering",
+ "capturedAt": "2026-12-11T05:54:35.828Z",
+ "finalUrl": "https://www.midlife.engineering/",
+ "tokens": {
+  "title": "Midlife Engineering – Sound therapy for a harmonious mind",
+  "body": "rgb(235, 235, 235)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    393
+   ],
+   [
+    "rgb(255, 97, 26)",
+    207
+   ],
+   [
+    "rgb(38, 38, 38)",
+    151
+   ],
+   [
+    "rgb(128, 128, 128)",
+    38
+   ],
+   [
+    "rgb(255, 255, 255)",
+    7
+   ],
+   [
+    "rgb(235, 235, 235)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    157
+   ],
+   [
+    "rgb(54, 56, 61)",
+    98
+   ],
+   [
+    "rgb(255, 97, 26)",
+    96
+   ],
+   [
+    "rgb(5, 5, 5)",
+    50
+   ],
+   [
+    "rgb(255, 255, 255)",
+    17
+   ],
+   [
+    "rgb(20, 20, 22)",
+    11
+   ],
+   [
+    "rgb(23, 24, 26)",
+    4
+   ],
+   [
+    "rgba(0, 95, 212, 0)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "PP Neue Montreal Medium 500",
+    701
+   ],
+   [
+    "Aspekta 400 400",
+    61
+   ],
+   [
+    "PP Neue Montreal Medium 400",
+    27
+   ],
+   [
+    "Fragment Mono 400",
+    4
+   ],
+   [
+    "Manrope 600",
+    2
+   ],
+   [
+    "system-ui 400",
+    1
+   ],
+   [
+    "Fragment Mono 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "32px",
+    551
+   ],
+   [
+    "56px",
+    126
+   ],
+   [
+    "16px",
+    61
+   ],
+   [
+    "22px",
+    15
+   ],
+   [
+    "152px",
+    12
+   ],
+   [
+    "136px",
+    12
+   ],
+   [
+    "18px",
+    7
+   ],
+   [
+    "11px",
+    4
+   ],
+   [
+    "24px",
+    2
+   ],
+   [
+    "8px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "32px",
+    253
+   ],
+   [
+    "8px",
+    158
+   ],
+   [
+    "4px",
+    69
+   ],
+   [
+    "42px",
+    45
+   ],
+   [
+    "14px",
+    15
+   ],
+   [
+    "64px",
+    7
+   ],
+   [
+    "48px",
+    6
+   ],
+   [
+    "112px",
+    5
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(255, 255, 255, 0.25) 0.5px 0.5px 1px 0px",
+    149
+   ],
+   [
+    "rgba(0, 0, 0, 0.05) -1px -1px 0px 0px inset, rgba(255, 255, 255, 0.15) 0.5px 0.5px 0px 0px inset",
+    65
+   ],
+   [
+    "rgba(0, 0, 0, 0.74) 2.85533px 2.85533px 2.42283px -0.625px, rgba(0, 0, 0, 0.72) 6.76763px 6.76763px 5.74253px -1.25px, rgba(0, 0, 0, 0.7) 12.3449px 12.3449px 10.475px -1.875px, rgba(0, 0, 0, 0.66) 20.5233px 20.5233px 17.4146px -2.5px, rgba(0, 0, 0, 0.6) 33.1435px 33.1435px 28.1232px -3.125px, rgba(0, 0, 0, 0.51) 54.2526px 54.2526px 46.0348px -3.75px, rgba(0, 0, 0, 0.34) 93.4192px 93.4192px 79.2689px -4.375px, rgba(0, 0, 0, 0) 170px 170px 144.25px -5px, rgba(255, 255, 255, 0.25) 1px 1px 2px 0px inset, rgba(0, 0, 0, 0.55) -1px -1px 1px 0px inset",
+    4
+   ],
+   [
+    "rgba(255, 255, 255, 0.25) 1px 1px 1px 0px inset, rgba(0, 0, 0, 0.55) -1px -1px 1px 0px inset",
+    4
+   ],
+   [
+    "rgba(255, 255, 255, 0) 0px 0px 0px 0px",
+    4
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Fragment+Mono:ital,wght@0,400;1,400&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Midlife Engineering – Sound therapy for a harmonious mind",
+  "lang": "en",
+  "description": "Midlife Engineering is a place to play, pause, and reset your head. Interactive sound, gentle experiments, and calm tools for modern brains needing a breather today.",
+  "h1": [
+   "midlife\nengineering"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Manrope 600",
+  "Fragment Mono 400",
+  "PP Neue Montreal Medium 500",
+  "Aspekta 400 400",
+  "Manrope Placeholder normal",
+  "PP Neue Montreal Medium Placeholder normal",
+  "Aspekta 400 Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 8,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 11630,
+ "mobilePageHeight": 9938,
+ "mobileOverflowX": false
+}

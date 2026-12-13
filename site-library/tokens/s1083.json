@@ -1,0 +1,195 @@
+{
+ "id": "s1083",
+ "url": "https://sleep-well-creatives.com",
+ "capturedAt": "2026-12-11T05:51:22.108Z",
+ "finalUrl": "https://sleep-well-creatives.com/",
+ "tokens": {
+  "title": "Sleep Well Creatives",
+  "body": "rgb(254, 241, 208)",
+  "cssVars": {
+   "--soft": "#fef1d0",
+   "--color": "#0042af",
+   "--color-medium": "#2451b5",
+   "--dark-blue": "#010d6e",
+   "--color-soft": "#4589f7",
+   "--gap": "13rem",
+   "--white": "white",
+   "--sans": "\"NM_Regular\", Arial, sans-serif",
+   "--medium": "\"NM_Medium\", Arial, sans-serif",
+   "--black": "#010101",
+   "--light": "\"NM_Light\", Arial, sans-serif",
+   "--serif": "Editorial, Georgia, sans-serif",
+   "--gap-section": "30rem"
+  },
+  "textColors": [
+   [
+    "rgb(254, 241, 208)",
+    807
+   ],
+   [
+    "rgb(0, 66, 175)",
+    311
+   ],
+   [
+    "rgb(69, 137, 247)",
+    24
+   ],
+   [
+    "rgb(1, 13, 110)",
+    20
+   ],
+   [
+    "rgb(36, 81, 181)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "",
+    33
+   ],
+   [
+    "rgb(69, 137, 247)",
+    24
+   ],
+   [
+    "rgb(0, 66, 175)",
+    16
+   ],
+   [
+    "rgb(255, 255, 255)",
+    8
+   ],
+   [
+    "rgb(1, 13, 110)",
+    8
+   ],
+   [
+    "rgb(254, 241, 208)",
+    6
+   ],
+   [
+    "rgb(36, 81, 181)",
+    6
+   ]
+  ],
+  "fonts": [
+   [
+    "NM_Regular 100",
+    656
+   ],
+   [
+    "Editorial 100",
+    466
+   ],
+   [
+    "NM_Medium 100",
+    40
+   ],
+   [
+    "Editorial 400",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14.25px",
+    549
+   ],
+   [
+    "30px",
+    190
+   ],
+   [
+    "65.4px",
+    170
+   ],
+   [
+    "37.5px",
+    129
+   ],
+   [
+    "18.75px",
+    31
+   ],
+   [
+    "18px",
+    26
+   ],
+   [
+    "78.75px",
+    15
+   ],
+   [
+    "50.925px",
+    14
+   ],
+   [
+    "51.75px",
+    13
+   ],
+   [
+    "101.25px",
+    9
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    62
+   ],
+   [
+    "",
+    33
+   ],
+   [
+    "100%",
+    13
+   ],
+   [
+    "11.25px",
+    12
+   ],
+   [
+    "487.5px",
+    4
+   ],
+   [
+    "50px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    33
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Sleep Well Creatives",
+  "lang": "",
+  "description": "Sleep Well Creatives is an interactive web experience designed to help people understand and improve the quality of their sleep through science-based insights, friendly design, and immersive visuals.",
+  "h1": [
+   "SLEEP",
+   "WELL",
+   "CREATIVE"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "NM_Medium 500",
+  "Editorial 400",
+  "NM_Regular 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 5,
+  "canvas": 1,
+  "video": 14,
+  "libs": []
+ },
+ "pageHeight": 41338,
+ "mobilePageHeight": 27581,
+ "mobileOverflowX": false
+}

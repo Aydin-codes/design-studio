@@ -1,0 +1,240 @@
+{
+ "id": "s1241",
+ "url": "https://lavadental.lv/en",
+ "capturedAt": "2026-12-11T05:55:31.857Z",
+ "finalUrl": "https://lavadental.lv/en",
+ "tokens": {
+  "title": "LAVA dental studio – Dentistry that will make you smile",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--color-dark-green": "#031c14",
+   "--color-cream": "#ddefde",
+   "--color-bronze-orange": "#dbc093",
+   "--color-cream-transparent-20": "#ddefde33",
+   "--color-cream-transparent-50": "#ddefde80",
+   "--color-cream-transparent-80": "#ddefdecc",
+   "--color-dark-green-transparent-20": "#031c1433",
+   "--color-dark-green-transparent-50": "#031c1480",
+   "--color-dark-green-transparent-80": "#031c14cc",
+   "--color-slaye": "#779e91",
+   "--color-red": "#e6070a",
+   "--color-body-background": "var(--color-dark-green)",
+   "--color-body-text": "var(--color-cream)",
+   "--color-primary": "var(--color-dark-green)",
+   "--color-secondary": "var(--color-cream)",
+   "--color-accent": "var(--color-bronze-orange)",
+   "--color-secondary-transparent-20": "var(--color-cream-transparent-20)",
+   "--color-secondary-transparent-50": "var(--color-cream-transparent-50)",
+   "--color-secondary-transparent-80": "var(--color-cream-transparent-80)",
+   "--color-primary-transparent-20": "var(--color-dark-green-transparent-20)",
+   "--color-primary-transparent-50": "var(--color-dark-green-transparent-50)",
+   "--color-primary-transparent-80": "var(--color-dark-green-transparent-80)",
+   "--color-tertiary": "var(--color-slaye)",
+   "--color-error": "var(--color-red)",
+   "--font-size-step--2": "clamp(.64rem, .6169rem + .1026vw, .7035rem)",
+   "--font-size-step--1": "clamp(.8rem, .7499rem + .2226vw, .9377rem)",
+   "--font-size-step-0": "clamp(1rem, .9091rem + .404vw, 1.25rem)",
+   "--font-size-step-1": "clamp(1.25rem, 1.0986rem + .6727vw, 1.6663rem)",
+   "--font-size-step-2": "clamp(1.5625rem, 1.323rem + 1.0644vw, 2.2211rem)",
+   "--font-size-step-3": "clamp(1.9531rem, 1.5867rem + 1.6285vw, 2.9607rem)",
+   "--font-size-step-4": "clamp(2.4414rem, 1.894rem + 2.4327vw, 3.9467rem)",
+   "--font-size-step-5": "clamp(3.0518rem, 2.2484rem + 3.5703vw, 5.2609rem)",
+   "--space-size-3xs": "clamp(.25rem, .2273rem + .101vw, .3125rem)",
+   "--space-size-2xs": "clamp(.5rem, .4545rem + .202vw, .625rem)",
+   "--space-size-xs": "clamp(.75rem, .6818rem + .303vw, .9375rem)",
+   "--space-size-s": "clamp(1rem, .9091rem + .404vw, 1.25rem)",
+   "--space-size-m": "clamp(1.5rem, 1.3636rem + .6061vw, 1.875rem)",
+   "--space-size-l": "clamp(2rem, 1.8182rem + .8081vw, 2.5rem)",
+   "--space-size-xl": "clamp(3rem, 2.7273rem + 1.2121vw, 3.75rem)",
+   "--space-size-2xl": "clamp(4rem, 3.6364rem + 1.6162vw, 5rem)",
+   "--space-size-3xl": "clamp(6rem, 5.4545rem + 2.4242vw, 7.5rem)",
+   "--space-size-4xl": "clamp(8rem, 7.2727rem + 3.2323vw, 10rem)",
+   "--space-size-5xl": "clamp(12rem, 10.9091rem + 4.8485vw, 15rem)",
+   "--space-size-3xs-2xs": "clamp(.25rem, .1136rem + .6061vw, .625rem)",
+   "--space-size-2xs-xs": "clamp(.5rem, .3409rem + .7071vw, .9375rem)",
+   "--space-size-xs-s": "clamp(.75rem, .5682rem + .8081vw, 1.25rem)",
+   "--space-size-s-m": "clamp(1rem, .6818rem + 1.4141vw, 1.875rem)",
+   "--space-size-m-l": "clamp(1.5rem, 1.1364rem + 1.6162vw, 2.5rem)",
+   "--space-size-l-xl": "clamp(2rem, 1.3636rem + 2.8283vw, 3.75rem)",
+   "--space-size-xl-2xl": "clamp(3rem, 2.2727rem + 3.2323vw, 5rem)",
+   "--space-size-2xl-3xl": "clamp(4rem, 2.7273rem + 5.6566vw, 7.5rem)",
+   "--space-size-3xl-4xl": "clamp(6rem, 4.5455rem + 6.4646vw, 10rem)",
+   "--space-size-4xl-5xl": "clamp(8rem, 5.4545rem + 11.3131vw, 15rem)",
+   "--space-size-s-l": "clamp(1rem, .4545rem + 2.4242vw, 2.5rem)",
+   "--grid-viewport": "1350px",
+   "--grid-whole": "1290px",
+   "--grid-gutter": "var(--space-size-s-m)",
+   "--grid-padding": "var(--space-size-m)",
+   "--font-family-body": "\"PP Neue Montreal\"",
+   "--font-family-heading": "\"Josefin Sans\", \"Jost\", sans-serif",
+   "--transition-timing-function-1": "cubic-bezier(.33, 0, .11, 1)",
+   "--transition-timing-function-2": "cubic-bezier(1, 0, .47, .93)",
+   "--transition-timing-function-3": "cubic-bezier(.2, 2.5, .4, 1)",
+   "--transition-timing-function-4": "cubic-bezier(.1, .75, .25, 1)",
+   "--transition-timing-function-5": "cubic-bezier(.1, .25, .25, 1)",
+   "--transition-default-duration": ".5s",
+   "--transition-default-timing-function": "var(--transition-timing-function-1)"
+  },
+  "textColors": [
+   [
+    "rgb(3, 28, 20)",
+    111
+   ],
+   [
+    "rgb(221, 239, 222)",
+    65
+   ],
+   [
+    "rgba(221, 239, 222, 0.8)",
+    22
+   ],
+   [
+    "rgba(3, 28, 20, 0.7)",
+    17
+   ],
+   [
+    "rgba(221, 239, 222, 0.5)",
+    7
+   ],
+   [
+    "rgb(219, 192, 147)",
+    6
+   ],
+   [
+    "rgba(3, 28, 20, 0.8)",
+    5
+   ],
+   [
+    "rgb(119, 158, 145)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(221, 239, 222)",
+    58
+   ],
+   [
+    "rgb(3, 28, 20)",
+    19
+   ],
+   [
+    "rgba(221, 239, 222, 0.2)",
+    13
+   ],
+   [
+    "rgba(3, 28, 20, 0.5)",
+    5
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "PP Neue Montreal 400",
+    90
+   ],
+   [
+    "PP Neue Montreal 500",
+    82
+   ],
+   [
+    "Josefin Sans 500",
+    62
+   ]
+  ],
+  "fontSizes": [
+   [
+    "20px",
+    69
+   ],
+   [
+    "26.6608px",
+    41
+   ],
+   [
+    "15.0032px",
+    32
+   ],
+   [
+    "63.1472px",
+    28
+   ],
+   [
+    "35.5376px",
+    25
+   ],
+   [
+    "12px",
+    24
+   ],
+   [
+    "47.3712px",
+    9
+   ],
+   [
+    "26.66px",
+    6
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    26
+   ],
+   [
+    "5px",
+    6
+   ],
+   [
+    "40px",
+    3
+   ],
+   [
+    "10px",
+    2
+   ],
+   [
+    "60px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "LAVA dental studio – Dentistry that will make you smile",
+  "lang": "en",
+  "description": "LAVA dental studio — aesthetic dentistry in central Riga: veneers, Straumann and Neodent implants, All-on-X and comprehensive diagnostics.",
+  "h1": [
+   "Dentistry that will make you smile\nDentistry that will make you smile"
+  ],
+  "nav": [
+   "About us",
+   "Portfolio",
+   "Services",
+   "Team",
+   "Price list",
+   "FAQ",
+   "Contacts",
+   "lv",
+   "ru"
+  ]
+ },
+ "fontsLoaded": [
+  "PP Neue Montreal 400",
+  "PP Neue Montreal 500",
+  "Josefin Sans 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 89,
+  "canvas": 1,
+  "video": 5,
+  "libs": []
+ },
+ "pageHeight": 32807,
+ "mobilePageHeight": 26629,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,85 @@
+{
+ "id": "s0424",
+ "url": "http://zefs.website",
+ "capturedAt": "2026-12-11T05:36:27.644Z",
+ "finalUrl": "http://zefs.website/",
+ "tokens": {
+  "title": "Zef's Website",
+  "body": "rgb(255, 188, 216)",
+  "cssVars": {
+   "--mustard": "#FADE3C",
+   "--ketchup": "#FC3E48",
+   "--salmonPate": "#FFBCD8",
+   "--parmaViolets": "#BD9FCE",
+   "--kallesKaviar": "#FF8760",
+   "--squidInk": "#02031F",
+   "--mushroom": "#939DA7",
+   "--blueberry": "#8DB9E4",
+   "--vanillaIceCream": "#ECDCAB",
+   "--frozenPeas": "#46B160"
+  },
+  "textColors": [
+   [
+    "rgb(2, 3, 31)",
+    52
+   ]
+  ],
+  "backgrounds": [],
+  "fonts": [
+   [
+    "Lausanne-300 400",
+    52
+   ]
+  ],
+  "fontSizes": [
+   [
+    "20.16px",
+    14
+   ],
+   [
+    "66.24px",
+    14
+   ],
+   [
+    "144px",
+    8
+   ],
+   [
+    "25.92px",
+    8
+   ],
+   [
+    "34.56px",
+    4
+   ],
+   [
+    "14.4px",
+    4
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Zef's Website",
+  "lang": "en",
+  "description": "Zef Cherry-Kynaston — Portfolio of Lead Product Designer based in Copenhagen",
+  "h1": [
+   "Zef\nCherry\n-\nKynaston"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Lausanne-300 normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 23,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 1556,
+ "mobilePageHeight": 1559,
+ "mobileOverflowX": false
+}

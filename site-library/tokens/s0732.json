@@ -1,0 +1,99 @@
+{
+ "id": "s0732",
+ "url": "http://www.hipshops.com",
+ "capturedAt": "2026-12-11T05:43:03.387Z",
+ "finalUrl": "https://www.hipshops.com/",
+ "tokens": {
+  "title": "Under maintenance",
+  "body": "rgb(246, 244, 239)",
+  "cssVars": {
+   "--bg": "#f6f4ef",
+   "--card": "#ffffff",
+   "--text": "#1f2328",
+   "--muted": "#6b6f76",
+   "--accent": "#d97a3a",
+   "--ring": "rgba(217, 122, 58, 0.18)",
+   "--shadow": "0 20px 50px rgba(31, 35, 40, 0.08), 0 2px 6px rgba(31, 35, 40, 0.05)"
+  },
+  "textColors": [
+   [
+    "rgb(31, 35, 40)",
+    1
+   ],
+   [
+    "rgb(107, 111, 118)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(217, 122, 58)",
+    3
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgba(217, 122, 58, 0.18)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "-apple-system 700",
+    1
+   ],
+   [
+    "-apple-system 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "30.4px",
+    1
+   ],
+   [
+    "16.8px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    4
+   ],
+   [
+    "20px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(31, 35, 40, 0.08) 0px 20px 50px 0px, rgba(31, 35, 40, 0.05) 0px 2px 6px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Under maintenance",
+  "lang": "en",
+  "description": "",
+  "h1": [
+   "This site is under maintenance"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 5,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,151 @@
+{
+ "id": "s0457",
+ "url": "https://blok.so",
+ "capturedAt": "2026-12-11T05:37:17.267Z",
+ "finalUrl": "https://www.blok.so/",
+ "tokens": {
+  "title": "The #1 Screen Time Product | Blok",
+  "body": "rgb(248, 248, 248)",
+  "cssVars": {
+   "--background": "#f8f8f8",
+   "--foreground": "#141414",
+   "--text-secondary": "#737373",
+   "--surface": "#fff",
+   "--border": "#e2e2e2",
+   "--muted": "#f5f5f5"
+  },
+  "textColors": [
+   [
+    "rgb(82, 82, 82)",
+    136
+   ],
+   [
+    "rgb(20, 20, 20)",
+    14
+   ],
+   [
+    "rgb(115, 115, 115)",
+    13
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(196, 196, 196)",
+    2
+   ],
+   [
+    "rgb(153, 153, 153)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(245, 245, 245)",
+    136
+   ],
+   [
+    "rgb(255, 255, 255)",
+    7
+   ],
+   [
+    "rgb(20, 20, 20)",
+    5
+   ],
+   [
+    "rgb(248, 248, 248)",
+    1
+   ],
+   [
+    "rgb(226, 226, 226)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "SF Pro Display 500",
+    155
+   ],
+   [
+    "SF Pro Display 400",
+    11
+   ],
+   [
+    "SF Pro Display 600",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    138
+   ],
+   [
+    "14px",
+    15
+   ],
+   [
+    "16px",
+    10
+   ],
+   [
+    "15px",
+    3
+   ],
+   [
+    "48px",
+    1
+   ],
+   [
+    "22px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    139
+   ],
+   [
+    "3.35544e+07px",
+    13
+   ],
+   [
+    "20px",
+    3
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "The #1 Screen Time Product | Blok",
+  "lang": "en",
+  "description": "Blok is a physical keycard that blocks distracting apps on your phone — the #1 screen time product for people who want real friction, not another reminder.",
+  "h1": [
+   "Your attention is sacred. Let’s protect it."
+  ],
+  "nav": [
+   "About",
+   "Blog",
+   "Contact",
+   "Home",
+   "About",
+   "Blog",
+   "Email",
+   "X",
+   "Instagram"
+  ]
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 5,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 2136,
+ "mobilePageHeight": 2891,
+ "mobileOverflowX": false
+}

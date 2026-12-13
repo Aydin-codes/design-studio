@@ -1,0 +1,174 @@
+{
+ "id": "s0183",
+ "url": "https://www.noth.in",
+ "capturedAt": "2026-12-11T05:30:01.841Z",
+ "finalUrl": "https://www.noth.in/",
+ "tokens": {
+  "title": "Nothin' | Creative studio in Paris: branding, campaigns, events",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--white": "white",
+   "--black": "black",
+   "--color-neutral-300<deleted|variable-1d6890ef-448c-9061-c4bf-c4a137eac590>": "#e3e1de",
+   "--transparent": "#0000",
+   "--color-success<deleted|variable-9f54a720-69d3-aab8-4e89-4762934afb98>": "#0ba954"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    502
+   ],
+   [
+    "rgb(0, 0, 0)",
+    28
+   ],
+   [
+    "rgb(142, 142, 142)",
+    7
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    29
+   ],
+   [
+    "rgb(0, 0, 0)",
+    20
+   ],
+   [
+    "rgba(255, 255, 255, 0.5)",
+    6
+   ]
+  ],
+  "fonts": [
+   [
+    "Ppneuemontreal Book 400",
+    401
+   ],
+   [
+    "Ppneuemontreal 500",
+    62
+   ],
+   [
+    "Ppneuemontreal 700",
+    33
+   ],
+   [
+    "Ppneuemontreal 400",
+    31
+   ],
+   [
+    "IBM Plex Mono 500",
+    7
+   ],
+   [
+    "IBM Plex Mono 600",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16.2px",
+    423
+   ],
+   [
+    "10.8px",
+    38
+   ],
+   [
+    "14.4px",
+    15
+   ],
+   [
+    "22.5px",
+    14
+   ],
+   [
+    "12.6px",
+    14
+   ],
+   [
+    "27px",
+    11
+   ],
+   [
+    "14px",
+    9
+   ],
+   [
+    "72px",
+    6
+   ],
+   [
+    "18px",
+    4
+   ],
+   [
+    "36px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "3.6px",
+    11
+   ],
+   [
+    "90px",
+    6
+   ],
+   [
+    "50%",
+    6
+   ],
+   [
+    "100px",
+    5
+   ],
+   [
+    "10px",
+    3
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css?family=IBM+Plex+Mono:400"
+  ]
+ },
+ "meta": {
+  "title": "Nothin' | Creative studio in Paris: branding, campaigns, events",
+  "lang": "en",
+  "description": "Independent creative studio in Paris 11e. Brand identity from €7,500 excl. tax, websites, campaigns and events. FWA of the Day, Awwwards Site of the Day.",
+  "h1": [
+   "Creative studio in Paris"
+  ],
+  "nav": [
+   "WORKS",
+   "STUDIO",
+   "AWARDS",
+   "METHOD",
+   "CONTACT"
+  ]
+ },
+ "fontsLoaded": [
+  "Ppneuemontreal 500",
+  "Ppneuemontreal 400",
+  "Ppneuemontreal Book 400",
+  "Ppneuemontreal 700",
+  "IBM Plex Mono 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 4,
+  "libs": [
+   "gsap"
+  ]
+ },
+ "pageHeight": 12116,
+ "mobilePageHeight": 9992,
+ "mobileOverflowX": false
+}

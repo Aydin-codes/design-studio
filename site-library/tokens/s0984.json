@@ -1,0 +1,174 @@
+{
+ "id": "s0984",
+ "url": "https://www.terra-9.com",
+ "capturedAt": "2026-12-11T05:49:04.099Z",
+ "finalUrl": "https://www.hyper-dreams.com/",
+ "tokens": {
+  "title": "Hyper Dreams - Artist Bookings & Management Agency",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {
+   "--white": "white",
+   "--black": "black"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    154
+   ],
+   [
+    "rgb(119, 119, 119)",
+    138
+   ],
+   [
+    "rgb(221, 221, 221)",
+    26
+   ],
+   [
+    "rgb(153, 153, 153)",
+    23
+   ],
+   [
+    "rgb(21, 21, 21)",
+    23
+   ],
+   [
+    "rgb(240, 240, 240)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(10, 10, 10)",
+    46
+   ],
+   [
+    "rgb(20, 20, 20)",
+    46
+   ],
+   [
+    "rgb(240, 240, 240)",
+    23
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgb(232, 232, 232)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Cygnito Mono 400",
+    205
+   ],
+   [
+    "Helvetica Neue Bold 700",
+    116
+   ],
+   [
+    "Helvetica Neue Bold 400",
+    46
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    139
+   ],
+   [
+    "12px",
+    138
+   ],
+   [
+    "37.44px",
+    23
+   ],
+   [
+    "32px",
+    23
+   ],
+   [
+    "18px",
+    23
+   ],
+   [
+    "21px",
+    11
+   ],
+   [
+    "15px",
+    6
+   ],
+   [
+    "11px",
+    2
+   ],
+   [
+    "23px",
+    1
+   ],
+   [
+    "13px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    92
+   ],
+   [
+    "4px 4px 0px 0px",
+    23
+   ],
+   [
+    "0px 0px 4px 4px",
+    23
+   ],
+   [
+    "2px",
+    1
+   ],
+   [
+    "20px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css",
+   "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/brands.min.css",
+   "https://fonts.googleapis.com/css?family=Open+Sans"
+  ]
+ },
+ "meta": {
+  "title": "Hyper Dreams - Artist Bookings & Management Agency",
+  "lang": "en",
+  "description": "Hyper Dreams is an artist bookings and management agency, managing artists like Miss Bashful x DBBD, Clara Cuvé, Kalte Liebe and more...",
+  "h1": [
+   "ANTONYM",
+   "ANTONYM",
+   "BNZN"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Cygnito Mono 400",
+  "Helvetica Neue Bold 700",
+  "Open Sans 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 13,
+  "canvas": 1,
+  "video": 0,
+  "libs": [
+   "Lenis",
+   "anime"
+  ]
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,83 @@
+{
+ "id": "s1248",
+ "url": "https://festina.vc",
+ "capturedAt": "2026-12-11T05:56:07.212Z",
+ "finalUrl": "https://festina.vc/",
+ "tokens": {
+  "title": "Festina",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    6
+   ],
+   [
+    "rgb(153, 153, 153)",
+    4
+   ],
+   [
+    "rgb(102, 102, 102)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Suisse Intl Regular 400",
+    10
+   ],
+   [
+    "Spline Sans 600",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "24px",
+    8
+   ],
+   [
+    "16px",
+    2
+   ],
+   [
+    "19px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "100px",
+    6
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Festina",
+  "lang": "en",
+  "description": "The investment fund by Jorn van Dijk and Koen Bok from Framer.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Suisse Intl Regular normal",
+  "Spline Sans 600"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 2717,
+ "mobilePageHeight": 2582,
+ "mobileOverflowX": false
+}

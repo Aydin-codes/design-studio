@@ -1,0 +1,236 @@
+{
+ "id": "s0086",
+ "url": "https://layer9.com",
+ "capturedAt": "2026-12-11T05:27:09.442Z",
+ "finalUrl": "https://layer9.com/",
+ "tokens": {
+  "title": "Layer 9 — The AI Operating System for ISPs",
+  "body": "rgb(9, 9, 9)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgba(255, 255, 255, 0.55)",
+    63
+   ],
+   [
+    "rgb(255, 255, 255)",
+    54
+   ],
+   [
+    "rgba(255, 255, 255, 0.75)",
+    24
+   ],
+   [
+    "rgb(154, 160, 166)",
+    21
+   ],
+   [
+    "rgb(190, 108, 243)",
+    19
+   ],
+   [
+    "rgba(255, 255, 255, 0.88)",
+    18
+   ],
+   [
+    "rgba(255, 255, 255, 0.8)",
+    18
+   ],
+   [
+    "rgba(255, 255, 255, 0.7)",
+    15
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(11, 11, 12)",
+    54
+   ],
+   [
+    "rgba(255, 255, 255, 0.03)",
+    15
+   ],
+   [
+    "rgb(255, 96, 46)",
+    11
+   ],
+   [
+    "rgb(37, 37, 38)",
+    11
+   ],
+   [
+    "rgba(255, 255, 255, 0.02)",
+    11
+   ],
+   [
+    "rgba(255, 255, 255, 0.08)",
+    8
+   ],
+   [
+    "rgba(255, 255, 255, 0.07)",
+    7
+   ],
+   [
+    "rgb(16, 17, 18)",
+    7
+   ]
+  ],
+  "fonts": [
+   [
+    "ui-monospace 400",
+    176
+   ],
+   [
+    "body 400",
+    90
+   ],
+   [
+    "head 350",
+    23
+   ],
+   [
+    "body 500",
+    23
+   ],
+   [
+    "Arial 400",
+    8
+   ],
+   [
+    "body 700",
+    7
+   ],
+   [
+    "ui-monospace 600",
+    4
+   ],
+   [
+    "head 500",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "8.5px",
+    36
+   ],
+   [
+    "8px",
+    32
+   ],
+   [
+    "10px",
+    29
+   ],
+   [
+    "11px",
+    28
+   ],
+   [
+    "9.5px",
+    27
+   ],
+   [
+    "10.5px",
+    26
+   ],
+   [
+    "13px",
+    20
+   ],
+   [
+    "11.5px",
+    16
+   ],
+   [
+    "15px",
+    14
+   ],
+   [
+    "14px",
+    13
+   ]
+  ],
+  "radii": [
+   [
+    "12%",
+    54
+   ],
+   [
+    "999px",
+    24
+   ],
+   [
+    "3px",
+    23
+   ],
+   [
+    "8px",
+    17
+   ],
+   [
+    "50%",
+    15
+   ],
+   [
+    "9px",
+    13
+   ],
+   [
+    "12px",
+    7
+   ],
+   [
+    "6px",
+    5
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.55) 0px 10px 26px 0px",
+    45
+   ],
+   [
+    "rgba(0, 0, 0, 0.5) 0px 10px 26px 0px",
+    9
+   ],
+   [
+    "rgba(0, 0, 0, 0.7) 0px 40px 120px 0px",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.05) 0px 0px 0px 1px, rgba(255, 255, 255, 0.09) 0px 0px 36px 0px, rgba(255, 255, 255, 0.04) 0px 0px 90px 0px, rgba(0, 0, 0, 0.55) 0px 18px 50px 0px",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.45) 0px 0px 20px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Layer 9 — The AI Operating System for ISPs",
+  "lang": "en",
+  "description": "Layer 9 is the AI operating system for ISPs — connect your systems, command your outcomes.",
+  "h1": [
+   "The AI Operating System for Your ISP."
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "head 350",
+  "body 400",
+  "body 500",
+  "body Fallback normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 87,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 7885,
+ "mobilePageHeight": 7984,
+ "mobileOverflowX": false
+}

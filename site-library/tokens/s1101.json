@@ -1,0 +1,208 @@
+{
+ "id": "s1101",
+ "url": "https://ethelcoppieters.com",
+ "capturedAt": "2026-12-11T05:51:53.109Z",
+ "finalUrl": "https://ethelcoppieters.com/",
+ "tokens": {
+  "title": "Ethel Coppieters — Painter",
+  "body": "rgb(209, 206, 193)",
+  "cssVars": {
+   "--space-w": "1.5rem",
+   "--space-h": "var(--space-w)",
+   "--header": "6.875rem",
+   "--black": "#000",
+   "--white": "#fff",
+   "--lightgray": "#f7f7f7",
+   "--gallery-khaki": "#d1cec1",
+   "--gallery-zoom-close-border": "#ffffff73",
+   "--gallery-zoom-close-bg": "#ffffff47",
+   "--gallery-zoom-close-bg-strong": "#ffffff8c",
+   "--gallery-zoom-close-bg-active": "#ffffff6b",
+   "--gallery-zoom-close-border-active": "#ffffffa6",
+   "--gallery-zoom-close-blur": "10px",
+   "--header-ink": "#474742",
+   "--about-bg": "#ececec",
+   "--about-ink": "var(--black)",
+   "--header-scrim-wipe": ".7s",
+   "--c": "var(--black)",
+   "--bg": "var(--black)",
+   "--font-stack-sans": "\"Apfel Grotezk\", -apple-system, BlinkMacSystemFont, \"avenir next\", avenir, \"segoe ui\", \"helvetica neue\", helvetica, Cantarell, Ubuntu, roboto, noto, arial, sans-serif",
+   "--font-stack-display": "\"TRJN DaVinci\", \"Iowan Old Style\", \"Apple Garamond\", Baskerville, \"Times New Roman\", \"Droid Serif\", Times, \"Source Serif Pro\", serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+   "--font-sans": "var(--font-stack-sans)",
+   "--font-default": "var(--font-sans)",
+   "--font-about": "var(--font-sans)",
+   "--font-display": "var(--font-stack-display)",
+   "--font-weight-regular": "400",
+   "--font-weight-mittel": "500",
+   "--font-weight-satt": "700",
+   "--tracking-default": ".04em",
+   "--type-body": "1rem",
+   "--type-body-tight": "var(--type-body)",
+   "--type-body-sm": ".875rem",
+   "--type-contact-value": "var(--type-body-sm)",
+   "--type-body-xs": ".8125rem",
+   "--type-title": "clamp(1.0625rem, 1.6vw, 1.25rem)",
+   "--type-nav": ".875rem",
+   "--type-ui": "var(--type-nav)",
+   "--type-counter": "var(--type-nav)",
+   "--type-input": "var(--type-nav)",
+   "--type-label": ".75rem",
+   "--type-label-strong": "var(--type-label)",
+   "--type-meta": "var(--type-label)",
+   "--type-cv": "var(--type-label)",
+   "--type-cv-detail": "var(--type-label)",
+   "--type-meta-sm": ".6875rem",
+   "--type-note": "var(--type-meta-sm)",
+   "--type-date": ".8125rem",
+   "--type-link": "var(--type-date)",
+   "--type-caption": "clamp(.65rem, 1vw, .78rem)",
+   "--type-logo": "1.25rem",
+   "--type-display-hero": "7vw",
+   "--type-display-page": "clamp(2.25rem, 5vw, 3rem)",
+   "--type-display-card": "clamp(1.75rem, 3.2vw, 2.5rem)",
+   "--type-display-lead": "1.5rem",
+   "--type-display-confirm": "1.75rem",
+   "--type-display-menu": "clamp(2.4rem, 11vw, 3.15rem)",
+   "--type-display-gallery": "clamp(1.75rem, 4vw, 3rem)",
+   "--about-portrait": "26.25rem",
+   "--about-bio": "21.75rem",
+   "--news-date-col": "10.5rem",
+   "--news-body": "35rem",
+   "--news-thumb-h": "5.5rem",
+   "--news-thumb-hover-h": "7rem",
+   "--contact-wrap": "26.25rem",
+   "--contact-key-col": "6rem",
+   "--exhibitions-meta": "27.5rem",
+   "--swiper-theme-color": "#007aff",
+   "--swiper-navigation-size": "44px"
+  },
+  "textColors": [
+   [
+    "rgb(17, 17, 17)",
+    9
+   ],
+   [
+    "rgb(71, 71, 66)",
+    9
+   ],
+   [
+    "rgb(0, 0, 0)",
+    6
+   ],
+   [
+    "rgb(20, 20, 20)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(209, 206, 193)",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.28)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "TRJN DaVinci 400",
+    12
+   ],
+   [
+    "Apfel Grotezk 500",
+    12
+   ],
+   [
+    "Apfel Grotezk 400",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    9
+   ],
+   [
+    "50.4px",
+    5
+   ],
+   [
+    "20px",
+    4
+   ],
+   [
+    "11px",
+    3
+   ],
+   [
+    "16px",
+    2
+   ],
+   [
+    "48px",
+    1
+   ],
+   [
+    "51px",
+    1
+   ],
+   [
+    "55.5px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    45
+   ],
+   [
+    "1584px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Ethel Coppieters — Painter",
+  "lang": "en-US",
+  "description": "Paintings by Ethel Coppieters. Browse the index of works, exhibitions, and news.",
+  "h1": [
+   "Ethel Coppieters"
+  ],
+  "nav": [
+   "Ethel Coppieters",
+   "INDEX",
+   "EXHIBITIONS",
+   "NEWS",
+   "ABOUT",
+   "CONTACT",
+   "Index",
+   "Exhibitions",
+   "News",
+   "About",
+   "Contact"
+  ]
+ },
+ "fontsLoaded": [
+  "Apfel Grotezk 400",
+  "Apfel Grotezk 500",
+  "TRJN DaVinci 400",
+  "TRJN DaVinci 400 italic"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

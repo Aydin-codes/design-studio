@@ -1,0 +1,96 @@
+{
+ "id": "s0231",
+ "url": "https://wearetwoo.com",
+ "capturedAt": "2026-12-11T05:31:33.977Z",
+ "finalUrl": "https://wearetwoo.com/",
+ "tokens": {
+  "title": "Twoo®",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(128, 128, 128)",
+    19
+   ],
+   [
+    "rgb(255, 255, 255)",
+    8
+   ],
+   [
+    "rgb(0, 0, 0)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    8
+   ],
+   [
+    "rgb(255, 255, 255)",
+    5
+   ],
+   [
+    "rgb(244, 244, 244)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Untitled 400",
+    33
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    20
+   ],
+   [
+    "24px",
+    8
+   ],
+   [
+    "72px",
+    3
+   ],
+   [
+    "48px",
+    1
+   ],
+   [
+    "20px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "10px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Twoo®",
+  "lang": "",
+  "description": "Smart craft for digital products and services.",
+  "h1": [
+   "We are a design studio based in Barcelona, working worldwide."
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Untitled 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 905,
+ "mobilePageHeight": 5431,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,81 @@
+{
+ "id": "s0408",
+ "url": "https://www.iconwerk.com",
+ "capturedAt": "2026-12-11T05:36:11.140Z",
+ "finalUrl": "https://www.iconwerk.com/",
+ "tokens": {
+  "title": "iconwerk",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    14
+   ]
+  ],
+  "backgrounds": [],
+  "fonts": [
+   [
+    "__Graphik_5 400",
+    8
+   ],
+   [
+    "__Graphik_5 600",
+    5
+   ],
+   [
+    "__iconwerkdings_5 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "22px",
+    5
+   ],
+   [
+    "24px",
+    3
+   ],
+   [
+    "21px",
+    3
+   ],
+   [
+    "16px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "28px",
+    64
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://www.iconwerk.com/MyFontsWebfontsKit-light.css"
+  ]
+ },
+ "meta": {
+  "title": "iconwerk",
+  "lang": "en-US",
+  "description": "Custom icon design for your next project. See the iconwerk portfolio:",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "__Graphik_5 600",
+  "__Graphik_5 400",
+  "__iconwerkdings_5 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 8411,
+ "mobilePageHeight": 8427,
+ "mobileOverflowX": false
+}

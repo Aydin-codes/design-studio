@@ -1,0 +1,236 @@
+{
+ "id": "s0075",
+ "url": "https://factory.ai",
+ "capturedAt": "2026-12-11T05:26:54.406Z",
+ "finalUrl": "https://factory.com/",
+ "tokens": {
+  "title": "Factory | Agent-Native Software Development",
+  "body": "rgb(249, 249, 249)",
+  "cssVars": {
+   "--radius": ".375rem",
+   "--font-pixel": "\"Geist Pixel Square\",ui-monospace,monospace",
+   "--accent-100": "#ef6f2e",
+   "--accent-200": "#ee6018",
+   "--accent-300": "#d15010",
+   "--dark-base-primary": "#020202",
+   "--dark-base-secondary": "#101010",
+   "--light-base-primary": "#eee",
+   "--light-base-secondary": "#fafafa",
+   "--surface-sunken": "#ebebeb",
+   "--surface-page": "#f9f9f9",
+   "--surface-raised": "#fff",
+   "--surface-menu": "#f4f1ef",
+   "--neutral-100": "#d6d3d2",
+   "--neutral-200": "#ccc9c7",
+   "--neutral-300": "#b8b3b0",
+   "--neutral-400": "#a49d9a",
+   "--neutral-500": "#8a8380",
+   "--neutral-600": "#5c5855",
+   "--neutral-700": "#4d4947",
+   "--neutral-800": "#3d3a39",
+   "--neutral-900": "#2e2c2b",
+   "--neutral-1000": "#1f1d1c",
+   "--content-column": "1440px",
+   "--content-gutter": "1rem"
+  },
+  "textColors": [
+   [
+    "rgb(2, 2, 2)",
+    94
+   ],
+   [
+    "rgb(138, 131, 128)",
+    53
+   ],
+   [
+    "rgb(92, 88, 85)",
+    31
+   ],
+   [
+    "rgb(61, 58, 57)",
+    11
+   ],
+   [
+    "rgb(238, 238, 238)",
+    8
+   ],
+   [
+    "rgb(249, 249, 249)",
+    5
+   ],
+   [
+    "rgb(3, 2, 2)",
+    1
+   ],
+   [
+    "rgb(4, 3, 2)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(249, 249, 249)",
+    6
+   ],
+   [
+    "rgb(16, 16, 16)",
+    5
+   ],
+   [
+    "rgb(235, 235, 235)",
+    3
+   ],
+   [
+    "rgb(244, 241, 239)",
+    1
+   ],
+   [
+    "rgb(2, 2, 2)",
+    1
+   ],
+   [
+    "",
+    1
+   ],
+   [
+    "rgb(138, 131, 128)",
+    1
+   ],
+   [
+    "oklab(0 0 0 / 0.6)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Geist 400",
+    125
+   ],
+   [
+    "Geist Mono 400",
+    72
+   ],
+   [
+    "Geist 500",
+    30
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    49
+   ],
+   [
+    "14px",
+    36
+   ],
+   [
+    "44px",
+    35
+   ],
+   [
+    "18.6883px",
+    31
+   ],
+   [
+    "60.48px",
+    30
+   ],
+   [
+    "10px",
+    18
+   ],
+   [
+    "12px",
+    15
+   ],
+   [
+    "24px",
+    8
+   ],
+   [
+    "36px",
+    4
+   ],
+   [
+    "28px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "3px",
+    14
+   ],
+   [
+    "3.35544e+07px",
+    2
+   ],
+   [
+    "10px",
+    2
+   ],
+   [
+    "3px 0px 0px 3px",
+    1
+   ],
+   [
+    "0px 3px 3px 0px",
+    1
+   ],
+   [
+    "8px",
+    1
+   ],
+   [
+    "",
+    1
+   ],
+   [
+    "12px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Factory | Agent-Native Software Development",
+  "lang": "en",
+  "description": "Build faster with AI coding agents. Factory Droids automate coding, testing, and deployment for startups and enterprises.",
+  "h1": [
+   "AI CODING AGENTS\nFOR THE ENTERPRISE"
+  ],
+  "nav": [
+   "Factory",
+   "CUSTOMERS",
+   "PRICING",
+   "BLOG",
+   "Factory",
+   "SIGN IN",
+   "BOOK DEMO",
+   "DOWNLOAD"
+  ]
+ },
+ "fontsLoaded": [
+  "Geist Pixel Square 400",
+  "Geist 100 900",
+  "Geist Fallback normal",
+  "Geist Mono 100 900",
+  "Geist Mono Fallback normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 11,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 9493,
+ "mobilePageHeight": 12481,
+ "mobileOverflowX": false
+}

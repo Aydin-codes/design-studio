@@ -1,0 +1,389 @@
+{
+ "id": "s0722",
+ "url": "https://sour.gg",
+ "capturedAt": "2026-12-11T05:42:47.299Z",
+ "finalUrl": "https://sour.gg/",
+ "tokens": {
+  "title": "SourBoys Sour Candy",
+  "body": "rgb(23, 11, 4)",
+  "cssVars": {
+   "--cursor": "url('//sour.gg/cdn/shop/t/96/assets/cursor_cursor.png?v=15227887996912761181796350985') 6 6, auto",
+   "--pointer": "url('//sour.gg/cdn/shop/t/96/assets/cursor_pointer.png?v=119349732729825007731796350985') 6 6, auto",
+   "--text": "url('//sour.gg/cdn/shop/t/96/assets/cursor_zalk_text.png?v=131838951872313840221796350985') 6 6, auto",
+   "--noise": "url('//sour.gg/cdn/shop/t/96/assets/noise.webp?v=47311824921046651351796350985')",
+   "--paper_mask": "url('//sour.gg/cdn/shop/t/96/assets/paper_mask.webp?v=116525509340325358041796350985')",
+   "--paper_mask_flip": "url('//sour.gg/cdn/shop/t/96/assets/paper_mask_flip.webp?v=183917870701082934081796350986')",
+   "--paper_mask_left": "url('//sour.gg/cdn/shop/t/96/assets/paper_mask_left.webp?v=148396242578106405091796350986')",
+   "--paper_mask_right": "url('//sour.gg/cdn/shop/t/96/assets/paper_mask_right.webp?v=134592350703245690091796350985')",
+   "--big_noise": "url('//sour.gg/cdn/shop/t/96/assets/big_noise.svg?v=91523410095203016301796350986')",
+   "--ribbon_border": "url('//sour.gg/cdn/shop/t/96/assets/ribbon_border.svg?v=123639514905297662881796350985')",
+   "--ribbon_side": "url('//sour.gg/cdn/shop/t/96/assets/ribbon_side.svg?v=183792514414912081161796350985')",
+   "--button_border": "url('//sour.gg/cdn/shop/t/96/assets/button_border.svg?v=103193624182289547411796350986')",
+   "--button_side": "url('//sour.gg/cdn/shop/t/96/assets/button_side.svg?v=181046504843579680211796350986')",
+   "--divider_1": "url('//sour.gg/cdn/shop/t/96/assets/divider_1.svg?v=72842569106691739631796350985')",
+   "--divider_2": "url('//sour.gg/cdn/shop/t/96/assets/divider_2.svg?v=79053518826766894261796350985')",
+   "--icon_search": "url('//sour.gg/cdn/shop/t/96/assets/icon-search.svg?v=2477398668620147441796350985')",
+   "--pin": "url('//sour.gg/cdn/shop/t/96/assets/pin.webp?v=75898675623209402721796350986')",
+   "--pin_hover": "url('//sour.gg/cdn/shop/t/96/assets/pin_hover.webp?v=80721600714581910151796350985')",
+   "--sparks": "url('//sour.gg/cdn/shop/t/96/assets/sparks.webp?v=166388773656720745641796350985')",
+   "--gold-top": "#ffe9a3",
+   "--gold-mid": "#f4c542",
+   "--gold-deep": "#d99a1e",
+   "--zone-yellow": "#f4d35e",
+   "--zone-red": "#e0442b",
+   "--quickview": "url('//sour.gg/cdn/shop/t/96/assets/quickview.webp?v=133371750426287421071796350985')",
+   "--jdgm_star": "url('//sour.gg/cdn/shop/t/96/assets/star.webp?v=121514189409625130381796350985')",
+   "--jdgm_star_half": "url('//sour.gg/cdn/shop/t/96/assets/star_half.webp?v=57718872533455564441796350985')",
+   "--jdgm_star_empty": "url('//sour.gg/cdn/shop/t/96/assets/star_empty.webp?v=95408551349079053191796350985')",
+   "--zalk_chat_hero": "url('//sour.gg/cdn/shop/t/96/assets/zalk_chat_hero.webp?v=154347223235986224931796350985')",
+   "--zalk_chat_icon": "url('//sour.gg/cdn/shop/t/96/assets/zalk_chat_icon.webp?v=80593612725105351571796350985')",
+   "--jdgm_corner_decoration": "url('//sour.gg/cdn/shop/t/96/assets/corner_decoration.svg?v=130989749456035260611796350986')",
+   "--jdgm_corner_decoration_mobile": "url('//sour.gg/cdn/shop/t/96/assets/corner_decoration_mobile.svg?v=136681222005798305961796350985')",
+   "--corner_decoration": "url('//sour.gg/cdn/shop/t/96/assets/corner_decoration.svg?v=130989749456035260611796350986')",
+   "--corner_decoration_inside": "url('//sour.gg/cdn/shop/t/96/assets/corner_decoration_inside.svg?v=82023892320005766281796350986')",
+   "--corner_decoration_diamonds": "url('//sour.gg/cdn/shop/t/96/assets/corner_decoration_diamonds.svg?v=38693071898193757181796350986')",
+   "--minus": "url('//sour.gg/cdn/shop/t/96/assets/minus.webp?v=169315889361074949501796350985')",
+   "--chevron": "url('//sour.gg/cdn/shop/t/96/assets/chevron.webp?v=114741617882444850861796350986')",
+   "--plus": "url('//sour.gg/cdn/shop/t/96/assets/plus.webp?v=91446037159439247521796350985')",
+   "--sour_level_mask": "url('//sour.gg/cdn/shop/t/96/assets/sour_level_mask.png?v=148387427411293056691796350985')",
+   "--font-primary--family": "\"Young Serif\", serif",
+   "--font-primary--style": "normal",
+   "--font-primary--weight": "400",
+   "--font-secondary--family": "\"Averia Serif Libre\", serif",
+   "--font-display--family": "\"Inkcantation BB\", var(--font-primary--family)",
+   "--page-width": "1440px",
+   "--page-margin": "10px",
+   "--style-border-radius-inputs": "4px",
+   "--header-height": "144.78px",
+   "--spring-easing": "linear(0, .0018, .0069 1.15%, .026 2.3%, .0637, .1135 5.18%, .2229 7.78%, .5977 15.84%, .7014, .7904, .8641, .9228, .9676 28.8%, 1.0032 31.68%, 1.0225, 1.0352 36.29%, 1.0431 38.88%, 1.046 42.05%, 1.0448 44.35%, 1.0407 47.23%, 1.0118 61.63%, 1.0025 69.41%, .9981 80.35%, .9992 99.94%)",
+   "--pad-x-xs": "10px",
+   "--pad-y-xs": "8px",
+   "--pad-x-sm": "15px",
+   "--pad-y-sm": "10px",
+   "--pad-md": "30px",
+   "--pad-sm": "20px",
+   "--pad-x-md": "30px",
+   "--pad-y-md": "20px",
+   "--pad": "40px",
+   "--brown-b50": "#f3ecea",
+   "--brown-b75": "#ccb2a8",
+   "--brown-b100": "#b79385",
+   "--brown-b200": "#976450",
+   "--brown-b300": "#82442c",
+   "--brown-b400": "#5b301f",
+   "--brown-b500": "#4f291b",
+   "--scroll-s50": "#fefcf7",
+   "--scroll-s75": "#fbf3de",
+   "--scroll-s100": "#faeed1",
+   "--scroll-s200": "#f8e7bd",
+   "--scroll-s300": "#f6e2af",
+   "--scroll-s400": "#ac9e7a",
+   "--scroll-s500": "#968a6b",
+   "--green-g50": "#f4ffec",
+   "--green-g75": "#d4ffb0",
+   "--green-g100": "#c2ff90",
+   "--green-g200": "#a7ff60",
+   "--green-g300": "#95ff3f",
+   "--green-g400": "#68b32c",
+   "--green-g500": "#5b9c26",
+   "--purple-p50": "#f7ebfe",
+   "--purple-p75": "#ddadfa",
+   "--purple-p100": "#cf8cf9",
+   "--purple-p200": "#ba5af6",
+   "--purple-p300": "#ac38f4",
+   "--purple-p400": "#7827ab",
+   "--purple-p500": "#692295",
+   "--grey-g0": "#fff",
+   "--grey-g10": "#fafafb",
+   "--grey-g20": "#f5f6f7",
+   "--grey-g30": "#ebedef",
+   "--grey-g40": "#dfe1e5",
+   "--grey-g50": "#c2c6cd",
+   "--grey-g60": "#b3b8c1",
+   "--grey-g70": "#a7adb7",
+   "--grey-g80": "#999fab",
+   "--grey-g90": "#8a929f",
+   "--grey-g100": "#7b8493",
+   "--grey-g200": "#6d7687",
+   "--grey-g300": "#5e697b",
+   "--grey-g400": "#525d71",
+   "--grey-g500": "#434f65",
+   "--grey-g600": "#37445b",
+   "--grey-g700": "#26344d",
+   "--grey-g800": "#172641",
+   "--grey-g900": "#0b1b37",
+   "--green-g800": "#295b00",
+   "--orange-o500": "#956722",
+   "--orange-o400": "#ab7627",
+   "--orange-o200": "#f6b85a",
+   "--orange-o100": "#f9cd8c",
+   "--green-o50": "#fef6eb",
+   "--orange-o75": "#fadcad",
+   "--orange-o300": "#f4a938",
+   "--orange-o50": "#fef6eb",
+   "--brown-b800": "#32150a",
+   "--color-background": "#000",
+   "--color-foreground": "var(--scroll-s200)",
+   "--fs-h1": "34px",
+   "--fs-h2": "30px",
+   "--fs-h3": "25px",
+   "--fs-h4": "18px",
+   "--fs-h5": "18px",
+   "--fs-body": "16px",
+   "--fs-display": "32px",
+   "--fs-huge": "68px",
+   "--fs-title": "24px",
+   "--fs-badge": "12px",
+   "--fs-11": "11px",
+   "--fs-12": "12px",
+   "--fs-13": "13px",
+   "--fs-14": "14px",
+   "--fs-15": "15px",
+   "--fs-16": "16px",
+   "--fs-18": "18px",
+   "--fs-20": "20px",
+   "--fs-22": "22px",
+   "--fs-32": "32px",
+   "--section-padding": "58px",
+   "--sourup-panel": "linear-gradient(135deg, #3a1462 0%, #5b1f9c 55%, #7a2ec9 100%)",
+   "--jdgm-primary-color": "#FBF1D4",
+   "--jdgm-secondary-color": "rgba(251,241,212,0.1)",
+   "--jdgm-star-color": "#E94560",
+   "--jdgm-write-review-text-color": "white",
+   "--jdgm-write-review-bg-color": "#FBF1D4",
+   "--jdgm-paginate-color": "#FBF1D4",
+   "--jdgm-border-radius": "0",
+   "--jdgm-reviewer-name-color": "#FBF1D4",
+   "--shopify-chat-bg-color": "#FFFFFF",
+   "--shopify-chat-text-color": "#000000",
+   "--shopify-chat-accent-bg-color": "#000000",
+   "--shopify-chat-accent-text-color": "#FFFFFF",
+   "--shopify-chat-activator-offset": "20px",
+   "--shopify-chat-activator-font-size": "16px",
+   "--shopify-chat-border-radius": "16px"
+  },
+  "textColors": [
+   [
+    "rgb(50, 21, 10)",
+    416
+   ],
+   [
+    "rgb(130, 68, 44)",
+    197
+   ],
+   [
+    "rgb(248, 231, 189)",
+    124
+   ],
+   [
+    "rgb(250, 238, 209)",
+    20
+   ],
+   [
+    "rgb(91, 48, 31)",
+    11
+   ],
+   [
+    "rgb(151, 100, 80)",
+    2
+   ],
+   [
+    "rgb(244, 211, 94)",
+    1
+   ],
+   [
+    "rgb(149, 255, 63)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(248, 231, 189)",
+    48
+   ],
+   [
+    "rgb(79, 41, 27)",
+    28
+   ],
+   [
+    "rgb(130, 68, 44)",
+    3
+   ],
+   [
+    "rgb(91, 48, 31)",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.35)",
+    2
+   ],
+   [
+    "rgb(250, 238, 209)",
+    2
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Averia Serif Libre 400",
+    374
+   ],
+   [
+    "Averia Serif Libre 700",
+    143
+   ],
+   [
+    "Young Serif 400",
+    129
+   ],
+   [
+    "Young Serif 700",
+    111
+   ],
+   [
+    "Inkcantation BB 700",
+    13
+   ],
+   [
+    "Young Serif 600",
+    2
+   ],
+   [
+    "Averia Serif Libre 600",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    248
+   ],
+   [
+    "18px",
+    224
+   ],
+   [
+    "17px",
+    61
+   ],
+   [
+    "11px",
+    60
+   ],
+   [
+    "16px",
+    52
+   ],
+   [
+    "15px",
+    27
+   ],
+   [
+    "30px",
+    24
+   ],
+   [
+    "13px",
+    23
+   ],
+   [
+    "25px",
+    19
+   ],
+   [
+    "20px",
+    5
+   ]
+  ],
+  "radii": [
+   [
+    "30px",
+    28
+   ],
+   [
+    "4px",
+    7
+   ],
+   [
+    "100px",
+    7
+   ],
+   [
+    "50%",
+    5
+   ],
+   [
+    "40px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(50, 21, 10, 0.55) 0px 0px 0px 1px inset",
+    36
+   ],
+   [
+    "rgb(244, 169, 56) 0px 0px 0px 2px",
+    7
+   ],
+   [
+    "rgb(248, 231, 189) 0px 0px 0px 1px",
+    4
+   ],
+   [
+    "rgb(50, 21, 10) 0px 0px 0px 2px",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0.45) 0px 4px 8px 0px",
+    2
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.shopifycdn.com/",
+   "https://sour.gg/cdn/fonts/young_serif/youngserif_n4.a042bb0202bdd4098a941bb9e72b8d5dc38d566f.woff2"
+  ]
+ },
+ "meta": {
+  "title": "SourBoys Sour Candy",
+  "lang": "en",
+  "description": "Sour Gummies, Belts & More, Plant-Based, Made with Dyes from Natural Sources, less sugar than leading brands. 4.7★ from 2,000,000+ bags sold. NO RED 40!",
+  "h1": [
+   "Real fruit sour gummies. New flavors every month."
+  ],
+  "nav": [
+   "Sour Gummies",
+   "Sour Belts!",
+   "Bundles!",
+   "Sour Powder!",
+   "Build A Box",
+   "Starter Bundle",
+   "Lore",
+   "About Us",
+   "Artists",
+   "Log in / Create account",
+   "Manage my subscription",
+   "Shop all 34 flavors\n›",
+   "New here? Try a mix\n›",
+   "Build your own box\n›"
+  ]
+ },
+ "fontsLoaded": [
+  "Young Serif 400",
+  "Averia Serif Libre 300 italic",
+  "Averia Serif Libre 400",
+  "Averia Serif Libre 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 63,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 9467,
+ "mobilePageHeight": 9139,
+ "mobileOverflowX": false
+}

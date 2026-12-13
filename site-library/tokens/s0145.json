@@ -1,0 +1,247 @@
+{
+ "id": "s0145",
+ "url": "https://www.conductor.build",
+ "capturedAt": "2026-12-11T05:28:39.445Z",
+ "finalUrl": "https://www.conductor.build/",
+ "tokens": {
+  "title": "Conductor - Run a team of coding agents in the cloud",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--fd-sidebar-drawer-offset": "100%",
+   "--background": "#fff",
+   "--foreground": "#2c2826",
+   "--muted": "#fafaf9",
+   "--muted-foreground": "#756f6c",
+   "--border": "#eae8e6",
+   "--primary": "#413030",
+   "--primary-foreground": "#f3f2f1",
+   "--secondary": "#fafaf9",
+   "--secondary-foreground": "#2c2826",
+   "--highlight": "#faf7f5",
+   "--highlight-foreground": "#594545",
+   "--positive": "#16a249",
+   "--radius": ".5rem",
+   "--site-content-width": "56.25rem",
+   "--tip-secondary": "#f8f7f6",
+   "--tip-secondary-border": "#f3ece7",
+   "--tip-muted": "#7d5e59",
+   "--docs-table-shell": "#fdfcfc",
+   "--docs-table-header": "#f8f7f6",
+   "--docs-table-border": "#e3e0de",
+   "--docs-callout-surface": "#f9f7f6",
+   "--docs-callout-border": "#ece4df",
+   "--docs-callout-content": "#2c2826",
+   "--docs-callout-accent": "#6e5149",
+   "--docs-asset-max-height": "24rem",
+   "--docs-asset-frame-max-width": "46rem",
+   "--docs-asset-frame-radius": "1.25rem",
+   "--docs-asset-frame-padding": ".5rem",
+   "--marketing-font-sans": "var(--font-geist-sans-source,ui-sans-serif), system-ui, sans-serif",
+   "--marketing-font-mono": "ui-monospace, SFMono-Regular, \"SF Mono\", Menlo, Consolas, \"Liberation Mono\", monospace",
+   "--product-font-geist-sans": "var(--font-geist-sans-source,Geist), -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+   "--product-font-geist-mono": "var(--font-geist-mono-source,\"Geist Mono\"), Menlo, Monaco, \"Courier New\", monospace",
+   "--product-font-ia-writer-mono": "var(--font-ia-writer-mono-source,\"iA Writer Mono\"), \"iA Writer Mono\", Menlo, Monaco, \"Courier New\", monospace",
+   "--font-geist-sans": "var(--product-font-geist-sans)",
+   "--font-geist-mono": "var(--product-font-geist-mono)",
+   "--font-ia-writer-mono": "var(--product-font-ia-writer-mono)",
+   "--font-sans": "var(--marketing-font-sans)",
+   "--font-mono": "var(--marketing-font-mono)"
+  },
+  "textColors": [
+   [
+    "rgb(44, 40, 38)",
+    48
+   ],
+   [
+    "rgb(117, 111, 108)",
+    41
+   ],
+   [
+    "rgb(255, 255, 255)",
+    8
+   ],
+   [
+    "oklab(0.280438 0.00463071 0.00521801 / 0.7)",
+    3
+   ],
+   [
+    "oklab(0.999994 0.0000455677 0.0000200868 / 0.6)",
+    3
+   ],
+   [
+    "rgb(125, 94, 89)",
+    3
+   ],
+   [
+    "rgb(89, 69, 69)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    19
+   ],
+   [
+    "rgb(44, 40, 38)",
+    5
+   ],
+   [
+    "lab(70.5521 -66.5147 45.8073)",
+    5
+   ],
+   [
+    "rgb(117, 111, 108)",
+    5
+   ],
+   [
+    "rgb(250, 250, 249)",
+    3
+   ],
+   [
+    "rgb(248, 247, 246)",
+    3
+   ],
+   [
+    "rgb(22, 162, 73)",
+    1
+   ],
+   [
+    "lab(63.7053 60.745 31.3109)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "ui-sans-serif 400",
+    58
+   ],
+   [
+    "ui-sans-serif 600",
+    20
+   ],
+   [
+    "ui-sans-serif 500",
+    16
+   ],
+   [
+    "ui-monospace 400",
+    12
+   ],
+   [
+    "ui-sans-serif 700",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    50
+   ],
+   [
+    "12px",
+    22
+   ],
+   [
+    "24px",
+    14
+   ],
+   [
+    "16px",
+    8
+   ],
+   [
+    "10px",
+    7
+   ],
+   [
+    "36px",
+    3
+   ],
+   [
+    "8px",
+    3
+   ],
+   [
+    "15px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    30
+   ],
+   [
+    "6px",
+    12
+   ],
+   [
+    "8px",
+    5
+   ],
+   [
+    "12px",
+    5
+   ],
+   [
+    "3px",
+    4
+   ],
+   [
+    "2px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(255, 255, 255) 0px 0px 0px 2px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0 0 0 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.1) 0px 2px 4px -2px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.28) 0px 0px 0px 0.5px inset",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.1) 0px 4px 6px -4px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Conductor - Run a team of coding agents in the cloud",
+  "lang": "en",
+  "description": "Run coding agents in isolated cloud sandboxes with Conductor Cloud.",
+  "h1": [
+   "Run a team of coding agents\non your Mac."
+  ],
+  "nav": [
+   "Changelog",
+   "Docs",
+   "Sign in"
+  ]
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 38,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 6579,
+ "mobilePageHeight": 5618,
+ "mobileOverflowX": false
+}

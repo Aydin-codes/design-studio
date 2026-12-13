@@ -1,0 +1,58 @@
+{
+ "id": "s1105",
+ "url": "http://ma-ad.ch",
+ "capturedAt": "2026-12-11T05:51:57.860Z",
+ "finalUrl": "http://ma-ad.ch/",
+ "tokens": {
+  "title": "MAAD",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 255)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [],
+  "fonts": [
+   [
+    "Tomatis 700",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "68.1526px",
+    3
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "MAAD",
+  "lang": "en",
+  "description": "",
+  "h1": [
+   "ECAL's Master Art Direction evolved into two master programmes in Photography and Type Design."
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Tomatis 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

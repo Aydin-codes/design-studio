@@ -1,0 +1,182 @@
+{
+ "id": "s0858",
+ "url": "https://kelvin.8b.com",
+ "capturedAt": "2026-12-11T05:46:10.129Z",
+ "finalUrl": "https://kelvin.8b.com/",
+ "tokens": {
+  "title": "Kelvin — three nights of music, filmed in heat",
+  "body": "rgb(241, 237, 228)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(17, 13, 25)",
+    80
+   ],
+   [
+    "rgb(241, 237, 228)",
+    47
+   ],
+   [
+    "rgb(188, 182, 198)",
+    32
+   ],
+   [
+    "rgb(91, 86, 100)",
+    20
+   ],
+   [
+    "rgba(0, 0, 0, 0)",
+    18
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(241, 237, 228)",
+    26
+   ],
+   [
+    "rgb(17, 13, 25)",
+    19
+   ],
+   [
+    "rgb(45, 24, 168)",
+    19
+   ]
+  ],
+  "fonts": [
+   [
+    "Hubot Sans 650",
+    57
+   ],
+   [
+    "Hubot Sans 300",
+    34
+   ],
+   [
+    "Hubot Sans 400",
+    29
+   ],
+   [
+    "Hubot Sans 600",
+    24
+   ],
+   [
+    "Hubot Sans 800",
+    15
+   ],
+   [
+    "Hubot Sans 550",
+    15
+   ],
+   [
+    "Hubot Sans 450",
+    8
+   ],
+   [
+    "Kalnia 200",
+    8
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    57
+   ],
+   [
+    "17px",
+    52
+   ],
+   [
+    "564.01px",
+    18
+   ],
+   [
+    "20.88px",
+    8
+   ],
+   [
+    "13px",
+    6
+   ],
+   [
+    "27.36px",
+    6
+   ],
+   [
+    "20.8px",
+    6
+   ],
+   [
+    "15px",
+    5
+   ],
+   [
+    "80px",
+    5
+   ],
+   [
+    "92.16px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "color(srgb 0.0666667 0.0509804 0.0980392 / 0.55) 0px 22px 44px -22px",
+    10
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.gstatic.com/",
+   "https://fonts.gstatic.com/s/hubotsans/v5/pe0rMIiULYxOvxVLbVwhEtCaBg.woff2",
+   "https://fonts.gstatic.com/s/kalnia/v6/11hqGpPCwUbbYwZZP0RBuDY62BQZhgnOytM_sLzi-TFWAW_illxWEtY.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Kelvin — three nights of music, filmed in heat",
+  "lang": "en",
+  "description": "Kelvin is a three-night music festival filmed through thermal cameras and projected back into a former power station in Rotterdam. 23–25 July 2027.",
+  "h1": [
+   "Kelvin\nK\nE\nL\nV\nI\nN"
+  ],
+  "nav": [
+   "Lineup",
+   "Nights",
+   "Archive",
+   "Visit",
+   "PASSES",
+   "Lineup",
+   "Nights",
+   "Archive",
+   "Passes",
+   "Visit",
+   "Lineup",
+   "Three nights",
+   "Passes",
+   "Questions"
+  ]
+ },
+ "fontsLoaded": [
+  "Hubot Sans 300 800",
+  "Kalnia 200",
+  "Kelvin Narrow normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 4,
+  "canvas": 0,
+  "video": 0,
+  "libs": [
+   "gsap",
+   "Lenis",
+   "ScrollTrigger"
+  ]
+ },
+ "pageHeight": 17000,
+ "mobilePageHeight": 17968,
+ "mobileOverflowX": false
+}

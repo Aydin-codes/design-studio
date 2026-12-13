@@ -1,0 +1,172 @@
+{
+ "id": "s0103",
+ "url": "https://cogito.md",
+ "capturedAt": "2026-12-11T05:27:35.293Z",
+ "finalUrl": "https://cogito.md/",
+ "tokens": {
+  "title": "Cogito: Beautiful, Native Markdown Editor for Mac",
+  "body": "rgb(253, 252, 251)",
+  "cssVars": {
+   "--lightningcss-light": "initial",
+   "--lightningcss-dark": "",
+   "--canvas": "#fdfcfb",
+   "--panel": "#ffffffc7",
+   "--ink": "#1c1c1c",
+   "--ink-strong": "#0a0a0a",
+   "--ink-soft": "#5c5c5c",
+   "--ink-muted": "#858585",
+   "--accent": "#c45d2c",
+   "--accent-vivid": "#d9621a",
+   "--accent-hover": "#a84e24",
+   "--rule": "#0000000f",
+   "--rule-strong": "#00000026",
+   "--focus": "#0006",
+   "--shadow-window": "0 28px 80px -34px #00000029, 0 14px 32px -24px #00000024"
+  },
+  "textColors": [
+   [
+    "rgb(92, 92, 92)",
+    38
+   ],
+   [
+    "rgb(28, 28, 28)",
+    12
+   ],
+   [
+    "rgb(10, 10, 10)",
+    11
+   ],
+   [
+    "rgb(217, 98, 26)",
+    8
+   ],
+   [
+    "rgb(196, 93, 44)",
+    7
+   ],
+   [
+    "rgb(253, 252, 251)",
+    2
+   ],
+   [
+    "rgb(133, 133, 133)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(28, 28, 28)",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.06)",
+    1
+   ],
+   [
+    "rgb(253, 252, 251)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "SF Pro Text 400",
+    47
+   ],
+   [
+    "SF Pro Text 700",
+    12
+   ],
+   [
+    "SF Mono 600",
+    8
+   ],
+   [
+    "SF Mono 400",
+    7
+   ],
+   [
+    "SF Pro Text 500",
+    4
+   ],
+   [
+    "SF Mono 500",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    33
+   ],
+   [
+    "16px",
+    27
+   ],
+   [
+    "12px",
+    12
+   ],
+   [
+    "11.52px",
+    7
+   ]
+  ],
+  "radii": [
+   [
+    "16px",
+    14
+   ],
+   [
+    "3.35544e+07px",
+    7
+   ],
+   [
+    "6px",
+    1
+   ],
+   [
+    "12px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.15) 0px 0px 0px 0.5px inset",
+    7
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.1) 0px 1px 2px -1px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Cogito: Beautiful, Native Markdown Editor for Mac",
+  "lang": "en",
+  "description": "Minimal, fast, and Mac-native. Built for reading, editing, and browsing Markdown files without friction. Download the free public beta.",
+  "h1": [
+   "A quiet, beautiful, native app for your (and your agents’) Markdown files."
+  ],
+  "nav": [
+   "Cogito",
+   "Release notes",
+   "Help",
+   "Download"
+  ]
+ },
+ "fontsLoaded": [
+  "Geist 100 900",
+  "Geist Fallback normal",
+  "Geist Mono 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 6150,
+ "mobilePageHeight": 6311,
+ "mobileOverflowX": false
+}

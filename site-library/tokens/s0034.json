@@ -1,0 +1,163 @@
+{
+ "id": "s0034",
+ "url": "https://mainframe.app",
+ "capturedAt": "2026-12-11T05:25:05.490Z",
+ "finalUrl": "https://mainframe.app/",
+ "tokens": {
+  "title": "Mainframe",
+  "body": "lab(100 0 0)",
+  "cssVars": {
+   "--radius": ".625rem",
+   "--context-menu-row-height": "28px",
+   "--context-menu-row-horizontal-padding": "10px",
+   "--context-menu-row-radius": "6px",
+   "--light-chrome-border-opacity": "6%",
+   "--rounded-square-button-size": "28px",
+   "--chat-tab-mask-0-stop-offset": "0px",
+   "--chat-tab-mask-100-stop-offset": "24px",
+   "--chat-tab-mask-hover-offset": "12px",
+   "--chat-history-menu-max-width": "256px",
+   "--chat-tab-reveal-start-y": "-6px",
+   "--chat-tab-reveal-fade-height": "6px",
+   "--chat-tab-divider-height": "14px",
+   "--chat-composer-shadow-y": "4px",
+   "--chat-composer-shadow-blur": "10px",
+   "--chat-composer-shadow-opacity": "4%",
+   "--floating-surface-shadow-y": "4px",
+   "--floating-surface-shadow-blur": "16px",
+   "--floating-surface-shadow-opacity": "16%",
+   "--chat-card-radius": ".75rem",
+   "--chat-card-padding-x": "1rem",
+   "--chat-card-icon-inset": ".875rem",
+   "--chat-card-padding-y": ".5rem",
+   "--chat-card-button-inset": ".625rem",
+   "--chat-card-button-radius": ".875rem",
+   "--image-border": "var(--border)",
+   "--button-press-shrink": "1",
+   "--button-press-in-duration": ".25s",
+   "--button-press-in-easing": "linear(0, .5577, .8874, .9758, .9952, .9991, 1, 1)",
+   "--button-press-duration": ".3s",
+   "--button-press-easing": "linear(0, .3542, .7113, .8874, .9591, .9858, .9952, .9984, .9995, 1)",
+   "--button-foreground": "rgb(from var(--icon-label-color) r g b / var(--button-foreground-opacity))",
+   "--shadow-border": "0 0 0 1px #0000000f",
+   "--button-shadow": "none",
+   "--chat-composer-ring": "0 0 0 1px rgb(from var(--chat-composer-border) r g b / var(--chat-composer-border-opacity))",
+   "--chat-composer-surface-shadow": "var(--chat-composer-ring), 0 var(--chat-composer-shadow-y) calc(var(--chat-composer-shadow-blur) * 2) rgb(0 0 0/var(--chat-composer-shadow-opacity))",
+   "--pull-request-open": "#34c759",
+   "--pull-request-open-label": "#1f8a3b",
+   "--pull-request-merged": "#8656da",
+   "--pull-request-closed": "#ff3b30",
+   "--pull-request-open-rest": "14%",
+   "--pull-request-open-hover": "16%",
+   "--pull-request-merged-rest": "7%",
+   "--pull-request-merged-hover": "10.5%",
+   "--pull-request-closed-rest": "7%",
+   "--pull-request-closed-hover": "10.5%",
+   "--chrome-opacity": "96%",
+   "--app-window-background": "var(--chrome-background)",
+   "--floating-surface-background": "var(--sidebar)",
+   "--canvas-sidebar-background": "#fdfdfd",
+   "--app-header-divider": "var(--panel-edge)",
+   "--app-header-background": "#fafafaf5",
+   "--panel-edge": "rgb(0 0 0/var(--light-chrome-border-opacity,10%))",
+   "--panel-edge-hover": "rgb(0 0 0/calc(var(--light-chrome-border-opacity,10%) + 6%))",
+   "--panel-edge-width": "1px",
+   "--canvas-inset": "6px",
+   "--canvas-radius": "10px",
+   "--canvas-gap-left": "var(--canvas-inset)",
+   "--canvas-border-color": "#0000000a",
+   "--font-weight-normal": "420",
+   "--window-controls-inset": "calc(min(env(titlebar-area-x,0px), 1px) * 90)"
+  },
+  "textColors": [
+   [
+    "rgba(0, 0, 0, 0.56)",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0.34)",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.85)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(230, 233, 239)",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.9)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "timelessSans 500",
+    5
+   ],
+   [
+    "timelessSans 420",
+    4
+   ],
+   [
+    "timelessSans 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15px",
+    9
+   ],
+   [
+    "32px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "999px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.2) 0px 0px 1px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Mainframe",
+  "lang": "en",
+  "description": "",
+  "h1": [
+   "Design in your codebase\nwith your agents and team."
+  ],
+  "nav": [
+   "Privacy",
+   "Terms",
+   "Follow"
+  ]
+ },
+ "fontsLoaded": [
+  "timelessSans 300 800"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 1446,
+ "mobilePageHeight": 851,
+ "mobileOverflowX": false
+}

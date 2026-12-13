@@ -1,0 +1,91 @@
+{
+ "id": "s0463",
+ "url": "https://jacobfrederiksen.com",
+ "capturedAt": "2026-12-11T05:37:22.436Z",
+ "finalUrl": "https://jacobfrederiksen.com/",
+ "tokens": {
+  "title": "Jacob Frederiksen — Creative Frontend Feveloper",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(3, 0, 7)",
+    38
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(245, 216, 186)",
+    3
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(3, 0, 7)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "foundersGrotesk 400",
+    22
+   ],
+   [
+    "foundersGrotesk 300",
+    18
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15.84px",
+    22
+   ],
+   [
+    "92.7274px",
+    14
+   ],
+   [
+    "51.2582px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "9999px",
+    4
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Jacob Frederiksen — Creative Frontend Feveloper",
+  "lang": "en",
+  "description": "Freelance creative frontend developer currently based in Denmark, working with agencies, companies and people all over the world, creating rich experiences using the basic building blocks of the www. More than 6+ years of experiences.",
+  "h1": [
+   "CREATIVE FRONTEND\nDEVELOPMENT"
+  ],
+  "nav": [
+   "GET IN TOUCH"
+  ]
+ },
+ "fontsLoaded": [
+  "foundersGrotesk 400",
+  "foundersGrotesk 300"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 3431,
+ "mobileOverflowX": false
+}

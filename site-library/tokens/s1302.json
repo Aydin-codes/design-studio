@@ -1,0 +1,233 @@
+{
+ "id": "s1302",
+ "url": "https://hartregie.nl",
+ "capturedAt": "2026-12-11T05:57:20.291Z",
+ "finalUrl": "https://hartregie.nl/",
+ "tokens": {
+  "title": "Home",
+  "body": "rgb(233, 241, 241)",
+  "cssVars": {
+   "--size-1": "8",
+   "--size-2": "16",
+   "--size-3": "24",
+   "--size-4": "32",
+   "--size-5": "40",
+   "--size-6": "48",
+   "--size-7": "56",
+   "--size-8": "64",
+   "--size-9": "72",
+   "--size-10": "80",
+   "--size-11": "88",
+   "--size-12": "96",
+   "--size-13": "104",
+   "--size-14": "112",
+   "--size-15": "120",
+   "--size-16": "128",
+   "--size-17": "136",
+   "--size-18": "144",
+   "--size-19": "152",
+   "--size-20": "160",
+   "--size-21": "168",
+   "--size-22": "176",
+   "--size-23": "184",
+   "--size-24": "192",
+   "--svh": "100svh",
+   "--available-height": "var(--small-viewport-height,var(--svh))",
+   "--padding-small": "var(--size-2)",
+   "--padding-medium": "var(--size-3)",
+   "--padding-large": "var(--size-6)",
+   "--padding-extra-large": "var(--size-12)",
+   "--color-comp-green": "#01a098",
+   "--color-dark-green": "#004d49",
+   "--color-female-heart-bg": "#ebceb9",
+   "--color-light-green": "#05d893",
+   "--color-mid-green": "#068466",
+   "--color-body-text-green": "#002a28",
+   "--color-subtle-grey": "#e9f1f1",
+   "--color-white": "#fff",
+   "--color-error": "red",
+   "--color-focus-outline": "#addfff",
+   "--z-index-navigation": "10",
+   "--navigation-height": "var(--size-8)"
+  },
+  "textColors": [
+   [
+    "rgb(0, 77, 73)",
+    59
+   ],
+   [
+    "rgb(5, 216, 147)",
+    34
+   ],
+   [
+    "rgb(0, 42, 40)",
+    33
+   ],
+   [
+    "rgb(255, 255, 255)",
+    21
+   ],
+   [
+    "rgb(6, 132, 102)",
+    8
+   ],
+   [
+    "rgb(233, 241, 241)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    15
+   ],
+   [
+    "rgb(5, 216, 147)",
+    14
+   ],
+   [
+    "rgb(224, 223, 224)",
+    7
+   ],
+   [
+    "color(srgb 1 1 1 / 0.12)",
+    6
+   ],
+   [
+    "rgb(0, 77, 73)",
+    5
+   ],
+   [
+    "rgb(235, 206, 185)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "__fontOkine_2c84ce 400",
+    81
+   ],
+   [
+    "__Roboto_5423b9 400",
+    31
+   ],
+   [
+    "__Roboto_5423b9 300",
+    19
+   ],
+   [
+    "__fontOkine_2c84ce 500",
+    6
+   ],
+   [
+    "__fontOkine_2c84ce 300",
+    6
+   ],
+   [
+    "__Roboto_5423b9 100",
+    6
+   ],
+   [
+    "__Roboto_5423b9 500",
+    5
+   ],
+   [
+    "__Roboto_5423b9 700",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    39
+   ],
+   [
+    "24px",
+    32
+   ],
+   [
+    "32px",
+    22
+   ],
+   [
+    "80px",
+    21
+   ],
+   [
+    "64px",
+    14
+   ],
+   [
+    "18px",
+    9
+   ],
+   [
+    "40px",
+    9
+   ],
+   [
+    "400px",
+    7
+   ],
+   [
+    "56px",
+    3
+   ],
+   [
+    "96px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "24px",
+    29
+   ],
+   [
+    "16px",
+    9
+   ],
+   [
+    "2px",
+    5
+   ],
+   [
+    "32px",
+    5
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Home",
+  "lang": "nl",
+  "description": "Een nieuwe kijk op hartgezondheid",
+  "h1": [
+   "Je Hart In Regie,\nJe Leven In Balans",
+   "Behandeling:",
+   "Uitkomsten:"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "__fontOkine_2c84ce 300",
+  "__fontOkine_2c84ce 400",
+  "__fontOkine_2c84ce 500",
+  "__Roboto_5423b9 100",
+  "__Roboto_5423b9 300",
+  "__Roboto_5423b9 400",
+  "__Roboto_5423b9 500",
+  "__Roboto_5423b9 700",
+  "__Roboto_Fallback_5423b9 normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 34,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 22583,
+ "mobilePageHeight": 23049,
+ "mobileOverflowX": false
+}

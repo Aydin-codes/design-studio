@@ -1,0 +1,117 @@
+{
+ "id": "s1060",
+ "url": "https://bayport.com.au",
+ "capturedAt": "2026-12-11T05:50:44.876Z",
+ "finalUrl": "https://bayport.com.au/",
+ "tokens": {
+  "title": "Bayport Group",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    70
+   ],
+   [
+    "rgb(188, 191, 191)",
+    34
+   ],
+   [
+    "rgb(51, 51, 51)",
+    17
+   ],
+   [
+    "rgb(0, 0, 255)",
+    7
+   ],
+   [
+    "rgba(0, 0, 0, 0.75)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(188, 191, 191)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Gordita 400",
+    116
+   ],
+   [
+    "Gordita 700",
+    7
+   ],
+   [
+    "Helvetica Neue 400",
+    7
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    62
+   ],
+   [
+    "15px",
+    50
+   ],
+   [
+    "20px",
+    7
+   ],
+   [
+    "40px",
+    7
+   ],
+   [
+    "25px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    5
+   ],
+   [
+    "3px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Bayport Group",
+  "lang": "en",
+  "description": "Bayport offers full-service property development, construction and landscaping. We envisage and build quality projects for longevity and strategic success.",
+  "h1": [
+   "Bayport offers full-service property development, construction and landscaping. We envisage and build quality projects for longevity and strategic success.",
+   "Explore our projects",
+   "Featured Project"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Gordita normal",
+  "Gordita bold"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 2,
+  "libs": [
+   "THREE"
+  ]
+ },
+ "pageHeight": 5110,
+ "mobilePageHeight": 4260,
+ "mobileOverflowX": false
+}

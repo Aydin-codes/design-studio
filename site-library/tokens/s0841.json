@@ -1,0 +1,63 @@
+{
+ "id": "s0841",
+ "url": "http://typographysummerschool.org",
+ "capturedAt": "2026-12-11T05:45:49.568Z",
+ "finalUrl": "https://typographysummerschool.org/",
+ "tokens": {
+  "title": "Typography Summer School 2026 | Home",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    21
+   ]
+  ],
+  "backgrounds": [],
+  "fonts": [
+   [
+    "Arial 400",
+    21
+   ]
+  ],
+  "fontSizes": [
+   [
+    "46.8px",
+    21
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Typography Summer School 2026 | Home",
+  "lang": "en",
+  "description": "Typography Summer School is a meeting place for graduates of graphic design, wanting to bridge the gap between student and professional and learn more about typography. The school brings together leading practitioners and participants to study, exchange ideas, and investigate the discipline.",
+  "h1": [
+   "Typography Summer School 2026\nAbout"
+  ],
+  "nav": [
+   "Programme",
+   "Teaching",
+   "Location",
+   "Fees",
+   "Apply",
+   "Program",
+   "Teaching",
+   "Location",
+   "Fees",
+   "Apply"
+  ]
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 921,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

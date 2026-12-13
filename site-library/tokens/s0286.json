@@ -1,0 +1,221 @@
+{
+ "id": "s0286",
+ "url": "https://killianherzer.com",
+ "capturedAt": "2026-12-11T05:32:55.044Z",
+ "finalUrl": "https://killianherzer.com/",
+ "tokens": {
+  "title": "Killian Herzer - Développeur Fullstack Interactif",
+  "body": "rgb(5, 5, 5)",
+  "cssVars": {
+   "--foreground-rgb": "224,224,224",
+   "--bg-color": "#050505",
+   "--text-color": "#e0e0e0",
+   "--accent-red": "#ff2a2a"
+  },
+  "textColors": [
+   [
+    "rgb(255, 42, 42)",
+    141
+   ],
+   [
+    "rgb(224, 224, 224)",
+    130
+   ],
+   [
+    "rgb(255, 255, 255)",
+    116
+   ],
+   [
+    "rgb(102, 102, 102)",
+    36
+   ],
+   [
+    "rgb(68, 68, 68)",
+    27
+   ],
+   [
+    "rgb(187, 187, 187)",
+    19
+   ],
+   [
+    "rgb(136, 136, 136)",
+    13
+   ],
+   [
+    "rgb(204, 204, 204)",
+    5
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 42, 42)",
+    92
+   ],
+   [
+    "rgb(2, 2, 2)",
+    40
+   ],
+   [
+    "rgba(0, 0, 0, 0.3)",
+    19
+   ],
+   [
+    "rgba(0, 0, 0, 0.75)",
+    8
+   ],
+   [
+    "rgb(0, 0, 0)",
+    7
+   ],
+   [
+    "rgba(255, 42, 42, 0.1)",
+    6
+   ],
+   [
+    "rgba(255, 42, 42, 0.03)",
+    6
+   ],
+   [
+    "rgba(10, 10, 10, 0.9)",
+    5
+   ]
+  ],
+  "fonts": [
+   [
+    "Rethink Sans 400",
+    293
+   ],
+   [
+    "Inter 400",
+    80
+   ],
+   [
+    "Playfair Display 400",
+    51
+   ],
+   [
+    "Inter 700",
+    47
+   ],
+   [
+    "Rethink Sans 700",
+    16
+   ],
+   [
+    "Playfair Display 700",
+    2
+   ],
+   [
+    "Playfair Display 900",
+    2
+   ],
+   [
+    "Rethink Sans 600",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "9.6px",
+    133
+   ],
+   [
+    "16px",
+    122
+   ],
+   [
+    "10.4px",
+    54
+   ],
+   [
+    "40px",
+    41
+   ],
+   [
+    "13.6px",
+    28
+   ],
+   [
+    "11.2px",
+    18
+   ],
+   [
+    "12.8px",
+    17
+   ],
+   [
+    "12px",
+    17
+   ],
+   [
+    "14.4px",
+    13
+   ],
+   [
+    "19.2px",
+    12
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    52
+   ],
+   [
+    "3.35544e+07px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(255, 42, 42) 0px 0px 15px 0px",
+    42
+   ],
+   [
+    "rgba(0, 0, 0, 0.5) 0px 10px 30px 0px",
+    3
+   ],
+   [
+    "rgba(255, 42, 42, 0.1) 0px 0px 10px 0px",
+    3
+   ],
+   [
+    "rgb(255, 42, 42) 0px 0px 8px 0px",
+    2
+   ],
+   [
+    "rgba(255, 42, 42, 0.2) 0px 0px 5px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Killian Herzer - Développeur Fullstack Interactif",
+  "lang": "fr",
+  "description": "Portfolio de Killian Herzer, développeur fullstack interactif, spécialiste de la rigueur back-end et interactivité front-end.",
+  "h1": [
+   "KILLIAN HERZER - Développeur Fullstack et Creative Technologist à Annecy",
+   "KILLIAN\nHERZER"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Playfair Display 400",
+  "Playfair Display 700",
+  "Rethink Sans 400",
+  "Rethink Sans 600",
+  "Rethink Sans 700",
+  "Inter 400",
+  "Inter 800"
+ ],
+ "motionHints": {
+  "runningAnimations": 42,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 4669,
+ "mobilePageHeight": 5499,
+ "mobileOverflowX": false
+}

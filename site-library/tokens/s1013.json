@@ -1,0 +1,99 @@
+{
+ "id": "s1013",
+ "url": "https://www.vennstudiola.com",
+ "capturedAt": "2026-12-11T05:49:43.339Z",
+ "finalUrl": "https://vennstudiola.com/",
+ "tokens": {
+  "title": "Venn Studio- Architecture, Interior Design, and Custom Furniture in Los Angeles",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--color-text": "#3f3831",
+   "--color-background-rgb": "247,248,245",
+   "--color-background": "rgb(var(--color-background-rgb))",
+   "--color-light": "var(--color-background)",
+   "--color-muted": "#a9a8a6",
+   "--color-error": "#ee2c33",
+   "--color-white": "#fffffe",
+   "--transition-color-timing": "0.2s ease",
+   "--transition-opacity": "opacity var(--transition-color-timing)",
+   "--transition-color": "color var(--transition-color-timing)",
+   "--transition-border-color": "border-color var(--transition-color-timing)",
+   "--transition-background-color": "background-color var(--transition-color-timing)",
+   "--easing": "all var(--transition-color-timing)",
+   "--1hv": "1vh",
+   "--100vh": "100vh",
+   "--gutter": "10px",
+   "--grid-gap": "calc(var(--gutter) * 2)",
+   "--block-margin-l": "180px",
+   "--block-margin": "80px",
+   "--header-height": "50px",
+   "--footer-height": "50px",
+   "--footer-height-mob": "140px",
+   "--page-bottom-padding": "240px",
+   "--mobile-content-inset": "calc(var(--grid-gap) + ((1 / 12) * 100%))",
+   "--card-scale-time": "0.4s"
+  },
+  "textColors": [
+   [
+    "rgb(63, 56, 49)",
+    171
+   ],
+   [
+    "rgb(247, 248, 245)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(247, 248, 245)",
+    3
+   ],
+   [
+    "rgba(247, 248, 245, 0.96)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "BrutGrotesqueBook 400",
+    176
+   ],
+   [
+    "BrutGrotesqueBook 350",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    177
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Venn Studio- Architecture, Interior Design, and Custom Furniture in Los Angeles",
+  "lang": "en",
+  "description": "Venn Studio Los Angeles offers a unique luxury approach to custom residential architecture, interior design, and commercial spaces. ",
+  "h1": [],
+  "nav": [
+   "Journal",
+   "About",
+   "Contact"
+  ]
+ },
+ "fontsLoaded": [
+  "BrutGrotesqueBook 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 29650,
+ "mobilePageHeight": 27812,
+ "mobileOverflowX": false
+}

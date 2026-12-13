@@ -1,0 +1,107 @@
+{
+ "id": "s0505",
+ "url": "https://svgdoodles.com",
+ "capturedAt": "2026-12-11T05:38:25.659Z",
+ "finalUrl": "https://svgdoodles.com/",
+ "tokens": {
+  "title": "SVG Doodles – Free, editable SVGs to spice up your designs",
+  "body": "oklch(0.985 0.012 95)",
+  "cssVars": {
+   "--radius": ".625rem",
+   "--background": "oklch(98.5% .012 95)",
+   "--foreground": "oklch(18.5% .02 270)",
+   "--popover": "oklch(100% 0 0)",
+   "--popover-foreground": "oklch(18.5% .02 270)",
+   "--primary": "oklch(18.5% .02 270)",
+   "--primary-foreground": "oklch(98.5% .012 95)",
+   "--secondary": "oklch(94.5% .018 95)",
+   "--secondary-foreground": "oklch(18.5% .02 270)",
+   "--muted": "oklch(94.5% .015 95)",
+   "--muted-foreground": "oklch(50% .02 270)",
+   "--accent": "oklch(94.5% .018 95)",
+   "--accent-foreground": "oklch(18.5% .02 270)",
+   "--destructive": "oklch(57.7% .245 27.325)",
+   "--destructive-foreground": "oklch(57.7% .245 27.325)",
+   "--border": "oklch(88.5% .015 95)",
+   "--input": "oklch(88.5% .015 95)",
+   "--ring": "oklch(55% .21 262)",
+   "--doodle-1": "oklch(55% .21 262)",
+   "--doodle-2": "oklch(70% .19 45)",
+   "--doodle-3": "oklch(64% .24 355)",
+   "--doodle-4": "oklch(62% .17 150)",
+   "--doodle-5": "oklch(55% .25 295)",
+   "--overlay": "oklch(0% 0 0)",
+   "--card": "oklch(100% 0 0)",
+   "--card-foreground": "oklch(18.5% .02 270)",
+   "--chart-1": "oklch(87% 0 0)",
+   "--chart-2": "oklch(55.6% 0 0)",
+   "--chart-3": "oklch(43.9% 0 0)",
+   "--chart-4": "oklch(37.1% 0 0)",
+   "--chart-5": "oklch(26.9% 0 0)",
+   "--sidebar": "oklch(98.5% 0 0)",
+   "--sidebar-foreground": "oklch(14.5% 0 0)",
+   "--sidebar-primary": "oklch(20.5% 0 0)",
+   "--sidebar-primary-foreground": "oklch(98.5% 0 0)",
+   "--sidebar-accent": "oklch(97% 0 0)",
+   "--sidebar-accent-foreground": "oklch(20.5% 0 0)",
+   "--sidebar-border": "oklch(92.2% 0 0)",
+   "--sidebar-ring": "oklch(70.8% 0 0)"
+  },
+  "textColors": [
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.4)",
+    4
+   ],
+   [
+    "oklch(0.185 0.02 270)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(10, 10, 15)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Geist Variable 400",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    4
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "SVG Doodles – Free, editable SVGs to spice up your designs",
+  "lang": "en",
+  "description": "Browse a curated collection of free, customizable SVG doodles and icons to use in your websites, apps, slides, and prints.",
+  "h1": [
+   "217 hand-drawn SVG doodles to make your designs less boring"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Geist Variable 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

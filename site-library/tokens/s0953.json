@@ -1,0 +1,83 @@
+{
+ "id": "s0953",
+ "url": "http://cyclemon.com",
+ "capturedAt": "2026-12-11T05:48:19.895Z",
+ "finalUrl": "https://cyclemon.com/",
+ "tokens": {
+  "title": "Cyclemon / Experiment",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(254, 197, 109)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgb(244, 208, 173)",
+    1
+   ],
+   [
+    "rgb(177, 222, 237)",
+    1
+   ],
+   [
+    "rgb(247, 156, 193)",
+    1
+   ],
+   [
+    "rgb(171, 231, 244)",
+    1
+   ],
+   [
+    "rgb(248, 213, 184)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Lucida Grande 100",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "9.5px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Cyclemon / Experiment",
+  "lang": "",
+  "description": "Cyclemon / Experiment",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 21240,
+ "mobilePageHeight": 16880,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,114 @@
+{
+ "id": "s0534",
+ "url": "https://www.ajournalon.co",
+ "capturedAt": "2026-12-11T05:39:01.355Z",
+ "finalUrl": "https://www.ajournalon.co/",
+ "tokens": {
+  "title": "A Journal On Devotion",
+  "body": "rgb(246, 246, 244)",
+  "cssVars": {
+   "--form-fg": "var(--color-white)",
+   "--form-bg": "var(--color-ink)",
+   "--form-muted-bg": "#31313180",
+   "--hero-unit": "min(1vw,1.788svh)"
+  },
+  "textColors": [
+   [
+    "rgb(2, 1, 2)",
+    31
+   ],
+   [
+    "rgb(255, 255, 255)",
+    3
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.5)",
+    3
+   ],
+   [
+    "oklab(0.999994 0.0000455677 0.0000200868 / 0.7)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(15, 15, 15)",
+    3
+   ],
+   [
+    "color(srgb 0.192157 0.192157 0.192157 / 0.5)",
+    1
+   ],
+   [
+    "rgb(2, 1, 2)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Tid 400",
+    29
+   ],
+   [
+    "Pitch Sans 600",
+    8
+   ],
+   [
+    "Tid Light Display 300",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "40px",
+    25
+   ],
+   [
+    "16px",
+    12
+   ],
+   [
+    "86.4px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    7
+   ],
+   [
+    "2px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "A Journal On Devotion",
+  "lang": "en",
+  "description": "The second issue of A Journal On, a design, business and everything in between magazine from EY Doberman",
+  "h1": [
+   "A JOURNAL ON HOW\nTO WOW PEOPLE"
+  ],
+  "nav": [
+   "EY Doberman",
+   "Nº1"
+  ]
+ },
+ "fontsLoaded": [
+  "Tid 400",
+  "Tid Light Display 300",
+  "Pitch Sans 600"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 3556,
+ "mobilePageHeight": 3155,
+ "mobileOverflowX": false
+}

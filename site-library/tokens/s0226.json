@@ -1,0 +1,104 @@
+{
+ "id": "s0226",
+ "url": "https://studiofables.com",
+ "capturedAt": "2026-12-11T05:31:22.169Z",
+ "finalUrl": "https://studiofables.com/en",
+ "tokens": {
+  "title": "Studio Fables • Graphic & Digital Design",
+  "body": "rgb(238, 237, 237)",
+  "cssVars": {
+   "--logo-ratio": "9"
+  },
+  "textColors": [
+   [
+    "rgb(42, 41, 40)",
+    19
+   ],
+   [
+    "rgb(238, 237, 237)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(42, 41, 40)",
+    3
+   ],
+   [
+    "rgb(238, 237, 237)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Neue Haas Grotesk Display Pro 400",
+    21
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    17
+   ],
+   [
+    "13px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "1440px",
+    10
+   ],
+   [
+    "5760px",
+    1
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.4) 0px 0px 48px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Studio Fables • Graphic & Digital Design",
+  "lang": "en",
+  "description": "Creating engaging visual identities, websites, printed objects and installations since 2014",
+  "h1": [
+   "Studio Fables"
+  ],
+  "nav": [
+   "Studio Fables",
+   "Selected projects",
+   "Archives",
+   "About",
+   "Contact",
+   "EN",
+   "FR"
+  ]
+ },
+ "fontsLoaded": [
+  "Neue Haas Grotesk Display Pro 400",
+  "NHG Display fallback 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

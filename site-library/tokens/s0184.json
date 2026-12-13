@@ -1,0 +1,217 @@
+{
+ "id": "s0184",
+ "url": "https://newgenre.studio",
+ "capturedAt": "2026-12-11T05:30:01.924Z",
+ "finalUrl": "https://www.newgenre.studio/",
+ "tokens": {
+  "title": "New Genre — Branding & Web Design Studio, London & SF",
+  "body": "lab(100 0 0)",
+  "cssVars": {
+   "--sky-earth": "#280e01",
+   "--sky-navy": "#182644",
+   "--sky-dusk": "#5a769f",
+   "--sky-blue": "#87a1c4",
+   "--sky-pale": "#c1d3e6",
+   "--sky-dawn": "#fef9e1",
+   "--sky-cream": "#ede8e3",
+   "--sky-shell": "#f7f3f0",
+   "--sky-night": "#1e1310",
+   "--sky-sunset": "var(--global-summer-500)",
+   "--sky-ember": "var(--global-summer-700)",
+   "--sky-frost": "var(--global-winter-100)",
+   "--sky-steel": "var(--global-winter-400)",
+   "--sky-slate": "var(--global-winter-600)",
+   "--sky-dusk-page": "transparent",
+   "--sky-glow": "transparent",
+   "--sky-amber": "transparent",
+   "--sky-rose": "transparent",
+   "--sky-violet": "transparent",
+   "--sky-nightfall": "transparent",
+   "--sky-hero-top": "var(--global-winter-300)",
+   "--sky-hero-horizon": "var(--global-spring-50)",
+   "--tod-sky": "linear-gradient(180deg, var(--global-summer-100) 0%, var(--global-summer-50) 40%, var(--global-winter-50) 100%)",
+   "--tod-sky-reversed": "linear-gradient(0deg, var(--global-summer-100) 0%, var(--global-summer-50) 40%, var(--global-winter-50) 100%)",
+   "--tod-night-page": "#1a191b",
+   "--tod-1": "var(--global-summer-100)",
+   "--tod-2": "var(--global-summer-50)",
+   "--tod-3": "#fbfbf9",
+   "--tod-4": "var(--global-winter-50)",
+   "--tod-5": "var(--global-winter-50)",
+   "--tod-page": "var(--semantic-bg-page)",
+   "--tod-surface": "var(--body-bg-override,var(--tod-page))",
+   "--tod-ink-1": "var(--global-neutral-900)",
+   "--tod-ink-2": "var(--global-neutral-900)",
+   "--tod-ink-3": "var(--global-neutral-900)",
+   "--tod-ink-4": "var(--global-neutral-900)",
+   "--tod-ink-5": "var(--global-neutral-900)",
+   "--tod-ink-page": "var(--global-neutral-900)",
+   "--tod-wash": "var(--semantic-bg-card)",
+   "--leading-paragraph": "1.4",
+   "--popover": "var(--semantic-bg-card)",
+   "--popover-foreground": "var(--semantic-text-primary)",
+   "--border": "var(--semantic-transparent-core)",
+   "--radius": "var(--radius-sm)"
+  },
+  "textColors": [
+   [
+    "lab(4.51926 0.0305548 -5.74853)",
+    200
+   ],
+   [
+    "lab(100 0 0)",
+    56
+   ],
+   [
+    "lab(23.3423 -1.03992 -9.07016 / 0.83)",
+    30
+   ],
+   [
+    "oklab(0.171999 -0.00202087 -0.0188876)",
+    6
+   ],
+   [
+    "rgb(255, 255, 255)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "lab(65.925 -0.784516 -8.18228 / 0.06)",
+    27
+   ],
+   [
+    "lab(36.1757 2.0691 4.02619 / 0.08)",
+    17
+   ],
+   [
+    "oklab(0.171999 -0.00202087 -0.0188876 / 0.075)",
+    9
+   ],
+   [
+    "oklab(0.999998 -0.00000980496 0.0000234246 / 0.075)",
+    9
+   ],
+   [
+    "lab(91.6229 -0.160158 -2.26784)",
+    5
+   ],
+   [
+    "lab(100 0 0)",
+    3
+   ],
+   [
+    "lab(100 0 0 / 0.16)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "saans 450",
+    169
+   ],
+   [
+    "saans 570",
+    66
+   ],
+   [
+    "serrif 400",
+    61
+   ]
+  ],
+  "fontSizes": [
+   [
+    "20px",
+    116
+   ],
+   [
+    "12px",
+    48
+   ],
+   [
+    "14px",
+    32
+   ],
+   [
+    "64px",
+    31
+   ],
+   [
+    "72px",
+    30
+   ],
+   [
+    "16px",
+    17
+   ],
+   [
+    "32px",
+    12
+   ],
+   [
+    "24px",
+    10
+   ]
+  ],
+  "radii": [
+   [
+    "16px",
+    78
+   ],
+   [
+    "8px",
+    46
+   ],
+   [
+    "9999.01px",
+    15
+   ],
+   [
+    "9999px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "New Genre — Branding & Web Design Studio, London & SF",
+  "lang": "en",
+  "description": "Independent branding and web design studio in London and San Francisco. Strategy, identity, product design and the code that ships it, for ambitious teams.",
+  "h1": [
+   "New\nGenre\nis\na\nglobal\ndesign\n&\ntechnology\nstudio\naccelerating\ntomorrow’s\nideas."
+  ],
+  "nav": [
+   "Work",
+   "Services",
+   "News",
+   "About",
+   "Join",
+   "Work with us",
+   "Work with us",
+   "X\n(opens in a new tab)",
+   "Join Us",
+   "Newsletter",
+   "Privacy",
+   "Clients",
+   "Work",
+   "Services"
+  ]
+ },
+ "fontsLoaded": [
+  "saans normal",
+  "serrif normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 50,
+  "canvas": 0,
+  "video": 18,
+  "libs": []
+ },
+ "pageHeight": 14524,
+ "mobilePageHeight": 16364,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,275 @@
+{
+ "id": "s0164",
+ "url": "https://www.monodesk.com",
+ "capturedAt": "2026-12-11T05:29:06.795Z",
+ "finalUrl": "https://www.monodesk.com/",
+ "tokens": {
+  "title": "MonoDesk: All-in-One Workspace for Freelance Creatives",
+  "body": "rgb(33, 33, 33)",
+  "cssVars": {
+   "--brand-white": "#ffffff",
+   "--brand-orange": "#ff5b26",
+   "--brand-highlighter": "#d1ff6e",
+   "--brand-blue": "#1c64f5",
+   "--brand-grey": "#94959a",
+   "--brand-almost-black": "#272727",
+   "--brand-fun-green": "#026232",
+   "--surface-tint": "#eef2f5",
+   "--surface-white": "#343434",
+   "--background": "#dadee1",
+   "--type": "#161616",
+   "--type-light": "#e7e7e7",
+   "--type-60": "rgba(22, 22, 22, .6)",
+   "--type-40": "rgba(223, 223, 223, .4)",
+   "--type-light-60": "rgba(223, 223, 223, .6)",
+   "--type-light-40": "rgba(223, 223, 223, .4)",
+   "--spacing-xs": "8px",
+   "--spacing-sm": "16px",
+   "--spacing-md": "24px",
+   "--spacing-lg": "40px",
+   "--spacing-xl": "60px",
+   "--spacing-2xl": "80px",
+   "--radius-sm": "10px",
+   "--radius-md": "14px",
+   "--radius-lg": "16px",
+   "--radius-xl": "20px",
+   "--radius-2xl": "30px",
+   "--folder-video-x": "80px",
+   "--folder-text-x": "60px",
+   "--folder-text-y": "0px",
+   "--spacing-xl-fluid": "clamp(40px, 4vw, 60px)",
+   "--spacing-2xl-fluid": "clamp(60px, 5.5vw, 80px)",
+   "--cutting-mat-bg-size": "1920px auto",
+   "--layout-page-max": "1320px",
+   "--layout-inset-fluid": "max( 60px, calc((100vw - var(--layout-page-max)) / 4 + 60px) )",
+   "--layout-inset-fluid-sm": "24px",
+   "--layout-max-centered": "1200px"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    35
+   ],
+   [
+    "rgba(255, 255, 255, 0.5)",
+    30
+   ],
+   [
+    "rgb(51, 51, 51)",
+    24
+   ],
+   [
+    "rgb(22, 22, 22)",
+    15
+   ],
+   [
+    "rgb(27, 29, 33)",
+    13
+   ],
+   [
+    "rgba(255, 255, 255, 0.85)",
+    12
+   ],
+   [
+    "rgb(2, 98, 50)",
+    7
+   ],
+   [
+    "rgba(255, 255, 255, 0.3)",
+    7
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(209, 255, 110)",
+    13
+   ],
+   [
+    "rgb(255, 255, 255)",
+    12
+   ],
+   [
+    "rgb(218, 222, 225)",
+    7
+   ],
+   [
+    "rgb(239, 239, 239)",
+    6
+   ],
+   [
+    "rgb(0, 0, 0)",
+    4
+   ],
+   [
+    "rgb(52, 52, 52)",
+    4
+   ],
+   [
+    "rgb(28, 100, 245)",
+    3
+   ],
+   [
+    "rgb(39, 39, 39)",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "Geist 400",
+    96
+   ],
+   [
+    "Geist 500",
+    70
+   ],
+   [
+    "Geist 600",
+    18
+   ],
+   [
+    "Geist Mono 500",
+    9
+   ],
+   [
+    "Geist Mono 400",
+    4
+   ],
+   [
+    "Geist 700",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    43
+   ],
+   [
+    "12px",
+    34
+   ],
+   [
+    "16px",
+    27
+   ],
+   [
+    "15px",
+    20
+   ],
+   [
+    "13px",
+    16
+   ],
+   [
+    "28px",
+    8
+   ],
+   [
+    "10px",
+    7
+   ],
+   [
+    "18px",
+    6
+   ],
+   [
+    "10.5px",
+    5
+   ],
+   [
+    "11px",
+    5
+   ]
+  ],
+  "radii": [
+   [
+    "10px",
+    28
+   ],
+   [
+    "100px",
+    16
+   ],
+   [
+    "50%",
+    14
+   ],
+   [
+    "12px",
+    8
+   ],
+   [
+    "20px",
+    7
+   ],
+   [
+    "8px",
+    4
+   ],
+   [
+    "14px",
+    3
+   ],
+   [
+    "14px 14px 0px 0px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(4, 22, 62, 0.55) 0px 32px 90px 0px",
+    2
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.18) 0px 20px 50px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.3) 0px 8px 24px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "MonoDesk: All-in-One Workspace for Freelance Creatives",
+  "lang": "en",
+  "description": "Win the work, run it, keep clients in the loop, and get paid. Proposals, projects, a client portal and invoices in one calm workspace, with an AI Co-Worker for the admin. Built for creative pros. Start free.",
+  "h1": [
+   "Stuck on the boring bits of\nyour creative business?"
+  ],
+  "nav": [
+   "Creative Pros",
+   "Graphic Designers",
+   "Website Creators",
+   "Video Creators",
+   "Solo Freelancers",
+   "Small Teams",
+   "Features",
+   "Today",
+   "Co-Worker",
+   "Leads",
+   "Research",
+   "Meetings",
+   "Proposals",
+   "Projects"
+  ]
+ },
+ "fontsLoaded": [
+  "Geist 100 900",
+  "Geist Mono 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 13,
+  "canvas": 2,
+  "video": 2,
+  "libs": []
+ },
+ "pageHeight": 8648,
+ "mobilePageHeight": 8723,
+ "mobileOverflowX": false
+}

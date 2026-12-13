@@ -1,0 +1,394 @@
+{
+ "id": "s0376",
+ "url": "https://raggededge.com",
+ "capturedAt": "2026-12-11T05:35:19.185Z",
+ "finalUrl": "https://raggededge.com/",
+ "tokens": {
+  "title": "Ragged Edge. A global branding agency proudly based in London.",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--fui-font": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen,Ubuntu,Cantarell,Fira Sans,Droid Sans,Helvetica Neue,sans-serif",
+   "--fui-font-size": "16px",
+   "--fui-color": "#374151",
+   "--fui-primary-color": "#516fea",
+   "--fui-primary-color-hover": "#2349e5",
+   "--fui-error": "#f56565",
+   "--fui-success": "#00ae2a",
+   "--fui-gray-100": "#f3f4f6",
+   "--fui-gray-200": "#e5e7eb",
+   "--fui-gray-300": "#d1d5db",
+   "--fui-gray-400": "#9ca3af",
+   "--fui-gray-500": "#6b7280",
+   "--fui-gray-600": "#4b5563",
+   "--fui-gray-700": "#374151",
+   "--fui-gray-800": "#1f2937",
+   "--fui-gray-900": "#111827",
+   "--fui-border": "0 solid #d1d5db",
+   "--fui-border-radius": "0.25rem",
+   "--fui-border-color": "#d1d5db",
+   "--fui-focus-border-color": "#a4cafe",
+   "--fui-focus-shadow": "0 0 0 3px rgba(164,202,254,.45)",
+   "--fui-field-gutter": "1rem",
+   "--fui-field-min-width-2col": "15rem",
+   "--fui-field-min-width-3col": "12rem",
+   "--fui-field-min-width-4col": "10rem",
+   "--fui-field-min-width-5col": "8rem",
+   "--fui-loading-min-height": "1rem",
+   "--fui-loading-height": "1rem",
+   "--fui-loading-width": "1rem",
+   "--fui-loading-margin-top": "-0.5rem",
+   "--fui-loading-margin-left": "-0.5rem",
+   "--fui-loading-border-width": "2px",
+   "--fui-loading-animation": "loading 0.5s infinite linear",
+   "--fui-loading-left": "50%",
+   "--fui-loading-top": "calc(50% - 1px)",
+   "--fui-loading-z-index": "1",
+   "--fui-alert-padding": "1rem",
+   "--fui-alert-line-height": "1.25rem",
+   "--fui-alert-font-size": "0.875rem",
+   "--fui-alert-font-weight": "500",
+   "--fui-alert-margin-bottom": "1rem",
+   "--fui-alert-error-bg-color": "#fdf2f2",
+   "--fui-alert-error-color": "#771d1d",
+   "--fui-alert-success-bg-color": "#f3faf7",
+   "--fui-alert-success-color": "#03543f",
+   "--fui-btn-font-size": "0.875rem",
+   "--fui-btn-line-height": "1.5",
+   "--fui-btn-display": "inline-block",
+   "--fui-btn-text-align": "center",
+   "--fui-btn-white-space": "nowrap",
+   "--fui-btn-vertical-align": "middle",
+   "--fui-btn-border-style": "none",
+   "--fui-btn-text-decoration": "none",
+   "--fui-btn-padding": "0.5rem 1rem",
+   "--fui-btn-border": "1px solid transparent",
+   "--fui-btn-font-weight": "500",
+   "--fui-btn-transition-property": "background-color,border-color,color,fill,stroke,opacity,box-shadow,transform",
+   "--fui-btn-transition-timing-function": "cubic-bezier(0.4,0,0.2,1)",
+   "--fui-btn-transition-duration": "0.15s",
+   "--fui-btn-opacity-disabled": "0.65",
+   "--fui-btn-container-padding": "1rem 0 0 0",
+   "--fui-btn-container-margin": "0 -0.5rem 0 -0.5rem",
+   "--fui-btn-margin": "0 0.5rem 0 0.5rem",
+   "--fui-link-transition-property": "background-color,border-color,color,fill,stroke,opacity,box-shadow,transform",
+   "--fui-link-transition-timing-function": "cubic-bezier(0.4,0,0.2,1)",
+   "--fui-link-transition-duration": "0.15s",
+   "--fui-link-text-decoration": "underline",
+   "--fui-submit-btn-color": "#fff",
+   "--fui-submit-btn-color-hover": "#fff",
+   "--fui-submit-btn-spinner-color": "#fff",
+   "--fui-title-margin": "0 0 1rem",
+   "--fui-title-font-size": "1.4rem",
+   "--fui-title-font-weight": "700",
+   "--fui-page-title-margin": "0 0 1rem",
+   "--fui-page-title-font-size": "1.125rem",
+   "--fui-page-title-font-weight": "600",
+   "--fui-tabs-margin-bottom": "1rem",
+   "--fui-tabs-font-size": "0.875rem",
+   "--fui-tab-padding": "0.5rem 1rem",
+   "--fui-tab-margin-bottom": "-1px",
+   "--fui-tab-border": "1px solid transparent",
+   "--fui-tab-active-font-weight": "500",
+   "--fui-tab-active-bg-color": "#fff",
+   "--fui-tab-active-border-bottom-color": "transparent",
+   "--fui-progress-height": "1.2rem",
+   "--fui-progress-font-size": "0.8rem",
+   "--fui-progress-font-weight": "500",
+   "--fui-progress-color": "#fff",
+   "--fui-progress-bar-transition": "width 0.3s ease",
+   "--fui-error-font-size": "0.875rem",
+   "--fui-error-margin-top": "0.5rem",
+   "--fui-label-font-size": "0.875rem",
+   "--fui-label-line-height": "1.25",
+   "--fui-label-font-weight": "500",
+   "--fui-label-margin": "0.5rem",
+   "--fui-label-error-color": "#771d1d",
+   "--fui-label-error-border-color": "#f8b4b4",
+   "--fui-instructions-font-size": "0.875rem",
+   "--fui-instructions-line-height": "1.25",
+   "--fui-instructions-margin": "0.5rem",
+   "--fui-check-font-size": "0.875rem",
+   "--fui-check-line-height": "1.5",
+   "--fui-check-margin-bottom": "0.25rem",
+   "--fui-check-margin-right": "1rem",
+   "--fui-check-bg-color": "#f0f1f4",
+   "--fui-check-label-padding-left": "1.8rem",
+   "--fui-check-label-line-height": "1.5rem",
+   "--fui-check-label-top": "5px",
+   "--fui-check-label-width": "1rem",
+   "--fui-check-label-height": "1rem",
+   "--fui-check-label-bg-color": "#fff",
+   "--fui-check-label-transition": "all 0.15s cubic-bezier(0.4,0,0.2,1)",
+   "--fui-check-check-border-radius": "2px",
+   "--fui-check-check-bg-image": "url(\"data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath fill='%23fff' d='M6.564.75l-3.59 3.612-1.538-1.55L0 4.26 2.974 7.25 8 2.193z'/%3E%3C/svg%3E\")",
+   "--fui-check-check-bg-size": "8px auto",
+   "--fui-check-radio-border-radius": "50%",
+   "--fui-check-radio-bg-image": "url(\"data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3E%3Ccircle r='3' fill='%23fff'/%3E%3C/svg%3E\")",
+   "--fui-check-radio-bg-size": "8px auto",
+   "--fui-group-padding": "1rem",
+   "--fui-input-font-size": "0.875rem",
+   "--fui-input-line-height": "1.5",
+   "--fui-input-width": "100%",
+   "--fui-input-padding": "0.5rem 0.75rem",
+   "--fui-input-background-color": "#fff",
+   "--fui-input-transition-property": "background-color,border-color,color,fill,stroke,opacity,box-shadow,transform",
+   "--fui-input-transition-timing-function": "cubic-bezier(0.4,0,0.2,1)",
+   "--fui-input-transition-duration": "0.15s",
+   "--fui-input-error-color": "#771d1d",
+   "--fui-input-error-border-color": "#f8b4b4",
+   "--fui-input-error-box-shadow-focus": "0 0 0 3px hsla(0,83%,84%,.45)",
+   "--fui-repeater-row-padding": "1rem",
+   "--fui-repeater-row-margin-bottom": "1rem",
+   "--fui-repeater-add-btn-padding-left": "2rem",
+   "--fui-repeater-add-btn-top": "0.75rem",
+   "--fui-repeater-add-btn-left": "0.75rem",
+   "--fui-repeater-add-btn-width": "14px",
+   "--fui-repeater-add-btn-height": "14px",
+   "--fui-repeater-add-btn-bg-image": "url(\"data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 384 512'%3E%3Cpath fill='currentColor' d='M368 224H224V80c0-8.84-7.16-16-16-16h-32c-8.84 0-16 7.16-16 16v144H16c-8.84 0-16 7.16-16 16v32c0 8.84 7.16 16 16 16h144v144c0 8.84 7.16 16 16 16h32c8.84 0 16-7.16 16-16V288h144c8.84 0 16-7.16 16-16v-32c0-8.84-7.16-16-16-16z'/%3E%3C/svg%3E\")",
+   "--fui-repeater-remove-btn-top": "0",
+   "--fui-repeater-remove-btn-right": "-14px",
+   "--fui-repeater-remove-btn-transform": "translateY(-50%)",
+   "--fui-repeater-remove-btn-border-radius": "50%",
+   "--fui-repeater-remove-btn-height": "0",
+   "--fui-repeater-remove-btn-width": "0",
+   "--fui-repeater-remove-btn-padding": "13px",
+   "--fui-repeater-remove-btn-text-indent": "-9999px",
+   "--fui-repeater-remove-btn-icon-top": "50%",
+   "--fui-repeater-remove-btn-icon-left": "50%",
+   "--fui-repeater-remove-btn-icon-width": "9px",
+   "--fui-repeater-remove-btn-icon-height": "14px",
+   "--fui-repeater-remove-btn-icon-transform": "translate(-50%,-50%)",
+   "--fui-repeater-remove-btn-icon-bg-image": "url(\"data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 512'%3E%3Cpath fill='currentColor' d='m207.6 256 107.72-107.72c6.23-6.23 6.23-16.34 0-22.58l-25.03-25.03c-6.23-6.23-16.34-6.23-22.58 0L160 208.4 52.28 100.68c-6.23-6.23-16.34-6.23-22.58 0L4.68 125.7c-6.23 6.23-6.23 16.34 0 22.58L112.4 256 4.68 363.72c-6.23 6.23-6.23 16.34 0 22.58l25.03 25.03c6.23 6.23 16.34 6.23 22.58 0L160 303.6l107.72 107.72c6.23 6.23 16.34 6.23 22.58 0l25.03-25.03c6.23-6.23 6.23-16.34 0-22.58L207.6 256z'/%3E%3C/svg%3E\")",
+   "--fui-select-option-padding": "0.1rem 0.4rem",
+   "--fui-select-padding-right": "2rem",
+   "--fui-select-bg-position": "right 0.25rem center",
+   "--fui-select-bg-size": "1.5em 1.5em",
+   "--fui-select-bg-image": "url(\"data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none'%3E%3Cpath d='m7 7 3-3 3 3m0 6-3 3-3-3' stroke='%239fa6b2' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E\")",
+   "--fui-table-width": "100%",
+   "--fui-table-margin-bottom": "1rem",
+   "--fui-table-border-collapse": "collapse",
+   "--fui-table-row-padding": "0.2rem",
+   "--fui-table-th-text-align": "inherit",
+   "--fui-table-th-font-size": "0.75rem",
+   "--fui-table-th-font-weight": "600",
+   "--fui-table-add-btn-padding-left": "2rem",
+   "--fui-table-add-btn-top": "0.75rem",
+   "--fui-table-add-btn-left": "0.75rem",
+   "--fui-table-add-btn-width": "14px",
+   "--fui-table-add-btn-height": "14px",
+   "--fui-table-add-btn-bg-image": "url(\"data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 384 512'%3E%3Cpath fill='currentColor' d='M368 224H224V80c0-8.84-7.16-16-16-16h-32c-8.84 0-16 7.16-16 16v144H16c-8.84 0-16 7.16-16 16v32c0 8.84 7.16 16 16 16h144v144c0 8.84 7.16 16 16 16h32c8.84 0 16-7.16 16-16V288h144c8.84 0 16-7.16 16-16v-32c0-8.84-7.16-16-16-16z'/%3E%3C/svg%3E\")",
+   "--fui-table-remove-btn-border-radius": "50%",
+   "--fui-table-remove-btn-padding": "13px",
+   "--fui-table-remove-btn-text-indent": "-9999px",
+   "--fui-table-remove-btn-top": "50%",
+   "--fui-table-remove-btn-left": "50%",
+   "--fui-table-remove-btn-width": "9px",
+   "--fui-table-remove-btn-height": "14px",
+   "--fui-table-remove-btn-transform": "translate(-50%,-50%)",
+   "--fui-table-remove-btn-bg-image": "url(\"data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 512'%3E%3Cpath fill='currentColor' d='m207.6 256 107.72-107.72c6.23-6.23 6.23-16.34 0-22.58l-25.03-25.03c-6.23-6.23-16.34-6.23-22.58 0L160 208.4 52.28 100.68c-6.23-6.23-16.34-6.23-22.58 0L4.68 125.7c-6.23 6.23-6.23 16.34 0 22.58L112.4 256 4.68 363.72c-6.23 6.23-6.23 16.34 0 22.58l25.03 25.03c6.23 6.23 16.34 6.23 22.58 0L160 303.6l107.72 107.72c6.23 6.23 16.34 6.23 22.58 0l25.03-25.03c6.23-6.23 6.23-16.34 0-22.58L207.6 256z'/%3E%3C/svg%3E\")",
+   "--fui-signature-width": "100%",
+   "--fui-signature-height": "8rem",
+   "--fui-signature-bg": "#f9fafb",
+   "--fui-signature-remove-btn-top": "0",
+   "--fui-signature-remove-btn-right": "-14px",
+   "--fui-signature-remove-btn-transform": "translateY(-50%)",
+   "--fui-signature-remove-btn-border-radius": "50%",
+   "--fui-signature-remove-btn-height": "0",
+   "--fui-signature-remove-btn-width": "0",
+   "--fui-signature-remove-btn-padding": "13px",
+   "--fui-signature-remove-btn-text-indent": "-9999px",
+   "--fui-signature-remove-btn-icon-top": "50%",
+   "--fui-signature-remove-btn-icon-left": "50%",
+   "--fui-signature-remove-btn-icon-width": "9px",
+   "--fui-signature-remove-btn-icon-height": "14px",
+   "--fui-signature-remove-btn-icon-transform": "translate(-50%,-50%)",
+   "--fui-signature-remove-btn-icon-bg-image": "url(\"data:image/svg+xml;charset=utf-8,%3Csvg aria-hidden='true' data-prefix='far' data-icon='times' class='svg-inline--fa fa-times fa-w-10' xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 512'%3E%3Cpath fill='currentColor' d='m207.6 256 107.72-107.72c6.23-6.23 6.23-16.34 0-22.58l-25.03-25.03c-6.23-6.23-16.34-6.23-22.58 0L160 208.4 52.28 100.68c-6.23-6.23-16.34-6.23-22.58 0L4.68 125.7c-6.23 6.23-6.23 16.34 0 22.58L112.4 256 4.68 363.72c-6.23 6.23-6.23 16.34 0 22.58l25.03 25.03c6.23 6.23 16.34 6.23 22.58 0L160 303.6l107.72 107.72c6.23 6.23 16.34 6.23 22.58 0l25.03-25.03c6.23-6.23 6.23-16.34 0-22.58L207.6 256z'/%3E%3C/svg%3E\")",
+   "--fui-summary-padding": "1rem"
+  },
+  "textColors": [
+   [
+    "rgb(24, 31, 31)",
+    88
+   ],
+   [
+    "rgb(255, 255, 255)",
+    27
+   ],
+   [
+    "rgb(0, 0, 0)",
+    10
+   ],
+   [
+    "rgba(24, 31, 31, 0.4)",
+    8
+   ],
+   [
+    "rgb(55, 65, 81)",
+    1
+   ],
+   [
+    "rgb(245, 101, 101)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "",
+    28
+   ],
+   [
+    "rgba(220, 242, 235, 0.6)",
+    15
+   ],
+   [
+    "rgb(24, 31, 31)",
+    9
+   ],
+   [
+    "rgb(0, 0, 0)",
+    9
+   ],
+   [
+    "rgb(150, 235, 235)",
+    7
+   ],
+   [
+    "rgb(31, 50, 51)",
+    2
+   ],
+   [
+    "rgb(235, 247, 243)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Grit-Regular 400",
+    67
+   ],
+   [
+    "ABCDiatypeExpanded-Bold 400",
+    57
+   ],
+   [
+    "ABCDiatype-Regular 400",
+    8
+   ],
+   [
+    "Grit-Regular 500",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "20px",
+    55
+   ],
+   [
+    "16px",
+    33
+   ],
+   [
+    "12px",
+    24
+   ],
+   [
+    "40px",
+    9
+   ],
+   [
+    "10px",
+    4
+   ],
+   [
+    "30px",
+    3
+   ],
+   [
+    "14px",
+    3
+   ],
+   [
+    "78px",
+    2
+   ],
+   [
+    "82px",
+    1
+   ],
+   [
+    "56px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    28
+   ],
+   [
+    "64px",
+    17
+   ],
+   [
+    "9999px",
+    10
+   ],
+   [
+    "40px",
+    9
+   ],
+   [
+    "54px",
+    6
+   ],
+   [
+    "4px 4px 0px 0px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    28
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Ragged Edge. A global branding agency proudly based in London.",
+  "lang": "en-gb",
+  "description": "Average is easy. We're not interested in average. Ragged Edge helps the world’s most ambitious brands commit to a different reality.",
+  "h1": [
+   "Never be the same again"
+  ],
+  "nav": [
+   "Home",
+   "Partnerships",
+   "Approach",
+   "Happenings",
+   "Join",
+   "Contact",
+   "Home",
+   "Partnerships",
+   "Approach",
+   "Happenings",
+   "Join",
+   "Contact"
+  ]
+ },
+ "fontsLoaded": [
+  "ABCDiatype-Regular normal",
+  "ABCDiatypeExpanded-Bold 700",
+  "Grit-Regular 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 2,
+  "video": 15,
+  "libs": []
+ },
+ "pageHeight": 11774,
+ "mobilePageHeight": 12279,
+ "mobileOverflowX": false
+}

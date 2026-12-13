@@ -1,0 +1,154 @@
+{
+ "id": "s0445",
+ "url": "https://tonyyanchen.com",
+ "capturedAt": "2026-12-11T05:36:57.826Z",
+ "finalUrl": "https://tonyyanchen.com/",
+ "tokens": {
+  "title": "Yanchen Works",
+  "body": "rgb(17, 17, 17)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    93
+   ],
+   [
+    "rgba(255, 255, 255, 0.4)",
+    6
+   ],
+   [
+    "rgba(255, 255, 255, 0.3)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(0, 0, 0, 0.4)",
+    20
+   ],
+   [
+    "rgba(255, 255, 255, 0.2)",
+    19
+   ],
+   [
+    "rgba(18, 18, 18, 0)",
+    10
+   ],
+   [
+    "rgb(17, 17, 17)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Antique Legacy Book 400",
+    88
+   ],
+   [
+    "Antique Legacy Book 450",
+    12
+   ],
+   [
+    "Inter 600",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13px",
+    36
+   ],
+   [
+    "14px",
+    16
+   ],
+   [
+    "12px",
+    15
+   ],
+   [
+    "374px",
+    6
+   ],
+   [
+    "82px",
+    5
+   ],
+   [
+    "400px",
+    4
+   ],
+   [
+    "260px",
+    2
+   ],
+   [
+    "220px",
+    2
+   ],
+   [
+    "160px",
+    2
+   ],
+   [
+    "120px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "10px",
+    23
+   ],
+   [
+    "8px",
+    18
+   ],
+   [
+    "14px",
+    9
+   ],
+   [
+    "12px",
+    8
+   ],
+   [
+    "100px",
+    6
+   ],
+   [
+    "6px",
+    2
+   ],
+   [
+    "100%",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Yanchen Works",
+  "lang": "en",
+  "description": "",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Antique Legacy Book 450",
+  "Antique Legacy Book normal",
+  "Inter 600",
+  "Antique Legacy Book Placeholder normal",
+  "Inter Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 15,
+  "libs": []
+ },
+ "pageHeight": 26766,
+ "mobilePageHeight": 18264,
+ "mobileOverflowX": false
+}

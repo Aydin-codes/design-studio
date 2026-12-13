@@ -1,0 +1,129 @@
+{
+ "id": "s0203",
+ "url": "https://ref.digital",
+ "capturedAt": "2026-12-11T05:30:41.128Z",
+ "finalUrl": "https://ref.digital/",
+ "tokens": {
+  "title": "Move Fast. Build to Last | REF Digital Agency",
+  "body": "rgb(196, 186, 176)",
+  "cssVars": {
+   "--columns": "8",
+   "--template-columns": "repeat(var(--columns),minmax(0,1fr))",
+   "--grid-margin": "1.6rem",
+   "--gutter": "1.6rem",
+   "--grid-width": "calc(100vw - var(--grid-margin)*2 - var(--sbw))",
+   "--column": "calc((var(--grid-width) - (var(--columns) - 1)*var(--gutter))/var(--columns))",
+   "--header-height": "29.33333vw",
+   "--inner-header-height": "12.8vw",
+   "--sticky-header-height": "min(11.73333vw,4.4rem)",
+   "--scrollbar-width": "12px",
+   "--sbw": "12px",
+   "--size-ref": "375",
+   "--max-size": "1680"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    190
+   ],
+   [
+    "rgb(255, 255, 255)",
+    10
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    10
+   ],
+   [
+    "rgb(196, 186, 176)",
+    5
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgb(35, 31, 29)",
+    1
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.2)",
+    1
+   ],
+   [
+    "oklab(0 0 0 / 0.3)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Aeonik 400",
+    175
+   ],
+   [
+    "Habitus 300",
+    25
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    177
+   ],
+   [
+    "32px",
+    11
+   ],
+   [
+    "10px",
+    5
+   ],
+   [
+    "14px",
+    4
+   ],
+   [
+    "33px",
+    2
+   ],
+   [
+    "56px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Move Fast. Build to Last | REF Digital Agency",
+  "lang": "en",
+  "description": "REF helps businesses thrive in a digital-first economy, with e-commerce platforms, apps, websites and experiences engineered for lasting impact.",
+  "h1": [
+   "Move fast, build to last."
+  ],
+  "nav": [
+   "[\n]\nABOUT\nABOUT",
+   "[\n]\nSERVICES\nSERVICES",
+   "[\n]\nCAREERS\nCAREERS",
+   "[\n]\nABOUT\nABOUT",
+   "[\n]\nSERVICES\nSERVICES",
+   "[\n]\nCAREERS\nCAREERS"
+  ]
+ },
+ "fontsLoaded": [
+  "Habitus 300",
+  "Aeonik 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 4,
+  "video": 8,
+  "libs": []
+ },
+ "pageHeight": 4421,
+ "mobilePageHeight": 3908,
+ "mobileOverflowX": false
+}

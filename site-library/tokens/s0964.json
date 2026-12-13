@@ -1,0 +1,312 @@
+{
+ "id": "s0964",
+ "url": "http://pitchfork.com",
+ "capturedAt": "2026-12-11T05:48:31.060Z",
+ "finalUrl": "https://pitchfork.com/",
+ "tokens": {
+  "title": "Pitchfork | The Most Trusted Voice in Music. | Pitchfork",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--fides-overlay-primary-color": "#2b2e35",
+   "--fides-overlay-background-color": "#f7fafc",
+   "--fides-overlay-embed-background-color": "transparent",
+   "--fides-overlay-font-color": "#4a5568",
+   "--fides-overlay-font-color-dark": "#2d3748",
+   "--fides-overlay-hover-color": "#edf2f7",
+   "--fides-overlay-gpc-applied-background-color": "#38a169",
+   "--fides-overlay-gpc-applied-text-color": "#fff",
+   "--fides-overlay-gpc-overridden-background-color": "#e53e3e",
+   "--fides-overlay-gpc-overridden-text-color": "#fff",
+   "--fides-overlay-brand-link-logo-color": "#2b2e35",
+   "--fides-overlay-background-dark-color": "#e2e8f0",
+   "--fides-overlay-background-error-color": "#f7c2c2",
+   "--fides-overlay-error-color": "#e53e3e",
+   "--fides-overlay-success-color": "#38a169",
+   "--fides-overlay-skeleton-gradient-from-color": "rgba(0,0,0,.06)",
+   "--fides-overlay-skeleton-gradient-to-color": "rgba(0,0,0,.15)",
+   "--fides-overlay-inactive-font-color": "#a0aec0",
+   "--fides-overlay-primary-button-background-color": "var(\n    --fides-overlay-primary-color\n  )",
+   "--fides-overlay-primary-button-background-hover-color": "#4f525b",
+   "--fides-overlay-primary-button-text-color": "#fff",
+   "--fides-overlay-primary-button-border-color": "transparent",
+   "--fides-overlay-secondary-button-background-color": "var(\n    --fides-overlay-background-color\n  )",
+   "--fides-overlay-secondary-button-background-hover-color": "var(\n    --fides-overlay-hover-color\n  )",
+   "--fides-overlay-neutral-background-color": "#edf2f7",
+   "--fides-overlay-secondary-button-text-color": "#2d3748",
+   "--fides-overlay-secondary-button-border-color": "var(\n    --fides-overlay-primary-color\n  )",
+   "--fides-overlay-secondary-button-border-color-disabled": "#a0aec0",
+   "--fides-overlay-title-font-color": "var(--fides-overlay-font-color)",
+   "--fides-overlay-body-font-color": "var(--fides-overlay-font-color)",
+   "--fides-overlay-link-font-color": "var(--fides-overlay-font-color-dark)",
+   "--fides-overlay-line-height": "1.4em",
+   "--fides-overlay-primary-active-color": "var(--fides-overlay-primary-color)",
+   "--fides-overlay-inactive-color": "#e2e8f0",
+   "--fides-overlay-disabled-color": "#e1e7ee",
+   "--fides-overlay-row-divider-color": "#e2e8f0",
+   "--fides-overlay-row-hover-color": "var(--fides-overlay-hover-color)",
+   "--fides-overlay-badge-background-color": "#718096",
+   "--fides-overlay-badge-border-radius": "4px",
+   "--fides-overlay-select-border-color": "#e2e8f0",
+   "--fides-overlay-language-button-border-radius": "4px",
+   "--fides-overlay-form-label-color": "var(--fides-overlay-font-color)",
+   "--fides-overlay-form-input-background-color": "var(\n    --fides-overlay-background-color\n  )",
+   "--fides-overlay-form-input-border-radius": "var(\n    --fides-overlay-component-border-radius\n  )",
+   "--fides-overlay-form-input-border-color": "var(\n    --fides-overlay-select-border-color\n  )",
+   "--fides-overlay-form-input-font-color": "var(--fides-overlay-body-font-color)",
+   "--fides-overlay-width": "850px",
+   "--fides-overlay-font-family": "Inter,sans-serif",
+   "--fides-base-font-size": "16px",
+   "--8px": "calc(var(--fides-base-font-size)*0.5)",
+   "--11px": "calc(var(--fides-base-font-size)*0.6875)",
+   "--12px": "calc(var(--fides-base-font-size)*0.75)",
+   "--14px": "calc(var(--fides-base-font-size)*0.875)",
+   "--16px": "calc(var(--fides-base-font-size)*1)",
+   "--fides-overlay-font-size-body-xs": "var(--8px)",
+   "--fides-overlay-font-size-body-small": "var(--12px)",
+   "--fides-overlay-font-size-body": "var(--14px)",
+   "--fides-overlay-font-size-title": "var(--16px)",
+   "--fides-overlay-font-size-buttons": "var(--14px)",
+   "--fides-overlay-padding": "24px",
+   "--fides-overlay-button-border-radius": "6px",
+   "--fides-overlay-button-padding": "8px 16px",
+   "--fides-overlay-link-v-padding": "4px",
+   "--fides-overlay-link-h-padding": "4px",
+   "--fides-overlay-link-padding": "var(--fides-overlay-link-v-padding) var(--fides-overlay-link-h-padding)",
+   "--fides-overlay-container-border-radius": "12px",
+   "--fides-overlay-container-border-width": "1px",
+   "--fides-overlay-component-border-radius": "4px",
+   "--fides-overlay-banner-offset": "48px",
+   "--fides-banner-font-size-title": "var(--16px)",
+   "--fides-overlay-language-loading-indicator-speed": "5s",
+   "--fides-overlay-modal-secondary-button-group-height": "calc(var(--fides-overlay-font-size-body) + var(--fides-overlay-link-v-padding)*2)",
+   "--fides-overlay-toggle-width": "50px",
+   "--fides-inline-direction": "1"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    104
+   ],
+   [
+    "rgb(43, 43, 43)",
+    98
+   ],
+   [
+    "rgb(117, 117, 117)",
+    62
+   ],
+   [
+    "rgb(179, 179, 179)",
+    42
+   ],
+   [
+    "rgb(255, 255, 255)",
+    36
+   ],
+   [
+    "rgb(26, 26, 26)",
+    36
+   ],
+   [
+    "rgb(74, 85, 104)",
+    10
+   ],
+   [
+    "rgb(45, 55, 72)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    13
+   ],
+   [
+    "rgb(238, 238, 238)",
+    12
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    11
+   ],
+   [
+    "rgb(247, 250, 252)",
+    9
+   ],
+   [
+    "rgb(225, 231, 238)",
+    6
+   ],
+   [
+    "rgb(26, 26, 26)",
+    3
+   ],
+   [
+    "rgb(43, 46, 53)",
+    2
+   ],
+   [
+    "rgb(255, 53, 48)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Walfork 400",
+    184
+   ],
+   [
+    "Walfork 600",
+    101
+   ],
+   [
+    "FeatureFlatDisplay 700",
+    56
+   ],
+   [
+    "PTSerif 400",
+    28
+   ],
+   [
+    "Inter 400",
+    16
+   ],
+   [
+    "Walfork 500",
+    12
+   ],
+   [
+    "Inter 600",
+    9
+   ],
+   [
+    "Walfork 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    156
+   ],
+   [
+    "14px",
+    133
+   ],
+   [
+    "24px",
+    37
+   ],
+   [
+    "17px",
+    28
+   ],
+   [
+    "16px",
+    18
+   ],
+   [
+    "22px",
+    12
+   ],
+   [
+    "19px",
+    12
+   ],
+   [
+    "36px",
+    7
+   ],
+   [
+    "11px",
+    3
+   ],
+   [
+    "0px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    12
+   ],
+   [
+    "50%",
+    12
+   ],
+   [
+    "1440px",
+    6
+   ],
+   [
+    "1px",
+    2
+   ],
+   [
+    "12px",
+    1
+   ],
+   [
+    "0px 0px 4px 4px",
+    1
+   ],
+   [
+    "6px",
+    1
+   ],
+   [
+    "4px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.1) 0px 2px 4px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Pitchfork | The Most Trusted Voice in Music. | Pitchfork",
+  "lang": "en-US",
+  "description": "The Most Trusted Voice in Music.",
+  "h1": [
+   "Pitchfork"
+  ],
+  "nav": [
+   "NEWSLETTER",
+   "SIGN IN",
+   "SUBSCRIBE",
+   "NEWS",
+   "REVIEWS",
+   "BEST NEW MUSIC",
+   "FEATURES",
+   "LISTS",
+   "COLUMNS",
+   "VIDEO",
+   "SUBSCRIBE",
+   "More Reviews",
+   "VIDEO",
+   "LISTS & GUIDES"
+  ]
+ },
+ "fontsLoaded": [
+  "Walfork 600",
+  "Walfork 400",
+  "Walfork 400 italic",
+  "PTSerif 400",
+  "FeatureFlatDisplay 700",
+  "FeatureFlatDisplay 700 italic"
+ ],
+ "motionHints": {
+  "runningAnimations": 18,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 8249,
+ "mobilePageHeight": 12396,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,288 @@
+{
+ "id": "s0233",
+ "url": "https://mannadesign.net",
+ "capturedAt": "2026-12-11T05:31:35.052Z",
+ "finalUrl": "https://mannadesign.net/",
+ "tokens": {
+  "title": "Manna | Branding & Web Design Agency, Donegal, Ireland",
+  "body": "rgb(231, 231, 219)",
+  "cssVars": {
+   "--wp--preset--aspect-ratio--square": "1",
+   "--wp--preset--aspect-ratio--4-3": "4/3",
+   "--wp--preset--aspect-ratio--3-4": "3/4",
+   "--wp--preset--aspect-ratio--3-2": "3/2",
+   "--wp--preset--aspect-ratio--2-3": "2/3",
+   "--wp--preset--aspect-ratio--16-9": "16/9",
+   "--wp--preset--aspect-ratio--9-16": "9/16",
+   "--wp--preset--color--black": "#000000",
+   "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+   "--wp--preset--color--white": "#ffffff",
+   "--wp--preset--color--pale-pink": "#f78da7",
+   "--wp--preset--color--vivid-red": "#cf2e2e",
+   "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+   "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+   "--wp--preset--color--light-green-cyan": "#7bdcb5",
+   "--wp--preset--color--vivid-green-cyan": "#00d084",
+   "--wp--preset--color--pale-cyan-blue": "#8ed1fc",
+   "--wp--preset--color--vivid-cyan-blue": "#0693e3",
+   "--wp--preset--color--vivid-purple": "#9b51e0",
+   "--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple": "linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%)",
+   "--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan": "linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%)",
+   "--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange": "linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%)",
+   "--wp--preset--gradient--luminous-vivid-orange-to-vivid-red": "linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%)",
+   "--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray": "linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%)",
+   "--wp--preset--gradient--cool-to-warm-spectrum": "linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%)",
+   "--wp--preset--gradient--blush-light-purple": "linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%)",
+   "--wp--preset--gradient--blush-bordeaux": "linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%)",
+   "--wp--preset--gradient--luminous-dusk": "linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%)",
+   "--wp--preset--gradient--pale-ocean": "linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%)",
+   "--wp--preset--gradient--electric-grass": "linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%)",
+   "--wp--preset--gradient--midnight": "linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%)",
+   "--wp--preset--font-size--small": "13px",
+   "--wp--preset--font-size--medium": "20px",
+   "--wp--preset--font-size--large": "36px",
+   "--wp--preset--font-size--x-large": "42px",
+   "--wp--preset--text-shadow--light": "0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3)",
+   "--wp--preset--text-shadow--strong": "0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5)",
+   "--wp--preset--spacing--20": "0.44rem",
+   "--wp--preset--spacing--30": "0.67rem",
+   "--wp--preset--spacing--40": "1rem",
+   "--wp--preset--spacing--50": "1.5rem",
+   "--wp--preset--spacing--60": "2.25rem",
+   "--wp--preset--spacing--70": "3.38rem",
+   "--wp--preset--spacing--80": "5.06rem",
+   "--wp--preset--shadow--natural": "6px 6px 9px rgba(0, 0, 0, 0.2)",
+   "--wp--preset--shadow--deep": "12px 12px 50px rgba(0, 0, 0, 0.4)",
+   "--wp--preset--shadow--sharp": "6px 6px 0px rgba(0, 0, 0, 0.2)",
+   "--wp--preset--shadow--outlined": "6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0)",
+   "--wp--preset--shadow--crisp": "6px 6px 0px rgb(0, 0, 0)",
+   "--wp--style--global--content-size": "800px",
+   "--wp--style--global--wide-size": "1200px",
+   "--wp--style--block-gap": "24px",
+   "--direction-multiplier": "1",
+   "--page-title-display": "none",
+   "--e-gv-a3711aa": "clamp(2.5rem, 1.757rem + 3.048vw, 4.5rem)",
+   "--colour-background": "#F1F1E7",
+   "--colour-paper": "#E7E7DB",
+   "--colour-ink": "#161815",
+   "--colour-stone": "#D5D4C2",
+   "--colour-ink-light": "#3C3E3B",
+   "--colour-logos": "#94948D",
+   "--type-display": "calc(clamp(3.25rem, 2.229rem + 4.19vw, 6rem) + clamp(0rem, (100vw - 1440px) / 30, 1rem))",
+   "--type-h2": "calc(clamp(2.5rem, 1.757rem + 3.048vw, 4.5rem) + clamp(0rem, (100vw - 1440px) / 40, 0.75rem))",
+   "--type-list": "clamp(2rem, 1.629rem + 1.524vw, 3rem)",
+   "--type-statement": "clamp(1.562rem, 1.214rem + 1.429vw, 2.5rem)",
+   "--type-pullquote": "clamp(1.375rem, 1.143rem + 0.9524vw, 2rem)",
+   "--type-h3": "clamp(1.25rem, 1.157rem + 0.381vw, 1.5rem)",
+   "--type-body": "clamp(1rem, 0.9536rem + 0.1905vw, 1.125rem)",
+   "--type-small": "clamp(0.875rem, 0.8286rem + 0.1905vw, 1rem)",
+   "--type-label": "clamp(0.75rem, 0.7036rem + 0.1905vw, 0.875rem)",
+   "--space-section-y": "clamp(96px, 72.23px + 6.095vw, 160px)",
+   "--space-margin-x": "clamp(24px, 9.143px + 3.81vw, 64px)",
+   "--space-gutter": "clamp(16px, 10.06px + 1.524vw, 32px)",
+   "--space-group": "clamp(48px, 30.17px + 4.571vw, 96px)",
+   "--space-element": "clamp(32px, 26.06px + 1.524vw, 48px)",
+   "--space-heading-gap": "clamp(24px, 21.03px + 0.7619vw, 32px)",
+   "--space-label": "clamp(16px, 13.03px + 0.7619vw, 24px)",
+   "--space-card": "clamp(16px, 13.03px + 0.7619vw, 24px)",
+   "--space-tight": "16px",
+   "--space-micro": "8px",
+   "--content-max": "clamp(1224px, calc(100vw - 200px), 1720px)",
+   "--space-hero-y": "clamp(48px, min(18.29px + 7.619vw, 16vh - 32px), 128px)",
+   "--colour-ink-hover": "#666766",
+   "--colour-paper-hover": "#A4A392",
+   "--m-ease": "cubic-bezier(0.22, 1, 0.36, 1)",
+   "--m-duration": "0.9s",
+   "--m-duration-long": "1.2s",
+   "--m-rise": "16px",
+   "--m-stagger": "80ms"
+  },
+  "textColors": [
+   [
+    "rgb(22, 24, 21)",
+    91
+   ],
+   [
+    "rgb(148, 148, 141)",
+    87
+   ],
+   [
+    "rgb(231, 231, 219)",
+    35
+   ],
+   [
+    "rgb(102, 103, 102)",
+    17
+   ],
+   [
+    "rgb(60, 62, 59)",
+    12
+   ],
+   [
+    "rgb(204, 51, 102)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(213, 212, 194)",
+    69
+   ],
+   [
+    "rgb(231, 231, 219)",
+    21
+   ],
+   [
+    "rgb(22, 24, 21)",
+    11
+   ],
+   [
+    "rgb(60, 62, 59)",
+    8
+   ],
+   [
+    "",
+    8
+   ],
+   [
+    "rgb(241, 241, 231)",
+    5
+   ],
+   [
+    "rgba(26, 20, 37, 0.2)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "Aspekta 500",
+    155
+   ],
+   [
+    "Aspekta 600",
+    50
+   ],
+   [
+    "Fira Mono 500",
+    31
+   ],
+   [
+    "-apple-system 400",
+    5
+   ],
+   [
+    "-apple-system 500",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "40px",
+    80
+   ],
+   [
+    "18px",
+    40
+   ],
+   [
+    "16px",
+    36
+   ],
+   [
+    "14px",
+    27
+   ],
+   [
+    "23.9984px",
+    27
+   ],
+   [
+    "72px",
+    14
+   ],
+   [
+    "96px",
+    9
+   ],
+   [
+    "32px",
+    6
+   ],
+   [
+    "12px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    19
+   ],
+   [
+    "1px",
+    10
+   ],
+   [
+    "",
+    8
+   ],
+   [
+    "2px",
+    1
+   ],
+   [
+    "4px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    8
+   ],
+   [
+    "rgba(22, 24, 21, 0.2) 0px 2px 10px 0px",
+    4
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Manna | Branding & Web Design Agency, Donegal, Ireland",
+  "lang": "en-GB",
+  "description": "Strategy-led branding and websites for established companies that have outgrown their brand. Award-winning studio in Donegal, Ireland, working worldwide.",
+  "h1": [
+   "Be seen for the business you have become.\nBe seen for the business you have become."
+  ],
+  "nav": [
+   "Manna home",
+   "About",
+   "Work",
+   "Process",
+   "Services",
+   "FAQs",
+   "Manna home",
+   "About",
+   "Work",
+   "Process",
+   "Services",
+   "FAQs",
+   "Home",
+   "About"
+  ]
+ },
+ "fontsLoaded": [
+  "Fira Mono 500",
+  "Aspekta 500",
+  "Aspekta 600"
+ ],
+ "motionHints": {
+  "runningAnimations": 12,
+  "canvas": 0,
+  "video": 4,
+  "libs": []
+ },
+ "pageHeight": 11421,
+ "mobilePageHeight": 11984,
+ "mobileOverflowX": false
+}

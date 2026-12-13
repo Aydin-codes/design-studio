@@ -1,0 +1,76 @@
+{
+ "id": "s0277",
+ "url": "https://ntch.design",
+ "capturedAt": "2026-12-11T05:32:41.528Z",
+ "finalUrl": "https://ntch.design/",
+ "tokens": {
+  "title": "Ilnaz Khasanshin — Senior Product Designer",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    93
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "condensed 400",
+    93
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    93
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Ilnaz Khasanshin — Senior Product Designer",
+  "lang": "en",
+  "description": "Ilnaz Khasanshin, senior product designer. Yandex Browser, Avito Garage, apps and the design system for TaxDome",
+  "h1": [
+   "Hello, my name is Ilnaz, and I'm a senior product designer."
+  ],
+  "nav": [
+   "Concerts",
+   "Kasseta Synthesizer",
+   "Cyrillic Design",
+   "Elzira Portfolio",
+   "Atom OS",
+   "6nomads",
+   "Volume Attack",
+   "Buyk — Groceries App",
+   "Station",
+   "Volume Attack — Echo",
+   "Castingform",
+   "Car App",
+   "Aloud",
+   "E-SIM Profile App"
+  ]
+ },
+ "fontsLoaded": [
+  "condensed 500",
+  "condensed 900",
+  "walsheim 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 3,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

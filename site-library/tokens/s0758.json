@@ -1,0 +1,157 @@
+{
+ "id": "s0758",
+ "url": "https://northernism.com",
+ "capturedAt": "2026-12-11T05:43:40.905Z",
+ "finalUrl": "https://northernism.com/",
+ "tokens": {
+  "title": "Online gallery selling curated artworks, design objects & unique finds – Northernism",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(110, 110, 110)",
+    29
+   ],
+   [
+    "rgb(19, 19, 19)",
+    28
+   ],
+   [
+    "rgb(0, 0, 0)",
+    4
+   ],
+   [
+    "rgb(39, 39, 39)",
+    2
+   ],
+   [
+    "rgb(147, 147, 147)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    6
+   ],
+   [
+    "rgb(238, 238, 238)",
+    6
+   ],
+   [
+    "rgba(255, 255, 255, 0.4)",
+    2
+   ],
+   [
+    "rgb(201, 201, 201)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgb(243, 231, 219)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "soleil 700",
+    30
+   ],
+   [
+    "soleil 500",
+    25
+   ],
+   [
+    "kepler-std 400",
+    6
+   ],
+   [
+    "soleil 400",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    28
+   ],
+   [
+    "18px",
+    19
+   ],
+   [
+    "24px",
+    7
+   ],
+   [
+    "16px",
+    6
+   ],
+   [
+    "45px",
+    3
+   ],
+   [
+    "22.4px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "20px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Online gallery selling curated artworks, design objects & unique finds – Northernism",
+  "lang": "",
+  "description": "Amsterdam-based online gallery selling curated artworks, design objects & unique finds.",
+  "h1": [
+   "Curated Artworks & Unique Finds",
+   "Objects & Sculptures",
+   "Brass objects – by Carl Auböck"
+  ],
+  "nav": [
+   "New Arrivals",
+   "Artworks",
+   "Objects & Sculptures",
+   "Home Goods",
+   "Found",
+   "/ Sale \\",
+   "Home",
+   "About",
+   "SHOP",
+   "Search",
+   "NORTHERNISM",
+   "CART (0)",
+   "Northernism",
+   "New Arrivals"
+  ]
+ },
+ "fontsLoaded": [
+  "icons 400",
+  "tk-soleil-n7 700",
+  "tk-soleil-n5 500",
+  "tk-soleil-n6 600",
+  "tk-kepler-std-n4 400",
+  "tk-kepler-std-n3 300",
+  "soleil 700",
+  "soleil 500",
+  "kepler-std 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 2664,
+ "mobilePageHeight": 3449,
+ "mobileOverflowX": false
+}

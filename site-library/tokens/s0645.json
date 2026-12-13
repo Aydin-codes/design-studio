@@ -1,0 +1,260 @@
+{
+ "id": "s0645",
+ "url": "https://dragonfly1.studiofreight.dev",
+ "capturedAt": "2026-12-11T05:41:07.391Z",
+ "finalUrl": "https://dragonfly1.studiofreight.dev/",
+ "tokens": {
+  "title": "Dragonfly",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--font-mondwest": "\"Mondwest\"",
+   "--font-NonNaturalGrotesk": "\"Non Natural Grotesk\"",
+   "--font-NonNaturalMono": "\"Non Natural Mono\"",
+   "--white": "#fff",
+   "--white-transparent": "hsla(0,0%,100%,0)",
+   "--black": "#000",
+   "--black-transparent": "transparent",
+   "--grey": "#f2f2f2",
+   "--grey-transparent": "hsla(0,0%,95%,0)",
+   "--orange": "#fa4c14",
+   "--orange-transparent": "rgba(250,76,20,0)",
+   "--pink": "#ec39b6",
+   "--pink-transparent": "rgba(236,57,182,0)",
+   "--purple": "#5014fa",
+   "--purple-transparent": "rgba(80,20,250,0)",
+   "--ease-in-quad": "cubic-bezier(0.55,0.085,0.68,0.53)",
+   "--ease-in-cubic": "cubic-bezier(0.55,0.055,0.675,0.19)",
+   "--ease-in-quart": "cubic-bezier(0.895,0.03,0.685,0.22)",
+   "--ease-in-quint": "cubic-bezier(0.755,0.05,0.855,0.06)",
+   "--ease-in-expo": "cubic-bezier(0.95,0.05,0.795,0.035)",
+   "--ease-in-circ": "cubic-bezier(0.6,0.04,0.98,0.335)",
+   "--ease-out-quad": "cubic-bezier(0.25,0.46,0.45,0.94)",
+   "--ease-out-cubic": "cubic-bezier(0.215,0.61,0.355,1)",
+   "--ease-out-quart": "cubic-bezier(0.165,0.84,0.44,1)",
+   "--ease-out-quint": "cubic-bezier(0.23,1,0.32,1)",
+   "--ease-out-expo": "cubic-bezier(0.19,1,0.22,1)",
+   "--ease-out-circ": "cubic-bezier(0.075,0.82,0.165,1)",
+   "--ease-in-out-quad": "cubic-bezier(0.455,0.03,0.515,0.955)",
+   "--ease-in-out-cubic": "cubic-bezier(0.645,0.045,0.355,1)",
+   "--ease-in-out-quart": "cubic-bezier(0.77,0,0.175,1)",
+   "--ease-in-out-quint": "cubic-bezier(0.86,0,0.07,1)",
+   "--ease-in-out-expo": "cubic-bezier(1,0,0,1)",
+   "--ease-in-out-circ": "cubic-bezier(0.785,0.135,0.15,0.86)",
+   "--layout-columns-count": "4",
+   "--layout-columns-gap": "2.6666666667vw",
+   "--layout-margin": "4.2666666667vw",
+   "--layout-width": "calc(100vw - (2 * var(--layout-margin)))",
+   "--layout-column-width": "calc((var(--layout-width) - ((var(--layout-columns-count) - 1) * var(--layout-columns-gap))) / var(--layout-columns-count))",
+   "--header-height": "21.3333333333vw",
+   "--clip-angle": "1vh",
+   "--section-padding": "calc(17.0666666667vw + var(--clip-angle))"
+  },
+  "textColors": [
+   [
+    "rgb(242, 242, 242)",
+    501
+   ],
+   [
+    "rgb(0, 0, 0)",
+    122
+   ],
+   [
+    "rgb(250, 76, 20)",
+    68
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    60
+   ],
+   [
+    "rgb(31, 31, 31)",
+    16
+   ],
+   [
+    "rgb(242, 242, 242)",
+    13
+   ],
+   [
+    "rgb(250, 76, 20)",
+    7
+   ],
+   [
+    "rgb(18, 18, 18)",
+    3
+   ],
+   [
+    "rgb(236, 57, 182)",
+    1
+   ],
+   [
+    "rgb(80, 20, 250)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Non Natural Mono 400",
+    410
+   ],
+   [
+    "Non Natural Grotesk 700",
+    146
+   ],
+   [
+    "Mondwest 400",
+    115
+   ],
+   [
+    "Mondwest 700",
+    9
+   ],
+   [
+    "NON Natural Mono 400",
+    5
+   ],
+   [
+    "Non Natural Grotesk 400",
+    4
+   ],
+   [
+    "NON Natural Mono 300",
+    3
+   ],
+   [
+    "Non Natural Mono 300",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "9px",
+    224
+   ],
+   [
+    "12px",
+    190
+   ],
+   [
+    "28px",
+    110
+   ],
+   [
+    "32px",
+    56
+   ],
+   [
+    "18px",
+    56
+   ],
+   [
+    "95px",
+    15
+   ],
+   [
+    "110px",
+    12
+   ],
+   [
+    "16px",
+    9
+   ],
+   [
+    "24px",
+    6
+   ],
+   [
+    "182px",
+    6
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    121
+   ],
+   [
+    "2px",
+    5
+   ],
+   [
+    "1px",
+    4
+   ],
+   [
+    "3px",
+    2
+   ],
+   [
+    "5px",
+    1
+   ],
+   [
+    "20px",
+    1
+   ],
+   [
+    "100%",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(0, 0, 0) 0px 0px 0px 2px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.533) 0px 0px 9px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://dragonfly1.studiofreight.dev/fonts/Mondwest-Regular/Mondwest-Regular.woff2",
+   "https://dragonfly1.studiofreight.dev/fonts/Non-Natural-Grotesk-Bold/NONNaturalGrotesk-Bold.woff2",
+   "https://dragonfly1.studiofreight.dev/fonts/Non-Natural-Grotesk-Regular/NONNaturalGrotesk-Regular.woff2",
+   "https://dragonfly1.studiofreight.dev/fonts/Non-Natural-Mono-Light/NONNaturalMono-Light.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Dragonfly",
+  "lang": "en",
+  "description": "Dragonfly backs your favorite crypto projects. Global from day one.",
+  "h1": [
+   "DRAGONFLY BACKS\nYOUR FAVORITE\nCRYPTO PROJECTS",
+   "ABOUT关于",
+   "TEAM团队"
+  ],
+  "nav": [
+   "MEDIUM\nMEDIUM",
+   "00\nHOME",
+   "01\nABOUT",
+   "02\nRESEARCH",
+   "03\nTEAM",
+   "04\nPORTFOLIO",
+   "05\nCAREERS",
+   "CONTACT",
+   "TERMS",
+   "DISCLOSURES"
+  ]
+ },
+ "fontsLoaded": [
+  "Mondwest 400",
+  "Non Natural Grotesk 700",
+  "Non Natural Grotesk 500",
+  "Non Natural Mono 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 26,
+  "canvas": 23,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 28138,
+ "mobilePageHeight": 29486,
+ "mobileOverflowX": false
+}

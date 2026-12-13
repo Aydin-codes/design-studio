@@ -1,0 +1,199 @@
+{
+ "id": "s0113",
+ "url": "https://sportcare.tech/en",
+ "capturedAt": "2026-12-11T05:27:48.718Z",
+ "finalUrl": "https://sportcare.tech/en/",
+ "tokens": {
+  "title": "nesea SportCARE",
+  "body": "rgb(221, 221, 221)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(236, 0, 140)",
+    38
+   ],
+   [
+    "rgb(0, 0, 0)",
+    17
+   ],
+   [
+    "rgb(255, 255, 255)",
+    11
+   ],
+   [
+    "rgb(155, 155, 155)",
+    9
+   ],
+   [
+    "rgb(10, 10, 10)",
+    7
+   ],
+   [
+    "rgb(177, 177, 177)",
+    1
+   ],
+   [
+    "rgb(225, 48, 154)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    9
+   ],
+   [
+    "rgb(236, 0, 140)",
+    5
+   ],
+   [
+    "rgb(241, 241, 241)",
+    4
+   ],
+   [
+    "rgb(0, 0, 0)",
+    3
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "OpenSans_Bold 700",
+    27
+   ],
+   [
+    "Panton_Bold 400",
+    19
+   ],
+   [
+    "Panton 400",
+    17
+   ],
+   [
+    "OpenSans 400",
+    9
+   ],
+   [
+    "Panton 700",
+    6
+   ],
+   [
+    "Helvetica Neue 400",
+    4
+   ],
+   [
+    "Panton_Bold 700",
+    1
+   ],
+   [
+    "OpenSans 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15px",
+    27
+   ],
+   [
+    "14px",
+    19
+   ],
+   [
+    "36px",
+    10
+   ],
+   [
+    "24px",
+    6
+   ],
+   [
+    "72px",
+    6
+   ],
+   [
+    "16px",
+    4
+   ],
+   [
+    "11px",
+    3
+   ],
+   [
+    "18px",
+    3
+   ],
+   [
+    "12px",
+    3
+   ],
+   [
+    "44px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "30px",
+    2
+   ],
+   [
+    "",
+    1
+   ],
+   [
+    "0px 30px 30px 0px",
+    1
+   ],
+   [
+    "8px",
+    1
+   ],
+   [
+    "0px 8px 8px 0px",
+    1
+   ],
+   [
+    "5px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://sportcare.tech/wp-content/themes/nesea/css/font/style.css"
+  ]
+ },
+ "meta": {
+  "title": "nesea SportCARE",
+  "lang": "en-US",
+  "description": "",
+  "h1": [
+   "Would you like hassle-free planning for your sport event?"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Panton 400",
+  "Panton_Bold 700",
+  "OpenSans 400",
+  "OpenSans_Bold 700",
+  "icomoon normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 7166,
+ "mobilePageHeight": 7757,
+ "mobileOverflowX": false
+}

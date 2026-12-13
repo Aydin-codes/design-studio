@@ -1,0 +1,324 @@
+{
+ "id": "s0350",
+ "url": "https://www.jordangilroy.com",
+ "capturedAt": "2026-12-11T05:34:21.998Z",
+ "finalUrl": "https://www.jordangilroy.com/",
+ "tokens": {
+  "title": "Jordan Gilroy | Freelance Web Designer & Webflow Developer",
+  "body": "rgb(243, 244, 239)",
+  "cssVars": {
+   "--theme--background": "white",
+   "--text-main--font-family": "var(--font--primary-family)",
+   "--theme--text": "white",
+   "--text-main--font-size": "var(--size--1rem)",
+   "--text-main--line-height": "var(--line-height--1-5em)",
+   "--text-main--letter-spacing": "var(--letter-spacing--0em)",
+   "--space--small": "var(--size--0-5rem)",
+   "--text-large--font-family": "var(--font--primary-family)",
+   "--text-large--font-size": "var(--size--1-25rem)",
+   "--text-large--line-height": "var(--line-height--1-3em)",
+   "--text-large--letter-spacing": "var(--letter-spacing--0em)",
+   "--display--font-family": "var(--font--tertiary-family)",
+   "--display--font-size": "var(--size--16rem)",
+   "--display--line-height": "var(--line-height--1em)",
+   "--display--letter-spacing": "var(--letter-spacing--0-03em)",
+   "--h1--font-family": "var(--font--primary-family)",
+   "--h1--font-size": "1.75rem",
+   "--h1--line-height": "var(--line-height--1-3em)",
+   "--h1--letter-spacing": "var(--letter-spacing--0em)",
+   "--size--1-5rem": "1.5rem",
+   "--h2--font-family": "var(--font--primary-family)",
+   "--h2--font-size": "var(--size--1-5rem)",
+   "--h2--line-height": "var(--line-height--1-3em)",
+   "--h2--letter-spacing": "var(--letter-spacing--0em)",
+   "--h3--font-family": "var(--font--secondary-family)",
+   "--h3--font-size": "var(--size--0-75rem)",
+   "--h3--line-height": "var(--line-height--1em)",
+   "--h3--letter-spacing": "var(--letter-spacing--0em)",
+   "--h4--font-family": "var(--font--secondary-family)",
+   "--h4--font-size": ".5625rem",
+   "--h4--line-height": "var(--line-height--1em)",
+   "--h4--letter-spacing": "var(--letter-spacing--0em)",
+   "--h5--font-family<deleted|variable-d79192c3-2a74-b3b8-e7ee-c1902554f939>": "var(--font--primary-family)",
+   "--h5--font-size<deleted|variable-6b2bc134-e2e1-21fd-47bd-a26d3c891936>": "var(--size--1-5rem)",
+   "--h5--line-height<deleted|variable-7d1a98c9-ec4a-0355-d9b1-755879da3566>": "var(--line-height--1-3em)",
+   "--h5--letter-spacing<deleted|variable-547ae983-2bae-338e-a4b7-bf958f747e13>": "var(--letter-spacing--0em)",
+   "--h6--font-family<deleted|variable-0e83bbf3-1788-31dd-489d-716fe2bec69d>": "var(--font--primary-family)",
+   "--h6--font-size<deleted|variable-8afc1e46-67ec-a50a-a199-9ce30134d53c>": "var(--size--1rem)",
+   "--h6--line-height<deleted|variable-52e80af8-8673-6fba-0a92-c3864319241d>": "var(--line-height--1-3em)",
+   "--h6--letter-spacing<deleted|variable-8d1b8bb5-9491-842f-3f27-e1c2fbb4ea6d>": "var(--letter-spacing--0em)",
+   "--border-width--main": "1px",
+   "--theme--border": "white",
+   "--radius--large": ".5rem",
+   "--size--0-5rem": ".5rem",
+   "--size--0-75rem": ".75rem",
+   "--radius--main": ".125rem",
+   "--line-height--0-95em": ".95em",
+   "--space--extra-small": "var(--size--0-25rem)",
+   "--swatch--transparent": "#fff0",
+   "--swatch--brand-light": "#cfc4fe",
+   "--radius--round": "100vw",
+   "--size--3rem": "3rem",
+   "--space--medium": "var(--size--0-75rem)",
+   "--size--0-25rem": ".25rem",
+   "--size--2rem": "2rem",
+   "--button--border<deleted|variable-d1c20890-b9bf-52c5-153d-0534134d9f28>": "white",
+   "--button--background<deleted|variable-492df692-8a56-3316-a5e7-49c0af3fa2e5>": "white",
+   "--button--text<deleted|variable-84209501-7f5c-ffe0-334e-8db54f880ab8>": "white",
+   "--button--border-hover<deleted|variable-04513061-eb75-c413-3c12-ab9a459720c8>": "white",
+   "--button--background-hover<deleted|variable-bc220867-fcc4-3ccc-cbbf-0a96a9368244>": "white",
+   "--button--text-hover<deleted|variable-d1a0fdd8-56f7-a08b-78f7-7b7119484d24>": "white",
+   "--size--5rem": "5rem",
+   "--max-width--none": "none",
+   "--padding-vertical--main": "var(--size--8rem)",
+   "--padding-horizontal--main": "2rem",
+   "--text-small--font-family": "var(--font--primary-family)",
+   "--text-small--font-size": ".875rem",
+   "--text-small--line-height": "var(--line-height--1-5em)",
+   "--text-small--letter-spacing": "var(--letter-spacing--0em)",
+   "--padding-vertical--small": "var(--size--5rem)",
+   "--size--6rem": "6rem",
+   "--grid-gap--main": "var(--size--1rem)",
+   "--size--0rem": "0rem",
+   "--space--large": "var(--size--1-5rem)",
+   "--swatch--light": "#f3f4ef",
+   "--size--4rem": "4rem",
+   "--theme--accent": "white",
+   "--size--1rem": "1rem",
+   "--swatch--dark": "#191b20",
+   "--size--12rem": "12rem",
+   "--size--16rem": "16rem",
+   "--size--13rem": "13rem",
+   "--size--8rem": "8rem",
+   "--size--14rem": "14rem",
+   "--space--extra-large": "var(--size--4rem)",
+   "--line-height--1em": "1em",
+   "--letter-spacing--0-02em": "-.02em",
+   "--size--2-5rem": "2.5rem",
+   "--swatch--brand-dark": "#8348ff",
+   "--max-width--main": "90rem",
+   "--padding-vertical--none": "var(--size--0rem)",
+   "--padding-vertical--large": "var(--size--12rem)",
+   "--padding-vertical--extra-small": "var(--padding-horizontal--main)",
+   "--svg-stroke-width--main": "1px",
+   "--display--font-weight": "var(--font--tertiary-bold)",
+   "--display--text-transform": "var(--text-transform--inherit)",
+   "--h1--font-weight": "var(--font--primary-light)",
+   "--h1--text-transform": "var(--text-transform--inherit)",
+   "--h2--font-weight": "var(--font--primary-light)",
+   "--h2--text-transform": "var(--text-transform--inherit)",
+   "--h3--font-weight": "var(--font--secondary-regular)",
+   "--h3--text-transform": "var(--text-transform--uppercase)",
+   "--h4--font-weight": "var(--font--secondary-regular)",
+   "--h4--text-transform": "var(--text-transform--uppercase)",
+   "--text-large--font-weight": "var(--font--primary-light)",
+   "--text-large--text-transform": "var(--text-transform--inherit)",
+   "--text-main--font-weight": "var(--font--primary-light)",
+   "--text-main--text-transform": "var(--text-transform--none)",
+   "--text-small--font-weight": "var(--font--primary-light)",
+   "--text-small--text-transform": "var(--text-transform--inherit)",
+   "--font--primary-family": "\"Editorial New\",sans-serif",
+   "--font--primary-light": "var(--font-weight--300)",
+   "--font--secondary-family": "\"Gt America Mono\",sans-serif",
+   "--font--secondary-regular": "var(--font-weight--400)",
+   "--font--tertiary-family": "Respira,sans-serif",
+   "--font--tertiary-bold": "var(--font-weight--900)",
+   "--font-weight--inherit": "inherit",
+   "--font-weight--100": "100",
+   "--font-weight--200": "200",
+   "--font-weight--300": "300",
+   "--font-weight--400": "400",
+   "--font-weight--500": "500",
+   "--font-weight--600": "600",
+   "--font-weight--700": "700",
+   "--font-weight--800": "800",
+   "--font-weight--900": "900",
+   "--letter-spacing--0em": "0em",
+   "--letter-spacing--0-04em": "-.04em",
+   "--letter-spacing--0-03em": "-.03em",
+   "--line-height--1-5em": "1.5em",
+   "--line-height--1-3em": "1.3em",
+   "--size--0-125rem": ".125rem",
+   "--size--1-25rem": "1.25rem",
+   "--size--3-5rem": "3.5rem",
+   "--size--4-5rem": "4.5rem",
+   "--size--5-5rem": "5.5rem",
+   "--size--6-5rem": "6.5rem",
+   "--size--7rem": "7rem",
+   "--size--7-5rem": "7.5rem",
+   "--size--8-5rem": "8.5rem",
+   "--size--9rem": "9rem",
+   "--size--9-5rem": "9.5rem",
+   "--size--10rem": "10rem",
+   "--size--11rem": "11rem",
+   "--size--15rem": "15rem",
+   "--text-transform--inherit": "inherit",
+   "--text-transform--none": "none",
+   "--text-transform--uppercase": "uppercase",
+   "--text-transform--capitalize": "capitalize",
+   "--text-transform--lowercase": "lowercase"
+  },
+  "textColors": [
+   [
+    "color(srgb 0.952941 0.956863 0.937255 / 0.5)",
+    822
+   ],
+   [
+    "rgb(243, 244, 239)",
+    502
+   ],
+   [
+    "rgb(25, 27, 32)",
+    267
+   ],
+   [
+    "rgb(207, 196, 254)",
+    1
+   ],
+   [
+    "color(srgb 0.0980392 0.105882 0.12549 / 0.5)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(25, 27, 32)",
+    26
+   ],
+   [
+    "rgb(207, 196, 254)",
+    14
+   ],
+   [
+    "rgba(146, 146, 146, 0.06)",
+    12
+   ],
+   [
+    "rgba(0, 0, 0, 0.15)",
+    9
+   ],
+   [
+    "rgb(0, 0, 0)",
+    8
+   ],
+   [
+    "rgb(243, 244, 239)",
+    4
+   ],
+   [
+    "rgb(209, 197, 188)",
+    4
+   ],
+   [
+    "rgb(40, 41, 39)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Editorial New 300",
+    1206
+   ],
+   [
+    "Gt America Mono 400",
+    385
+   ],
+   [
+    "Respira 900",
+    1
+   ],
+   [
+    "Gt America Mono 300",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    822
+   ],
+   [
+    "12px",
+    309
+   ],
+   [
+    "28px",
+    180
+   ],
+   [
+    "20px",
+    100
+   ],
+   [
+    "9px",
+    76
+   ],
+   [
+    "24px",
+    60
+   ],
+   [
+    "39.952px",
+    45
+   ],
+   [
+    "316.8px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    9
+   ],
+   [
+    "4px",
+    4
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Jordan Gilroy | Freelance Web Designer & Webflow Developer",
+  "lang": "en",
+  "description": "I craft websites that align with your brand and engage your audience – creating meaningful and memorable experiences. As a freelance web designer and Webflow developer, I specialize in bespoke designs and interactive elements that make your website stand out and captivate visitors.",
+  "h1": [
+   "I craft websites that align with your brand\nand engage your audience – creating\nmeaningful and memorable experiences."
+  ],
+  "nav": [
+   "01\nINFO\nINFO",
+   "02\nWORK\nWORK",
+   "03\nARCHIVE\nARCHIVE",
+   "04\nCONTACT\nCONTACT",
+   "01Info",
+   "02Work",
+   "03Archive",
+   "04Contact",
+   "twitter [X]",
+   "Savee",
+   "Linkedin",
+   "Instagram",
+   "Claude",
+   "Studio X"
+  ]
+ },
+ "fontsLoaded": [
+  "Gt America Mono 400",
+  "Editorial New 300",
+  "Respira 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 89,
+  "libs": [
+   "gsap",
+   "Lenis",
+   "ScrollTrigger"
+  ]
+ },
+ "pageHeight": 15306,
+ "mobilePageHeight": 14382,
+ "mobileOverflowX": false
+}

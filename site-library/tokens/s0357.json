@@ -1,0 +1,93 @@
+{
+ "id": "s0357",
+ "url": "https://charliepite.com",
+ "capturedAt": "2026-12-11T05:34:40.749Z",
+ "finalUrl": "https://charliepite.com/",
+ "tokens": {
+  "title": "Charlie Pite. I write.",
+  "body": "rgb(16, 16, 16)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(247, 247, 247)",
+    145
+   ]
+  ],
+  "backgrounds": [],
+  "fonts": [
+   [
+    "IBM Plex Sans 300",
+    94
+   ],
+   [
+    "IBM Plex Mono 300",
+    50
+   ],
+   [
+    "IBM Plex Sans 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "19px",
+    93
+   ],
+   [
+    "12px",
+    50
+   ],
+   [
+    "156.96px",
+    1
+   ],
+   [
+    "25px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    10
+   ],
+   [
+    "48px",
+    1
+   ],
+   [
+    "20px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400&family=IBM+Plex+Sans:wght@300;400&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Charlie Pite. I write.",
+  "lang": "",
+  "description": "",
+  "h1": [
+   "Charlie Pite. I write.*"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "IBM Plex Mono 300",
+  "IBM Plex Sans 300",
+  "IBM Plex Sans 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 2,
+  "libs": []
+ },
+ "pageHeight": 3724,
+ "mobilePageHeight": 3942,
+ "mobileOverflowX": false
+}

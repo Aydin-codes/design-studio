@@ -1,0 +1,131 @@
+{
+ "id": "s0228",
+ "url": "https://middlename.co.uk",
+ "capturedAt": "2026-12-11T05:31:25.323Z",
+ "finalUrl": "https://middlename.co.uk/",
+ "tokens": {
+  "title": "Middle Name. We create brands with intelligence, character, and clarity.",
+  "body": "rgb(250, 248, 244)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    34
+   ],
+   [
+    "rgb(16, 40, 111)",
+    10
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(241, 241, 241)",
+    61
+   ],
+   [
+    "rgba(251, 247, 243, 0.25)",
+    14
+   ],
+   [
+    "rgb(237, 236, 233)",
+    6
+   ],
+   [
+    "",
+    4
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(16, 40, 111)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "General 600",
+    28
+   ],
+   [
+    "General 400",
+    16
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13.5px",
+    23
+   ],
+   [
+    "18px",
+    13
+   ],
+   [
+    "14px",
+    5
+   ],
+   [
+    "24px",
+    2
+   ],
+   [
+    "28px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    117
+   ],
+   [
+    "24px",
+    19
+   ],
+   [
+    "",
+    4
+   ],
+   [
+    "100%",
+    4
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    4
+   ]
+  ],
+  "fontLinks": [
+   "https://middlename.co.uk/fonts/GeneralGrotesque-Regular.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Middle Name. We create brands with intelligence, character, and clarity.",
+  "lang": "en",
+  "description": "Middle Name is a branding and design studio. With a strategic and collaborative approach, we create brands with intelligence, character, and clarity.",
+  "h1": [],
+  "nav": [
+   "ABOUT",
+   "TESTIMONIALS",
+   "CONTACT",
+   "INSTAGRAM"
+  ]
+ },
+ "fontsLoaded": [
+  "General 400",
+  "General 600"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 4,
+  "libs": []
+ },
+ "pageHeight": 1290,
+ "mobilePageHeight": 1094,
+ "mobileOverflowX": false
+}

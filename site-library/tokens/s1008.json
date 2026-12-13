@@ -1,0 +1,130 @@
+{
+ "id": "s1008",
+ "url": "https://www.snohetta.com",
+ "capturedAt": "2026-12-11T05:49:37.012Z",
+ "finalUrl": "https://www.snohetta.com/",
+ "tokens": {
+  "title": "Snøhetta",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--color-grey-1": "#757575",
+   "--color-grey-2": "#949494",
+   "--color-stroke": "#dfdfdf",
+   "--color-area-bg": "#f3f3f3",
+   "--color-foreground": "#000",
+   "--color-background": "#fff",
+   "--color-accent": "#42ff00"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    76
+   ],
+   [
+    "rgb(117, 117, 117)",
+    61
+   ],
+   [
+    "rgb(148, 148, 148)",
+    40
+   ],
+   [
+    "rgb(255, 255, 255)",
+    5
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    16
+   ],
+   [
+    "rgb(117, 117, 117)",
+    4
+   ],
+   [
+    "rgba(242, 242, 242, 0.65)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Dovre 300",
+    182
+   ]
+  ],
+  "fontSizes": [
+   [
+    "22px",
+    58
+   ],
+   [
+    "18px",
+    55
+   ],
+   [
+    "16px",
+    46
+   ],
+   [
+    "48px",
+    22
+   ],
+   [
+    "60px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "9999px",
+    1
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://www.snohetta.com/assets/fonts/DovreSocial-Light.woff2",
+   "https://www.snohetta.com/assets/fonts/DovreSocial-LightItalic.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Snøhetta",
+  "lang": "en",
+  "description": "Snøhetta is a global transdisciplinary practice. Creating places for societies to connect with each other and with the world around them is a primary motivation in our work. Dialogue and diversity empower this approach.",
+  "h1": [
+   "Snøhetta is a global transdisciplinary practice, working on projects of all scales."
+  ],
+  "nav": [
+   "Snøhetta",
+   "Menu",
+   "People",
+   "Process",
+   "Projects",
+   "News",
+   "About",
+   "Sustainability",
+   "Perspectives",
+   "Contact",
+   "Studios",
+   "Architecture",
+   "Landscape",
+   "Interior"
+  ]
+ },
+ "fontsLoaded": [
+  "Dovre 300"
+ ],
+ "motionHints": {
+  "runningAnimations": 3,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 5398,
+ "mobilePageHeight": 4758,
+ "mobileOverflowX": false
+}

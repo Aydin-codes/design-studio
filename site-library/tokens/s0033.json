@@ -1,0 +1,267 @@
+{
+ "id": "s0033",
+ "url": "https://www.getvesto.com",
+ "capturedAt": "2026-12-11T05:25:00.040Z",
+ "finalUrl": "https://www.vesto.com/",
+ "tokens": {
+  "title": "Vesto | All of your financial accounts, in one view",
+  "body": "rgb(249, 248, 241)",
+  "cssVars": {
+   "--surface--secondary": "#f9f8f1",
+   "--text--primary": "#2e2e27",
+   "--black": "black",
+   "--granite--700": "#74746a",
+   "--stroke-secondary": "#2e2e1f1f",
+   "--white": "white",
+   "--brand--dark--evergreen--900": "#0b3721",
+   "--brand--primary": "#3e7b52",
+   "--light-grey": "#f4f4f4",
+   "--borders--secondary": "#2e2e1f1f",
+   "--granite-alpha--50": "#69694208",
+   "--evergreen--950": "#061f13",
+   "--transparent": "#fff0",
+   "--surface-hover": "#2e2e1f0f",
+   "--text--secondary": "#74746a",
+   "--text--tertiary": "#bfbfbb",
+   "--surface--tertiary": "#f2f1e8",
+   "--box-shadow-green": "#24423b0d",
+   "--stroke-tertiary": "#2e2e1f08",
+   "--granite--900": "#2e2e27",
+   "--graphite--950": "#191915",
+   "--text--quaternary": "#322f2a",
+   "--shadow-lg": "#0000001a",
+   "--evergeen-700": "#3e7b52",
+   "--error-red-700": "#d13834",
+   "--stroke-primary": "#2e2e1f3b",
+   "--spacer": "#fff0",
+   "--spacer-2": "#fff0",
+   "--spacer-3": "#fff0",
+   "--spacer-4": "#fff0",
+   "--spacer-5": "#fff0",
+   "--graphite-25": "#f7f7f4",
+   "--black-alpha-100": "var(--black)",
+   "--surface--quaternary": "#e1e1bf"
+  },
+  "textColors": [
+   [
+    "rgb(46, 46, 39)",
+    64
+   ],
+   [
+    "rgb(255, 255, 255)",
+    27
+   ],
+   [
+    "rgb(191, 191, 187)",
+    20
+   ],
+   [
+    "rgb(116, 116, 106)",
+    17
+   ],
+   [
+    "rgb(11, 55, 33)",
+    3
+   ],
+   [
+    "rgb(244, 244, 244)",
+    2
+   ],
+   [
+    "rgb(22, 21, 18)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.85)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    19
+   ],
+   [
+    "rgb(62, 123, 82)",
+    12
+   ],
+   [
+    "rgb(242, 241, 232)",
+    11
+   ],
+   [
+    "rgb(11, 55, 33)",
+    7
+   ],
+   [
+    "rgb(6, 31, 19)",
+    5
+   ],
+   [
+    "rgba(46, 46, 31, 0.5)",
+    5
+   ],
+   [
+    "rgb(249, 248, 241)",
+    3
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Twklausanne 400",
+    67
+   ],
+   [
+    "Twklausanne 200",
+    35
+   ],
+   [
+    "Twklausanne 300",
+    17
+   ],
+   [
+    "Twklausanne 500",
+    13
+   ],
+   [
+    "Twklausanne 700",
+    3
+   ],
+   [
+    "Test tiempos headline 300",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    66
+   ],
+   [
+    "14px",
+    29
+   ],
+   [
+    "40px",
+    11
+   ],
+   [
+    "18px",
+    10
+   ],
+   [
+    "24px",
+    6
+   ],
+   [
+    "20px",
+    5
+   ],
+   [
+    "12px",
+    4
+   ],
+   [
+    "32px",
+    2
+   ],
+   [
+    "28px",
+    2
+   ],
+   [
+    "64px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    28
+   ],
+   [
+    "12px",
+    25
+   ],
+   [
+    "900px",
+    14
+   ],
+   [
+    "8px",
+    6
+   ],
+   [
+    "1000px",
+    5
+   ],
+   [
+    "10px 10px 0px 0px",
+    1
+   ],
+   [
+    "12px 0px 0px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(36, 66, 59, 0.05) 0px 40px 75px -25px",
+    3
+   ],
+   [
+    "rgba(16, 24, 40, 0.18) 0px 24px 48px -12px",
+    1
+   ],
+   [
+    "rgba(34, 34, 6, 0.08) 0px 8px 50px -4px, rgba(34, 34, 6, 0.1) 0px 6px 16px -6px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css?family=Inter:400"
+  ]
+ },
+ "meta": {
+  "title": "Vesto | All of your financial accounts, in one view",
+  "lang": "en",
+  "description": "Join 100+ leading companies using Vesto to connect and control all of their global financial accounts from one dashboard.",
+  "h1": [
+   "All of your company's\nfinancial accounts in one view"
+  ],
+  "nav": [
+   "Customers",
+   "Blog",
+   "Security",
+   "About",
+   "Sign in",
+   "Schedule a demo"
+  ]
+ },
+ "fontsLoaded": [
+  "Twklausanne 400",
+  "Twklausanne 200",
+  "Twklausanne 300",
+  "Twklausanne 500",
+  "Test tiempos headline 300",
+  "Inter 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": [
+   "lottie",
+   "Swiper"
+  ]
+ },
+ "pageHeight": 8595,
+ "mobilePageHeight": 11190,
+ "mobileOverflowX": false
+}

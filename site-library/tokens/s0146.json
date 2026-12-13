@@ -1,0 +1,179 @@
+{
+ "id": "s0146",
+ "url": "https://devouringdetails.com",
+ "capturedAt": "2026-12-11T05:28:39.448Z",
+ "finalUrl": "https://devouringdetails.com/",
+ "tokens": {
+  "title": "Devouring Details",
+  "body": "rgb(252, 252, 252)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(111, 111, 111)",
+    90
+   ],
+   [
+    "rgb(0, 0, 0)",
+    34
+   ],
+   [
+    "rgb(23, 23, 23)",
+    24
+   ],
+   [
+    "rgb(255, 255, 255)",
+    24
+   ],
+   [
+    "color(display-p3 0.99 0.4 0.02)",
+    9
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(248, 248, 248)",
+    58
+   ],
+   [
+    "rgb(23, 23, 23)",
+    35
+   ],
+   [
+    "rgb(252, 252, 252)",
+    32
+   ],
+   [
+    "rgb(143, 143, 143)",
+    30
+   ],
+   [
+    "color(display-p3 0.99 0.4 0.02)",
+    11
+   ],
+   [
+    "rgb(199, 199, 199)",
+    3
+   ],
+   [
+    "rgb(133, 133, 133)",
+    3
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "DD 500",
+    104
+   ],
+   [
+    "a 400",
+    41
+   ],
+   [
+    "a 500",
+    24
+   ],
+   [
+    "DD 400",
+    10
+   ],
+   [
+    "Georgia 500",
+    1
+   ],
+   [
+    "JetBrains Mono 500",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13px",
+    66
+   ],
+   [
+    "24px",
+    54
+   ],
+   [
+    "28px",
+    26
+   ],
+   [
+    "48px",
+    25
+   ],
+   [
+    "16px",
+    5
+   ],
+   [
+    "32px",
+    5
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    49
+   ],
+   [
+    "9999px",
+    35
+   ],
+   [
+    "6px",
+    25
+   ],
+   [
+    "4px",
+    7
+   ],
+   [
+    "24px",
+    6
+   ],
+   [
+    "16px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(237, 237, 237) 0px 0px 0px 1px",
+    6
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Devouring Details",
+  "lang": "en",
+  "description": "An interactive reference manual for interaction-curious designers.",
+  "h1": [],
+  "nav": [
+   "Platform",
+   "Structure",
+   "Register",
+   "FAQ",
+   "Login"
+  ]
+ },
+ "fontsLoaded": [
+  "DD 500",
+  "JetBrains Mono 400",
+  "a 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 22,
+  "libs": []
+ },
+ "pageHeight": 10379,
+ "mobilePageHeight": 6912,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,226 @@
+{
+ "id": "s0642",
+ "url": "http://webprofits.com.au",
+ "capturedAt": "2026-12-11T05:40:59.972Z",
+ "finalUrl": "https://webprofits.com.au/",
+ "tokens": {
+  "title": "Webprofits | Ecommerce & Lead Gen Marketing Agency",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--red": "#EA4648",
+   "--red-hover": "#D63A3C",
+   "--red-glow": "rgba(234, 70, 72, 0.10)",
+   "--red-subtle": "rgba(234, 70, 72, 0.06)",
+   "--ink": "#070909",
+   "--ink-secondary": "#4A4A4A",
+   "--ink-muted": "#767676",
+   "--ink-faint": "#A0A0A0",
+   "--bg-white": "#FFFFFF",
+   "--bg-cream": "#F7F6F5",
+   "--bg-warm": "#F0EEEB",
+   "--bg-cta": "linear-gradient(135deg, #FFF5F5 0%, #FFF0EC 40%, #FFEEE8 100%)",
+   "--card-shadow": "0 1px 3px rgba(7, 9, 9, 0.04), 0 6px 24px rgba(7, 9, 9, 0.06)",
+   "--card-shadow-hover": "0 2px 8px rgba(7, 9, 9, 0.06), 0 12px 40px rgba(7, 9, 9, 0.10)",
+   "--card-border": "1px solid rgba(7, 9, 9, 0.06)",
+   "--card-radius": "16px",
+   "--font-display": "'Gellix', -apple-system, BlinkMacSystemFont, sans-serif",
+   "--font-body": "'Gellix', -apple-system, BlinkMacSystemFont, sans-serif",
+   "--max-width": "1400px",
+   "--section-pad": "clamp(64px, 10vw, 120px)",
+   "--section-pad-sm": "clamp(48px, 7vw, 80px)"
+  },
+  "textColors": [
+   [
+    "rgb(7, 9, 9)",
+    49
+   ],
+   [
+    "rgb(74, 74, 74)",
+    48
+   ],
+   [
+    "rgb(118, 118, 118)",
+    33
+   ],
+   [
+    "rgb(245, 166, 35)",
+    30
+   ],
+   [
+    "rgb(234, 70, 72)",
+    28
+   ],
+   [
+    "rgba(255, 255, 255, 0.6)",
+    17
+   ],
+   [
+    "rgb(255, 255, 255)",
+    5
+   ],
+   [
+    "rgba(255, 255, 255, 0.4)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    44
+   ],
+   [
+    "rgb(247, 246, 245)",
+    20
+   ],
+   [
+    "rgb(234, 70, 72)",
+    5
+   ],
+   [
+    "rgba(234, 70, 72, 0.06)",
+    4
+   ],
+   [
+    "rgb(7, 9, 9)",
+    2
+   ],
+   [
+    "rgba(7, 9, 9, 0.1)",
+    2
+   ],
+   [
+    "rgb(42, 42, 42)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.92)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Gellix 400",
+    83
+   ],
+   [
+    "Gellix 600",
+    51
+   ],
+   [
+    "Gellix 700",
+    40
+   ],
+   [
+    "Gellix 500",
+    31
+   ],
+   [
+    "DM Sans 400",
+    7
+   ],
+   [
+    "DM Sans 600",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    167
+   ],
+   [
+    "32px",
+    10
+   ],
+   [
+    "48px",
+    6
+   ],
+   [
+    "5px",
+    5
+   ],
+   [
+    "4.5px",
+    5
+   ],
+   [
+    "18px",
+    4
+   ],
+   [
+    "12.48px",
+    4
+   ],
+   [
+    "35.52px",
+    3
+   ],
+   [
+    "28.8px",
+    3
+   ],
+   [
+    "72px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "16px",
+    22
+   ],
+   [
+    "100px",
+    21
+   ],
+   [
+    "50%",
+    17
+   ],
+   [
+    "10px",
+    11
+   ],
+   [
+    "8px",
+    6
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://webprofits.com.au/assets/fonts/GellixRegular.woff2",
+   "https://webprofits.com.au/assets/fonts/GellixBold.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Webprofits | Ecommerce & Lead Gen Marketing Agency",
+  "lang": "en",
+  "description": "Senior marketers running your growth inside Claude Code. Founded 2006, $500M+ managed ad spend, brands scaled from $0 to $52M. Get your growth plan.",
+  "h1": [
+   "Performance marketing, run by senior marketers inside Claude Code."
+  ],
+  "nav": [
+   "Case Studies",
+   "About Us",
+   "Claude Code",
+   "Academy",
+   "Get Your Growth Plan"
+  ]
+ },
+ "fontsLoaded": [
+  "Gellix 400",
+  "Gellix 500",
+  "Gellix 600",
+  "Gellix 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 8519,
+ "mobilePageHeight": 14816,
+ "mobileOverflowX": false
+}

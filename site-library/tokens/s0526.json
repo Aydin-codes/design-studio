@@ -1,0 +1,115 @@
+{
+ "id": "s0526",
+ "url": "https://www.dailydispatch.app",
+ "capturedAt": "2026-12-11T05:38:51.607Z",
+ "finalUrl": "https://www.dailydispatch.app/",
+ "tokens": {
+  "title": "The Daily Dispatch - Your Personalized Daily Briefings",
+  "body": "rgb(236, 228, 217)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(79, 72, 62)",
+    13
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(79, 72, 62)",
+    1
+   ],
+   [
+    "rgb(244, 240, 234)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Perfectly Nineties 400",
+    5
+   ],
+   [
+    "Inter 600",
+    4
+   ],
+   [
+    "Inter 400",
+    2
+   ],
+   [
+    "Inter 500",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    4
+   ],
+   [
+    "20px",
+    2
+   ],
+   [
+    "26px",
+    1
+   ],
+   [
+    "12px",
+    1
+   ],
+   [
+    "32px",
+    1
+   ],
+   [
+    "107.628px",
+    1
+   ],
+   [
+    "59.6324px",
+    1
+   ],
+   [
+    "61.9562px",
+    1
+   ],
+   [
+    "40px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@300;400;500;600&display=swap",
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@300;400;500;600&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "The Daily Dispatch - Your Personalized Daily Briefings",
+  "lang": "en",
+  "description": "The Daily Dispatch is a personalized digital publication that delivers daily briefings on people or companies you follow, topics or stocks you're interested in, by sourcing Twitter, blogs, substacks, stocks and other sources.",
+  "h1": [
+   "The Daily Dispatch"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Perfectly Nineties 400",
+  "Inter 400",
+  "Inter 500",
+  "Inter 600"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

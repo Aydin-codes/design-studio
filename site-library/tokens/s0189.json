@@ -1,0 +1,87 @@
+{
+ "id": "s0189",
+ "url": "https://www.otherkind.design",
+ "capturedAt": "2026-12-11T05:30:17.545Z",
+ "finalUrl": "https://www.otherkind.design/",
+ "tokens": {
+  "title": "Otherkind",
+  "body": "rgb(247, 247, 247)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "lab(48.496 0 0)",
+    25
+   ],
+   [
+    "lab(84.92 0 -0.0000119209)",
+    14
+   ],
+   [
+    "rgb(255, 255, 255)",
+    8
+   ],
+   [
+    "rgb(0, 0, 0)",
+    3
+   ],
+   [
+    "lab(15.204 0 -0.00000596046)",
+    2
+   ]
+  ],
+  "backgrounds": [],
+  "fonts": [
+   [
+    "monument 400",
+    41
+   ],
+   [
+    "monumentMono 400",
+    8
+   ],
+   [
+    "monument 500",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    44
+   ],
+   [
+    "12px",
+    8
+   ]
+  ],
+  "radii": [
+   [
+    "20px",
+    10
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Otherkind",
+  "lang": "en",
+  "description": "An interface and brand design studio",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "monument normal",
+  "monumentMono normal",
+  "monumentMono Fallback normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 3,
+  "libs": []
+ },
+ "pageHeight": 3072,
+ "mobilePageHeight": 4768,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,173 @@
+{
+ "id": "s0175",
+ "url": "https://shockingmike.github.io/kern-society",
+ "capturedAt": "2026-12-11T05:29:31.862Z",
+ "finalUrl": "https://shockingmike.github.io/kern-society/",
+ "tokens": {
+  "title": "Kern Society · Independent type foundry",
+  "body": "rgb(239, 235, 227)",
+  "cssVars": {
+   "--paper": "#EFEBE3",
+   "--ink": "#0E0E0E",
+   "--signal": "#FF3B1A",
+   "--fg": "var(--ink)",
+   "--bg": "var(--paper)",
+   "--pad": "clamp(16px, 2.2vw, 40px)",
+   "--gap": "clamp(12px, 1.4vw, 24px)",
+   "--nav-h": "64px",
+   "--f-elastik": "\"Roboto Flex\", \"Arial Narrow\", Arial, sans-serif",
+   "--f-morrow": "\"Fraunces\", Georgia, \"Times New Roman\", serif",
+   "--f-relay": "\"Recursive\", ui-monospace, Consolas, \"Courier New\", monospace",
+   "--ease": "cubic-bezier(.2, .7, .1, 1)"
+  },
+  "textColors": [
+   [
+    "rgb(14, 14, 14)",
+    189
+   ],
+   [
+    "rgb(239, 235, 227)",
+    68
+   ],
+   [
+    "rgba(239, 235, 227, 0.4)",
+    42
+   ],
+   [
+    "rgb(255, 59, 26)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(14, 14, 14)",
+    17
+   ],
+   [
+    "rgb(239, 235, 227)",
+    10
+   ],
+   [
+    "rgb(255, 59, 26)",
+    10
+   ]
+  ],
+  "fonts": [
+   [
+    "Roboto Flex 400",
+    104
+   ],
+   [
+    "Recursive 460",
+    64
+   ],
+   [
+    "Roboto Flex 500",
+    39
+   ],
+   [
+    "Recursive 600",
+    22
+   ],
+   [
+    "Recursive 400",
+    16
+   ],
+   [
+    "Fraunces 400",
+    13
+   ],
+   [
+    "Roboto Flex 600",
+    11
+   ],
+   [
+    "Roboto Flex 750",
+    8
+   ]
+  ],
+  "fontSizes": [
+   [
+    "25.92px",
+    68
+   ],
+   [
+    "13px",
+    47
+   ],
+   [
+    "67.68px",
+    42
+   ],
+   [
+    "14px",
+    17
+   ],
+   [
+    "453.539px",
+    11
+   ],
+   [
+    "12px",
+    10
+   ],
+   [
+    "16px",
+    9
+   ],
+   [
+    "23.08px",
+    8
+   ],
+   [
+    "16.3367px",
+    8
+   ],
+   [
+    "17px",
+    7
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,100..900,0..100,0..1;1,9..144,100..900,0..100,0..1&family=Recursive:slnt,wght,CASL,CRSV,MONO@-15..0,300..1000,0..1,0..1,0..1&family=Roboto+Flex:opsz,slnt,wdth,wght,GRAD@8..144,-10..0,25..151,100..1000,-200..150&display=swap",
+   "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,100..900,0..100,0..1;1,9..144,100..900,0..100,0..1&family=Recursive:slnt,wght,CASL,CRSV,MONO@-15..0,300..1000,0..1,0..1,0..1&family=Roboto+Flex:opsz,slnt,wdth,wght,GRAD@8..144,-10..0,25..151,100..1000,-200..150&display=swap",
+   "https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,slnt,wdth,wght,GRAD@8..144,-10..0,25..151,100..1000,-200..150&text=%E2%86%92&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Kern Society · Independent type foundry",
+  "lang": "en",
+  "description": "Kern Society is an independent type foundry making variable fonts that stretch, soften and loosen up. Test drive KS Elastik, KS Morrow and KS Relay.",
+  "h1": [
+   "Kern Society\nK\nE\nR\nN\nS\nO\nC\nI\nE\nT\nY"
+  ],
+  "nav": [
+   "Typefaces",
+   "Test drive",
+   "Licensing"
+  ]
+ },
+ "fontsLoaded": [
+  "Fraunces 100 900 italic",
+  "Fraunces 100 900",
+  "Recursive 300 1000",
+  "Roboto Flex 100 1000"
+ ],
+ "motionHints": {
+  "runningAnimations": 28,
+  "canvas": 1,
+  "video": 0,
+  "libs": [
+   "gsap",
+   "Lenis",
+   "ScrollTrigger"
+  ]
+ },
+ "pageHeight": 9187,
+ "mobilePageHeight": 8778,
+ "mobileOverflowX": false
+}

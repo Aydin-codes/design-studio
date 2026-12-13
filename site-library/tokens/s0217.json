@@ -1,0 +1,165 @@
+{
+ "id": "s0217",
+ "url": "https://www.fora-concept.com",
+ "capturedAt": "2026-12-11T05:31:09.495Z",
+ "finalUrl": "https://www.fora-concept.com/",
+ "tokens": {
+  "title": "FORA",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--black": "#000",
+   "--white": "#fff",
+   "--lightwhite": "rgba(255, 255, 255, 0.35)",
+   "--hoverwhite": "rgba(255, 255, 255, 0.5)",
+   "--red": "#a9553c",
+   "--darkred": "#a04d35",
+   "--pink": "#ddbdea",
+   "--darkpink": "#d6b1e5",
+   "--green": "#245752",
+   "--darkgreen": "#1c4944",
+   "--gray": "#e5e5e5",
+   "--lightgray": "#f2f2f2",
+   "--fontsize-1": "5.4rem",
+   "--fontsize-2": "3.5rem",
+   "--fontsize-3": "2.8rem",
+   "--fontsize-4": "2.3rem",
+   "--fontsize-5": "2rem",
+   "--fontsize-6": "1.9rem",
+   "--fontsize-7": "1.8rem",
+   "--fontsize-8": "1.5rem",
+   "--xPos": "-105%",
+   "--xPosActive": "0"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    329
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    73
+   ],
+   [
+    "rgb(255, 255, 255)",
+    49
+   ],
+   [
+    "rgb(214, 177, 229)",
+    25
+   ],
+   [
+    "rgb(221, 189, 234)",
+    4
+   ],
+   [
+    "rgb(169, 85, 60)",
+    3
+   ],
+   [
+    "rgb(36, 87, 82)",
+    2
+   ],
+   [
+    "rgb(160, 77, 53)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.35)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Theinhardt 400",
+    272
+   ],
+   [
+    "Theinhardt 700",
+    56
+   ],
+   [
+    "Theinhardt Medium 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "23px",
+    142
+   ],
+   [
+    "19px",
+    116
+   ],
+   [
+    "15px",
+    60
+   ],
+   [
+    "35px",
+    6
+   ],
+   [
+    "36px",
+    5
+   ]
+  ],
+  "radii": [
+   [
+    "9999px",
+    101
+   ],
+   [
+    "5px",
+    97
+   ],
+   [
+    "20px 20px 0px 0px",
+    23
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://www.fora-concept.com/assets/fonts/Theinhardt-Regular.woff2",
+   "https://www.fora-concept.com/assets/fonts/Theinhardt-Regular.woff",
+   "https://www.fora-concept.com/assets/fonts/Theinhardt-Medium.woff2",
+   "https://www.fora-concept.com/assets/fonts/Theinhardt-Medium.woff"
+  ]
+ },
+ "meta": {
+  "title": "FORA",
+  "lang": "de",
+  "description": "Strategy and Communication: Wir beraten Marken, produzieren\nKommunikation, strukturieren Prozesse und bauen effektive Organisationen.",
+  "h1": [
+   "Fora Strategy and Communication"
+  ],
+  "nav": [
+   "Follow on Instagram",
+   "Follow on Instagram",
+   "About",
+   "Team",
+   "Work",
+   "Contact",
+   "Home",
+   "About",
+   "Team",
+   "Work",
+   "Contact"
+  ]
+ },
+ "fontsLoaded": [
+  "Theinhardt 400",
+  "Theinhardt Medium 600"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 2,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 3129,
+ "mobileOverflowX": false
+}

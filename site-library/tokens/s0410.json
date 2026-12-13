@@ -1,0 +1,109 @@
+{
+ "id": "s0410",
+ "url": "https://heydays.no",
+ "capturedAt": "2026-12-11T05:36:13.545Z",
+ "finalUrl": "https://heydays.no/",
+ "tokens": {
+  "title": "Heydays Design Studio",
+  "body": "rgb(170, 161, 181)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    80
+   ],
+   [
+    "rgb(255, 255, 255)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(170, 161, 181)",
+    1
+   ],
+   [
+    "rgb(71, 86, 53)",
+    1
+   ],
+   [
+    "rgb(86, 85, 55)",
+    1
+   ],
+   [
+    "rgb(52, 4, 12)",
+    1
+   ],
+   [
+    "rgb(66, 54, 39)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Heydays Uten 1.7 400",
+    84
+   ]
+  ],
+  "fontSizes": [
+   [
+    "24px",
+    64
+   ],
+   [
+    "18px",
+    11
+   ],
+   [
+    "16px",
+    5
+   ],
+   [
+    "36px",
+    3
+   ],
+   [
+    "20px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "999px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Heydays Design Studio",
+  "lang": "en",
+  "description": "Heydays is a design studio creating brands and digital products speaking to both heart and mind.",
+  "h1": [
+   "Heydays is now Kurppa Hosk",
+   "Heydays is a design studio creating brands and digital products speaking to both heart and mind."
+  ],
+  "nav": [
+   "Heydays",
+   "Work",
+   "Contact"
+  ]
+ },
+ "fontsLoaded": [
+  "Heydays Uten 1.7 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 4502,
+ "mobilePageHeight": 3671,
+ "mobileOverflowX": false
+}

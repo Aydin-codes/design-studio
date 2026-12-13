@@ -1,0 +1,111 @@
+{
+ "id": "s0717",
+ "url": "https://benvenusa.com",
+ "capturedAt": "2026-12-11T05:42:42.759Z",
+ "finalUrl": "https://benvenusa.com/",
+ "tokens": {
+  "title": "Benvenusa Italian Wines",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--swiper-theme-color": "#007aff",
+   "--scroll-gap": "0",
+   "--section-spacing": "10px",
+   "--nav-height": "60px",
+   "--footer-height": "190px",
+   "--producer-top": "179px",
+   "--page-top": "128px"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    55
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(172, 0, 239)",
+    43
+   ],
+   [
+    "rgb(255, 255, 255)",
+    5
+   ],
+   [
+    "rgb(195, 195, 195)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Syllabus 400",
+    51
+   ],
+   [
+    "DieGrotesk 400",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "32.5939px",
+    20
+   ],
+   [
+    "15.297px",
+    20
+   ],
+   [
+    "47.8909px",
+    6
+   ],
+   [
+    "14px",
+    4
+   ],
+   [
+    "26px",
+    2
+   ],
+   [
+    "21.0142px",
+    1
+   ],
+   [
+    "76.6254px",
+    1
+   ],
+   [
+    "23.0142px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Benvenusa Italian Wines",
+  "lang": "en-NZ",
+  "description": "We represent a small portfolio of artisanal, truly micro wine producers from Friuli Venezia Giulia, Tuscany, Sicily, Sardinia and Slovenia.",
+  "h1": [
+   "A HISTORY OF THE FUTURE"
+  ],
+  "nav": [
+   "PRODUCERS",
+   "DISTRIBUTORS"
+  ]
+ },
+ "fontsLoaded": [
+  "DieGrotesk 400",
+  "Syllabus 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 2597,
+ "mobilePageHeight": 8344,
+ "mobileOverflowX": false
+}

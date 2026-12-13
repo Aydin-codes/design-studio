@@ -1,0 +1,132 @@
+{
+ "id": "s0709",
+ "url": "https://www.anecdotarural.com",
+ "capturedAt": "2026-12-11T05:42:34.265Z",
+ "finalUrl": "https://www.anecdotarural.com/en",
+ "tokens": {
+  "title": "Anècdota",
+  "body": "rgb(242, 241, 233)",
+  "cssVars": {
+   "--color-pink": "#ffbed1",
+   "--color-orange": "#fb4329",
+   "--color-white": "#fff",
+   "--color-beige": "#f2f1e9",
+   "--color-light-gray": "#e6e4d5",
+   "--nav-bar-height": "2rem"
+  },
+  "textColors": [
+   [
+    "rgb(251, 67, 41)",
+    410
+   ],
+   [
+    "rgba(0, 0, 0, 0.75)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(242, 241, 233)",
+    59
+   ],
+   [
+    "rgb(255, 190, 209)",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.5)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "ivar 400",
+    361
+   ],
+   [
+    "neueHass 400",
+    49
+   ],
+   [
+    "Helvetica Neue 400",
+    3
+   ],
+   [
+    "Helvetica Neue 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    382
+   ],
+   [
+    "12px",
+    8
+   ],
+   [
+    "13.6px",
+    8
+   ],
+   [
+    "24px",
+    7
+   ],
+   [
+    "14.4px",
+    5
+   ],
+   [
+    "14px",
+    1
+   ],
+   [
+    "32px",
+    1
+   ],
+   [
+    "17.6px",
+    1
+   ],
+   [
+    "19.2px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    98
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.2) 0px 2px 4px 0px",
+    45
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Anècdota",
+  "lang": "en",
+  "description": "Single origin olive oils",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "ivar 400",
+  "ivar 400 italic",
+  "neueHass 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 6741,
+ "mobilePageHeight": 9679,
+ "mobileOverflowX": false
+}

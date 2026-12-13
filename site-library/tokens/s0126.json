@@ -1,0 +1,283 @@
+{
+ "id": "s0126",
+ "url": "https://typer.space",
+ "capturedAt": "2026-12-11T05:28:12.804Z",
+ "finalUrl": "https://typer.space/",
+ "tokens": {
+  "title": "Typer - Free Private AI for Mac. No Account, No Ads.",
+  "body": "rgb(235, 226, 215)",
+  "cssVars": {
+   "--ground": "#ebe2d7",
+   "--surface": "#f4efe7",
+   "--wash": "#dad2c7",
+   "--line": "#342618",
+   "--line-hover": "#46362a",
+   "--line-dim": "#6a6054",
+   "--line-subtle": "#b6ada1",
+   "--line-muted": "#6b6154",
+   "--line-invert": "#f4efe7",
+   "--accent": "#342618",
+   "--accent-soft": "#e0d9cd",
+   "--accent-soft-hover": "#d5cbbd",
+   "--status-ready": "#4d7b53",
+   "--shadow-base": "52 38 24",
+   "--shadow-soft": "0 2px 24px rgb(var(--shadow-base) / 8%)",
+   "--night": "#2b1e13",
+   "--night-line": "#ece7df",
+   "--night-dim": "#bcb0a2",
+   "--r-chip": "8px",
+   "--r-control": "12px",
+   "--r-card": "20px",
+   "--r-pill": "999px",
+   "--settle": "cubic-bezier(0.16, 1, 0.3, 1)",
+   "--t-hero": "4.25rem",
+   "--t-title": "2.75rem",
+   "--t-sub": "2rem",
+   "--t-point": "1.375rem",
+   "--t-lead": "1.125rem",
+   "--t-body": "1rem",
+   "--t-small": "0.875rem",
+   "--t-fine": "0.75rem",
+   "--measure": "880px",
+   "--measure-narrow": "660px",
+   "--section-gap": "3.5rem",
+   "--font-family": "-apple-system, BlinkMacSystemFont, \"SF Pro\", \"Inter\", system-ui, sans-serif",
+   "--font-heading": "ui-rounded, \"SF Pro Rounded\", Nunito, -apple-system, BlinkMacSystemFont, system-ui, sans-serif",
+   "--font-size": "16px",
+   "--line-height": "1.5"
+  },
+  "textColors": [
+   [
+    "rgb(33, 28, 20)",
+    302
+   ],
+   [
+    "rgb(52, 38, 24)",
+    199
+   ],
+   [
+    "rgb(51, 38, 26)",
+    103
+   ],
+   [
+    "rgb(106, 96, 84)",
+    66
+   ],
+   [
+    "rgb(99, 94, 89)",
+    18
+   ],
+   [
+    "rgb(188, 176, 162)",
+    13
+   ],
+   [
+    "rgb(236, 231, 223)",
+    8
+   ],
+   [
+    "rgb(243, 223, 174)",
+    8
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(243, 237, 228)",
+    52
+   ],
+   [
+    "rgb(234, 225, 213)",
+    26
+   ],
+   [
+    "rgb(52, 44, 37)",
+    25
+   ],
+   [
+    "rgb(244, 239, 231)",
+    6
+   ],
+   [
+    "rgb(235, 226, 215)",
+    6
+   ],
+   [
+    "rgb(254, 95, 87)",
+    6
+   ],
+   [
+    "rgb(254, 188, 46)",
+    6
+   ],
+   [
+    "rgb(40, 200, 64)",
+    6
+   ]
+  ],
+  "fonts": [
+   [
+    "-apple-system 400",
+    599
+   ],
+   [
+    "-apple-system 600",
+    71
+   ],
+   [
+    "ui-rounded 700",
+    27
+   ],
+   [
+    "-apple-system 500",
+    20
+   ],
+   [
+    "ui-rounded 800",
+    8
+   ],
+   [
+    "-apple-system 700",
+    7
+   ],
+   [
+    "SF Pro Rounded 500",
+    4
+   ],
+   [
+    "ui-rounded 600",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18px",
+    413
+   ],
+   [
+    "16px",
+    180
+   ],
+   [
+    "14px",
+    69
+   ],
+   [
+    "12px",
+    23
+   ],
+   [
+    "44px",
+    14
+   ],
+   [
+    "22px",
+    10
+   ],
+   [
+    "68px",
+    9
+   ],
+   [
+    "15.3px",
+    9
+   ],
+   [
+    "8px",
+    4
+   ],
+   [
+    "10px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    67
+   ],
+   [
+    "27px",
+    26
+   ],
+   [
+    "2px",
+    18
+   ],
+   [
+    "12px",
+    15
+   ],
+   [
+    "27px 27px 0px 0px",
+    12
+   ],
+   [
+    "0px 0px 27px 27px",
+    12
+   ],
+   [
+    "13.5px",
+    12
+   ],
+   [
+    "20px",
+    11
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.03) 0px 1px 2px 0px, rgba(0, 0, 0, 0.04) 0px 2px 6px 0px",
+    30
+   ],
+   [
+    "rgba(0, 0, 0, 0.08) 0px 0px 36px 0px",
+    30
+   ],
+   [
+    "rgba(0, 0, 0, 0.12) 0px 0px 0px 0.5px inset",
+    18
+   ],
+   [
+    "rgba(0, 0, 0, 0.12) 0px 2px 8px 0px",
+    12
+   ],
+   [
+    "rgba(52, 38, 24, 0.16) 0px 0px 0px 0.5px, rgba(52, 38, 24, 0.05) 0px 1px 1px 0px, rgba(52, 38, 24, 0.1) 0px 10px 24px 0px, rgba(52, 38, 24, 0.22) 0px 34px 70px -10px",
+    6
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Typer - Free Private AI for Mac. No Account, No Ads.",
+  "lang": "en",
+  "description": "Typer runs AI on your Mac. No account, no ads. Works offline. Free. Download from the Mac App Store.",
+  "h1": [
+   "Ask your Mac for more."
+  ],
+  "nav": [
+   "Typer",
+   "Download for Mac",
+   "Pricing",
+   "Typer for iPhone",
+   "Report a Bug",
+   "Contact",
+   "Privacy",
+   "Terms of Use"
+  ]
+ },
+ "fontsLoaded": [
+  "Nunito 600",
+  "Nunito 700",
+  "Nunito 800"
+ ],
+ "motionHints": {
+  "runningAnimations": 138,
+  "canvas": 4,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 7231,
+ "mobilePageHeight": 8071,
+ "mobileOverflowX": false
+}

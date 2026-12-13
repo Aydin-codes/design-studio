@@ -1,0 +1,135 @@
+{
+ "id": "s0568",
+ "url": "http://neubauforst.com",
+ "capturedAt": "2026-12-11T05:39:35.887Z",
+ "finalUrl": "https://neubauforst.com/",
+ "tokens": {
+  "title": "Neubau Forst - Lars Müller Publishers",
+  "body": "rgb(242, 242, 242)",
+  "cssVars": {
+   "--wp--preset--font-size--normal": "16px",
+   "--wp--preset--font-size--huge": "42px"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    51
+   ],
+   [
+    "rgb(255, 255, 255)",
+    22
+   ],
+   [
+    "rgb(153, 153, 153)",
+    3
+   ],
+   [
+    "rgba(255, 255, 255, 0.3)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(204, 204, 204)",
+    22
+   ],
+   [
+    "rgb(242, 242, 242)",
+    3
+   ],
+   [
+    "rgb(153, 153, 153)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(0, 255, 0)",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.1)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "nb_international_regular 400",
+    78
+   ]
+  ],
+  "fontSizes": [
+   [
+    "17px",
+    32
+   ],
+   [
+    "35px",
+    32
+   ],
+   [
+    "12px",
+    5
+   ],
+   [
+    "11px",
+    5
+   ],
+   [
+    "9px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    26
+   ],
+   [
+    "4px",
+    5
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(50, 50, 50, 0.1) 7px 7px 5px 0px",
+    2
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Neubau Forst - Lars Müller Publishers",
+  "lang": "",
+  "description": "Lars Müller Publishers",
+  "h1": [
+   "‘Neubau Forst Catalogue’ is a collection of detailed silhouettes of urban trees and separate tree sculptures. In years of manual work, using a method developed especially for this project, these details have been digitally removed from their original urban surroundings in Berlin.",
+   "The materials are distinguished by their extent, outstanding quality of detail, and excellent resolution of the usual autotraced digital tree library.",
+   "Free Download\nSpecimen Tree B10–W\nHazel/Hasel [Corylus colurna], HT: 1000cm\n72 DPI Web Version PNG\n(3.7MB)"
+  ],
+  "nav": [
+   "Info",
+   "Video",
+   "Team",
+   "Press",
+   "Events",
+   "Purchase",
+   "Download",
+   "Neubau Forst Catalogue"
+  ]
+ },
+ "fontsLoaded": [
+  "nb_international_regular normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 10673,
+ "mobilePageHeight": 8436,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,218 @@
+{
+ "id": "s1072",
+ "url": "https://opportunity.waltonfamilyfoundation.org",
+ "capturedAt": "2026-12-11T05:51:05.485Z",
+ "finalUrl": "https://opportunity.waltonfamilyfoundation.org/",
+ "tokens": {
+  "title": "Access to Opportunity: Gallup Research | Walton Family Foundation",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--z-footer": "10",
+   "--z-main": "20",
+   "--z-header": "30",
+   "--z-context-cta": "300",
+   "--z-progress-bar": "400",
+   "--z-menu-mask": "500",
+   "--z-menu": "600",
+   "--z-menu-button": "700",
+   "--z-image-scatter": "200",
+   "--z-cinematic-scroll": "100",
+   "--background": "#fff",
+   "--foreground": "#12110e",
+   "--green": "#5f8763",
+   "--teal": "#337c83",
+   "--blue": "#5a7580",
+   "--yellow": "#cb9a56",
+   "--brown": "#9b8b73",
+   "--red": "#a3867d",
+   "--white-100": "#fffcf8",
+   "--gold": "#9b8b73",
+   "--sand": "#d0c4b1",
+   "--grey": "#6e6e6e",
+   "--grey-100": "#999",
+   "--grey-200": "#d1cfcc",
+   "--grey-400": "#8d8d8d",
+   "--grey-800": "#4b4b4b",
+   "--yellow-100": "#fbf3e6",
+   "--mustard": "#d69b3e",
+   "--ocean-blue": "#005b94",
+   "--lime": "#e7e72b",
+   "--light-beige": "#f3f3f0",
+   "--cream": "#e0ded5",
+   "--phase-one-bottom-shift": "0svh"
+  },
+  "textColors": [
+   [
+    "rgb(18, 17, 14)",
+    120
+   ],
+   [
+    "rgb(255, 255, 255)",
+    94
+   ],
+   [
+    "rgb(231, 231, 43)",
+    28
+   ],
+   [
+    "rgb(0, 0, 0)",
+    26
+   ],
+   [
+    "rgb(153, 153, 153)",
+    25
+   ],
+   [
+    "rgb(255, 252, 248)",
+    7
+   ],
+   [
+    "rgb(110, 110, 110)",
+    6
+   ],
+   [
+    "rgb(155, 139, 115)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    26
+   ],
+   [
+    "rgb(255, 255, 255)",
+    15
+   ],
+   [
+    "rgb(255, 252, 248)",
+    5
+   ],
+   [
+    "rgb(209, 207, 204)",
+    5
+   ],
+   [
+    "oklab(0.963312 -0.00108376 0.00383174 / 0.7)",
+    3
+   ],
+   [
+    "rgb(208, 196, 177)",
+    3
+   ],
+   [
+    "rgb(18, 17, 14)",
+    3
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.3)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Serrif 400",
+    110
+   ],
+   [
+    "Mona Sans 400",
+    77
+   ],
+   [
+    "Mona Sans 500",
+    70
+   ],
+   [
+    "ui-sans-serif 400",
+    24
+   ],
+   [
+    "SerrifCompressed 400",
+    19
+   ],
+   [
+    "Serrif 500",
+    6
+   ],
+   [
+    "SerrifCompressed 500",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15.875px",
+    95
+   ],
+   [
+    "14px",
+    39
+   ],
+   [
+    "21.875px",
+    30
+   ],
+   [
+    "39.485px",
+    27
+   ],
+   [
+    "16px",
+    24
+   ],
+   [
+    "46.9699px",
+    22
+   ],
+   [
+    "19.745px",
+    15
+   ],
+   [
+    "50.5422px",
+    15
+   ],
+   [
+    "20.975px",
+    10
+   ],
+   [
+    "61.945px",
+    7
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    37
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Access to Opportunity: Gallup Research | Walton Family Foundation",
+  "lang": "en",
+  "description": "Explore Walton Family Foundation and Gallup research on opportunity. See how investments in education, nature, and communities help opportunity flourish.",
+  "h1": [
+   "WHERE\nOPPORTUNITY\nTAKES\nROOT"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Serrif 400",
+  "Serrif 400 italic",
+  "SerrifCompressed 400",
+  "SerrifCompressed 400 italic",
+  "Mona Sans 200 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 15,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 39291,
+ "mobilePageHeight": 35585,
+ "mobileOverflowX": false
+}

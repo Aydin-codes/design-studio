@@ -1,0 +1,242 @@
+{
+ "id": "s1243",
+ "url": "https://www.jamm.co",
+ "capturedAt": "2026-12-11T05:55:55.239Z",
+ "finalUrl": "https://www.jamm.co/",
+ "tokens": {
+  "title": "Jamm | Premium Design as a Subscription",
+  "body": "rgb(240, 236, 224)",
+  "cssVars": {
+   "--dark": "#353148",
+   "--white-smoke": "whitesmoke",
+   "--old-lace": "#f0ece0",
+   "--deep-pink": "#ee4d87",
+   "--black": "#000",
+   "--bitcoin": "#ff9a20",
+   "--accessible-components-dark-grey": "#9b9b9b",
+   "--grey": "#928e94",
+   "--green": "#9cc04a"
+  },
+  "textColors": [
+   [
+    "rgb(53, 49, 72)",
+    111
+   ],
+   [
+    "rgb(245, 245, 245)",
+    94
+   ],
+   [
+    "rgb(240, 236, 224)",
+    16
+   ],
+   [
+    "rgb(155, 155, 155)",
+    16
+   ],
+   [
+    "rgb(203, 199, 194)",
+    6
+   ],
+   [
+    "rgb(238, 77, 135)",
+    5
+   ],
+   [
+    "rgb(34, 34, 34)",
+    2
+   ],
+   [
+    "rgb(111, 108, 124)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(245, 245, 245)",
+    16
+   ],
+   [
+    "rgb(53, 49, 72)",
+    8
+   ],
+   [
+    "rgb(238, 77, 135)",
+    7
+   ],
+   [
+    "rgb(0, 0, 0)",
+    4
+   ],
+   [
+    "rgb(203, 199, 194)",
+    2
+   ],
+   [
+    "rgb(23, 21, 35)",
+    1
+   ],
+   [
+    "rgba(238, 77, 135, 0)",
+    1
+   ],
+   [
+    "rgb(240, 236, 224)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Instrument Sans 400",
+    128
+   ],
+   [
+    "Instrument Sans 500",
+    44
+   ],
+   [
+    "Ginkatrial 700",
+    37
+   ],
+   [
+    "Ginkatrial 500",
+    17
+   ],
+   [
+    "Instrument Sans 600",
+    11
+   ],
+   [
+    "Ginkatrial Book 400",
+    5
+   ],
+   [
+    "Instrument Sans 700",
+    4
+   ],
+   [
+    "Ginkatrial 600",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18px",
+    123
+   ],
+   [
+    "22px",
+    38
+   ],
+   [
+    "32px",
+    25
+   ],
+   [
+    "24px",
+    21
+   ],
+   [
+    "98px",
+    16
+   ],
+   [
+    "14px",
+    12
+   ],
+   [
+    "16px",
+    8
+   ],
+   [
+    "30px",
+    3
+   ],
+   [
+    "67px",
+    3
+   ],
+   [
+    "120px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "20px",
+    27
+   ],
+   [
+    "100px",
+    21
+   ],
+   [
+    "25px",
+    16
+   ],
+   [
+    "30px",
+    11
+   ],
+   [
+    "50%",
+    4
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css?family=Open+Sans:300,300italic,400,400italic,600,600italic,700,700italic,800,800italic%7CDroid+Sans:400,700%7CInstrument+Sans:300,400,500,600,700%7CInstrument+Serif:300,400,500,600,700"
+  ]
+ },
+ "meta": {
+  "title": "Jamm | Premium Design as a Subscription",
+  "lang": "en",
+  "description": "A design-on-demand service that provides top-level digital services for a fraction of the cost of a traditional agency. Specializing in Branding, Web, UI/UX, Illustration, Webflow Development and more!",
+  "h1": [
+   "A sweet, secret\ndesign ingredient.",
+   "No-brainer Pricing.",
+   "\"It's cool to type in a text box and see results a few days later.\""
+  ],
+  "nav": [
+   "SERVICES",
+   "PRICING",
+   "FAQ",
+   "BLOG"
+  ]
+ },
+ "fontsLoaded": [
+  "webflow-icons normal",
+  "Ginkatrial Book 400",
+  "Ginkatrial 500",
+  "Ginkatrial 700",
+  "Droid Sans 400",
+  "Droid Sans 700",
+  "Instrument Sans 400",
+  "Instrument Sans 500",
+  "Instrument Sans 600",
+  "Instrument Sans 700",
+  "Instrument Serif 400",
+  "Open Sans 300 italic",
+  "Open Sans 400 italic",
+  "Open Sans 600 italic",
+  "Open Sans 700 italic",
+  "Open Sans 800 italic",
+  "Open Sans 300",
+  "Open Sans 400",
+  "Open Sans 600",
+  "Open Sans 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": [
+   "Swiper"
+  ]
+ },
+ "pageHeight": 12382,
+ "mobilePageHeight": 14904,
+ "mobileOverflowX": false
+}

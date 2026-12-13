@@ -1,0 +1,113 @@
+{
+ "id": "s0313",
+ "url": "https://www.gionatannese.com",
+ "capturedAt": "2026-12-11T05:33:28.281Z",
+ "finalUrl": "https://www.gionatannese.com/",
+ "tokens": {
+  "title": "Gionatan Nese — Multi-Disciplinary Designer",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    39
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(237, 237, 237, 0.5)",
+    4
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "LayGrotesk 400",
+    34
+   ],
+   [
+    "Teodor 400",
+    6
+   ],
+   [
+    "LayGrotesk 500",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    28
+   ],
+   [
+    "14px",
+    5
+   ],
+   [
+    "15px",
+    3
+   ],
+   [
+    "11px",
+    3
+   ],
+   [
+    "10px",
+    1
+   ],
+   [
+    "13px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    4
+   ],
+   [
+    "3.35544e+07px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Gionatan Nese — Multi-Disciplinary Designer",
+  "lang": "en",
+  "description": "Multi-disciplinary designer based in Italy. Gionatan Nese crafts websites, brand identities, and visual experiences that leave an impression.",
+  "h1": [
+   "Gionatan Nese — Multi-Disciplinary Designer"
+  ],
+  "nav": [
+   "Creative Space\n1",
+   "Projects\n2",
+   "About\n3"
+  ]
+ },
+ "fontsLoaded": [
+  "LayGrotesk 500",
+  "Teodor 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

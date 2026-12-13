@@ -1,0 +1,77 @@
+{
+ "id": "s0982",
+ "url": "https://verygoodfilms.co",
+ "capturedAt": "2026-12-11T05:48:59.108Z",
+ "finalUrl": "https://verygoodfilms.co/",
+ "tokens": {
+  "title": "Very Good Films",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(208, 45, 0)",
+    1441
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    104
+   ],
+   [
+    "rgb(208, 45, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Untitled Sans 400",
+    1441
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15px",
+    1434
+   ],
+   [
+    "13px",
+    6
+   ],
+   [
+    "65px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Very Good Films",
+  "lang": "en-au",
+  "description": "An online film catalogue by film lovers. Started by Emma Stevenson and Beth Wilkinson in April 2020 and designed by Oak Park Studio.",
+  "h1": [
+   "Very Good Films"
+  ],
+  "nav": [
+   "Very Good Films",
+   "Beth Wilkinson Studio",
+   "Read more about us >"
+  ]
+ },
+ "fontsLoaded": [
+  "Untitled Sans 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 4,
+  "canvas": 0,
+  "video": 0,
+  "libs": [
+   "anime"
+  ]
+ },
+ "pageHeight": 5276,
+ "mobilePageHeight": 13703,
+ "mobileOverflowX": false
+}

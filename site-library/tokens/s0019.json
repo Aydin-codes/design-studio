@@ -1,0 +1,245 @@
+{
+ "id": "s0019",
+ "url": "https://www.adaline.ai",
+ "capturedAt": "2026-12-11T05:24:13.893Z",
+ "finalUrl": "https://www.adaline.ai/",
+ "tokens": {
+  "title": "Adaline | Ship Agents That Self-Improve",
+  "body": "rgb(251, 253, 246)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgba(46, 67, 32, 0.4)",
+    268
+   ],
+   [
+    "rgba(46, 67, 32, 0.7)",
+    219
+   ],
+   [
+    "rgb(46, 67, 32)",
+    139
+   ],
+   [
+    "rgb(43, 57, 10)",
+    61
+   ],
+   [
+    "rgb(43, 107, 94)",
+    45
+   ],
+   [
+    "rgba(46, 59, 40, 0.42)",
+    30
+   ],
+   [
+    "oklab(0.321153 -0.0404059 0.0581173 / 0.75)",
+    30
+   ],
+   [
+    "rgb(153, 30, 75)",
+    25
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(233, 237, 233)",
+    168
+   ],
+   [
+    "rgba(58, 74, 55, 0.12)",
+    72
+   ],
+   [
+    "rgba(74, 109, 71, 0.38)",
+    48
+   ],
+   [
+    "rgba(76, 96, 72, 0.48)",
+    38
+   ],
+   [
+    "rgb(43, 107, 94)",
+    31
+   ],
+   [
+    "rgb(248, 249, 245)",
+    30
+   ],
+   [
+    "rgb(225, 230, 223)",
+    30
+   ],
+   [
+    "rgba(43, 107, 94, 0.12)",
+    24
+   ]
+  ],
+  "fonts": [
+   [
+    "Fragment Mono 400",
+    609
+   ],
+   [
+    "akkurat 400",
+    138
+   ],
+   [
+    "Akkurat 400",
+    123
+   ],
+   [
+    "Akkurat 500",
+    76
+   ],
+   [
+    "GT America Mono 400",
+    30
+   ],
+   [
+    "fragmentMono 400",
+    16
+   ],
+   [
+    "ui-monospace 400",
+    13
+   ],
+   [
+    "akkurat 500",
+    12
+   ]
+  ],
+  "fontSizes": [
+   [
+    "9px",
+    279
+   ],
+   [
+    "10.5px",
+    213
+   ],
+   [
+    "10px",
+    113
+   ],
+   [
+    "9.5px",
+    82
+   ],
+   [
+    "8px",
+    71
+   ],
+   [
+    "11px",
+    56
+   ],
+   [
+    "12px",
+    37
+   ],
+   [
+    "18px",
+    35
+   ],
+   [
+    "13px",
+    30
+   ],
+   [
+    "8.3px",
+    28
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    364
+   ],
+   [
+    "2px",
+    174
+   ],
+   [
+    "3px",
+    65
+   ],
+   [
+    "1.5px",
+    48
+   ],
+   [
+    "10px",
+    42
+   ],
+   [
+    "3px 3px 0px 0px",
+    40
+   ],
+   [
+    "4px",
+    36
+   ],
+   [
+    "6px",
+    31
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(52, 79, 49, 0.07) 0px 0px 0px 1px, rgba(255, 255, 255, 0.9) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0.2) 0px 12px 32px -16px, rgba(0, 0, 0, 0.12) 0px 4px 10px -4px",
+    4
+   ],
+   [
+    "rgb(153, 30, 75) 0px 0px 0px 1px",
+    4
+   ],
+   [
+    "rgb(74, 109, 71) 0px 0px 0px 1px",
+    1
+   ],
+   [
+    "color(srgb 0.290196 0.427451 0.278431 / 0.12) 0px 0px 0px 1px inset",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(99, 143, 61, 0.1) 0px 0px 0px 1px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Adaline | Ship Agents That Self-Improve",
+  "lang": "en",
+  "description": "Adaline is an observability and evals platform for self-improving AI agents. It turns production traces into behaviors, evals, synthetic data, and verified improvements your team can approve and ship.",
+  "h1": [
+   "Never stop learning"
+  ],
+  "nav": [
+   "Docs",
+   "Blog",
+   "Get Started"
+  ]
+ },
+ "fontsLoaded": [
+  "akkurat 400",
+  "akkurat 400 italic",
+  "akkurat 700",
+  "fragmentMono 400",
+  "fragmentMono Fallback normal",
+  "Instrument Serif 400",
+  "Instrument Serif Fallback normal",
+  "Newsreader 300",
+  "Newsreader Fallback normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 211,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 12558,
+ "mobilePageHeight": 12555,
+ "mobileOverflowX": false
+}

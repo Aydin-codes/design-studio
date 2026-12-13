@@ -1,0 +1,117 @@
+{
+ "id": "s1053",
+ "url": "https://www.othr.com",
+ "capturedAt": "2026-12-11T05:50:41.913Z",
+ "finalUrl": "https://www.othr.com/",
+ "tokens": {
+  "title": "OTHR",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(34, 34, 34)",
+    176
+   ],
+   [
+    "rgb(255, 255, 255)",
+    4
+   ],
+   [
+    "rgba(51, 51, 51, 0.7)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgb(33, 33, 33)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(238, 238, 238, 0.8)",
+    44
+   ],
+   [
+    "rgb(34, 34, 34)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgba(90, 90, 90, 0.03)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "aktiv-grotesk-std 500",
+    178
+   ],
+   [
+    "proxima-nova 500",
+    6
+   ]
+  ],
+  "fontSizes": [
+   [
+    "11px",
+    182
+   ],
+   [
+    "56px",
+    1
+   ],
+   [
+    "8px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "150px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "OTHR",
+  "lang": "en-US",
+  "description": "",
+  "h1": [
+   "OTHR"
+  ],
+  "nav": [
+   "OTHR",
+   "OBJECTS",
+   "DESIGNERS",
+   "ABOUT",
+   "CONTACT"
+  ]
+ },
+ "fontsLoaded": [
+  "proxima-nova 100",
+  "proxima-nova 400",
+  "proxima-nova 500",
+  "proxima-nova 100 italic",
+  "proxima-nova 600",
+  "proxima-nova 700",
+  "proxima-nova 500 italic",
+  "proxima-nova 700 italic"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 13531,
+ "mobilePageHeight": 4144,
+ "mobileOverflowX": false
+}

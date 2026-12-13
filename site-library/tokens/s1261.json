@@ -1,0 +1,240 @@
+{
+ "id": "s1261",
+ "url": "https://www.wearedesignmind.com",
+ "capturedAt": "2026-12-11T05:56:24.474Z",
+ "finalUrl": "https://www.wearedesignmind.com/",
+ "tokens": {
+  "title": "Design Mind",
+  "body": "rgba(246, 246, 234, 0.5)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 96, 52)",
+    34
+   ],
+   [
+    "rgb(26, 26, 26)",
+    26
+   ],
+   [
+    "rgb(72, 72, 72)",
+    21
+   ],
+   [
+    "rgb(255, 255, 255)",
+    17
+   ],
+   [
+    "rgb(74, 74, 74)",
+    11
+   ],
+   [
+    "rgb(111, 111, 111)",
+    2
+   ],
+   [
+    "rgb(107, 106, 106)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    56
+   ],
+   [
+    "rgb(26, 26, 26)",
+    31
+   ],
+   [
+    "rgb(228, 228, 228)",
+    8
+   ],
+   [
+    "rgba(246, 246, 234, 0.5)",
+    7
+   ],
+   [
+    "rgb(255, 67, 16)",
+    6
+   ],
+   [
+    "rgb(0, 96, 52)",
+    5
+   ],
+   [
+    "rgb(0, 184, 101)",
+    5
+   ],
+   [
+    "rgb(3, 40, 23)",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "Rethink Sans 500",
+    59
+   ],
+   [
+    "DM Sans 400",
+    23
+   ],
+   [
+    "Space Grotesk 600",
+    12
+   ],
+   [
+    "Rethink Sans 400",
+    7
+   ],
+   [
+    "Rethink Sans 700",
+    7
+   ],
+   [
+    "DM Sans 600",
+    6
+   ],
+   [
+    "Space Grotesk 500",
+    2
+   ],
+   [
+    "Rethink Sans 800",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18px",
+    34
+   ],
+   [
+    "22px",
+    13
+   ],
+   [
+    "16px",
+    12
+   ],
+   [
+    "109px",
+    12
+   ],
+   [
+    "150px",
+    12
+   ],
+   [
+    "47px",
+    10
+   ],
+   [
+    "34px",
+    10
+   ],
+   [
+    "70px",
+    4
+   ],
+   [
+    "40px",
+    3
+   ],
+   [
+    "14px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "30px",
+    29
+   ],
+   [
+    "40px",
+    13
+   ],
+   [
+    "10px",
+    13
+   ],
+   [
+    "262px",
+    7
+   ],
+   [
+    "20px",
+    6
+   ],
+   [
+    "36px",
+    4
+   ],
+   [
+    "42px",
+    3
+   ],
+   [
+    "50px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(26, 26, 26, 0.25) 0px 39px 36px -23px",
+    6
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.gstatic.com/"
+  ]
+ },
+ "meta": {
+  "title": "Design Mind",
+  "lang": "",
+  "description": "Creative Design Studio ",
+  "h1": [
+   "Design Minded. Growth Focused."
+  ],
+  "nav": [
+   "Process",
+   "Work",
+   "Reviews",
+   "Pricing",
+   "FAQs",
+   "Contact",
+   "AGENCIES",
+   "Book a call",
+   "See Plans"
+  ]
+ },
+ "fontsLoaded": [
+  "DM Sans 400",
+  "DM Sans 600",
+  "Rethink Sans 400",
+  "Rethink Sans 500",
+  "Rethink Sans 600",
+  "Rethink Sans 700",
+  "Rethink Sans 800",
+  "Space Grotesk 500",
+  "Space Grotesk 600",
+  "Rethink Sans Variable 400 800",
+  "Rethink Sans Placeholder normal",
+  "DM Sans Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 10475,
+ "mobilePageHeight": 12515,
+ "mobileOverflowX": false
+}

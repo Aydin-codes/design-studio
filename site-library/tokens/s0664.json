@@ -1,0 +1,112 @@
+{
+ "id": "s0664",
+ "url": "https://siena.film",
+ "capturedAt": "2026-12-11T05:41:27.391Z",
+ "finalUrl": "https://siena.film/",
+ "tokens": {
+  "title": "Siena Film Foundation",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(235, 235, 235)",
+    13
+   ],
+   [
+    "rgb(250, 247, 239)",
+    9
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(66, 66, 66)",
+    18
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(31, 31, 31)",
+    1
+   ],
+   [
+    "rgb(17, 17, 17)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "-apple-system 400",
+    10
+   ],
+   [
+    "NB International 400",
+    6
+   ],
+   [
+    "Neue Brucke 400",
+    3
+   ],
+   [
+    "-apple-system 600",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "11px",
+    13
+   ],
+   [
+    "10px",
+    5
+   ],
+   [
+    "12px",
+    3
+   ],
+   [
+    "20px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    18
+   ],
+   [
+    "14px",
+    1
+   ],
+   [
+    "100%",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Siena Film Foundation",
+  "lang": "en",
+  "description": "Siena Film Foundation is a boutique production house dedicated to crafting groundbreaking narratives that push the boundaries of cinematic storytelling.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Neue Brucke 400",
+  "P22 Parrish Roman 400",
+  "NB International 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 3,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

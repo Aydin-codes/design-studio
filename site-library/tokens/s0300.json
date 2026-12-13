@@ -1,0 +1,152 @@
+{
+ "id": "s0300",
+ "url": "https://bruno-simon.com",
+ "capturedAt": "2026-12-11T05:33:12.020Z",
+ "finalUrl": "https://bruno-simon.com/",
+ "tokens": {
+  "title": "Bruno's",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    127
+   ],
+   [
+    "rgba(255, 255, 255, 0.8)",
+    8
+   ],
+   [
+    "rgb(255, 206, 202)",
+    5
+   ],
+   [
+    "rgb(255, 135, 162)",
+    3
+   ],
+   [
+    "rgb(255, 106, 124)",
+    2
+   ],
+   [
+    "rgb(85, 85, 85)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(0, 0, 0, 0.333)",
+    5
+   ],
+   [
+    "rgb(255, 206, 202)",
+    4
+   ],
+   [
+    "rgb(255, 255, 255)",
+    3
+   ],
+   [
+    "rgb(37, 31, 43)",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "Nunito 400",
+    79
+   ],
+   [
+    "Nunito 700",
+    49
+   ],
+   [
+    "Amatic SC 700",
+    17
+   ],
+   [
+    "Nunito 900",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "20px",
+    65
+   ],
+   [
+    "16px",
+    60
+   ],
+   [
+    "50px",
+    8
+   ],
+   [
+    "40px",
+    6
+   ],
+   [
+    "13px",
+    3
+   ],
+   [
+    "34px",
+    3
+   ],
+   [
+    "30px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    27
+   ],
+   [
+    "8px",
+    13
+   ],
+   [
+    "6px",
+    3
+   ],
+   [
+    "8px 0px 0px 8px",
+    2
+   ],
+   [
+    "0px 8px 8px 0px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Amatic+SC:wght@700&family=Nunito:wght@400;700;900&display=block"
+  ]
+ },
+ "meta": {
+  "title": "Bruno's",
+  "lang": "en",
+  "description": "Bruno Simon's creative portfolio",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Amatic SC 700",
+  "Nunito 400",
+  "Pally-Medium 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

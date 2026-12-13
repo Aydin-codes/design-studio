@@ -1,0 +1,208 @@
+{
+ "id": "s0818",
+ "url": "https://simplecomplex.com",
+ "capturedAt": "2026-12-11T05:45:13.812Z",
+ "finalUrl": "https://simplecomplex.com/",
+ "tokens": {
+  "title": "SIMPLE COMPLEX - ADVANCED FEMALE NUTRITION",
+  "body": "rgb(235, 235, 230)",
+  "cssVars": {
+   "--swiper-theme-color": "#007aff",
+   "--swiper-navigation-size": "44px",
+   "--primary-color": "#AD3E39",
+   "--dark-color": "#0d1617",
+   "--white-color": "#ffffff",
+   "--col-padding": "20px",
+   "--alpha-button-background": "1",
+   "--alpha-button-border": "1",
+   "--alpha-link": ".85",
+   "--alpha-badge-border": ".1",
+   "--duration-short": ".1s",
+   "--duration-default": ".2s",
+   "--duration-announcement-bar": ".25s",
+   "--duration-medium": ".3s",
+   "--duration-long": ".5s",
+   "--duration-extra-long": ".6s",
+   "--duration-extra-longer": ".75s",
+   "--duration-extended": "3s",
+   "--ease-out-slow": "cubic-bezier(0, 0, .3, 1)",
+   "--animation-slide-in": "slideIn var(--duration-extra-long) var(--ease-out-slow) forwards",
+   "--animation-fade-in": "fadeIn var(--duration-extra-long) var(--ease-out-slow)"
+  },
+  "textColors": [
+   [
+    "rgb(13, 22, 23)",
+    223
+   ],
+   [
+    "rgb(255, 255, 255)",
+    77
+   ],
+   [
+    "rgb(149, 152, 151)",
+    68
+   ],
+   [
+    "rgb(173, 62, 57)",
+    9
+   ],
+   [
+    "rgb(195, 150, 135)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(13, 22, 23)",
+    42
+   ],
+   [
+    "rgb(235, 235, 230)",
+    17
+   ],
+   [
+    "rgb(173, 62, 57)",
+    11
+   ],
+   [
+    "rgb(255, 255, 255)",
+    6
+   ],
+   [
+    "",
+    4
+   ],
+   [
+    "rgb(62, 12, 9)",
+    2
+   ],
+   [
+    "rgb(149, 152, 151)",
+    2
+   ],
+   [
+    "rgb(175, 175, 164)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Maison Neue 400",
+    134
+   ],
+   [
+    "Maison Neue 500",
+    123
+   ],
+   [
+    "Maison Neue Mono 400",
+    111
+   ],
+   [
+    "Maison Neue 700",
+    6
+   ],
+   [
+    "Maison Neue Mono 500",
+    4
+   ],
+   [
+    "Arial 400",
+    3
+   ],
+   [
+    "Arial 500",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    91
+   ],
+   [
+    "12px",
+    77
+   ],
+   [
+    "20px",
+    57
+   ],
+   [
+    "13px",
+    40
+   ],
+   [
+    "18px",
+    34
+   ],
+   [
+    "40px",
+    27
+   ],
+   [
+    "61.92px",
+    25
+   ],
+   [
+    "288px",
+    9
+   ],
+   [
+    "25px",
+    8
+   ],
+   [
+    "32px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    4
+   ],
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    4
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "SIMPLE COMPLEX - ADVANCED FEMALE NUTRITION",
+  "lang": "en",
+  "description": "Science has led us to Simple Complex. Nutrition in a simple daily formula. Introducing our 100% vegan blend of vitamins, minerals & whole food ingredients that powers your day.",
+  "h1": [],
+  "nav": [
+   "ACCOUNT",
+   "FORMULA",
+   "PRODUCT",
+   "CART"
+  ]
+ },
+ "fontsLoaded": [
+  "Maison Neue Mono 400",
+  "Maison Neue 500",
+  "Maison Neue 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 5,
+  "canvas": 0,
+  "video": 2,
+  "libs": [
+   "gsap",
+   "ScrollTrigger",
+   "Swiper"
+  ]
+ },
+ "pageHeight": 11113,
+ "mobilePageHeight": 11922,
+ "mobileOverflowX": false
+}

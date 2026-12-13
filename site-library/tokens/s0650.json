@@ -1,0 +1,262 @@
+{
+ "id": "s0650",
+ "url": "http://www.nonsolobudino.it",
+ "capturedAt": "2026-12-11T05:41:08.686Z",
+ "finalUrl": "https://www.nonsolobudino.it/",
+ "tokens": {
+  "title": "Dolci e ricette salate a casa  | NonSoloBudino",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--swiper-theme-color": "#3e9fd3",
+   "--uk-breakpoint-s": "640px",
+   "--uk-breakpoint-m": "960px",
+   "--uk-breakpoint-l": "1200px",
+   "--uk-breakpoint-xl": "1600px",
+   "--uk-leader-fill-content": "\".\"",
+   "--uk-position-margin-offset": ".01px",
+   "--plyr-color-main": "#3e9fd3",
+   "--headerHeight": "0",
+   "--storeSelectHeight": "0"
+  },
+  "textColors": [
+   [
+    "rgb(102, 102, 102)",
+    101
+   ],
+   [
+    "rgb(255, 255, 255)",
+    80
+   ],
+   [
+    "rgb(29, 54, 83)",
+    59
+   ],
+   [
+    "rgb(28, 90, 147)",
+    37
+   ],
+   [
+    "rgb(62, 159, 211)",
+    5
+   ],
+   [
+    "rgb(153, 153, 153)",
+    2
+   ],
+   [
+    "rgb(61, 65, 74)",
+    2
+   ],
+   [
+    "rgb(219, 0, 106)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    31
+   ],
+   [
+    "rgb(62, 159, 211)",
+    8
+   ],
+   [
+    "rgb(247, 247, 247)",
+    8
+   ],
+   [
+    "rgb(28, 90, 147)",
+    3
+   ],
+   [
+    "rgb(246, 246, 244)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(230, 139, 31)",
+    1
+   ],
+   [
+    "rgba(15, 23, 42, 0.6)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "NeueHaasGroteskDisp Pro 400",
+    119
+   ],
+   [
+    "Arial 400",
+    103
+   ],
+   [
+    "NeueHaasGroteskDisp Pro 500",
+    34
+   ],
+   [
+    "NeueHaasGroteskDisp Pro 300",
+    18
+   ],
+   [
+    "NeueHaasGroteskDisp Pro 700",
+    12
+   ],
+   [
+    "Arial 700",
+    2
+   ],
+   [
+    "Inter 400",
+    1
+   ],
+   [
+    "Arial 600",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    73
+   ],
+   [
+    "18px",
+    73
+   ],
+   [
+    "13px",
+    72
+   ],
+   [
+    "14px",
+    21
+   ],
+   [
+    "20px",
+    14
+   ],
+   [
+    "24px",
+    9
+   ],
+   [
+    "12px",
+    7
+   ],
+   [
+    "60px",
+    4
+   ],
+   [
+    "40px",
+    4
+   ],
+   [
+    "30px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "100%",
+    10
+   ],
+   [
+    "5px",
+    9
+   ],
+   [
+    "25px",
+    7
+   ],
+   [
+    "10px",
+    2
+   ],
+   [
+    "30px",
+    1
+   ],
+   [
+    "0px 10px 10px 0px",
+    1
+   ],
+   [
+    "20px",
+    1
+   ],
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px -2px 0px 0px inset",
+    5
+   ],
+   [
+    "rgb(62, 159, 211) 0px -2px 0px 0px inset",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.2) 0px 0px 10px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.5) 0px 0px 50px 0px",
+    1
+   ],
+   [
+    "rgb(28, 90, 147) 0px 0px 0px 2px inset",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://www.nonsolobudino.it/frontend/css/fonts.css?id=467502e4db26eeaf7650"
+  ]
+ },
+ "meta": {
+  "title": "Dolci e ricette salate a casa  | NonSoloBudino",
+  "lang": "it",
+  "description": "S. Martino è specializzata in preparati alimentari. Con NonSoloBudino puoi ricevere direttamente a casa tua tutti questi gustosi prodotti. Scopri di più!",
+  "h1": [],
+  "nav": [
+   "PRODOTTI",
+   "LINEE",
+   "Prodotti",
+   "Linee",
+   "Chefbox e Kit",
+   "Colazione e Snack",
+   "Dadi e Insaporitori",
+   "Formaggi",
+   "Ingredienti e Lieviti",
+   "Pane e Pasticceria",
+   "Preparati per Dessert",
+   "Preparati per Torte",
+   "Accessori casa e Cucina",
+   "Biologico"
+  ]
+ },
+ "fontsLoaded": [
+  "NeueHaasGroteskDisp Pro 300",
+  "NeueHaasGroteskDisp Pro 400",
+  "NeueHaasGroteskDisp Pro 500",
+  "NeueHaasGroteskDisp Pro 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 12,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 6325,
+ "mobilePageHeight": 4702,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,142 @@
+{
+ "id": "s1202",
+ "url": "https://behere.co",
+ "capturedAt": "2026-12-11T05:54:18.029Z",
+ "finalUrl": "https://behere.co/",
+ "tokens": {
+  "title": "here. psychology Canberra | here. wellbeing",
+  "body": "rgb(241, 217, 208)",
+  "cssVars": {
+   "--wp-internal-comment": "\"Placeholder for wp_hoist_late_printed_styles() to replace with the global-styles printed at wp_footer.\"",
+   "--base": "16",
+   "--page-light": "#fff",
+   "--page-dark": "#2b292a"
+  },
+  "textColors": [
+   [
+    "rgb(141, 121, 111)",
+    65
+   ],
+   [
+    "rgb(241, 217, 208)",
+    3
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(43, 41, 42)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(220, 53, 69, 0.15)",
+    12
+   ],
+   [
+    "rgb(255, 255, 255)",
+    12
+   ],
+   [
+    "rgb(141, 121, 111)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "Graphik 400",
+    59
+   ],
+   [
+    "Graphik 700",
+    9
+   ],
+   [
+    "Graphik 500",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    36
+   ],
+   [
+    "22px",
+    17
+   ],
+   [
+    "45px",
+    8
+   ],
+   [
+    "20px",
+    5
+   ],
+   [
+    "15px",
+    3
+   ],
+   [
+    "0px",
+    1
+   ],
+   [
+    "120px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    12
+   ],
+   [
+    "999px",
+    3
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "here. psychology Canberra | here. wellbeing",
+  "lang": "en",
+  "description": "At here. we believe looking after your brain is just as important as looking after your body.",
+  "h1": [
+   "slowly does it"
+  ],
+  "nav": [
+   "Home",
+   "Team",
+   "Book",
+   "Work Here.",
+   "Journal",
+   "Contact",
+   "Home",
+   "Team",
+   "Book",
+   "Work Here.",
+   "Journal",
+   "Contact",
+   "Approach",
+   "Appointments"
+  ]
+ },
+ "fontsLoaded": [
+  "Graphik 400",
+  "Graphik 500",
+  "Graphik 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 4975,
+ "mobilePageHeight": 4732,
+ "mobileOverflowX": false
+}

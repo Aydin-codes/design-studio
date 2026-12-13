@@ -1,0 +1,88 @@
+{
+ "id": "s0420",
+ "url": "https://samthies.com",
+ "capturedAt": "2026-12-11T05:36:25.945Z",
+ "finalUrl": "https://samthies.com/",
+ "tokens": {
+  "title": "Australian Film Maker & Photographer | Sam Thies",
+  "body": "rgb(18, 18, 18)",
+  "cssVars": {
+   "--swiper-theme-color": "#007aff"
+  },
+  "textColors": [
+   [
+    "rgb(43, 39, 40)",
+    110
+   ],
+   [
+    "rgb(255, 255, 255)",
+    7
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(0, 0, 0, 0.1)",
+    30
+   ],
+   [
+    "rgb(255, 252, 248)",
+    15
+   ],
+   [
+    "rgba(255, 252, 248, 0.75)",
+    1
+   ],
+   [
+    "rgb(245, 245, 245)",
+    1
+   ],
+   [
+    "rgb(18, 18, 18)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Quadrant Text Mono 400",
+    117
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    80
+   ],
+   [
+    "10px",
+    37
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Australian Film Maker & Photographer | Sam Thies",
+  "lang": "en",
+  "description": "A collection of visual stories across people, place, and culture.",
+  "h1": [],
+  "nav": [
+   "Sam Thies",
+   "Projects",
+   "Shop",
+   "About"
+  ]
+ },
+ "fontsLoaded": [
+  "Quadrant Text Mono 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 3356,
+ "mobilePageHeight": 5581,
+ "mobileOverflowX": false
+}

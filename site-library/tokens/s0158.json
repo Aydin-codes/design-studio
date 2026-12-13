@@ -1,0 +1,253 @@
+{
+ "id": "s0158",
+ "url": "https://www.shiori.sh",
+ "capturedAt": "2026-12-11T05:28:56.624Z",
+ "finalUrl": "https://www.shiori.sh/",
+ "tokens": {
+  "title": "Shiori",
+  "body": "oklch(0.9911 0 0)",
+  "cssVars": {
+   "--palette-50": "var(--color-neutral-50)",
+   "--palette-100": "var(--color-neutral-100)",
+   "--palette-200": "var(--color-neutral-200)",
+   "--palette-300": "var(--color-neutral-300)",
+   "--palette-400": "var(--color-neutral-400)",
+   "--palette-500": "var(--color-neutral-500)",
+   "--palette-600": "var(--color-neutral-600)",
+   "--palette-700": "var(--color-neutral-700)",
+   "--palette-800": "var(--color-neutral-800)",
+   "--palette-900": "var(--color-neutral-900)",
+   "--palette-950": "var(--color-neutral-950)",
+   "--text-color-primary": "var(--palette-950)",
+   "--text-color-secondary": "var(--palette-600)",
+   "--text-color-tertiary": "var(--palette-500)",
+   "--text-color-quaternary": "var(--palette-400)",
+   "--text-color-icon-primary": "var(--palette-950)",
+   "--text-color-icon-secondary": "var(--palette-500)",
+   "--background-color-main": "var(--palette-50)",
+   "--background-color-primary": "var(--palette-50)",
+   "--background-color-secondary": "var(--palette-100)",
+   "--background-color-tertiary": "var(--palette-200)",
+   "--background-color-quaternary": "var(--palette-300)",
+   "--background-color-elevated": "var(--palette-50)",
+   "--background-color-elevated-secondary": "var(--palette-100)",
+   "--background-color-elevated-tertiary": "var(--palette-200)",
+   "--background-color-ghost-hover": "#0a0a0a14",
+   "--background-color-selected": "var(--palette-100)",
+   "--border-color-primary": "var(--palette-200)",
+   "--border-color-secondary": "var(--palette-200)",
+   "--scrollbar-color": "var(--palette-300)",
+   "--shadow-color": "var(--palette-400)",
+   "--control-edge": "var(--palette-600)",
+   "--control-shadow": "0 0 0 .5px var(--control-edge), 0 1px 1px -1px var(--palette-700), 0 2px 2px -1px var(--palette-700), inset 0 1px 0 var(--palette-50)",
+   "--control-filled-shadow": "0 0 0 .5px var(--control-edge), 0 1px 2px var(--palette-700), inset 0 .5px 0 var(--palette-50)",
+   "--popup-shadow": "0 0 0 .5px var(--control-edge), 0 2px 4px -1px var(--palette-700), 0 6px 12px -3px var(--palette-700), 0 16px 32px -8px var(--palette-700)",
+   "--menu-highlight-shadow": "0 0 #0000",
+   "--scrim-color": "var(--palette-100)",
+   "--lightningcss-light": "initial",
+   "--lightningcss-dark": ""
+  },
+  "textColors": [
+   [
+    "oklch(0.145 0 0)",
+    93
+   ],
+   [
+    "oklch(0.556 0 0)",
+    42
+   ],
+   [
+    "oklch(0.708 0 0)",
+    35
+   ],
+   [
+    "oklch(0.439 0 0)",
+    23
+   ],
+   [
+    "oklch(0.9911 0 0)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "oklch(0.97 0 0)",
+    30
+   ],
+   [
+    "oklch(0.995547 0.0000248993 0)",
+    14
+   ],
+   [
+    "oklch(0.90646 0 0)",
+    3
+   ],
+   [
+    "oklch(0.9911 0 0)",
+    2
+   ],
+   [
+    "oklch(0.937 0 0)",
+    2
+   ],
+   [
+    "oklch(0.269 0 0)",
+    1
+   ],
+   [
+    "oklab(0.97 0 0 / 0.5)",
+    1
+   ],
+   [
+    "oklch(0.922 0 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter Variable 500",
+    123
+   ],
+   [
+    "Inter Variable 400",
+    71
+   ],
+   [
+    "ui-monospace 500",
+    1
+   ],
+   [
+    "Inter Variable 600",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    70
+   ],
+   [
+    "18px",
+    34
+   ],
+   [
+    "16px",
+    28
+   ],
+   [
+    "10px",
+    27
+   ],
+   [
+    "24px",
+    11
+   ],
+   [
+    "13px",
+    10
+   ],
+   [
+    "12px",
+    7
+   ],
+   [
+    "30px",
+    5
+   ],
+   [
+    "15px",
+    2
+   ],
+   [
+    "36px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    56
+   ],
+   [
+    "8px",
+    45
+   ],
+   [
+    "6px",
+    18
+   ],
+   [
+    "3.35544e+07px",
+    4
+   ],
+   [
+    "12px",
+    4
+   ],
+   [
+    "12px 12px 0px 0px",
+    1
+   ],
+   [
+    "16px",
+    1
+   ],
+   [
+    "24px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklch(0.439 0 0 / 0.2) 0px 0px 0px 0.5px, oklch(0.371 0 0 / 0.1) 0px 1px 1px -1px, oklch(0.371 0 0 / 0.06) 0px 2px 2px -1px, oklch(0.9911 0 0 / 0.7) 0px 1px 0px 0px inset",
+    11
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklch(0.708 0 0 / 0.25) 0px 10px 15px -3px, oklch(0.708 0 0 / 0.25) 0px 4px 6px -4px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklch(0.87 0 0 / 0.4) 0px 4px 24px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklch(0.90646 0 0) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklch(0.708 0 0 / 0.25) 0px 1px 2px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Shiori",
+  "lang": "en",
+  "description": "Personal memory for you and your AI",
+  "h1": [
+   "Save everything you read, watch, or want to remember."
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Inter Variable 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 3,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 5394,
+ "mobilePageHeight": 8149,
+ "mobileOverflowX": false
+}

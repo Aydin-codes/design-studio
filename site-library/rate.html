@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rate sites</title>
+<style>
+  :root { --bg:#f4f4f2; --panel:#fff; --ink:#111; --muted:#6b6b66; --line:#d8d8d4; --accent:#111; --good:#1f7a3d; }
+  * { box-sizing:border-box; }
+  html, body { height:100%; }
+  body { margin:0; font:15px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--ink); display:flex; flex-direction:column; }
+  header { display:flex; gap:10px; align-items:center; flex-wrap:wrap; padding:8px 14px; border-bottom:1px solid var(--line); background:var(--panel); }
+  header .prog { font-variant-numeric:tabular-nums; font-weight:600; }
+  header .bar { flex:1 1 140px; min-width:100px; height:6px; background:var(--line); border-radius:3px; overflow:hidden; }
+  header .bar i { display:block; height:100%; background:var(--ink); width:0; }
+  button { font:inherit; border:1px solid var(--line); background:var(--panel); color:var(--ink); padding:5px 11px; border-radius:6px; cursor:pointer; }
+  button:hover { border-color:#999; }
+  button[aria-pressed="true"], button.on { background:var(--ink); color:#fff; border-color:var(--ink); }
+  kbd { font:12px ui-monospace, Consolas, monospace; border:1px solid var(--line); border-bottom-width:2px; border-radius:4px; padding:0 5px; background:#fafaf8; color:var(--ink); }
+  .meta { display:flex; gap:12px; align-items:baseline; flex-wrap:wrap; padding:8px 14px 0; }
+  .meta b { font-size:17px; }
+  .meta a { color:inherit; }
+  .meta .tag { color:var(--muted); font-size:13px; }
+  .notice { margin:6px 14px 0; padding:6px 10px; background:#fff6d6; border:1px solid #e8d48a; border-radius:6px; font-size:13px; display:none; }
+  main { flex:1; min-height:0; display:flex; gap:12px; padding:10px 14px; }
+  .pane { background:var(--panel); border:1px solid var(--line); border-radius:8px; overflow:auto; min-height:0; display:flex; justify-content:center; align-items:flex-start; }
+  .pane.desk { flex:1 1 0; min-width:0; }
+  .pane.phone { flex:0 0 auto; }
+  .pane img { display:block; }
+  .first .pane img { max-width:100%; max-height:100%; object-fit:contain; }
+  .first .pane { align-items:center; }
+  .full .pane.desk img { width:100%; height:auto; }
+  .full .pane.phone { flex:0 0 26%; }
+  .full .pane.phone img { width:100%; height:auto; }
+  .view-desktop .pane.phone, .view-phone .pane.desk { display:none; }
+  .missing { padding:30px; color:var(--muted); }
+  footer { border-top:1px solid var(--line); background:var(--panel); padding:8px 14px 10px; }
+  .row { display:flex; gap:6px; align-items:center; flex-wrap:wrap; margin:3px 0; }
+  .row .lbl { width:96px; color:var(--muted); font-size:13px; }
+  .num { min-width:38px; padding:6px 0; text-align:center; font-variant-numeric:tabular-nums; }
+  .part { padding:6px 10px; }
+  .help { color:var(--muted); font-size:12.5px; margin-top:4px; }
+  .deep .arow { display:flex; align-items:center; gap:6px; margin:2px 0; padding:2px 6px; border-radius:6px; }
+  .deep .arow.cur { background:#eceae3; }
+  .deep .arow .lbl { width:210px; font-size:13.5px; color:var(--ink); }
+  .deep .arow .hint { color:var(--muted); font-size:12px; margin-left:6px; }
+  .deep .num { min-width:30px; padding:3px 0; }
+  .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:0 24px; }
+  .flash { animation:flash .25s; }
+  @keyframes flash { 0% { background:#ffe3e0; } 100% { background:transparent; } }
+  dialog { border:1px solid var(--line); border-radius:10px; padding:18px 22px; max-width:640px; width:92vw; }
+  dialog::backdrop { background:rgba(0,0,0,.35); }
+  dialog h2 { margin:0 0 10px; font-size:18px; }
+  table { border-collapse:collapse; width:100%; font-size:13.5px; }
+  td, th { text-align:left; padding:3px 8px 3px 0; border-bottom:1px solid var(--line); font-variant-numeric:tabular-nums; }
+  .actions { display:flex; gap:8px; margin-top:14px; flex-wrap:wrap; }
+  .filters { display:flex; gap:6px 10px; align-items:center; flex-wrap:wrap; padding:6px 14px; border-bottom:1px solid var(--line); background:#fafaf8; font-size:13px; }
+  .filters label { display:flex; gap:4px; align-items:center; color:var(--muted); }
+  .filters select { font:inherit; padding:3px 4px; border:1px solid var(--line); border-radius:6px; background:var(--panel); color:var(--ink); max-width:150px; }
+  .filters .slice { margin-left:auto; font-variant-numeric:tabular-nums; color:var(--muted); }
+  .owner { color:#8a4b00; font-size:13px; }
+  dialog.wide { max-width:1100px; width:96vw; max-height:90vh; overflow:auto; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(190px, 1fr)); gap:10px; margin-top:8px; }
+  .card { border:1px solid var(--line); border-radius:8px; overflow:hidden; background:#fff; cursor:pointer; position:relative; padding:0; text-align:left; }
+  .card img { width:100%; aspect-ratio:16/10; object-fit:cover; object-position:top; display:block; background:#eee; }
+  .card .cap { padding:4px 7px; font-size:12px; color:var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .card .badge { position:absolute; top:5px; right:5px; background:var(--ink); color:#fff; border-radius:10px; padding:0 7px; font-size:12px; }
+  .card .badge.own { background:#8a4b00; left:5px; right:auto; }
+</style>
+</head>
+<body>
+<header>
+  <span class="prog" id="prog">0 / 0</span>
+  <span class="bar"><i id="barfill"></i></span>
+  <span id="skipcount" class="tag" style="color:var(--muted);font-size:13px"></span>
+  <label class="tag" style="font-size:13px;color:var(--muted)" title="Pick how many sites to rate this sitting, or Free to just keep going">Session <select id="sess" style="font:inherit;padding:3px 4px;border:1px solid var(--line);border-radius:6px"><option value="0">Free (no target)</option><option value="10">Extra small · 10</option><option value="25">Small · 25</option><option value="50">Medium · 50</option><option value="100">Large · 100</option><option value="200">Extreme · 200</option></select></label>
+  <span id="sessinfo" class="prog" style="font-size:13px"></span>
+  <button id="bMode" title="M">Quick</button>
+  <button id="bView" title="V">Both</button>
+  <button id="bFull" title="F">First view</button>
+  <button id="bBrowse" title="G">Browse</button>
+  <button id="bOwner" title="W" hidden>Owner scores: off</button>
+  <button id="bUseOwner" title="Copy the owner's ratings into yours for sites you have not rated" hidden>Use owner's ratings</button>
+  <button id="bExport" title="E">Export</button>
+  <button id="bStop" title="Esc">Stop / summary</button>
+</header>
+<div class="filters" id="filters"></div>
+<div class="notice" id="notice"></div>
+<div class="meta" id="meta"></div>
+<main id="stage" class="first view-both"></main>
+<footer id="foot"></footer>
+
+<dialog id="dlg"></dialog>
+<input type="file" id="file" accept="application/json" hidden>
+<script src="sites.js"></script>
+<script src="owner-ratings.js"></script>
+<script>
+"use strict";
+const SITES = window.SITES || [];
+const K_RATINGS = "sitelib.ratings.v1", K_STATE = "sitelib.state.v1";
+const PARTS = [["t","typography"],["c","color"],["l","layout"],["i","imagery"],["d","details"],["o","originality"]];
+const ASPECTS = [["typography","Typography"],["color","Color"],["layout","Layout / composition"],["imagery","Imagery"],["details","Details / craft"],["originality","Originality (not AI-looking)"],["motion","Motion (if any)"]];
+const CATS = {}; SITES.forEach(s => CATS[s.category] = 1);
+
+const store = {
+  get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch { return false; } },
+};
+let ratings = store.get(K_RATINGS, {});            // id -> record
+let state = store.get(K_STATE, { seed: (Math.random() * 1e9) | 0, mode: "quick", view: "both", full: false, lastExportCount: 0 });
+state.filter ||= {}; state.showOwner ||= false; state.session ||= { target: 0, base: 0 };
+const saveState = () => store.set(K_STATE, state);
+
+// Owner's ratings (owner-ratings.js, made by `node owner.mjs ratings.json`): optional reference, or a starting point to import.
+const OWNER = (window.OWNER_RATINGS && window.OWNER_RATINGS.ratings) ? Object.fromEntries(window.OWNER_RATINGS.ratings.map(r => [r.id, r])) : null;
+const DEEP6 = ["typography","color","layout","imagery","details","originality"];
+const scoreOf = r => !r || r.skipped ? null : r.mode === "deep" && r.deep ? (v => v.length ? v.reduce((a, b) => a + b, 0) / v.length : null)(DEEP6.map(k => r.deep[k]).filter(v => typeof v === "number")) : (r.overall ?? null);
+
+// Slicing: category, genre and derived style facets (from tokens). Filters narrow what you are rated through and what Browse shows.
+const FACETS = [["category","Category"],["genre","Genre"],["tone","Tone"],["type","Type"],["shape","Corners"],["color","Color"],["scale","Type scale"],["length","Page length"]];
+const facetVal = (s, k) => k === "category" || k === "genre" ? s[k] : (s.style || {})[k];
+const matches = s => FACETS.every(([k]) => !state.filter[k] || facetVal(s, k) === state.filter[k]);
+const persist = () => { if (!store.set(K_RATINGS, ratings)) showNotice("Could not save to localStorage. Export now (E) so nothing is lost."); };
+
+// Stable stratified order: shuffle inside each category (seeded), then round-robin across categories.
+function buildOrder() {
+  let s = state.seed >>> 0; const rnd = () => ((s = (Math.imul(s, 1664525) + 1013904223) >>> 0) / 4294967296);
+  const by = {}; SITES.filter(matches).forEach(x => (by[x.category] ||= []).push(x));
+  const lists = Object.values(by).map(a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = (rnd() * (i + 1)) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; });
+  const out = []; let more = true;
+  for (let r = 0; more; r++) { more = false; for (const l of lists) if (r < l.length) { out.push(l[r]); more = true; } }
+  return out;
+}
+let ORDER = buildOrder();
+let idx = 0, startedAt = 0, draft = null, deepRow = 0;
+
+const el = id => document.getElementById(id);
+const done = id => !!ratings[id];
+const counts = () => { let r = 0, s = 0; for (const x of SITES) { const q = ratings[x.id]; if (q) q.skipped ? s++ : r++; } return { r, s }; };
+
+function showNotice(t) { const n = el("notice"); n.textContent = t; n.style.display = t ? "block" : "none"; }
+
+function firstUnrated(from = 0) { for (let i = from; i < ORDER.length; i++) if (!done(ORDER[i].id)) return i; for (let i = 0; i < from; i++) if (!done(ORDER[i].id)) return i; return -1; }
+
+function load(i) {
+  if (i < 0 || i >= ORDER.length) { idx = ORDER.length; render(); return; }
+  idx = i; const s = ORDER[idx]; const prev = ratings[s.id];
+  startedAt = Date.now(); deepRow = 0;
+  draft = prev && !prev.skipped ? JSON.parse(JSON.stringify(prev)) : { mode: state.mode, overall: null, parts: [], deep: {} };
+  if (prev && !prev.skipped && prev.mode !== state.mode) { state.mode = prev.mode; saveState(); }
+  render();
+}
+
+function render() {
+  const { r, s } = counts(); const total = SITES.length;
+  el("prog").textContent = `${r} / ${total}`; el("barfill").style.width = (100 * (r + s) / Math.max(total, 1)) + "%";
+  el("skipcount").textContent = s ? `${s} skipped` : "";
+  el("sess").value = String(state.session.target);
+  el("sessinfo").textContent = state.session.target ? `this session ${Math.min(r - state.session.base, state.session.target)} / ${state.session.target}` : "";
+  el("bMode").textContent = state.mode === "quick" ? "Quick" : "Deep";
+  el("bView").textContent = { both: "Both", desktop: "Desktop", phone: "Phone" }[state.view];
+  el("bFull").textContent = state.full ? "Full page" : "First view";
+  const stage = el("stage"); stage.className = `${state.full ? "full" : "first"} view-${state.view}`;
+  const sinceExport = r + s - (state.lastExportCount || 0);
+  if (sinceExport >= 50) showNotice(`${sinceExport} ratings since your last export. Press E to download a backup (browser storage can be cleared).`); else if (el("notice").dataset.sticky !== "1") showNotice("");
+  renderFilters();
+  if (idx >= ORDER.length) { stage.innerHTML = `<div class="missing">${ORDER.length ? "Nothing left to rate in this slice. Change a filter, press Esc for the summary, or E to export." : "No sites match these filters."}</div>`; el("meta").innerHTML = ""; el("foot").innerHTML = ""; return; }
+  const x = ORDER[idx];
+  const st = x.style || {}, ow = state.showOwner && OWNER && OWNER[x.id] ? scoreOf(OWNER[x.id]) : null;
+  el("meta").innerHTML = `<b>${esc(x.title || x.domain)}</b><a href="${esc(x.url)}" target="_blank" rel="noopener" id="live">${esc(x.domain)} ↗</a><span class="tag">${esc(CAT_LABEL[x.category] || x.category)} · ${esc(x.genre)} · ${esc([st.tone, st.type, st.shape + " corners", st.color, st.scale + " type"].filter(Boolean).join(", "))}${x.motion ? " · has motion" : ""}</span>${ow != null ? `<span class="owner">owner: ${ow.toFixed(1)}/10</span>` : ""}${ratings[x.id] ? `<span class="tag" style="color:var(--good)">already ${ratings[x.id].skipped ? "skipped" : "rated"} (editing)</span>` : ""}`;
+  const k = state.full ? "-full" : "";
+  stage.innerHTML = `<div class="pane desk"><img src="shots/${x.id}-d${k}.jpg" alt="desktop screenshot" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'missing',textContent:'Screenshot missing'}))"></div>` +
+                    `<div class="pane phone"><img src="shots/${x.id}-m${k}.jpg" alt="phone screenshot" style="${state.full ? "" : "height:100%;"}" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'missing',textContent:'Missing'}))"></div>`;
+  for (const o of [1, 2]) { const n = ORDER[idx + o]; if (n) { new Image().src = `shots/${n.id}-d${k}.jpg`; new Image().src = `shots/${n.id}-m${k}.jpg`; } }
+  renderFoot();
+}
+
+function renderFilters() {
+  const box = el("filters"), pool = SITES.filter(matches);
+  // Option lists show how many sites each value has among the sites matching the OTHER filters.
+  const opts = (k) => { const others = SITES.filter(s => FACETS.every(([f]) => f === k || !state.filter[f] || facetVal(s, f) === state.filter[f])); const c = {}; others.forEach(s => { const v = facetVal(s, k); if (v) c[v] = (c[v] || 0) + 1; }); return Object.entries(c).sort((a, b) => b[1] - a[1]); };
+  box.innerHTML = FACETS.map(([k, n]) => `<label>${n}<select data-facet="${k}"><option value="">all</option>${opts(k).map(([v, c]) => `<option value="${esc(v)}" ${state.filter[k] === v ? "selected" : ""}>${esc(k === "category" ? (CAT_LABEL[v] || v) : v)} (${c})</option>`).join("")}</select></label>`).join("") +
+    `<button id="fClear" ${Object.values(state.filter).some(Boolean) ? "" : "disabled"}>Clear</button>` +
+    `<span class="slice">${pool.filter(s => ratings[s.id]).length} / ${pool.length} in this slice</span>`;
+}
+function setFilter(k, v) { if (v) state.filter[k] = v; else delete state.filter[k]; saveState(); ORDER = buildOrder(); const f = firstUnrated(0); load(f === -1 ? ORDER.length : f); }
+el("filters").addEventListener("change", e => { const s = e.target.closest("select"); if (s) { setFilter(s.dataset.facet, s.value); } });
+el("filters").addEventListener("click", e => { if (e.target.id === "fClear") { state.filter = {}; saveState(); ORDER = buildOrder(); const f = firstUnrated(0); load(f === -1 ? ORDER.length : f); } });
+
+// Browse: thumbnails of the current slice (click one to rate it). Shows your score, and the owner's when enabled.
+function browse() {
+  const d = el("dlg"); d.className = "wide"; const pool = SITES.filter(matches).slice().sort((a, b) => (a.category + a.genre).localeCompare(b.category + b.genre));
+  const shown = pool.slice(0, 120);
+  d.innerHTML = `<h2>Browse: ${pool.length} sites in this slice${pool.length > shown.length ? ` (first ${shown.length} shown, narrow the filters)` : ""}</h2><div class="grid">${shown.map(s => { const m = scoreOf(ratings[s.id]), o = state.showOwner && OWNER && OWNER[s.id] ? scoreOf(OWNER[s.id]) : null; return `<button class="card" data-id="${s.id}"><img loading="lazy" src="shots/${s.id}-d.jpg" alt="">${m != null ? `<span class="badge">${m.toFixed(0)}</span>` : ""}${o != null ? `<span class="badge own">${o.toFixed(0)}</span>` : ""}<div class="cap">${esc(s.domain)} · ${esc(s.genre)}</div></button>`; }).join("")}</div><div class="actions"><button id="dClose">Close</button></div>`;
+  d.showModal(); el("dClose").onclick = () => d.close();
+  d.querySelector(".grid").onclick = e => { const c = e.target.closest(".card"); if (!c) return; d.close(); const i = ORDER.findIndex(s => s.id === c.dataset.id); load(i); };
+  d.addEventListener("close", () => { d.className = ""; }, { once: true });
+}
+function useOwner() {
+  if (!OWNER) return; let n = 0;
+  for (const s of SITES) { const o = OWNER[s.id]; if (!o || ratings[s.id]) continue; const { id, domain, url, title, category, genre, ...rec } = o; ratings[s.id] = { ...rec, from: "owner" }; n++; }
+  persist(); showNotice(`Copied the owner's ratings for ${n} sites you had not rated. Re-rate any of them to override (your own rating replaces it).`); const f = firstUnrated(0); load(f === -1 ? ORDER.length : f);
+}
+
+function renderFoot() {
+  const f = el("foot");
+  if (state.mode === "quick") {
+    f.className = "quick";
+    f.innerHTML = `<div class="row"><span class="lbl">Overall</span>${[1,2,3,4,5,6,7,8,9,10].map(n => `<button class="num ${draft.overall === n ? "on" : ""}" data-score="${n}">${n}</button>`).join("")}</div>
+    <div class="row"><span class="lbl">Best part</span>${PARTS.map(([k, n]) => `<button class="part ${draft.parts.includes(n) ? "on" : ""}" data-part="${n}"><kbd>${k.toUpperCase()}</kbd> ${n}</button>`).join("")}</div>
+    <div class="help"><kbd>1</kbd>–<kbd>9</kbd>, <kbd>0</kbd>=10 score · letters toggle best part · <kbd>Enter</kbd> save &amp; next · <kbd>S</kbd> skip · <kbd>Z</kbd>/<kbd>←</kbd> back · <kbd>O</kbd> open live · <kbd>M</kbd> deep mode · <kbd>V</kbd> view · <kbd>F</kbd> full page · <kbd>E</kbd> export · <kbd>Esc</kbd> stop</div>`;
+  } else {
+    f.className = "deep";
+    f.innerHTML = `<div class="grid2">${ASPECTS.map(([k, n], i) => { const v = draft.deep[k]; return `<div class="arow ${i === deepRow ? "cur" : ""}" data-row="${i}"><span class="lbl">${n}</span>${[1,2,3,4,5,6,7,8,9,10].map(s => `<button class="num ${v === s ? "on" : ""}" data-aspect="${k}" data-score="${s}">${s}</button>`).join("")}${k === "motion" ? `<button class="num ${v === null ? "on" : ""}" data-aspect="motion" data-score="na" title="N">n/a</button>` : ""}</div>`; }).join("")}</div>
+    <div class="help"><kbd>↑</kbd>/<kbd>↓</kbd> row · <kbd>1</kbd>–<kbd>9</kbd>, <kbd>0</kbd>=10 set score and move down · <kbd>N</kbd> motion n/a · <kbd>Enter</kbd> save &amp; next (needs the six aspects) · <kbd>S</kbd> skip · <kbd>Z</kbd> back · <kbd>O</kbd> live · <kbd>M</kbd> quick mode · <kbd>V</kbd> <kbd>F</kbd> view · <kbd>E</kbd> export · <kbd>Esc</kbd> stop</div>`;
+  }
+}
+
+function flash() { el("foot").classList.remove("flash"); void el("foot").offsetWidth; el("foot").classList.add("flash"); }
+
+function commit() {
+  const x = ORDER[idx]; if (!x) return;
+  if (state.mode === "quick") { if (!draft.overall) return flash(); }
+  else { if (ASPECTS.slice(0, 6).some(([k]) => !draft.deep[k])) return flash(); if (!("motion" in draft.deep)) draft.deep.motion = null; }
+  const prev = ratings[x.id];
+  ratings[x.id] = { mode: state.mode, overall: state.mode === "quick" ? draft.overall : null, bestParts: state.mode === "quick" ? draft.parts : [], deep: state.mode === "deep" ? draft.deep : null, skipped: false, ratedAt: new Date().toISOString(), ms: (prev?.ms || 0) + (Date.now() - startedAt) };
+  persist(); advance(); checkSession();
+}
+// Session target reached: pause with a summary; skips do not count, only rated sites.
+function checkSession() {
+  const t = state.session.target; if (!t) return; const { r } = counts(); if (r - state.session.base < t) return;
+  const d = el("dlg"); const n = r - state.session.base;
+  d.innerHTML = `<h2>Session done: ${n} rated</h2><p style="color:var(--muted);margin:0 0 8px">${r} rated in total. Export a backup now, then stop or keep going.</p><div class="actions"><button id="sExport" class="on">Export ratings.json</button><button id="sAgain">Another ${t}</button><button id="sFree">Keep going (no target)</button><button id="sStop">Stop for now</button></div>`;
+  d.showModal();
+  el("sExport").onclick = exportData;
+  el("sAgain").onclick = () => { state.session.base = r; saveState(); d.close(); render(); };
+  el("sFree").onclick = () => { state.session = { target: 0, base: 0 }; saveState(); d.close(); render(); };
+  el("sStop").onclick = () => { state.session.base = r; state.session.target = 0; saveState(); d.close(); render(); };
+}
+el("sess").onchange = e => { state.session = { target: +e.target.value, base: counts().r }; saveState(); e.target.blur(); render(); };
+function skip() { const x = ORDER[idx]; if (!x) return; ratings[x.id] = { skipped: true, ratedAt: new Date().toISOString(), ms: Date.now() - startedAt }; persist(); advance(); }
+function advance() { const n = firstUnrated(idx + 1); load(n === -1 ? ORDER.length : n); }
+function back() { const i = idx - 1; if (i >= 0) load(i); }
+
+function setScore(n) {
+  if (state.mode === "quick") { draft.overall = n; renderFoot(); return; }
+  const k = ASPECTS[deepRow][0]; draft.deep[k] = n; if (deepRow < ASPECTS.length - 1) deepRow++; renderFoot();
+}
+function togglePart(name) { const i = draft.parts.indexOf(name); i > -1 ? draft.parts.splice(i, 1) : draft.parts.push(name); renderFoot(); }
+
+function exportData() {
+  const rows = SITES.filter(s => ratings[s.id]).map(s => ({ id: s.id, domain: s.domain, url: s.url, title: s.title, category: s.category, genre: s.genre, ...ratings[s.id] }));
+  const blob = new Blob([JSON.stringify({ version: 1, exportedAt: new Date().toISOString(), total: SITES.length, ratings: rows }, null, 1)], { type: "application/json" });
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "ratings.json"; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+  const { r, s } = counts(); state.lastExportCount = r + s; saveState(); showNotice(`Exported ${rows.length} ratings to ratings.json (check your Downloads folder).`); el("notice").dataset.sticky = "1"; setTimeout(() => { el("notice").dataset.sticky = ""; render(); }, 4000);
+}
+function importData(text) {
+  try { const j = JSON.parse(text); let n = 0; for (const r of j.ratings || []) { const { id, domain, url, title, category, genre, ...rec } = r; if (!SITES.some(s => s.id === id)) continue; const cur = ratings[id]; if (!cur || (rec.ratedAt || "") > (cur.ratedAt || "")) { ratings[id] = rec; n++; } } persist(); showNotice(`Imported ${n} ratings.`); const f = firstUnrated(0); load(f === -1 ? ORDER.length : f); } catch (e) { showNotice("Import failed: " + e.message); }
+}
+
+function summary() {
+  const { r, s } = counts(); const rows = Object.keys(CATS).map(c => { const all = SITES.filter(x => x.category === c); const rd = all.filter(x => ratings[x.id] && !ratings[x.id].skipped); const avg = rd.filter(x => ratings[x.id].overall).map(x => ratings[x.id].overall); return `<tr><td>${esc(CAT_LABEL[c] || c)}</td><td>${rd.length} / ${all.length}</td><td>${avg.length ? (avg.reduce((a, b) => a + b, 0) / avg.length).toFixed(1) : "–"}</td></tr>`; }).join("");
+  const d = el("dlg"); d.innerHTML = `<h2>Progress: ${r} rated, ${s} skipped, ${SITES.length - r - s} left</h2><p style="color:var(--muted);margin:0 0 8px">Ratings are saved in this browser as you go. Export a copy so you can run the taste script.</p><table><tr><th>Category</th><th>Rated</th><th>Avg overall (quick)</th></tr>${rows}</table><div class="actions"><button id="dExport" class="on">Export ratings.json</button><button id="dImport">Import ratings.json</button><button id="dClose">Keep rating</button></div>`;
+  d.showModal(); el("dExport").onclick = exportData; el("dImport").onclick = () => el("file").click(); el("dClose").onclick = () => d.close();
+}
+
+const CAT_LABEL = { saas: "SaaS / B2B", app: "App landing", agency: "Agency / studio", "portfolio-design": "Designer / dev portfolio", "portfolio-art": "Photographer / artist portfolio", personal: "Personal / blog", editorial: "Editorial / magazine", nonprofit: "Nonprofit", restaurant: "Restaurant / cafe / hospitality", shop: "Shop", event: "Event / festival", culture: "Culture / museum", architecture: "Architecture / real estate", education: "Education", health: "Health / wellness", corporate: "Fintech / corporate / hardware" };
+function esc(s) { return String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+
+// ---- events
+document.addEventListener("keydown", e => {
+  if (e.ctrlKey || e.metaKey || e.altKey) return;
+  const d = el("dlg"); if (d.open) { if (e.key === "Escape") d.close(); return; }
+  if (e.target.closest && e.target.closest("select")) return;
+  const k = e.key; const low = k.toLowerCase();
+  if (low === "g") { browse(); return; }
+  if (low === "w" && OWNER) { toggleOwner(); return; }
+  if (/^[0-9]$/.test(k)) { setScore(k === "0" ? 10 : +k); e.preventDefault(); return; }
+  if (k === "Enter" || k === "ArrowRight") { commit(); e.preventDefault(); return; }
+  if (low === "s") { skip(); return; }
+  if (low === "z" || k === "ArrowLeft" || k === "Backspace") { back(); e.preventDefault(); return; }
+  if (low === "o") { window.open(ORDER[idx]?.url, "_blank", "noopener"); return; }
+  if (low === "m") { state.mode = state.mode === "quick" ? "deep" : "quick"; saveState(); draft = ratings[ORDER[idx]?.id]?.mode === state.mode && !ratings[ORDER[idx].id].skipped ? JSON.parse(JSON.stringify(ratings[ORDER[idx].id])) : { mode: state.mode, overall: null, parts: [], deep: {} }; deepRow = 0; render(); return; }
+  if (low === "v") { state.view = { both: "desktop", desktop: "phone", phone: "both" }[state.view]; saveState(); render(); return; }
+  if (low === "f") { state.full = !state.full; saveState(); render(); return; }
+  if (low === "e") { exportData(); return; }
+  if (k === "Escape") { summary(); return; }
+  if (state.mode === "quick") { const p = PARTS.find(([c]) => c === low); if (p) { togglePart(p[1]); return; } }
+  else {
+    if (k === "ArrowDown" || low === "j") { deepRow = Math.min(deepRow + 1, ASPECTS.length - 1); renderFoot(); e.preventDefault(); }
+    else if (k === "ArrowUp" || low === "k") { deepRow = Math.max(deepRow - 1, 0); renderFoot(); e.preventDefault(); }
+    else if (low === "n") { draft.deep.motion = null; deepRow = ASPECTS.length - 1; renderFoot(); }
+  }
+});
+el("foot").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  if (b.dataset.part) return togglePart(b.dataset.part);
+  if (b.dataset.aspect) { deepRow = ASPECTS.findIndex(a => a[0] === b.dataset.aspect); draft.deep[b.dataset.aspect] = b.dataset.score === "na" ? null : +b.dataset.score; return renderFoot(); }
+  if (b.dataset.score) { draft.overall = +b.dataset.score; renderFoot(); }
+});
+el("bMode").onclick = () => document.dispatchEvent(new KeyboardEvent("keydown", { key: "m" }));
+el("bView").onclick = () => document.dispatchEvent(new KeyboardEvent("keydown", { key: "v" }));
+el("bFull").onclick = () => document.dispatchEvent(new KeyboardEvent("keydown", { key: "f" }));
+function toggleOwner() { state.showOwner = !state.showOwner; saveState(); el("bOwner").textContent = `Owner scores: ${state.showOwner ? "on" : "off"}`; render(); }
+el("bBrowse").onclick = browse; el("bOwner").onclick = toggleOwner; el("bUseOwner").onclick = useOwner;
+if (OWNER) { el("bOwner").hidden = false; el("bUseOwner").hidden = false; el("bOwner").textContent = `Owner scores: ${state.showOwner ? "on" : "off"}`; }
+el("bExport").onclick = exportData; el("bStop").onclick = summary;
+el("file").onchange = e => { const f = e.target.files[0]; if (f) f.text().then(importData); e.target.value = ""; };
+
+if (!SITES.length) { el("stage").innerHTML = `<div class="missing">sites.js is missing or empty. Run <code>node build-rate.mjs</code> first.</div>`; }
+else { try { localStorage.setItem("sitelib.test", "1"); localStorage.removeItem("sitelib.test"); } catch { showNotice("localStorage is blocked in this browser, so ratings will not persist. Export often (E), or open the page in Chrome/Edge."); }
+  const f = firstUnrated(0); load(f === -1 ? ORDER.length : f); }
+// Buttons keep focus after a click, which would swallow Enter/Space; hand focus back so keys work.
+document.addEventListener("click", e => { if (e.target.closest("header button, #foot button")) e.target.blur(); });
+</script>
+</body>
+</html>

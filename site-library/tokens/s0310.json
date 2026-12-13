@@ -1,0 +1,199 @@
+{
+ "id": "s0310",
+ "url": "https://artemartemartem.com",
+ "capturedAt": "2026-12-11T05:33:24.694Z",
+ "finalUrl": "https://artemartemartem.com/",
+ "tokens": {
+  "title": "artem shcherbakov",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--ease-in-quad": "cubic-bezier(0.55,0.085,0.68,0.53)",
+   "--ease-in-cubic": "cubic-bezier(0.55,0.055,0.675,0.19)",
+   "--ease-in-quart": "cubic-bezier(0.895,0.03,0.685,0.22)",
+   "--ease-in-quint": "cubic-bezier(0.755,0.05,0.855,0.06)",
+   "--ease-in-expo": "cubic-bezier(0.95,0.05,0.795,0.035)",
+   "--ease-in-circ": "cubic-bezier(0.6,0.04,0.98,0.335)",
+   "--ease-out-quad": "cubic-bezier(0.25,0.46,0.45,0.94)",
+   "--ease-out-cubic": "cubic-bezier(0.215,0.61,0.355,1)",
+   "--ease-out-quart": "cubic-bezier(0.165,0.84,0.44,1)",
+   "--ease-out-quint": "cubic-bezier(0.23,1,0.32,1)",
+   "--ease-out-expo": "cubic-bezier(0.19,1,0.22,1)",
+   "--ease-out-circ": "cubic-bezier(0.075,0.82,0.165,1)",
+   "--ease-in-out-quad": "cubic-bezier(0.455,0.03,0.515,0.955)",
+   "--ease-in-out-cubic": "cubic-bezier(0.645,0.045,0.355,1)",
+   "--ease-in-out-quart": "cubic-bezier(0.77,0,0.175,1)",
+   "--ease-in-out-quint": "cubic-bezier(0.86,0,0.07,1)",
+   "--ease-in-out-expo": "cubic-bezier(1,0,0,1)",
+   "--ease-in-out-circ": "cubic-bezier(0.785,0.135,0.15,0.86)",
+   "--default-transition-duration": "0.4s",
+   "--default-transition-timing-function": "var(--ease-in-out-quad)",
+   "--vw-screen": "1440",
+   "--v-min-h": "846",
+   "--spacing-4": "calc(4 / var(--vw-screen) * 100 * 1vw)",
+   "--spacing-8": "calc(8 / var(--vw-screen) * 100 * 1vw)",
+   "--spacing-12": "calc(12 / var(--vw-screen) * 100 * 1vw)",
+   "--spacing-16": "calc(16 / var(--vw-screen) * 100 * 1vw)",
+   "--spacing-20": "calc(20 / var(--vw-screen) * 100 * 1vw)",
+   "--spacing-24": "calc(24 / var(--vw-screen) * 100 * 1vw)",
+   "--spacing-28": "calc(28 / var(--vw-screen) * 100 * 1vw)",
+   "--spacing-32": "calc(32 / var(--vw-screen) * 100 * 1vw)",
+   "--spacing-36": "calc(36 / var(--vw-screen) * 100 * 1vw)",
+   "--spacing-40": "calc(40 / var(--vw-screen) * 100 * 1vw)",
+   "--spacing-44": "calc(44 / var(--vw-screen) * 100 * 1vw)",
+   "--spacing-48": "calc(48 / var(--vw-screen) * 100 * 1vw)",
+   "--spacing-52": "calc(52 / var(--vw-screen) * 100 * 1vw)",
+   "--spacing-56": "calc(56 / var(--vw-screen) * 100 * 1vw)",
+   "--spacing-60": "calc(60 / var(--vw-screen) * 100 * 1vw)",
+   "--spacing-64": "calc(64 / var(--vw-screen) * 100 * 1vw)",
+   "--spacing-68": "calc(68 / var(--vw-screen) * 100 * 1vw)",
+   "--spacing-72": "calc(72 / var(--vw-screen) * 100 * 1vw)",
+   "--spacing-76": "calc(76 / var(--vw-screen) * 100 * 1vw)",
+   "--spacing-80": "calc(80 / var(--vw-screen) * 100 * 1vw)",
+   "--spacing-84": "calc(84 / var(--vw-screen) * 100 * 1vw)",
+   "--spacing-88": "calc(88 / var(--vw-screen) * 100 * 1vw)",
+   "--spacing-92": "calc(92 / var(--vw-screen) * 100 * 1vw)",
+   "--spacing-96": "calc(96 / var(--vw-screen) * 100 * 1vw)",
+   "--spacing-100": "calc(100 / var(--vw-screen) * 100 * 1vw)",
+   "--spacing-104": "calc(104 / var(--vw-screen) * 100 * 1vw)",
+   "--spacing-108": "calc(108 / var(--vw-screen) * 100 * 1vw)",
+   "--spacing-112": "calc(112 / var(--vw-screen) * 100 * 1vw)",
+   "--spacing-116": "calc(116 / var(--vw-screen) * 100 * 1vw)",
+   "--spacing-120": "calc(120 / var(--vw-screen) * 100 * 1vw)",
+   "--spacing-124": "calc(124 / var(--vw-screen) * 100 * 1vw)",
+   "--spacing-140": "calc(140 / var(--vw-screen) * 100 * 1vw)",
+   "--z-preloader": "11",
+   "--z-cursor": "10",
+   "--z-transition-layout": "9",
+   "--z-open-video": "8",
+   "--z-header": "7",
+   "--z-page": "6",
+   "--z-modal": "5",
+   "--z-menu": "4",
+   "--z-transition": "3",
+   "--z-header-dropdown": "2",
+   "--z-selectors": "1",
+   "--c-white": "#fff",
+   "--c-graphite": "#222",
+   "--c-light-graphite": "#454545",
+   "--c-dark-grey": "#d4d4d4",
+   "--c-light-grey": "#f1f1f1",
+   "--c-grey": "#e8e8e8",
+   "--text-gray": "rgb(92,92,92)",
+   "--text-primary": "rgba(14,14,14,1)",
+   "--text-primary-12": "rgba(14,14,14,0.12)",
+   "--text-primary-24": "rgba(14,14,14,0.24)",
+   "--text-primary-32": "rgba(14,14,14,0.32)",
+   "--text-primary-inverse": "rgba(255,255,255,1)",
+   "--text-secondary-inverse": "rgba(255,255,255,1)",
+   "--text-tertiary-inverse": "rgba(255,255,255,0.24)",
+   "--text-accent-green": "rgba(0,254,64,1)",
+   "--text-accent-blue": "#578bfc",
+   "--text-red-netfix": "rgba(247,52,52,1)",
+   "--background-primary-inverse": "rgba(255,255,255,1)",
+   "--background-primary": "rgba(14,14,14,1)",
+   "--border-primary": "rgba(14,14,14,0.12)",
+   "--main-background-color": "var(--c-graphite)",
+   "--main-text-color": "var(--c-white)",
+   "--font-family": "\"Arial Narrow\",sans-serif",
+   "--second-family": "\"EaseDouble\",sans-serif",
+   "--third-family": "\"Great Rebellion\",sans-serif",
+   "--font3": "\"SF Pro Display\",sans-serif",
+   "--font4": "\"Averta-Semibold\",sans-serif",
+   "--font5": "\"Inter\",sans-serif",
+   "--font6": "\"SF Pro Text\",sans-serif"
+  },
+  "textColors": [
+   [
+    "rgb(14, 14, 14)",
+    96
+   ],
+   [
+    "rgb(255, 255, 255)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(14, 14, 14)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Arial Narrow 400",
+    92
+   ],
+   [
+    "Arial Narrow 700",
+    4
+   ],
+   [
+    "EaseDouble 600",
+    2
+   ],
+   [
+    "EaseDouble 900",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "24px",
+    92
+   ],
+   [
+    "32px",
+    3
+   ],
+   [
+    "23px",
+    2
+   ],
+   [
+    "88px",
+    1
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "artem shcherbakov",
+  "lang": "en",
+  "description": "Hey! I'm Artem. Director & Creative Lead. Maybe you see my work. Do you think \"No\"? Check it!",
+  "h1": [
+   "Hey\nI'm Artem"
+  ],
+  "nav": [
+   "works",
+   "artem shcherbakov",
+   "contact"
+  ]
+ },
+ "fontsLoaded": [
+  "EaseDouble 900",
+  "EaseDouble 600",
+  "Great Rebellion 400",
+  "Arial Narrow 700",
+  "Arial Narrow 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

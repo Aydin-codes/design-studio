@@ -1,0 +1,157 @@
+{
+ "id": "s0801",
+ "url": "https://099.supply",
+ "capturedAt": "2026-12-11T05:44:41.391Z",
+ "finalUrl": "https://099.supply/",
+ "tokens": {
+  "title": "099 SUPPLY",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--bg": "#ffffff",
+   "--fg": "#101010",
+   "--muted": "#555555",
+   "--muted-soft": "#999999",
+   "--muted-hard": "#222222",
+   "--border-subtle": "#e0e0e0",
+   "--border-subtle-hover": "#999999",
+   "--border-strong": "#101010",
+   "--border-soft": "#c8c8c8",
+   "--segmented-divider": "var(--muted)",
+   "--btn-primary-bg": "#101010",
+   "--btn-primary-bg-hover": "#999999",
+   "--btn-primary-border-hover": "#999999",
+   "--btn-primary-fg": "#ffffff",
+   "--btn-secondary-bg": "#ffffff",
+   "--footer-input-bg": "#ffffff",
+   "--footer-input-border": "#e0e0e0",
+   "--footer-input-border-hover": "#999999",
+   "--footer-input-placeholder": "#aaaaaa",
+   "--header-blend-color": "#ffffff"
+  },
+  "textColors": [
+   [
+    "rgb(153, 153, 153)",
+    124
+   ],
+   [
+    "rgb(16, 16, 16)",
+    58
+   ],
+   [
+    "rgb(85, 85, 85)",
+    39
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    94
+   ],
+   [
+    "rgb(16, 16, 16)",
+    4
+   ],
+   [
+    "rgb(224, 224, 224)",
+    4
+   ],
+   [
+    "rgb(34, 34, 34)",
+    3
+   ],
+   [
+    "rgb(85, 85, 85)",
+    2
+   ],
+   [
+    "color(srgb 0.878431 0.878431 0.878431 / 0.5)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Soehne Mono 400",
+    214
+   ],
+   [
+    "Soehne Mono 500",
+    9
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    194
+   ],
+   [
+    "11px",
+    12
+   ],
+   [
+    "26px",
+    8
+   ],
+   [
+    "54.4px",
+    5
+   ],
+   [
+    "10px",
+    3
+   ],
+   [
+    "8px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    44
+   ],
+   [
+    "6px",
+    8
+   ],
+   [
+    "999px",
+    6
+   ],
+   [
+    "4px",
+    3
+   ],
+   [
+    "50%",
+    3
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "099 SUPPLY",
+  "lang": "en",
+  "description": "The 099 Supply archive: browse the original mockups and Framer components, and use the free browser-based 3D mockup editor.",
+  "h1": [
+   "0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n0\n1\n2\n3\n4\n5\n6\n7\n8\n9\nSPLY"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Soehne Mono 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 2835,
+ "mobilePageHeight": 16032,
+ "mobileOverflowX": false
+}

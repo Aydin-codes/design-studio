@@ -1,0 +1,100 @@
+{
+ "id": "s1079",
+ "url": "https://overbrowsing.com",
+ "capturedAt": "2026-12-11T05:51:11.185Z",
+ "finalUrl": "https://overbrowsing.com/",
+ "tokens": {
+  "title": "Overbrowsing",
+  "body": "rgb(78, 67, 59)",
+  "cssVars": {
+   "--seaweed": "66, 68, 57",
+   "--laurel": "214, 225, 213",
+   "--color-primary": "rgb(var(--seaweed))",
+   "--color-primary-2": "rgb(var(--seaweed), .5)",
+   "--color-accent": "rgb(var(--laurel))",
+   "--color-accent-2": "rgb(var(--laurel), .5)"
+  },
+  "textColors": [
+   [
+    "rgb(214, 225, 213)",
+    30
+   ],
+   [
+    "rgb(78, 67, 59)",
+    3
+   ],
+   [
+    "rgba(214, 225, 213, 0.5)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(214, 225, 213)",
+    5
+   ]
+  ],
+  "fonts": [
+   [
+    "-apple-system 300",
+    28
+   ],
+   [
+    "-apple-system 350",
+    7
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    25
+   ],
+   [
+    "42px",
+    4
+   ],
+   [
+    "19.6px",
+    3
+   ],
+   [
+    "10px",
+    2
+   ],
+   [
+    "9.8px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Overbrowsing",
+  "lang": "en-GB",
+  "description": "Exploring the web of yesterday, today and tomorrow.",
+  "h1": [
+   "Exploring the web of yesterday, today and tomorrow",
+   "404: Emissions not found",
+   "Our research"
+  ],
+  "nav": [
+   "Research",
+   "Projects",
+   "About",
+   "Overbrowsing",
+   "0.006g CO₂e"
+  ]
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 2117,
+ "mobilePageHeight": 2991,
+ "mobileOverflowX": false
+}

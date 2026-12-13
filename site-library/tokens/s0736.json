@@ -1,0 +1,253 @@
+{
+ "id": "s0736",
+ "url": "https://cabifoods.com",
+ "capturedAt": "2026-12-11T05:43:07.729Z",
+ "finalUrl": "https://cabifoods.com/",
+ "tokens": {
+  "title": "Cabi | Japanese flavors delivered straight to your home – Cabi",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--brand": "#cd542e",
+   "--background": "#F5F2EB",
+   "--background-secondary": "#000000",
+   "--text": "#432F29",
+   "--recipe": "#507B54",
+   "--shading": "#E88357",
+   "--width": "0%",
+   "--rc-color": "#040404",
+   "--rc-active-bg": "#efefef",
+   "--rc-active-color": "#000000",
+   "--junipOutlineColor": "#637381",
+   "--junipPrimaryColor": "#342f2f",
+   "--junipButtonColor": "#CD542E",
+   "--junipButtonOutlineColor": "#CD542E80",
+   "--junipStarColor": "#342f2f",
+   "--junipButtonTextColor": "#fff",
+   "--junipBorderColor": "rgba(0, 0, 0, 0.08)",
+   "--kl-reviews-color-light-gray": "#e9e9eb"
+  },
+  "textColors": [
+   [
+    "rgb(67, 47, 41)",
+    251
+   ],
+   [
+    "rgb(248, 246, 240)",
+    172
+   ],
+   [
+    "",
+    64
+   ],
+   [
+    "rgb(208, 42, 0)",
+    49
+   ],
+   [
+    "rgb(255, 255, 255)",
+    26
+   ],
+   [
+    "rgb(0, 0, 0)",
+    7
+   ],
+   [
+    "rgb(77, 46, 36)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(248, 246, 240)",
+    125
+   ],
+   [
+    "rgb(0, 0, 0)",
+    86
+   ],
+   [
+    "",
+    65
+   ],
+   [
+    "rgb(208, 42, 0)",
+    35
+   ],
+   [
+    "rgb(245, 242, 235)",
+    14
+   ],
+   [
+    "rgb(255, 255, 255)",
+    11
+   ],
+   [
+    "rgb(232, 131, 87)",
+    2
+   ],
+   [
+    "rgba(20, 20, 20, 0.6)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Cagliostro 400",
+    192
+   ],
+   [
+    "Ginto 400",
+    167
+   ],
+   [
+    "Cagliostro 600",
+    108
+   ],
+   [
+    " ",
+    64
+   ],
+   [
+    "Marcel 400",
+    23
+   ],
+   [
+    "Cagliostro 100",
+    9
+   ],
+   [
+    "Cagliostro 700",
+    4
+   ],
+   [
+    "Times New Roman 400",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    257
+   ],
+   [
+    "13px",
+    79
+   ],
+   [
+    "",
+    64
+   ],
+   [
+    "12px",
+    53
+   ],
+   [
+    "15px",
+    46
+   ],
+   [
+    "24px",
+    23
+   ],
+   [
+    "11px",
+    22
+   ],
+   [
+    "10px",
+    17
+   ],
+   [
+    "40px",
+    3
+   ],
+   [
+    "50px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "10px",
+    218
+   ],
+   [
+    "",
+    65
+   ],
+   [
+    "50%",
+    25
+   ],
+   [
+    "50px",
+    17
+   ],
+   [
+    "15px",
+    16
+   ],
+   [
+    "1px",
+    3
+   ],
+   [
+    "0px 10px 10px 0px",
+    3
+   ],
+   [
+    "10px 0px 0px 10px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    65
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Cabi | Japanese flavors delivered straight to your home – Cabi",
+  "lang": "en",
+  "description": "Unique, versatile and easy to use Japanese condiments delivered straight to your home from Japan. Bringing Japanese flavor to your home cooking is quite simple, and it all begins here. Our pantry starts with Japansese Spicy Mayo, Sweet Yuzu Vinaigrette, Miso Glaze, and Umami Dashi Soy Sauce.",
+  "h1": [
+   "GOOD EGGS MAKE THE BEST MAYO"
+  ],
+  "nav": [
+   "SHOP",
+   "ABOUT US",
+   "RECIPES",
+   "Home",
+   "Shop",
+   "About Us",
+   "Recipes",
+   "CABI & FRIENDS",
+   "FIND US",
+   "SHOP",
+   "ABOUT US",
+   "RECIPES",
+   "FIND US",
+   "FERMENTATION"
+  ]
+ },
+ "fontsLoaded": [
+  "FutworaPro 400",
+  "Marcel 400",
+  "Cagliostro 400",
+  "Ginto 400",
+  "BlurBold 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 64,
+  "libs": [
+   "lottie"
+  ]
+ },
+ "pageHeight": 6034,
+ "mobilePageHeight": 5778,
+ "mobileOverflowX": false
+}

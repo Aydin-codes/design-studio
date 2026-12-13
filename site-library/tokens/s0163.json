@@ -1,0 +1,341 @@
+{
+ "id": "s0163",
+ "url": "https://typewave.blendmodes.com",
+ "capturedAt": "2026-12-11T05:29:05.975Z",
+ "finalUrl": "https://typewave.blendmodes.com/",
+ "tokens": {
+  "title": "Typewave – Figma Plugin for Typographic Scales",
+  "body": "rgb(15, 15, 14)",
+  "cssVars": {
+   "--font-primary": "\"Roobert\", sans-serif",
+   "--font-secondary": "\"Vesterbro\", sans-serif",
+   "--font-base": "var(--font-primary)",
+   "--font-size-base": "1rem",
+   "--radius-xs": "2px",
+   "--radius-sm": "4px",
+   "--radius-md": "8px",
+   "--radius-lg": "16px",
+   "--radius-full": "9999px",
+   "--color-brand": "#E6F490",
+   "--color-bg": "#0F0F0E",
+   "--color-surface": "#191918",
+   "--color-text": "#E6E3DA",
+   "--color-text-muted": "#7E7C77",
+   "--color-accent": "#D99F50",
+   "--color-danger": "#DF3535",
+   "--btn-primary-bg": "#E6E3DA",
+   "--btn-primary-bg-hover": "#7E7C77",
+   "--btn-primary-text": "#0F0F0E",
+   "--btn-ghost-text": "#E6E3DA",
+   "--btn-ghost-text-hover": "#7E7C77",
+   "--btn-brand-bg": "#E6F490",
+   "--btn-brand-bg-hover": "#E6F490",
+   "--btn-brand-text": "#0F0F0E",
+   "--btn-secondary-bg": "#2A2928",
+   "--btn-secondary-bg-hover": "#3a3937",
+   "--btn-secondary-text": "#E6E3DA",
+   "--btn-dark-bg": "#0F0F0E",
+   "--btn-dark-bg-hover": "#2A2928",
+   "--btn-dark-text": "#E6E3DA",
+   "--navbar-height": "88px",
+   "--navbar-height-mobile": "80px",
+   "--section-padding": "120px",
+   "--section-padding-tablet": "80px",
+   "--section-padding-mobile": "40px",
+   "--grid-columns": "12",
+   "--grid-gutter": "24px",
+   "--grid-gutter-tablet": "16px",
+   "--grid-gutter-mobile": "16px",
+   "--grid-container-max": "1344px",
+   "--space-xs": ".25rem",
+   "--space-sm": ".5rem",
+   "--space-md": "1rem",
+   "--space-lg": "2rem",
+   "--space-xl": "4rem",
+   "--font-display-1-size-desktop": "96px",
+   "--font-display-1-weight-desktop": "500",
+   "--font-display-1-line-height-desktop": "1",
+   "--font-display-1-letter-spacing-desktop": "-1.2px",
+   "--font-display-2-size-desktop": "72px",
+   "--font-display-2-weight-desktop": "500",
+   "--font-display-2-line-height-desktop": "1",
+   "--font-display-2-letter-spacing-desktop": "-1.2px",
+   "--font-display-3-size-desktop": "56px",
+   "--font-display-3-weight-desktop": "500",
+   "--font-display-3-line-height-desktop": "1",
+   "--font-display-3-letter-spacing-desktop": "0",
+   "--font-heading-1-size-desktop": "32px",
+   "--font-heading-1-weight-desktop": "500",
+   "--font-heading-1-line-height-desktop": "1",
+   "--font-heading-1-letter-spacing-desktop": "0",
+   "--font-heading-2-size-desktop": "24px",
+   "--font-heading-2-weight-desktop": "500",
+   "--font-heading-2-line-height-desktop": "1",
+   "--font-heading-2-letter-spacing-desktop": "0",
+   "--font-subtitle-1-size-desktop": "20px",
+   "--font-subtitle-1-weight-desktop": "500",
+   "--font-subtitle-1-line-height-desktop": "1.4",
+   "--font-subtitle-1-letter-spacing-desktop": "0",
+   "--font-body-1-size-desktop": "16px",
+   "--font-body-1-weight-desktop": "400",
+   "--font-body-1-line-height-desktop": "1.5",
+   "--font-body-1-letter-spacing-desktop": "0",
+   "--font-body-2-size-desktop": "14px",
+   "--font-body-2-weight-desktop": "400",
+   "--font-body-2-line-height-desktop": "1.429",
+   "--font-body-2-letter-spacing-desktop": "0",
+   "--font-button-1-size-desktop": "20px",
+   "--font-button-1-weight-desktop": "500",
+   "--font-button-1-line-height-desktop": "1",
+   "--font-button-1-letter-spacing-desktop": "0",
+   "--font-button-2-size-desktop": "16px",
+   "--font-button-2-weight-desktop": "500",
+   "--font-button-2-line-height-desktop": "1",
+   "--font-button-2-letter-spacing-desktop": "0",
+   "--font-caption-1-size-desktop": "10px",
+   "--font-caption-1-weight-desktop": "500",
+   "--font-caption-1-line-height-desktop": "1.333",
+   "--font-caption-1-letter-spacing-desktop": "0",
+   "--font-display-1-size-tablet": "72px",
+   "--font-display-1-weight-tablet": "500",
+   "--font-display-1-line-height-tablet": "1",
+   "--font-display-1-letter-spacing-tablet": "0",
+   "--font-display-2-size-tablet": "48px",
+   "--font-display-2-weight-tablet": "500",
+   "--font-display-2-line-height-tablet": "1",
+   "--font-display-2-letter-spacing-tablet": "0",
+   "--font-display-3-size-tablet": "32px",
+   "--font-display-3-weight-tablet": "500",
+   "--font-display-3-line-height-tablet": "1",
+   "--font-display-3-letter-spacing-tablet": "0",
+   "--font-heading-1-size-tablet": "32px",
+   "--font-heading-1-weight-tablet": "500",
+   "--font-heading-1-line-height-tablet": "1.125",
+   "--font-heading-1-letter-spacing-tablet": "0",
+   "--font-heading-2-size-tablet": "24px",
+   "--font-heading-2-weight-tablet": "500",
+   "--font-heading-2-line-height-tablet": "1",
+   "--font-heading-2-letter-spacing-tablet": "0",
+   "--font-subtitle-1-size-tablet": "18px",
+   "--font-subtitle-1-weight-tablet": "500",
+   "--font-subtitle-1-line-height-tablet": "1.4",
+   "--font-subtitle-1-letter-spacing-tablet": "0",
+   "--font-body-1-size-tablet": "16px",
+   "--font-body-1-weight-tablet": "400",
+   "--font-body-1-line-height-tablet": "1.5",
+   "--font-body-1-letter-spacing-tablet": "0",
+   "--font-body-2-size-tablet": "14px",
+   "--font-body-2-weight-tablet": "400",
+   "--font-body-2-line-height-tablet": "1.429",
+   "--font-body-2-letter-spacing-tablet": "0",
+   "--font-button-1-size-tablet": "16px",
+   "--font-button-1-weight-tablet": "500",
+   "--font-button-1-line-height-tablet": "1.5",
+   "--font-button-1-letter-spacing-tablet": "0",
+   "--font-button-2-size-tablet": "14px",
+   "--font-button-2-weight-tablet": "500",
+   "--font-button-2-line-height-tablet": "1.429",
+   "--font-button-2-letter-spacing-tablet": "0",
+   "--font-caption-1-size-tablet": "10px",
+   "--font-caption-1-weight-tablet": "500",
+   "--font-caption-1-line-height-tablet": "1.333",
+   "--font-caption-1-letter-spacing-tablet": "0",
+   "--font-display-1-size-mobile": "40px",
+   "--font-display-1-weight-mobile": "500",
+   "--font-display-1-line-height-mobile": "1",
+   "--font-display-1-letter-spacing-mobile": "0",
+   "--font-display-2-size-mobile": "32px",
+   "--font-display-2-weight-mobile": "500",
+   "--font-display-2-line-height-mobile": "1",
+   "--font-display-2-letter-spacing-mobile": "0",
+   "--font-display-3-size-mobile": "24px",
+   "--font-display-3-weight-mobile": "500",
+   "--font-display-3-line-height-mobile": "1",
+   "--font-display-3-letter-spacing-mobile": "0",
+   "--font-heading-1-size-mobile": "24px",
+   "--font-heading-1-weight-mobile": "500",
+   "--font-heading-1-line-height-mobile": "1.143",
+   "--font-heading-1-letter-spacing-mobile": "0",
+   "--font-heading-2-size-mobile": "20px",
+   "--font-heading-2-weight-mobile": "500",
+   "--font-heading-2-line-height-mobile": "1",
+   "--font-heading-2-letter-spacing-mobile": "0",
+   "--font-subtitle-1-size-mobile": "16px",
+   "--font-subtitle-1-weight-mobile": "500",
+   "--font-subtitle-1-line-height-mobile": "1.2",
+   "--font-subtitle-1-letter-spacing-mobile": "0",
+   "--font-body-1-size-mobile": "16px",
+   "--font-body-1-weight-mobile": "400",
+   "--font-body-1-line-height-mobile": "1.5",
+   "--font-body-1-letter-spacing-mobile": "0",
+   "--font-body-2-size-mobile": "14px",
+   "--font-body-2-weight-mobile": "400",
+   "--font-body-2-line-height-mobile": "1.429",
+   "--font-body-2-letter-spacing-mobile": "0",
+   "--font-button-1-size-mobile": "16px",
+   "--font-button-1-weight-mobile": "500",
+   "--font-button-1-line-height-mobile": "1.5",
+   "--font-button-1-letter-spacing-mobile": "0",
+   "--font-button-2-size-mobile": "14px",
+   "--font-button-2-weight-mobile": "500",
+   "--font-button-2-line-height-mobile": "1.429",
+   "--font-button-2-letter-spacing-mobile": "0",
+   "--font-caption-1-size-mobile": "10px",
+   "--font-caption-1-weight-mobile": "500",
+   "--font-caption-1-line-height-mobile": "1.333",
+   "--font-caption-1-letter-spacing-mobile": "0"
+  },
+  "textColors": [
+   [
+    "rgb(230, 227, 218)",
+    252
+   ],
+   [
+    "rgb(230, 244, 144)",
+    126
+   ],
+   [
+    "rgb(126, 124, 119)",
+    43
+   ],
+   [
+    "rgb(15, 15, 14)",
+    15
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(25, 25, 24)",
+    47
+   ],
+   [
+    "rgb(15, 15, 14)",
+    12
+   ],
+   [
+    "rgb(230, 227, 218)",
+    8
+   ],
+   [
+    "rgb(230, 244, 144)",
+    7
+   ],
+   [
+    "rgb(254, 138, 61)",
+    1
+   ],
+   [
+    "rgb(4, 105, 255)",
+    1
+   ],
+   [
+    "rgba(15, 15, 14, 0.8)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Roobert 500",
+    362
+   ],
+   [
+    "Roobert 400",
+    74
+   ]
+  ],
+  "fontSizes": [
+   [
+    "72px",
+    261
+   ],
+   [
+    "16px",
+    60
+   ],
+   [
+    "96px",
+    42
+   ],
+   [
+    "14px",
+    34
+   ],
+   [
+    "10px",
+    10
+   ],
+   [
+    "20px",
+    8
+   ],
+   [
+    "32px",
+    8
+   ],
+   [
+    "24px",
+    7
+   ],
+   [
+    "56px",
+    5
+   ],
+   [
+    "40px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    29
+   ],
+   [
+    "8px",
+    13
+   ],
+   [
+    "2px",
+    5
+   ],
+   [
+    "0px 0px 8px 8px",
+    3
+   ],
+   [
+    "8px 8px 0px 0px",
+    3
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Typewave – Figma Plugin for Typographic Scales",
+  "lang": "en",
+  "description": "Typewave is a Figma plugin that generates a perfect typographic scale in one click. Create frames, text styles and variables, then export clean CSS or a ready-to-use AI prompt.",
+  "h1": [
+   "Create a perfect\ntypographic scale\nin one click.",
+   "The starting point for\nall your projects"
+  ],
+  "nav": [
+   "Try it now",
+   "Try it now",
+   "Privacy policy",
+   "Terms & conditions"
+  ]
+ },
+ "fontsLoaded": [
+  "Roobert 400",
+  "Roobert 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 4,
+  "libs": []
+ },
+ "pageHeight": 11624,
+ "mobilePageHeight": 9352,
+ "mobileOverflowX": false
+}

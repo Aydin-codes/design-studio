@@ -1,0 +1,178 @@
+{
+ "id": "s0848",
+ "url": "http://linesconference.com",
+ "capturedAt": "2026-12-11T05:46:01.082Z",
+ "finalUrl": "https://linesconference.com/",
+ "tokens": {
+  "title": "Lines Conference on blogging, content strategy and social media by Circles Co.",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(17, 17, 17)",
+    183
+   ],
+   [
+    "rgb(255, 255, 255)",
+    61
+   ],
+   [
+    "rgb(240, 61, 153)",
+    47
+   ],
+   [
+    "rgb(153, 153, 153)",
+    3
+   ],
+   [
+    "rgb(102, 102, 102)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(17, 17, 17)",
+    48
+   ],
+   [
+    "rgb(204, 204, 204)",
+    36
+   ],
+   [
+    "rgb(255, 255, 255)",
+    22
+   ],
+   [
+    "rgb(240, 61, 153)",
+    12
+   ],
+   [
+    "rgb(121, 8, 150)",
+    3
+   ],
+   [
+    "rgb(221, 221, 221)",
+    2
+   ],
+   [
+    "rgb(245, 245, 245)",
+    2
+   ],
+   [
+    "rgb(51, 51, 51)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "expo-serif-pro 400",
+    97
+   ],
+   [
+    "proxima-nova 700",
+    89
+   ],
+   [
+    "proxima-nova 300",
+    48
+   ],
+   [
+    "expo-serif-pro 700",
+    31
+   ],
+   [
+    "expo-serif-pro 300",
+    30
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    81
+   ],
+   [
+    "14px",
+    43
+   ],
+   [
+    "24px",
+    28
+   ],
+   [
+    "36px",
+    24
+   ],
+   [
+    "25.2px",
+    24
+   ],
+   [
+    "30px",
+    20
+   ],
+   [
+    "22px",
+    19
+   ],
+   [
+    "12px",
+    14
+   ],
+   [
+    "18px",
+    13
+   ],
+   [
+    "34.56px",
+    11
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    24
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Lines Conference on blogging, content strategy and social media by Circles Co.",
+  "lang": "",
+  "description": "A conference by Circles Co. for wordsmiths who blog, strategize and make ideas contagious through social media in Las Colinas, TX on August 11-12, 2016.",
+  "h1": [
+   "MENU"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "proxima-nova 900",
+  "proxima-nova 700",
+  "proxima-nova 700 italic",
+  "proxima-nova 800",
+  "proxima-nova 100",
+  "proxima-nova 400",
+  "proxima-nova 400 italic",
+  "proxima-nova 300",
+  "jubilat 400",
+  "jubilat 700",
+  "jubilat 700 italic",
+  "jubilat 200",
+  "jubilat 100",
+  "expo-serif-pro 400",
+  "expo-serif-pro 300",
+  "expo-serif-pro 300 italic",
+  "expo-serif-pro 400 italic",
+  "expo-serif-pro 700",
+  "expo-serif-pro 700 italic"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 19608,
+ "mobilePageHeight": 16254,
+ "mobileOverflowX": false
+}

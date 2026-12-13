@@ -1,0 +1,105 @@
+{
+ "id": "s0496",
+ "url": "http://emilievizcano.com",
+ "capturedAt": "2026-12-11T05:38:15.699Z",
+ "finalUrl": "https://www.emilievizcano.com/",
+ "tokens": {
+  "title": "Emilie Vizcano",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(95, 95, 95)",
+    40
+   ],
+   [
+    "rgb(255, 255, 255)",
+    11
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    8
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgb(231, 144, 196)",
+    1
+   ],
+   [
+    "rgba(231, 144, 196, 0.3)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "__brutGrotesque_569a52 300",
+    51
+   ]
+  ],
+  "fontSizes": [
+   [
+    "17px",
+    40
+   ],
+   [
+    "12px",
+    6
+   ],
+   [
+    "30px",
+    3
+   ],
+   [
+    "9px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "9999px",
+    3
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Emilie Vizcano",
+  "lang": "en",
+  "description": "I am a multidisciplinary graphic designer who mainly work within web and editorial design, with a focus on type.",
+  "h1": [],
+  "nav": [
+   "01\n\nAliocha Boi",
+   "02\n\nKering Beauty",
+   "03\n\nMeetic",
+   "04\n\nBalenciaga",
+   "05\n\nLedger",
+   "06\n\nLedger AD",
+   "07\n\nCaes Store",
+   "08\n\nFreya DF",
+   "09\n\nLouis Vuitton Tv",
+   "10\n\nNike",
+   "11\n\nIulscha",
+   "12\n\nMaison",
+   "13\n\nSupport Magazine",
+   "14\n\nOf Hybrids & String"
+  ]
+ },
+ "fontsLoaded": [
+  "__brutGrotesque_569a52 300"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

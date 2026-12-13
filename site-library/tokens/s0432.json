@@ -1,0 +1,75 @@
+{
+ "id": "s0432",
+ "url": "http://lynnschmidt.de",
+ "capturedAt": "2026-12-11T05:36:39.635Z",
+ "finalUrl": "http://lynnschmidt.de/",
+ "tokens": {
+  "title": "Lynn Schmidt | Home",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    126
+   ],
+   [
+    "rgb(0, 0, 0)",
+    5
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Folio-Lig 400",
+    129
+   ],
+   [
+    "helvetica 400",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "30px",
+    131
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": [
+   "http://lynnschmidt.de/assets/css/MyFontsWebfontsKit.css"
+  ]
+ },
+ "meta": {
+  "title": "Lynn Schmidt | Home",
+  "lang": "en",
+  "description": "",
+  "h1": [
+   "Lynn Schmidt",
+   "Fashion Director",
+   "Clients"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Folio-Lig normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 5,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 36403,
+ "mobilePageHeight": 29532,
+ "mobileOverflowX": false
+}

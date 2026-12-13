@@ -1,0 +1,218 @@
+{
+ "id": "s0067",
+ "url": "https://clay.earth",
+ "capturedAt": "2026-12-11T05:26:33.616Z",
+ "finalUrl": "https://me.sh/",
+ "tokens": {
+  "title": "Mesh - Be more thoughtful with the people in your network.",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    32
+   ],
+   [
+    "rgba(255, 255, 255, 0.4)",
+    23
+   ],
+   [
+    "rgb(29, 29, 31)",
+    14
+   ],
+   [
+    "rgba(0, 0, 0, 0.6)",
+    14
+   ],
+   [
+    "rgb(254, 254, 247)",
+    5
+   ],
+   [
+    "rgb(134, 143, 151)",
+    3
+   ],
+   [
+    "rgb(134, 134, 139)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(219, 156, 148)",
+    8
+   ],
+   [
+    "rgb(15, 15, 16)",
+    6
+   ],
+   [
+    "rgba(255, 255, 255, 0.06)",
+    4
+   ],
+   [
+    "rgba(255, 255, 255, 0.14)",
+    4
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgb(253, 252, 250)",
+    1
+   ],
+   [
+    "rgb(247, 243, 238)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Verlag 700",
+    50
+   ],
+   [
+    "Verlag 400",
+    32
+   ],
+   [
+    "Verlag 600",
+    8
+   ],
+   [
+    "VerlagCondensed 900",
+    6
+   ],
+   [
+    "VerlagCondensed 700",
+    2
+   ],
+   [
+    "ChronicleTextG1Roman 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    35
+   ],
+   [
+    "18px",
+    19
+   ],
+   [
+    "16px",
+    19
+   ],
+   [
+    "20px",
+    15
+   ],
+   [
+    "48px",
+    6
+   ],
+   [
+    "14px",
+    2
+   ],
+   [
+    "64px",
+    2
+   ],
+   [
+    "22px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    40
+   ],
+   [
+    "16px",
+    13
+   ],
+   [
+    "6px",
+    8
+   ],
+   [
+    "12px",
+    6
+   ],
+   [
+    "4px",
+    4
+   ],
+   [
+    "8px",
+    3
+   ],
+   [
+    "0px 0px 36px 36px",
+    3
+   ],
+   [
+    "20px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.06) 0px 0px 0px 1px, rgba(0, 0, 0, 0.08) -8px 12px 22px 0px",
+    10
+   ],
+   [
+    "rgba(255, 255, 255, 0.24) 0px 0px 0px 1px inset",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.98) 0px 0px 4px 1px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Mesh - Be more thoughtful with the people in your network.",
+  "lang": "en-us",
+  "description": "Mesh is a beautiful rolodex and CRM for iPhone, Mac, Windows, and web, built automatically to help you manage your personal and professional relationships.",
+  "h1": [
+   "Every relationship, organized."
+  ],
+  "nav": [
+   "PRICING",
+   "Get Started For Free →",
+   "SIGN IN",
+   "GET STARTED"
+  ]
+ },
+ "fontsLoaded": [
+  "ChronicleTextG1Roman 400",
+  "Verlag 400",
+  "Verlag 700",
+  "VerlagCondensed 700",
+  "VerlagCondensed 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 18,
+  "canvas": 3,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 8016,
+ "mobilePageHeight": 6868,
+ "mobileOverflowX": false
+}

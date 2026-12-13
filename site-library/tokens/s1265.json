@@ -1,0 +1,85 @@
+{
+ "id": "s1265",
+ "url": "https://www.orrlia.com",
+ "capturedAt": "2026-12-11T05:56:30.216Z",
+ "finalUrl": "https://www.orrlia.com/",
+ "tokens": {
+  "title": "Orrlia: Property Consultants in Windsor, UK (I live here)",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    3
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 400",
+    3
+   ],
+   [
+    "Road-Sunshine-Italic 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "28px",
+    2
+   ],
+   [
+    "480px",
+    1
+   ],
+   [
+    "30px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Orrlia: Property Consultants in Windsor, UK (I live here)",
+  "lang": "en",
+  "description": "Orrlia: Property Consultants in Windsor, UK (I live here)",
+  "h1": [
+   "Orrlia"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Road-Sunshine-Italic normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

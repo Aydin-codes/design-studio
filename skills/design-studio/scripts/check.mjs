@@ -50,8 +50,19 @@ function hasReference(root, s) {
   const sec = lower(s.section);
   return refs.some(r => r && typeof r === "object" && r.kept !== false && (sec ? lower(r.section) === sec : true));
 }
+// A kept reference with a url must have been investigated: facts.json plus a notes.md with no TODO left (references.md).
+function uninvestigated(root) {
+  const refs = readRefs(root) || [];
+  return refs.filter(r => r && r.kept !== false && /^https?:/i.test(r.url || "")).filter(r => {
+    if (!r.investigation) return true;
+    const d = path.resolve(root, r.investigation);
+    try { return !fs.existsSync(path.join(d, "facts.json")) || /\bTODO\b/.test(fs.readFileSync(path.join(d, "notes.md"), "utf8")); } catch { return true; }
+  });
+}
 function buildProblems(root, s) {
   const p = [];
+  const un = uninvestigated(root);
+  if (un.length) p.push(`Kept reference not investigated yet: ${un.slice(0, 3).map(r => r.url).join(", ")}. Run scripts/investigate.mjs, fill every line of its notes.md (no TODO), and set "investigation" on the entry in .studio/references.json (references.md).`);
   if (!s.frozen_confirmed) p.push("The user hasn't confirmed the job's keep/change lists (step 3b). Show them and wait for confirmation.");
   // Projects started before v0.14 have no "genre" key; only ask for one when the state file has it.
   if ("genre" in s && !isPartJob(s) && !lower(s.genre)) p.push("No genre picked yet (step 3). Show the genre pictures (templates/genre-picker.html) and save the pick to genre.");

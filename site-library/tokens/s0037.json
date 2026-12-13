@@ -1,0 +1,183 @@
+{
+ "id": "s0037",
+ "url": "https://shuttle.zip",
+ "capturedAt": "2026-12-11T05:25:10.168Z",
+ "finalUrl": "https://shuttle.zip/about",
+ "tokens": {
+  "title": "Shuttle",
+  "body": "rgb(249, 249, 249)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "oklch(0.439 0 0)",
+    32
+   ],
+   [
+    "rgb(0, 0, 0)",
+    18
+   ],
+   [
+    "rgb(255, 255, 255)",
+    9
+   ],
+   [
+    "oklch(0.371 0 0)",
+    2
+   ],
+   [
+    "oklch(0.556 0 0)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    10
+   ],
+   [
+    "rgb(0, 119, 255)",
+    6
+   ],
+   [
+    "oklch(0.97 0 0)",
+    3
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.9)",
+    2
+   ],
+   [
+    "oklch(0.985 0 0)",
+    2
+   ],
+   [
+    "oklch(0.769 0.188 70.08)",
+    2
+   ],
+   [
+    "oklch(0.705 0.213 47.604)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "InterVariable 400",
+    41
+   ],
+   [
+    "InterVariable 500",
+    11
+   ],
+   [
+    "InterVariable 600",
+    10
+   ],
+   [
+    "InterVariable 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    24
+   ],
+   [
+    "11.2px",
+    13
+   ],
+   [
+    "12px",
+    11
+   ],
+   [
+    "16px",
+    5
+   ],
+   [
+    "62px",
+    5
+   ],
+   [
+    "15px",
+    3
+   ],
+   [
+    "24px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "16px",
+    14
+   ],
+   [
+    "3.35544e+07px",
+    10
+   ],
+   [
+    "8px",
+    10
+   ],
+   [
+    "12px",
+    5
+   ],
+   [
+    "24px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.25) 0px 0px 1px 0px",
+    10
+   ],
+   [
+    "rgba(0, 0, 0, 0.25) 0px 0px 1px 0px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.1) 0px 4px 6px -4px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.25) 0px 25px 50px -12px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Mona+Sans:wght@800&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Shuttle",
+  "lang": "en",
+  "description": "The operating system for all your brand work. One place for your brand assets, guidelines and AI-powered execution.",
+  "h1": [
+   "Shuttle"
+  ],
+  "nav": [
+   "Shuttle",
+   "Updates",
+   "Pricing",
+   "Sign up",
+   "Upload File"
+  ]
+ },
+ "fontsLoaded": [
+  "InterVariable 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 2,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 3256,
+ "mobilePageHeight": 2875,
+ "mobileOverflowX": false
+}

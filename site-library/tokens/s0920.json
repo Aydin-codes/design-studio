@@ -1,0 +1,54 @@
+{
+ "id": "s0920",
+ "url": "https://www.supertape.com",
+ "capturedAt": "2026-12-11T05:47:34.791Z",
+ "finalUrl": "https://supertape.com/",
+ "tokens": {
+  "title": "supertape",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [],
+  "fonts": [
+   [
+    "Geist Mono Variable 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "supertape",
+  "lang": "en",
+  "description": "stay tuned",
+  "h1": [
+   "supertape is evolving"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Geist Mono Variable 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

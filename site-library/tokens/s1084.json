@@ -1,0 +1,247 @@
+{
+ "id": "s1084",
+ "url": "http://poeticcomputation.info",
+ "capturedAt": "2026-12-11T05:51:22.370Z",
+ "finalUrl": "https://poeticcomputation.info/",
+ "tokens": {
+  "title": "BENUA89: Belajar tentang Teknologi Melalui Seni, Budaya dan Koding",
+  "body": "rgb(248, 250, 252)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(51, 65, 85)",
+    50
+   ],
+   [
+    "rgb(15, 23, 42)",
+    29
+   ],
+   [
+    "rgb(188, 7, 7)",
+    28
+   ],
+   [
+    "rgb(0, 0, 0)",
+    24
+   ],
+   [
+    "rgb(51, 122, 183)",
+    22
+   ],
+   [
+    "rgb(255, 255, 255)",
+    18
+   ],
+   [
+    "rgb(255, 94, 0)",
+    15
+   ],
+   [
+    "rgb(51, 51, 51)",
+    10
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    51
+   ],
+   [
+    "rgb(246, 248, 250)",
+    12
+   ],
+   [
+    "rgb(240, 240, 240)",
+    12
+   ],
+   [
+    "rgb(51, 51, 51)",
+    7
+   ],
+   [
+    "rgb(136, 136, 136)",
+    3
+   ],
+   [
+    "rgb(255, 170, 0)",
+    3
+   ],
+   [
+    "rgba(255, 255, 255, 0.14)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.85)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Plus Jakarta Sans 400",
+    139
+   ],
+   [
+    "Plus Jakarta Sans 700",
+    44
+   ],
+   [
+    "Plus Jakarta Sans 600",
+    23
+   ],
+   [
+    "Plus Jakarta Sans 500",
+    18
+   ],
+   [
+    "Plus Jakarta Sans 800",
+    18
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15px",
+    109
+   ],
+   [
+    "12px",
+    48
+   ],
+   [
+    "14px",
+    39
+   ],
+   [
+    "13px",
+    17
+   ],
+   [
+    "12.75px",
+    13
+   ],
+   [
+    "18px",
+    4
+   ],
+   [
+    "10.35px",
+    3
+   ],
+   [
+    "9.66px",
+    1
+   ],
+   [
+    "26px",
+    1
+   ],
+   [
+    "36px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "999px",
+    36
+   ],
+   [
+    "4px",
+    16
+   ],
+   [
+    "16px",
+    11
+   ],
+   [
+    "10px",
+    8
+   ],
+   [
+    "4px 4px 0px 0px",
+    5
+   ],
+   [
+    "1px",
+    3
+   ],
+   [
+    "2.5875px",
+    3
+   ],
+   [
+    "22px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(112, 0, 0, 0.23) 0px 8px 16px 0px",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0.05) 0px 4px 20px 0px",
+    3
+   ],
+   [
+    "rgba(112, 0, 0, 0.23) 0px 6px 12px 0px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.03) 0px 4px 20px 0px",
+    1
+   ],
+   [
+    "rgba(112, 0, 0, 0.173) 0px 20px 40px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.6.3/css/font-awesome.min.css",
+   "https://fonts.googleapis.com/css?family=Montserrat:400,700",
+   "https://fonts.googleapis.com/css?family=Open+Sans:300,400italic,700italic,400,700",
+   "https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "BENUA89: Belajar tentang Teknologi Melalui Seni, Budaya dan Koding",
+  "lang": "en",
+  "description": "BENUA89 adalah sebuah tempat untuk mendalami pembelajaran tentang teknologi melalui seni, budaya dan bahasa pemrograman koding yang akan diterapkan dalam masyarakat secara digital.",
+  "h1": [
+   "BENUA89: Belajar tentang Teknologi Melalui Seni, Budaya dan Koding",
+   "4.9 / 5"
+  ],
+  "nav": [
+   "PROMO",
+   "Pembayaran",
+   "LiveChat",
+   "Kontak",
+   "BENUA89",
+   "Daftar Benua89",
+   "Link Benua89",
+   "Benua89 Login",
+   "Materi",
+   "Creative Coding",
+   "Algoritma & Masyarakat",
+   "Arsip Bacaan",
+   "Program & Kelas",
+   "Kelas Pemula"
+  ]
+ },
+ "fontsLoaded": [
+  "FontAwesome normal",
+  "Poppins 400",
+  "Poppins 500",
+  "Poppins 600",
+  "Poppins 700",
+  "Poppins 800"
+ ],
+ "motionHints": {
+  "runningAnimations": 3,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 1887,
+ "mobilePageHeight": 4354,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,174 @@
+{
+ "id": "s0773",
+ "url": "https://drone.riotters.com",
+ "capturedAt": "2026-12-11T05:44:00.842Z",
+ "finalUrl": "https://drone.riotters.com/",
+ "tokens": {
+  "title": "Aevion — autonomous LiDAR inspection drone",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--background": "#fff",
+   "--foreground": "#171717"
+  },
+  "textColors": [
+   [
+    "rgb(199, 204, 203)",
+    632
+   ],
+   [
+    "rgb(36, 54, 63)",
+    222
+   ],
+   [
+    "rgb(255, 255, 255)",
+    72
+   ],
+   [
+    "rgba(255, 255, 255, 0.32)",
+    63
+   ],
+   [
+    "lab(21.3512 -5.48422 -8.11293 / 0.64)",
+    26
+   ],
+   [
+    "rgba(36, 54, 63, 0.64)",
+    11
+   ],
+   [
+    "rgb(23, 23, 23)",
+    7
+   ],
+   [
+    "lab(21.3512 -5.48422 -8.11293 / 0.24)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    12
+   ],
+   [
+    "lab(21.3512 -5.48422 -8.11293 / 0.48)",
+    8
+   ],
+   [
+    "rgb(36, 54, 63)",
+    8
+   ],
+   [
+    "rgb(236, 237, 238)",
+    6
+   ],
+   [
+    "rgb(253, 253, 253)",
+    6
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.24)",
+    5
+   ],
+   [
+    "lab(21.3512 -5.48422 -8.11293 / 0.01)",
+    3
+   ],
+   [
+    "rgba(36, 54, 63, 0.48)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "switzer 300",
+    859
+   ],
+   [
+    "switzer 400",
+    143
+   ],
+   [
+    "protoMono 400",
+    46
+   ],
+   [
+    "switzer 500",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "31.968px",
+    321
+   ],
+   [
+    "28px",
+    191
+   ],
+   [
+    "20px",
+    170
+   ],
+   [
+    "24px",
+    114
+   ],
+   [
+    "14px",
+    76
+   ],
+   [
+    "64px",
+    72
+   ],
+   [
+    "240px",
+    37
+   ],
+   [
+    "12px",
+    30
+   ],
+   [
+    "15px",
+    15
+   ],
+   [
+    "32px",
+    6
+   ]
+  ],
+  "radii": [
+   [
+    "24px",
+    8
+   ],
+   [
+    "3.35544e+07px",
+    5
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Aevion — autonomous LiDAR inspection drone",
+  "lang": "en",
+  "description": "Interactive 3D demo of Aevion: full-hemisphere LiDAR capture at 240,000 points per second, folding to 42 cm. A technology demo by Riotters.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "switzer normal",
+  "protoMono 300"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 5,
+  "video": 8,
+  "libs": []
+ },
+ "pageHeight": 16891,
+ "mobilePageHeight": 9436,
+ "mobileOverflowX": false
+}

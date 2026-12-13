@@ -1,0 +1,72 @@
+{
+ "id": "s0945",
+ "url": "https://bobmoll.tech",
+ "capturedAt": "2026-12-11T05:48:11.952Z",
+ "finalUrl": "https://bobmoll.tech/",
+ "tokens": {
+  "title": "Bob Moll - Minimal Electronic Music",
+  "body": "rgb(226, 226, 226)",
+  "cssVars": {
+   "--FontFamilyBase": "Arial, sans-serif",
+   "--FontWeightNormal": "normal",
+   "--FontSize": "1rem",
+   "--LineHeight": "1.3",
+   "--ColorText": "black",
+   "--BackgroundColor": "#e2e2e2",
+   "--SpacingXY": ".5rem"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    15
+   ]
+  ],
+  "backgrounds": [],
+  "fonts": [
+   [
+    "Arial 400",
+    15
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    12
+   ],
+   [
+    "80px",
+    1
+   ],
+   [
+    "32px",
+    1
+   ],
+   [
+    "56px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Bob Moll - Minimal Electronic Music",
+  "lang": "en",
+  "description": "Bob Moll - Human-made electronic music - slightly influenced by minimal and dub techno from Cologne, Berlin, Detroit. ",
+  "h1": [
+   "BOB MOLL"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

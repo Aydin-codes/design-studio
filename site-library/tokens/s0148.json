@@ -1,0 +1,196 @@
+{
+ "id": "s0148",
+ "url": "https://www.trake.app/about",
+ "capturedAt": "2026-12-11T05:28:41.423Z",
+ "finalUrl": "https://www.trake.app/about",
+ "tokens": {
+  "title": "Free Music Visualizer — Make a 1080p Music Video in Your Browser | Trake",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {
+   "--brand": "#d6f600",
+   "--bg": "#000",
+   "--fg": "#fafafa",
+   "--muted": "#71717a"
+  },
+  "textColors": [
+   [
+    "rgb(250, 250, 250)",
+    52
+   ],
+   [
+    "rgb(161, 161, 170)",
+    15
+   ],
+   [
+    "rgba(255, 255, 255, 0.08)",
+    11
+   ],
+   [
+    "rgb(212, 212, 216)",
+    10
+   ],
+   [
+    "rgb(9, 9, 11)",
+    9
+   ],
+   [
+    "rgb(113, 113, 122)",
+    9
+   ],
+   [
+    "rgb(214, 246, 0)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(214, 246, 0)",
+    5
+   ],
+   [
+    "rgba(255, 255, 255, 0.02)",
+    3
+   ],
+   [
+    "rgba(10, 10, 10, 0.8)",
+    1
+   ],
+   [
+    "rgb(240, 171, 252)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.15)",
+    1
+   ],
+   [
+    "rgba(214, 246, 0, 0.12)",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.04)",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.08)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Geist Variable 500",
+    52
+   ],
+   [
+    "Geist Variable 400",
+    43
+   ],
+   [
+    "ui-monospace 700",
+    11
+   ],
+   [
+    "Geist Pixel Grid 400",
+    5
+   ],
+   [
+    "Geist Pixel Grid 500",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "120px",
+    29
+   ],
+   [
+    "15px",
+    25
+   ],
+   [
+    "16px",
+    17
+   ],
+   [
+    "80px",
+    11
+   ],
+   [
+    "14px",
+    6
+   ],
+   [
+    "13px",
+    6
+   ],
+   [
+    "17px",
+    4
+   ],
+   [
+    "12.8px",
+    3
+   ],
+   [
+    "20px",
+    3
+   ],
+   [
+    "12px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    205
+   ],
+   [
+    "999px",
+    11
+   ],
+   [
+    "8px",
+    8
+   ],
+   [
+    "16px",
+    4
+   ],
+   [
+    "12px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Free Music Visualizer — Make a 1080p Music Video in Your Browser | Trake",
+  "lang": "en",
+  "description": "See how Trake works: drop a track, pick from 11 reactive visualizers and 11 effects, and export a 1080p MP4 for TikTok, Reels and YouTube. Free to start, no signup, rendered in your browser.",
+  "h1": [
+   "Free music visualizer. No signup."
+  ],
+  "nav": [
+   "Examples",
+   "Overview",
+   "Pricing",
+   "Open App ↗",
+   "Open App ↗"
+  ]
+ },
+ "fontsLoaded": [
+  "Geist Variable 100 900",
+  "Geist Pixel Grid 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 206,
+  "canvas": 0,
+  "video": 9,
+  "libs": []
+ },
+ "pageHeight": 6482,
+ "mobilePageHeight": 6050,
+ "mobileOverflowX": false
+}

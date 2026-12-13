@@ -1,0 +1,425 @@
+{
+ "id": "s0007",
+ "url": "https://kyoso.com",
+ "capturedAt": "2026-12-11T04:59:49.112Z",
+ "finalUrl": "https://www.kyoso.com/",
+ "tokens": {
+  "title": "Kyoso | AI Creative Team - Designer, Marketer & Ad Creator",
+  "body": "lab(2.75381 0 0)",
+  "cssVars": {
+   "--osano-clear-dialog-background": "rgba(0,0,0,0)",
+   "--osano-button-border-color": "#fff",
+   "--osano-dialog-type": "bar",
+   "--osano-display-position": "bottom",
+   "--osano-info-dialog-position": "right",
+   "--osano-widget-position": "right",
+   "--osano-opt-out-widget-position": "left",
+   "--osano-button-background-color": "#444444",
+   "--osano-button-foreground-color": "#FFFFFF",
+   "--osano-dialog-background-color": "#2e2e2e",
+   "--osano-dialog-foreground-color": "#FFFFFF",
+   "--osano-info-dialog-overlay-color": "rgba(0,0,0,0.45)",
+   "--osano-link-color": "#898989",
+   "--osano-toggle-off-track-color": "#3f3f3f",
+   "--osano-toggle-off-thumb-color": "#FFFFFF",
+   "--osano-toggle-on-track-color": "#2e2e2e",
+   "--osano-toggle-on-thumb-color": "#FFFFFF",
+   "--osano-widget-color": "#37cd8f",
+   "--osano-widget-outline-color": "#29246a",
+   "--osano-widget-fill-color": "#fff",
+   "--osano-focus-outline-color": "Highlight",
+   "--osano-button-close-color": "var(--osano-dialog-foreground-color)",
+   "--osano-button-accept-background-color": "var(--osano-button-background-color)",
+   "--osano-button-accept-border-color": "var(--osano-button-border-color, var(--osano-button-foreground-color))",
+   "--osano-button-accept-foreground-color": "var(--osano-button-foreground-color)",
+   "--osano-button-deny-background-color": "var(--osano-button-background-color)",
+   "--osano-button-deny-border-color": "var(--osano-button-border-color, var(--osano-button-foreground-color))",
+   "--osano-button-deny-foreground-color": "var(--osano-button-foreground-color)",
+   "--osano-button-reject-all-background-color": "var(--osano-button-background-color)",
+   "--osano-button-reject-all-background-color-hover": "var(--osano-button-background-color-hover, var(--osano-button-background-color-contrast))",
+   "--osano-button-reject-all-border-color": "var(--osano-button-border-color, var(--osano-button-foreground-color))",
+   "--osano-button-reject-all-foreground-color": "var(--osano-button-foreground-color)",
+   "--osano-button-manage-background-color": "var(--osano-button-background-color)",
+   "--osano-button-manage-border-color": "var(--osano-button-border-color, var(--osano-button-foreground-color))",
+   "--osano-button-manage-foreground-color": "var(--osano-button-foreground-color)",
+   "--osano-info-dialog-link-color": "var(--osano-link-color)",
+   "--osano-info-dialog-button-close-color": "var(--osano-info-dialog-foreground-color, var(--osano-dialog-foreground-color))",
+   "--osano-info-dialog-toggle-off-track-color": "var(--osano-toggle-off-track-color)",
+   "--osano-info-dialog-toggle-off-thumb-color": "var(--osano-toggle-off-thumb-color)",
+   "--osano-info-dialog-toggle-on-track-color": "var(--osano-toggle-on-track-color)",
+   "--osano-info-dialog-toggle-on-thumb-color": "var(--osano-toggle-on-thumb-color)",
+   "--osano-info-dialog-button-background-color": "var(--osano-button-background-color)",
+   "--osano-info-dialog-button-border-color": "var(--osano-info-dialog-button-foreground-color, var(--osano-button-foreground-color))",
+   "--osano-info-dialog-button-foreground-color": "var(--osano-button-foreground-color)",
+   "--osano-dialog-gpc-background-color": "var(--osano-dialog-background-color)",
+   "--osano-dialog-gpc-border-color": "var(--osano-dialog-foreground-color)",
+   "--osano-dialog-gpc-foreground-color": "var(--osano-dialog-foreground-color)",
+   "--osano-dialog-gpc-color": "#37cd84",
+   "--osano-info-dialog-gpc-background-color": "var(--osano-info-dialog-background-color, var(--osano-dialog-background-color))",
+   "--osano-info-dialog-gpc-border-color": "var(--osano-info-dialog-foreground-color, var(--osano-dialog-foreground-color))",
+   "--osano-info-dialog-gpc-foreground-color": "var(--osano-info-dialog-foreground-color, var(--osano-dialog-foreground-color))",
+   "--osano-info-dialog-gpc-color": "var(--osano-dialog-gpc-color)",
+   "--osano-gpc-background-color": "#ffffff",
+   "--osano-gpc-border-color": "#058a5e",
+   "--osano-gpc-foreground-color": "#058a5e",
+   "--osano-gpc-color": "#37cd84",
+   "--osano-gpc-background-color-hover": "#ffffff",
+   "--osano-toggle-off-background-color": "#d2cfff",
+   "--osano-toggle-button-off-color": "#ffffff",
+   "--osano-toggle-on-background-color": "#37cd8f",
+   "--osano-toggle-button-on-color": "#f4f4f4",
+   "--osano-button-background-color-contrast": "#585858",
+   "--osano-button-foreground-color-contrast": "#ebebeb",
+   "--osano-dialog-background-color-contrast": "#424242",
+   "--osano-dialog-foreground-color-contrast": "#ebebeb",
+   "--osano-link-color-contrast": "#757575",
+   "--osano-toggle-off-track-color-contrast": "#535353",
+   "--osano-toggle-off-track-color-disabled": "#7f7f7f",
+   "--osano-toggle-off-thumb-color-contrast": "#ebebeb",
+   "--osano-toggle-off-thumb-color-disabled": "#bfbfbf",
+   "--osano-toggle-on-track-color-contrast": "#424242",
+   "--osano-toggle-on-track-color-disabled": "#6e6e6e",
+   "--osano-toggle-on-thumb-color-contrast": "#ebebeb",
+   "--osano-toggle-on-thumb-color-disabled": "#bfbfbf",
+   "--osano-gpc-background-color-contrast": "#ebebeb",
+   "--osano-button-background-color-hover": "var(--osano-button-background-color-contrast, #585858)",
+   "--osano-button-foreground-color-hover": "var(--osano-button-foreground-color-contrast, #ebebeb)",
+   "--osano-button-background-color-focus": "var(--osano-button-foreground-color-hover, var(--osano-button-foreground-color-contrast))",
+   "--osano-button-foreground-color-focus": "var(--osano-button-background-color-hover, var(--osano-button-background-color-contrast))",
+   "--osano-toggle-off-track-color-hover": "var(--osano-toggle-off-track-color-contrast, #535353)",
+   "--osano-toggle-off-thumb-color-hover": "var(--osano-toggle-off-thumb-color-contrast, #ebebeb)",
+   "--osano-toggle-off-track-color-focus": "var(--osano-toggle-off-thumb-color-hover, var(--osano-toggle-off-thumb-color-contrast))",
+   "--osano-toggle-off-thumb-color-focus": "var(--osano-toggle-off-track-color-hover, var(--osano-toggle-off-track-color-contrast))",
+   "--osano-toggle-on-track-color-hover": "var(--osano-toggle-on-track-color-contrast, #424242)",
+   "--osano-toggle-on-thumb-color-hover": "var(--osano-toggle-on-thumb-color-contrast, #ebebeb)",
+   "--osano-toggle-on-track-color-focus": "var(--osano-toggle-on-thumb-color-hover, var(--osano-toggle-on-thumb-color-contrast))",
+   "--osano-toggle-on-thumb-color-focus": "var(--osano-toggle-on-track-color-hover, var(--osano-toggle-on-track-color-contrast))",
+   "--osano-button-accept-background-color-contrast": "var(--osano-button-background-color-contrast, #585858)",
+   "--osano-button-accept-foreground-color-contrast": "var(--osano-button-foreground-color-contrast, #ebebeb)",
+   "--osano-button-accept-background-color-hover": "var(--osano-button-background-color-hover, var(--osano-button-background-color-contrast))",
+   "--osano-button-accept-foreground-color-hover": "var(--osano-button-accept-foreground-color-contrast, var(--osano-button-foreground-color-contrast))",
+   "--osano-button-accept-background-color-focus": "var(--osano-button-accept-foreground-color-hover, var(--osano-button-accept-foreground-color-contrast))",
+   "--osano-button-accept-foreground-color-focus": "var(--osano-button-accept-background-color-hover, var(--osano-button-background-color-hover))",
+   "--osano-button-deny-background-color-contrast": "var(--osano-button-background-color-contrast, #585858)",
+   "--osano-button-deny-foreground-color-contrast": "var(--osano-button-foreground-color-contrast, #ebebeb)",
+   "--osano-button-deny-background-color-hover": "var(--osano-button-background-color-hover, var(--osano-button-background-color-contrast))",
+   "--osano-button-deny-foreground-color-hover": "var(--osano-button-deny-foreground-color-contrast, var(--osano-button-foreground-color-contrast))",
+   "--osano-button-deny-background-color-focus": "var(--osano-button-deny-foreground-color-hover, var(--osano-button-deny-foreground-color-contrast))",
+   "--osano-button-deny-foreground-color-focus": "var(--osano-button-deny-background-color-hover, var(--osano-button-background-color-hover))",
+   "--osano-button-reject-all-background-color-contrast": "var(--osano-button-background-color-contrast, #585858)",
+   "--osano-button-reject-all-foreground-color-contrast": "var(--osano-button-foreground-color-contrast, #ebebeb)",
+   "--osano-button-reject-all-foreground-color-hover": "var(--osano-button-reject-all-foreground-color-contrast, var(--osano-button-foreground-color-contrast))",
+   "--osano-button-reject-all-background-color-focus": "var(--osano-button-reject-all-foreground-color-hover, var(--osano-button-reject-all-foreground-color-contrast))",
+   "--osano-button-reject-all-foreground-color-focus": "var(--osano-button-reject-all-background-color-hover, var(--osano-button-background-color-hover))",
+   "--osano-button-manage-background-color-contrast": "var(--osano-button-background-color-contrast, #585858)",
+   "--osano-button-manage-foreground-color-contrast": "var(--osano-button-foreground-color-contrast, #ebebeb)",
+   "--osano-button-manage-background-color-hover": "var(--osano-button-background-color-hover, var(--osano-button-background-color-contrast))",
+   "--osano-button-manage-foreground-color-hover": "var(--osano-button-manage-foreground-color-contrast, var(--osano-button-foreground-color-contrast))",
+   "--osano-button-manage-background-color-focus": "var(--osano-button-manage-foreground-color-hover, var(--osano-button-manage-foreground-color-contrast))",
+   "--osano-button-manage-foreground-color-focus": "var(--osano-button-manage-background-color-hover, var(--osano-button-background-color-hover))",
+   "--osano-info-dialog-foreground-color": "var(--osano-dialog-foreground-color)",
+   "--osano-info-dialog-background-color": "var(--osano-dialog-background-color)",
+   "--osano-info-dialog-button-background-color-contrast": "var(--osano-button-background-color-contrast, #585858)",
+   "--osano-info-dialog-button-foreground-color-contrast": "var(--osano-button-foreground-color-contrast, #ebebeb)",
+   "--osano-info-dialog-button-background-color-hover": "var(--osano-button-background-color-hover, var(--osano-button-background-color-contrast))",
+   "--osano-info-dialog-button-foreground-color-hover": "var(--osano-info-dialog-button-foreground-color-contrast, var(--osano-button-foreground-color-contrast))",
+   "--osano-info-dialog-button-background-color-focus": "var(--osano-info-dialog-button-foreground-color-hover, var(--osano-info-dialog-button-foreground-color-contrast))",
+   "--osano-info-dialog-button-foreground-color-focus": "var(--osano-info-dialog-button-background-color-hover, var(--osano-button-background-color-hover))",
+   "--osano-info-dialog-toggle-off-track-color-contrast": "var(--osano-toggle-off-track-color-contrast, #535353)",
+   "--osano-info-dialog-toggle-off-thumb-color-contrast": "var(--osano-toggle-off-thumb-color-contrast, #ebebeb)",
+   "--osano-info-dialog-toggle-off-track-color-hover": "var(--osano-info-dialog-toggle-off-track-color-contrast, var(--osano-toggle-off-track-color-contrast))",
+   "--osano-info-dialog-toggle-off-thumb-color-hover": "var(--osano-info-dialog-toggle-off-thumb-color-contrast, var(--osano-toggle-off-thumb-color-contrast))",
+   "--osano-info-dialog-toggle-off-track-color-focus": "var(--osano-info-dialog-toggle-off-thumb-color-hover, var(--osano-info-dialog-toggle-off-thumb-color-contrast))",
+   "--osano-info-dialog-toggle-off-thumb-color-focus": "var(--osano-info-dialog-toggle-off-track-color-hover, var(--osano-info-dialog-toggle-off-track-color-contrast))",
+   "--osano-info-dialog-toggle-off-track-color-disabled": "var(--osano-toggle-off-track-color-disabled, #7f7f7f)",
+   "--osano-info-dialog-toggle-off-thumb-color-disabled": "var(--osano-toggle-off-thumb-color-disabled, #bfbfbf)",
+   "--osano-info-dialog-toggle-on-track-color-contrast": "var(--osano-toggle-on-track-color-contrast, #424242)",
+   "--osano-info-dialog-toggle-on-thumb-color-contrast": "var(--osano-toggle-on-thumb-color-contrast, #ebebeb)",
+   "--osano-info-dialog-toggle-on-track-color-hover": "var(--osano-info-dialog-toggle-on-track-color-contrast, var(--osano-toggle-on-track-color-contrast))",
+   "--osano-info-dialog-toggle-on-thumb-color-hover": "var(--osano-info-dialog-toggle-on-thumb-color-contrast, var(--osano-toggle-on-thumb-color-contrast))",
+   "--osano-info-dialog-toggle-on-track-color-focus": "var(--osano-info-dialog-toggle-on-thumb-color-hover, var(--osano-info-dialog-toggle-on-thumb-color-contrast))",
+   "--osano-info-dialog-toggle-on-thumb-color-focus": "var(--osano-info-dialog-toggle-on-track-color-hover, var(--osano-info-dialog-toggle-on-track-color-contrast))",
+   "--osano-info-dialog-toggle-on-track-color-disabled": "var(--osano-toggle-on-track-color-disabled, #6e6e6e)",
+   "--osano-info-dialog-toggle-on-thumb-color-disabled": "var(--osano-toggle-on-thumb-color-disabled, #bfbfbf)",
+   "--osano-info-dialog-link-color-contrast": "var(--osano-link-color-contrast, #757575)",
+   "--card": "#fff",
+   "--card-foreground": "#0a0a0a",
+   "--popover": "#fff",
+   "--popover-foreground": "#0a0a0a",
+   "--primary": "#171717",
+   "--primary-foreground": "#fafafa",
+   "--secondary": "#f5f5f5",
+   "--secondary-foreground": "#171717",
+   "--muted": "#f5f5f5",
+   "--muted-foreground": "#737373",
+   "--accent": "#ebebeb",
+   "--accent-foreground": "#171717",
+   "--destructive": "#e40014",
+   "--destructive-foreground": "#fff",
+   "--border": "#e5e5e5",
+   "--input": "#e5e5e5",
+   "--ring": "#a1a1a1",
+   "--chart-1": "#f05100",
+   "--chart-2": "#009588",
+   "--chart-3": "#104e64",
+   "--chart-4": "#fcbb00",
+   "--chart-5": "#f99c00",
+   "--radius": ".625rem",
+   "--background": "#fafafa",
+   "--foreground": "#0a0a0a",
+   "--sidebar": "#fafafa",
+   "--sidebar-foreground": "#0a0a0a",
+   "--sidebar-primary": "#171717",
+   "--sidebar-primary-foreground": "#fafafa",
+   "--sidebar-accent": "#f5f5f5",
+   "--sidebar-accent-foreground": "#171717",
+   "--sidebar-border": "#e5e5e5",
+   "--sidebar-ring": "#a1a1a1",
+   "--canvas": "#f5f5f5",
+   "--icon-hover": "#00000014",
+   "--key-50": "#fdffe0",
+   "--key-100": "#fbfebf",
+   "--key-200": "#fcffab",
+   "--key-300": "#fcfe74",
+   "--key-400": "#fcfc00",
+   "--key-500": "#ebeb00",
+   "--key-600": "#d0d000",
+   "--key-700": "#a2a200",
+   "--key-800": "#797a00",
+   "--key-900": "#535400",
+   "--key-950": "#404000",
+   "--key-foreground": "#0a0a0a"
+  },
+  "textColors": [
+   [
+    "lab(98.26 0 0)",
+    164
+   ],
+   [
+    "lab(66.128 -0.0000298023 0.0000119209)",
+    107
+   ],
+   [
+    "lab(96.52 -0.0000298023 0.0000119209)",
+    6
+   ],
+   [
+    "lab(48.496 0 0)",
+    6
+   ],
+   [
+    "rgb(255, 255, 255)",
+    4
+   ],
+   [
+    "lab(7.78201 -0.0000149012 0)",
+    3
+   ],
+   [
+    "rgb(0, 0, 0)",
+    3
+   ],
+   [
+    "lab(84.92 0 -0.0000119209)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "oklab(0.707999 -0.00000712276 0.0000166297 / 0.7)",
+    77
+   ],
+   [
+    "lab(7.78201 -0.0000149012 0)",
+    57
+   ],
+   [
+    "oklab(0.280999 -0.00000280142 0.00000657141 / 0.6)",
+    20
+   ],
+   [
+    "oklab(0.921998 -0.00000908971 0.0000215769 / 0.05)",
+    18
+   ],
+   [
+    "lab(2.75381 0 0)",
+    15
+   ],
+   [
+    "lab(18.8 0 0)",
+    14
+   ],
+   [
+    "lab(16.596 0 0)",
+    10
+   ],
+   [
+    "lab(96.7831 -16.8794 117.662)",
+    8
+   ]
+  ],
+  "fonts": [
+   [
+    "ui-sans-serif 500",
+    190
+   ],
+   [
+    "ui-sans-serif 400",
+    69
+   ],
+   [
+    "Manrope 600",
+    27
+   ],
+   [
+    "Helvetica 400",
+    8
+   ],
+   [
+    "Manrope 500",
+    3
+   ],
+   [
+    "Inter 500",
+    2
+   ],
+   [
+    "ui-sans-serif 600",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    87
+   ],
+   [
+    "16px",
+    59
+   ],
+   [
+    "12px",
+    47
+   ],
+   [
+    "24px",
+    33
+   ],
+   [
+    "20px",
+    26
+   ],
+   [
+    "18px",
+    22
+   ],
+   [
+    "56px",
+    13
+   ],
+   [
+    "36px",
+    6
+   ],
+   [
+    "13px",
+    1
+   ],
+   [
+    "104px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    96
+   ],
+   [
+    "8px",
+    65
+   ],
+   [
+    "10px",
+    65
+   ],
+   [
+    "16px",
+    37
+   ],
+   [
+    "14px",
+    25
+   ],
+   [
+    "24px",
+    13
+   ],
+   [
+    "32px",
+    9
+   ],
+   [
+    "1px",
+    8
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.04) 0px 2px 16px 0px",
+    9
+   ],
+   [
+    "lab(65.0847 -12.3105 93.8237) 0px 0px 0px 1px",
+    8
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 20px 25px -5px, rgba(0, 0, 0, 0.1) 0px 8px 10px -6px",
+    7
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 1px 2px 0px",
+    4
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Kyoso | AI Creative Team - Designer, Marketer & Ad Creator",
+  "lang": "en",
+  "description": "100x your marketing with an AI creative team. The world's first agentic AI designer, marketer, and ad creator in one platform. Create branded content across all formats, channels, and campaigns—no platform hopping.",
+  "h1": [
+   "Brief, design, animate, edit. One canvas.",
+   "Join the future of Agentic Creativity"
+  ],
+  "nav": [
+   "Beta",
+   "Community",
+   "Pricing",
+   "Plugin/MCP",
+   "Careers\nWe're hiring",
+   "Book an intro",
+   "Community",
+   "Pricing",
+   "Plugin/MCP",
+   "Book an intro"
+  ]
+ },
+ "fontsLoaded": [
+  "Manrope 200 800",
+  "Inter 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 3,
+  "canvas": 8,
+  "video": 5,
+  "libs": []
+ },
+ "pageHeight": 16772,
+ "mobilePageHeight": 18539,
+ "mobileOverflowX": false
+}

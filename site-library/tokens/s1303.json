@@ -1,0 +1,204 @@
+{
+ "id": "s1303",
+ "url": "https://graffio.co",
+ "capturedAt": "2026-12-11T05:57:21.612Z",
+ "finalUrl": "https://graffio.co/",
+ "tokens": {
+  "title": "Web & App Development Studio Adelaide | Graffio",
+  "body": "rgb(20, 20, 20)",
+  "cssVars": {
+   "--ink": "#fff",
+   "--canvas": "#141414",
+   "--accent": "#fff",
+   "--display": "var(--accent)",
+   "--well": "var(--canvas)",
+   "--panel": "#1c1c1c",
+   "--cursor-disc": "#fff",
+   "--ease-out": "cubic-bezier(.23, 1, .32, 1)",
+   "--ease-in-out": "cubic-bezier(.77, 0, .175, 1)",
+   "--space-section": "32px",
+   "--space-title": "32px",
+   "--space-block": "32px"
+  },
+  "textColors": [
+   [
+    "color(srgb 1 1 1 / 0.6)",
+    41
+   ],
+   [
+    "rgb(255, 255, 255)",
+    35
+   ],
+   [
+    "color(srgb 0.77 0.492196 0.709608)",
+    3
+   ],
+   [
+    "color(srgb 0.585804 0.77 0.631098)",
+    3
+   ],
+   [
+    "rgb(20, 20, 20)",
+    2
+   ],
+   [
+    "color(srgb 0.77 0.591843 0.446902)",
+    2
+   ],
+   [
+    "color(srgb 0.492196 0.700549 0.664314)",
+    2
+   ],
+   [
+    "color(srgb 0.77 0.77 0)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(255, 255, 255, 0.4)",
+    19
+   ],
+   [
+    "rgb(20, 20, 20)",
+    12
+   ],
+   [
+    "rgb(255, 255, 255)",
+    9
+   ],
+   [
+    "rgba(0, 0, 0, 0.1)",
+    5
+   ],
+   [
+    "color(srgb 1 0.639216 0.921569 / 0.2)",
+    3
+   ],
+   [
+    "color(srgb 0.760784 1 0.819608 / 0.2)",
+    3
+   ],
+   [
+    "color(srgb 1 0.768628 0.580392 / 0.2)",
+    2
+   ],
+   [
+    "color(srgb 0.639216 0.909804 0.862745 / 0.2)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "inter 300",
+    72
+   ],
+   [
+    "inter 500",
+    22
+   ],
+   [
+    "clashdisplay 500",
+    10
+   ],
+   [
+    "clashdisplay 600",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    63
+   ],
+   [
+    "12px",
+    26
+   ],
+   [
+    "44px",
+    6
+   ],
+   [
+    "14px",
+    5
+   ],
+   [
+    "40px",
+    4
+   ],
+   [
+    "292px",
+    1
+   ],
+   [
+    "258px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    33
+   ],
+   [
+    "50%",
+    27
+   ],
+   [
+    "9999px",
+    5
+   ],
+   [
+    "3.35544e+07px",
+    4
+   ],
+   [
+    "50% 50% 0px 0px",
+    2
+   ],
+   [
+    "8px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://graffio.co/fonts/InterVariable.woff2",
+   "https://graffio.co/fonts/ClashDisplay-Variable.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Web & App Development Studio Adelaide | Graffio",
+  "lang": "en",
+  "description": "Graffio is a digital product studio in Adelaide. We design and build websites, web apps, native apps, and custom APIs with obsessive attention to every detail.",
+  "h1": [
+   "Graffio — Web & App Development Studio, Adelaide"
+  ],
+  "nav": [
+   "About",
+   "Projects",
+   "Capabilities",
+   "Let's Talk",
+   "About",
+   "Projects",
+   "Capabilities",
+   "Let's Talk",
+   "Instagram",
+   "Linkedin"
+  ]
+ },
+ "fontsLoaded": [
+  "inter 100 900",
+  "clashdisplay 200 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 11,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 5839,
+ "mobilePageHeight": 7714,
+ "mobileOverflowX": false
+}

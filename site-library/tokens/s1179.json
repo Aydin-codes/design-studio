@@ -1,0 +1,170 @@
+{
+ "id": "s1179",
+ "url": "https://www.ancientritual.com",
+ "capturedAt": "2026-12-11T05:53:51.307Z",
+ "finalUrl": "https://www.ancientritual.com/",
+ "tokens": {
+  "title": "Ancient Ritual",
+  "body": "rgb(255, 253, 249)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(11, 34, 14)",
+    92
+   ],
+   [
+    "rgb(255, 253, 249)",
+    12
+   ],
+   [
+    "rgb(229, 227, 213)",
+    10
+   ],
+   [
+    "rgb(8, 54, 21)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 253, 249)",
+    6
+   ],
+   [
+    "rgb(0, 0, 0)",
+    5
+   ],
+   [
+    "rgb(229, 227, 213)",
+    4
+   ],
+   [
+    "rgb(240, 238, 228)",
+    2
+   ],
+   [
+    "rgb(8, 54, 21)",
+    1
+   ],
+   [
+    "rgb(11, 34, 14)",
+    1
+   ],
+   [
+    "rgb(255, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "soehne 400",
+    78
+   ],
+   [
+    "soehne 300",
+    24
+   ],
+   [
+    "soehne 500",
+    11
+   ],
+   [
+    "signifier-light-italic 400",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    46
+   ],
+   [
+    "14px",
+    19
+   ],
+   [
+    "28px",
+    11
+   ],
+   [
+    "12px",
+    10
+   ],
+   [
+    "60px",
+    6
+   ],
+   [
+    "18px",
+    5
+   ],
+   [
+    "11px",
+    5
+   ],
+   [
+    "36px",
+    4
+   ],
+   [
+    "32px",
+    3
+   ],
+   [
+    "10px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "20px",
+    8
+   ],
+   [
+    "12px",
+    5
+   ],
+   [
+    "90px",
+    5
+   ],
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.075) 0px 0px 50px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://www.ancientritual.com/fonts/style.css"
+  ]
+ },
+ "meta": {
+  "title": "Ancient Ritual",
+  "lang": "us",
+  "description": "Discover Ancient Ritual's flagship product, Arc. The world’s first experiential sauna delivering multiple, science-backed treatments in one personalized experience. Now available to reserve by invite only.",
+  "h1": [
+   "Discover Arc.\nThe world’s first\nexperiential sauna."
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "soehne 300",
+  "soehne 400",
+  "soehne 500",
+  "signifier-light-italic 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 3,
+  "libs": []
+ },
+ "pageHeight": 15316,
+ "mobilePageHeight": 6369,
+ "mobileOverflowX": false
+}

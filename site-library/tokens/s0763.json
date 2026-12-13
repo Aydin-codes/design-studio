@@ -1,0 +1,228 @@
+{
+ "id": "s0763",
+ "url": "https://www.ayr.com",
+ "capturedAt": "2026-12-11T05:43:44.108Z",
+ "finalUrl": "https://www.ayr.com/",
+ "tokens": {
+  "title": "AYR - All Year Round. All Yours.",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--kl-reviews-color-light-gray": "#e9e9eb"
+  },
+  "textColors": [
+   [
+    "rgb(35, 33, 33)",
+    142
+   ],
+   [
+    "rgb(0, 0, 0)",
+    30
+   ],
+   [
+    "rgb(57, 55, 55)",
+    21
+   ],
+   [
+    "rgb(255, 255, 255)",
+    13
+   ],
+   [
+    "rgb(238, 236, 232)",
+    13
+   ],
+   [
+    "rgb(145, 144, 144)",
+    9
+   ],
+   [
+    "rgb(108, 145, 184)",
+    5
+   ],
+   [
+    "rgb(166, 148, 100)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(57, 55, 55)",
+    24
+   ],
+   [
+    "rgb(255, 255, 255)",
+    14
+   ],
+   [
+    "rgba(238, 236, 232, 0.08)",
+    6
+   ],
+   [
+    "rgb(0, 0, 0)",
+    4
+   ],
+   [
+    "rgb(238, 236, 232)",
+    2
+   ],
+   [
+    "rgb(35, 33, 33)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.08)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "IvarSoft 400",
+    133
+   ],
+   [
+    "Diatype 400",
+    73
+   ],
+   [
+    "IvarSoft 300",
+    8
+   ],
+   [
+    "ABC Diatype 300",
+    8
+   ],
+   [
+    "Diatype 700",
+    7
+   ],
+   [
+    "Diatype 300",
+    4
+   ],
+   [
+    "Diatype 500",
+    3
+   ],
+   [
+    "Lasiver 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    159
+   ],
+   [
+    "18px",
+    31
+   ],
+   [
+    "16px",
+    24
+   ],
+   [
+    "24px",
+    4
+   ],
+   [
+    "10px",
+    3
+   ],
+   [
+    "80px",
+    3
+   ],
+   [
+    "20px",
+    3
+   ],
+   [
+    "48px",
+    3
+   ],
+   [
+    "36px",
+    3
+   ],
+   [
+    "17px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    15
+   ],
+   [
+    "4px",
+    2
+   ],
+   [
+    "0px 4px 4px 0px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(29, 14, 11) 0px 2px 0px 0px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.15) 0px 0px 30px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://www.ayr.com/cdn/shop/t/253/assets/font-faces.css?v=121428878838057434351781721176"
+  ]
+ },
+ "meta": {
+  "title": "AYR - All Year Round. All Yours.",
+  "lang": "en",
+  "description": "\"Like a gift from the denim gods\" - VOGUE",
+  "h1": [],
+  "nav": [
+   "Womenswear",
+   "Menswear",
+   "All",
+   "The Secret Sauce",
+   "The Early Mornings Tee",
+   "The Legend",
+   "The Tate",
+   "The Culture",
+   "Bestsellers",
+   "New",
+   "Jeans",
+   "Tees",
+   "Tops",
+   "Sweaters"
+  ]
+ },
+ "fontsLoaded": [
+  "Lasiver 700",
+  "Lasiver normal",
+  "Diatype 400",
+  "Diatype 300",
+  "Diatype 700",
+  "IvarSoft 400",
+  "IvarSoft 400 italic",
+  "ABC Diatype 700",
+  "ABC Diatype 300",
+  "Ivar Soft 400",
+  "Lasiver 300"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 3456,
+ "mobilePageHeight": 3212,
+ "mobileOverflowX": false
+}

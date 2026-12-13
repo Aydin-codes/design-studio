@@ -1,0 +1,165 @@
+{
+ "id": "s1128",
+ "url": "http://chicagomontessori.org",
+ "capturedAt": "2026-12-11T05:52:28.216Z",
+ "finalUrl": "https://chicagomontessori.org/",
+ "tokens": {
+  "title": "CHICAGO MONTESSORI School",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    38
+   ],
+   [
+    "rgb(246, 170, 61)",
+    11
+   ],
+   [
+    "rgb(0, 0, 0)",
+    8
+   ],
+   [
+    "rgb(51, 51, 51)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.5)",
+    1
+   ],
+   [
+    "rgb(206, 72, 65)",
+    1
+   ],
+   [
+    "rgb(116, 192, 192)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    9
+   ],
+   [
+    "rgb(246, 170, 61)",
+    8
+   ],
+   [
+    "rgb(206, 72, 65)",
+    6
+   ],
+   [
+    "rgb(116, 192, 192)",
+    4
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "league_spartanregular 400",
+    32
+   ],
+   [
+    "league_spartanregular 700",
+    11
+   ],
+   [
+    "league_spartanregular 500",
+    10
+   ],
+   [
+    "Libre Baskerville 400",
+    7
+   ],
+   [
+    "Libre Baskerville 700",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    20
+   ],
+   [
+    "16px",
+    17
+   ],
+   [
+    "86px",
+    10
+   ],
+   [
+    "18px",
+    3
+   ],
+   [
+    "24px",
+    3
+   ],
+   [
+    "12px",
+    3
+   ],
+   [
+    "13.008px",
+    2
+   ],
+   [
+    "70px",
+    2
+   ],
+   [
+    "110px",
+    1
+   ],
+   [
+    "84px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    20
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/css?family=Libre+Baskerville:400,400italic,700"
+  ]
+ },
+ "meta": {
+  "title": "CHICAGO MONTESSORI School",
+  "lang": "en",
+  "description": "CHICAGO MONTESSORI is Chicago's premier AMI Montessori school.",
+  "h1": [
+   "A\n\nPurposeful\nCollaborative\nThorough\nPeaceful\nLiberated\nPractical\nPrecise\nConscientious\nEducation"
+  ],
+  "nav": [
+   "HOME\n(CURRENT)",
+   "WHY US",
+   "PROGRAMS",
+   "ADMISSIONS"
+  ]
+ },
+ "fontsLoaded": [
+  "Libre Baskerville 400",
+  "Libre Baskerville 700",
+  "league_spartanregular normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 10,
+  "canvas": 4,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 4049,
+ "mobilePageHeight": 5016,
+ "mobileOverflowX": false
+}

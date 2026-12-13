@@ -1,0 +1,206 @@
+{
+ "id": "s0602",
+ "url": "https://july.fund",
+ "capturedAt": "2026-12-11T05:40:12.355Z",
+ "finalUrl": "https://july.fund/",
+ "tokens": {
+  "title": "July Fund",
+  "body": "rgb(67, 62, 60)",
+  "cssVars": {
+   "--color-white": "#ffffff",
+   "--color-black": "#000000",
+   "--color-chocolate": "#433e3c",
+   "--color-cream": "#F0E7E4",
+   "--color-medium-gray": "#888888",
+   "--column-gap": "45px",
+   "--column-mobile-gap": "20px",
+   "--min-card-width": "350px",
+   "--max-card-width": "450px"
+  },
+  "textColors": [
+   [
+    "rgb(69, 69, 69)",
+    1130
+   ],
+   [
+    "rgb(0, 0, 0)",
+    254
+   ],
+   [
+    "rgb(43, 43, 43)",
+    144
+   ],
+   [
+    "rgb(67, 62, 60)",
+    108
+   ],
+   [
+    "rgb(255, 255, 255)",
+    77
+   ],
+   [
+    "rgb(102, 102, 102)",
+    63
+   ],
+   [
+    "rgb(240, 231, 228)",
+    39
+   ],
+   [
+    "rgb(17, 54, 25)",
+    31
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(238, 231, 229)",
+    70
+   ],
+   [
+    "rgb(223, 216, 214)",
+    70
+   ],
+   [
+    "rgb(201, 74, 69)",
+    65
+   ],
+   [
+    "rgb(86, 210, 112)",
+    31
+   ],
+   [
+    "rgb(240, 231, 228)",
+    23
+   ],
+   [
+    "rgb(97, 90, 87)",
+    9
+   ],
+   [
+    "rgb(50, 43, 102)",
+    6
+   ],
+   [
+    "rgb(198, 191, 250)",
+    5
+   ]
+  ],
+  "fonts": [
+   [
+    "Portrait 400",
+    1561
+   ],
+   [
+    "Helvetica Neue 700",
+    192
+   ],
+   [
+    "Helvetica Neue 400",
+    119
+   ]
+  ],
+  "fontSizes": [
+   [
+    "22px",
+    1370
+   ],
+   [
+    "10px",
+    157
+   ],
+   [
+    "16px",
+    71
+   ],
+   [
+    "24px",
+    71
+   ],
+   [
+    "36px",
+    70
+   ],
+   [
+    "34px",
+    42
+   ],
+   [
+    "8px",
+    36
+   ],
+   [
+    "15px",
+    33
+   ],
+   [
+    "18px",
+    14
+   ],
+   [
+    "30px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "20px",
+    112
+   ],
+   [
+    "8px",
+    109
+   ],
+   [
+    "3px",
+    71
+   ],
+   [
+    "10px",
+    70
+   ],
+   [
+    "24px",
+    32
+   ],
+   [
+    "12px",
+    25
+   ],
+   [
+    "1px",
+    3
+   ],
+   [
+    "",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    3
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "July Fund",
+  "lang": "en",
+  "description": "We invest in people that we like, trust, admire, and who have set out to build iconic organizations in the most fundamental categories.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Portrait 400",
+  "Helvetica Neue 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 3,
+  "libs": []
+ },
+ "pageHeight": 8834,
+ "mobilePageHeight": 17729,
+ "mobileOverflowX": false
+}

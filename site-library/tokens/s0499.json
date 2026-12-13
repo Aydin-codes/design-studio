@@ -1,0 +1,74 @@
+{
+ "id": "s0499",
+ "url": "https://ericsmith.ws",
+ "capturedAt": "2026-12-11T05:38:16.332Z",
+ "finalUrl": "https://ericsmith.ws/",
+ "tokens": {
+  "title": "Eric Smith - Finnish American Art Director and Brand Designer.",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--following-width": "-400px",
+   "--following-animation-duration": "450ms"
+  },
+  "textColors": [
+   [
+    "rgb(30, 30, 30)",
+    7
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "GT-Mechanik-Mono 400",
+    7
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12.3px",
+    7
+   ]
+  ],
+  "radii": [
+   [
+    "100%",
+    3
+   ],
+   [
+    "0.2%",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.cdnfonts.com/css/sf-pro-display",
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Eric Smith - Finnish American Art Director and Brand Designer.",
+  "lang": "en",
+  "description": "Cargo",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "GT-Mechanik-Mono normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 1800,
+ "mobilePageHeight": 891,
+ "mobileOverflowX": false
+}

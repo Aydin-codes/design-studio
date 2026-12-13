@@ -1,0 +1,133 @@
+{
+ "id": "s1228",
+ "url": "https://www.lacrapulestudio.com",
+ "capturedAt": "2026-12-11T05:55:04.928Z",
+ "finalUrl": "https://www.lacrapulestudio.com/",
+ "tokens": {
+  "title": "LaCrapule Studio — Creative CGI & 3D Animation Studio, Paris",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--vh": "0px",
+   "--text-color": "#000",
+   "--bg-color": "#fff",
+   "--columns": "12",
+   "--margin": "2.6rem",
+   "--gutter": "1.6rem",
+   "--column": "calc((100vw - 22.8rem)/var(--columns))"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    30
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0.7)",
+    1
+   ],
+   [
+    "rgb(29, 29, 29)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "sa 400",
+    16
+   ],
+   [
+    "bl 400",
+    6
+   ],
+   [
+    "jb 400",
+    5
+   ],
+   [
+    "sa 600",
+    4
+   ],
+   [
+    "sa 300",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    12
+   ],
+   [
+    "72px",
+    6
+   ],
+   [
+    "16px",
+    5
+   ],
+   [
+    "14px",
+    5
+   ],
+   [
+    "36px",
+    2
+   ],
+   [
+    "10px",
+    1
+   ],
+   [
+    "11px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    7
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "LaCrapule Studio — Creative CGI & 3D Animation Studio, Paris",
+  "lang": "en",
+  "description": "Independent creative CGI studio based in Paris, specialising in 3D animation, creative direction and mixed media campaigns for fashion, luxury and beauty brands.",
+  "h1": [],
+  "nav": [
+   "HOME",
+   "PROJECTS",
+   "ABOUT US",
+   "EMAIL",
+   "INSTAGRAM",
+   "LINKEDIN"
+  ]
+ },
+ "fontsLoaded": [
+  "sa 300",
+  "sa 500",
+  "sa 600",
+  "jb 700",
+  "bl 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 5,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

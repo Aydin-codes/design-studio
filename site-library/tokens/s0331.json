@@ -1,0 +1,100 @@
+{
+ "id": "s0331",
+ "url": "https://www.itsmarga.me",
+ "capturedAt": "2026-12-11T05:33:59.295Z",
+ "finalUrl": "https://www.itsmarga.me/",
+ "tokens": {
+  "title": "Marga Navarro · great software design(!)",
+  "body": "rgb(209, 211, 214)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(29, 29, 29)",
+    12
+   ],
+   [
+    "rgb(97, 98, 99)",
+    7
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(255, 255, 255, 0.92)",
+    2
+   ],
+   [
+    "rgb(254, 51, 0)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "DM Mono 400",
+    17
+   ],
+   [
+    "PP Neue Montreal 400",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    17
+   ],
+   [
+    "14px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    7
+   ],
+   [
+    "6px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://www.itsmarga.me/fonts/PPNeueMontreal-Regular.woff2",
+   "https://www.itsmarga.me/fonts/DMMono-Regular.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Marga Navarro · great software design(!)",
+  "lang": "en",
+  "description": "Designing high-thoughtful, intentional digital experiences",
+  "h1": [],
+  "nav": [
+   "ABOUT",
+   "CRAFT-WHIMS",
+   "WORK & EXPERTISE",
+   "BELIEFS",
+   "CONNECT!",
+   "marga navarro",
+   "About",
+   "Craft Whims",
+   "Work & Expertise",
+   "Beliefs",
+   "twitter (x)",
+   "linkedin",
+   "hello@itsmarga.me"
+  ]
+ },
+ "fontsLoaded": [
+  "PP Neue Montreal 400",
+  "DM Mono 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

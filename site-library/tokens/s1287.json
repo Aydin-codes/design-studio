@@ -1,0 +1,188 @@
+{
+ "id": "s1287",
+ "url": "https://www.ovatafunds.com",
+ "capturedAt": "2026-12-11T05:56:56.619Z",
+ "finalUrl": "https://www.ovatafunds.com/",
+ "tokens": {
+  "title": "Ovata | SFR Investments for Local Property Managers",
+  "body": "rgb(247, 246, 242)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(98, 114, 88)",
+    157
+   ],
+   [
+    "rgb(247, 246, 242)",
+    53
+   ],
+   [
+    "rgb(255, 255, 255)",
+    5
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(98, 114, 88)",
+    21
+   ],
+   [
+    "rgba(98, 114, 88, 0.05)",
+    18
+   ],
+   [
+    "rgb(247, 246, 242)",
+    15
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    12
+   ],
+   [
+    "rgba(247, 246, 242, 0.5)",
+    8
+   ],
+   [
+    "rgba(98, 114, 88, 0.5)",
+    4
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "rgba(98, 114, 88, 0.6)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Pptelegraf 400",
+    123
+   ],
+   [
+    "Pptelegraf 700",
+    92
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    59
+   ],
+   [
+    "72px",
+    49
+   ],
+   [
+    "18px",
+    42
+   ],
+   [
+    "14px",
+    14
+   ],
+   [
+    "26px",
+    12
+   ],
+   [
+    "28px",
+    6
+   ],
+   [
+    "24px",
+    5
+   ],
+   [
+    "13.5px",
+    5
+   ],
+   [
+    "115.2px",
+    5
+   ],
+   [
+    "32px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "15px",
+    29
+   ],
+   [
+    "100%",
+    23
+   ],
+   [
+    "20px",
+    14
+   ],
+   [
+    "50%",
+    12
+   ],
+   [
+    "10px",
+    4
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "0px 0px 0px 15px",
+    1
+   ],
+   [
+    "15px 0px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    2
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Ovata | SFR Investments for Local Property Managers",
+  "lang": "",
+  "description": "Ovata Funds invests in single family rental portfolios and small-to-mid-size multifamily, too large for individual investors, yet too small for institutional equity.",
+  "h1": [
+   "SFR Investments with Local Property Managers"
+  ],
+  "nav": [
+   "Home",
+   "About",
+   "Strategy",
+   "Capabilities",
+   "Process",
+   "Team",
+   "Contact",
+   "Get in touch",
+   "Learn more"
+  ]
+ },
+ "fontsLoaded": [
+  "Pptelegraf 700",
+  "Pptelegraf 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 1,
+  "libs": [
+   "gsap",
+   "Lenis",
+   "ScrollTrigger"
+  ]
+ },
+ "pageHeight": 12739,
+ "mobilePageHeight": 13249,
+ "mobileOverflowX": false
+}

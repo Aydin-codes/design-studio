@@ -1,0 +1,139 @@
+{
+ "id": "s0670",
+ "url": "http://kaltpresse.de",
+ "capturedAt": "2026-12-11T05:41:39.397Z",
+ "finalUrl": "https://www.kaltpresse.de/",
+ "tokens": {
+  "title": "KALTPRESSE - SAFTMANUFAKTUR SEIT 2016 AUS KÖLN",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--shopify-chat-bg-color": "#FFFFFF",
+   "--shopify-chat-text-color": "#000000",
+   "--shopify-chat-accent-bg-color": "#000000",
+   "--shopify-chat-accent-text-color": "#FFFFFF",
+   "--shopify-chat-activator-offset": "80px",
+   "--shopify-chat-activator-font-size": "16px",
+   "--shopify-chat-border-radius": "16px"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    122
+   ],
+   [
+    "rgb(255, 255, 255)",
+    8
+   ],
+   [
+    "rgb(250, 239, 166)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(242, 241, 235)",
+    18
+   ],
+   [
+    "rgb(255, 255, 255)",
+    10
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Korpus-Grotesk-C 300",
+    50
+   ],
+   [
+    "Korpus-Grotesk-D 400",
+    45
+   ],
+   [
+    "Korpus-Grotesk-C 400",
+    35
+   ],
+   [
+    "Korpus-Grotesk-D 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "19.3548px",
+    59
+   ],
+   [
+    "16.9355px",
+    37
+   ],
+   [
+    "29.0323px",
+    17
+   ],
+   [
+    "44.5161px",
+    10
+   ],
+   [
+    "14.5161px",
+    4
+   ],
+   [
+    "58.0645px",
+    2
+   ],
+   [
+    "38.7097px",
+    1
+   ],
+   [
+    "21.7742px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "100%",
+    2
+   ],
+   [
+    "50%",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/css?family=Rubik:400,700|Playfair+Display:400,700|Crimson+Text:400",
+   "https://fonts.shopifycdn.com/lato/lato_n4.c3b93d431f0091c8be23185e15c9d1fee1e971c5.woff2"
+  ]
+ },
+ "meta": {
+  "title": "KALTPRESSE - SAFTMANUFAKTUR SEIT 2016 AUS KÖLN",
+  "lang": "",
+  "description": "Du planst ein Event und suchst nach einem Highlight, für deine Gäste? Herzlichen Glückwunsch, du hast uns gefunden!",
+  "h1": [],
+  "nav": [
+   "Einloggen",
+   "Konto erstellen",
+   "0",
+   "0"
+  ]
+ },
+ "fontsLoaded": [
+  "Korpus-Grotesk-C 400",
+  "Korpus-Grotesk-D 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 7079,
+ "mobilePageHeight": 6188,
+ "mobileOverflowX": false
+}

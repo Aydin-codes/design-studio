@@ -1,0 +1,194 @@
+{
+ "id": "s1218",
+ "url": "https://www.brightbiotech.co.uk",
+ "capturedAt": "2026-12-11T05:54:48.063Z",
+ "finalUrl": "https://www.brightbiotech.co.uk/",
+ "tokens": {
+  "title": "Bright Biotech",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--lime": "#BBFD6A",
+   "--green": "#034638"
+  },
+  "textColors": [
+   [
+    "rgb(58, 125, 71)",
+    85
+   ],
+   [
+    "rgb(187, 253, 106)",
+    41
+   ],
+   [
+    "rgb(3, 70, 56)",
+    25
+   ],
+   [
+    "rgb(35, 34, 34)",
+    3
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(187, 253, 106)",
+    5
+   ],
+   [
+    "rgba(186, 254, 107, 0.5)",
+    3
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(186, 254, 107)",
+    1
+   ],
+   [
+    "rgb(209, 224, 215)",
+    1
+   ],
+   [
+    "rgb(245, 172, 255)",
+    1
+   ],
+   [
+    "rgb(3, 70, 56)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Jeko 500",
+    126
+   ],
+   [
+    "Jeko 600",
+    23
+   ],
+   [
+    "Jeko 700",
+    6
+   ],
+   [
+    "Jeko 400",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "83.3333px",
+    117
+   ],
+   [
+    "10px",
+    8
+   ],
+   [
+    "53.3333px",
+    6
+   ],
+   [
+    "65px",
+    5
+   ],
+   [
+    "116.667px",
+    4
+   ],
+   [
+    "18.3333px",
+    4
+   ],
+   [
+    "26.6667px",
+    3
+   ],
+   [
+    "81px",
+    3
+   ],
+   [
+    "16.6667px",
+    2
+   ],
+   [
+    "20px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    8
+   ],
+   [
+    "83.3333px",
+    6
+   ],
+   [
+    "0px 0px 180px 180px",
+    1
+   ],
+   [
+    "90px",
+    1
+   ],
+   [
+    "16.6667px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://www.brightbiotech.co.uk/wp-content/themes/theme/assets/fonts/Jeko-ExtraBold.woff2",
+   "https://www.brightbiotech.co.uk/wp-content/themes/theme/assets/fonts/Jeko-SemiBold.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Bright Biotech",
+  "lang": "en",
+  "description": "We're pioneers of change, building the next generation of protein production for a healthier future.",
+  "h1": [
+   "Growing a Better Future",
+   "By Expressing Recombinant Proteins in Plant Chloroplasts",
+   "High Quality Growth Factors"
+  ],
+  "nav": [
+   "Homepage",
+   "Technology & Products",
+   "Mission & Team",
+   "Careers",
+   "Information",
+   "Resources",
+   "FAQ",
+   "Blog",
+   "Contact"
+  ]
+ },
+ "fontsLoaded": [
+  "Jeko 600",
+  "Jeko 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": [
+   "Lenis",
+   "anime"
+  ]
+ },
+ "pageHeight": 10881,
+ "mobilePageHeight": 10204,
+ "mobileOverflowX": false
+}

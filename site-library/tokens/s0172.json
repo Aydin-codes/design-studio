@@ -1,0 +1,152 @@
+{
+ "id": "s0172",
+ "url": "https://www.unclerudy.app",
+ "capturedAt": "2026-12-11T05:29:21.214Z",
+ "finalUrl": "https://www.unclerudy.app/",
+ "tokens": {
+  "title": "Uncle Rudy",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {
+   "--background": "#000",
+   "--tile": "#1a1a1a",
+   "--accent": "#b43ccc",
+   "--ink": "#fff",
+   "--ink-muted": "#fff6",
+   "--ink-placeholder": "#8a8a8a",
+   "--font-sans": "-apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"SF Pro\", system-ui, \"Segoe UI\", sans-serif",
+   "--font-rounded": "ui-rounded, \"SF Pro Rounded\", -apple-system, BlinkMacSystemFont, system-ui, sans-serif"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    15
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.5)",
+    8
+   ],
+   [
+    "rgba(255, 255, 255, 0.4)",
+    5
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "oklab(0 0 0 / 0.55)",
+    2
+   ],
+   [
+    "rgb(26, 26, 26)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "-apple-system 590",
+    8
+   ],
+   [
+    "ui-rounded 500",
+    6
+   ],
+   [
+    "ui-rounded 400",
+    6
+   ],
+   [
+    "-apple-system 510",
+    5
+   ],
+   [
+    "-apple-system 400",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "19.88px",
+    6
+   ],
+   [
+    "18px",
+    6
+   ],
+   [
+    "14px",
+    4
+   ],
+   [
+    "16px",
+    3
+   ],
+   [
+    "24px",
+    3
+   ],
+   [
+    "48px",
+    3
+   ],
+   [
+    "64px",
+    2
+   ],
+   [
+    "26.667px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "4.02653e+07px",
+    6
+   ],
+   [
+    "30.85px",
+    2
+   ],
+   [
+    "12px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.02) 0px 8px 15px 0px",
+    4
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Uncle Rudy",
+  "lang": "en",
+  "description": "The tasks app that roasts you into getting things done. Built for iOS 27",
+  "h1": [
+   "The tasks app that roasts you\ninto getting things done"
+  ],
+  "nav": [
+   "Uncle Rudy",
+   "The Story",
+   "Join Community",
+   "Privacy",
+   "Terms of Use",
+   "Privacy",
+   "Terms of Use"
+  ]
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 22,
+  "canvas": 0,
+  "video": 2,
+  "libs": []
+ },
+ "pageHeight": 4396,
+ "mobilePageHeight": 6035,
+ "mobileOverflowX": false
+}

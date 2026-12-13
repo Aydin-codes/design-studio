@@ -1,0 +1,95 @@
+{
+ "id": "s0632",
+ "url": "http://bradenkatz.com",
+ "capturedAt": "2026-12-11T05:40:49.098Z",
+ "finalUrl": "https://bradenkatz.com/?password-protected=login&redirect_to=http%3A%2F%2Fbradenkatz.com%2F",
+ "tokens": {
+  "title": "Starter Framework",
+  "body": "rgb(240, 240, 241)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(60, 67, 74)",
+    2
+   ],
+   [
+    "rgb(0, 255, 227)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    3
+   ],
+   [
+    "rgb(34, 113, 177)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "-apple-system 400",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    2
+   ],
+   [
+    "20px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    2
+   ],
+   [
+    "0px 0px 3px 3px",
+    1
+   ],
+   [
+    "3px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.04) 0px 1px 3px 0px",
+    1
+   ],
+   [
+    "rgb(34, 113, 177) 0px 0px 0px 1px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 1px 2px 0px inset",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Starter Framework",
+  "lang": "en-US",
+  "description": "",
+  "h1": [
+   "Starter Framework"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,166 @@
+{
+ "id": "s0095",
+ "url": "https://telescope.fyi",
+ "capturedAt": "2026-12-11T05:27:27.516Z",
+ "finalUrl": "https://telescope.fyi/",
+ "tokens": {
+  "title": "Telescope",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--ease-in-power1": "cubic-bezier(.55,.085,.68,.53)",
+   "--ease-out-power1": "cubic-bezier(.25,.46,.45,.94)",
+   "--ease-in-out-power1": "cubic-bezier(.455,.03,.515,.955)",
+   "--ease-in-power2": "cubic-bezier(.55,.055,.675,.19)",
+   "--ease-out-power2": "cubic-bezier(.215,.61,.355,1)",
+   "--ease-in-out-power2": "cubic-bezier(.645,.045,.355,1)",
+   "--ease-in-power3": "cubic-bezier(.895,.03,.685,.22)",
+   "--ease-out-power3": "cubic-bezier(.165,.84,.44,1)",
+   "--ease-in-out-power3": "cubic-bezier(.77,0,.175,1)",
+   "--ease-in-power4": "cubic-bezier(.755,.05,.855,.06)",
+   "--ease-out-power4": "cubic-bezier(.23,1,.32,1)",
+   "--ease-in-out-power4": "cubic-bezier(.86,0,.07,1)",
+   "--ease-in-circ": "cubic-bezier(.6,.04,.98,.335)",
+   "--ease-out-circ": "cubic-bezier(.075,.82,.165,1)",
+   "--ease-in-out-circ": "cubic-bezier(.785,.135,.15,.86)",
+   "--ease-in-expo": "cubic-bezier(.95,.05,.795,.035)",
+   "--ease-out-expo": "cubic-bezier(.19,1,.22,1)",
+   "--ease-in-out-expo": "cubic-bezier(1,0,0,1)",
+   "--ease-in-sine": "cubic-bezier(.47,0,.745,.715)",
+   "--ease-out-sine": "cubic-bezier(.39,.575,.565,1)",
+   "--ease-in-out-sine": "cubic-bezier(.445,.05,.55,.95)",
+   "--ease-in-back": "cubic-bezier(.6,-.28,.735,.045)",
+   "--ease-out-back": "cubic-bezier(.175,.885,.32,1.275)",
+   "--ease-in-out-back": "cubic-bezier(.68,-.55,.265,1.55)",
+   "--ease-bounce": "cubic-bezier(.47,1.64,.41,.8)",
+   "--ease-out-bounce": "cubic-bezier(.17,.67,.3,1.33)",
+   "--ease-out": "cubic-bezier(.37,.31,0,1)",
+   "--ease-out-swift": "cubic-bezier(.55,0,.1,1)",
+   "--ease-smooth-out": "cubic-bezier(.4,0,0,1)",
+   "--ease-smooth-in-out": "cubic-bezier(.75,0,.25,1)",
+   "--ease-out-gentle": "cubic-bezier(.17,1.38,.35,.96)",
+   "--color-black": "#1a1915",
+   "--color-white": "#fff",
+   "--color-beige": "#f4f3f0",
+   "--color-blue": "#0671ff",
+   "--color-yellow": "#e3f794",
+   "--color-gray": "#82868e",
+   "--color-red": "#d80000",
+   "--desktop-width": "1512",
+   "--desktop-height": "982",
+   "--mobile-width": "375",
+   "--mobile-height": "812",
+   "--full-width": "calc(100vw - var(--scrollbar-width, 0px))",
+   "--button-height": "2.65rem",
+   "--header-height": "calc(var(--button-height) + .6rem)",
+   "--grid-columns": "6",
+   "--grid-margin": ".6rem",
+   "--grid-gutter": ".6rem",
+   "--grid-width": "calc(100% - var(--grid-margin)*2)",
+   "--grid-column-width": "calc((var(--grid-width) - ((var(--grid-columns) - 1)*var(--grid-gutter)))/var(--grid-columns))",
+   "--z-index-raised": "10",
+   "--z-index-modal": "20",
+   "--z-index-transition": "50",
+   "--z-index-debug": "9999"
+  },
+  "textColors": [
+   [
+    "rgb(26, 25, 21)",
+    229
+   ],
+   [
+    "rgb(255, 255, 255)",
+    7
+   ],
+   [
+    "rgb(130, 134, 142)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(244, 243, 240)",
+    3
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(227, 247, 148)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Beausite 400",
+    199
+   ],
+   [
+    "DM Mono 400",
+    25
+   ],
+   [
+    "CM Geom 400",
+    15
+   ]
+  ],
+  "fontSizes": [
+   [
+    "57px",
+    169
+   ],
+   [
+    "12.35px",
+    25
+   ],
+   [
+    "250px",
+    15
+   ],
+   [
+    "22.8px",
+    14
+   ],
+   [
+    "19px",
+    8
+   ],
+   [
+    "54.9898px",
+    8
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    14
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Telescope",
+  "lang": "",
+  "description": "Discover the best recommendations from the best curators.",
+  "h1": [
+   "Real recommendations\nby real people"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Beausite 400",
+  "Beausite 700",
+  "CM Geom 400",
+  "DM Mono 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 18708,
+ "mobilePageHeight": 15651,
+ "mobileOverflowX": false
+}

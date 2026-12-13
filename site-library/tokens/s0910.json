@@ -1,0 +1,137 @@
+{
+ "id": "s0910",
+ "url": "https://www.gass.zone",
+ "capturedAt": "2026-12-11T05:47:17.002Z",
+ "finalUrl": "https://www.gass.zone/",
+ "tokens": {
+  "title": "GASS Records",
+  "body": "rgb(0, 34, 11)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 34, 11)",
+    36
+   ],
+   [
+    "rgb(175, 205, 218)",
+    32
+   ],
+   [
+    "rgb(0, 0, 0)",
+    22
+   ],
+   [
+    "rgb(210, 186, 216)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 187, 144)",
+    22
+   ],
+   [
+    "rgb(0, 34, 11)",
+    8
+   ],
+   [
+    "rgb(255, 0, 0)",
+    6
+   ],
+   [
+    "rgb(210, 186, 216)",
+    2
+   ],
+   [
+    "rgb(255, 85, 0)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgb(175, 205, 218)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "neue-haas-grotesk-display 400",
+    35
+   ],
+   [
+    "neue-haas-grotesk-display 600",
+    34
+   ],
+   [
+    "Perfetto 400",
+    12
+   ],
+   [
+    "hwt-bulletin 400",
+    10
+   ]
+  ],
+  "fontSizes": [
+   [
+    "134.689px",
+    56
+   ],
+   [
+    "11.6185px",
+    33
+   ],
+   [
+    "46.6693px",
+    1
+   ],
+   [
+    "66.3553px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "32px 32px 0px 0px",
+    22
+   ],
+   [
+    "9999px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "GASS Records",
+  "lang": "en",
+  "description": "GASS Records, 2022. Featuring Goodnight, Chevel, Body Mechanic, Blaqstarr, Dreamtrak and more.",
+  "h1": [],
+  "nav": [
+   "Bandcamp",
+   "Instagram",
+   "Twitter",
+   "Soundcloud",
+   "Youtube",
+   "Facebook",
+   "Vimeo"
+  ]
+ },
+ "fontsLoaded": [
+  "Perfetto normal",
+  "hwt-bulletin 400",
+  "neue-haas-grotesk-display 400",
+  "neue-haas-grotesk-display 600"
+ ],
+ "motionHints": {
+  "runningAnimations": 22,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 2359,
+ "mobilePageHeight": 1413,
+ "mobileOverflowX": false
+}

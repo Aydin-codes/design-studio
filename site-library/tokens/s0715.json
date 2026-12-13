@@ -1,0 +1,170 @@
+{
+ "id": "s0715",
+ "url": "https://drinkhumo.it",
+ "capturedAt": "2026-12-11T05:42:42.388Z",
+ "finalUrl": "https://drinkhumo.it/",
+ "tokens": {
+  "title": "HUMO — la bevanda umami, salata e proteica",
+  "body": "rgb(255, 253, 243)",
+  "cssVars": {
+   "--header-y": "calc(42 * var(--u))",
+   "--header-logo-w": "calc(155.4 * var(--u))",
+   "--header-side": "calc(126 * var(--u))",
+   "--hero-h": "max(var(--vh), calc(700 * var(--u)))",
+   "--frame-left": "calc(121.79 * var(--u))",
+   "--frame-right": "calc(120 * var(--u))"
+  },
+  "textColors": [
+   [
+    "rgb(255, 99, 0)",
+    64
+   ],
+   [
+    "rgb(255, 253, 243)",
+    47
+   ],
+   [
+    "rgb(255, 255, 255)",
+    11
+   ],
+   [
+    "rgb(255, 190, 0)",
+    5
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 99, 0)",
+    52
+   ],
+   [
+    "rgb(255, 190, 0)",
+    7
+   ],
+   [
+    "rgb(255, 253, 243)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "snPro 900",
+    76
+   ],
+   [
+    "snPro 400",
+    19
+   ],
+   [
+    "snPro 700",
+    15
+   ],
+   [
+    "snPro 800",
+    9
+   ],
+   [
+    "snPro 600",
+    8
+   ]
+  ],
+  "fontSizes": [
+   [
+    "58.1305px",
+    30
+   ],
+   [
+    "26.6667px",
+    30
+   ],
+   [
+    "15.2381px",
+    10
+   ],
+   [
+    "20px",
+    9
+   ],
+   [
+    "16.2086px",
+    6
+   ],
+   [
+    "16px",
+    5
+   ],
+   [
+    "75px",
+    5
+   ],
+   [
+    "29.4419px",
+    4
+   ],
+   [
+    "14px",
+    4
+   ],
+   [
+    "17px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "68.0019px",
+    30
+   ],
+   [
+    "25px",
+    6
+   ],
+   [
+    "50px",
+    5
+   ],
+   [
+    "35.4571px",
+    3
+   ],
+   [
+    "50%",
+    3
+   ],
+   [
+    "45.7143px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "color(srgb 0.231373 0.0784314 0.0588235 / 0.3) 0px 22.8571px 60.9524px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "HUMO — la bevanda umami, salata e proteica",
+  "lang": "it",
+  "description": "HUMO è la nuova bevanda umami, con proteine e collagene. Acqua di pomodoro Datterino, fondo di pollo, zafferano e pepe Timut: buona prima, funzionale poi.",
+  "h1": [
+   "HUMO, la nuova bevanda umami"
+  ],
+  "nav": [
+   "Contatti\nContatti"
+  ]
+ },
+ "fontsLoaded": [
+  "snPro 200 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 11438,
+ "mobilePageHeight": 9531,
+ "mobileOverflowX": false
+}

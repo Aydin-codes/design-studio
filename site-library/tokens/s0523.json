@@ -1,0 +1,106 @@
+{
+ "id": "s0523",
+ "url": "https://thenewindustrials.com",
+ "capturedAt": "2026-12-11T05:38:48.163Z",
+ "finalUrl": "https://thenewindustrials.com/",
+ "tokens": {
+  "title": "The New Industrials by Raw Materials",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(17, 17, 17)",
+    48
+   ],
+   [
+    "rgba(0, 0, 0, 0)",
+    4
+   ],
+   [
+    "rgb(203, 203, 203)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(203, 203, 203)",
+    4
+   ],
+   [
+    "rgb(17, 17, 17)",
+    3
+   ],
+   [
+    "rgb(255, 129, 38)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "albraBook 300",
+    37
+   ],
+   [
+    "supplyMono 300",
+    13
+   ],
+   [
+    "bizUdMincho 400",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "32px",
+    32
+   ],
+   [
+    "16px",
+    10
+   ],
+   [
+    "12px",
+    5
+   ],
+   [
+    "80px",
+    4
+   ],
+   [
+    "56px",
+    3
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "The New Industrials by Raw Materials",
+  "lang": "en",
+  "description": "A new wave of innovators is rebuilding the real world—tackling energy, logistics, AI, and space to reshape industry, infrastructure, and society itself.",
+  "h1": [
+   "THE NEW INDUSTRIALS"
+  ],
+  "nav": [
+   "Raw Materials"
+  ]
+ },
+ "fontsLoaded": [
+  "supplyMono 300",
+  "albraBook 300",
+  "albraBook Fallback normal",
+  "bizUdMincho 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 2,
+  "video": 5,
+  "libs": [
+   "lottie"
+  ]
+ },
+ "pageHeight": 17379,
+ "mobilePageHeight": 11702,
+ "mobileOverflowX": false
+}

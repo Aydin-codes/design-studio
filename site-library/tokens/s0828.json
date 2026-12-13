@@ -1,0 +1,95 @@
+{
+ "id": "s0828",
+ "url": "https://www.ilcapoproduction.com",
+ "capturedAt": "2026-12-11T05:45:28.194Z",
+ "finalUrl": "https://www.ilcapoproduction.com/",
+ "tokens": {
+  "title": "Il Capo Production - Industrial Cinema 2.0",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {
+   "--brand-red": "#d60001",
+   "--black": "#000",
+   "--background": "var(--black)",
+   "--foreground": "var(--brand-red)"
+  },
+  "textColors": [
+   [
+    "rgb(214, 0, 1)",
+    231
+   ],
+   [
+    "rgb(0, 0, 0)",
+    139
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    22
+   ],
+   [
+    "rgb(214, 0, 1)",
+    13
+   ],
+   [
+    "oklab(0 0 0 / 0.2)",
+    6
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "HelveticaNeue 400",
+    267
+   ],
+   [
+    "IvarDisplay 400",
+    103
+   ]
+  ],
+  "fontSizes": [
+   [
+    "21px",
+    267
+   ],
+   [
+    "120px",
+    77
+   ],
+   [
+    "30px",
+    24
+   ],
+   [
+    "45px",
+    2
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Il Capo Production - Industrial Cinema 2.0",
+  "lang": "en",
+  "description": "Il Capo Production — Industrial Cinema 2.0. Regia, video e produzione per fashion, arte e cultura.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "IvarDisplay normal",
+  "HelveticaNeue normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 6,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

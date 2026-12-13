@@ -1,0 +1,165 @@
+{
+ "id": "s1061",
+ "url": "https://fryreglet.com",
+ "capturedAt": "2026-12-11T05:50:45.709Z",
+ "finalUrl": "https://fryreglet.com/",
+ "tokens": {
+  "title": "Fry Reglet | The Craft of Precision",
+  "body": "rgb(250, 252, 254)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    136
+   ],
+   [
+    "rgb(141, 141, 141)",
+    126
+   ],
+   [
+    "rgb(255, 255, 255)",
+    21
+   ],
+   [
+    "rgb(0, 87, 184)",
+    10
+   ],
+   [
+    "rgb(204, 204, 204)",
+    10
+   ],
+   [
+    "rgb(51, 51, 51)",
+    4
+   ],
+   [
+    "rgba(255, 255, 255, 0.7)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    23
+   ],
+   [
+    "rgb(0, 87, 184)",
+    8
+   ],
+   [
+    "rgb(250, 252, 254)",
+    3
+   ],
+   [
+    "rgba(0, 87, 184, 0.3)",
+    2
+   ],
+   [
+    "rgb(0, 82, 180)",
+    1
+   ],
+   [
+    "rgb(50, 50, 51)",
+    1
+   ],
+   [
+    "rgb(204, 204, 204)",
+    1
+   ],
+   [
+    "rgb(244, 244, 244)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Avenir Next Regular 400",
+    135
+   ],
+   [
+    "Avenir Next Regular 300",
+    135
+   ],
+   [
+    "baskerville-display-pt 700",
+    13
+   ],
+   [
+    "Avenir Next Thin 300",
+    12
+   ],
+   [
+    "Avenir Next Bold 300",
+    7
+   ],
+   [
+    "Avenir Next Bold 400",
+    5
+   ],
+   [
+    "Avenir Next Bold 700",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    151
+   ],
+   [
+    "13.3333px",
+    135
+   ],
+   [
+    "48px",
+    12
+   ],
+   [
+    "24px",
+    9
+   ],
+   [
+    "16px",
+    2
+   ],
+   [
+    "19.2px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "100%",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Fry Reglet | The Craft of Precision",
+  "lang": "en",
+  "description": "Established in 1949, Fry Reglet engineers and manufactures precision architectural metal systems. We take pride in quality craftsmanship, innovative solutions, and meaningful collaboration with architects and designers.",
+  "h1": [
+   "The Craft of Precision™"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "baskerville-display-pt 700",
+  "Avenir Next Thin normal",
+  "Avenir Next Regular normal",
+  "Avenir Next Bold normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 3,
+  "canvas": 0,
+  "video": 1,
+  "libs": [
+   "THREE"
+  ]
+ },
+ "pageHeight": 4841,
+ "mobilePageHeight": 5545,
+ "mobileOverflowX": false
+}

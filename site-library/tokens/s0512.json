@@ -1,0 +1,64 @@
+{
+ "id": "s0512",
+ "url": "https://www.notestoself.club",
+ "capturedAt": "2026-12-11T05:38:35.626Z",
+ "finalUrl": "https://www.notestoself.club/",
+ "tokens": {
+  "title": "notestoself.club",
+  "body": "rgb(16, 28, 54)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    5
+   ]
+  ],
+  "backgrounds": [],
+  "fonts": [
+   [
+    "Helvetica 400",
+    4
+   ],
+   [
+    "Helvetica 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13.6px",
+    3
+   ],
+   [
+    "32px",
+    1
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "notestoself.club",
+  "lang": "en",
+  "description": "Find information, resources and relevant links for notestoself.club. This domain may be for sale.",
+  "h1": [
+   "notestoself.club"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

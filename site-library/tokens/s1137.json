@@ -1,0 +1,102 @@
+{
+ "id": "s1137",
+ "url": "http://thecreativeclass.tv",
+ "capturedAt": "2026-12-11T05:52:45.786Z",
+ "finalUrl": "http://thecreativeclass.tv/",
+ "tokens": {
+  "title": "thecreativeclass.tv",
+  "body": "rgb(16, 22, 44)",
+  "cssVars": {
+   "--sale-banner-highly-visible-bg": "#e87722",
+   "--sale-banner-highly-visible-color": "#fff",
+   "--sale-banner-subtle-bg": "#1a4a8a",
+   "--sale-banner-subtle-color": "#fff",
+   "--text": "#ffffff",
+   "--card": "rgba(255, 255, 255, .14)",
+   "--stroke": "rgba(255, 255, 255, .25)",
+   "--accent": "#4a9eff",
+   "--accent-h": "#2d87f0",
+   "--accent-glow": "rgba(74,158,255,.22)",
+   "--green": "#3ecf6a",
+   "--r": "12px",
+   "--r-sm": "6px",
+   "--bg": "#10162c",
+   "--surface": "rgba(255,255,255,.055)",
+   "--surface-border": "rgba(255,255,255,.09)",
+   "--text-80": "rgba(255,255,255,.8)",
+   "--text-50": "rgba(255,255,255,.5)",
+   "--text-30": "rgba(255,255,255,.3)",
+   "--text-18": "rgba(255,255,255,.18)",
+   "--kw-hover": "rgba(74,158,255,.09)",
+   "--kw-active": "rgba(74,158,255,.17)"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 238)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.18)",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.3)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(232, 119, 34)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "sans-serif 400",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    2
+   ],
+   [
+    "11px",
+    2
+   ],
+   [
+    "14px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "thecreativeclass.tv",
+  "lang": "english",
+  "description": "Encuentre la mejor información y los enlaces más relevantes sobre todos los temas relacionados con thecreativeclass.tv y Florida. Comprar este dominio. | More domains at Seo.Domains",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 2121,
+ "mobileOverflowX": false
+}

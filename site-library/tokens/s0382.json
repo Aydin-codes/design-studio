@@ -1,0 +1,112 @@
+{
+ "id": "s0382",
+ "url": "http://studiobrave.com.au",
+ "capturedAt": "2026-12-11T05:35:31.703Z",
+ "finalUrl": "https://studiobrave.com.au/",
+ "tokens": {
+  "title": "Studio Brave – Building brands of influence. A branding and design studio based in Melbourne.",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--wp--preset--font-size--normal": "16px",
+   "--wp--preset--font-size--huge": "42px"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    37
+   ]
+  ],
+  "backgrounds": [
+   [
+    "",
+    13
+   ],
+   [
+    "rgb(255, 255, 255)",
+    4
+   ],
+   [
+    "rgb(17, 17, 17)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "Matter SQ Light 400",
+    22
+   ],
+   [
+    "Matter SQ Regular 400",
+    8
+   ],
+   [
+    "Matter SQ Regular 700",
+    5
+   ],
+   [
+    "Matter SQ Light 700",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    22
+   ],
+   [
+    "26px",
+    12
+   ],
+   [
+    "50px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    13
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    13
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Studio Brave – Building brands of influence. A branding and design studio based in Melbourne.",
+  "lang": "en-AU",
+  "description": "Building brands of influence. We are a branding and design studio based in Melbourne. For overtwo decades Studio Brave has helped businesses transform and grow. Our determination to differentiate combines passion with purpose.",
+  "h1": [],
+  "nav": [
+   "STUDIO BRAVE",
+   "Branding",
+   "Digital",
+   "Studio",
+   "Contact",
+   "Branding",
+   "Digital",
+   "Studio",
+   "Contact"
+  ]
+ },
+ "fontsLoaded": [
+  "Matter SQ Regular 400",
+  "Matter SQ Regular 700",
+  "Matter SQ Light 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 13,
+  "libs": [
+   "lottie"
+  ]
+ },
+ "pageHeight": 9740,
+ "mobilePageHeight": 6139,
+ "mobileOverflowX": false
+}

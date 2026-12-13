@@ -1,0 +1,156 @@
+{
+ "id": "s0595",
+ "url": "https://railroadladies.com",
+ "capturedAt": "2026-12-11T05:40:04.481Z",
+ "finalUrl": "https://railroadladies.com/",
+ "tokens": {
+  "title": "URL",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--context": "1920",
+   "--selection-color": "#fff",
+   "--selection-background": "#000",
+   "--h1": "200rem",
+   "--h2": "190rem",
+   "--h3": "135rem",
+   "--h4": "50rem",
+   "--h5": "44rem",
+   "--h6": "30rem",
+   "--body": "20rem",
+   "--paragraph": "20px",
+   "--span": "12px",
+   "--h1-line_height": "1",
+   "--h2-line_height": "1",
+   "--h3-line_height": "1",
+   "--h4-line_height": "1",
+   "--h5-line_height": "1",
+   "--h6-line_height": "1",
+   "--body-line_height": "1",
+   "--paragraph-line_height": "1",
+   "--span-line_height": "1",
+   "--h1-letter_spacing": "normal",
+   "--h2-letter_spacing": "normal",
+   "--h3-letter_spacing": "normal",
+   "--h4-letter_spacing": "normal",
+   "--h5-letter_spacing": "normal",
+   "--h6-letter_spacing": "normal",
+   "--body-letter_spacing": "normal",
+   "--paragraph-letter_spacing": "normal",
+   "--span-letter_spacing": "normal"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    29
+   ],
+   [
+    "rgb(237, 237, 237)",
+    8
+   ],
+   [
+    "rgb(0, 0, 0)",
+    6
+   ],
+   [
+    "rgba(255, 255, 255, 0.5)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    19
+   ],
+   [
+    "rgb(31, 31, 31)",
+    16
+   ],
+   [
+    "rgb(0, 0, 0)",
+    9
+   ]
+  ],
+  "fonts": [
+   [
+    "Garnett-Regular 100",
+    44
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15px",
+    21
+   ],
+   [
+    "33px",
+    6
+   ],
+   [
+    "150px",
+    4
+   ],
+   [
+    "37.5px",
+    3
+   ],
+   [
+    "142.5px",
+    3
+   ],
+   [
+    "12px",
+    2
+   ],
+   [
+    "22.5px",
+    2
+   ],
+   [
+    "26.25px",
+    1
+   ],
+   [
+    "10px",
+    1
+   ],
+   [
+    "101.25px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "URL",
+  "lang": "en",
+  "description": "The series shines a light on railroad crossing houses and their residents — women who work as traffic and safety officers.",
+  "h1": [
+   "UKRAINIAN",
+   "RAILROAD",
+   "LADIES\n/2020"
+  ],
+  "nav": [
+   "UKR"
+  ]
+ },
+ "fontsLoaded": [
+  "Garnett-Regular 400",
+  "GraphikLCG-Regular 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 7457,
+ "mobileOverflowX": false
+}

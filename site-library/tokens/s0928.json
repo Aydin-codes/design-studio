@@ -1,0 +1,102 @@
+{
+ "id": "s0928",
+ "url": "https://offmute.basedesign.com",
+ "capturedAt": "2026-12-11T05:47:48.986Z",
+ "finalUrl": "https://offmute.basedesign.com/",
+ "tokens": {
+  "title": "Base Off Mute",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    175
+   ],
+   [
+    "rgb(241, 241, 241)",
+    5
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(241, 241, 241)",
+    153
+   ]
+  ],
+  "fonts": [
+   [
+    "halTimezoneMono 400",
+    150
+   ],
+   [
+    "abcDiatype 500",
+    18
+   ],
+   [
+    "halTimezone 400",
+    11
+   ],
+   [
+    "abcDiatype 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14.364px",
+    150
+   ],
+   [
+    "16.72px",
+    13
+   ],
+   [
+    "39.52px",
+    6
+   ],
+   [
+    "17.48px",
+    5
+   ],
+   [
+    "15.96px",
+    5
+   ],
+   [
+    "15.2px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    150
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Base Off Mute",
+  "lang": "en",
+  "description": "Real talk from Basers, educators, and designers. Bridging the gap between school and studio.",
+  "h1": [
+   "Base Off Mute"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "abcDiatype 500",
+  "halTimezone 400",
+  "halTimezoneMono 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 1955,
+ "mobileOverflowX": false
+}

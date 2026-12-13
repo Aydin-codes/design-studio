@@ -1,0 +1,216 @@
+{
+ "id": "s0830",
+ "url": "http://chandebootcamp.com",
+ "capturedAt": "2026-12-11T05:45:34.698Z",
+ "finalUrl": "https://www.chandebootcamp.com/",
+ "tokens": {
+  "title": "Chande Bootcamp 2026 by Mingg Patreon - Design Community in Vietnam",
+  "body": "rgb(244, 243, 235)",
+  "cssVars": {
+   "--cream": "#f4f3eb",
+   "--panel": "#1b2625",
+   "--green": "#245535",
+   "--lime": "#68f12b",
+   "--ink": "#0f1513",
+   "--bar": "5rem"
+  },
+  "textColors": [
+   [
+    "rgb(131, 139, 137)",
+    65
+   ],
+   [
+    "rgb(0, 0, 0)",
+    64
+   ],
+   [
+    "rgb(244, 243, 235)",
+    25
+   ],
+   [
+    "rgb(17, 32, 32)",
+    22
+   ],
+   [
+    "rgb(14, 24, 19)",
+    19
+   ],
+   [
+    "rgba(255, 255, 255, 0.3)",
+    19
+   ],
+   [
+    "rgb(255, 255, 255)",
+    14
+   ],
+   [
+    "rgb(94, 100, 100)",
+    8
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(28, 28, 28, 0)",
+    72
+   ],
+   [
+    "rgb(104, 241, 43)",
+    52
+   ],
+   [
+    "rgb(245, 240, 227)",
+    31
+   ],
+   [
+    "rgb(0, 0, 0)",
+    18
+   ],
+   [
+    "rgb(224, 224, 216)",
+    8
+   ],
+   [
+    "rgb(255, 255, 255)",
+    5
+   ],
+   [
+    "rgb(35, 108, 60)",
+    5
+   ],
+   [
+    "rgb(27, 37, 36)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "Phudu 700",
+    107
+   ],
+   [
+    "Phudu 600",
+    98
+   ],
+   [
+    "Geist Mono 500",
+    33
+   ],
+   [
+    "Phudu 500",
+    26
+   ],
+   [
+    "Google Sans Flex 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14.3647px",
+    62
+   ],
+   [
+    "80.0242px",
+    47
+   ],
+   [
+    "12px",
+    41
+   ],
+   [
+    "10.5px",
+    34
+   ],
+   [
+    "79.5px",
+    33
+   ],
+   [
+    "15px",
+    20
+   ],
+   [
+    "36px",
+    14
+   ],
+   [
+    "72px",
+    8
+   ],
+   [
+    "80.0244px",
+    4
+   ],
+   [
+    "51.6157px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "99px",
+    58
+   ],
+   [
+    "999px",
+    4
+   ],
+   [
+    "50%",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(35, 108, 60) 0px -1px 0px 0px",
+    2
+   ],
+   [
+    "rgb(24, 34, 32) 0px -1px 0px 0px",
+    1
+   ],
+   [
+    "rgb(104, 241, 43) 0px -1px 0px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://www.chandebootcamp.com/assets/fonts/Phudu-Bold-latin.woff2",
+   "https://www.chandebootcamp.com/assets/fonts/Phudu-Medium-latin.woff2",
+   "https://www.chandebootcamp.com/assets/fonts/Phudu-SemiBold-latin.woff2",
+   "https://www.chandebootcamp.com/assets/fonts/GeistMono-Medium-latin.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Chande Bootcamp 2026 by Mingg Patreon - Design Community in Vietnam",
+  "lang": "en",
+  "description": "Chande Bootcamp by Mingg is a retreat that connects Vietnamese designers: three days to listen, share and show the love at Ke Retreat, Hanoi. Sự kiện kết nối cộng đồng designer Việt Nam.",
+  "h1": [
+   "CHANDE\nBOOTCAMP\nBY. MINGG"
+  ],
+  "nav": [
+   "EXPLORE GALLERY",
+   "ABOUT US"
+  ]
+ },
+ "fontsLoaded": [
+  "Phudu 500",
+  "Phudu 600",
+  "Phudu 700",
+  "Geist Mono 500",
+  "Google Sans Flex 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 45,
+  "canvas": 15,
+  "video": 1,
+  "libs": [
+   "gsap",
+   "Lenis",
+   "barba"
+  ]
+ },
+ "pageHeight": 15611,
+ "mobilePageHeight": 19881,
+ "mobileOverflowX": false
+}

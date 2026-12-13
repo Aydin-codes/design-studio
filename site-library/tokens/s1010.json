@@ -1,0 +1,245 @@
+{
+ "id": "s1010",
+ "url": "http://www.buildinamsterdam.com",
+ "capturedAt": "2026-12-11T05:49:38.010Z",
+ "finalUrl": "https://www.buildinamsterdam.com/",
+ "tokens": {
+  "title": "Build in Amsterdam",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--color-transparent": "#0000",
+   "--color-black": "#000",
+   "--color-black-200": "#0003",
+   "--color-black-750": "#000000bf",
+   "--color-black-800": "#000c",
+   "--color-white": "#fff",
+   "--color-white-200": "#fff3",
+   "--color-white-500": "#ffffff80",
+   "--color-off-white": "#f2efe6",
+   "--color-terracotta": "#c38133",
+   "--color-terracotta2020": "#ba7160",
+   "--color-blue": "#3c4cc7",
+   "--color-dark-gray": "#231f20",
+   "--color-light-gray": "#3e3739",
+   "--color-grey": "#b3b3b3",
+   "--primary": "var(--color-white)",
+   "--secondary": "var(--color-black)",
+   "--tertiary": "var(--color-off-white)",
+   "--quaternary": "var(--color-white-200)",
+   "--z-content": "1",
+   "--z-caseIntroAnim": "2",
+   "--z-top-bar": "3",
+   "--z-intro-bg": "4",
+   "--z-intro-text": "5",
+   "--z-menu-backdrop": "6",
+   "--z-cursor": "7",
+   "--z-menu": "8",
+   "--z-overlay": "9"
+  },
+  "textColors": [
+   [
+    "rgba(255, 255, 255, 0.8)",
+    302
+   ],
+   [
+    "rgb(0, 0, 0)",
+    116
+   ],
+   [
+    "rgb(255, 255, 255)",
+    84
+   ],
+   [
+    "rgba(0, 0, 0, 0.85)",
+    3
+   ],
+   [
+    "rgb(242, 242, 242)",
+    1
+   ],
+   [
+    "rgb(0, 154, 238)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(35, 35, 35)",
+    48
+   ],
+   [
+    "rgba(255, 255, 255, 0.8)",
+    28
+   ],
+   [
+    "rgb(195, 129, 51)",
+    14
+   ],
+   [
+    "rgb(242, 239, 230)",
+    14
+   ],
+   [
+    "rgb(64, 64, 64)",
+    7
+   ],
+   [
+    "rgb(0, 0, 0)",
+    4
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(60, 76, 199)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "NHaasGroteskTXPro 700",
+    201
+   ],
+   [
+    "NHaasGroteskTXPro 400",
+    168
+   ],
+   [
+    "NeueHaasGrotesk-Roman 400",
+    75
+   ],
+   [
+    "NHaasGroteskTXPro 500",
+    31
+   ],
+   [
+    "NHaasGroteskTXPro 600",
+    18
+   ],
+   [
+    "NHaasGroteskDSPro 400",
+    8
+   ],
+   [
+    "NeueHaasGrotesk-Roman 700",
+    3
+   ],
+   [
+    "RecklessNeue-Book 400",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    339
+   ],
+   [
+    "16px",
+    92
+   ],
+   [
+    "9px",
+    28
+   ],
+   [
+    "15px",
+    23
+   ],
+   [
+    "12px",
+    7
+   ],
+   [
+    "11px",
+    5
+   ],
+   [
+    "86.4px",
+    5
+   ],
+   [
+    "20px",
+    3
+   ],
+   [
+    "18.72px",
+    2
+   ],
+   [
+    "10px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "45px",
+    28
+   ],
+   [
+    "100%",
+    14
+   ],
+   [
+    "4px",
+    14
+   ],
+   [
+    "12px",
+    9
+   ],
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://www.buildinamsterdam.com/fonts/RecklessNeue-Book-core.woff2",
+   "https://www.buildinamsterdam.com/fonts/NHaasGroteskTXPro-55Rg-core.woff2",
+   "https://www.buildinamsterdam.com/fonts/NHaasGroteskTXPro-65Md-core.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Build in Amsterdam",
+  "lang": "en",
+  "description": "By combining strategy, design and technology, we build digital flagship stores that go beyond logic & redefine conversion.",
+  "h1": [
+   "WE BUILDBRANDS &DIGITALFLAGSHIPSTORES"
+  ],
+  "nav": [
+   "HOME",
+   "WORK",
+   "EXPERTISE",
+   "ABOUT",
+   "CONTACT",
+   "JOIN US",
+   "KNOWLEDGE",
+   "Home",
+   "Work",
+   "Expertise",
+   "About",
+   "Contact",
+   "Join us",
+   "Knowledge"
+  ]
+ },
+ "fontsLoaded": [
+  "RecklessNeue-Book 400",
+  "RecklessNeue-Regular 400",
+  "RecklessNeue-Regular Fallback 400",
+  "NHaasGroteskTXPro 400",
+  "NHaasGroteskTXPro 500",
+  "NHaasGroteskDSPro 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 1036,
+ "mobilePageHeight": 1688,
+ "mobileOverflowX": false
+}

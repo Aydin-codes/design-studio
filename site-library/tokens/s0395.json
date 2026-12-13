@@ -1,0 +1,262 @@
+{
+ "id": "s0395",
+ "url": "https://springsummer.dk",
+ "capturedAt": "2026-12-11T05:35:50.666Z",
+ "finalUrl": "https://springsummer.dk/",
+ "tokens": {
+  "title": "Spring/Summer | Award-Winning Shopify, Sanity & Brand Agency",
+  "body": "rgb(247, 75, 75)",
+  "cssVars": {
+   "--header-height": "2.6rem",
+   "--sidebar-width": "100%",
+   "--sidebar-margin": "1rem",
+   "--color-white": "0 0% 100%",
+   "--white": "hsl(var(--color-white))",
+   "--color-black": "0 0% 0%",
+   "--black": "hsl(var(--color-black))",
+   "--color-grey": "0 0% 21%",
+   "--grey": "hsl(var(--color-grey))",
+   "--color-beige": "43 49% 90%",
+   "--beige": "hsl(var(--color-beige))",
+   "--color-yellow": "56 100% 50%",
+   "--yellow": "hsl(var(--color-yellow))",
+   "--grotesk": "\"Grotesk\",\"Impact\",sans-serif",
+   "--montreal": "\"Montreal\",sans-serif",
+   "--supply": "\"Supply\",monospace",
+   "--noto": "\"Noto\",sans-serif",
+   "--display": "var(--grotesk)",
+   "--sans-serif": "var(--montreal)",
+   "--mono": "var(--supply)",
+   "--chinese": "var(--noto)",
+   "--grid-vw": "calc((100vw - var(--sidebar-width) - var(--grid-margin))/100)",
+   "--ts-h1-exception-fs": "calc(var(--grid-vw)*34)",
+   "--ts-h1-exception-lh": ".78",
+   "--ts-h1-exception-ls": "-.01em",
+   "--ts-h1-loader-fs": "40px",
+   "--ts-h1-loader-lh": ".75",
+   "--ts-h1-fs": "clamp(2.7rem,10.5vw,12.5rem)",
+   "--ts-h1-lh": ".76",
+   "--ts-h1-ls": "-.01em",
+   "--ts-h1-chinese-fs": "clamp(1.5rem,14vw,7.5rem)",
+   "--ts-h1-chinese-lh": "clamp(3rem,19vw,8.5rem)",
+   "--ts-h2-fs": "clamp(3.5rem,10vw,7rem)",
+   "--ts-h2-lh": "1",
+   "--ts-h2-ls": ".02em",
+   "--ts-h2-menu-mobile-fs": "clamp(2rem,8vw,2.75rem)",
+   "--ts-h2-menu-mobile-lh": "100%",
+   "--ts-h2-menu-mobile-ls": ".02em",
+   "--ts-body-xl-fs": "clamp(1.5rem,3vw,2.5rem)",
+   "--ts-body-xl-lh": "1.1",
+   "--ts-body-xl-ls": ".02em",
+   "--ts-body-menu-fs": "clamp(1rem,2vw,1.25rem)",
+   "--ts-body-menu-lh": "1.4",
+   "--ts-body-menu-ls": ".02em",
+   "--ts-body-l-fs": "clamp(.85rem,2vw,.9rem)",
+   "--ts-body-l-lh": "1.38",
+   "--ts-body-l-ls": ".02em",
+   "--ts-body-m-fs": ".85rem",
+   "--ts-body-m-lh": "1.38",
+   "--ts-body-m-ls": ".02em",
+   "--ts-body-s-fs": ".7rem",
+   "--ts-body-s-lh": "1.15",
+   "--ts-body-s-ls": ".03em",
+   "--ts-body-xs-fs": ".7rem",
+   "--ts-body-xs-lh": "1.15",
+   "--ts-body-xs-ls": ".03em",
+   "--ts-number-fs": "clamp(1rem,2vw,2rem)",
+   "--ts-number-lh": "clamp(1.1rem,2.2vw,2.2rem)",
+   "--ts-number-ls": "-.02em",
+   "--ts-label-m-fs": ".7rem",
+   "--ts-label-m-lh": ".91rem",
+   "--ts-label-m-ls": "0",
+   "--ts-label-s-fs": ".6rem",
+   "--ts-label-s-lh": ".6rem",
+   "--ts-label-s-ls": "0",
+   "--ts-cta-fs": ".6rem",
+   "--ts-cta-lh": ".826rem",
+   "--ts-cta-ls": ".01em",
+   "--page-width": "1440px",
+   "--grid-margin": "1rem",
+   "--grid-gap": "1rem",
+   "--grid-cols": "6",
+   "--gutter": "var(--grid-gap)",
+   "--col": "(100vw - var(--grid-margin) * 2 - (var(--grid-cols) - 1) * var(--grid-gap)) /var(--grid-cols)",
+   "--cols": "calc(var(--col) + var(--gutter))",
+   "--mt": "0px",
+   "--mb": "0px",
+   "--pt": "0px",
+   "--pb": "0px",
+   "--page-transition-speed": ".45s",
+   "--page-transition-speed-double": ".9s",
+   "--br": ".2rem",
+   "--ease-out": "cubic-bezier(0,.55,.45,1)",
+   "--ease-in-out": "cubic-bezier(.85,0,.15,1)",
+   "--theme-transition-duration": ".4s",
+   "--theme-transition-ease": "ease-out",
+   "--theme-transition": "var(--theme-transition-duration) var(--theme-transition-ease)",
+   "--swiper-theme-color": "#007aff",
+   "--main-color": "#2C622C",
+   "--link-color": "#234923",
+   "--text-color": "#222",
+   "--hover-color": "#234923",
+   "--decline-color": "#f6f6f6",
+   "--decline-text": "#000",
+   "--decline-hover": "#dddddd",
+   "--footer-background": "#f6f6f6"
+  },
+  "textColors": [
+   [
+    "rgb(222, 220, 211)",
+    397
+   ],
+   [
+    "rgb(255, 255, 255)",
+    187
+   ],
+   [
+    "rgb(247, 75, 75)",
+    9
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(247, 75, 75)",
+    15
+   ],
+   [
+    "rgb(222, 220, 211)",
+    11
+   ]
+  ],
+  "fonts": [
+   [
+    "Montreal 400",
+    374
+   ],
+   [
+    "Supply 400",
+    177
+   ],
+   [
+    "Montreal 600",
+    32
+   ],
+   [
+    "Montreal 500",
+    5
+   ],
+   [
+    "Grotesk 400",
+    3
+   ],
+   [
+    "Montreal 700",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13.5px",
+    167
+   ],
+   [
+    "10px",
+    162
+   ],
+   [
+    "15px",
+    76
+   ],
+   [
+    "12px",
+    74
+   ],
+   [
+    "12.15px",
+    36
+   ],
+   [
+    "14px",
+    26
+   ],
+   [
+    "25px",
+    23
+   ],
+   [
+    "18px",
+    19
+   ],
+   [
+    "43.2px",
+    2
+   ],
+   [
+    "10.5px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "3px",
+    117
+   ],
+   [
+    "4px",
+    87
+   ],
+   [
+    "100px",
+    4
+   ],
+   [
+    "50%",
+    3
+   ],
+   [
+    "5px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Spring/Summer | Award-Winning Shopify, Sanity & Brand Agency",
+  "lang": "en",
+  "description": "Copenhagen design and technology agency and Shopify Plus partner. 300+ projects since 2013: online flagships, Sanity websites, brands and apps.",
+  "h1": [
+   "Spring/Summer is a design and technology agency in Copenhagen. We craft Shopify flagship stores, Sanity platforms, brand identities and design systems for brands globally."
+  ],
+  "nav": [
+   "Spring/Summer™",
+   "eCommerce",
+   "Websites",
+   "Brand Identities",
+   "Apps & Products",
+   "Agentic Design Systems",
+   "Shopify & Shopify Plus",
+   "Sanity CMS",
+   "Craft CMS",
+   "Webflow",
+   "Wordpress",
+   "Native App",
+   "E-Commerce",
+   "Fashion & Lifestyle"
+  ]
+ },
+ "fontsLoaded": [
+  "Grotesk normal",
+  "Montreal normal",
+  "Supply normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 5042,
+ "mobilePageHeight": 4410,
+ "mobileOverflowX": false
+}

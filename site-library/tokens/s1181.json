@@ -1,0 +1,223 @@
+{
+ "id": "s1181",
+ "url": "https://essentiality-of-beauty.loreal.com",
+ "capturedAt": "2026-12-11T05:53:55.072Z",
+ "finalUrl": "https://essentiality-of-beauty.loreal.com/",
+ "tokens": {
+  "title": "Essentiality of Beauty | Home",
+  "body": "rgb(234, 230, 226)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    49
+   ],
+   [
+    "rgb(105, 105, 105)",
+    16
+   ],
+   [
+    "rgba(255, 255, 255, 0.7)",
+    5
+   ],
+   [
+    "rgb(0, 0, 0)",
+    4
+   ],
+   [
+    "rgb(56, 96, 190)",
+    4
+   ],
+   [
+    "rgba(255, 255, 255, 0.8)",
+    3
+   ],
+   [
+    "rgb(61, 61, 61)",
+    3
+   ],
+   [
+    "rgb(85, 85, 85)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    13
+   ],
+   [
+    "rgb(255, 255, 255)",
+    7
+   ],
+   [
+    "rgb(205, 196, 186)",
+    6
+   ],
+   [
+    "rgb(244, 244, 244)",
+    3
+   ],
+   [
+    "rgb(234, 230, 226)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.3)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.14)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.5)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "EssentielleWeb 400",
+    39
+   ],
+   [
+    "EssentielleWeb 300",
+    18
+   ],
+   [
+    "EssentielleWeb 700",
+    11
+   ],
+   [
+    "RoyaleWeb 600",
+    8
+   ],
+   [
+    "EssentielleWeb 600",
+    8
+   ],
+   [
+    "RoyaleWeb 400",
+    5
+   ],
+   [
+    "RoyaleWeb 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "25px",
+    24
+   ],
+   [
+    "10px",
+    18
+   ],
+   [
+    "13.008px",
+    12
+   ],
+   [
+    "12px",
+    7
+   ],
+   [
+    "14px",
+    6
+   ],
+   [
+    "11.382px",
+    4
+   ],
+   [
+    "14.4px",
+    4
+   ],
+   [
+    "18.9999px",
+    3
+   ],
+   [
+    "170.001px",
+    2
+   ],
+   [
+    "15px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "75px",
+    12
+   ],
+   [
+    "2px",
+    12
+   ],
+   [
+    "12px",
+    3
+   ],
+   [
+    "50%",
+    2
+   ],
+   [
+    "3px",
+    2
+   ],
+   [
+    "20px",
+    1
+   ],
+   [
+    "50px",
+    1
+   ],
+   [
+    "17px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(255, 255, 255, 0.35) 0px 0px 0px 1px",
+    1
+   ],
+   [
+    "rgb(199, 197, 199) 0px 0px 12px 2px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Essentiality of Beauty | Home",
+  "lang": "en",
+  "description": "Explore an immersive experience into beauty’s essential role in humanity with L'Oréal Groupe - Essentiality of Beauty.",
+  "h1": [
+   "ESSENTIALITY\nOF BEAUTY"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "HeritageWeb 400",
+  "RoyaleWeb 400",
+  "RoyaleWeb 600",
+  "EssentielleWeb 400",
+  "EssentielleWeb 300",
+  "EssentielleWeb 600",
+  "EssentielleWeb 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 1682,
+ "mobileOverflowX": false
+}

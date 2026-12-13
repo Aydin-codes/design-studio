@@ -1,0 +1,155 @@
+{
+ "id": "s0511",
+ "url": "https://www.yiannifive.com",
+ "capturedAt": "2026-12-11T05:38:34.969Z",
+ "finalUrl": "https://www.yiannifive.com/",
+ "tokens": {
+  "title": "Yianni Mathioudakis – Co-Founder & Creative Director at DEEO",
+  "body": "rgb(15, 15, 15)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    62
+   ],
+   [
+    "rgb(140, 140, 140)",
+    22
+   ],
+   [
+    "rgb(255, 253, 250)",
+    8
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.7)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(255, 255, 255, 0.1)",
+    35
+   ],
+   [
+    "rgb(255, 253, 250)",
+    7
+   ],
+   [
+    "rgba(255, 255, 255, 0.05)",
+    7
+   ],
+   [
+    "rgb(15, 15, 15)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 400",
+    53
+   ],
+   [
+    "PP Object Sans Regular 400",
+    22
+   ],
+   [
+    "PP Object Sans Bold 400",
+    13
+   ],
+   [
+    "DM Sans 400",
+    3
+   ],
+   [
+    "DM Mono 400",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    36
+   ],
+   [
+    "14px",
+    22
+   ],
+   [
+    "16px",
+    15
+   ],
+   [
+    "42px",
+    8
+   ],
+   [
+    "18px",
+    7
+   ],
+   [
+    "46px",
+    5
+   ],
+   [
+    "36px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    36
+   ],
+   [
+    "8px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.gstatic.com/"
+  ]
+ },
+ "meta": {
+  "title": "Yianni Mathioudakis – Co-Founder & Creative Director at DEEO",
+  "lang": "en-US",
+  "description": "Award-winning creative director crafting motion-driven brand experiences. View selected 3D, web, brand, and motion work.\n",
+  "h1": [
+   "Yianni Mathioudakis is a designer from Baltimore, Maryland."
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "DM Sans 400",
+  "DM Mono 400",
+  "PP Object Sans Regular 400",
+  "PP Object Sans Bold normal",
+  "PP Object Sans Regular normal",
+  "Inter 400",
+  "DM Sans Placeholder normal",
+  "PP Object Sans Regular Placeholder normal",
+  "PP Object Sans Bold Placeholder normal",
+  "Inter Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 10,
+  "libs": []
+ },
+ "pageHeight": 6538,
+ "mobilePageHeight": 9742,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,233 @@
+{
+ "id": "s0956",
+ "url": "https://plastic.audio/clips",
+ "capturedAt": "2026-12-11T05:48:21.148Z",
+ "finalUrl": "https://plastic.audio/clips/",
+ "tokens": {
+  "title": "Lyric video maker for Mac and Windows · Clips by Plastic",
+  "body": "rgb(10, 10, 10)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(245, 238, 0)",
+    120
+   ],
+   [
+    "rgb(168, 168, 168)",
+    116
+   ],
+   [
+    "rgb(237, 237, 237)",
+    84
+   ],
+   [
+    "rgb(10, 10, 10)",
+    30
+   ],
+   [
+    "rgba(237, 237, 237, 0.87)",
+    13
+   ],
+   [
+    "rgba(10, 10, 10, 0.6)",
+    6
+   ],
+   [
+    "rgb(230, 226, 218)",
+    2
+   ],
+   [
+    "rgb(163, 159, 152)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(245, 103, 63)",
+    68
+   ],
+   [
+    "rgba(237, 237, 237, 0.2)",
+    44
+   ],
+   [
+    "rgb(39, 39, 39)",
+    43
+   ],
+   [
+    "rgb(180, 242, 19)",
+    41
+   ],
+   [
+    "rgb(255, 255, 255)",
+    37
+   ],
+   [
+    "rgb(242, 89, 46)",
+    29
+   ],
+   [
+    "rgb(74, 86, 255)",
+    18
+   ],
+   [
+    "rgba(10, 10, 10, 0.65)",
+    15
+   ]
+  ],
+  "fonts": [
+   [
+    "Uncut Sans 400",
+    263
+   ],
+   [
+    "Anton 400",
+    62
+   ],
+   [
+    "Arimo 700",
+    58
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15.75px",
+    77
+   ],
+   [
+    "18px",
+    74
+   ],
+   [
+    "22.5px",
+    44
+   ],
+   [
+    "2.2494px",
+    30
+   ],
+   [
+    "14px",
+    14
+   ],
+   [
+    "16px",
+    14
+   ],
+   [
+    "94.2347px",
+    13
+   ],
+   [
+    "25.92px",
+    11
+   ],
+   [
+    "9.78153px",
+    10
+   ],
+   [
+    "5.7702px",
+    10
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    114
+   ],
+   [
+    "50%",
+    78
+   ],
+   [
+    "1px",
+    70
+   ],
+   [
+    "999px",
+    47
+   ],
+   [
+    "10px",
+    28
+   ],
+   [
+    "6px",
+    22
+   ],
+   [
+    "16px",
+    12
+   ],
+   [
+    "24px",
+    10
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(30, 30, 30) 0px 0px 0px 2px",
+    5
+   ],
+   [
+    "",
+    4
+   ],
+   [
+    "rgba(10, 10, 10, 0.14) 0px 0px 0px 1px inset",
+    3
+   ],
+   [
+    "rgba(242, 240, 234, 0.16) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.22) 0px 8px 24px 0px",
+    2
+   ],
+   [
+    "rgba(24, 8, 56, 0.5) 0px 48px 120px 0px, rgba(24, 8, 56, 0.35) 0px 12px 32px 0px, rgba(237, 237, 237, 0.14) 0px 0px 0px 1px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://plastic.audio/clips/fonts/uncut-sans-regular.woff2",
+   "https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:wght@500&family=Anton&family=Arimo:wght@700&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Lyric video maker for Mac and Windows · Clips by Plastic",
+  "lang": "en",
+  "description": "Lyric video maker for Mac and Windows: Clips by Plastic. The lyric video generator cuts each part of a song into a vertical clip on the beat. Free to try.",
+  "h1": [
+   "Lyric video\nmaker for Mac\nand Windows."
+  ],
+  "nav": [
+   "How it works",
+   "Pricing",
+   "Buy $99",
+   "Support",
+   "How to use",
+   "Changes",
+   "Free tools",
+   "Guides",
+   "Privacy",
+   "Terms",
+   "Refunds"
+  ]
+ },
+ "fontsLoaded": [
+  "Anton 400",
+  "Arimo 700",
+  "Uncut Sans 400",
+  "Uncut Sans 600 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 294,
+  "canvas": 0,
+  "video": 32,
+  "libs": []
+ },
+ "pageHeight": 13609,
+ "mobilePageHeight": 13641,
+ "mobileOverflowX": false
+}

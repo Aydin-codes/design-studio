@@ -1,0 +1,313 @@
+{
+ "id": "s0036",
+ "url": "https://usedropshot.com",
+ "capturedAt": "2026-12-11T05:25:09.917Z",
+ "finalUrl": "https://www.usedropshot.com/",
+ "tokens": {
+  "title": "Dropshot — Cinematic product shots & app store preview videos in your browser",
+  "body": "rgb(10, 10, 12)",
+  "cssVars": {
+   "--font-size": "16px",
+   "--background": "#fff",
+   "--foreground": "oklch(14.5% 0 0)",
+   "--card": "#fff",
+   "--card-foreground": "oklch(14.5% 0 0)",
+   "--popover": "oklch(100% 0 0)",
+   "--popover-foreground": "oklch(14.5% 0 0)",
+   "--primary": "#030213",
+   "--primary-foreground": "oklch(100% 0 0)",
+   "--secondary": "oklch(95% .0058 264.53)",
+   "--secondary-foreground": "#030213",
+   "--muted": "#ececf0",
+   "--muted-foreground": "#717182",
+   "--accent": "#e9ebef",
+   "--accent-foreground": "#030213",
+   "--destructive": "#d4183d",
+   "--destructive-foreground": "#fff",
+   "--border": "#0000001a",
+   "--input": "transparent",
+   "--input-background": "#f3f3f5",
+   "--switch-background": "#cbced4",
+   "--font-weight-medium": "500",
+   "--font-weight-normal": "400",
+   "--ring": "oklch(70.8% 0 0)",
+   "--chart-1": "oklch(64.6% .222 41.116)",
+   "--chart-2": "oklch(60% .118 184.704)",
+   "--chart-3": "oklch(39.8% .07 227.392)",
+   "--chart-4": "oklch(82.8% .189 84.429)",
+   "--chart-5": "oklch(76.9% .188 70.08)",
+   "--radius": ".625rem",
+   "--sidebar": "oklch(98.5% 0 0)",
+   "--sidebar-foreground": "oklch(14.5% 0 0)",
+   "--sidebar-primary": "#030213",
+   "--sidebar-primary-foreground": "oklch(98.5% 0 0)",
+   "--sidebar-accent": "oklch(97% 0 0)",
+   "--sidebar-accent-foreground": "oklch(20.5% 0 0)",
+   "--sidebar-border": "oklch(92.2% 0 0)",
+   "--sidebar-ring": "oklch(70.8% 0 0)",
+   "--g-accent": "#4a9eff",
+   "--g-accent-rgb": "74,158,255",
+   "--g-page": "#0a0a0c",
+   "--g-page-rgb": "10,10,12",
+   "--g-panel": "#131316f7",
+   "--g-panel-solid": "#131316",
+   "--g-surface": "#18181c",
+   "--g-elevated": "#1a1a1e",
+   "--g-input": "#1c1c20",
+   "--g-hover": "#1f1f24",
+   "--g-active": "#222228",
+   "--g-badge": "#111114",
+   "--g-divider": "#1e1e22",
+   "--g-border": "#2a2a30",
+   "--g-border-hover": "#3a3a42",
+   "--g-border-strong": "#333338",
+   "--g-text": "#c8c8cc",
+   "--g-text-bright": "#e0e0e4",
+   "--g-text-mid": "#9a9aa2",
+   "--g-text-sec": "#8e8e96",
+   "--g-text-sub": "#7a7a82",
+   "--g-text-ter": "#6e6e76",
+   "--g-text-label": "#7e7e88",
+   "--g-text-phrase": "#5a5a62",
+   "--g-text-muted": "#5c5c64",
+   "--g-text-ghost": "#4a4a52",
+   "--g-text-faint": "#3e3e46",
+   "--g-text-prefix": "#50505a",
+   "--g-panel-float": "#131316ed",
+   "--g-overlay": "#0009",
+   "--g-scrollbar": "#ffffff14",
+   "--g-scrollbar-hover": "#ffffff2e",
+   "--g-checker-a": "#555",
+   "--g-checker-b": "#3a3a42"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    49
+   ],
+   [
+    "rgba(255, 255, 255, 0.35)",
+    37
+   ],
+   [
+    "rgb(200, 200, 204)",
+    10
+   ],
+   [
+    "rgba(255, 255, 255, 0.4)",
+    9
+   ],
+   [
+    "rgba(255, 255, 255, 0.75)",
+    6
+   ],
+   [
+    "rgba(255, 255, 255, 0.85)",
+    6
+   ],
+   [
+    "rgb(142, 142, 150)",
+    4
+   ],
+   [
+    "rgb(0, 102, 255)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(17, 17, 17)",
+    8
+   ],
+   [
+    "rgb(0, 102, 255)",
+    4
+   ],
+   [
+    "rgb(0, 0, 0)",
+    3
+   ],
+   [
+    "rgba(19, 19, 22, 0.82)",
+    3
+   ],
+   [
+    "rgb(255, 255, 255)",
+    3
+   ],
+   [
+    "rgb(10, 10, 14)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.06)",
+    2
+   ],
+   [
+    "rgb(74, 158, 255)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Switzer 400",
+    98
+   ],
+   [
+    "Roboto Mono 400",
+    14
+   ],
+   [
+    "Roboto Mono 500",
+    12
+   ],
+   [
+    "Switzer 500",
+    11
+   ],
+   [
+    "Roboto Mono 600",
+    4
+   ],
+   [
+    "Switzer 600",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    49
+   ],
+   [
+    "14px",
+    18
+   ],
+   [
+    "10px",
+    17
+   ],
+   [
+    "13px",
+    11
+   ],
+   [
+    "40px",
+    8
+   ],
+   [
+    "9px",
+    8
+   ],
+   [
+    "17px",
+    8
+   ],
+   [
+    "11px",
+    4
+   ],
+   [
+    "36px",
+    4
+   ],
+   [
+    "12px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "3px",
+    81
+   ],
+   [
+    "14px",
+    11
+   ],
+   [
+    "6px",
+    9
+   ],
+   [
+    "50%",
+    4
+   ],
+   [
+    "3.35544e+07px",
+    4
+   ],
+   [
+    "10px",
+    3
+   ],
+   [
+    "100px",
+    3
+   ],
+   [
+    "999px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 102, 255, 0.18) 0px 0px 0px 3px, rgba(0, 102, 255, 0.5) 0px 8px 26px 0px, rgba(255, 255, 255, 0.22) 0px 1px 0px 0px inset",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.5) 0px 10px 40px 0px",
+    1
+   ],
+   [
+    "rgba(0, 102, 255, 0.18) 0px 0px 0px 2px, rgba(0, 102, 255, 0.5) 0px 6px 20px 0px, rgba(255, 255, 255, 0.22) 0px 1px 0px 0px inset",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.016) 0.072px -0.144px 0.8px 0px, rgba(91, 127, 255, 0.33) -1.232px 2.464px 13.2px 0px, rgba(124, 58, 237, 0.055) 0px 0px 2.4px 0px",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.314) 0px 0px 10px 0px, rgba(255, 255, 255, 0.15) 0px 0px 0px 2px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Dropshot — Cinematic product shots & app store preview videos in your browser",
+  "lang": "en",
+  "description": "Turn screenshots and screen recordings into cinematic product shots, app store previews and mockup videos. Tilt with real perspective, animate a camera path, wrap in a 3D device. 4K export. $29 one-time — no subscription.",
+  "h1": [
+   "Cinematic product shots\nin your browser."
+  ],
+  "nav": [
+   "How it works",
+   "Features",
+   "Pricing",
+   "FAQ",
+   "Compare",
+   "vs Rotato",
+   "vs Screen Studio",
+   "vs Smartmockups",
+   "vs Shots.so",
+   "See all comparisons\n→",
+   "Changelog"
+  ]
+ },
+ "fontsLoaded": [
+  "Roboto Mono 400",
+  "Roboto Mono 500",
+  "Roboto Mono 600",
+  "Switzer 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 23,
+  "canvas": 0,
+  "video": 9,
+  "libs": []
+ },
+ "pageHeight": 8628,
+ "mobilePageHeight": 10803,
+ "mobileOverflowX": false
+}

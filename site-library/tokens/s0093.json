@@ -1,0 +1,165 @@
+{
+ "id": "s0093",
+ "url": "https://offsuit.app",
+ "capturedAt": "2026-12-11T05:27:23.011Z",
+ "finalUrl": "https://offsuit.app/",
+ "tokens": {
+  "title": "Offsuit Games - Dead Simple, Deliberately Designed",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {
+   "--background": "#000",
+   "--foreground": "#fff",
+   "--gray-border": "#3f3f45",
+   "--gray-text": "#fff3",
+   "--tile-gradient-from": "#1b1b1d",
+   "--tile-gradient-to": "#161618"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    13
+   ],
+   [
+    "oklab(0.999994 0.0000455677 0.0000200868 / 0.7)",
+    11
+   ],
+   [
+    "oklab(0.999994 0.0000455677 0.0000200868 / 0.6)",
+    8
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.4)",
+    7
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.35)",
+    3
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.55)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.09)",
+    6
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.12)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Plus Jakarta Sans 500",
+    39
+   ],
+   [
+    "Plus Jakarta Sans 700",
+    2
+   ],
+   [
+    "Plus Jakarta Sans 600",
+    1
+   ],
+   [
+    "Plus Jakarta Sans 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    15
+   ],
+   [
+    "24px",
+    8
+   ],
+   [
+    "12.96px",
+    8
+   ],
+   [
+    "15px",
+    3
+   ],
+   [
+    "12px",
+    3
+   ],
+   [
+    "9.8px",
+    3
+   ],
+   [
+    "28.4464px",
+    1
+   ],
+   [
+    "63.7272px",
+    1
+   ],
+   [
+    "8.64px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "50px",
+    12
+   ],
+   [
+    "3.35544e+07px",
+    9
+   ],
+   [
+    "67.68px",
+    6
+   ],
+   [
+    "",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(255, 255, 255, 0.06) 0px 0px 0px 1px inset",
+    6
+   ],
+   [
+    "",
+    2
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Offsuit Games - Dead Simple, Deliberately Designed",
+  "lang": "en",
+  "description": "Offsuit Games builds free, modern card games — starting with Poker and Blackjack. Dead simple, deliberately designed, and nothing like the scammy apps you're used to.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Plus Jakarta Sans 400",
+  "Plus Jakarta Sans 500",
+  "Plus Jakarta Sans 600",
+  "Plus Jakarta Sans 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 2,
+  "libs": []
+ },
+ "pageHeight": 2590,
+ "mobilePageHeight": 2540,
+ "mobileOverflowX": false
+}

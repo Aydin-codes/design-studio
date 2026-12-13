@@ -1,0 +1,307 @@
+{
+ "id": "s0077",
+ "url": "https://causal.so",
+ "capturedAt": "2026-12-11T05:26:57.969Z",
+ "finalUrl": "https://causal.so/",
+ "tokens": {
+  "title": "Causal AI Canvas Workspace for Creative Projects",
+  "body": "rgb(249, 249, 249)",
+  "cssVars": {
+   "--canvas-light": "#f9f9f9",
+   "--canvas-light-clear": "#f9f9f900",
+   "--surface-light": "#eee",
+   "--ink-light": "#1a1a1a",
+   "--muted-light": "#878787",
+   "--accent-light": "#2988c1",
+   "--canvas-dark": "#060606",
+   "--canvas-dark-clear": "#06060600",
+   "--surface-dark": "#111",
+   "--ink-dark": "#e5e5e5",
+   "--muted-dark": "#8a8a8a",
+   "--accent-dark": "#4aa8dd",
+   "--palette-canvas": "var(--canvas-light)",
+   "--palette-canvas-clear": "var(--canvas-light-clear)",
+   "--palette-surface": "var(--surface-light)",
+   "--palette-ink": "var(--ink-light)",
+   "--palette-muted": "var(--muted-light)",
+   "--palette-accent": "var(--accent-light)",
+   "--duration-hover": ".15s",
+   "--duration-press": ".1s",
+   "--duration-hover-cta": ".3s",
+   "--duration-gallery-tint": ".4s",
+   "--duration-gallery-tint-out": "calc(var(--duration-gallery-tint) * .6)",
+   "--duration-disclosure": ".3s",
+   "--duration-swap": ".26s",
+   "--stagger-step-swap": "calc(var(--duration-swap) * .18)",
+   "--duration-cascade": ".48s",
+   "--stagger-cascade": "70ms",
+   "--duration-menu": ".44s",
+   "--duration-menu-exit": "calc(var(--duration-menu) * .75)",
+   "--delay-menu-content": "calc(var(--duration-menu) * .35)",
+   "--stagger-menu": "calc(var(--duration-menu) * .13)",
+   "--duration-enter": ".8s",
+   "--duration-exit": "1s",
+   "--control-sm-height": "2.25rem",
+   "--control-sm-inset": ".875rem",
+   "--nav-inset": ".5rem",
+   "--nav-fade": "1.875rem",
+   "--nav-veil": "80%",
+   "--nav-blur": "12px",
+   "--walkthrough-glass-veil": "#dedee0cc",
+   "--walkthrough-glass-blur": "40px",
+   "--walkthrough-glass-saturate": "1.4",
+   "--walkthrough-grain": "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.55'/%3E%3C/svg%3E\")",
+   "--nav-inset-x": "1rem",
+   "--nav-burger-size": "2.75rem",
+   "--nav-burger-line": "1.25rem",
+   "--nav-burger-stroke": ".125rem",
+   "--nav-burger-gap": ".375rem",
+   "--nav-burger-stage": "calc(var(--duration-disclosure) / 2)",
+   "--nav-height": "0px",
+   "--gallery-gap": ".75rem",
+   "--gallery-min-height": "22rem",
+   "--gallery-control-inset": "1.25rem",
+   "--gallery-control-gap": ".75rem",
+   "--gallery-caption-room": "calc(2 * var(--gallery-control-inset) + var(--text-body--line-height))",
+   "--widget-control-fill": "#fff"
+  },
+  "textColors": [
+   [
+    "rgb(26, 26, 26)",
+    217
+   ],
+   [
+    "rgb(135, 135, 135)",
+    140
+   ],
+   [
+    "rgb(85, 85, 85)",
+    53
+   ],
+   [
+    "rgb(71, 89, 90)",
+    7
+   ],
+   [
+    "rgb(47, 121, 125)",
+    6
+   ],
+   [
+    "rgba(255, 255, 255, 0.94)",
+    4
+   ],
+   [
+    "rgba(255, 255, 255, 0.62)",
+    4
+   ],
+   [
+    "rgb(235, 235, 236)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(238, 238, 238)",
+    112
+   ],
+   [
+    "rgb(252, 252, 252)",
+    49
+   ],
+   [
+    "rgb(26, 26, 26)",
+    25
+   ],
+   [
+    "rgb(135, 135, 135)",
+    12
+   ],
+   [
+    "rgb(249, 249, 249)",
+    11
+   ],
+   [
+    "rgb(243, 244, 246)",
+    11
+   ],
+   [
+    "rgb(37, 99, 235)",
+    6
+   ],
+   [
+    "oklab(0.217785 0.00000996143 0.00000435114 / 0.1)",
+    6
+   ]
+  ],
+  "fonts": [
+   [
+    "Manrope Variable 500",
+    154
+   ],
+   [
+    "Inter Variable 400",
+    127
+   ],
+   [
+    "Inter Variable 500",
+    83
+   ],
+   [
+    "Manrope Variable 600",
+    42
+   ],
+   [
+    "Inter Variable 350",
+    20
+   ],
+   [
+    "Inter Variable 600",
+    7
+   ],
+   [
+    "Manrope Variable 650",
+    7
+   ],
+   [
+    "-apple-system 500",
+    7
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    187
+   ],
+   [
+    "14px",
+    150
+   ],
+   [
+    "12px",
+    68
+   ],
+   [
+    "20px",
+    21
+   ],
+   [
+    "24px",
+    18
+   ],
+   [
+    "50px",
+    4
+   ],
+   [
+    "30px",
+    3
+   ],
+   [
+    "40px",
+    3
+   ],
+   [
+    "7px",
+    3
+   ],
+   [
+    "60px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "15px",
+    119
+   ],
+   [
+    "30px",
+    77
+   ],
+   [
+    "12px",
+    71
+   ],
+   [
+    "50%",
+    29
+   ],
+   [
+    "8px",
+    28
+   ],
+   [
+    "100px",
+    20
+   ],
+   [
+    "999px",
+    9
+   ],
+   [
+    "3.35544e+07px",
+    6
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.01) 0px 1px 10px 0px",
+    50
+   ],
+   [
+    "rgba(0, 0, 0, 0.01) 0px 1px 10px 0px, rgba(0, 0, 0, 0.06) 0px 4px 10px 0px",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0.04) 0px 2px 12px 0px",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0.04) 0px 2px 10px 0px",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0.14) 0px 0px 0px 0.5px inset",
+    3
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Causal AI Canvas Workspace for Creative Projects",
+  "lang": "en",
+  "description": "An infinite AI canvas for moodboards, notes, files and links. Plan visual projects in one space, with an agent that reads the whole board. Free on Mac.",
+  "h1": [
+   "AI canvas workspace\nfor your ideas."
+  ],
+  "nav": [
+   "Home",
+   "Pricing",
+   "Start for free",
+   "Home",
+   "Founders",
+   "Designers",
+   "Content creators",
+   "Canvas",
+   "Widgets",
+   "Pricing",
+   "MCP",
+   "Blog",
+   "Roadmap",
+   "Changelog"
+  ]
+ },
+ "fontsLoaded": [
+  "Manrope Variable 200 800",
+  "Inter Variable 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 12665,
+ "mobilePageHeight": 13389,
+ "mobileOverflowX": false
+}

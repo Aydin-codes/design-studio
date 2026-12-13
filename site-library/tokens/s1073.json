@@ -1,0 +1,225 @@
+{
+ "id": "s1073",
+ "url": "https://materialarchiv.ch",
+ "capturedAt": "2026-12-11T05:51:06.638Z",
+ "finalUrl": "https://materialarchiv.ch/de/?type=all",
+ "tokens": {
+  "title": "Material-Archiv",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--black": "#222",
+   "--light-black": "#444",
+   "--white": "#fff",
+   "--faded": "rgba(0,0,0,0.24)",
+   "--tile-col-count": "6",
+   "--header-height-initial": "135px",
+   "--header-height": "135px",
+   "--header-small-height": "99px",
+   "--searchbar-height": "5rem",
+   "--pill-padding": "0.5rem",
+   "--pill-height": "calc(var(--searchbar-height) - var(--pill-padding) * 2)",
+   "--pill-inner-padding": "0.71rem 2rem 0.71rem 2rem",
+   "--button-size": "calc(var(--pill-padding) * 2 + var(--pill-height))",
+   "--detailSheet-max-width": "1200px",
+   "--carpet-height--small": "110px",
+   "--carpet-header-blur": "10px",
+   "--storer-height": "0px",
+   "--landing-height": "calc(50vh - var(--searchbar-height) + var(--storer-height))",
+   "--carpet-top": "2rem",
+   "--slow": "0.5s",
+   "--fast": "0.3s",
+   "--font": "'Circular'",
+   "--font-mono": "'CircularMono'",
+   "--title-font-size": "2.3rem",
+   "--grey": "#efefef",
+   "--dark-grey": "#727272",
+   "--crawl": "0.8s",
+   "--walk": "0.4s",
+   "--run": "0.2s",
+   "--rasterboy-border-width": "1px",
+   "--rasterboy-border-color": "rgba(0,0,0,0.64)",
+   "--rasterboy-alt-color": "rgba(0,0,0,0.06)",
+   "--rasterboy-color": "rgba(0,0,0,0.72)",
+   "--rasterboy-raster-size": "4px",
+   "--rasterboy-raster-border-color": "rgba(0,0,0,0.12)",
+   "--rasterboy-offset": "3px",
+   "--rasterboy-offset-x": "var(--rasterboy-offset)",
+   "--rasterboy-offset-y": "var(--rasterboy-offset)",
+   "--title-line-height": "1.2",
+   "--title-font": "300 var(--title-font-size)/var(--title-line-height) var(--font)"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    428
+   ],
+   [
+    "rgb(0, 0, 0)",
+    56
+   ],
+   [
+    "rgb(117, 117, 117)",
+    8
+   ],
+   [
+    "rgb(255, 255, 0)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(34, 34, 34)",
+    180
+   ],
+   [
+    "rgb(255, 255, 255)",
+    28
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(68, 68, 68)",
+    2
+   ],
+   [
+    "rgb(115, 89, 153)",
+    1
+   ],
+   [
+    "rgb(255, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Circular 400",
+    310
+   ],
+   [
+    "Circular 300",
+    138
+   ],
+   [
+    "Arial 400",
+    36
+   ],
+   [
+    "Circular 700",
+    9
+   ],
+   [
+    "Circular 900",
+    4
+   ],
+   [
+    "Circular 500",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13px",
+    211
+   ],
+   [
+    "16px",
+    134
+   ],
+   [
+    "22px",
+    100
+   ],
+   [
+    "13.3333px",
+    36
+   ],
+   [
+    "12.8px",
+    9
+   ],
+   [
+    "12px",
+    7
+   ],
+   [
+    "40px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "9999px",
+    13
+   ],
+   [
+    "9999%",
+    4
+   ],
+   [
+    "20px",
+    2
+   ],
+   [
+    "0px 0px 12.8px 12.8px",
+    2
+   ],
+   [
+    "25px",
+    1
+   ],
+   [
+    "500px",
+    1
+   ],
+   [
+    "19.2px",
+    1
+   ],
+   [
+    "10px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.6) 0px 0px 18px 0px",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0.2) 0px 2px 4px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.3) 0px 0px 6px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.75) 1px -1px 15px 3px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Material-Archiv",
+  "lang": "de",
+  "description": "",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Circular 300",
+  "Circular 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 4849,
+ "mobilePageHeight": 38722,
+ "mobileOverflowX": false
+}

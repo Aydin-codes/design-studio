@@ -1,0 +1,125 @@
+{
+ "id": "s0880",
+ "url": "https://thedeepend.space",
+ "capturedAt": "2026-12-11T05:46:39.601Z",
+ "finalUrl": "https://thedeepend.space/",
+ "tokens": {
+  "title": "THE DEEP END",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--screen": "var(--vh)",
+   "--container-width": "1800px",
+   "--margin-side": "16px",
+   "--columns": "8",
+   "--column": "calc(min(100vw, var(--container-width)) / var(--columns))",
+   "--gap": "8px",
+   "--font-sans": "\"PP Neue York\", impact, sans-serif",
+   "--color-beige": "#f1f1e9",
+   "--color-black": "#171717",
+   "--ease-quart": "cubic-bezier(.165, .84, .44, 1)",
+   "--ease-quart-inout": "cubic-bezier(.76, 0, .24, 1)",
+   "--ease-cubic": "cubic-bezier(.33, 1, .68, 1)",
+   "--ease-cubic-inout": "cubic-bezier(.785, .135, .15, .86)"
+  },
+  "textColors": [
+   [
+    "rgb(241, 241, 233)",
+    12
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(4, 68, 132)",
+    2
+   ],
+   [
+    "rgb(124, 124, 124)",
+    2
+   ],
+   [
+    "rgb(234, 234, 234)",
+    1
+   ],
+   [
+    "color(srgb 0.0901961 0.0901961 0.0901961 / 0.5)",
+    1
+   ],
+   [
+    "color(srgb 0.0901961 0.0901961 0.0901961 / 0.25)",
+    1
+   ],
+   [
+    "rgb(0, 77, 147)",
+    1
+   ],
+   [
+    "",
+    1
+   ],
+   [
+    "rgb(88, 69, 42)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "PP Neue York 800",
+    11
+   ],
+   [
+    "PP Neue York 500",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "36px",
+    10
+   ],
+   [
+    "14.864px",
+    1
+   ],
+   [
+    "32px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://thedeepend.space/fonts/PPNeueYork-CondensedExtrabold.woff2"
+  ]
+ },
+ "meta": {
+  "title": "THE DEEP END",
+  "lang": "en",
+  "description": "An analog listening experience in the heart of West Hollywood. Curated by product of THE WORK.",
+  "h1": [
+   "THE\nDEEP\nEND"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "PP Neue York 800"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 10567,
+ "mobilePageHeight": 7047,
+ "mobileOverflowX": false
+}

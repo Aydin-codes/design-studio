@@ -1,0 +1,63 @@
+{
+ "id": "s0481",
+ "url": "http://ilanrubin.com",
+ "capturedAt": "2026-12-11T05:37:48.200Z",
+ "finalUrl": "https://ilanrubin.com/",
+ "tokens": {
+  "title": "Ilan Rubin Studio",
+  "body": "rgba(255, 255, 255, 0)",
+  "cssVars": {
+   "--following-width": "-400px",
+   "--following-animation-duration": "450ms"
+  },
+  "textColors": [
+   [
+    "rgb(227, 178, 182)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(0, 0, 0, 0.41)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Helvetica Neue 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "77.76px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "100%",
+    3
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Ilan Rubin Studio",
+  "lang": "en",
+  "description": "Cargo",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

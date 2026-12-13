@@ -1,0 +1,83 @@
+{
+ "id": "s0309",
+ "url": "https://www.cathydolle.com",
+ "capturedAt": "2026-12-11T05:33:24.025Z",
+ "finalUrl": "https://www.cathydolle.com/",
+ "tokens": {
+  "title": "Cathy DOLLE - Interactive Designer",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {
+   "--background": "#fcfcfc",
+   "--foreground": "#171717"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    37
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(255, 255, 255, 0.9)",
+    1
+   ],
+   [
+    "rgb(252, 252, 252)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "neuemontreal 500",
+    30
+   ],
+   [
+    "neuemontreal 400",
+    8
+   ]
+  ],
+  "fontSizes": [
+   [
+    "9.79632px",
+    38
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Cathy DOLLE - Interactive Designer",
+  "lang": "en",
+  "description": "Cathy Dolle is a designer and front-end developer who creates simple, thoughtful digital experiences with a minimalist, detail-driven approach. She enjoys shaping quiet, refined identities and occasionally shares her creative process on Twitch",
+  "h1": [
+   "CATHY DOLLE"
+  ],
+  "nav": [
+   "CATHY DOLLE",
+   "SHOP",
+   "PLAYGROUND"
+  ]
+ },
+ "fontsLoaded": [
+  "neuemontreal 400",
+  "neuemontreal 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

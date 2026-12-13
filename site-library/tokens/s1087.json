@@ -1,0 +1,130 @@
+{
+ "id": "s1087",
+ "url": "https://howmanyplants.com",
+ "capturedAt": "2026-12-11T05:51:25.832Z",
+ "finalUrl": "https://howmanyplants.com/",
+ "tokens": {
+  "title": "How Many Plants - Indoor and House Plant Resource",
+  "body": "rgb(249, 245, 241)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(34, 34, 34)",
+    30
+   ],
+   [
+    "rgb(249, 245, 241)",
+    17
+   ],
+   [
+    "rgb(2, 80, 80)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 254, 249)",
+    14
+   ],
+   [
+    "rgb(191, 179, 59)",
+    6
+   ],
+   [
+    "rgb(232, 209, 235)",
+    2
+   ],
+   [
+    "rgb(249, 245, 241)",
+    1
+   ],
+   [
+    "rgb(34, 34, 34)",
+    1
+   ],
+   [
+    "rgb(2, 80, 80)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Chromatica 400",
+    17
+   ],
+   [
+    "Hellenictypewriter 400",
+    17
+   ],
+   [
+    "Hellenictypewriter 500",
+    12
+   ],
+   [
+    "Chromatica 500",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "20px",
+    23
+   ],
+   [
+    "16px",
+    10
+   ],
+   [
+    "36px",
+    6
+   ],
+   [
+    "14px",
+    4
+   ],
+   [
+    "28px",
+    4
+   ],
+   [
+    "24px",
+    3
+   ]
+  ],
+  "radii": [],
+  "shadows": [
+   [
+    "rgb(191, 179, 59) 6px 6px 0px 0px",
+    4
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "How Many Plants - Indoor and House Plant Resource",
+  "lang": "",
+  "description": "How Many Plants is a growing plant care resource and community for ALL plant parents, seasoned enthusiasts and first-timers alike!",
+  "h1": [
+   "Plant Guides",
+   "Plant Care",
+   "The Dirt"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Chromatica 500",
+  "Chromatica 400",
+  "Hellenictypewriter 500 italic",
+  "Hellenictypewriter 500",
+  "Hellenictypewriter 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 4804,
+ "mobilePageHeight": 4420,
+ "mobileOverflowX": false
+}

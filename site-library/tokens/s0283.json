@@ -1,0 +1,215 @@
+{
+ "id": "s0283",
+ "url": "https://www.davidfiz.com",
+ "capturedAt": "2026-12-11T05:32:48.915Z",
+ "finalUrl": "https://www.davidfiz.com/",
+ "tokens": {
+  "title": "Fiz",
+  "body": "rgb(238, 238, 238)",
+  "cssVars": {
+   "--ui-size": "11.44px",
+   "--ui-track": ".04em",
+   "--ui-lh": "1.06",
+   "--ink": "#000",
+   "--ink-2": "rgba(0, 0, 0, .4)",
+   "--paper": "#fff",
+   "--paper-2": "#eee",
+   "--glass": "rgba(255, 255, 255, .7)",
+   "--glass-hi": "rgba(255, 255, 255, .5)",
+   "--seg-rim": "rgba(255, 255, 255, .7)",
+   "--seg-shadow": "rgba(0, 0, 0, .1)",
+   "--glass-line": "rgba(255, 255, 255, .45)",
+   "--glass-blur": "blur(12px)",
+   "--edge-m": "rgba(255, 255, 255, .35)",
+   "--rim": ".8",
+   "--rim-k": ".3",
+   "--fade-to": "rgba(255, 255, 255, .8)",
+   "--seg-pad": "3.52px",
+   "--rule": "rgba(0, 0, 0, .12)",
+   "--gap": "8.8px",
+   "--pad-y": "7.04px",
+   "--pad-x": "35.2px",
+   "--nav-w": "354.64px",
+   "--pp": "7.04px",
+   "--ap": "8.8px",
+   "--ag": "17.6px",
+   "--sg": "3.52px",
+   "--pill-x": "14.08px",
+   "--pill-y": "10.56px",
+   "--nudge": ".075em",
+   "--grow": "280ms cubic-bezier(.22, .8, .24, 1)",
+   "--ap-font": "-apple-system, BlinkMacSystemFont, \"SF Pro Text\", system-ui, sans-serif",
+   "--ap-material": "rgba(28, 28, 30, .72)",
+   "--ap-material-strong": "rgba(28, 28, 30, .86)",
+   "--ap-hairline": "rgba(255, 255, 255, .12)",
+   "--ap-label": "rgba(255, 255, 255, .92)",
+   "--ap-label-2": "rgba(235, 235, 245, .6)",
+   "--ap-label-3": "rgba(235, 235, 245, .3)",
+   "--ap-blue": "#0A84FF",
+   "--ap-fill": "rgba(120, 120, 128, .28)",
+   "--ap-fill-2": "rgba(120, 120, 128, .42)",
+   "--ap-shadow": "0 10px 34px rgba(0, 0, 0, .45), 0 1px 3px rgba(0, 0, 0, .35)",
+   "--ap-blur": "blur(24px) saturate(180%)"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    115
+   ],
+   [
+    "rgba(255, 255, 255, 0.92)",
+    10
+   ],
+   [
+    "rgba(0, 0, 0, 0.4)",
+    9
+   ],
+   [
+    "rgb(255, 255, 255)",
+    4
+   ],
+   [
+    "rgba(235, 235, 245, 0.6)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(10, 132, 255)",
+    4
+   ],
+   [
+    "rgba(28, 28, 30, 0.86)",
+    3
+   ],
+   [
+    "rgba(255, 255, 255, 0.7)",
+    2
+   ],
+   [
+    "rgba(120, 120, 128, 0.28)",
+    2
+   ],
+   [
+    "rgba(28, 28, 30, 0.72)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.5)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "UN11 400",
+    124
+   ],
+   [
+    "-apple-system 500",
+    14
+   ],
+   [
+    "-apple-system 400",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "11.44px",
+    124
+   ],
+   [
+    "13px",
+    15
+   ],
+   [
+    "12px",
+    2
+   ],
+   [
+    "11px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "9px",
+    11
+   ],
+   [
+    "3px",
+    4
+   ],
+   [
+    "8px",
+    3
+   ],
+   [
+    "6px",
+    2
+   ],
+   [
+    "16px 16px 0px 0px",
+    2
+   ],
+   [
+    "0px 0px 16px 16px",
+    2
+   ],
+   [
+    "14px",
+    1
+   ],
+   [
+    "999px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.45) 0px 10px 34px 0px, rgba(0, 0, 0, 0.35) 0px 1px 3px 0px",
+    3
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Fiz",
+  "lang": "en",
+  "description": "David Fiz works across identity and interaction design within the worlds of art, commerce, culture, fashion and technology. Based in London, working worldwide.",
+  "h1": [],
+  "nav": [
+   "Tom of Finland",
+   "Kunsthalle Basel",
+   "Simmonds Ltd.",
+   "QNCC",
+   "Porto Rocha",
+   "Robinhood Merch",
+   "Google Gemini",
+   "Cursor",
+   "MASP",
+   "SR_A",
+   "Arrival",
+   "Email",
+   "Instagram",
+   "Are.na"
+  ]
+ },
+ "fontsLoaded": [
+  "UN11 400 600",
+  "DS-Digital 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 49,
+  "libs": []
+ },
+ "pageHeight": 33493,
+ "mobilePageHeight": 38366,
+ "mobileOverflowX": false
+}

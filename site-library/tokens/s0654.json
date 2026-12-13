@@ -1,0 +1,89 @@
+{
+ "id": "s0654",
+ "url": "https://wholeearth.info",
+ "capturedAt": "2026-12-11T05:41:12.506Z",
+ "finalUrl": "https://wholeearth.info/",
+ "tokens": {
+  "title": "Whole Earth Index",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--background": "#000",
+   "--text": "#fff",
+   "--border-width": "1px"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    341
+   ]
+  ],
+  "backgrounds": [],
+  "fonts": [
+   [
+    "Whole Earth Modern 400",
+    330
+   ],
+   [
+    "Whole Earth Mono 400",
+    10
+   ],
+   [
+    "MLMRomanUnsl10 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "23.6px",
+    178
+   ],
+   [
+    "17.008px",
+    163
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Whole Earth Index",
+  "lang": "en",
+  "description": "Here lies a nearly-complete archive of Whole Earth publications, a series of journals and magazines descended from the Whole Earth Catalog, published by Stewart Brand and the POINT Foundation between 1968 and 2002.",
+  "h1": [
+   "Whole Earth Index",
+   "Whole Earth Index"
+  ],
+  "nav": [
+   "Whole Earth Index",
+   "Info",
+   "Support",
+   "Redux",
+   "Whole Earth Index",
+   "Info",
+   "Support",
+   "Whole Earth Redux",
+   "supporting",
+   "① Whole Earth Catalogs",
+   "② CoEvolution Quarterly",
+   "④ Whole Earth Review",
+   "⑤ Whole Earth Magazine",
+   "⑥ Special Publications"
+  ]
+ },
+ "fontsLoaded": [
+  "Whole Earth Modern 400",
+  "Whole Earth Mono 400",
+  "Whole Earth Mono 400 italic",
+  "MLMRomanUnsl10 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 17075,
+ "mobilePageHeight": 27050,
+ "mobileOverflowX": false
+}

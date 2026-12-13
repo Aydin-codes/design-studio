@@ -1,0 +1,177 @@
+{
+ "id": "s0096",
+ "url": "https://boringdice.app",
+ "capturedAt": "2026-12-11T05:27:27.519Z",
+ "finalUrl": "https://boringdice.app/",
+ "tokens": {
+  "title": "Boring Dice — Dice Roller App",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(108, 99, 84)",
+    22
+   ],
+   [
+    "rgb(17, 17, 17)",
+    10
+   ],
+   [
+    "rgb(237, 87, 36)",
+    8
+   ],
+   [
+    "rgb(87, 77, 62)",
+    6
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(101, 101, 101)",
+    1
+   ],
+   [
+    "rgb(100, 100, 100)",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.7)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(244, 238, 224)",
+    4
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(251, 250, 241)",
+    1
+   ],
+   [
+    "rgb(29, 62, 238)",
+    1
+   ],
+   [
+    "rgb(185, 229, 254)",
+    1
+   ],
+   [
+    "rgb(250, 219, 175)",
+    1
+   ],
+   [
+    "rgb(206, 234, 177)",
+    1
+   ],
+   [
+    "rgb(237, 87, 36)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 500",
+    30
+   ],
+   [
+    "Bricolage Grotesque 700",
+    17
+   ],
+   [
+    "Bricolage Grotesque 500",
+    2
+   ],
+   [
+    "Bricolage Grotesque 800",
+    1
+   ],
+   [
+    "Inter 600",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18px",
+    21
+   ],
+   [
+    "16px",
+    11
+   ],
+   [
+    "20px",
+    6
+   ],
+   [
+    "32px",
+    6
+   ],
+   [
+    "24px",
+    3
+   ],
+   [
+    "40px",
+    2
+   ],
+   [
+    "14px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "60px",
+    5
+   ],
+   [
+    "24px",
+    4
+   ],
+   [
+    "16px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Boring Dice — Dice Roller App",
+  "lang": "en-US",
+  "description": "Boring Dice is a dice roller that keeps it simple, stunning, and so random it hurts—every roll is a tactile delight.",
+  "h1": [
+   "Dice Have Never Been This Exciting"
+  ],
+  "nav": [
+   "Boring Dice",
+   "Home",
+   "Blog"
+  ]
+ },
+ "fontsLoaded": [
+  "Inter 500",
+  "Inter 600",
+  "Bricolage Grotesque 500",
+  "Bricolage Grotesque 700",
+  "Bricolage Grotesque 800",
+  "Bricolage Grotesque Fallback normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

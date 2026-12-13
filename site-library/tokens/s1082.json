@@ -1,0 +1,86 @@
+{
+ "id": "s1082",
+ "url": "https://performproduce.com",
+ "capturedAt": "2026-12-11T05:51:18.694Z",
+ "finalUrl": "https://performproduce.com/",
+ "tokens": {
+  "title": "Perform—Produce",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    677
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(255, 255, 255, 0.4)",
+    91
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(234, 234, 234)",
+    2
+   ],
+   [
+    "rgb(255, 231, 218)",
+    1
+   ],
+   [
+    "rgb(210, 171, 142)",
+    1
+   ],
+   [
+    "rgb(178, 207, 230)",
+    1
+   ],
+   [
+    "rgb(252, 247, 187)",
+    1
+   ],
+   [
+    "rgb(225, 240, 225)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "OPS Placard 400",
+    677
+   ]
+  ],
+  "fontSizes": [
+   [
+    "30px",
+    677
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Perform—Produce",
+  "lang": "en",
+  "description": "Perform — Produce is an MFA thesis by Rebecca Wilkinson at the Rhode Island School of Design. The project considers not just the product of design, but also the conditions under which it is produced.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "OPS Placard normal",
+  "OPS Placard normal italic"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 135911,
+ "mobilePageHeight": 131096,
+ "mobileOverflowX": false
+}

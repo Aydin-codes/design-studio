@@ -1,0 +1,253 @@
+{
+ "id": "s1005",
+ "url": "https://www.samara.com",
+ "capturedAt": "2026-12-11T05:49:32.111Z",
+ "finalUrl": "https://www.samara.com/",
+ "tokens": {
+  "title": "Samara - New homes and Backyard ADUs",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--color-blue": "#0096f7",
+   "--color-blue-10": "rgba(0, 150, 247, 0.1)",
+   "--color-blue-20": "rgba(0, 150, 247, 0.2)",
+   "--color-blue-white-20": "#33abf9",
+   "--color-blue-white-6": "#0f9cf7",
+   "--color-blue-black-6": "#008de8",
+   "--color-white-80": "rgba(255, 255, 255, 0.8)",
+   "--color-white-60": "rgba(255, 255, 255, 0.6)",
+   "--color-white-40": "rgba(255, 255, 255, 0.4)",
+   "--color-black-80": "rgba(0, 0, 0, 0.8)",
+   "--color-black-60": "rgba(0, 0, 0, 0.6)",
+   "--color-black-40": "rgba(0, 0, 0, 0.4)",
+   "--color-black-20": "rgba(0, 0, 0, 0.2)",
+   "--color-black-12": "rgba(0, 0, 0, 0.12)",
+   "--color-black-10": "rgba(0, 0, 0, 0.1)",
+   "--color-black-6": "rgba(0, 0, 0, 0.06)",
+   "--color-black-4": "rgba(0, 0, 0, 0.04)",
+   "--color-black-2": "rgba(0, 0, 0, 0.02)",
+   "--color-biege": "#fdfdf7",
+   "--color-biege-darker": "#f7f7f0",
+   "--color-bone-white": "#f6f7f5",
+   "--color-driftwood": "#dadad9",
+   "--color-parchment": "#d7d5cb",
+   "--color-evergreen": "#375033",
+   "--color-dark-bronze": "#2e2e2c",
+   "--color-metallic-silver": "#dadad9",
+   "--color-red": "#ff4000",
+   "--color-orange": "#ffbd00",
+   "--center-column-max-width": "1600px",
+   "--modern-grid-column-gutter": "24px",
+   "--modern-grid-column-width": "calc(\n        (100vw - 11 * var(--modern-grid-column-gutter) - var(--modern-grid-column-margin) * 2) / 12\n    )",
+   "--modern-grid-column-width-fixed-column": "calc(\n        (min(100vw, var(--center-column-max-width)) - 11 * var(--modern-grid-column-gutter) - var(--modern-grid-column-margin) * 2) / 12\n    )",
+   "--modern-grid-column-margin": "54px",
+   "--center-column-padding": "max(\n        var(--modern-grid-column-margin),\n        calc((100% - var(--center-column-max-width)) / 2 + var(--modern-grid-column-margin))\n    )",
+   "--three-sizes-h": "920",
+   "--three-sizes-v": "190"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    104
+   ],
+   [
+    "rgb(255, 255, 255)",
+    72
+   ],
+   [
+    "rgba(255, 255, 255, 0.6)",
+    42
+   ],
+   [
+    "rgba(0, 0, 0, 0.3)",
+    28
+   ],
+   [
+    "rgba(0, 0, 0, 0.6)",
+    18
+   ],
+   [
+    "rgb(0, 150, 247)",
+    10
+   ],
+   [
+    "rgba(0, 0, 0, 0.4)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(255, 255, 255, 0.9)",
+    43
+   ],
+   [
+    "rgba(0, 0, 0, 0.05)",
+    42
+   ],
+   [
+    "rgba(0, 0, 0, 0.28)",
+    42
+   ],
+   [
+    "rgba(255, 255, 255, 0.4)",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.06)",
+    2
+   ],
+   [
+    "rgb(0, 150, 247)",
+    2
+   ],
+   [
+    "rgb(247, 247, 240)",
+    1
+   ],
+   [
+    "rgb(84, 86, 87)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "regola-book 400",
+    113
+   ],
+   [
+    "regola-light 400",
+    70
+   ],
+   [
+    "regola-regular 400",
+    49
+   ],
+   [
+    "regola-book 300",
+    38
+   ],
+   [
+    "regola-regular 300",
+    10
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15px",
+    135
+   ],
+   [
+    "72px",
+    70
+   ],
+   [
+    "12px",
+    42
+   ],
+   [
+    "18px",
+    20
+   ],
+   [
+    "14px",
+    9
+   ],
+   [
+    "19px",
+    3
+   ],
+   [
+    "24px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    44
+   ],
+   [
+    "6px",
+    42
+   ],
+   [
+    "100px",
+    42
+   ],
+   [
+    "18px",
+    9
+   ],
+   [
+    "9px",
+    2
+   ],
+   [
+    "24px",
+    2
+   ],
+   [
+    "22px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.02) 0px 0px 0px 1px, rgba(0, 0, 0, 0.08) 0px 4px 12px 0px",
+    42
+   ],
+   [
+    "rgba(0, 0, 0, 0.11) 0px 0.5px 1px 0px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 2px 3px 0px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 2px 1.5px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://www.samara.com/assets/fonts/regola-book.woff2",
+   "https://www.samara.com/assets/fonts/regola-regular.woff2",
+   "https://www.samara.com/assets/fonts/regola-light.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Samara - New homes and Backyard ADUs",
+  "lang": "en",
+  "description": "Samara designs and builds homes, ADUs, and multifamily solutions.",
+  "h1": [],
+  "nav": [
+   "Models",
+   "Backyard XL 10",
+   "Backyard XL 9",
+   "Backyard XL 8",
+   "Backyard Two Bedroom",
+   "Backyard One Bedroom",
+   "Backyard Studio",
+   "Design yours",
+   "Check your property",
+   "Tour in 3D",
+   "How it works",
+   "Financing",
+   "Showrooms",
+   "FAQ"
+  ]
+ },
+ "fontsLoaded": [
+  "regola-light 400",
+  "regola-book 400",
+  "regola-regular 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

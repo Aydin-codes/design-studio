@@ -1,0 +1,122 @@
+{
+ "id": "s0406",
+ "url": "https://staffansundstrom.com",
+ "capturedAt": "2026-12-11T05:36:09.692Z",
+ "finalUrl": "https://staffansundstrom.com/",
+ "tokens": {
+  "title": "Staffan Sundström",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    276
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    122
+   ],
+   [
+    "rgb(231, 226, 220)",
+    3
+   ],
+   [
+    "rgb(140, 136, 127)",
+    2
+   ],
+   [
+    "rgb(234, 228, 214)",
+    2
+   ],
+   [
+    "rgb(225, 222, 219)",
+    1
+   ],
+   [
+    "rgb(250, 250, 250)",
+    1
+   ],
+   [
+    "rgb(244, 243, 241)",
+    1
+   ],
+   [
+    "rgb(27, 38, 60)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "sans-serif 400",
+    182
+   ],
+   [
+    "wt-kormelink 400",
+    94
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    182
+   ],
+   [
+    "17.5px",
+    62
+   ],
+   [
+    "40.32px",
+    32
+   ]
+  ],
+  "radii": [],
+  "shadows": [
+   [
+    "rgb(225, 222, 219) 0px 0px 20px 0px",
+    2
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Staffan Sundström",
+  "lang": "en",
+  "description": "Portfolio of Art Director and photographer Staffan Sundström",
+  "h1": [
+   "Staffan Sundström",
+   "Kinfolk x Fritz Hansen Vico Magistretti",
+   "Kinfolk, “The Hot Seat”"
+  ],
+  "nav": [
+   "Halleroed\nPhotography",
+   "Iittala\nPhotography",
+   "next",
+   "next",
+   "next",
+   "next",
+   "next",
+   "next",
+   "next",
+   "next",
+   "next",
+   "next",
+   "next",
+   "next"
+  ]
+ },
+ "fontsLoaded": [
+  "wt-kormelink normal italic",
+  "wt-kormelink normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

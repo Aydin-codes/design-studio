@@ -1,0 +1,194 @@
+{
+ "id": "s0195",
+ "url": "https://character.studio",
+ "capturedAt": "2026-12-11T05:30:29.006Z",
+ "finalUrl": "https://www.character.studio/",
+ "tokens": {
+  "title": "Character",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--fg-1": "#31271c",
+   "--fg-2": "#736e69",
+   "--fg-3": "#9a9895",
+   "--bg-1": "#fafafa",
+   "--bg-2": "#f6f5f3",
+   "--bg-3": "#e7e4e0",
+   "--stroke-1": "#edebe8",
+   "--btn-bg": "#000",
+   "--btn-text": "#e5e5e5",
+   "--btn-border": "#050505",
+   "--accent-sky": "#38bdf8",
+   "--accent-red": "#ef4444",
+   "--overlay-start": "#00000080",
+   "--overlay-end": "#00000059",
+   "--selection-bg": "#e9575340",
+   "--glass-fill": "#0009",
+   "--glass-border-top": "#4848484d",
+   "--glass-border-bottom": "#0003",
+   "--glass-noise-opacity": ".04"
+  },
+  "textColors": [
+   [
+    "lab(86.0787 0.541478 1.39894)",
+    32
+   ],
+   [
+    "lab(44.3039 2.88662 7.12063)",
+    28
+   ],
+   [
+    "lab(94.2 0 0)",
+    16
+   ],
+   [
+    "lab(58.2351 1.38357 3.51648)",
+    13
+   ],
+   [
+    "lab(90.72 0.0000298023 -0.0000119209)",
+    7
+   ],
+   [
+    "rgb(255, 255, 255)",
+    4
+   ],
+   [
+    "lab(91.8791 0.405103 1.04855)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(204, 204, 204, 0.15)",
+    16
+   ],
+   [
+    "lab(1.98101 0.482515 1.01737)",
+    1
+   ],
+   [
+    "rgba(204, 204, 204, 0.3)",
+    1
+   ],
+   [
+    "lab(14.1458 2.07537 5.03114)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "kmrWaldenburg 400",
+    39
+   ],
+   [
+    "kmrWaldenburgSemiCondensed 500",
+    30
+   ],
+   [
+    "martinaPlantijn 300",
+    22
+   ],
+   [
+    "kmrWaldenburg 500",
+    8
+   ],
+   [
+    "martinaPlantijn 400",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13px",
+    59
+   ],
+   [
+    "52px",
+    21
+   ],
+   [
+    "13.5px",
+    7
+   ],
+   [
+    "28px",
+    4
+   ],
+   [
+    "20px",
+    3
+   ],
+   [
+    "14px",
+    2
+   ],
+   [
+    "16px",
+    2
+   ],
+   [
+    "15px",
+    1
+   ],
+   [
+    "23px",
+    1
+   ],
+   [
+    "32px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    29
+   ],
+   [
+    "6px",
+    25
+   ],
+   [
+    "8px",
+    3
+   ],
+   [
+    "3.35544e+07px",
+    2
+   ],
+   [
+    "14px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Character",
+  "lang": "en",
+  "description": "Character is a design studio. We partner with you on the products you ship, the brand you become, and the sites you put into the world.",
+  "h1": [
+   "Lasting companies have character. We help you build yours."
+  ],
+  "nav": [
+   "Companies",
+   "About"
+  ]
+ },
+ "fontsLoaded": [
+  "martinaPlantijn normal",
+  "kmrWaldenburg 400",
+  "kmrWaldenburg 500",
+  "kmrWaldenburgSemiCondensed 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 16,
+  "canvas": 0,
+  "video": 7,
+  "libs": []
+ },
+ "pageHeight": 5574,
+ "mobilePageHeight": 5576,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,154 @@
+{
+ "id": "s1088",
+ "url": "https://www.una-europa.eu",
+ "capturedAt": "2026-12-11T05:51:29.078Z",
+ "finalUrl": "https://www.una-europa.eu/",
+ "tokens": {
+  "title": "Una Europa",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--swiper-theme-color": "#007aff",
+   "--swiper-navigation-size": "44px",
+   "--una-connect-height": "5rem"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    67
+   ],
+   [
+    "rgb(151, 151, 151)",
+    10
+   ],
+   [
+    "rgb(255, 255, 255)",
+    3
+   ],
+   [
+    "rgb(146, 146, 146)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    17
+   ],
+   [
+    "rgb(231, 160, 136)",
+    2
+   ],
+   [
+    "rgb(255, 255, 128)",
+    2
+   ],
+   [
+    "rgb(0, 90, 70)",
+    2
+   ],
+   [
+    "rgb(243, 243, 243)",
+    2
+   ],
+   [
+    "rgb(30, 30, 30)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgb(237, 204, 247)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "SansFont 400",
+    62
+   ],
+   [
+    "SerifFont 400",
+    20
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18px",
+    60
+   ],
+   [
+    "24px",
+    9
+   ],
+   [
+    "55px",
+    5
+   ],
+   [
+    "90px",
+    3
+   ],
+   [
+    "40px",
+    3
+   ],
+   [
+    "15px",
+    1
+   ],
+   [
+    "0px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    12
+   ],
+   [
+    "30px",
+    2
+   ],
+   [
+    "50px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://www.una-europa.eu/assets/dist/fonts/css/webfonts.css?v=20261130110517"
+  ]
+ },
+ "meta": {
+  "title": "Una Europa",
+  "lang": "en",
+  "description": "Una Europa is an alliance of 11 European universities. We share a new vision for the university of the future.",
+  "h1": [
+   "Una Europa is an alliance of 11 leading research-intensive European universities."
+  ],
+  "nav": [
+   "Get involved",
+   "Study",
+   "Knowledge hub",
+   "Stories",
+   "About",
+   "Get involved"
+  ]
+ },
+ "fontsLoaded": [
+  "SerifFont normal",
+  "SansFont normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 5,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 6002,
+ "mobilePageHeight": 5256,
+ "mobileOverflowX": false
+}

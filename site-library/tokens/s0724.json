@@ -1,0 +1,253 @@
+{
+ "id": "s0724",
+ "url": "https://irbystavern.com",
+ "capturedAt": "2026-12-11T05:42:53.052Z",
+ "finalUrl": "https://irbystavern.com/",
+ "tokens": {
+  "title": "Irby's Tavern – Must-Try Sports Bar in Buckhead, Atlanta",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    118
+   ],
+   [
+    "rgb(0, 0, 0)",
+    69
+   ],
+   [
+    "rgb(0, 13, 30)",
+    10
+   ],
+   [
+    "rgb(0, 20, 49)",
+    8
+   ],
+   [
+    "rgb(51, 51, 51)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.5)",
+    2
+   ],
+   [
+    "rgb(0, 120, 168)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    62
+   ],
+   [
+    "rgb(0, 0, 0)",
+    9
+   ],
+   [
+    "rgb(0, 13, 30)",
+    7
+   ],
+   [
+    "rgb(214, 214, 214)",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0.4)",
+    3
+   ],
+   [
+    "rgba(250, 250, 250, 0)",
+    2
+   ],
+   [
+    "rgb(0, 20, 49)",
+    2
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Outfit 400",
+    87
+   ],
+   [
+    "Tilt Neon 400",
+    38
+   ],
+   [
+    "Outfit 500",
+    26
+   ],
+   [
+    "Outfit 600",
+    17
+   ],
+   [
+    "Poppins 400",
+    15
+   ],
+   [
+    "Tilt Neon 600",
+    13
+   ],
+   [
+    "Tilt Neon 500",
+    8
+   ],
+   [
+    "Helvetica Neue 400",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16.8px",
+    78
+   ],
+   [
+    "18.2px",
+    21
+   ],
+   [
+    "21px",
+    20
+   ],
+   [
+    "15.4px",
+    18
+   ],
+   [
+    "14px",
+    17
+   ],
+   [
+    "18px",
+    11
+   ],
+   [
+    "56px",
+    8
+   ],
+   [
+    "42px",
+    6
+   ],
+   [
+    "29.4px",
+    5
+   ],
+   [
+    "16px",
+    5
+   ]
+  ],
+  "radii": [
+   [
+    "30px",
+    10
+   ],
+   [
+    "4px",
+    7
+   ],
+   [
+    "50%",
+    4
+   ],
+   [
+    "1px",
+    3
+   ],
+   [
+    "6px",
+    2
+   ],
+   [
+    "3px",
+    2
+   ],
+   [
+    "",
+    1
+   ],
+   [
+    "2px 2px 0px 0px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 1px 0px",
+    10
+   ],
+   [
+    "rgba(0, 0, 0, 0.5) 0px 5px 15px 0px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 4px 4px 0px",
+    1
+   ],
+   [
+    "",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.15) 0px 4px 8px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://static.spotapps.co/web/irbystavern--com/lib/font-awesome-4.7.0/css/font-awesome.min.css",
+   "https://static.spotapps.co/web/irbystavern--com/lib/icons_font/css/social_icons.css",
+   "https://static.spotapps.co/web/irbystavern--com/lib/twitter_x_font_icon/css/twitter_x.css"
+  ]
+ },
+ "meta": {
+  "title": "Irby's Tavern – Must-Try Sports Bar in Buckhead, Atlanta",
+  "lang": "en",
+  "description": "Back in the mid-1800s, Henry Irby built a tavern and grocery store at what's now the corner of Peachtree Road and East Paces Ferry. His establishment quickly became a popular watering hole for locals as well as travelers - so much so that the area became known as Irbyville. One day, according to legend, a hunter proudly hung a buck's head on a post outside of the tavern. People began using this as a landmark, telling friends to meet up at the buck's head. Ultimately, the name stuck and Buckhead was born.",
+  "h1": [
+   "Irby's Tavern - Sports Bar in Buckhead, OR",
+   "IRBY'S STORY",
+   "UNFORGETTABLE EVENTS"
+  ],
+  "nav": [
+   "Skip to main content",
+   "(404)-254-1333",
+   "irbystavern@gmail.com",
+   "MENU",
+   "DRINKS",
+   "SPECIALS",
+   "EVENTS",
+   "RESERVE",
+   "PARTIES",
+   "CATERING",
+   "JOBS",
+   "ABOUT",
+   "ORDER",
+   "Toasttab order"
+  ]
+ },
+ "fontsLoaded": [
+  "FontAwesome normal",
+  "Outfit 100 900",
+  "Tilt Neon 400",
+  "Poppins 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 6,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 5794,
+ "mobilePageHeight": 6636,
+ "mobileOverflowX": false
+}

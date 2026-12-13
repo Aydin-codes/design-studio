@@ -1,0 +1,86 @@
+{
+ "id": "s0500",
+ "url": "http://edenvidal.com",
+ "capturedAt": "2026-12-11T05:38:18.597Z",
+ "finalUrl": "https://weareunder.design/",
+ "tokens": {
+  "title": "under | high-quality, well-designed brands and products",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    45
+   ],
+   [
+    "rgb(17, 17, 17)",
+    7
+   ],
+   [
+    "rgb(0, 0, 0)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(229, 180, 226)",
+    2
+   ],
+   [
+    "rgb(0, 121, 78)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "under 300",
+    53
+   ],
+   [
+    "Noto Sans JP 300",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    54
+   ],
+   [
+    "47.9984px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "100%",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400&text=%E8%8D%89%E9%96%93%E5%BD%8C%E7%94%9F&display=swap",
+   "https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400&text=%E3%82%A2%E3%83%B3%E3%83%80%E3%83%BC&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "under | high-quality, well-designed brands and products",
+  "lang": "en",
+  "description": "the design company behind brand sprint, and tools like bicycle and rnbw. we make things, and the things that make things.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "under 100 900",
+  "Noto Sans JP 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 1,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 45176,
+ "mobilePageHeight": 42469,
+ "mobileOverflowX": false
+}

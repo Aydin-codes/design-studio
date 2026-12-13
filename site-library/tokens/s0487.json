@@ -1,0 +1,75 @@
+{
+ "id": "s0487",
+ "url": "http://lorenzoverzini.com",
+ "capturedAt": "2026-12-11T05:38:00.768Z",
+ "finalUrl": "http://lorenzoverzini.com/",
+ "tokens": {
+  "title": "Lorenzo Verzini Studio",
+  "body": "rgb(227, 224, 224)",
+  "cssVars": {
+   "--font-body": "'Cooper Lt BT', Georgia, serif",
+   "--color-bg": "#E3E0E0",
+   "--color-text": "#04102A",
+   "--color-highlight": "#E5F4C5",
+   "--text-base": "clamp(1.125rem, 0.886rem + 1.061vw, 2rem)",
+   "--leading-snug": "1.2",
+   "--spazio-paragrafo": "clamp(1.125rem, 0.75rem + 1.667vw, 2.5rem)",
+   "--margine": "clamp(1.5rem, 1.227rem + 1.212vw, 2.5rem)",
+   "--cursore-diametro": "32px",
+   "--cursore-diametro-attivo": "48px"
+  },
+  "textColors": [
+   [
+    "rgb(4, 16, 42)",
+    8
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(229, 244, 197)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Cooper Lt BT 300",
+    8
+   ]
+  ],
+  "fontSizes": [
+   [
+    "29.4544px",
+    8
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "http://lorenzoverzini.com/fonts/CooperBT-Light.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Lorenzo Verzini Studio",
+  "lang": "it",
+  "description": "",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Cooper Lt BT 300"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

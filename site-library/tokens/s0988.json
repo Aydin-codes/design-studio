@@ -1,0 +1,153 @@
+{
+ "id": "s0988",
+ "url": "https://self-seekers.com",
+ "capturedAt": "2026-12-11T05:49:08.212Z",
+ "finalUrl": "https://self-seekers.com/",
+ "tokens": {
+  "title": "Jeremy Ford | Self Seekers: The Album",
+  "body": "rgb(30, 30, 29)",
+  "cssVars": {
+   "--black": "#1E1E1D",
+   "--white": "#FFF",
+   "--offwhite": "#E0E0D8",
+   "--grey": "#4f4f4d",
+   "--red": "#93324F",
+   "--yellow": "#FFD178"
+  },
+  "textColors": [
+   [
+    "rgb(224, 224, 216)",
+    16
+   ],
+   [
+    "rgb(79, 79, 77)",
+    12
+   ],
+   [
+    "rgb(255, 255, 255)",
+    7
+   ],
+   [
+    "rgb(30, 30, 29)",
+    6
+   ],
+   [
+    "rgb(147, 50, 79)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(224, 224, 216, 0.2)",
+    6
+   ],
+   [
+    "rgb(30, 30, 29)",
+    4
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "rgb(147, 50, 79)",
+    2
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(224, 224, 216)",
+    1
+   ],
+   [
+    "rgb(255, 209, 120)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Courier Prime 400",
+    42
+   ]
+  ],
+  "fontSizes": [
+   [
+    "20px",
+    19
+   ],
+   [
+    "14px",
+    14
+   ],
+   [
+    "72px",
+    3
+   ],
+   [
+    "31.5px",
+    3
+   ],
+   [
+    "18px",
+    1
+   ],
+   [
+    "13.5px",
+    1
+   ],
+   [
+    "36px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    10
+   ],
+   [
+    "",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    2
+   ],
+   [
+    "rgba(30, 30, 29, 0.2) 0px 10px 30px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Jeremy Ford | Self Seekers: The Album",
+  "lang": "en",
+  "description": "A hip hop album from Brooklyn-based hip hop producer, Jeremy Ford",
+  "h1": [
+   "About",
+   "Lookbook",
+   "\""
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Courier Prime 400 italic",
+  "Courier Prime 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 6075,
+ "mobilePageHeight": 6631,
+ "mobileOverflowX": false
+}

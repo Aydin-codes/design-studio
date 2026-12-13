@@ -1,0 +1,214 @@
+{
+ "id": "s1165",
+ "url": "https://altis.to",
+ "capturedAt": "2026-12-11T05:53:27.985Z",
+ "finalUrl": "https://altis.to/",
+ "tokens": {
+  "title": "Altis — Real-time Satellite Tracker | 10,000+ Objects in Orbit",
+  "body": "rgb(6, 6, 12)",
+  "cssVars": {
+   "--surface": "rgba(10, 10, 18, .92)",
+   "--text": "#d8d8de",
+   "--text-muted": "#909097",
+   "--accent": "#5b8def",
+   "--ok": "#4ecb71",
+   "--warn": "#ffcc33",
+   "--error": "#ef4444",
+   "--space-half": ".25rem",
+   "--space-1": ".5rem",
+   "--space-2": "1rem",
+   "--space-3": "1.5rem",
+   "--space-4": "2rem",
+   "--radius": "6px",
+   "--t-xs": ".8rem",
+   "--t-sm": "2rem",
+   "--t-base": "1rem",
+   "--t-md": "1.133rem",
+   "--t-lg": "1.333rem",
+   "--t-xl": "1.6rem",
+   "--t-2xl": "5rem",
+   "--font-mono": "\"SF Mono\", \"Menlo\", \"Consolas\", monospace"
+  },
+  "textColors": [
+   [
+    "rgb(144, 144, 151)",
+    71
+   ],
+   [
+    "rgb(216, 216, 222)",
+    24
+   ],
+   [
+    "rgb(255, 255, 255)",
+    9
+   ],
+   [
+    "rgba(0, 0, 0, 0.75)",
+    4
+   ],
+   [
+    "rgb(0, 0, 0)",
+    4
+   ],
+   [
+    "rgb(17, 17, 17)",
+    4
+   ],
+   [
+    "rgb(158, 158, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(10, 10, 18, 0.92)",
+    9
+   ],
+   [
+    "rgb(255, 255, 255)",
+    5
+   ],
+   [
+    "rgba(255, 255, 255, 0.06)",
+    3
+   ],
+   [
+    "rgba(255, 255, 255, 0.5)",
+    1
+   ],
+   [
+    "rgba(6, 6, 12, 0.88)",
+    1
+   ],
+   [
+    "rgba(6, 6, 12, 0.8)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Geist 400",
+    69
+   ],
+   [
+    "SF Mono 400",
+    28
+   ],
+   [
+    "Geist 600",
+    7
+   ],
+   [
+    "Arial 400",
+    4
+   ],
+   [
+    "Helvetica Neue 400",
+    3
+   ],
+   [
+    "Geist 200",
+    3
+   ],
+   [
+    "Helvetica Neue 700",
+    1
+   ],
+   [
+    "Inter 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    85
+   ],
+   [
+    "13.995px",
+    15
+   ],
+   [
+    "16.005px",
+    6
+   ],
+   [
+    "15px",
+    5
+   ],
+   [
+    "24px",
+    2
+   ],
+   [
+    "28.005px",
+    1
+   ],
+   [
+    "75px",
+    1
+   ],
+   [
+    "10px",
+    1
+   ],
+   [
+    "14px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "9999px",
+    10
+   ],
+   [
+    "6px",
+    10
+   ],
+   [
+    "4px",
+    5
+   ],
+   [
+    "16px",
+    1
+   ],
+   [
+    "24px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Geist:wght@200;400;600&display=swap",
+   "https://fonts.googleapis.com/css?family=Inter&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Altis — Real-time Satellite Tracker | 10,000+ Objects in Orbit",
+  "lang": "en",
+  "description": "Track over 10,000 satellites in real time on a 3D globe. Altis visualises live orbital data from CelesTrak using custom WebGL shaders on Mapbox GL.",
+  "h1": [],
+  "nav": [
+   "About this project\n→"
+  ]
+ },
+ "fontsLoaded": [
+  "Geist 200",
+  "Geist 400",
+  "Geist 600",
+  "Inter 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 2,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

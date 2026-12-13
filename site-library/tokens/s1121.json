@@ -1,0 +1,270 @@
+{
+ "id": "s1121",
+ "url": "http://www.mrmarcelschool.com",
+ "capturedAt": "2026-12-11T05:52:17.965Z",
+ "finalUrl": "https://posso.es/",
+ "tokens": {
+  "title": "POSSO by MrMarcel • Una escuela para nuevos roles",
+  "body": "rgb(225, 225, 225)",
+  "cssVars": {
+   "--font-size-desktop": "10px",
+   "--font-size-tablet-portrait": "9px",
+   "--font-size-smartphone-portrait": "8px",
+   "--font-size-tablet-landscape": "10px",
+   "--font-size-smartphone-landscape": "8px"
+  },
+  "textColors": [
+   [
+    "rgb(42, 42, 42)",
+    360
+   ],
+   [
+    "rgba(42, 42, 42, 0.3)",
+    259
+   ],
+   [
+    "rgb(247, 200, 185)",
+    78
+   ],
+   [
+    "rgb(0, 0, 0)",
+    26
+   ],
+   [
+    "rgb(118, 118, 118)",
+    10
+   ],
+   [
+    "rgb(51, 51, 51)",
+    7
+   ],
+   [
+    "rgb(244, 184, 166)",
+    7
+   ],
+   [
+    "rgb(33, 33, 33)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(247, 200, 185)",
+    32
+   ],
+   [
+    "rgb(42, 42, 42)",
+    30
+   ],
+   [
+    "rgb(251, 230, 223)",
+    22
+   ],
+   [
+    "rgb(241, 168, 147)",
+    17
+   ],
+   [
+    "rgb(244, 244, 244)",
+    12
+   ],
+   [
+    "rgb(33, 33, 33)",
+    11
+   ],
+   [
+    "rgb(0, 0, 0)",
+    5
+   ],
+   [
+    "rgb(219, 136, 116)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "Work Sans 400",
+    614
+   ],
+   [
+    "Poppins 600",
+    52
+   ],
+   [
+    "Work Sans 600",
+    34
+   ],
+   [
+    "Poppins 400",
+    22
+   ],
+   [
+    "Work Sans 700",
+    17
+   ],
+   [
+    "Poppins 700",
+    12
+   ],
+   [
+    "Work Sans 500",
+    11
+   ],
+   [
+    "Helvetica Neue 400",
+    10
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    591
+   ],
+   [
+    "16px",
+    69
+   ],
+   [
+    "12px",
+    30
+   ],
+   [
+    "56px",
+    18
+   ],
+   [
+    "22px",
+    16
+   ],
+   [
+    "36px",
+    15
+   ],
+   [
+    "18px",
+    8
+   ],
+   [
+    "10px",
+    7
+   ],
+   [
+    "28px",
+    6
+   ],
+   [
+    "24px",
+    6
+   ]
+  ],
+  "radii": [
+   [
+    "16px",
+    349
+   ],
+   [
+    "50%",
+    20
+   ],
+   [
+    "24px",
+    12
+   ],
+   [
+    "8px",
+    7
+   ],
+   [
+    "2px",
+    4
+   ],
+   [
+    "20px",
+    3
+   ],
+   [
+    "9999px",
+    3
+   ],
+   [
+    "12px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(42, 42, 42) 0px 0px 0px 8px inset",
+    9
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 3px 5px 0px",
+    5
+   ],
+   [
+    "rgba(51, 51, 51, 0.1) 0px 0px 0px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.25) 0px 10px 30px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.5) 0px 0px 20px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://posso.es/font-server/css?family=Poppins:300,300i,400,400i,700,700i,800,800i%7CWork+Sans:300,300i,400,400i,700,700i,800,800i%7CLibre+Caslon+Text:300,300i,400,400i,700,700i,800,800i%7C&display=swap",
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "POSSO by MrMarcel • Una escuela para nuevos roles",
+  "lang": "es",
+  "description": "Una escuela para nuevos roles: de artesanos de la forma a arquitectos de la intención. Formaciones, actividades y una comunidad que eleva tu criterio profesional y tu saber hacer.",
+  "h1": [
+   "POSSO",
+   "¡Todo listo!"
+  ],
+  "nav": [
+   "About",
+   "Comunidad",
+   "Formación",
+   "In Company",
+   "Acceder"
+  ]
+ },
+ "fontsLoaded": [
+  "Font Awesome 5 Free 900",
+  "Font Awesome 5 Brands 400",
+  "Libre Caslon Text 400 italic",
+  "Libre Caslon Text 400",
+  "Libre Caslon Text 700",
+  "Poppins 300 italic",
+  "Poppins 400 italic",
+  "Poppins 700 italic",
+  "Poppins 800 italic",
+  "Poppins 300",
+  "Poppins 400",
+  "Poppins 700",
+  "Poppins 800",
+  "Work Sans 300 italic",
+  "Work Sans 400 italic",
+  "Work Sans 700 italic",
+  "Work Sans 800 italic",
+  "Work Sans 300",
+  "Work Sans 400",
+  "Work Sans 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

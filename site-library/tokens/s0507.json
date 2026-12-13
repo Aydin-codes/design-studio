@@ -1,0 +1,101 @@
+{
+ "id": "s0507",
+ "url": "https://gmaurovich.com",
+ "capturedAt": "2026-12-11T05:38:27.640Z",
+ "finalUrl": "https://gmaurovich.com/",
+ "tokens": {
+  "title": "Giorgia Maurovich",
+  "body": "rgb(247, 247, 247)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    100
+   ],
+   [
+    "rgb(147, 147, 147)",
+    18
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(219, 219, 219)",
+    2
+   ],
+   [
+    "rgb(247, 247, 247)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Denim 400",
+    59
+   ],
+   [
+    "PPW 400",
+    50
+   ],
+   [
+    "Denim 500",
+    9
+   ]
+  ],
+  "fontSizes": [
+   [
+    "25.2px",
+    50
+   ],
+   [
+    "22.378px",
+    42
+   ],
+   [
+    "10px",
+    21
+   ],
+   [
+    "46px",
+    4
+   ],
+   [
+    "72px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": [
+   "https://gmaurovich.com/assets/css/fonts/font.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Giorgia Maurovich",
+  "lang": "en",
+  "description": "",
+  "h1": [
+   "Giorgia Maurovich"
+  ],
+  "nav": [
+   "Giorgia Maurovich",
+   "Articles",
+   "Translations",
+   "Literary essays",
+   "Contacts"
+  ]
+ },
+ "fontsLoaded": [
+  "Denim 400",
+  "Denim 500",
+  "PPW 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 5991,
+ "mobilePageHeight": 6094,
+ "mobileOverflowX": false
+}

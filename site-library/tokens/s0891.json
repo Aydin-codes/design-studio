@@ -1,0 +1,130 @@
+{
+ "id": "s0891",
+ "url": "http://frontierimaginaries.org",
+ "capturedAt": "2026-12-11T05:46:52.301Z",
+ "finalUrl": "http://frontierimaginaries.org/",
+ "tokens": {
+  "title": "Frontier Imaginaries",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(39, 39, 39)",
+    645
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgb(255, 85, 24)",
+    1
+   ],
+   [
+    "rgb(0, 223, 104)",
+    1
+   ],
+   [
+    "rgb(255, 220, 80)",
+    1
+   ],
+   [
+    "rgb(198, 196, 197)",
+    1
+   ],
+   [
+    "rgb(49, 168, 247)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Swiss 400",
+    591
+   ],
+   [
+    "SwissCond 400",
+    35
+   ],
+   [
+    "SwissCondOut 400",
+    19
+   ]
+  ],
+  "fontSizes": [
+   [
+    "27px",
+    276
+   ],
+   [
+    "24px",
+    129
+   ],
+   [
+    "18px",
+    92
+   ],
+   [
+    "32px",
+    73
+   ],
+   [
+    "100px",
+    58
+   ],
+   [
+    "31px",
+    11
+   ],
+   [
+    "16px",
+    5
+   ],
+   [
+    "30px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.25) 1px -10px 13px -1px",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0.25) -10px 0px 10px 1px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Frontier Imaginaries",
+  "lang": "en",
+  "description": "",
+  "h1": [
+   "Ed. Nº1FRONTIER",
+   "Program",
+   "Venues"
+  ],
+  "nav": [
+   "Menu"
+  ]
+ },
+ "fontsLoaded": [
+  "Swiss normal",
+  "SwissCond normal",
+  "SwissCondOut normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 3995,
+ "mobilePageHeight": 4200,
+ "mobileOverflowX": false
+}

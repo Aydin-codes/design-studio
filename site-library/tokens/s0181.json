@@ -1,0 +1,165 @@
+{
+ "id": "s0181",
+ "url": "https://boc.studio",
+ "capturedAt": "2026-12-11T05:29:53.751Z",
+ "finalUrl": "https://boc.studio/",
+ "tokens": {
+  "title": "Boc.Studio — Creative brand studio in Barcelona",
+  "body": "rgb(24, 29, 33)",
+  "cssVars": {
+   "--lightningcss-light": "",
+   "--lightningcss-dark": "initial"
+  },
+  "textColors": [
+   [
+    "rgb(173, 173, 173)",
+    19
+   ],
+   [
+    "rgb(243, 243, 243)",
+    14
+   ],
+   [
+    "rgb(84, 81, 81)",
+    10
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(24, 29, 33)",
+    408
+   ],
+   [
+    "rgb(84, 81, 81)",
+    2
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "rgb(48, 48, 48)",
+    2
+   ],
+   [
+    "rgb(255, 68, 33)",
+    1
+   ],
+   [
+    "rgba(111, 111, 111, 0.2)",
+    1
+   ],
+   [
+    "lab(3.63549 -0.00000745058 0.00000298023 / 0.98)",
+    1
+   ],
+   [
+    "rgb(13, 13, 13)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "ppMori 400",
+    45
+   ],
+   [
+    "ppMori 600",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15px",
+    27
+   ],
+   [
+    "28.26px",
+    8
+   ],
+   [
+    "13px",
+    4
+   ],
+   [
+    "28.259px",
+    3
+   ],
+   [
+    "9px",
+    2
+   ],
+   [
+    "16px",
+    1
+   ],
+   [
+    "11px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    3
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "40px",
+    1
+   ],
+   [
+    "60px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.3) 0px 0.5px 1px 0px inset, rgba(0, 0, 0, 0.1) 0px -0.5px 1px 0px inset, rgba(0, 0, 0, 0.2) 0px 2px 6px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.65) 10px 4px 54px 30px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Boc.Studio — Creative brand studio in Barcelona",
+  "lang": "en",
+  "description": "A Barcelona creative brand studio. We create, refresh and boost brands through identity, creative direction, motion design and AI production.",
+  "h1": [
+   "Work"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "ppMori 400",
+  "ppMori 600"
+ ],
+ "motionHints": {
+  "runningAnimations": 12,
+  "canvas": 1,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 2267,
+ "mobilePageHeight": 2436,
+ "mobileOverflowX": false
+}

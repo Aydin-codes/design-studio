@@ -1,0 +1,199 @@
+{
+ "id": "s1259",
+ "url": "https://www.baked.design",
+ "capturedAt": "2026-12-11T05:56:21.651Z",
+ "finalUrl": "https://baked.design/",
+ "tokens": {
+  "title": "Design subscription for startups · Baked Design Studio",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--bg": "#fff",
+   "--ink": "#111",
+   "--muted": "#1119",
+   "--faint": "#1113",
+   "--hair": "#11111114",
+   "--line": "#11111180",
+   "--accent-text": "#c8186f",
+   "--danger": "#c2261b",
+   "--img-edge": "oklch(0% 0 0/.1)",
+   "--surface": "#f4f4f2",
+   "--mark": "#fff1a6",
+   "--accent": "#e8288a",
+   "--measure": "576px",
+   "--fs-s": "13px",
+   "--lh-s": "18px",
+   "--fs-m": "15px",
+   "--lh-m": "22px",
+   "--fs-l": "24px",
+   "--lh-l": "30px",
+   "--grid": "#1111110b",
+   "--gt": "264px",
+   "--gw": "calc(50% - 24px)",
+   "--band": "calc(100cqw - 48px)",
+   "--r-img": "8px",
+   "--pad": "24px",
+   "--edge": "calc((100cqw - var(--band)) / 2)",
+   "--bshift": "min(0px, calc(var(--edge) - var(--pad)))",
+   "--ui-tr": "background-color .15s ease-out, color .15s ease-out, box-shadow .15s ease-out, opacity .15s ease-out, border-color .15s ease-out, transform .15s ease-out"
+  },
+  "textColors": [
+   [
+    "rgb(17, 17, 17)",
+    95
+   ],
+   [
+    "rgba(17, 17, 17, 0.6)",
+    71
+   ],
+   [
+    "rgb(255, 255, 255)",
+    7
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(242, 242, 240)",
+    97
+   ],
+   [
+    "rgb(239, 239, 239)",
+    34
+   ],
+   [
+    "rgb(245, 245, 245)",
+    9
+   ],
+   [
+    "rgb(17, 17, 17)",
+    5
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(228, 228, 228)",
+    1
+   ],
+   [
+    "color(srgb 1 1 1 / 0.3)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 400",
+    164
+   ],
+   [
+    "ui-monospace 500",
+    7
+   ],
+   [
+    "Inter 500",
+    1
+   ],
+   [
+    "Inter 600",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13px",
+    112
+   ],
+   [
+    "15px",
+    60
+   ],
+   [
+    "20px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    101
+   ],
+   [
+    "6px",
+    47
+   ],
+   [
+    "999px",
+    4
+   ],
+   [
+    "50%",
+    2
+   ],
+   [
+    "12px",
+    1
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(17, 17, 17, 0.06) 0px 0px 0px 1px",
+    59
+   ],
+   [
+    "rgba(17, 17, 17, 0.08) 0px 0px 0px 1px",
+    3
+   ],
+   [
+    "rgba(17, 17, 17, 0.55) 0px 14px 34px -14px",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.5) 0px 0px 0px 0.5px inset, rgba(255, 255, 255, 0.9) 1.5px 1.5px 1px -1px inset, rgba(255, 255, 255, 0.35) -1px -1px 1px -0.5px inset, rgba(0, 0, 0, 0.08) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.28) 0px 8px 24px -10px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://baked.design/fonts/inter-latin.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Design subscription for startups · Baked Design Studio",
+  "lang": "en",
+  "description": "A design subscription for startups: brand identity, product design, websites, web apps and launch videos. Send a request in Slack, ready to review in days.",
+  "h1": [
+   "A design subscription for startups"
+  ],
+  "nav": [
+   "baked.design",
+   "case studies",
+   "services",
+   "pricing",
+   "clients",
+   "about",
+   "Case study\n$5.3M seed",
+   "Case study\n212 backed",
+   "Case study\n$1.5M seed",
+   "Case study\n$50M+ fund",
+   "OpenTag\nCase study",
+   "case studies",
+   "services",
+   "pricing"
+  ]
+ },
+ "fontsLoaded": [
+  "Inter 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 46,
+  "libs": []
+ },
+ "pageHeight": 13019,
+ "mobilePageHeight": 13490,
+ "mobileOverflowX": false
+}

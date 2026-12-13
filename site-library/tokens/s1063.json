@@ -1,0 +1,253 @@
+{
+ "id": "s1063",
+ "url": "http://mdd.eu/en",
+ "capturedAt": "2026-12-11T05:50:50.567Z",
+ "finalUrl": "https://mdd.eu/en/",
+ "tokens": {
+  "title": "Modern Office Furniture - Office Furniture Manufacturer | .mdd",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--mdd-font": "\"apercu-pro\", system-ui, sans-serif",
+   "--mdd-c-text": "#000",
+   "--mdd-c-text-2": "#6b6b6b",
+   "--mdd-c-bg": "#fff",
+   "--mdd-c-surface": "#f3f3f3",
+   "--mdd-c-mega": "#f2f2f2",
+   "--mdd-c-search": "#f5f5f5",
+   "--mdd-c-line": "#e6e6e6",
+   "--mdd-c-line-card": "#dcdcdc",
+   "--mdd-c-control-border": "#d9d9d9",
+   "--mdd-c-chevron-off": "#8a8a8a",
+   "--mdd-c-badge": "#f0f0f0",
+   "--mdd-c-footer-bg": "#141414",
+   "--mdd-c-footer-text": "#fff",
+   "--mdd-c-footer-text-2": "#a3a3a3",
+   "--mdd-c-footer-line": "#3a3a3a",
+   "--mdd-r-pill": "999px",
+   "--mdd-r-surface": "12px",
+   "--mdd-r-small": "8px",
+   "--mdd-container": "1600px",
+   "--mdd-side-pad": "28px",
+   "--mdd-ease-out": "cubic-bezier(.2, .7, .2, 1)",
+   "--mdd-t-underline": ".25s",
+   "--mdd-t-fast": ".15s",
+   "--mdd-t-tabs": ".4s",
+   "--mdd-t-text-out": ".2s",
+   "--mdd-t-text-in": ".5s",
+   "--mdd-t-photo": ".7s",
+   "--mdd-t-drawer": ".45s"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    210
+   ],
+   [
+    "rgb(255, 255, 255)",
+    73
+   ],
+   [
+    "rgb(117, 117, 117)",
+    50
+   ],
+   [
+    "rgb(163, 163, 163)",
+    12
+   ],
+   [
+    "rgb(107, 107, 107)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    46
+   ],
+   [
+    "rgb(0, 0, 0)",
+    18
+   ],
+   [
+    "rgb(204, 204, 204)",
+    18
+   ],
+   [
+    "rgb(245, 245, 245)",
+    16
+   ],
+   [
+    "rgb(243, 243, 243)",
+    13
+   ],
+   [
+    "rgba(0, 0, 0, 0.25)",
+    12
+   ],
+   [
+    "rgb(229, 229, 229)",
+    8
+   ],
+   [
+    "",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "apercu 400",
+    259
+   ],
+   [
+    "apercu-pro 400",
+    62
+   ],
+   [
+    "apercu 600",
+    19
+   ],
+   [
+    "apercu-pro 500",
+    6
+   ],
+   [
+    "apercu-pro 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    143
+   ],
+   [
+    "18px",
+    64
+   ],
+   [
+    "16px",
+    59
+   ],
+   [
+    "12px",
+    31
+   ],
+   [
+    "24px",
+    29
+   ],
+   [
+    "36px",
+    14
+   ],
+   [
+    "60px",
+    2
+   ],
+   [
+    "48px",
+    2
+   ],
+   [
+    "67.68px",
+    1
+   ],
+   [
+    "17px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    147
+   ],
+   [
+    "9999px",
+    45
+   ],
+   [
+    "16px",
+    8
+   ],
+   [
+    "999px",
+    3
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "8px",
+    2
+   ],
+   [
+    "6px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.07) 0px 2px 16.6px 0px",
+    7
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    4
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.25) 0px 25px 50px -12px",
+    1
+   ],
+   [
+    "rgb(0, 0, 0) 0px -2px 0px 0px inset, rgb(0, 0, 0) 0px 3px 0px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Modern Office Furniture - Office Furniture Manufacturer | .mdd",
+  "lang": "en",
+  "description": "From design to implementation, .mdd is an innovative partner in the field of office and contract furniture for offices, hotels, restaurants, and residential interiors.",
+  "h1": [
+   "Spaces made better"
+  ],
+  "nav": [
+   "Products",
+   "Collections",
+   "CustomerProjects",
+   "For Architects",
+   "B2B",
+   "About Us",
+   "Contact",
+   "Outdoor",
+   "Outdoor seating",
+   "Outdoor tables",
+   "See all outdoor",
+   "Seating",
+   "Office chairs",
+   "Meeting chairs"
+  ]
+ },
+ "fontsLoaded": [
+  "Apercu 500",
+  "Apercu 700",
+  "apercu-pro 400",
+  "apercu-pro 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 13,
+  "canvas": 0,
+  "video": 2,
+  "libs": []
+ },
+ "pageHeight": 10720,
+ "mobilePageHeight": 9203,
+ "mobileOverflowX": false
+}

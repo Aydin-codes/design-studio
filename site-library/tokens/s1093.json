@@ -1,0 +1,206 @@
+{
+ "id": "s1093",
+ "url": "https://www.cellag.org",
+ "capturedAt": "2026-12-11T05:51:41.889Z",
+ "finalUrl": "https://fromfauna.org/",
+ "tokens": {
+  "title": "From Fauna",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--wp-block-synced-color": "#7a00df",
+   "--wp-block-synced-color--rgb": "122,0,223",
+   "--wp-bound-block-color": "var(--wp-block-synced-color)",
+   "--wp-editor-canvas-background": "#ddd",
+   "--wp-admin-theme-color": "#007cba",
+   "--wp-admin-theme-color--rgb": "0,124,186",
+   "--wp-admin-theme-color-darker-10": "#006ba1",
+   "--wp-admin-theme-color-darker-10--rgb": "0,107,160.5",
+   "--wp-admin-theme-color-darker-20": "#005a87",
+   "--wp-admin-theme-color-darker-20--rgb": "0,90,135",
+   "--wp-admin-border-width-focus": "2px",
+   "--wp--preset--font-size--normal": "16px",
+   "--wp--preset--font-size--huge": "42px"
+  },
+  "textColors": [
+   [
+    "rgb(19, 15, 75)",
+    186
+   ],
+   [
+    "rgb(255, 255, 255)",
+    65
+   ],
+   [
+    "rgb(190, 190, 190)",
+    22
+   ],
+   [
+    "rgb(189, 144, 91)",
+    15
+   ],
+   [
+    "rgb(86, 86, 86)",
+    7
+   ],
+   [
+    "rgb(35, 42, 142)",
+    3
+   ],
+   [
+    "rgb(174, 171, 168)",
+    2
+   ],
+   [
+    "rgb(184, 186, 190)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    18
+   ],
+   [
+    "rgb(248, 243, 240)",
+    15
+   ],
+   [
+    "rgba(0, 0, 0, 0.1)",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.3)",
+    1
+   ],
+   [
+    "rgb(238, 226, 208)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "SuisseIntl 300",
+    169
+   ],
+   [
+    "SuisseIntl 550",
+    96
+   ],
+   [
+    "SuisseIntl 600",
+    17
+   ],
+   [
+    "SuisseIntl 700",
+    16
+   ],
+   [
+    "SuisseIntl 500",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "70px",
+    94
+   ],
+   [
+    "42px",
+    46
+   ],
+   [
+    "20px",
+    37
+   ],
+   [
+    "10px",
+    21
+   ],
+   [
+    "40px",
+    18
+   ],
+   [
+    "60px",
+    16
+   ],
+   [
+    "18px",
+    16
+   ],
+   [
+    "30px",
+    15
+   ],
+   [
+    "17px",
+    12
+   ],
+   [
+    "25px",
+    7
+   ]
+  ],
+  "radii": [
+   [
+    "25px",
+    10
+   ],
+   [
+    "19px",
+    5
+   ],
+   [
+    "33px",
+    1
+   ],
+   [
+    "24px",
+    1
+   ],
+   [
+    "50%",
+    1
+   ],
+   [
+    "100% 50% 0px 0px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "From Fauna",
+  "lang": "en",
+  "description": "Spreading awareness on cultivated meat, or real meat made from farming animal cells instead of animals",
+  "h1": [],
+  "nav": [
+   "Home",
+   "Work",
+   "Team",
+   "Faq",
+   "Contact",
+   "Press",
+   "DONATE",
+   "STORE",
+   "JOIN US"
+  ]
+ },
+ "fontsLoaded": [
+  "SuisseIntl 300",
+  "SuisseIntl 500",
+  "SuisseIntl 550",
+  "SuisseIntl 600",
+  "SuisseIntl 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 3,
+  "canvas": 4,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,262 @@
+{
+ "id": "s0289",
+ "url": "https://creativeatishay.in",
+ "capturedAt": "2026-12-11T05:32:58.928Z",
+ "finalUrl": "https://www.creativeatishay.in/",
+ "tokens": {
+  "title": "Atishay Tuli | Design Engineer & Frontend Developer",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--line-height": "1.6",
+   "--font-primary": "\"Hanken Grotesk\", -apple-system, BlinkMacSystemFont, system-ui,\n    sans-serif",
+   "--grey1": "#111",
+   "--grey2": "#555",
+   "--grey3": "#6e6e6e",
+   "--wash1": "#e5e5e5",
+   "--wash2": "#f2f2f2",
+   "--body-bg": "#fff",
+   "--body-color": "#111",
+   "--border": "#e5e5e5",
+   "--border-rule": "#e5e5e5",
+   "--selection-color": "#111",
+   "--selection-bg": "#e5e5e5",
+   "--focus-color": "rgba(0, 0, 0, 0.5)",
+   "--color-gray-1200": "#111",
+   "--color-gray-1000": "#555",
+   "--color-gray-900": "#6e6e6e",
+   "--color-text-paragraph": "#555",
+   "--accent": "#3b5bff"
+  },
+  "textColors": [
+   [
+    "rgb(85, 85, 85)",
+    238
+   ],
+   [
+    "rgb(17, 17, 17)",
+    178
+   ],
+   [
+    "rgb(110, 110, 110)",
+    64
+   ],
+   [
+    "rgb(59, 91, 255)",
+    43
+   ],
+   [
+    "rgb(255, 255, 255)",
+    14
+   ],
+   [
+    "rgb(43, 43, 49)",
+    3
+   ],
+   [
+    "color(srgb 0.567059 0.278039 0.077451)",
+    3
+   ],
+   [
+    "color(srgb 0.157255 0.310392 0.560588)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(236, 238, 243)",
+    320
+   ],
+   [
+    "color(srgb 0.971451 0.971451 0.971451)",
+    143
+   ],
+   [
+    "rgb(255, 255, 255)",
+    135
+   ],
+   [
+    "color(srgb 0.717255 0.760392 0.967059)",
+    43
+   ],
+   [
+    "rgb(0, 0, 0)",
+    33
+   ],
+   [
+    "rgb(59, 91, 255)",
+    16
+   ],
+   [
+    "rgb(240, 241, 243)",
+    10
+   ],
+   [
+    "rgb(250, 250, 250)",
+    7
+   ]
+  ],
+  "fonts": [
+   [
+    "Hanken Grotesk 400",
+    343
+   ],
+   [
+    "Hanken Grotesk 600",
+    106
+   ],
+   [
+    "JetBrains Mono 500",
+    40
+   ],
+   [
+    "Hanken Grotesk 500",
+    27
+   ],
+   [
+    "JetBrains Mono 400",
+    13
+   ],
+   [
+    "Bricolage Grotesque 700",
+    7
+   ],
+   [
+    "Bricolage Grotesque 800",
+    7
+   ],
+   [
+    "Hanken Grotesk 700",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "11px",
+    138
+   ],
+   [
+    "14px",
+    112
+   ],
+   [
+    "13.5px",
+    85
+   ],
+   [
+    "15.5px",
+    55
+   ],
+   [
+    "13px",
+    41
+   ],
+   [
+    "11.5px",
+    19
+   ],
+   [
+    "12px",
+    15
+   ],
+   [
+    "10px",
+    14
+   ],
+   [
+    "17px",
+    13
+   ],
+   [
+    "15px",
+    12
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    376
+   ],
+   [
+    "999px",
+    153
+   ],
+   [
+    "10px",
+    86
+   ],
+   [
+    "16px",
+    61
+   ],
+   [
+    "12px",
+    18
+   ],
+   [
+    "8px",
+    16
+   ],
+   [
+    "1px",
+    12
+   ],
+   [
+    "50%",
+    9
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.07) 0px 0px 0px 1px, rgba(0, 0, 0, 0.04) 0px 2px 5px 0px",
+    28
+   ],
+   [
+    "rgba(255, 255, 255, 0.7) 0px 0px 0px 1px inset, rgba(15, 25, 60, 0.45) 0px 18px 40px -12px",
+    5
+   ],
+   [
+    "rgba(20, 20, 40, 0.08) 0px -1px 3px 0px",
+    5
+   ],
+   [
+    "rgba(20, 20, 40, 0.06) 0px 0px 0px 1px",
+    3
+   ],
+   [
+    "rgba(20, 20, 40, 0.35) 0px 6px 12px -6px",
+    3
+   ]
+  ],
+  "fontLinks": [
+   "https://www.creativeatishay.in/fonts/hanken-grotesk-400.woff2",
+   "https://www.creativeatishay.in/fonts/bricolage-grotesque-400_800.woff2",
+   "https://www.creativeatishay.in/styles/fonts.css"
+  ]
+ },
+ "meta": {
+  "title": "Atishay Tuli | Design Engineer & Frontend Developer",
+  "lang": "en",
+  "description": "Atishay Tuli is a design engineer and frontend developer in India who designs in Figma, builds with React and Next.js, and creates animated web experiences with GSAP.",
+  "h1": [
+   "Atishay Tuli, Design Engineer",
+   "Atishay Tuli"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Bricolage Grotesque 400 800",
+  "Hanken Grotesk 400 600",
+  "JetBrains Mono 400 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 90,
+  "canvas": 1,
+  "video": 11,
+  "libs": [
+   "Lenis"
+  ]
+ },
+ "pageHeight": 4458,
+ "mobilePageHeight": 4945,
+ "mobileOverflowX": false
+}

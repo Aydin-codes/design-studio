@@ -1,0 +1,160 @@
+{
+ "id": "s0473",
+ "url": "https://hackie-techie.com",
+ "capturedAt": "2026-12-11T05:37:38.652Z",
+ "finalUrl": "https://hackie-techie.com/",
+ "tokens": {
+  "title": "",
+  "body": "rgb(9, 10, 11)",
+  "cssVars": {
+   "--win98-desktop": "180 100% 25%",
+   "--win98-gray": "0 0% 75%",
+   "--win98-window": "0 0% 75%",
+   "--win98-titlebar": "240 100% 25%",
+   "--win98-titlebar-text": "0 0% 100%",
+   "--win98-taskbar": "240 1% 75%",
+   "--win98-highlight": "240 100% 50%",
+   "--win98-shadow": "0 0% 20%",
+   "--win98-light": "0 0% 100%",
+   "--win98-text": "0 0% 0%",
+   "--win98-button-face": "0 0% 75%",
+   "--win98-button-shadow": "0 0% 50%",
+   "--win98-button-light": "0 0% 100%",
+   "--terminal-bg": "210 11% 4%",
+   "--terminal-surface": "210 11% 8%",
+   "--terminal-border": "210 11% 15%",
+   "--terminal-green": "120 100% 50%",
+   "--terminal-green-bright": "120 100% 75%",
+   "--terminal-green-dim": "120 50% 40%",
+   "--terminal-cyan": "180 100% 50%",
+   "--terminal-cyan-bright": "180 100% 75%",
+   "--terminal-yellow": "60 100% 60%",
+   "--terminal-red": "0 100% 60%",
+   "--terminal-white": "0 0% 90%",
+   "--terminal-gray": "0 0% 60%",
+   "--terminal-dark-gray": "0 0% 30%",
+   "--background": "var(--terminal-bg)",
+   "--foreground": "var(--terminal-green)",
+   "--card": "var(--terminal-surface)",
+   "--card-foreground": "var(--terminal-green)",
+   "--popover": "var(--terminal-surface)",
+   "--popover-foreground": "var(--terminal-green)",
+   "--primary": "var(--terminal-green)",
+   "--primary-foreground": "var(--terminal-bg)",
+   "--secondary": "var(--terminal-surface)",
+   "--secondary-foreground": "var(--terminal-green)",
+   "--muted": "var(--terminal-border)",
+   "--muted-foreground": "var(--terminal-gray)",
+   "--accent": "var(--terminal-cyan)",
+   "--accent-foreground": "var(--terminal-bg)",
+   "--destructive": "var(--terminal-red)",
+   "--destructive-foreground": "var(--terminal-white)",
+   "--border": "var(--terminal-border)",
+   "--input": "var(--terminal-border)",
+   "--ring": "var(--terminal-green)",
+   "--radius": "0rem",
+   "--glow-green": "0 0 10px hsl(var(--terminal-green) / .5)",
+   "--glow-cyan": "0 0 10px hsl(var(--terminal-cyan) / .5)",
+   "--text-glow": "0 0 5px hsl(var(--terminal-green) / .3)"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    14
+   ],
+   [
+    "rgb(255, 255, 255)",
+    7
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(191, 191, 191)",
+    6
+   ],
+   [
+    "rgb(255, 255, 255)",
+    5
+   ],
+   [
+    "rgb(0, 128, 128)",
+    1
+   ],
+   [
+    "rgb(191, 191, 192)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "JetBrains Mono 400",
+    9
+   ],
+   [
+    "Tahoma 400",
+    8
+   ],
+   [
+    "JetBrains Mono 700",
+    3
+   ],
+   [
+    "Courier New 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "11px",
+    8
+   ],
+   [
+    "12px",
+    6
+   ],
+   [
+    "14px",
+    4
+   ],
+   [
+    "16px",
+    2
+   ],
+   [
+    "13px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    10
+   ],
+   [
+    "0px 0px 2px 2px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "",
+  "lang": "",
+  "description": "",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "JetBrains Mono 100 800"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

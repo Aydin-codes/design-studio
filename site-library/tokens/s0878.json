@@ -1,0 +1,95 @@
+{
+ "id": "s0878",
+ "url": "http://bond.backerkit.com",
+ "capturedAt": "2026-12-11T05:46:37.491Z",
+ "finalUrl": "https://bond.backerkit.com/",
+ "tokens": {
+  "title": "Bond · March 9th & 10th, 2018 · San Francisco, CA",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 238)",
+    86
+   ],
+   [
+    "rgb(0, 0, 0)",
+    64
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(240, 240, 240)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Times New Roman 400",
+    102
+   ],
+   [
+    "Times New Roman 700",
+    47
+   ],
+   [
+    "Arial 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    106
+   ],
+   [
+    "18.72px",
+    37
+   ],
+   [
+    "24px",
+    5
+   ],
+   [
+    "32px",
+    1
+   ],
+   [
+    "13.3333px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Bond · March 9th & 10th, 2018 · San Francisco, CA",
+  "lang": "en",
+  "description": "Bond is a new, intimate conference that examines how creators make a living through the internet, focussing on those building a career using crowdfunding and community patronage.",
+  "h1": [
+   "Bond"
+  ],
+  "nav": [
+   "Bond",
+   "Conference",
+   "Office Hours",
+   "Schedule",
+   "Register"
+  ]
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 5496,
+ "mobilePageHeight": 5676,
+ "mobileOverflowX": false
+}

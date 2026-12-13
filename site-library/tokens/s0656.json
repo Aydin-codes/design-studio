@@ -1,0 +1,246 @@
+{
+ "id": "s0656",
+ "url": "https://moxietheatre.com",
+ "capturedAt": "2026-12-11T05:41:16.224Z",
+ "finalUrl": "https://www.moxietheatre.com/",
+ "tokens": {
+  "title": "MOXIE Theatre",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--color-page": "#a2a2ff",
+   "--color-footer": "#4e5ed1",
+   "--color-black": "#000",
+   "--color-gray": "rgba(129, 129, 129, 1)",
+   "--color-white": "#fff",
+   "--font-sans": "\"Taurus Grotesk\", system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+   "--content-max": "83rem",
+   "--accent-purple": "#704396",
+   "--accent-blue": "#76b5c5",
+   "--accent-green": "#1e7145",
+   "--accent-olive": "#8e8e38",
+   "--accent-orange": "#e67e22",
+   "--accent-maroon": "#7b241c",
+   "--accent-red": "#d1432a",
+   "--easing": "cubic-bezier(0.25, 0.9, 0.5, 1)",
+   "--transition-duration-short": "0.1s",
+   "--transition-duration": "0.35s",
+   "--transition-duration-long": "0.6s",
+   "--transition-easing": "var(--easing)",
+   "--menu-stagger-start": "0.1s",
+   "--menu-stagger-step": "0.045s",
+   "--scrollbar-thumb": "var(--color-footer)",
+   "--scrollbar-track": "oklch(from var(--color-page) calc(l - 0.1) c h)",
+   "--scrollbar-width": "0px",
+   "--screen-width": "calc(100vw - var(--scrollbar-width))",
+   "--wrapper-padding": "calc(56 / 16 * 1rem)",
+   "--site-gutter": "calc(16 / 16 * 1rem)",
+   "--gutter": "var(--site-gutter)",
+   "--grid-gap": "calc(16 / 16 * 1rem)",
+   "--site-gutter-slim": "calc(16 / 16 * 1rem)",
+   "--header-height": "calc(74 / 16 * 1rem)",
+   "--rule-thick": "3px",
+   "--rule-thin": "1px",
+   "--scroll-align": "MAX(calc((var(--screen-width) - var(--content-max)) / 2), var(--site-gutter, var(--gutter)))"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    62
+   ],
+   [
+    "rgba(0, 0, 0, 0.5)",
+    7
+   ],
+   [
+    "rgb(255, 255, 255)",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0.8)",
+    4
+   ],
+   [
+    "rgb(245, 70, 59)",
+    2
+   ],
+   [
+    "rgb(238, 170, 166)",
+    1
+   ],
+   [
+    "rgb(93, 42, 62)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "color(srgb 0.858667 0.613333 0.598902)",
+    4
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(112, 67, 150)",
+    1
+   ],
+   [
+    "rgb(118, 181, 197)",
+    1
+   ],
+   [
+    "rgb(123, 36, 28)",
+    1
+   ],
+   [
+    "rgb(30, 113, 69)",
+    1
+   ],
+   [
+    "rgb(142, 142, 56)",
+    1
+   ],
+   [
+    "rgb(230, 126, 34)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Taurus Grotesk 700",
+    29
+   ],
+   [
+    "Taurus Grotesk 800",
+    15
+   ],
+   [
+    "Taurus Grotesk 400",
+    12
+   ],
+   [
+    "Taurus Grotesk 500",
+    11
+   ],
+   [
+    "Grexian 400",
+    9
+   ],
+   [
+    "Taurus Grotesk 900",
+    4
+   ],
+   [
+    "Taurus Grotesk 600",
+    2
+   ],
+   [
+    "Grexian Mixed Shaded 1 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "24px",
+    21
+   ],
+   [
+    "32px",
+    19
+   ],
+   [
+    "18px",
+    11
+   ],
+   [
+    "16px",
+    10
+   ],
+   [
+    "14px",
+    9
+   ],
+   [
+    "58px",
+    6
+   ],
+   [
+    "50px",
+    3
+   ],
+   [
+    "72px",
+    3
+   ],
+   [
+    "226.6px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "3px",
+    5
+   ],
+   [
+    "8px",
+    1
+   ],
+   [
+    "5px",
+    1
+   ],
+   [
+    "10px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.1) 0px 1px 2px 0px inset",
+    4
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "MOXIE Theatre",
+  "lang": "en",
+  "description": "Bold plays written by women+ are staged at this intimate, nonprofit performance venue.",
+  "h1": [],
+  "nav": [
+   "Shows & Tickets",
+   "Visiting",
+   "About Us",
+   "Support Us",
+   "Donate",
+   "Shows & Tickets",
+   "Visiting",
+   "About Us",
+   "Support Us",
+   "Donate",
+   "Instagram",
+   "Facebook",
+   "YouTube",
+   "X"
+  ]
+ },
+ "fontsLoaded": [
+  "Grexian 400",
+  "Grexian Mixed Shaded 1 400",
+  "Taurus Grotesk 400",
+  "Taurus Grotesk 500",
+  "Taurus Grotesk 800",
+  "Taurus Grotesk 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 6504,
+ "mobilePageHeight": 6321,
+ "mobileOverflowX": false
+}

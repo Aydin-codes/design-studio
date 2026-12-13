@@ -1,0 +1,255 @@
+{
+ "id": "s0519",
+ "url": "https://www.victorialavine.com",
+ "capturedAt": "2026-12-11T05:38:42.933Z",
+ "finalUrl": "https://www.victorialavine.com/",
+ "tokens": {
+  "title": "Victoria Lavine | Internationally Bestselling Romance Author",
+  "body": "rgb(255, 235, 241)",
+  "cssVars": {
+   "--purple": "#9e8ce5",
+   "--peach": "#f1ac8d",
+   "--cream": "#f4e2d2",
+   "--plum": "#723158",
+   "--pink": "#f280a3",
+   "--red": "#f73a5a",
+   "--radius": ".75rem",
+   "--background": "#ffebf1",
+   "--background-secondary": "#fcd6e1",
+   "--foreground": "#460f4c",
+   "--card": "#fff",
+   "--card-foreground": "#723158",
+   "--popover": "#fff",
+   "--popover-foreground": "#723158",
+   "--primary": "#a423b2",
+   "--primary-foreground": "#fff",
+   "--secondary": "#f4e2d2",
+   "--secondary-foreground": "#723158",
+   "--muted": "#f4e2d2",
+   "--muted-foreground": "#8b5a6e",
+   "--accent": "#f280a3",
+   "--accent-foreground": "#fff",
+   "--destructive": "#e53e3e",
+   "--border": "#e8d5c9",
+   "--input": "#e8d5c9",
+   "--ring": "#a423b2"
+  },
+  "textColors": [
+   [
+    "rgb(70, 15, 76)",
+    437
+   ],
+   [
+    "oklab(0.293851 0.0929218 -0.0684301 / 0.7)",
+    27
+   ],
+   [
+    "rgb(247, 58, 90)",
+    9
+   ],
+   [
+    "rgb(255, 255, 255)",
+    4
+   ],
+   [
+    "rgb(242, 128, 163)",
+    3
+   ],
+   [
+    "rgb(164, 35, 178)",
+    2
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.5)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    10
+   ],
+   [
+    "lab(41.4747 63.2667 -47.4703 / 0.2)",
+    4
+   ],
+   [
+    "lab(67.6138 47.2829 2.23447 / 0.2)",
+    4
+   ],
+   [
+    "lab(76.5336 23.3493 26.567 / 0.3)",
+    3
+   ],
+   [
+    "rgb(255, 235, 241)",
+    2
+   ],
+   [
+    "lab(87.4504 19.6 -6.46662)",
+    2
+   ],
+   [
+    "rgb(244, 226, 210)",
+    2
+   ],
+   [
+    "rgb(164, 35, 178)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "newKansasLightItalic 400",
+    301
+   ],
+   [
+    "newKansasSwash 400",
+    123
+   ],
+   [
+    "Courier Prime 400",
+    29
+   ],
+   [
+    "newKansas 500",
+    12
+   ],
+   [
+    "moontime 400",
+    8
+   ],
+   [
+    "Courier Prime 500",
+    8
+   ],
+   [
+    "Courier Prime 700",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "36px",
+    400
+   ],
+   [
+    "16px",
+    21
+   ],
+   [
+    "14px",
+    17
+   ],
+   [
+    "96px",
+    13
+   ],
+   [
+    "60px",
+    11
+   ],
+   [
+    "24px",
+    8
+   ],
+   [
+    "12px",
+    4
+   ],
+   [
+    "20px",
+    3
+   ],
+   [
+    "30px",
+    3
+   ],
+   [
+    "48px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    8
+   ],
+   [
+    "16px",
+    3
+   ],
+   [
+    "8px",
+    2
+   ],
+   [
+    "10px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(255, 182, 193) 2px 0px 0px 0px inset, rgb(255, 182, 193) -2px 0px 0px 0px inset",
+    8
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 20px 25px -5px, rgba(0, 0, 0, 0.1) 0px 8px 10px -6px",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.1) 0px 1px 2px -1px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) -32px 32px 128px 0px, rgba(0, 0, 0, 0.1) -16px 16px 64px 0px, rgba(0, 0, 0, 0.1) -8px 8px 32px 0px, rgba(0, 0, 0, 0.1) -4px 4px 16px 0px, rgba(0, 0, 0, 0.1) -2px 2px 8px 0px, rgba(0, 0, 0, 0.1) -1px 1px 4px 0px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.25) 0px 25px 50px -12px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Victoria Lavine | Internationally Bestselling Romance Author",
+  "lang": "en",
+  "description": "Fall in love laughing with Victoria Lavine, internationally bestselling romance and romcom author. Discover heartwarming stories full of humor, heart, and happily ever afters.",
+  "h1": [
+   "Victoria Lavine"
+  ],
+  "nav": [
+   "BOOKS",
+   "ABOUT",
+   "NEWSLETTER",
+   "EVENTS",
+   "BOOK CLUBS",
+   "CONTACT",
+   "Books",
+   "About",
+   "Newsletter",
+   "Events",
+   "Book Clubs",
+   "Contact"
+  ]
+ },
+ "fontsLoaded": [
+  "Courier Prime 400",
+  "Courier Prime 700",
+  "moontime normal",
+  "newKansas normal",
+  "newKansasLightItalic normal",
+  "newKansasLightItalic Fallback normal",
+  "newKansasSwash normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 10,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 7577,
+ "mobilePageHeight": 10429,
+ "mobileOverflowX": false
+}

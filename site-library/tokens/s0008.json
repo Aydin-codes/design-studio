@@ -1,0 +1,251 @@
+{
+ "id": "s0008",
+ "url": "https://operate.so",
+ "capturedAt": "2026-12-11T04:59:49.214Z",
+ "finalUrl": "https://operate.so/",
+ "tokens": {
+  "title": "Operate – Collaborative AI for frontier sales organizations",
+  "body": "rgb(0, 92, 0)",
+  "cssVars": {
+   "--safe-area-inset-top": "env(safe-area-inset-top,0px)",
+   "--safe-area-inset-right": "env(safe-area-inset-right,0px)",
+   "--safe-area-inset-bottom": "env(safe-area-inset-bottom,0px)",
+   "--safe-area-inset-left": "env(safe-area-inset-left,0px)",
+   "--home-intro-distance": "12vh",
+   "--home-you-logo-width": "230px",
+   "--home-rule": ".8px",
+   "--home-rule-l": "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='8'%3E%3Crect width='0.8' height='8' fill='%23117025'/%3E%3C/svg%3E\")",
+   "--home-rule-r": "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='8'%3E%3Crect x='7.2' width='0.8' height='8' fill='%23117025'/%3E%3C/svg%3E\")",
+   "--home-rule-t": "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='8'%3E%3Crect width='8' height='0.8' fill='%23117025'/%3E%3C/svg%3E\")",
+   "--home-rule-b": "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='8'%3E%3Crect y='7.2' width='8' height='0.8' fill='%23117025'/%3E%3C/svg%3E\")"
+  },
+  "textColors": [
+   [
+    "rgb(17, 112, 37)",
+    98
+   ],
+   [
+    "lab(44.8019 -5.80561 -0.76288)",
+    32
+   ],
+   [
+    "rgb(41, 33, 30)",
+    22
+   ],
+   [
+    "lab(54.3627 -5.45996 -1.29604)",
+    21
+   ],
+   [
+    "lab(26.7026 -13.4325 -0.874746)",
+    20
+   ],
+   [
+    "rgb(69, 59, 65)",
+    19
+   ],
+   [
+    "lab(67.8039 -4.8897 -1.13781)",
+    16
+   ],
+   [
+    "rgb(235, 92, 20)",
+    8
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(17, 112, 37)",
+    130
+   ],
+   [
+    "lab(98.2721 -0.0000596046 0.0000119209 / 0.8)",
+    60
+   ],
+   [
+    "oklab(0 0 0 / 0.08)",
+    20
+   ],
+   [
+    "lab(100 0 0)",
+    17
+   ],
+   [
+    "lab(89.1773 -0.0000298023 0.0000119209 / 0.3)",
+    16
+   ],
+   [
+    "rgb(247, 247, 247)",
+    10
+   ],
+   [
+    "rgb(69, 59, 65)",
+    10
+   ],
+   [
+    "rgb(41, 33, 30)",
+    9
+   ]
+  ],
+  "fonts": [
+   [
+    "muoto 400",
+    81
+   ],
+   [
+    "cinetype 400",
+    78
+   ],
+   [
+    "denim 400",
+    37
+   ],
+   [
+    "denim 600",
+    27
+   ],
+   [
+    "muoto 450",
+    25
+   ],
+   [
+    "muoto 500",
+    5
+   ],
+   [
+    "geistMono 400",
+    4
+   ],
+   [
+    "Courier New 400",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    109
+   ],
+   [
+    "12px",
+    71
+   ],
+   [
+    "20px",
+    23
+   ],
+   [
+    "18px",
+    21
+   ],
+   [
+    "13px",
+    8
+   ],
+   [
+    "9px",
+    7
+   ],
+   [
+    "32px",
+    7
+   ],
+   [
+    "16px",
+    6
+   ],
+   [
+    "9.2px",
+    4
+   ],
+   [
+    "10px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    110
+   ],
+   [
+    "16px",
+    68
+   ],
+   [
+    "10px",
+    66
+   ],
+   [
+    "4px",
+    34
+   ],
+   [
+    "8px",
+    16
+   ],
+   [
+    "5px",
+    12
+   ],
+   [
+    "3px",
+    10
+   ],
+   [
+    "12px",
+    9
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(235, 235, 235) 0px 0px 0px 1.83px, rgba(0, 0, 0, 0.12) 0px 7.33px 14.67px -7.33px, rgba(0, 0, 0, 0.08) 0px 0px 1.83px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 0.55px, rgba(0, 0, 0, 0.06) 0px 0.92px 0.92px -0.46px, rgba(0, 0, 0, 0.08) 0px 1.83px 1.83px -0.92px, rgb(255, 255, 255) 0px 0.92px 1.83px 0px inset",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.12) 0px -1px 1px -0.5px inset, rgba(0, 0, 0, 0.12) 0px 0px 0px 0.5px inset, rgb(255, 255, 255) 0px 0px 0px 1px",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.04) 0px 0px 0px 0.5px inset",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.02) 0px 2.4px 2.4px -1.2px, rgba(0, 0, 0, 0.04) 0px 1.2px 1.2px -0.6px, rgba(0, 0, 0, 0.06) 0px 0.6px 0.6px -0.3px, rgba(0, 0, 0, 0.1) 0px 0px 0px 0.3px inset",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 0.5px inset",
+    3
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Operate – Collaborative AI for frontier sales organizations",
+  "lang": "en",
+  "description": "Your best seller, on every account. Operate gives each account an agent that drafts the follow-up, updates the deal, and lines up the next move.",
+  "h1": [
+   "Collaborative AI for frontier sales organizations"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "denim 400",
+  "denim 500 700",
+  "cinetype 400",
+  "cinetype Fallback normal",
+  "muoto 100 900",
+  "geistMono 100 900",
+  "geistMono Fallback normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 51,
+  "canvas": 2,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 5158,
+ "mobilePageHeight": 6327,
+ "mobileOverflowX": false
+}

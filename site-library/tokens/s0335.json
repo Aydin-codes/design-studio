@@ -1,0 +1,308 @@
+{
+ "id": "s0335",
+ "url": "https://p448.com",
+ "capturedAt": "2026-12-11T05:34:00.789Z",
+ "finalUrl": "https://p448.com/",
+ "tokens": {
+  "title": "P448® Italian Sneakers",
+  "body": "rgb(230, 227, 230)",
+  "cssVars": {
+   "--Color_Brand": "#0e3cf6",
+   "--Color_Light": "#fff",
+   "--Color_Dark": "#222",
+   "--Color_Anchor": "var(--Color_Anchor-light)",
+   "--Color_Body": "var(--Color_Body-light)",
+   "--Color_Background": "var(--Color_Background-light)",
+   "--Color_Border": "var(--Color_Light)",
+   "--Color_Highlight": "var(--Color_Brand)",
+   "--Color_Body-invert": "var(--Color_Body-dark)",
+   "--Color_Background-invert": "var(--Color_Background-dark)",
+   "--Color_Red": "#d80000",
+   "--Color_Green": "#27ae60",
+   "--Color_Orange": "#ff8b26",
+   "--Color_Grey": "#919191",
+   "--Color_Grey-light": "#f8f8f8",
+   "--Color_Grey-dark": "#8d8d8d",
+   "--Color_Error": "var(--Color_Red)",
+   "--Color_Success": "var(--Color_Green)",
+   "--Color_Anchor-light": "#fff",
+   "--Color_Body-light": "#222",
+   "--Color_Background-light": "#e6e3e6",
+   "--Color_Border-light": "#fff",
+   "--Color_Border-table": "#2222221a",
+   "--Color_Anchor-dark": "#222",
+   "--Color_Body-dark": "#fff",
+   "--Color_Background-dark": "#222",
+   "--Color_Border-dark": "#ffffff1a",
+   "--Font_Family": "-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",sans-serif",
+   "--Font_Family-apercuPro": "\"Apercu Pro\",var(--Font_Family)",
+   "--Font_Family-apercuMonoPro": "\"Apercu Mono Pro\",var(--Font_Family)",
+   "--Font_Family-body": "var(--Font_Family-apercuPro)",
+   "--Font_Family-headings": "var(--Font_Family-apercuPro)",
+   "--Grid_Container": "1320px",
+   "--Site_Margin": "15px",
+   "--Announcement_Height": "25px",
+   "--Header_Height": "56px",
+   "--Header_OverlayHeight": "0px",
+   "--Header_Clearance": "0px",
+   "--Navigation_Width": "160px",
+   "--Navigation_Column": "calc(var(--Navigation_Width) + var(--Site_Margin)*2)",
+   "--ProductMedia_MobileDetailsOffset": "180px",
+   "--Border_Radius": "5px",
+   "--Border_Radius-small": "2px",
+   "--Drawer_InnerSpacing": "40px",
+   "--Drawer_Padding": "15px",
+   "--oke-widget-spaceAbove": "20px",
+   "--oke-widget-spaceBelow": "20px",
+   "--oke-starRating-spaceAbove": "0",
+   "--oke-starRating-spaceBelow": "0",
+   "--oke-button-backgroundColor": "#0c3df5",
+   "--oke-button-backgroundColorHover": "#0b36d8",
+   "--oke-button-backgroundColorActive": "#0c3df5",
+   "--oke-button-textColor": "#fff",
+   "--oke-button-textColorHover": "#fff",
+   "--oke-button-textColorActive": "#fff",
+   "--oke-button-borderColor": "#dbdde4",
+   "--oke-button-borderColorHover": "#dbdde4",
+   "--oke-button-borderColorActive": "#0c3df5",
+   "--oke-button-borderRadius": "4px",
+   "--oke-button-borderWidth": "1px",
+   "--oke-button-fontWeight": "700",
+   "--oke-button-fontSize": "var(--oke-text-regular,14px)",
+   "--oke-button-fontFamily": "inherit",
+   "--oke-border-color": "#e5e5eb",
+   "--oke-border-width": "1px",
+   "--oke-text-primaryColor": "#2c3e50",
+   "--oke-text-secondaryColor": "#676986",
+   "--oke-text-small": "12px",
+   "--oke-text-regular": "14px",
+   "--oke-text-large": "20px",
+   "--oke-text-fontFamily": "inherit",
+   "--oke-avatar-size": "48px",
+   "--oke-avatar-backgroundColor": "#e5e5eb",
+   "--oke-avatar-placeholderTextColor": "#2c3e50",
+   "--oke-highlightColor": "#0c3df5",
+   "--oke-shadingColor": "#f7f7f8",
+   "--oke-productImageSize": "48px",
+   "--oke-attributeBar-shadingColor": "#9a9db1",
+   "--oke-attributeBar-borderColor": "undefined",
+   "--oke-attributeBar-backgroundColor": "#d3d4dd",
+   "--oke-attributeBar-markerColor": "#0c3df5",
+   "--oke-filter-backgroundColor": "#fff",
+   "--oke-filter-backgroundColorActive": "#676986",
+   "--oke-filter-borderColor": "#dbdde4",
+   "--oke-filter-borderColorActive": "#676986",
+   "--oke-filter-textColor": "#2c3e50",
+   "--oke-filter-textColorActive": "#fff",
+   "--oke-filter-borderRadius": "100px",
+   "--oke-filter-searchHighlightColor": "#b2f9e9",
+   "--oke-mediaGrid-chevronColor": "#676986",
+   "--oke-stars-foregroundColor": "#0c3df5",
+   "--oke-stars-backgroundColor": "#fff",
+   "--oke-stars-borderWidth": "1",
+   "--oke-stars-borderColor": "#0c3df5",
+   "--kl-reviews-color-light-gray": "#e9e9eb"
+  },
+  "textColors": [
+   [
+    "rgb(34, 34, 34)",
+    285
+   ],
+   [
+    "rgb(255, 255, 255)",
+    66
+   ],
+   [
+    "rgb(14, 60, 246)",
+    51
+   ],
+   [
+    "rgb(0, 0, 0)",
+    42
+   ],
+   [
+    "rgb(145, 145, 145)",
+    24
+   ],
+   [
+    "rgb(141, 141, 141)",
+    15
+   ],
+   [
+    "rgb(105, 105, 105)",
+    5
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    66
+   ],
+   [
+    "rgb(230, 227, 230)",
+    24
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    6
+   ],
+   [
+    "rgb(34, 34, 34)",
+    5
+   ],
+   [
+    "",
+    4
+   ],
+   [
+    "rgb(39, 69, 92)",
+    4
+   ],
+   [
+    "rgb(14, 60, 246)",
+    2
+   ],
+   [
+    "rgb(52, 110, 74)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Apercu Pro 400",
+    435
+   ],
+   [
+    "Apercu Mono Pro 400",
+    48
+   ],
+   [
+    "Apercu Pro 700",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13px",
+    294
+   ],
+   [
+    "15px",
+    54
+   ],
+   [
+    "10px",
+    48
+   ],
+   [
+    "13.3333px",
+    42
+   ],
+   [
+    "16px",
+    16
+   ],
+   [
+    "13.008px",
+    6
+   ],
+   [
+    "12.992px",
+    6
+   ],
+   [
+    "76px",
+    5
+   ],
+   [
+    "24px",
+    4
+   ],
+   [
+    "11px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "5px",
+    75
+   ],
+   [
+    "",
+    4
+   ],
+   [
+    "1px",
+    4
+   ],
+   [
+    "2px",
+    2
+   ],
+   [
+    "13px",
+    1
+   ],
+   [
+    "50%",
+    1
+   ],
+   [
+    "20px",
+    1
+   ],
+   [
+    "50px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    4
+   ],
+   [
+    "rgb(199, 197, 199) 0px 0px 12px 2px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "P448® Italian Sneakers",
+  "lang": "en",
+  "description": "Check out our collections of italian sneakers, a synthesis of contemporary lifestyles, street trends, and original ideas from the visionary minds of our designers.",
+  "h1": [],
+  "nav": [
+   "0\nCart",
+   "FAQs",
+   "Product care",
+   "Size charts",
+   "Orders",
+   "Shipping",
+   "Exchanges/Returns",
+   "Gift Cards",
+   "About",
+   "Contact",
+   "Visit Us",
+   "Terms & Conditions",
+   "Privacy Policy",
+   "Cookie Policy"
+  ]
+ },
+ "fontsLoaded": [
+  "Apercu Pro 400",
+  "Apercu Pro 500",
+  "Apercu Mono Pro 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 361,
+  "canvas": 0,
+  "video": 2,
+  "libs": []
+ },
+ "pageHeight": 4148,
+ "mobilePageHeight": 4068,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,259 @@
+{
+ "id": "s0561",
+ "url": "https://www.tabletmag.com",
+ "capturedAt": "2026-12-11T05:39:29.665Z",
+ "finalUrl": "https://www.tabletmag.com/",
+ "tokens": {
+  "title": "Tablet Magazine",
+  "body": "rgb(247, 246, 242)",
+  "cssVars": {
+   "--blur-gradient": "rgba(247,246,242,0)",
+   "--podcast-title-color": "var(--black)",
+   "--podcast-ruler-color": "var(--black)",
+   "--black": "#222222",
+   "--black-overlay": "#2222224d",
+   "--gray-darkest": "#444444",
+   "--gray-darker": "#666666",
+   "--gray-dark": "#888888",
+   "--gray": "#999999",
+   "--gray-light": "#9b9b9b",
+   "--gray-lighter": "#cccccc",
+   "--gray-lightest-opacity-50": "rgba(230,230,230,0.5)",
+   "--off-white": "#f7f6f2",
+   "--white-dark": "#e6e6e6",
+   "--white": "#ffffff",
+   "--white-opacity-10": "rgba(255,255,255,0.1)",
+   "--beige-light": "#f7f7f2",
+   "--beige-dark": "#e2dacb",
+   "--beige": "#efe9dc",
+   "--red": "#dd3418",
+   "--transparent": "rgba(255,255,255,0)",
+   "--bronze": "#97773b",
+   "--fiction-pink": "#fdefed",
+   "--fiction-blue": "#10387b",
+   "--collection-background-grey": "#e0dfdc",
+   "--collection-background-grey-section": "#dad4c6",
+   "--sand": "#f1d5b9"
+  },
+  "textColors": [
+   [
+    "rgb(34, 34, 34)",
+    195
+   ],
+   [
+    "rgb(153, 153, 153)",
+    36
+   ],
+   [
+    "rgb(221, 52, 24)",
+    29
+   ],
+   [
+    "rgb(255, 255, 255)",
+    22
+   ],
+   [
+    "rgb(102, 102, 102)",
+    14
+   ],
+   [
+    "rgb(0, 0, 0)",
+    7
+   ],
+   [
+    "rgb(0, 0, 238)",
+    4
+   ],
+   [
+    "rgb(247, 246, 242)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(221, 52, 24, 0.5)",
+    38
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    34
+   ],
+   [
+    "rgb(34, 34, 34)",
+    12
+   ],
+   [
+    "rgb(221, 52, 24)",
+    7
+   ],
+   [
+    "rgb(239, 233, 220)",
+    4
+   ],
+   [
+    "rgb(68, 68, 68)",
+    3
+   ],
+   [
+    "rgba(239, 239, 239, 0.3)",
+    2
+   ],
+   [
+    "rgb(240, 240, 240)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Graebenbach 400",
+    107
+   ],
+   [
+    "ItcCushing 800",
+    70
+   ],
+   [
+    "ItcCushing 600",
+    46
+   ],
+   [
+    "Graebenbach 700",
+    36
+   ],
+   [
+    "ItcCushing 700",
+    26
+   ],
+   [
+    "Times New Roman 400",
+    6
+   ],
+   [
+    "Graebenbach 600",
+    5
+   ],
+   [
+    "ItcCushing 400",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    100
+   ],
+   [
+    "12px",
+    53
+   ],
+   [
+    "24px",
+    33
+   ],
+   [
+    "18px",
+    32
+   ],
+   [
+    "15px",
+    23
+   ],
+   [
+    "16px",
+    21
+   ],
+   [
+    "20px",
+    21
+   ],
+   [
+    "30px",
+    11
+   ],
+   [
+    "17px",
+    4
+   ],
+   [
+    "13.3333px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    176
+   ],
+   [
+    "50%",
+    40
+   ],
+   [
+    "20px",
+    5
+   ],
+   [
+    "1000px 1000px 0px 0px",
+    4
+   ],
+   [
+    "40px",
+    4
+   ],
+   [
+    "32px",
+    2
+   ],
+   [
+    "30px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.3) -10px -10px 20px -10px",
+    1
+   ],
+   [
+    "rgba(34, 34, 34, 0.15) 0px 0px 32px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Tablet Magazine",
+  "lang": "en",
+  "description": "Tablet features news, essays, podcasts, and opinion, covering arts, pop culture, technology, holidays, sports, and more.",
+  "h1": [
+   "Tablet Magazine",
+   "Subscribe Today"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "BradfordLL 400",
+  "Graebenbach 700",
+  "Graebenbach 400",
+  "ItcCushing 800",
+  "ItcCushing 600",
+  "ItcCushing 300",
+  "Knockout 51 400",
+  "Knockout 68 400",
+  "Knockout 90 400",
+  "Knockout 94 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 8537,
+ "mobilePageHeight": 15694,
+ "mobileOverflowX": false
+}

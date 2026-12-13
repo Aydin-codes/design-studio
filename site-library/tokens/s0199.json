@@ -1,0 +1,162 @@
+{
+ "id": "s0199",
+ "url": "https://www.early.works",
+ "capturedAt": "2026-12-11T05:30:38.259Z",
+ "finalUrl": "https://www.early.works/",
+ "tokens": {
+  "title": "Early Works",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--rule-width": "1px",
+   "--workstatus-chip-border-color": "#0901ff",
+   "--workstatus-chip-text-color": "#0901ff",
+   "--workstatus-chip-bg-color": "#fff"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    74
+   ],
+   [
+    "rgb(9, 1, 255)",
+    8
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    16
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgb(206, 233, 46)",
+    1
+   ],
+   [
+    "rgb(129, 202, 242)",
+    1
+   ],
+   [
+    "rgb(255, 85, 31)",
+    1
+   ],
+   [
+    "rgb(169, 126, 224)",
+    1
+   ],
+   [
+    "rgb(58, 198, 140)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "soehne 400",
+    46
+   ],
+   [
+    "featureDeck 400",
+    17
+   ],
+   [
+    "soehne 700",
+    8
+   ],
+   [
+    "-apple-system 400",
+    4
+   ],
+   [
+    "soehne 300",
+    4
+   ],
+   [
+    "featureDeck 300",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "20px",
+    25
+   ],
+   [
+    "18px",
+    16
+   ],
+   [
+    "22.88px",
+    12
+   ],
+   [
+    "24px",
+    10
+   ],
+   [
+    "11px",
+    8
+   ],
+   [
+    "48px",
+    5
+   ],
+   [
+    "16px",
+    4
+   ],
+   [
+    "78.12px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    14
+   ],
+   [
+    "",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    2
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Early Works",
+  "lang": "en",
+  "description": "Early Works is a product studio that specializes in building companies from the ground up. It operates under a unique model with in-house founder-led teams.",
+  "h1": [
+   "We’re a team of makers who specialize in building companies from the ground up and create everything in-house."
+  ],
+  "nav": [
+   "CONTACT"
+  ]
+ },
+ "fontsLoaded": [
+  "soehne 400",
+  "featureDeck 300",
+  "featureDeck 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 10,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 5649,
+ "mobilePageHeight": 6269,
+ "mobileOverflowX": false
+}

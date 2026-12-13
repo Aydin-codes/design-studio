@@ -1,0 +1,109 @@
+{
+ "id": "s1300",
+ "url": "https://makeover.studio",
+ "capturedAt": "2026-12-11T05:57:14.350Z",
+ "finalUrl": "https://makeover.studio/",
+ "tokens": {
+  "title": "Makeover — a new version is on its way",
+  "body": "rgb(252, 252, 251)",
+  "cssVars": {
+   "--paper": "#fcfcfb",
+   "--ink-rgb": "36 36 36",
+   "--ink": "rgb(var(--ink-rgb))",
+   "--muted": "rgb(var(--ink-rgb) / 72%)",
+   "--faint": "rgb(var(--ink-rgb) / 36%)",
+   "--focus": "rgb(var(--ink-rgb) / 72%)",
+   "--symbol": "var(--ink)",
+   "--reading-width": "720px",
+   "--edge": "24px",
+   "--type-title": "2",
+   "--type-body": "1",
+   "--type-detail": "calc(14 / 18)"
+  },
+  "textColors": [
+   [
+    "rgb(36, 36, 36)",
+    4
+   ],
+   [
+    "rgba(36, 36, 36, 0.72)",
+    4
+   ],
+   [
+    "rgba(36, 36, 36, 0.36)",
+    4
+   ],
+   [
+    "rgb(252, 252, 251)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(36, 36, 36)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "InterVariable 400",
+    8
+   ],
+   [
+    "InterVariable 600",
+    4
+   ],
+   [
+    "InterVariable 500",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    5
+   ],
+   [
+    "36px",
+    4
+   ],
+   [
+    "18px",
+    3
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "999px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Makeover — a new version is on its way",
+  "lang": "en",
+  "description": "Makeover is preparing to release a new version. Want to work together? Reach out to @chmielwork on X.",
+  "h1": [
+   "A new version of\nMakeover is on its way1"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "InterVariable 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 850,
+ "mobileOverflowX": false
+}

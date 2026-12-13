@@ -1,0 +1,152 @@
+{
+ "id": "s0539",
+ "url": "https://ralphtharayil.com",
+ "capturedAt": "2026-12-11T05:39:06.366Z",
+ "finalUrl": "https://ralphtharayil.com/",
+ "tokens": {
+  "title": "Ralph Tharayil",
+  "body": "rgb(253, 253, 253)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(21, 20, 16)",
+    129
+   ],
+   [
+    "rgb(0, 0, 0)",
+    11
+   ],
+   [
+    "rgb(247, 170, 38)",
+    4
+   ],
+   [
+    "rgb(161, 161, 161)",
+    3
+   ],
+   [
+    "rgb(164, 212, 0)",
+    1
+   ],
+   [
+    "rgb(255, 59, 47)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(164, 212, 0)",
+    1
+   ],
+   [
+    "rgb(248, 248, 248)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "SuisseIntl 400",
+    101
+   ],
+   [
+    "SuisseIntlItalic 400",
+    43
+   ],
+   [
+    "SuisseIntl 700",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "17px",
+    65
+   ],
+   [
+    "30px",
+    60
+   ],
+   [
+    "18px",
+    13
+   ],
+   [
+    "14px",
+    3
+   ],
+   [
+    "15px",
+    3
+   ],
+   [
+    "28px",
+    2
+   ],
+   [
+    "16px",
+    1
+   ],
+   [
+    "4px",
+    1
+   ],
+   [
+    "12px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    8
+   ],
+   [
+    "6px",
+    4
+   ],
+   [
+    "50px",
+    1
+   ],
+   [
+    "26px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(161, 161, 161) 0px -1px 0px 0px",
+    9
+   ],
+   [
+    "rgb(21, 20, 16) 0px -2px 0px -1px inset",
+    7
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Ralph Tharayil",
+  "lang": "en",
+  "description": "Ralph Tharayil writes prose and poetry and develops text for audio pieces, performances as well as people and brands. He lives in Berlin.",
+  "h1": [
+   "All",
+   "All",
+   "Back"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "SuisseIntl 400",
+  "SuisseIntlItalic 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 1253,
+ "mobilePageHeight": 1415,
+ "mobileOverflowX": false
+}

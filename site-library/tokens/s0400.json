@@ -1,0 +1,149 @@
+{
+ "id": "s0400",
+ "url": "https://www.juliajohnson.com",
+ "capturedAt": "2026-12-11T05:35:57.696Z",
+ "finalUrl": "https://www.juliajohnson.com/",
+ "tokens": {
+  "title": "Photographer, director and creative director — Julia Johnson",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--f-button-width": "40px",
+   "--f-button-height": "40px",
+   "--f-button-border": "0",
+   "--f-button-border-radius": "0",
+   "--f-button-color": "#374151",
+   "--f-button-bg": "#f8f8f8",
+   "--f-button-shadow": "none",
+   "--f-button-transition": "all .15s ease",
+   "--f-button-transform": "none",
+   "--f-button-outline-width": "1px",
+   "--f-button-outline-color": "rgba(0, 0, 0, .7)",
+   "--f-button-svg-width": "20px",
+   "--f-button-svg-height": "20px",
+   "--f-button-svg-stroke-width": "1.5",
+   "--f-button-svg-fill": "none",
+   "--f-button-svg-filter": "none",
+   "--f-button-svg-opacity": "1",
+   "--f-button-svg-disabled-opacity": ".5",
+   "--f-button-svg-transition": "opacity .15s ease",
+   "--f-button-svg-transform": "none",
+   "--f-spinner-color-1": "rgba(0, 0, 0, .1)",
+   "--f-spinner-color-2": "rgba(17, 24, 28, .8)",
+   "--f-spinner-width": "50px",
+   "--f-spinner-height": "50px",
+   "--f-spinner-border-radius": "50%",
+   "--f-spinner-border-width": "4px",
+   "--f-thumbs-gap": "8px",
+   "--f-thumbs-margin": "0",
+   "--f-thumbs-padding-x": "8px",
+   "--f-thumbs-padding-y": "8px",
+   "--f-thumbs-bg": "transparent",
+   "--f-thumbs-transition": "max-height .3s ease, max-width .3s ease, padding .3s ease",
+   "--f-thumbs-z-index": "1",
+   "--f-thumbs-viewport-padding-x": "0px",
+   "--f-thumbs-viewport-padding-y": "0px",
+   "--f-thumb-width": "94px",
+   "--f-thumb-height": "76px",
+   "--f-thumb-clip-width": "46px",
+   "--f-thumb-extra-gap": "16px",
+   "--f-thumb-opacity": "1",
+   "--f-thumb-transition": "opacity .3s ease, transform .15s ease",
+   "--f-thumb-border": "none",
+   "--f-thumb-border-radius": "4px",
+   "--f-thumb-shadow": "none",
+   "--f-thumb-bg": "linear-gradient(rgba(0, 0, 0, .1), rgba(0, 0, 0, .05))",
+   "--f-thumb-focus-shadow": "inset 0 0 0 .8px #222, inset 0 0 0 2.25px #fff",
+   "--f-thumb-selected-shadow": "inset 0 0 0 .8px #222, inset 0 0 0 2.25px #fff",
+   "--f-thumb-border-transition": "all .1s ease",
+   "--f-thumb-img-width": "100%",
+   "--f-thumb-img-height": "100%",
+   "--f-thumb-img-fit": "cover",
+   "--f-thumb-img-position": "50% 20%",
+   "--f-progressbar-height": "3px",
+   "--f-progressbar-color": "var(--f-carousel-theme-color, #575ad6)",
+   "--f-progressbar-opacity": "1",
+   "--f-progressbar-z-index": "30",
+   "--media-object-fit": "cover"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(247, 72, 5)",
+    4
+   ],
+   [
+    "rgb(238, 20, 81)",
+    4
+   ],
+   [
+    "rgb(235, 13, 114)",
+    4
+   ],
+   [
+    "rgb(84, 167, 5)",
+    4
+   ],
+   [
+    "rgb(241, 78, 15)",
+    4
+   ],
+   [
+    "rgb(218, 29, 32)",
+    4
+   ],
+   [
+    "rgb(212, 104, 19)",
+    4
+   ],
+   [
+    "rgb(192, 33, 43)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "Helvetica 700",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18px",
+    1
+   ],
+   [
+    "10px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": [
+   "https://www.juliajohnson.com/fonts/7ce0a2f5-eb00-46aa-919c-5b3f3667646c.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Photographer, director and creative director — Julia Johnson",
+  "lang": "en",
+  "description": "Services offered are photography, creative direction and directing.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Helvetica 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,243 @@
+{
+ "id": "s0056",
+ "url": "https://enode.com",
+ "capturedAt": "2026-12-11T05:26:02.413Z",
+ "finalUrl": "https://enode.com/",
+ "tokens": {
+  "title": "Enode: Orchestrating energy for the next grid",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--showcase-flush": "oklch(93.5% .03 140)",
+   "--showcase-flush-line": "oklch(90.5% .045 140)"
+  },
+  "textColors": [
+   [
+    "rgba(37, 35, 34, 0.827)",
+    36
+   ],
+   [
+    "rgb(37, 35, 34)",
+    18
+   ],
+   [
+    "rgb(21, 20, 19)",
+    16
+   ],
+   [
+    "rgb(125, 122, 120)",
+    13
+   ],
+   [
+    "rgb(248, 247, 247)",
+    8
+   ],
+   [
+    "rgb(176, 248, 125)",
+    6
+   ],
+   [
+    "rgba(37, 35, 34, 0.63)",
+    5
+   ],
+   [
+    "rgb(85, 151, 59)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(176, 248, 124)",
+    17
+   ],
+   [
+    "oklch(0.1928 0.0026 48.6 / 0.037)",
+    14
+   ],
+   [
+    "",
+    10
+   ],
+   [
+    "oklab(0.999994 0.0000455677 0.0000200868 / 0.7)",
+    7
+   ],
+   [
+    "rgb(37, 35, 34)",
+    5
+   ],
+   [
+    "rgb(161, 157, 155)",
+    5
+   ],
+   [
+    "rgb(244, 242, 241)",
+    5
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.3)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "Enode Sans 470",
+    24
+   ],
+   [
+    "Enode Sans 490",
+    19
+   ],
+   [
+    "Enode Sans 520",
+    19
+   ],
+   [
+    "Enode Sans 450",
+    18
+   ],
+   [
+    "Enode Sans 500",
+    12
+   ],
+   [
+    "Enode Sans 510",
+    7
+   ],
+   [
+    "Enode Mono 500",
+    7
+   ],
+   [
+    "Enode Sans 535",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15px",
+    48
+   ],
+   [
+    "13px",
+    27
+   ],
+   [
+    "16px",
+    13
+   ],
+   [
+    "18px",
+    8
+   ],
+   [
+    "20px",
+    6
+   ],
+   [
+    "30px",
+    5
+   ],
+   [
+    "22px",
+    3
+   ],
+   [
+    "36px",
+    3
+   ],
+   [
+    "40px",
+    2
+   ],
+   [
+    "68px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    25
+   ],
+   [
+    "2px",
+    19
+   ],
+   [
+    "6px",
+    18
+   ],
+   [
+    "",
+    10
+   ],
+   [
+    "4px",
+    9
+   ],
+   [
+    "8px",
+    6
+   ],
+   [
+    "56px",
+    4
+   ],
+   [
+    "50px",
+    4
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklch(0.1928 0.0026 48.6 / 0.032) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    14
+   ],
+   [
+    "",
+    10
+   ],
+   [
+    "rgba(0, 0, 0, 0.02) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.05) 0px 0px 1px 0px, rgb(255, 255, 255) 0px 0px 1px 1px inset",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.02) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.05) 0px 0px 1px 0px, rgb(255, 255, 255) 0px 0px 1px 1px inset",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.9214 0.00211201 0.00240405) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    3
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Enode: Orchestrating energy for the next grid",
+  "lang": "en",
+  "description": "One platform for energy retailers and the teams that trade for them. Connect every asset, coordinate every home, and shape thousands as one.",
+  "h1": [
+   "Orchestrating energy for the next grid"
+  ],
+  "nav": [
+   "Enterprise",
+   "Updates",
+   "Company",
+   "Sign in",
+   "Talk to our team"
+  ]
+ },
+ "fontsLoaded": [
+  "Enode Sans 375 635",
+  "Enode Mono 375 635"
+ ],
+ "motionHints": {
+  "runningAnimations": 18,
+  "canvas": 3,
+  "video": 6,
+  "libs": []
+ },
+ "pageHeight": 5581,
+ "mobilePageHeight": 6023,
+ "mobileOverflowX": false
+}

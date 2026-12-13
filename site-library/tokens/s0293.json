@@ -1,0 +1,144 @@
+{
+ "id": "s0293",
+ "url": "https://www.edoardolunardi.dev",
+ "capturedAt": "2026-12-11T05:33:03.689Z",
+ "finalUrl": "https://www.edoardolunardi.dev/",
+ "tokens": {
+  "title": "Design Engineer | Edoardo Lunardi",
+  "body": "rgb(35, 35, 35)",
+  "cssVars": {
+   "--sh-class": "#61afef",
+   "--sh-identifier": "#abb2bf",
+   "--sh-sign": "#e06c75",
+   "--sh-property": "#98c379",
+   "--sh-entity": "#e5c07b",
+   "--sh-jsxliterals": "#c678dd",
+   "--sh-string": "#98c379",
+   "--sh-keyword": "#e06c75",
+   "--sh-comment": "#56b6c2",
+   "--sh-number": "#61afef",
+   "--sh-break": "transparent",
+   "--sh-space": "transparent"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    74
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.5)",
+    11
+   ],
+   [
+    "rgb(35, 35, 35)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "",
+    212
+   ],
+   [
+    "rgb(255, 255, 255)",
+    9
+   ],
+   [
+    "rgb(35, 35, 35)",
+    4
+   ],
+   [
+    "oklab(0.999994 0.0000455677 0.0000200868 / 0.6)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Ubuntu Mono 400",
+    41
+   ],
+   [
+    "Inter 400",
+    22
+   ],
+   [
+    "Inter 600",
+    12
+   ],
+   [
+    "Ubuntu Mono 600",
+    12
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13.7388px",
+    85
+   ],
+   [
+    "10px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    212
+   ],
+   [
+    "9999px",
+    11
+   ],
+   [
+    "2px",
+    6
+   ],
+   [
+    "4px",
+    4
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    212
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.999994 0.0000455678 0.0000200868 / 0.3) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    11
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Design Engineer | Edoardo Lunardi",
+  "lang": "en",
+  "description": "Design Engineer in Vienna with nearly 10 years of experience. Award-winning builder and Awwwards jury member combining design and engineering. Worked with Buck, Disney, Porsche, Red Bull.",
+  "h1": [
+   "Edoardo Lunardi — Creative Web Engineer"
+  ],
+  "nav": [
+   "Edoardo Lunardi",
+   "Home",
+   "Works",
+   "Blog",
+   "Lab",
+   "Awards",
+   "E"
+  ]
+ },
+ "fontsLoaded": [
+  "Ubuntu Mono 400",
+  "Inter 400",
+  "Inter 600"
+ ],
+ "motionHints": {
+  "runningAnimations": 7,
+  "canvas": 1,
+  "video": 212,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

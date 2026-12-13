@@ -1,0 +1,183 @@
+{
+ "id": "s0389",
+ "url": "http://www.toyfight.co",
+ "capturedAt": "2026-12-11T05:35:39.321Z",
+ "finalUrl": "https://toyfight.co/",
+ "tokens": {
+  "title": "ToyFight",
+  "body": "rgb(250, 246, 239)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(13, 13, 14)",
+    97
+   ],
+   [
+    "rgb(250, 246, 239)",
+    54
+   ],
+   [
+    "rgb(241, 237, 231)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(13, 13, 14)",
+    12
+   ],
+   [
+    "rgb(241, 237, 231)",
+    11
+   ],
+   [
+    "rgb(250, 246, 239)",
+    8
+   ],
+   [
+    "rgba(241, 237, 231, 0.05)",
+    8
+   ],
+   [
+    "rgba(241, 237, 231, 0.3)",
+    3
+   ],
+   [
+    "rgb(255, 244, 144)",
+    3
+   ],
+   [
+    "rgb(233, 227, 243)",
+    2
+   ],
+   [
+    "rgb(28, 28, 30)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "FKRasterGrotesk 400",
+    81
+   ],
+   [
+    "SpeziaMono 500",
+    43
+   ],
+   [
+    "SpeziaCondensed 400",
+    31
+   ]
+  ],
+  "fontSizes": [
+   [
+    "10px",
+    43
+   ],
+   [
+    "18px",
+    40
+   ],
+   [
+    "32px",
+    31
+   ],
+   [
+    "11px",
+    14
+   ],
+   [
+    "46.2148px",
+    11
+   ],
+   [
+    "12px",
+    8
+   ],
+   [
+    "81.4949px",
+    3
+   ],
+   [
+    "58px",
+    2
+   ],
+   [
+    "14px",
+    2
+   ],
+   [
+    "32.6428px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    30
+   ],
+   [
+    "999px",
+    6
+   ],
+   [
+    "4px",
+    5
+   ],
+   [
+    "23px",
+    2
+   ],
+   [
+    "100px",
+    2
+   ],
+   [
+    "",
+    1
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "ToyFight",
+  "lang": "en",
+  "description": "ToyFight is a playful design studio from the UK helping businesses and organisations create unmistakably original brands and digital experiences.",
+  "h1": [
+   "The\nUnmistakably\nOriginal®\nDesign\nStudio",
+   "We Help Our Partners Solve\nfor Today While Building\nTowards Tomorrow"
+  ],
+  "nav": [
+   "T:\n\\\n\nTOY\n\nFIGHT",
+   "SERVICES\n\nSERVICES",
+   "WORK\n\nWORK",
+   "CONNECT\n\nCONNECT",
+   "STORE\n\nSTORE"
+  ]
+ },
+ "fontsLoaded": [
+  "FKRasterGrotesk 400",
+  "SpeziaCondensed 400",
+  "SpeziaMono 500",
+  "SpeziaMono Fallback normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 81,
+  "canvas": 1,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 2987,
+ "mobilePageHeight": 3737,
+ "mobileOverflowX": false
+}

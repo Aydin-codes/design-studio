@@ -1,0 +1,122 @@
+{
+ "id": "s0169",
+ "url": "https://miso.com",
+ "capturedAt": "2026-12-11T05:29:14.922Z",
+ "finalUrl": "https://miso.com/",
+ "tokens": {
+  "title": "Miso - Personal AI Travel Agent",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--page-margin": "clamp(20px, 9.7vw, 140px)",
+   "--color-text": "#111",
+   "--color-gray": "#818181",
+   "--color-card-bg": "#f7f7f7",
+   "--font": "\"Inter\", -apple-system, \"Helvetica Neue\", Arial, sans-serif",
+   "--card-gap": "12px",
+   "--swiper-theme-color": "#007aff"
+  },
+  "textColors": [
+   [
+    "rgb(22, 22, 22)",
+    18
+   ],
+   [
+    "rgb(17, 17, 17)",
+    2
+   ],
+   [
+    "rgb(0, 0, 238)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Times New Roman 400",
+    18
+   ],
+   [
+    "Inter 400",
+    3
+   ],
+   [
+    "Inter 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    8
+   ],
+   [
+    "12px",
+    5
+   ],
+   [
+    "18px",
+    4
+   ],
+   [
+    "14px",
+    3
+   ],
+   [
+    "38px",
+    1
+   ],
+   [
+    "28px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    2
+   ],
+   [
+    "999px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    2
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Miso - Personal AI Travel Agent",
+  "lang": "en",
+  "description": "Miso is a premium iMessage-based travel concierge. Book flights over text with a dedicated team that knows your preferences, points, and priorities. The world's first travel agent approved by Apple.",
+  "h1": [
+   "Miso - Personal AI Travel Agent"
+  ],
+  "nav": [
+   "Join",
+   "Terms of service",
+   "Privacy policy",
+   "Instagram",
+   "Twitter",
+   "Your Privacy Choices"
+  ]
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 2,
+  "libs": []
+ },
+ "pageHeight": 1800,
+ "mobilePageHeight": 1688,
+ "mobileOverflowX": false
+}

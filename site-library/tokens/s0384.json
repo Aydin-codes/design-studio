@@ -1,0 +1,109 @@
+{
+ "id": "s0384",
+ "url": "https://www.sing-sing.co",
+ "capturedAt": "2026-12-11T05:35:34.449Z",
+ "finalUrl": "https://www.sing-sing.co/",
+ "tokens": {
+  "title": "Two heads are better than none | Sing Sing",
+  "body": "rgb(61, 128, 139)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(23, 23, 23)",
+    39
+   ],
+   [
+    "rgb(232, 179, 71)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "",
+    56
+   ],
+   [
+    "rgb(61, 128, 139)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "untitledsans 400",
+    36
+   ],
+   [
+    "signifier 400",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "23.5102px",
+    34
+   ],
+   [
+    "19.5918px",
+    3
+   ],
+   [
+    "22.5307px",
+    2
+   ],
+   [
+    "20.5714px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    56
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    56
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Two heads are better than none | Sing Sing",
+  "lang": "en",
+  "description": "Collaborative studio of Adi Goodrich & Sean Pecknold — Design / Spatial / Art Direction / Film /  Photography",
+  "h1": [],
+  "nav": [
+   "Close",
+   "Studio",
+   "Featured",
+   "Featured",
+   "Film",
+   "Photography",
+   "Design",
+   "Commercial",
+   "Tennis, Oranges / Film",
+   "Pinterest / Commercial",
+   "Dreams / Design",
+   "Featherweight / Film",
+   "Google I/O / Commercial",
+   "Worn Stories / Film"
+  ]
+ },
+ "fontsLoaded": [
+  "signifier 400",
+  "signifier 400 italic",
+  "untitledsans 400",
+  "untitledsans 400 italic"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 56,
+  "libs": []
+ },
+ "pageHeight": 2450,
+ "mobilePageHeight": 1465,
+ "mobileOverflowX": false
+}

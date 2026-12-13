@@ -1,0 +1,90 @@
+{
+ "id": "s0101",
+ "url": "https://pica.joshpuckett.me",
+ "capturedAt": "2026-12-11T05:27:32.467Z",
+ "finalUrl": "https://pica.joshpuckett.me/",
+ "tokens": {
+  "title": "Pica, a MacOS font management app",
+  "body": "rgb(242, 240, 237)",
+  "cssVars": {
+   "--bg": "#F2F0ED",
+   "--text": "#2B2C2F",
+   "--text-secondary": "#878077",
+   "--keyfx-glyph": "#DDDAD5",
+   "--download-bg-hover": "#000",
+   "--font-sans": "system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif",
+   "--font-mono": "ui-monospace,SFMono-Regular,Menlo,monospace"
+  },
+  "textColors": [
+   [
+    "rgb(135, 128, 119)",
+    9
+   ],
+   [
+    "rgb(43, 44, 47)",
+    1
+   ],
+   [
+    "rgb(242, 240, 237)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(43, 44, 47)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "ui-monospace 400",
+    9
+   ],
+   [
+    "system-ui 500",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "10px",
+    9
+   ],
+   [
+    "36px",
+    1
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "14.4px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Pica, a MacOS font management app",
+  "lang": "en",
+  "description": "A better way to manage your fonts",
+  "h1": [
+   "Better font management for MacOS"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

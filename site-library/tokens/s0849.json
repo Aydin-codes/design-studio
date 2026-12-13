@@ -1,0 +1,96 @@
+{
+ "id": "s0849",
+ "url": "https://www.theobservatory.art",
+ "capturedAt": "2026-12-11T05:46:01.159Z",
+ "finalUrl": "https://www.theobservatory.art/",
+ "tokens": {
+  "title": "The Observatory | Free Digital Art & Wellness Experience | London 2025",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    24
+   ],
+   [
+    "rgb(117, 117, 117)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    5
+   ],
+   [
+    "rgba(255, 255, 255, 0.2)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 500",
+    24
+   ],
+   [
+    "Inter 400",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18px",
+    24
+   ],
+   [
+    "16px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    2
+   ],
+   [
+    "0px 0px 8px 8px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css?family=Inter:100,200,300,regular,500,600,700,800,900"
+  ]
+ },
+ "meta": {
+  "title": "The Observatory | Free Digital Art & Wellness Experience | London 2025",
+  "lang": "en",
+  "description": "Experience The Observatory, a free immersive art and wellness pop-up in London’s Eastern City. Explore Harmony 2.0 and Soul Paint from Jan 6–31, 2025. Limited slots – book now!",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Inter 100",
+  "Inter 200",
+  "Inter 300",
+  "Inter 400",
+  "Inter 500",
+  "Inter 600",
+  "Inter 700",
+  "Inter 800",
+  "Inter 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 3,
+  "video": 0,
+  "libs": [
+   "gsap"
+  ]
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

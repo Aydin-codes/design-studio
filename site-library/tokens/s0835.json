@@ -1,0 +1,151 @@
+{
+ "id": "s0835",
+ "url": "https://www.dada-montreal.ca",
+ "capturedAt": "2026-12-11T05:45:39.218Z",
+ "finalUrl": "https://www.dada-montreal.ca/",
+ "tokens": {
+  "title": "DADA 2026 | Événement design immersif à Montréal — 1 & 2 oct.",
+  "body": "rgb(43, 43, 43)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    197
+   ],
+   [
+    "rgb(255, 255, 255)",
+    153
+   ],
+   [
+    "rgb(43, 43, 43)",
+    8
+   ],
+   [
+    "rgb(132, 88, 242)",
+    1
+   ],
+   [
+    "rgb(218, 218, 218)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(43, 43, 43)",
+    61
+   ],
+   [
+    "rgb(0, 130, 223)",
+    6
+   ],
+   [
+    "rgb(0, 0, 0)",
+    6
+   ],
+   [
+    "rgb(61, 182, 0)",
+    5
+   ],
+   [
+    "rgb(251, 73, 71)",
+    4
+   ],
+   [
+    "rgb(132, 88, 242)",
+    4
+   ],
+   [
+    "rgb(255, 90, 255)",
+    3
+   ],
+   [
+    "rgb(224, 224, 39)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Nimbus Sans L Regular 400",
+    273
+   ],
+   [
+    "Nimbus Roman No9 T OT Regular 400",
+    87
+   ]
+  ],
+  "fontSizes": [
+   [
+    "21.6px",
+    177
+   ],
+   [
+    "18px",
+    117
+   ],
+   [
+    "27px",
+    19
+   ],
+   [
+    "20.7px",
+    9
+   ],
+   [
+    "23.4px",
+    8
+   ],
+   [
+    "30.6px",
+    6
+   ],
+   [
+    "14.4px",
+    6
+   ],
+   [
+    "50.4px",
+    5
+   ],
+   [
+    "45px",
+    3
+   ],
+   [
+    "22.5px",
+    2
+   ]
+  ],
+  "radii": [],
+  "shadows": [
+   [
+    "rgb(43, 43, 43) 0px 0px 0px 1.5px",
+    4
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "DADA 2026 | Événement design immersif à Montréal — 1 & 2 oct.",
+  "lang": "fr-CA",
+  "description": "DADA réunit designers, artisans et architectes au RCA Building de Montréal les 1 et 2 octobre 2026. Installations immersives, ateliers et conférences. Billets en ligne.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Nimbus Roman No9 T OT Regular 400",
+  "Nimbus Sans L Regular 400",
+  "Inter 700",
+  "Nimbus Roman No9 T OT Regular Placeholder normal",
+  "Nimbus Sans L Regular Placeholder normal",
+  "Inter Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 26,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 14318,
+ "mobilePageHeight": 18122,
+ "mobileOverflowX": false
+}

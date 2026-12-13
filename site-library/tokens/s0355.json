@@ -1,0 +1,175 @@
+{
+ "id": "s0355",
+ "url": "https://www.olhalazarieva.com",
+ "capturedAt": "2026-12-11T05:34:35.954Z",
+ "finalUrl": "https://www.olhalazarieva.com/",
+ "tokens": {
+  "title": "Olha Lazarieva · Creative Designer",
+  "body": "rgb(247, 247, 247)",
+  "cssVars": {
+   "--bg-color": "#f7f7f7",
+   "--text-color": "#101010",
+   "--text-gray-color": "#908c8c",
+   "--text-gray-second-color": "#aaa",
+   "--white": "#fff",
+   "--transition-main": "cubic-bezier(0.11,0.82,0.39,0.92)"
+  },
+  "textColors": [
+   [
+    "rgb(16, 16, 16)",
+    297
+   ],
+   [
+    "rgb(239, 239, 239)",
+    67
+   ],
+   [
+    "rgb(255, 255, 255)",
+    45
+   ],
+   [
+    "rgb(247, 247, 247)",
+    29
+   ],
+   [
+    "rgb(96, 96, 96)",
+    4
+   ],
+   [
+    "rgb(170, 170, 170)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(16, 16, 16)",
+    10
+   ],
+   [
+    "rgb(241, 241, 241)",
+    1
+   ],
+   [
+    "rgb(247, 247, 247)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Sofia Sans Condensed 700",
+    209
+   ],
+   [
+    "Spline Sans Mono 300",
+    177
+   ],
+   [
+    "Spline Sans Mono 400",
+    57
+   ],
+   [
+    "Sofia Sans Condensed 600",
+    1
+   ],
+   [
+    "Sofia Sans Condensed 400",
+    1
+   ],
+   [
+    "Spline Sans Mono 600",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18px",
+    155
+   ],
+   [
+    "15px",
+    69
+   ],
+   [
+    "19.5px",
+    44
+   ],
+   [
+    "122.25px",
+    43
+   ],
+   [
+    "24px",
+    23
+   ],
+   [
+    "225px",
+    16
+   ],
+   [
+    "27px",
+    15
+   ],
+   [
+    "261.75px",
+    13
+   ],
+   [
+    "13.5px",
+    12
+   ],
+   [
+    "112.5px",
+    11
+   ]
+  ],
+  "radii": [
+   [
+    "2.25px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Olha Lazarieva · Creative Designer",
+  "lang": "en",
+  "description": "I’m an experienced web and UX/UI designer who crafts memorable web experiences for brands of all sizes.",
+  "h1": [
+   "0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n,\n0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n0\n1\n2\n3\n4\n5\n6\n7\n8\n9\nC\nR\nE\nA\nT\nI\nV\nE\nD\nE\nS\nI\nG\nN\nE\nR"
+  ],
+  "nav": [
+   "OLHA LAZARIEVA",
+   "WORKS\nW\nO\nR\nK\nS",
+   "CONNECT\nC\nO\nN\nN\nE\nC\nT",
+   "dribble",
+   "behance",
+   "linkedin",
+   "+38 096 468 31 71",
+   "instagram",
+   "telegram",
+   "facebook",
+   "dev - MM",
+   "CONTACT ME"
+  ]
+ },
+ "fontsLoaded": [
+  "Sofia Sans Condensed 700",
+  "Sofia Sans Condensed 600",
+  "Spline Sans Mono 300",
+  "Spline Sans Mono 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 3,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 13633,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

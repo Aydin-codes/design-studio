@@ -1,0 +1,158 @@
+{
+ "id": "s0659",
+ "url": "https://70materia.com",
+ "capturedAt": "2026-12-11T05:41:20.476Z",
+ "finalUrl": "https://70materia.com/",
+ "tokens": {
+  "title": "70Materia",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--radius": ".3rem",
+   "--line": ".1rem",
+   "--blur": ".5rem",
+   "--border": ".1rem solid currentColor",
+   "--ease-out": "cubic-bezier(.33, 1, .68, 1)",
+   "--ease-in": "cubic-bezier(.32, 0, .67, 0)",
+   "--color-black": "#000",
+   "--color-off-black": "#1e1e1e",
+   "--color-alpha-black": "#0000004d",
+   "--color-white": "#fff",
+   "--color-alpha-white": "#ffffffe0",
+   "--color-grey": "#bababa",
+   "--color-dark-sand": "#876a30",
+   "--color-sand": "#d2c5aa",
+   "--color-red": "red",
+   "--wrapper-float": "20rem",
+   "--wrapper-toast": "35rem",
+   "--wrapper-m": "96rem",
+   "--space-0": "0rem",
+   "--space-xxs": ".4rem",
+   "--space-xs": ".8rem",
+   "--space-s": "1.2rem",
+   "--space-m": "2.4rem",
+   "--space-l": "4.8rem",
+   "--space-xl": "10rem",
+   "--space-xxl": "18rem",
+   "--space-3xl": "26rem",
+   "--space-gap": ".8rem",
+   "--space-header": "4.8rem",
+   "--swiper-navigation-size": "44px",
+   "--swiper-theme-color": "var(--color-black)"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    38
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868)",
+    30
+   ],
+   [
+    "rgb(255, 255, 255)",
+    14
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    9
+   ],
+   [
+    "rgb(30, 30, 30)",
+    3
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "oklab(0.23503 0.0000106841 0.00000470877)",
+    1
+   ],
+   [
+    "rgb(210, 197, 170)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Matter Mono 400",
+    64
+   ],
+   [
+    "Matter 400",
+    18
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    42
+   ],
+   [
+    "10px",
+    18
+   ],
+   [
+    "15px",
+    8
+   ],
+   [
+    "20px",
+    6
+   ],
+   [
+    "13px",
+    4
+   ],
+   [
+    "19px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "3px",
+    9
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "70Materia",
+  "lang": "en-US",
+  "description": "70Materia® is a brand born from the encounter of material and design. Resulting in surfaces that reinterpret the Italian tradition with a contemporary twist, 70Materia is also a laboratory of ideas.",
+  "h1": [],
+  "nav": [
+   "ENGLISH",
+   "ITALIANO",
+   "MATERIAL",
+   "APPLICATIONS",
+   "View all",
+   "HORIZONTAL",
+   "VERTICAL",
+   "DESIGN",
+   "PRODUCTS",
+   "View all",
+   "SUPER GIUNTO",
+   "ATOLLO",
+   "SATELLITE",
+   "ORBITA"
+  ]
+ },
+ "fontsLoaded": [
+  "Matter 500",
+  "Matter Mono 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 6189,
+ "mobilePageHeight": 6822,
+ "mobileOverflowX": false
+}

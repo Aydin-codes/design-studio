@@ -1,0 +1,64 @@
+{
+ "id": "s0477",
+ "url": "https://www.davidchampiondesign.com",
+ "capturedAt": "2026-12-11T05:37:44.838Z",
+ "finalUrl": "https://davidchampiondesign.com/",
+ "tokens": {
+  "title": "David Champion Design",
+  "body": "rgb(255, 133, 163)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    15
+   ]
+  ],
+  "backgrounds": [],
+  "fonts": [
+   [
+    "system-ui 300",
+    14
+   ],
+   [
+    "system-ui 200",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "26px",
+    11
+   ],
+   [
+    "40px",
+    3
+   ],
+   [
+    "55px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "David Champion Design",
+  "lang": "en-GB",
+  "description": "",
+  "h1": [
+   "I'm David, an experienced UI/UX Designer and Front-End Developer from the U.K."
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 1735,
+ "mobilePageHeight": 1638,
+ "mobileOverflowX": false
+}

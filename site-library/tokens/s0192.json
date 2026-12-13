@@ -1,0 +1,89 @@
+{
+ "id": "s0192",
+ "url": "https://www.and2es.com",
+ "capturedAt": "2026-12-11T05:30:20.886Z",
+ "finalUrl": "https://www.and2es.com/",
+ "tokens": {
+  "title": "AND2ES™",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--font-sans": "Helvetica Neue,Helvetica,Arial,sans-serif",
+   "--black": "#000",
+   "--white": "#fff",
+   "--gutter": ".188rem",
+   "--swiper-theme-color": "#007aff"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    108
+   ],
+   [
+    "rgb(255, 255, 255)",
+    12
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    12
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(230, 230, 230)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Helvetica Neue 500",
+    120
+   ]
+  ],
+  "fontSizes": [
+   [
+    "11px",
+    120
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    13
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "AND2ES™",
+  "lang": "en",
+  "description": "AND2ES™ is an independent design studio specializing in books, publications, typography, brand identity, and digital experiences. Collaborating with brands, institutions, and artists across culture, music, and design.",
+  "h1": [],
+  "nav": [
+   "AND2ES™",
+   "Work",
+   "Index",
+   "Information",
+   "Instagram",
+   "Email",
+   "AND2ES™",
+   "Work",
+   "Index",
+   "Information"
+  ]
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,137 @@
+{
+ "id": "s0549",
+ "url": "https://contemporaryhum.com",
+ "capturedAt": "2026-12-11T05:39:16.433Z",
+ "finalUrl": "https://contemporaryhum.com/",
+ "tokens": {
+  "title": "Contemporary Hum",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--theme": "#000000",
+   "--theme-off": "#231f20",
+   "--notification-bar-height": "5em"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    1421
+   ],
+   [
+    "rgb(255, 255, 255)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(240, 241, 236)",
+    1
+   ],
+   [
+    "rgb(35, 31, 32)",
+    1
+   ],
+   [
+    "rgb(115, 112, 23)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "neuehaas-web 500",
+    1298
+   ],
+   [
+    "neuehaas-web 400",
+    88
+   ],
+   [
+    "quadrant-web 400",
+    33
+   ],
+   [
+    "soehne-web 400",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    1247
+   ],
+   [
+    "14px",
+    81
+   ],
+   [
+    "17.5px",
+    53
+   ],
+   [
+    "26.25px",
+    21
+   ],
+   [
+    "20px",
+    8
+   ],
+   [
+    "24px",
+    8
+   ],
+   [
+    "96.25px",
+    5
+   ],
+   [
+    "28px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Contemporary Hum",
+  "lang": "en",
+  "description": "We champion the international projects of New Zealand creative practitioners through publishing, events and projects.",
+  "h1": [
+   "Explore",
+   "Follow",
+   "CELEBRATING ALMOST A DECADE OF DISCOURSE, CONNECTION AND ADVOCACY"
+  ],
+  "nav": [
+   "FEATURED",
+   "WRITING",
+   "CALENDAR",
+   "PROJECTS",
+   "ABOUT",
+   "SUPPORT",
+   "SEARCH",
+   "Featured",
+   "Writing",
+   "Calendar",
+   "Projects",
+   "About",
+   "Support",
+   "Search"
+  ]
+ },
+ "fontsLoaded": [
+  "neuehaas-web 500",
+  "neuehaas-web 400",
+  "neuehaas-web 400 italic",
+  "soehne-web 400",
+  "quadrant-web 400",
+  "quadrant-web 400 italic"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 13701,
+ "mobilePageHeight": 19158,
+ "mobileOverflowX": false
+}

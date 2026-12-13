@@ -1,0 +1,219 @@
+{
+ "id": "s0461",
+ "url": "https://www.beardmeatsfood.co.uk",
+ "capturedAt": "2026-12-11T05:37:20.966Z",
+ "finalUrl": "https://www.beardmeatsfood.co.uk/",
+ "tokens": {
+  "title": "Beard Meats Food | Official Website | Epic Eating",
+  "body": "rgb(26, 26, 26)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(112, 112, 112)",
+    40
+   ],
+   [
+    "rgb(26, 26, 26)",
+    22
+   ],
+   [
+    "rgb(248, 248, 248)",
+    18
+   ],
+   [
+    "rgb(200, 200, 200)",
+    16
+   ],
+   [
+    "rgb(42, 163, 255)",
+    13
+   ],
+   [
+    "rgb(255, 255, 255)",
+    9
+   ],
+   [
+    "rgb(116, 116, 116)",
+    8
+   ],
+   [
+    "rgb(160, 160, 160)",
+    5
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(26, 26, 26)",
+    24
+   ],
+   [
+    "rgb(248, 248, 248)",
+    12
+   ],
+   [
+    "rgba(28, 28, 28, 0.81)",
+    8
+   ],
+   [
+    "rgba(255, 255, 255, 0.2)",
+    7
+   ],
+   [
+    "rgba(0, 0, 0, 0.6)",
+    2
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.4)",
+    2
+   ],
+   [
+    "rgb(51, 51, 51)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Roboto 400",
+    98
+   ],
+   [
+    "Thunder 700",
+    14
+   ],
+   [
+    "Roboto 700",
+    10
+   ],
+   [
+    "Roboto 500",
+    8
+   ],
+   [
+    "Roboto 600",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    62
+   ],
+   [
+    "14px",
+    24
+   ],
+   [
+    "13px",
+    21
+   ],
+   [
+    "16px",
+    7
+   ],
+   [
+    "18.08px",
+    4
+   ],
+   [
+    "178.08px",
+    4
+   ],
+   [
+    "80px",
+    4
+   ],
+   [
+    "264px",
+    3
+   ],
+   [
+    "229.153px",
+    1
+   ],
+   [
+    "20px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "10.08px",
+    12
+   ],
+   [
+    "10px",
+    8
+   ],
+   [
+    "2px",
+    8
+   ],
+   [
+    "1440px",
+    4
+   ],
+   [
+    "6.08px",
+    4
+   ],
+   [
+    "50%",
+    3
+   ],
+   [
+    "32px 32px 0px 0px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.2) 0px 0px 6px 0px",
+    2
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css?family=Roboto:regular,500"
+  ]
+ },
+ "meta": {
+  "title": "Beard Meats Food | Official Website | Epic Eating",
+  "lang": "en",
+  "description": "Join Beard Meats Food on his epic journey of bearded eating feats and monumental food challenges. Love big eating? You're in the right place!",
+  "h1": [
+   "BEARD\nBEARD ARMY\nMEATS\nFOOD\nLET'S GET IT",
+   "5,547,351",
+   "BEARD MEATS FOOD"
+  ],
+  "nav": [
+   "home",
+   "Youtube",
+   "Podcast",
+   "Shop",
+   "YOUTUBE",
+   "PODCAST"
+  ]
+ },
+ "fontsLoaded": [
+  "Thunder 700",
+  "Roboto 400",
+  "Roboto 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 8,
+  "canvas": 0,
+  "video": 0,
+  "libs": [
+   "gsap",
+   "ScrollTrigger"
+  ]
+ },
+ "pageHeight": 4097,
+ "mobilePageHeight": 3084,
+ "mobileOverflowX": false
+}

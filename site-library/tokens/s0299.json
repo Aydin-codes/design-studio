@@ -1,0 +1,206 @@
+{
+ "id": "s0299",
+ "url": "https://readymag.website/5818315",
+ "capturedAt": "2026-12-11T05:33:10.832Z",
+ "finalUrl": "https://readymag.website/u1844866726/5818315/",
+ "tokens": {
+  "title": "ux/ui designer's portfolio",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    334
+   ],
+   [
+    "rgb(34, 34, 34)",
+    51
+   ],
+   [
+    "rgb(20, 20, 20)",
+    29
+   ],
+   [
+    "rgb(0, 0, 0)",
+    24
+   ],
+   [
+    "rgb(16, 50, 207)",
+    14
+   ],
+   [
+    "rgba(236, 234, 227, 0.8)",
+    12
+   ],
+   [
+    "rgb(236, 234, 227)",
+    10
+   ],
+   [
+    "rgba(34, 34, 34, 0.8)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(0, 0, 0, 0.05)",
+    49
+   ],
+   [
+    "rgba(38, 38, 38, 0)",
+    29
+   ],
+   [
+    "rgba(0, 0, 0, 0.1)",
+    19
+   ],
+   [
+    "rgb(255, 255, 255)",
+    6
+   ],
+   [
+    "rgb(236, 234, 227)",
+    2
+   ],
+   [
+    "rgb(82, 107, 147)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgb(128, 128, 128)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "-apple-system 700",
+    179
+   ],
+   [
+    "-apple-system 500",
+    178
+   ],
+   [
+    "Inter 400",
+    103
+   ],
+   [
+    "-apple-system 600",
+    22
+   ],
+   [
+    "-apple-system 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    379
+   ],
+   [
+    "18px",
+    47
+   ],
+   [
+    "14px",
+    16
+   ],
+   [
+    "24px",
+    16
+   ],
+   [
+    "16px",
+    12
+   ],
+   [
+    "38px",
+    4
+   ],
+   [
+    "22px",
+    4
+   ],
+   [
+    "100px",
+    1
+   ],
+   [
+    "29px",
+    1
+   ],
+   [
+    "70px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "79px",
+    58
+   ],
+   [
+    "12px",
+    49
+   ],
+   [
+    "10px",
+    26
+   ],
+   [
+    "6px",
+    20
+   ],
+   [
+    "5px",
+    18
+   ],
+   [
+    "32px",
+    9
+   ],
+   [
+    "40px",
+    3
+   ],
+   [
+    "15px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://readymag.website/api/fonts/webtype/css",
+   "https://readymag.website/api/fonts/typetoday/css",
+   "https://fonts.googleapis.com/css?family=Inter:400,700,500,600&subset=latin,vietnamese,khmer,cyrillic-ext,greek-ext,greek,devanagari,latin-ext,cyrillic",
+   "https://fonts.googleapis.com/css?family=Inter:400,700,500,600&subset=latin,vietnamese,khmer,cyrillic-ext,greek-ext,greek,devanagari,latin-ext,cyrillic"
+  ]
+ },
+ "meta": {
+  "title": "ux/ui designer's portfolio",
+  "lang": "",
+  "description": "ux/ui designer's portfolio",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Inter 400",
+  "Inter 500",
+  "Inter 600",
+  "Inter 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

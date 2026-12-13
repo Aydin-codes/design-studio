@@ -1,0 +1,207 @@
+{
+ "id": "s1163",
+ "url": "https://newminds.studio/concept-elune",
+ "capturedAt": "2026-12-11T05:53:25.430Z",
+ "finalUrl": "https://newminds.studio/concept-elune",
+ "tokens": {
+  "title": "ELUNE — A Private Symptom Diary | New Minds Product Case",
+  "body": "rgb(250, 247, 243)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(75, 48, 58)",
+    31
+   ],
+   [
+    "rgb(116, 102, 107)",
+    29
+   ],
+   [
+    "rgb(245, 243, 239)",
+    9
+   ],
+   [
+    "rgb(255, 255, 255)",
+    6
+   ],
+   [
+    "rgb(250, 247, 243)",
+    5
+   ],
+   [
+    "rgb(151, 119, 130)",
+    3
+   ],
+   [
+    "rgb(227, 213, 219)",
+    3
+   ],
+   [
+    "rgb(141, 98, 110)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(75, 48, 58)",
+    5
+   ],
+   [
+    "rgb(230, 224, 239)",
+    2
+   ],
+   [
+    "rgb(16, 18, 21)",
+    2
+   ],
+   [
+    "rgb(49, 37, 43)",
+    2
+   ],
+   [
+    "rgb(108, 125, 100)",
+    1
+   ],
+   [
+    "rgb(235, 228, 238)",
+    1
+   ],
+   [
+    "rgb(239, 226, 217)",
+    1
+   ],
+   [
+    "rgb(245, 233, 224)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "EluneSans 400",
+    50
+   ],
+   [
+    "EluneSans 600",
+    24
+   ],
+   [
+    "EluneSerif 400",
+    15
+   ],
+   [
+    "EluneSerif 600",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    19
+   ],
+   [
+    "10px",
+    14
+   ],
+   [
+    "14px",
+    12
+   ],
+   [
+    "9px",
+    10
+   ],
+   [
+    "63.36px",
+    9
+   ],
+   [
+    "16px",
+    7
+   ],
+   [
+    "13px",
+    3
+   ],
+   [
+    "22px",
+    3
+   ],
+   [
+    "11px",
+    3
+   ],
+   [
+    "32px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    6
+   ],
+   [
+    "100px",
+    4
+   ],
+   [
+    "28px",
+    3
+   ],
+   [
+    "20px",
+    3
+   ],
+   [
+    "40px",
+    2
+   ],
+   [
+    "32px",
+    2
+   ],
+   [
+    "160px 160px 28px 28px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(75, 48, 58, 0.125) 0px 22px 35px 0px",
+    2
+   ],
+   [
+    "rgba(75, 48, 58, 0.1) 0px 14px 35px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "ELUNE — A Private Symptom Diary | New Minds Product Case",
+  "lang": "en",
+  "description": "Inside ELUNE by New Minds: a calm daily check-in, a searchable symptom diary and privacy by design. Explore the live web diary and its printable symptom report.",
+  "h1": [
+   "A little space\nto understand\nyourself."
+  ],
+  "nav": [
+   "NEW MINDS\n®",
+   "Our work",
+   "Meet ELUNE\n↗"
+  ]
+ },
+ "fontsLoaded": [
+  "EluneSerif normal",
+  "EluneSans 400",
+  "EluneSans 600"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 5089,
+ "mobilePageHeight": 7200,
+ "mobileOverflowX": false
+}

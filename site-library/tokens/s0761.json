@@ -1,0 +1,121 @@
+{
+ "id": "s0761",
+ "url": "https://damso.com",
+ "capturedAt": "2026-12-11T05:43:43.414Z",
+ "finalUrl": "https://damso.com/",
+ "tokens": {
+  "title": "Damso.com - Damso",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    4
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(208, 208, 208)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    5
+   ],
+   [
+    "rgb(33, 33, 33)",
+    4
+   ],
+   [
+    "rgb(130, 130, 130)",
+    1
+   ],
+   [
+    "rgb(52, 52, 52)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "grotesk 700",
+    5
+   ],
+   [
+    "grotesk 500",
+    1
+   ],
+   [
+    "grotesk 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "9.9999px",
+    4
+   ],
+   [
+    "11.9999px",
+    1
+   ],
+   [
+    "10.9999px",
+    1
+   ],
+   [
+    "15.9998px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "3.99996px",
+    10
+   ],
+   [
+    "3.35544e+07px",
+    8
+   ],
+   [
+    "7.99992px",
+    2
+   ],
+   [
+    "1.7857px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Damso.com - Damso",
+  "lang": "fr-fr",
+  "description": "Simple aperçu de mon univers.",
+  "h1": [],
+  "nav": [
+   "SHOP",
+   "WORLD",
+   "TOURNÉE"
+  ]
+ },
+ "fontsLoaded": [
+  "grotesk 400",
+  "grotesk 500",
+  "grotesk 700",
+  "grotesk Fallback normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

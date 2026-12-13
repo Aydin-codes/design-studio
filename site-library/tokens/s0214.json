@@ -1,0 +1,200 @@
+{
+ "id": "s0214",
+ "url": "https://driftime.com",
+ "capturedAt": "2026-12-11T05:31:04.535Z",
+ "finalUrl": "https://driftime.com/",
+ "tokens": {
+  "title": "Home | Driftime® - The Guide to your Hero™",
+  "body": "lab(0 0 0)",
+  "cssVars": {
+   "--animate-in-duration": ".8s",
+   "--animate-in-duration-reduced": ".4s",
+   "--animate-in-stagger": "50ms",
+   "--safe-zone": "calc(6.5rem + env(safe-area-inset-top))",
+   "--menu-offset": "1.5rem",
+   "--menu-offset-top": "calc(var(--menu-offset) + env(safe-area-inset-top))",
+   "--menu-offset-bottom": "calc(var(--menu-offset) + env(safe-area-inset-bottom))",
+   "--logos-visible-count": "6"
+  },
+  "textColors": [
+   [
+    "lab(95.8929 0.0439584 2.67313)",
+    72
+   ],
+   [
+    "lab(6.83201 0.368454 -1.35136)",
+    28
+   ],
+   [
+    "lab(51.302 -0.0430048 1.52644)",
+    7
+   ],
+   [
+    "oklch(0.9363 0.0649 83.56)",
+    4
+   ],
+   [
+    "oklab(0.579999 -0.000110179 0.00401193 / 0.8)",
+    4
+   ],
+   [
+    "oklch(0.9094 0.0354 72.88)",
+    3
+   ],
+   [
+    "oklch(0.9215 0.0676 76.95)",
+    2
+   ],
+   [
+    "oklch(0.9576 0.0171 174.06)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "oklab(0.248 0.000831395 -0.00287579 / 0.8)",
+    45
+   ],
+   [
+    "lab(6.83201 0.368454 -1.35136)",
+    14
+   ],
+   [
+    "lab(100 0 0)",
+    14
+   ],
+   [
+    "lab(95.8929 0.0439584 2.67313)",
+    11
+   ],
+   [
+    "oklab(0.964298 0.00015673 0.00702012 / 0.2)",
+    10
+   ],
+   [
+    "lab(0 0 0)",
+    6
+   ],
+   [
+    "oklch(0.321 0.0108 122.04)",
+    1
+   ],
+   [
+    "oklch(0.2901 0.0851 261.85)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Geist 400",
+    71
+   ],
+   [
+    "Geist 500",
+    46
+   ],
+   [
+    "landour 800",
+    6
+   ],
+   [
+    "Geist 800",
+    1
+   ],
+   [
+    "Geist 600",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    50
+   ],
+   [
+    "12px",
+    45
+   ],
+   [
+    "24px",
+    11
+   ],
+   [
+    "120px",
+    6
+   ],
+   [
+    "16px",
+    4
+   ],
+   [
+    "30px",
+    4
+   ],
+   [
+    "18px",
+    4
+   ],
+   [
+    "60px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    162
+   ],
+   [
+    "3.35544e+07px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 1px 2px 0px",
+    14
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0 0 0 / 0.4) 0px 1px 2px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Home | Driftime® - The Guide to your Hero™",
+  "lang": "en",
+  "description": "Driftime® are an impact-first strategic and creative partner with a policy-adjacent focus, working with organisations to build credibility, trust and leverage that drives social and environmental progress.",
+  "h1": [
+   "THE GUIDE\nTO YOUR HERO\n™",
+   "STRATEGY",
+   "BRAND"
+  ],
+  "nav": [
+   "Home",
+   "Our Work",
+   "About Us",
+   "Latest News",
+   "Contact Us",
+   "Policies",
+   "Newsletter"
+  ]
+ },
+ "fontsLoaded": [
+  "Geist 400",
+  "Geist 500",
+  "Geist 600",
+  "Geist Fallback normal",
+  "landour 800"
+ ],
+ "motionHints": {
+  "runningAnimations": 64,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 12372,
+ "mobilePageHeight": 11738,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,95 @@
+{
+ "id": "s0412",
+ "url": "https://www.daniellelevitt.com",
+ "capturedAt": "2026-12-11T05:36:15.184Z",
+ "finalUrl": "https://www.daniellelevitt.com/",
+ "tokens": {
+  "title": "Film director and photographer — Danielle Levitt",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--media-object-fit": "cover",
+   "--logo-color": "#E63E3E"
+  },
+  "textColors": [
+   [
+    "rgb(110, 123, 72)",
+    21
+   ],
+   [
+    "rgb(0, 0, 0)",
+    11
+   ],
+   [
+    "rgb(138, 109, 70)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(224, 42, 71)",
+    8
+   ],
+   [
+    "rgb(247, 247, 247)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Helvetica Now Display 800",
+    22
+   ],
+   [
+    "Helvetica Now Display Condensed 800",
+    14
+   ]
+  ],
+  "fontSizes": [
+   [
+    "72px",
+    14
+   ],
+   [
+    "28.8px",
+    11
+   ],
+   [
+    "10px",
+    10
+   ],
+   [
+    "18px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": [
+   "https://www.daniellelevitt.com/fonts/13ca6b78-8b50-4c1b-ab2b-f5f977744644.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Film director and photographer — Danielle Levitt",
+  "lang": "en",
+  "description": "Danielle Levitt is a film director and classical portrait and fashion photographer.",
+  "h1": [
+   "Danielle Levitt is a film director and photographer whose work covers two decades of documenting music, art, fashion, and celebrity."
+  ],
+  "nav": [
+   "D\nanielle\n — L\nevitt"
+  ]
+ },
+ "fontsLoaded": [
+  "Helvetica Now Display 800",
+  "Helvetica Now Display Condensed 800"
+ ],
+ "motionHints": {
+  "runningAnimations": 37,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 3149,
+ "mobilePageHeight": 2229,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,194 @@
+{
+ "id": "s0290",
+ "url": "https://blode.co",
+ "capturedAt": "2026-12-11T05:32:59.460Z",
+ "finalUrl": "https://blode.co/",
+ "tokens": {
+  "title": "Matthew Blode | Co-founder & CTO at Amtec AI, two exits",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--lightningcss-light": "initial",
+   "--lightningcss-dark": "",
+   "--radius": ".625rem",
+   "--background": "#fff",
+   "--foreground": "#121212",
+   "--card": "#fff",
+   "--card-foreground": "#121212",
+   "--popover": "#fff",
+   "--popover-foreground": "#121212",
+   "--primary": "#3452ea",
+   "--primary-foreground": "#fff",
+   "--secondary": "#fff",
+   "--secondary-foreground": "#121212",
+   "--surface": "#f2f2f2",
+   "--muted": "#f2f2f2",
+   "--muted-foreground": "#696969",
+   "--accent": "#3452ea",
+   "--accent-foreground": "#fff",
+   "--destructive": "#e40014",
+   "--border": "#12121229",
+   "--input": "#12121229",
+   "--ring": "#3452ea"
+  },
+  "textColors": [
+   [
+    "lab(100 0 0)",
+    96
+   ],
+   [
+    "oklab(0.999998 -0.00000980496 0.0000234246 / 0.7)",
+    19
+   ],
+   [
+    "lab(5.26802 0 0)",
+    8
+   ],
+   [
+    "lab(40.9663 32.3392 -81.3993)",
+    3
+   ],
+   [
+    "oklab(0.999998 -0.00000980496 0.0000234246 / 0.85)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "lab(100 0 0)",
+    12
+   ],
+   [
+    "oklab(0.999998 -0.00000980496 0.0000234246 / 0.1)",
+    10
+   ],
+   [
+    "rgb(255, 255, 255)",
+    7
+   ],
+   [
+    "lab(40.9663 32.3392 -81.3993)",
+    6
+   ],
+   [
+    "oklab(0.999998 -0.00000980496 0.0000234246 / 0.75)",
+    4
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.3)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 400",
+    58
+   ],
+   [
+    "editorialOld 400",
+    52
+   ],
+   [
+    "Inter 500",
+    17
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    37
+   ],
+   [
+    "48px",
+    25
+   ],
+   [
+    "20px",
+    21
+   ],
+   [
+    "16px",
+    17
+   ],
+   [
+    "18px",
+    13
+   ],
+   [
+    "30px",
+    7
+   ],
+   [
+    "24px",
+    6
+   ],
+   [
+    "96px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    36
+   ],
+   [
+    "6px",
+    27
+   ],
+   [
+    "16px",
+    10
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.277998 -0.00751148 -0.0321264 / 0.075) 0px 0px 0px 1px, oklab(0.277998 -0.00751148 -0.0321264 / 0.05) 0px 10px 15px -3px, oklab(0.277998 -0.00751148 -0.0321264 / 0.05) 0px 4px 6px -4px",
+    14
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.999994 0.0000455678 0.0000200868 / 0.2) 0px 0px 0px 4px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    6
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Matthew Blode | Co-founder & CTO at Amtec AI, two exits",
+  "lang": "en",
+  "description": "Matthew Blode is co-founder and CTO of Amtec AI in Melbourne. He co-founded Fingertip and VenueSafe, sold both, made Forbes 30 Under 30, and ships open-source tools.",
+  "h1": [
+   "Matthew Blode"
+  ],
+  "nav": [
+   "Matthew Blode",
+   "Matthew Blode",
+   "Projects",
+   "About",
+   "Writing",
+   "Speaking",
+   "Contact",
+   "Blode UI",
+   "Icons",
+   "Edda",
+   "Done Bear",
+   "Taste Training",
+   "All projects",
+   "Writing"
+  ]
+ },
+ "fontsLoaded": [
+  "editorialOld 400 600",
+  "editorialOld 400 600 italic",
+  "editorialOld Fallback normal",
+  "Inter 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 27,
+  "canvas": 2,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

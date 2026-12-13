@@ -1,0 +1,131 @@
+{
+ "id": "s0472",
+ "url": "https://skyclock.yaybrigade.com",
+ "capturedAt": "2026-12-11T05:37:37.166Z",
+ "finalUrl": "https://skyclock.yaybrigade.com/",
+ "tokens": {
+  "title": "Sky Clock",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {
+   "--white": "#EBEEF3",
+   "--transparent-white": "rgba(235, 238, 243, 0.2)",
+   "--transparent-yellow": "rgba(247, 212, 113, 0.5)",
+   "--tranparent-orange": "rgba(244, 169, 48, 0.7)",
+   "--yellow": "#eedc54",
+   "--orange": "#f4a930",
+   "--transparent": "rgba(235, 238, 243, 0)",
+   "--twilight": "#000330",
+   "--light-gray": "#2E3157",
+   "--size-010": ".194rem",
+   "--size-020": ".232rem",
+   "--size-030": ".279rem",
+   "--size-040": ".334rem",
+   "--size-050": ".401rem",
+   "--size-060": ".482rem",
+   "--size-070": ".578rem",
+   "--size-080": ".694rem",
+   "--size-090": ".833rem",
+   "--size-100": "1rem",
+   "--size-200": "1.2rem",
+   "--size-300": "1.44rem",
+   "--size-400": "1.728rem",
+   "--size-500": "2.074rem",
+   "--size-600": "2.488rem",
+   "--size-700": "2.986rem",
+   "--size-800": "3.584rem",
+   "--size-900": "4.301rem"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    27
+   ],
+   [
+    "rgba(255, 255, 255, 0.6)",
+    23
+   ],
+   [
+    "rgb(235, 238, 243)",
+    7
+   ],
+   [
+    "rgb(153, 153, 153)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(235, 238, 243, 0.2)",
+    4
+   ],
+   [
+    "rgb(0, 0, 0)",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.7)",
+    1
+   ],
+   [
+    "rgb(26, 102, 254)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "menco 400",
+    59
+   ]
+  ],
+  "fontSizes": [
+   [
+    "25.6px",
+    34
+   ],
+   [
+    "17.7664px",
+    25
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    49
+   ],
+   [
+    "53.0944px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(244, 169, 48) 0px 0px 5px 0px, rgb(244, 169, 48) 0px 0px 5px 0px",
+    24
+   ],
+   [
+    "rgba(0, 0, 0, 0.2) 0px 6px 6px 0px, rgba(0, 0, 0, 0.1) 0px 0px 20px 0px",
+    4
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Sky Clock",
+  "lang": "en",
+  "description": "A poetic view of today’s sky.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "menco 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,228 @@
+{
+ "id": "s0776",
+ "url": "https://www.collabcapitolium.fr",
+ "capturedAt": "2026-12-11T05:44:06.239Z",
+ "finalUrl": "https://www.collabcapitolium.fr/",
+ "tokens": {
+  "title": "Capitolium | TéFéCé x Stade Toulousain",
+  "body": "rgb(240, 227, 207)",
+  "cssVars": {
+   "--color-dark-gold": "#c3a677",
+   "--color-light-gold": "#f0e3cf",
+   "--color-dark": "#0b090a",
+   "--color-cta-gray": "#3a3a3a",
+   "--color-dark-gray": "#58595b",
+   "--color-light-gray": "#a7a0a1",
+   "--color-white": "#fff",
+   "--max-width": "2560px",
+   "--gutter": "10px"
+  },
+  "textColors": [
+   [
+    "rgb(195, 166, 119)",
+    197
+   ],
+   [
+    "rgb(255, 255, 255)",
+    115
+   ],
+   [
+    "rgb(240, 227, 207)",
+    114
+   ],
+   [
+    "rgb(88, 89, 91)",
+    58
+   ],
+   [
+    "rgb(167, 160, 161)",
+    23
+   ],
+   [
+    "rgb(0, 0, 0)",
+    5
+   ],
+   [
+    "rgb(181, 160, 124)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(240, 227, 207)",
+    30
+   ],
+   [
+    "",
+    26
+   ],
+   [
+    "rgb(88, 89, 91)",
+    18
+   ],
+   [
+    "rgb(58, 58, 58)",
+    8
+   ],
+   [
+    "rgb(195, 166, 119)",
+    5
+   ],
+   [
+    "rgb(255, 255, 255)",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0.95)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "gin 400",
+    254
+   ],
+   [
+    "Edwardian Script 400",
+    214
+   ],
+   [
+    "Times 400",
+    35
+   ],
+   [
+    "Axeptio Inter 400",
+    3
+   ],
+   [
+    "Axeptio Rubik 400",
+    3
+   ],
+   [
+    "Axeptio Inter 500",
+    2
+   ],
+   [
+    "Axeptio F37 Judge 400",
+    1
+   ],
+   [
+    "Axeptio F37 Judge 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "387.027px",
+    190
+   ],
+   [
+    "12px",
+    181
+   ],
+   [
+    "16px",
+    52
+   ],
+   [
+    "59.7946px",
+    24
+   ],
+   [
+    "77.4054px",
+    23
+   ],
+   [
+    "23.7405px",
+    13
+   ],
+   [
+    "15.7405px",
+    12
+   ],
+   [
+    "39.4811px",
+    6
+   ],
+   [
+    "14px",
+    3
+   ],
+   [
+    "13px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    26
+   ],
+   [
+    "50%",
+    12
+   ],
+   [
+    "20px",
+    6
+   ],
+   [
+    "8px 8px 0px 0px",
+    1
+   ],
+   [
+    "1px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    26
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px inset",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.15) 0px 4px 24px 0px, rgba(0, 0, 0, 0.05) 0px 2px 6px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://www.collabcapitolium.fr/fonts/Edwardian-Script-Regular.woff2",
+   "https://www.collabcapitolium.fr/fonts/Times-Regular.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Capitolium | TéFéCé x Stade Toulousain",
+  "lang": "fr",
+  "description": "Le TéFéCé et le Stade Toulousain, s'associent pour une collaboration inédite : pour la première fois dans le monde, deux clubs d'une même ville s'unissent pour jouer avec la même tenue, le même weekend.",
+  "h1": [
+   "CAPITOLIUM | TÉFÉCÉ X STADE TOULOUSAIN"
+  ],
+  "nav": [
+   "Boutique\nToulouse FC",
+   "Mentions légales"
+  ]
+ },
+ "fontsLoaded": [
+  "gin 400",
+  "Edwardian Script 400",
+  "Times 400",
+  "Axeptio CJK Fallback 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 3,
+  "video": 11,
+  "libs": []
+ },
+ "pageHeight": 79633,
+ "mobilePageHeight": 39429,
+ "mobileOverflowX": false
+}

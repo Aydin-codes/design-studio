@@ -1,0 +1,203 @@
+{
+ "id": "s0105",
+ "url": "https://www.glyphsandgrids.com",
+ "capturedAt": "2026-12-11T05:27:37.103Z",
+ "finalUrl": "https://www.glyphsandgrids.com/",
+ "tokens": {
+  "title": "Glyphs & Grids — Font Manager for macOS",
+  "body": "rgb(5, 6, 23)",
+  "cssVars": {
+   "--bg": "#050617",
+   "--font": "-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Helvetica Neue', sans-serif"
+  },
+  "textColors": [
+   [
+    "rgba(255, 255, 255, 0.9)",
+    15
+   ],
+   [
+    "rgba(255, 255, 255, 0.35)",
+    7
+   ],
+   [
+    "rgba(255, 255, 255, 0.55)",
+    5
+   ],
+   [
+    "rgba(255, 255, 255, 0.5)",
+    4
+   ],
+   [
+    "rgb(255, 255, 255)",
+    3
+   ],
+   [
+    "rgba(255, 255, 255, 0.75)",
+    3
+   ],
+   [
+    "rgba(255, 255, 255, 0.6)",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.3)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(255, 255, 255, 0.05)",
+    4
+   ],
+   [
+    "rgb(12, 14, 28)",
+    1
+   ],
+   [
+    "rgb(58, 58, 60)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgb(66, 114, 245)",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.1)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "-apple-system 300",
+    20
+   ],
+   [
+    "-apple-system 400",
+    17
+   ],
+   [
+    "CSLionaMono 400",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "60px",
+    15
+   ],
+   [
+    "15px",
+    6
+   ],
+   [
+    "16px",
+    5
+   ],
+   [
+    "20px",
+    5
+   ],
+   [
+    "20.8px",
+    3
+   ],
+   [
+    "12px",
+    3
+   ],
+   [
+    "18px",
+    1
+   ],
+   [
+    "22px",
+    1
+   ],
+   [
+    "13px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    10
+   ],
+   [
+    "18px",
+    5
+   ],
+   [
+    "14px",
+    5
+   ],
+   [
+    "16px",
+    2
+   ],
+   [
+    "12px",
+    1
+   ],
+   [
+    "10px",
+    1
+   ],
+   [
+    "19px",
+    1
+   ],
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.75) 0px 40px 100px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.08) 0px 0px 0px 0.5px inset",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.32) 0px 2px 6px 0px, rgba(0, 0, 0, 0.18) 0px 0.5px 1px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,300;0,14..32,400;0,14..32,500;1,14..32,300;1,14..32,400&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Glyphs & Grids — Font Manager for macOS",
+  "lang": "en",
+  "description": "Find, preview, and organize your fonts without switching between five apps. Glyphs & Grids is a native macOS font manager.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "CSLionaMono normal",
+  "Inter 300",
+  "Inter 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 2,
+  "libs": [
+   "gsap",
+   "ScrollTrigger"
+  ]
+ },
+ "pageHeight": 4213,
+ "mobilePageHeight": 4620,
+ "mobileOverflowX": false
+}

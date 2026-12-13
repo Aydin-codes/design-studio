@@ -1,0 +1,217 @@
+{
+ "id": "s0084",
+ "url": "https://www.canvas.supply/?aff=xz60x",
+ "capturedAt": "2026-12-11T05:27:04.343Z",
+ "finalUrl": "https://www.canvas.supply/?aff=xz60x",
+ "tokens": {
+  "title": "Canvas Supply – Framer Templates, AI-Skills & Prompts",
+  "body": "rgb(18, 18, 18)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(140, 140, 140)",
+    73
+   ],
+   [
+    "rgb(255, 255, 255)",
+    45
+   ],
+   [
+    "rgb(18, 18, 18)",
+    3
+   ],
+   [
+    "rgb(110, 180, 255)",
+    3
+   ],
+   [
+    "rgb(140, 255, 169)",
+    2
+   ],
+   [
+    "rgb(217, 85, 37)",
+    2
+   ],
+   [
+    "rgb(255, 90, 87)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(18, 18, 18)",
+    30
+   ],
+   [
+    "rgb(28, 28, 28)",
+    10
+   ],
+   [
+    "rgb(38, 38, 38)",
+    6
+   ],
+   [
+    "rgb(255, 255, 255)",
+    4
+   ],
+   [
+    "rgb(34, 34, 34)",
+    4
+   ],
+   [
+    "rgb(13, 33, 56)",
+    3
+   ],
+   [
+    "color(display-p3 1 1 1)",
+    2
+   ],
+   [
+    "rgb(8, 51, 0)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "GT Standard L Regular 400",
+    86
+   ],
+   [
+    "GT Standard L Semibold 600",
+    44
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    41
+   ],
+   [
+    "14px",
+    29
+   ],
+   [
+    "16px",
+    20
+   ],
+   [
+    "10px",
+    7
+   ],
+   [
+    "18px",
+    6
+   ],
+   [
+    "15px",
+    5
+   ],
+   [
+    "20px",
+    4
+   ],
+   [
+    "28.8px",
+    4
+   ],
+   [
+    "14.08px",
+    4
+   ],
+   [
+    "22px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "20px",
+    9
+   ],
+   [
+    "100px",
+    8
+   ],
+   [
+    "7px",
+    8
+   ],
+   [
+    "6px",
+    7
+   ],
+   [
+    "5px",
+    6
+   ],
+   [
+    "12px",
+    4
+   ],
+   [
+    "8px",
+    4
+   ],
+   [
+    "4px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(51, 51, 51) 0px 0px 0px 1px",
+    7
+   ],
+   [
+    "rgb(34, 34, 34) 1px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 74px 0px inset",
+    6
+   ],
+   [
+    "rgb(34, 34, 34) 0px 0px 0px 1px, rgba(0, 0, 0, 0.09) 0px 1.98193px 1.98193px -0.46875px, rgba(0, 0, 0, 0.09) 0px 4.69753px 4.69753px -0.9375px, rgba(0, 0, 0, 0.09) 0px 8.56878px 8.56878px -1.40625px, rgba(0, 0, 0, 0.08) 0px 14.2456px 14.2456px -1.875px, rgba(0, 0, 0, 0.08) 0px 23.0055px 23.0055px -2.34375px, rgba(0, 0, 0, 0.07) 0px 37.6577px 37.6577px -2.8125px, rgba(0, 0, 0, 0.06) 0px 64.8439px 64.8439px -3.28125px, rgba(0, 0, 0, 0.03) 0px 118px 118px -3.75px",
+    6
+   ],
+   [
+    "rgb(34, 34, 34) 1px 1px 0px 0px",
+    6
+   ],
+   [
+    "rgba(255, 255, 255, 0) 0px 0px 0px 2px",
+    5
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Canvas Supply – Framer Templates, AI-Skills & Prompts",
+  "lang": "en",
+  "description": "Premium and free Framer templates, AI-Skills that teach your agent to build like a senior designer, and free prompts for everyday Framer tasks.",
+  "h1": [
+   "Premium Framer templates, AI-skills, and prompts to kickstart your next website build."
+  ],
+  "nav": [
+   "Browse",
+   "Templates",
+   "AI-Skills",
+   "Prompts",
+   "Guides",
+   "Help",
+   "My Orders",
+   "All-Access Pass"
+  ]
+ },
+ "fontsLoaded": [
+  "GT Standard L Regular 400",
+  "GT Standard L Semibold 600",
+  "GT Standard L Regular Placeholder normal",
+  "GT Standard L Semibold Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 4257,
+ "mobilePageHeight": 7319,
+ "mobileOverflowX": false
+}

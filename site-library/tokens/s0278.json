@@ -1,0 +1,175 @@
+{
+ "id": "s0278",
+ "url": "https://rfeasley.io",
+ "capturedAt": "2026-12-11T05:32:41.644Z",
+ "finalUrl": "https://rfeasley.io/",
+ "tokens": {
+  "title": "Robert Feasley",
+  "body": "rgb(245, 244, 241)",
+  "cssVars": {
+   "--bg": "#f5f4f1",
+   "--text-primary": "#1a1a1a",
+   "--text-muted": "#999",
+   "--text-subtle": "#ccc",
+   "--frame": "#0d0d0d"
+  },
+  "textColors": [
+   [
+    "rgb(153, 153, 153)",
+    38
+   ],
+   [
+    "rgb(85, 85, 85)",
+    28
+   ],
+   [
+    "rgb(26, 26, 26)",
+    26
+   ],
+   [
+    "rgb(204, 204, 204)",
+    8
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(255, 255, 255, 0.45)",
+    20
+   ],
+   [
+    "rgb(245, 244, 241)",
+    7
+   ],
+   [
+    "rgb(204, 204, 204)",
+    5
+   ],
+   [
+    "rgba(255, 255, 255, 0.95)",
+    4
+   ],
+   [
+    "rgba(17, 20, 26, 0)",
+    4
+   ],
+   [
+    "rgba(245, 244, 241, 0.72)",
+    4
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgba(245, 244, 241, 0.45)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "GeistSans 400",
+    67
+   ],
+   [
+    "GeistSans 600",
+    32
+   ],
+   [
+    "GeistSans 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    37
+   ],
+   [
+    "12px",
+    29
+   ],
+   [
+    "30px",
+    12
+   ],
+   [
+    "16px",
+    11
+   ],
+   [
+    "22px",
+    9
+   ],
+   [
+    "24px",
+    1
+   ],
+   [
+    "11px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    24
+   ],
+   [
+    "999px",
+    21
+   ],
+   [
+    "1px",
+    6
+   ],
+   [
+    "42px 42px 0px 0px",
+    4
+   ],
+   [
+    "44px",
+    1
+   ],
+   [
+    "36px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.2) 0px 1px 10px 0px",
+    9
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    4
+   ],
+   [
+    "rgba(255, 255, 255, 0.1) 0px 0px 0px 1px inset",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Robert Feasley",
+  "lang": "en",
+  "description": "narrative · systems · ai tooling",
+  "h1": [
+   "Robert Feasley"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "GeistSans 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 5,
+  "canvas": 0,
+  "video": 9,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

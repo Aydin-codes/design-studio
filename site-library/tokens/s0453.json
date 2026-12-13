@@ -1,0 +1,195 @@
+{
+ "id": "s0453",
+ "url": "https://forms.supply",
+ "capturedAt": "2026-12-11T05:37:12.334Z",
+ "finalUrl": "https://forms.supply/",
+ "tokens": {
+  "title": "Forms.Supply",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    72
+   ],
+   [
+    "rgb(153, 153, 153)",
+    24
+   ],
+   [
+    "rgb(255, 255, 255)",
+    9
+   ],
+   [
+    "rgb(17, 17, 17)",
+    6
+   ],
+   [
+    "rgb(102, 102, 102)",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.4)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(153, 153, 153)",
+    22
+   ],
+   [
+    "rgb(255, 255, 255)",
+    18
+   ],
+   [
+    "rgb(250, 250, 250)",
+    11
+   ],
+   [
+    "rgb(245, 245, 245)",
+    8
+   ],
+   [
+    "rgb(17, 17, 17)",
+    6
+   ],
+   [
+    "rgba(187, 187, 187, 0.2)",
+    4
+   ],
+   [
+    "rgb(247, 247, 247)",
+    2
+   ],
+   [
+    "rgba(0, 153, 255, 0.2)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Suisse Intl Regular 400",
+    68
+   ],
+   [
+    "Geist  Regular 400",
+    25
+   ],
+   [
+    "Geist  Medium 400",
+    8
+   ],
+   [
+    "Geist 400",
+    7
+   ],
+   [
+    "MPS Sans Pixel 400",
+    5
+   ],
+   [
+    "MPS Sans Expressive 400",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    44
+   ],
+   [
+    "18px",
+    26
+   ],
+   [
+    "12px",
+    17
+   ],
+   [
+    "16px",
+    15
+   ],
+   [
+    "85.9251px",
+    5
+   ],
+   [
+    "48px",
+    4
+   ],
+   [
+    "100px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "10px",
+    34
+   ],
+   [
+    "40px",
+    13
+   ],
+   [
+    "8px",
+    3
+   ],
+   [
+    "4px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.05) 0px 0px 0px 1px, rgba(0, 0, 0, 0.05) 0px 1px 0px 0px, rgba(0, 0, 0, 0.08) 0px 2px 4px 0px",
+    13
+   ],
+   [
+    "rgba(0, 0, 0, 0.69) 0px 0.482901px 0.386321px -1.875px, rgba(0, 0, 0, 0.25) 0px 4px 3.2px -3.75px",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0.05) 0px 0px 0px 1px, rgba(0, 0, 0, 0.05) 0px 1px 0px 0px, rgba(0, 0, 0, 0.08) 0px 2px 4px 0px, rgb(0, 153, 255) 0px 0px 0px 0px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 2px 4px 0px",
+    2
+   ],
+   [
+    "rgb(17, 17, 17) 0px 0px 0px 5px inset",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.gstatic.com/"
+  ]
+ },
+ "meta": {
+  "title": "Forms.Supply",
+  "lang": "en",
+  "description": "Forms, now in Framer. Play with demos or watch the video to get started.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Geist 400",
+  "Suisse Intl Regular normal",
+  "MPS Sans Pixel normal",
+  "MPS Sans Expressive normal",
+  "Geist  Medium normal",
+  "Geist  Regular normal",
+  "Geist Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 8377,
+ "mobilePageHeight": 8140,
+ "mobileOverflowX": false
+}

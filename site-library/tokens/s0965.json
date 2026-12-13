@@ -1,0 +1,141 @@
+{
+ "id": "s0965",
+ "url": "https://www.meech213.com",
+ "capturedAt": "2026-12-11T05:48:31.341Z",
+ "finalUrl": "https://www.meech213.com/",
+ "tokens": {
+  "title": "Meech213 | Photography and Film by Dametreus Ward",
+  "body": "rgb(245, 244, 241)",
+  "cssVars": {
+   "--white": "#f5f4f1",
+   "--black": "black",
+   "--top-padding": "8rem",
+   "--visual-hidden": "0",
+   "--not-found-paper": "#f6f1eb",
+   "--not-found-dark": "#ada59c",
+   "--not-found-light": "#f6f1eb",
+   "--not-found-dark-ink": "#0a0a0afa",
+   "--not-found-light-ink": "#0a0a0afa",
+   "--counter-ink": "var(--black)",
+   "--counter-paper": "var(--white)",
+   "--counter-shadow": "#1c18161f",
+   "--counter-glaze": "#ffffffeb",
+   "--counter-digit-size": "1.2rem",
+   "--counter-digit-step": ".85rem",
+   "--menu-ink": "#141212f0",
+   "--menu-muted": "#14121266",
+   "--menu-line": "#1412126b",
+   "--menu-paper": "#f8f6f1",
+   "--menu-shadow": "#17151214"
+  },
+  "textColors": [
+   [
+    "rgba(20, 18, 18, 0.4)",
+    18
+   ],
+   [
+    "rgb(0, 0, 0)",
+    11
+   ],
+   [
+    "rgba(20, 18, 18, 0.94)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(20, 18, 18, 0.42)",
+    2
+   ],
+   [
+    "rgb(240, 240, 240)",
+    1
+   ],
+   [
+    "rgba(20, 18, 18, 0.6)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Ceraph Roman 400",
+    21
+   ],
+   [
+    "articulat-cf 400",
+    6
+   ],
+   [
+    "articulat-cf 500",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "32px",
+    21
+   ],
+   [
+    "14.4px",
+    4
+   ],
+   [
+    "13.6px",
+    4
+   ],
+   [
+    "16px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "999px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(20, 18, 18, 0.18) 0px 0px 0px 0.4px",
+    2
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Meech213 | Photography and Film by Dametreus Ward",
+  "lang": "en",
+  "description": "Explore photography and films by Detroit visual artist Dametreus Ward, spanning editorial portraits, fashion, music, culture, and motion.",
+  "h1": [],
+  "nav": [
+   "EMAIL",
+   "TWITTER",
+   "FACEBOOK",
+   "INSTAGRAM",
+   "ABOUT",
+   "VIDEO",
+   "PHOTO",
+   "HOME",
+   "BOOK",
+   "ABOUT",
+   "VIDEO",
+   "PHOTO",
+   "HOME",
+   "BOOK"
+  ]
+ },
+ "fontsLoaded": [
+  "Ceraph Roman 400",
+  "articulat-cf 400",
+  "articulat-cf 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 12,
+  "canvas": 2,
+  "video": 20,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

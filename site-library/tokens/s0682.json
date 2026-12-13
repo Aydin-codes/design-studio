@@ -1,0 +1,247 @@
+{
+ "id": "s0682",
+ "url": "https://www.mathesonfoodcompany.com",
+ "capturedAt": "2026-12-11T05:41:53.959Z",
+ "finalUrl": "https://www.mathesonfoodcompany.com/",
+ "tokens": {
+  "title": "MATHESON FOOD COMPANY - BBQ SAUCES, SALAD DRESSINGS, MAC & CHEESE. FOLLOW AND FIND OUT WHAT’S NEXT FOR YOUR PANTRY",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    286
+   ],
+   [
+    "rgb(23, 23, 23)",
+    15
+   ],
+   [
+    "rgb(255, 255, 255)",
+    9
+   ],
+   [
+    "rgba(0, 0, 0, 0.75)",
+    3
+   ],
+   [
+    "rgb(251, 13, 27)",
+    1
+   ],
+   [
+    "rgb(22, 24, 29)",
+    1
+   ],
+   [
+    "color(srgb 0 0 0 / 0.72)",
+    1
+   ],
+   [
+    "rgb(247, 44, 44)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(251, 13, 27)",
+    34
+   ],
+   [
+    "rgb(241, 241, 241)",
+    24
+   ],
+   [
+    "rgb(255, 255, 255)",
+    19
+   ],
+   [
+    "rgb(247, 44, 44)",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0.043)",
+    3
+   ],
+   [
+    "rgb(0, 0, 0)",
+    3
+   ],
+   [
+    "rgb(6, 12, 230)",
+    2
+   ],
+   [
+    "rgb(244, 217, 20)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Arial 500",
+    137
+   ],
+   [
+    "Arial 400",
+    128
+   ],
+   [
+    "Arial 600",
+    36
+   ],
+   [
+    "Apercu Condensed Pro 500",
+    9
+   ],
+   [
+    "Arial 300",
+    3
+   ],
+   [
+    "-apple-system 400",
+    2
+   ],
+   [
+    "Arial 700",
+    1
+   ],
+   [
+    "Helvetica Neue 600",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13px",
+    126
+   ],
+   [
+    "12.5px",
+    50
+   ],
+   [
+    "16px",
+    28
+   ],
+   [
+    "28.8px",
+    23
+   ],
+   [
+    "14px",
+    22
+   ],
+   [
+    "36px",
+    11
+   ],
+   [
+    "31.68px",
+    9
+   ],
+   [
+    "12px",
+    7
+   ],
+   [
+    "20px",
+    6
+   ],
+   [
+    "92.16px",
+    6
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    71
+   ],
+   [
+    "4px",
+    6
+   ],
+   [
+    "18px",
+    4
+   ],
+   [
+    "999px",
+    3
+   ],
+   [
+    "22px",
+    1
+   ],
+   [
+    "8px",
+    1
+   ],
+   [
+    "6px",
+    1
+   ],
+   [
+    "4px 4px 0px 0px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.08) 0px -1px 0px 0px inset",
+    7
+   ],
+   [
+    "rgb(138, 138, 138) 0px 0px 0px 1.5px inset",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0.09) 0px 0px 0px 1px inset",
+    3
+   ],
+   [
+    "rgb(247, 44, 44) 0px 0px 0px 999px inset",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.02) 0px 2px 4px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "MATHESON FOOD COMPANY - BBQ SAUCES, SALAD DRESSINGS, MAC & CHEESE. FOLLOW AND FIND OUT WHAT’S NEXT FOR YOUR PANTRY",
+  "lang": "",
+  "description": "MATHESON FOOD COMPANY FROM MATTY MATHESON OFFERS BBQ SAUCES, SALAD DRESSINGS, AND MAC & CHEESE. ALL YOUR FAVORITE PANTRY STAPLES, RECIPES, COOKING VIDEOS, AND MORE! COOK LIKE A MATHESON – AVAILABLE AT A GROCERY STORE NEAR YOU.",
+  "h1": [
+   "PANTRY STAPLES\nBY\nMATTY MATHESON"
+  ],
+  "nav": [
+   "PRODUCTS",
+   "our Products",
+   "ABOUT",
+   "About matty",
+   "RECIPES",
+   "latest Recipes",
+   "FIND US",
+   "Find Us",
+   "CONTACT",
+   "Fr",
+   "instagram",
+   "youtube",
+   "tik tok"
+  ]
+ },
+ "fontsLoaded": [
+  "Apercu Condensed Pro 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 13009,
+ "mobilePageHeight": 14363,
+ "mobileOverflowX": false
+}

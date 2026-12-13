@@ -1,0 +1,161 @@
+{
+ "id": "s0151",
+ "url": "https://addy-ade.com",
+ "capturedAt": "2026-12-11T05:28:52.263Z",
+ "finalUrl": "https://addy-ade.com/",
+ "tokens": {
+  "title": "Addy — ADE | The Agentic Development Environment",
+  "body": "rgb(216, 50, 30)",
+  "cssVars": {
+   "--color-bg": "#0b0b12",
+   "--color-surface": "#111",
+   "--color-surface-raised": "#141414",
+   "--color-surface-inset": "#0e0e0e",
+   "--color-surface-deep": "#0a0a0a",
+   "--color-terminal-area": "#1a1a1a",
+   "--pane-inset-bg": "#0d0d13",
+   "--pane-inset-header": "#0d0d13",
+   "--pane-surface-bg": "#1c1c21",
+   "--pane-surface-header": "#212126",
+   "--pane-surface-border": "#2b2b2f",
+   "--pane-raised-bg": "#28282e",
+   "--pane-raised-header": "#303036",
+   "--color-accent": "#c9975a",
+   "--color-accent-hover": "#ddb278",
+   "--color-accent-glow": "#c9975a33",
+   "--color-accent-dim": "#c9975a0f",
+   "--color-accent-text": "#c9975a99",
+   "--color-success": "#59c77a",
+   "--color-error": "#ff6b6b",
+   "--color-warn": "#febc2e",
+   "--color-text": "#fff",
+   "--color-text-secondary": "#ffffff80",
+   "--color-text-muted": "#ffffff59",
+   "--color-text-faint": "#ffffff26",
+   "--color-border": "#ffffff0d",
+   "--color-border-accent": "#c9975a1f",
+   "--color-divider": "#ffffff0a",
+   "--font-display": "\"Instrument Serif\",serif",
+   "--font-body": "\"Inter\",-apple-system,sans-serif",
+   "--font-mono": "\"SFMono-Regular\",\"SF Mono\",ui-monospace,Menlo,monospace",
+   "--font-system": "-apple-system,BlinkMacSystemFont,sans-serif",
+   "--font-label": "var(--font-body)",
+   "--radius-sm": "0px",
+   "--radius-md": "0px",
+   "--radius-lg": "2px",
+   "--radius-xl": "4px",
+   "--badge-bg": "transparent",
+   "--badge-color": "#c9975a99",
+   "--badge-border": "none",
+   "--badge-radius": "0px",
+   "--badge-padding": "0",
+   "--badge-font": "\"Inter\",sans-serif",
+   "--badge-size": ".62rem",
+   "--badge-weight": "500",
+   "--badge-transform": "uppercase",
+   "--badge-tracking": ".2em",
+   "--badge-decoration": "none",
+   "--tag-bg": "transparent",
+   "--tag-color": "#c9975a80",
+   "--tag-border": "none",
+   "--tag-radius": "0px",
+   "--tag-padding": "0",
+   "--tag-font": "\"Inter\",sans-serif",
+   "--tag-size": ".58rem",
+   "--tag-weight": "500",
+   "--tag-transform": "uppercase",
+   "--tag-tracking": ".2em",
+   "--btn-bg": "transparent",
+   "--btn-color": "#c9975a",
+   "--btn-border": "1px solid #c9975a66",
+   "--btn-radius": "0px",
+   "--btn-padding": ".85rem 2.2rem",
+   "--btn-font": "\"Inter\",sans-serif",
+   "--btn-size": ".85rem",
+   "--btn-weight": "500",
+   "--btn-transform": "none",
+   "--btn-tracking": ".02em",
+   "--btn-shadow": "none",
+   "--btn-hover-shadow": "0 0 24px #c9975a26",
+   "--heading-weight": "400",
+   "--heading-tracking": "-.02em",
+   "--heading-transform": "none",
+   "--heading-h1-size": "clamp(3rem,8vw,5.5rem)",
+   "--heading-h2-size": "clamp(2.25rem,4.75vw,3.25rem)",
+   "--heading-h3-size": "1.6rem",
+   "--divider-bg": "#c9975a26",
+   "--fn-font": "\"Inter\",sans-serif",
+   "--fn-weight": "400",
+   "--fn-transform": "uppercase",
+   "--fn-tracking": ".2em",
+   "--marquee-color": "#c9975a0a",
+   "--marquee-hl": "#c9975a1a",
+   "--selection-bg": "#c9975a4d"
+  },
+  "textColors": [
+   [
+    "rgba(255, 255, 255, 0.8)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(216, 50, 30)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12.8px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "999px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(60, 0, 10, 0.22) 0px 10px 30px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Anton&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Karla:wght@300;400;500;600;700&display=swap",
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Anton&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Karla:wght@300;400;500;600;700&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Addy — ADE | The Agentic Development Environment",
+  "lang": "en",
+  "description": "The agentic development environment for macOS and iOS. A native workspace where AI agents build alongside you.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Inter 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 3,
+  "canvas": 2,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

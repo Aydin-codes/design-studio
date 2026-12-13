@@ -1,0 +1,117 @@
+{
+ "id": "s1012",
+ "url": "https://wakawaka.world",
+ "capturedAt": "2026-12-11T05:49:41.045Z",
+ "finalUrl": "https://wakawaka.world/",
+ "tokens": {
+  "title": "WAKA-WAKA",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(40, 40, 42)",
+    35
+   ],
+   [
+    "rgb(237, 234, 228)",
+    5
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(201, 199, 196)",
+    6
+   ],
+   [
+    "rgb(237, 234, 228)",
+    3
+   ],
+   [
+    "rgb(40, 40, 42)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Waka Sans 500",
+    28
+   ],
+   [
+    "Waka Sans 400",
+    7
+   ],
+   [
+    "Domaine Text 300",
+    3
+   ],
+   [
+    "Waka Sans 700",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    17
+   ],
+   [
+    "18px",
+    8
+   ],
+   [
+    "10px",
+    6
+   ],
+   [
+    "70px",
+    4
+   ],
+   [
+    "24px",
+    3
+   ],
+   [
+    "560px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "WAKA-WAKA",
+  "lang": "en",
+  "description": "WAKA WAKA is a Los Angeles based studio focusing on wood furniture and functional objects designed and hand crafted by Shin Okuda.",
+  "h1": [],
+  "nav": [
+   "WAKA WAKA",
+   "Furniture,",
+   "Index,",
+   "Studio",
+   "Waka Waka",
+   "Furniture",
+   "Studio",
+   "Index"
+  ]
+ },
+ "fontsLoaded": [
+  "Waka Sans 700",
+  "Waka Sans 500",
+  "Waka Sans 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 2403,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

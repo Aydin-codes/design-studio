@@ -1,0 +1,246 @@
+{
+ "id": "s1136",
+ "url": "https://www.semiconbio.com",
+ "capturedAt": "2026-12-11T05:52:45.409Z",
+ "finalUrl": "https://www.semiconbio.com/",
+ "tokens": {
+  "title": "The Molecular Electronics Company",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--black": "#141415",
+   "--orange-red": "#fd5224",
+   "--silver": "#c4c4c4",
+   "--white": "white",
+   "--gainsboro": "#e5e5e5"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    73
+   ],
+   [
+    "rgb(20, 20, 21)",
+    26
+   ],
+   [
+    "rgb(33, 34, 35)",
+    11
+   ],
+   [
+    "rgb(0, 0, 0)",
+    9
+   ],
+   [
+    "rgb(10, 11, 11)",
+    8
+   ],
+   [
+    "rgba(255, 255, 255, 0.85)",
+    4
+   ],
+   [
+    "rgb(20, 21, 21)",
+    3
+   ],
+   [
+    "rgba(255, 255, 255, 0.65)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 181, 189)",
+    12
+   ],
+   [
+    "rgb(255, 255, 255)",
+    6
+   ],
+   [
+    "",
+    6
+   ],
+   [
+    "rgb(0, 0, 0)",
+    5
+   ],
+   [
+    "rgb(20, 20, 21)",
+    5
+   ],
+   [
+    "rgb(229, 229, 229)",
+    3
+   ],
+   [
+    "rgba(20, 20, 21, 0.2)",
+    3
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "Helvetica Now Display 400",
+    70
+   ],
+   [
+    "Helvetica Now Display 800",
+    33
+   ],
+   [
+    "Helveticanowdisplay 500",
+    11
+   ],
+   [
+    "Helvetica Now Display 300",
+    10
+   ],
+   [
+    "Helvetica Now Display 700",
+    8
+   ],
+   [
+    "IBM Plex Mono 700",
+    8
+   ],
+   [
+    "IBM Plex Mono 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "100px",
+    36
+   ],
+   [
+    "10px",
+    27
+   ],
+   [
+    "16px",
+    19
+   ],
+   [
+    "90px",
+    17
+   ],
+   [
+    "14px",
+    11
+   ],
+   [
+    "30px",
+    11
+   ],
+   [
+    "13px",
+    6
+   ],
+   [
+    "11px",
+    4
+   ],
+   [
+    "32px",
+    3
+   ],
+   [
+    "24px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "1px",
+    12
+   ],
+   [
+    "",
+    6
+   ],
+   [
+    "3px",
+    3
+   ],
+   [
+    "20px",
+    3
+   ],
+   [
+    "50%",
+    2
+   ],
+   [
+    "1.6px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    6
+   ],
+   [
+    "rgba(20, 20, 21, 0.1) 0px 26px 64px 0px",
+    3
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css?family=IBM+Plex+Mono:400,700%7CIBM+Plex+Mono:400,500,600,700%7CIBM+Plex+Sans:400,500,600"
+  ]
+ },
+ "meta": {
+  "title": "The Molecular Electronics Company",
+  "lang": "en",
+  "description": "",
+  "h1": [
+   "The Molecular\nElectronics Company",
+   "Realizing the Promise of Molecular Electronics with the SemiconBio Platform",
+   "UNLOCKING\nTHE FUTURE"
+  ],
+  "nav": [
+   "CHIP",
+   "APPLICATIONS",
+   "Molecular Diagnostics",
+   "Genome Sequencing",
+   "Applied Markets",
+   "ABOUT",
+   "NEWS",
+   "PARTNERS",
+   "INVESTORS",
+   "CAREERS",
+   "CONTACT"
+  ]
+ },
+ "fontsLoaded": [
+  "Helvetica Now Display 700",
+  "Helvetica Now Display 800",
+  "Helvetica Now Display 400",
+  "Helvetica Now Display 300",
+  "Helveticanowdisplay 500",
+  "IBM Plex Mono 400",
+  "IBM Plex Mono 500",
+  "IBM Plex Mono 600",
+  "IBM Plex Mono 700",
+  "IBM Plex Sans 400",
+  "IBM Plex Sans 500",
+  "IBM Plex Sans 600"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 3,
+  "libs": [
+   "anime"
+  ]
+ },
+ "pageHeight": 21053,
+ "mobilePageHeight": 19794,
+ "mobileOverflowX": false
+}

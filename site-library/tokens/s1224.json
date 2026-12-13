@@ -1,0 +1,238 @@
+{
+ "id": "s1224",
+ "url": "https://springs.estate",
+ "capturedAt": "2026-12-11T05:55:01.209Z",
+ "finalUrl": "https://springs.estate/",
+ "tokens": {
+  "title": "Springs | Homepage",
+  "body": "rgb(245, 232, 209)",
+  "cssVars": {
+   "--scale-px": "1px",
+   "--scale-rem": "1rem",
+   "--scale-em": "1em",
+   "--scale-text-px": "1px",
+   "--scale-text-rem": "1rem",
+   "--scale-text-em": "1em",
+   "--spacing": "var(--xxxxl,calc(var(--scale-px) * 80)) var(--n-xxxxl,var(--md,calc(var(--scale-px) * 60)) var(--n-md,calc(var(--scale-px) * 30)))",
+   "--spacing-layout": "var(--xxxxl,calc(var(--scale-px) * 80)) var(--n-xxxxl,var(--md,calc(var(--scale-px) * 60)) var(--n-md,calc(var(--scale-px) * 20)))",
+   "--vw": "1vw",
+   "--vw100": "100vw",
+   "--cookie-height": "0px",
+   "--dvh": "calc((100dvh - var(--cookie-height)) / 100)",
+   "--lvh": "calc((100lvh - var(--cookie-height)) / 100)",
+   "--svh": "calc((100svh - var(--cookie-height)) / 100)",
+   "--vh": "var(--lvh)",
+   "--c-dark-green": "#162d24",
+   "--c-dark-green-rgb": "22,45,36",
+   "--c-green": "#1b4732",
+   "--c-green-rgb": "27,71,50",
+   "--c-light-green": "#a7b431",
+   "--c-light-green-rgb": "167,180,49",
+   "--c-olive": "#758535",
+   "--c-olive-rgb": "117,133,53",
+   "--c-dark-blue": "#101e27",
+   "--c-dark-blue-rgb": "16,30,39",
+   "--c-blue": "#005160",
+   "--c-blue-rgb": "0,81,96",
+   "--c-light-blue": "#67bfda",
+   "--c-light-blue-rgb": "103,191,218",
+   "--c-sky": "#bee5ee",
+   "--c-sky-rgb": "190,229,238",
+   "--c-white": "#fff",
+   "--c-white-rgb": "255,255,255",
+   "--c-beige": "#e0d1b6",
+   "--c-beige-rgb": "224,209,182",
+   "--c-beige-background": "#f5e8d1",
+   "--c-beige-background-rgb": "245,232,209",
+   "--c-black": "#030303",
+   "--c-black-rgb": "3,3,3",
+   "--c-button-hover-gradient-light": "linear-gradient(101.51deg,rgba(27,71,50,0) 37.02%,#1b4732 308.4%)",
+   "--c-button-hover-gradient-dark": "linear-gradient(91.82deg,hsla(39,40%,80%,0) 20.31%,hsla(39,40%,80%,.15) 90.77%)",
+   "--c-error": "#e1c35b",
+   "--c-error-rgb": "225,195,91",
+   "--container-max-width": "var(--vw100)",
+   "--container-content-width": "var(--vw100)",
+   "--container-h-padding-left": "0px",
+   "--container-h-padding-right": "0px",
+   "--grid-gutter": "0vw",
+   "--is-visible--sm-down": "block",
+   "--is-visible--md-xxl": "none",
+   "--is-visible--md-up": "none",
+   "--is-visible--xl-down": "block",
+   "--is-visible--xxl-up": "none",
+   "--is-visible--xxxl": "none"
+  },
+  "textColors": [
+   [
+    "rgb(224, 209, 182)",
+    294
+   ],
+   [
+    "rgb(22, 45, 36)",
+    56
+   ],
+   [
+    "rgba(245, 232, 209, 0.5)",
+    25
+   ],
+   [
+    "rgba(22, 45, 36, 0.4)",
+    15
+   ],
+   [
+    "rgb(245, 232, 209)",
+    10
+   ],
+   [
+    "rgb(0, 0, 0)",
+    3
+   ],
+   [
+    "rgb(16, 16, 16)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(22, 45, 36)",
+    45
+   ],
+   [
+    "rgb(245, 232, 209)",
+    18
+   ],
+   [
+    "rgb(255, 255, 255)",
+    7
+   ],
+   [
+    "rgb(16, 30, 39)",
+    5
+   ],
+   [
+    "rgb(224, 209, 182)",
+    3
+   ],
+   [
+    "rgba(3, 3, 3, 0.2)",
+    3
+   ],
+   [
+    "rgba(224, 209, 182, 0.063)",
+    1
+   ],
+   [
+    "rgba(224, 209, 182, 0.03)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "TT Commons Pro 400",
+    196
+   ],
+   [
+    "Victor Serif 400",
+    109
+   ],
+   [
+    "TT Commons Pro 500",
+    99
+   ]
+  ],
+  "fontSizes": [
+   [
+    "20px",
+    178
+   ],
+   [
+    "12px",
+    79
+   ],
+   [
+    "40px",
+    47
+   ],
+   [
+    "125px",
+    23
+   ],
+   [
+    "50px",
+    21
+   ],
+   [
+    "10px",
+    20
+   ],
+   [
+    "16px",
+    18
+   ],
+   [
+    "180px",
+    12
+   ],
+   [
+    "70px",
+    6
+   ]
+  ],
+  "radii": [
+   [
+    "100%",
+    16
+   ],
+   [
+    "30px",
+    11
+   ],
+   [
+    "15px",
+    9
+   ],
+   [
+    "50%",
+    8
+   ],
+   [
+    "10px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Springs | Homepage",
+  "lang": "en",
+  "description": "Wellness-residences",
+  "h1": [
+   "Splendor\nofRenewal"
+  ],
+  "nav": [
+   "MENU",
+   "RESIDENCES",
+   "Residences",
+   "Residences",
+   "CONTACT US",
+   "Residences",
+   "Residences",
+   "Contact us"
+  ]
+ },
+ "fontsLoaded": [
+  "TT Commons Pro 400",
+  "TT Commons Pro 500",
+  "Victor Serif 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 13,
+  "canvas": 5,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 28878,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

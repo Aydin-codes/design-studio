@@ -1,0 +1,201 @@
+{
+ "id": "s1212",
+ "url": "https://www.myhealthprac.com",
+ "capturedAt": "2026-12-11T05:54:35.168Z",
+ "finalUrl": "https://www.myhealthprac.com/",
+ "tokens": {
+  "title": "MyHealthPrac — Predictive, Personalised Health Powered by Functional Medicine",
+  "body": "rgb(212, 210, 207)",
+  "cssVars": {
+   "--grey": "#d4d2cf",
+   "--black": "#1f1f1f",
+   "--white": "#f1f1f1",
+   "--biege": "#c5b197"
+  },
+  "textColors": [
+   [
+    "rgb(31, 31, 31)",
+    497
+   ],
+   [
+    "rgb(241, 241, 241)",
+    332
+   ],
+   [
+    "rgba(241, 241, 241, 0.9)",
+    5
+   ],
+   [
+    "rgba(241, 241, 241, 0.65)",
+    4
+   ],
+   [
+    "rgba(241, 241, 241, 0.55)",
+    3
+   ],
+   [
+    "rgb(236, 55, 55)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(241, 241, 241)",
+    137
+   ],
+   [
+    "rgb(43, 43, 43)",
+    38
+   ],
+   [
+    "rgba(1, 1, 1, 0)",
+    19
+   ],
+   [
+    "rgba(0, 0, 0, 0.2)",
+    15
+   ],
+   [
+    "rgb(31, 31, 31)",
+    11
+   ],
+   [
+    "rgba(241, 241, 241, 0)",
+    6
+   ],
+   [
+    "rgba(241, 241, 241, 0.65)",
+    5
+   ],
+   [
+    "rgb(1, 1, 1)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "Neue Montreal 500",
+    759
+   ],
+   [
+    "Neue Montreal 400",
+    83
+   ],
+   [
+    "Neue Montreal 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "64.8px",
+    141
+   ],
+   [
+    "53.28px",
+    110
+   ],
+   [
+    "57.6px",
+    89
+   ],
+   [
+    "37.44px",
+    75
+   ],
+   [
+    "12.96px",
+    73
+   ],
+   [
+    "86.4px",
+    65
+   ],
+   [
+    "15.84px",
+    52
+   ],
+   [
+    "72px",
+    46
+   ],
+   [
+    "11.52px",
+    23
+   ],
+   [
+    "67.68px",
+    23
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    105
+   ],
+   [
+    "1440px",
+    38
+   ],
+   [
+    "100%",
+    28
+   ],
+   [
+    "3px",
+    19
+   ],
+   [
+    "8px",
+    15
+   ],
+   [
+    "1224px",
+    7
+   ],
+   [
+    "1296px",
+    6
+   ],
+   [
+    "50%",
+    6
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "MyHealthPrac — Predictive, Personalised Health Powered by Functional Medicine",
+  "lang": "en-AU",
+  "description": "Instantly interpret blood work, identify functional patterns, and deliver personalised care — for practitioners and people. Backed by functional medicine and intelligent health data.",
+  "h1": [
+   "See Beyond.\nUnlock Your Health"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Neue Montreal 500",
+  "Neue Montreal 400",
+  "Neue Montreal 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 1,
+  "video": 1,
+  "libs": [
+   "gsap",
+   "THREE",
+   "Lenis",
+   "ScrollTrigger"
+  ]
+ },
+ "pageHeight": 18742,
+ "mobilePageHeight": 19778,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,205 @@
+{
+ "id": "s1075",
+ "url": "https://outrider.org",
+ "capturedAt": "2026-12-11T05:51:10.026Z",
+ "finalUrl": "https://outrider.org/",
+ "tokens": {
+  "title": "We support journalism and multimedia storytelling about nuclear issues and climate change | Outrider",
+  "body": "rgb(20, 13, 20)",
+  "cssVars": {
+   "--swiper-theme-color": "#007aff"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    47
+   ],
+   [
+    "rgb(241, 241, 241)",
+    21
+   ],
+   [
+    "rgb(255, 255, 255)",
+    13
+   ],
+   [
+    "rgb(234, 86, 0)",
+    11
+   ],
+   [
+    "rgb(233, 86, 0)",
+    8
+   ],
+   [
+    "rgb(226, 226, 226)",
+    5
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    6
+   ],
+   [
+    "rgb(234, 86, 0)",
+    3
+   ],
+   [
+    "rgb(20, 13, 19)",
+    1
+   ],
+   [
+    "rgb(20, 13, 20)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "europa 400",
+    46
+   ],
+   [
+    "europa 700",
+    30
+   ],
+   [
+    "adobe-garamond-pro 400",
+    15
+   ],
+   [
+    "europa 600",
+    6
+   ],
+   [
+    "Adobe Garamond Pro 400",
+    4
+   ],
+   [
+    "Europa-Bold 700",
+    2
+   ],
+   [
+    "sans-serif 700",
+    1
+   ],
+   [
+    "adobe-garamond-pro 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    43
+   ],
+   [
+    "12px",
+    21
+   ],
+   [
+    "18px",
+    9
+   ],
+   [
+    "25.6px",
+    7
+   ],
+   [
+    "20px",
+    6
+   ],
+   [
+    "60px",
+    6
+   ],
+   [
+    "15px",
+    6
+   ],
+   [
+    "25px",
+    2
+   ],
+   [
+    "14px",
+    2
+   ],
+   [
+    "22px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    11
+   ],
+   [
+    "50px",
+    8
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 1px",
+    6
+   ],
+   [
+    "rgb(255, 255, 255) 0px -1px 0px 0px inset",
+    5
+   ]
+  ],
+  "fontLinks": [
+   "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+  ]
+ },
+ "meta": {
+  "title": "We support journalism and multimedia storytelling about nuclear issues and climate change | Outrider",
+  "lang": "",
+  "description": "Outrider supports journalism and multimedia storytelling about nuclear threats and climate change\r\n",
+  "h1": [],
+  "nav": [
+   "PROJECTS",
+   "EVENTS",
+   "OUR TEAM",
+   "NEWSLETTER",
+   "Culture",
+   "Health",
+   "History",
+   "Justice",
+   "News",
+   "Opinion",
+   "Policy",
+   "Security",
+   "Artificial Intelligence",
+   "Climate Change ›"
+  ]
+ },
+ "fontsLoaded": [
+  "Font Awesome 5 Brands 400",
+  "outrider 400",
+  "tk-adobe-garamond-pro-n7 700",
+  "tk-adobe-garamond-pro-i4 400 italic",
+  "tk-adobe-garamond-pro-n4 400",
+  "tk-europa-n7 700",
+  "tk-europa-n3 300",
+  "tk-europa-n4 400",
+  "tk-europa-i4 400 italic",
+  "adobe-garamond-pro 400",
+  "europa 700",
+  "europa 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 22,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 5823,
+ "mobilePageHeight": 4434,
+ "mobileOverflowX": false
+}

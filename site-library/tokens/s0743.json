@@ -1,0 +1,498 @@
+{
+ "id": "s0743",
+ "url": "https://simplychocolate.dk",
+ "capturedAt": "2026-12-11T05:43:21.581Z",
+ "finalUrl": "https://www.simplychocolate.dk/",
+ "tokens": {
+  "title": "Dansk chokolade fra København | Simply® Chocolate",
+  "body": "rgb(239, 239, 239)",
+  "cssVars": {
+   "--header-height": "88px",
+   "--announcement-bar-height": "36px",
+   "--container-max-width": "100%",
+   "--container-xxs-max-width": "27.5rem",
+   "--container-xs-max-width": "42.5rem",
+   "--container-sm-max-width": "61.25rem",
+   "--container-md-max-width": "71.875rem",
+   "--container-lg-max-width": "78.75rem",
+   "--container-xl-max-width": "85rem",
+   "--container-gutter": "1.25rem",
+   "--section-vertical-spacing": "2.5rem",
+   "--section-vertical-spacing-tight": "2.5rem",
+   "--section-stack-gap": "2.25rem",
+   "--section-stack-gap-tight": "2.25rem",
+   "--form-gap": "1.25rem",
+   "--fieldset-gap": "1rem",
+   "--form-control-gap": "0.625rem",
+   "--checkbox-control-gap": "0.75rem",
+   "--input-padding-block": "0.65rem",
+   "--input-padding-inline": "0.8rem",
+   "--checkbox-size": "0.875rem",
+   "--sticky-area-height": "calc(var(--announcement-bar-is-sticky, 0) * var(--announcement-bar-height, 0px) + var(--header-is-sticky, 0) * var(--header-is-visible, 1) * var(--header-height, 0px))",
+   "--transform-logical-flip": "1",
+   "--transform-origin-start": "left",
+   "--transform-origin-end": "right",
+   "--heading-font-family": "'Simply Chocolate Condensed', 'Simply Chocolate', Helvetica, Arial, sans-serif",
+   "--heading-font-weight": "700",
+   "--heading-font-style": "normal",
+   "--heading-text-transform": "uppercase",
+   "--heading-letter-spacing": "0.0em",
+   "--text-font-family": "'Simply Chocolate', Helvetica, Arial, sans-serif",
+   "--text-font-weight": "400",
+   "--text-font-style": "normal",
+   "--text-letter-spacing": "0.0em",
+   "--button-font": "normal 700 var(--text-sm) / 1.65 'Simply Chocolate', Helvetica, Arial, sans-serif",
+   "--button-text-transform": "uppercase",
+   "--button-letter-spacing": "0.18em",
+   "--font-condensed": "'Simply Chocolate Condensed', 'Simply Chocolate', Helvetica, Arial, sans-serif",
+   "--font-ingredients": "'Simply Chocolate Ingredients', 'Simply Chocolate', Helvetica, Arial, sans-serif",
+   "--nav-font-family": "'Simply Chocolate', Helvetica, Arial, sans-serif",
+   "--text-heading-size-factor": "1",
+   "--text-h1": "max(0.6875rem, clamp(1.375rem, 1.146341463414634rem + 0.975609756097561vw, 2rem) * var(--text-heading-size-factor))",
+   "--text-h2": "max(0.6875rem, clamp(1.25rem, 1.0670731707317074rem + 0.7804878048780488vw, 1.75rem) * var(--text-heading-size-factor))",
+   "--text-h3": "max(0.6875rem, clamp(1.125rem, 1.0335365853658536rem + 0.3902439024390244vw, 1.375rem) * var(--text-heading-size-factor))",
+   "--text-h4": "max(0.6875rem, clamp(1rem, 0.9542682926829268rem + 0.1951219512195122vw, 1.125rem) * var(--text-heading-size-factor))",
+   "--text-h5": "calc(0.875rem * var(--text-heading-size-factor))",
+   "--text-h6": "calc(0.75rem * var(--text-heading-size-factor))",
+   "--text-xs": "0.75rem",
+   "--text-sm": "0.8125rem",
+   "--text-base": "0.875rem",
+   "--text-lg": "1.0rem",
+   "--text-xl": "1.125rem",
+   "--rounded-full": "9999px",
+   "--button-border-radius": "0.5rem",
+   "--input-border-radius": "0.0rem",
+   "--shadow-sm": "0 2px 8px rgb(0 0 0 / 0.05)",
+   "--shadow": "0 5px 15px rgb(0 0 0 / 0.05)",
+   "--shadow-md": "0 5px 30px rgb(0 0 0 / 0.05)",
+   "--shadow-block": "px px px rgb(var(--text-primary) / 0.0)",
+   "--checkmark-svg-url": "url(//www.simplychocolate.dk/cdn/shop/t/131/assets/checkmark.svg?v=77552481021870063511792476290)",
+   "--cursor-zoom-in-svg-url": "url(//www.simplychocolate.dk/cdn/shop/t/131/assets/cursor-zoom-in.svg?v=53880737899771658811792476289)",
+   "--page-overlay": "0 0 0 / 0.4",
+   "--page-background": "",
+   "--on-sale-text": "227 44 43",
+   "--on-sale-badge-background": "227 44 43",
+   "--on-sale-badge-text": "255 255 255",
+   "--sold-out-badge-background": "239 239 239",
+   "--sold-out-badge-text": "0 0 0 / 0.65",
+   "--custom-badge-background": "28 28 28",
+   "--custom-badge-text": "255 255 255",
+   "--star-color": "28 28 28",
+   "--success-background": "212 227 203",
+   "--success-text": "48 122 7",
+   "--warning-background": "253 241 224",
+   "--warning-text": "237 138 0",
+   "--error-background": "243 204 204",
+   "--error-text": "203 43 43",
+   "--sp-primary-button-bg": "28 28 28",
+   "--sp-primary-button-hover": "45 143 78",
+   "--sp-primary-button-text": "255 255 255",
+   "--shopify-accelerated-checkout-button-border-radius": "0.5rem",
+   "--atlas-background-main": "#FFFFFF",
+   "--atlas-background-content": "#FFFFFF",
+   "--atlas-background-success": "#518b22",
+   "--atlas-background-error": "#be2119",
+   "--atlas-text-primary": "#000000",
+   "--atlas-text-secondary": "#00000080",
+   "--atlas-text-negative": "#be2119",
+   "--atlas-text-positive": "#366d12",
+   "--atlas-text-placeholder": "#747576",
+   "--atlas-text-primary-inverse": "#FFFFFF",
+   "--atlas-primary-color": "#000000",
+   "--atlas-button-primary": "#000000",
+   "--atlas-button-disabled-color": "grey",
+   "--atlas-button-text-disabled-color": "lightgrey",
+   "--atlas-border-light": "rgba(0, 0, 0, 0.05)",
+   "--atlas-border-focus": "#41a1e6",
+   "--atlas-border-dark": "rgba(0, 0, 0, 0.5)",
+   "--atlas-input-error": "#cc3c28",
+   "--atlas-overlay-light": "rgba(0, 0, 0, 0.05)",
+   "--atlas-overlay-medium": "rgba(0, 0, 0, 0.15)",
+   "--atlas-overlay-heavy": "rgba(0, 0, 0, 0.5)",
+   "--atlas-focus-outline-color": "rgba(65, 161, 230, 0.2)",
+   "--atlas-text-selection": "rgba(150, 180, 255, 0.5)",
+   "--atlas-caution-base": "#fdd926",
+   "--atlas-font-family": "\"Simply Chocolate\", Helvetica, Arial, sans-serif",
+   "--atlas-font-family-mono": "ui-monospace, Menlo, Monaco, \"Cascadia Mono\", \"Roboto Mono\", \"Oxygen Mono\", \"Ubuntu Monospace\", \"Cantarell\", \"Source Code Pro\", \"Fira Mono\", \"Droid Sans Mono\", Verdana, monospace",
+   "--atlas-font-size-tiny": "12px",
+   "--atlas-margin-tiny": "4px",
+   "--atlas-line-height-tiny": "16px",
+   "--atlas-font-size-small": "14px",
+   "--atlas-line-height-small": "20px",
+   "--atlas-margin-small": "8px",
+   "--atlas-font-size-normal": "16px",
+   "--atlas-line-height-normal": "24px",
+   "--atlas-margin-normal": "8px",
+   "--atlas-font-size-large": "18px",
+   "--atlas-line-height-large": "28px",
+   "--atlas-margin-large": "10px",
+   "--atlas-font-weight-normal": "400",
+   "--atlas-font-weight-bold": "bolder",
+   "--atlas-heading-font-family": "\"Simply Chocolate\", Helvetica, Arial, sans-serif",
+   "--atlas-heading-text-primary": "#000000",
+   "--atlas-heading-text-secondary": "#00000080",
+   "--atlas-heading-text-negative": "#be2119",
+   "--atlas-font-size-display": "40px",
+   "--atlas-line-height-display": "52px",
+   "--atlas-margin-display": "24px",
+   "--atlas-font-size-h1": "40px",
+   "--atlas-line-height-h1": "48px",
+   "--atlas-margin-h1": "24px",
+   "--atlas-font-size-h2": "32px",
+   "--atlas-line-height-h2": "40px",
+   "--atlas-margin-h2": "24px",
+   "--atlas-font-size-h3": "24px",
+   "--atlas-line-height-h3": "32px",
+   "--atlas-margin-h3": "12px",
+   "--atlas-font-size-h4": "18px",
+   "--atlas-line-height-h4": "24px",
+   "--atlas-margin-h4": "12px",
+   "--atlas-font-size-h5": "16px",
+   "--atlas-line-height-h5": "24px",
+   "--atlas-margin-h5": "12px",
+   "--atlas-font-weight-heading": "700",
+   "--atlas-font-weight-heading-bold": "bolder",
+   "--atlas-shadow-medium": "0px 8px 16px 0px rgba(55, 63, 71, 0.2)",
+   "--atlas-window-shadow": "2px 4px 5px 0 rgba(0, 0, 0, 0.03), 8px 16px 9px 0 rgba(0, 0, 0, 0.03), 18px 36px 12px 0 rgba(0, 0, 0, 0.02)",
+   "--atlas-popover-shadow": "0 20px 48px 0 rgba(55, 63, 71, 0.16), 0 12px 24px 0 rgba(55, 63, 71, 0.2), 0 0 12px 0 rgba(55, 63, 71, 0.08)",
+   "--atlas-composer-shadow": "0 4px 4.5px 0 rgba(0, 0, 0, 0.02), 0 16px 8px 0 rgba(0, 0, 0, 0.02), 0 36px 10.5px 0 rgba(0, 0, 0, 0.01)",
+   "--atlas-z-index-top": "2147483647",
+   "--atlas-z-index-almost-top": "2147483646",
+   "--atlas-button-border-radius": "8px",
+   "--atlas-button-border-radius-small": "8px",
+   "--atlas-button-border-radius-normal": "8px",
+   "--atlas-button-border-radius-tiny": "8px",
+   "--atlas-button-padding-normal": "7px 12px",
+   "--atlas-button-padding-small": "5px 12px",
+   "--atlas-button-padding-tiny": "3px 8px",
+   "--atlas-button-font-weight": "500",
+   "--atlas-button-icon-size-tiny": "24px",
+   "--atlas-button-icon-size-small": "32px",
+   "--atlas-button-icon-size-normal": "40px",
+   "--atlas-button-text-transform": "none",
+   "--atlas-input-border-radius-normal": "8px",
+   "--atlas-input-border-radius-small": "8px",
+   "--atlas-input-padding": "7px 12px",
+   "--atlas-input-background-disabled": "var(--atlas-overlay-light)",
+   "--atlas-range-input-background": "var(--atlas-overlay-light)",
+   "--atlas-range-input-thumb-background": "var(--atlas-background-content)",
+   "--atlas-range-input-thumb-border": "2px solid var(--atlas-overlay-medium)",
+   "--atlas-range-input-thumb-size": "24px",
+   "--atlas-chat-input-padding": "16px 48px 16px 12px",
+   "--atlas-chat-bubble-text-primary": "#322e2f",
+   "--atlas-chat-bubble-background": "#f2f2f2",
+   "--atlas-chat-bubble-display-name": "#797979",
+   "--atlas-select-panel-shadow": "0px 8px 16px 0px rgba(55, 63, 71, 0.2)",
+   "--atlas-drawer-border-radius": "24px",
+   "--atlas-drawer-inset-border-radius": "12px",
+   "--atlas-toast-border-radius": "12px",
+   "--atlas-toast-border-radius-redesign": "4px",
+   "--atlas-message-border-radius": "12px",
+   "--atlas-card-border-radius-small": "12px",
+   "--atlas-card-border-radius-normal": "32px",
+   "--atlas-card-shadow": "0px 2px 8px 0px rgba(55, 63, 71, 0.08), 0px 1px 2px 0px rgba(55, 63, 71, 0.12)",
+   "--atlas-tabs-border-radius": "12px",
+   "--atlas-loading-spinner-size-small": "16px",
+   "--atlas-loading-spinner-size-medium": "20px",
+   "--atlas-loading-spinner-size-large": "24px",
+   "--atlas-loading-spinner-size-jumbo": "32px",
+   "--atlas-loading-skeleton-color": "rgba(0, 0, 0, 0.05)",
+   "--atlas-loading-skeleton-highlight-color": "rgba(0, 0, 0, 0.02)",
+   "--atlas-thumbnail-border-radius": "8px",
+   "--atlas-progress-bar-height": "8px",
+   "--atlas-progress-bar-border-radius": "4px",
+   "--atlas-space-4": "4px",
+   "--atlas-space-8": "8px",
+   "--atlas-space-12": "12px",
+   "--atlas-space-16": "16px",
+   "--atlas-space-20": "20px",
+   "--atlas-space-24": "24px",
+   "--atlas-space-32": "32px",
+   "--atlas-space-40": "40px",
+   "--atlas-space-tiny": "var(--atlas-space-4)",
+   "--atlas-space-mini": "var(--atlas-space-8)",
+   "--atlas-space-small": "var(--atlas-space-12)",
+   "--atlas-space-medium": "var(--atlas-space-16)",
+   "--atlas-space-large": "var(--atlas-space-20)",
+   "--atlas-space-jumbo": "var(--atlas-space-24)",
+   "--atlas-space-huge": "var(--atlas-space-32)",
+   "--atlas-space-enormous": "var(--atlas-space-40)",
+   "--atlas-icon-size-tiny": "12px",
+   "--atlas-icon-size-mini": "16px",
+   "--atlas-icon-size-small": "20px",
+   "--atlas-icon-size-medium": "24px",
+   "--atlas-icon-size-large": "32px",
+   "--atlas-icon-size-jumbo": "40px",
+   "--atlas-chip-border-radius": "4px",
+   "--atlas-chip-padding": "4px",
+   "--kl-reviews-color-light-gray": "#e9e9eb",
+   "--main-color": "#2C622C",
+   "--link-color": "#234923",
+   "--text-color": "#222",
+   "--hover-color": "#234923",
+   "--decline-color": "#f6f6f6",
+   "--decline-text": "#000",
+   "--decline-hover": "#dddddd",
+   "--footer-background": "#f6f6f6",
+   "--header-is-sticky": "1",
+   "--atlas-favorites-font-family": "undefined",
+   "--atlas-favorites-font-weight": "undefined",
+   "--atlas-favorites-font-color": "undefined",
+   "--atlas-favorites-fill-color": "rgba(255,255,255,0)",
+   "--atlas-favorites-icon-color": "undefined",
+   "--atlas-favorites-hub-icon-color": "#000000",
+   "--atlas-faq-font-family": "inherit",
+   "--atlas-faq-font-weight": "500",
+   "--atlas-faq-font-color": "#FFFFFF",
+   "--atlas-faq-fill-color": "#000000",
+   "--atlas-widget-side-spacing": "40px",
+   "--atlas-widget-bottom-spacing": "40px",
+   "--atlas-widget-starting-radius": "8px",
+   "--atlas-widget-background-color": "#FFFFFF"
+  },
+  "textColors": [
+   [
+    "rgb(28, 28, 28)",
+    1182
+   ],
+   [
+    "rgb(247, 241, 232)",
+    225
+   ],
+   [
+    "rgb(35, 73, 35)",
+    172
+   ],
+   [
+    "rgba(28, 28, 28, 0.65)",
+    63
+   ],
+   [
+    "rgb(255, 255, 255)",
+    41
+   ],
+   [
+    "rgba(28, 28, 28, 0.4)",
+    23
+   ],
+   [
+    "rgba(255, 255, 255, 0.65)",
+    18
+   ],
+   [
+    "rgb(250, 246, 239)",
+    12
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    14
+   ],
+   [
+    "rgba(255, 255, 255, 0.08)",
+    12
+   ],
+   [
+    "color(srgb 0.109804 0.109804 0.109804 / 0.06)",
+    12
+   ],
+   [
+    "rgb(247, 241, 232)",
+    7
+   ],
+   [
+    "rgba(255, 255, 255, 0.06)",
+    5
+   ],
+   [
+    "rgb(28, 28, 28)",
+    4
+   ],
+   [
+    "rgb(44, 98, 44)",
+    3
+   ],
+   [
+    "rgb(136, 136, 136)",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "Simply Chocolate 700",
+    770
+   ],
+   [
+    "Simply Chocolate 400",
+    729
+   ],
+   [
+    "Simply Chocolate 600",
+    186
+   ],
+   [
+    "Simply Chocolate Condensed 700",
+    31
+   ],
+   [
+    "Simply Chocolate Condensed 600",
+    20
+   ],
+   [
+    "Simply Chocolate 500",
+    15
+   ],
+   [
+    "Helvetica 400",
+    15
+   ],
+   [
+    "Simply Chocolate 300",
+    12
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13.5px",
+    825
+   ],
+   [
+    "15px",
+    236
+   ],
+   [
+    "14px",
+    185
+   ],
+   [
+    "13px",
+    162
+   ],
+   [
+    "12.15px",
+    156
+   ],
+   [
+    "12px",
+    60
+   ],
+   [
+    "11px",
+    31
+   ],
+   [
+    "16px",
+    18
+   ],
+   [
+    "10px",
+    13
+   ],
+   [
+    "18px",
+    12
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    13
+   ],
+   [
+    "999px",
+    13
+   ],
+   [
+    "50%",
+    11
+   ],
+   [
+    "4px",
+    5
+   ],
+   [
+    "8px",
+    5
+   ],
+   [
+    "100px",
+    4
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "100%",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(255, 255, 255, 0.25) 0px 0px 0px 1px inset",
+    12
+   ],
+   [
+    "rgba(255, 255, 255, 0.18) 0px 0px 0px 1px inset",
+    5
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.08) 0px 2px 8px 0px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.18) 0px 10px 40px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Dansk chokolade fra København | Simply® Chocolate",
+  "lang": "da",
+  "description": "Chokolade fra vores egen fabrik på Amager. Barer, bites, gaveæsker og proteinbarer med naturlige ingredienser. Levering i hele Danmark.",
+  "h1": [
+   "Simply®",
+   "JUST\nBECAUSE",
+   "VIND EN ÆSKE CHOKOLADE"
+  ],
+  "nav": [
+   "Simply®",
+   "B2B LØSNINGER",
+   "BRAND",
+   "FIND BUTIK",
+   "B2B WEBSHOP",
+   "Log på",
+   "Søg",
+   "Indkøbskurv",
+   "B2B Løsninger",
+   "Brand",
+   "Find butik",
+   "Log på",
+   "B2B Webshop",
+   "Mørk chokolade"
+  ]
+ },
+ "fontsLoaded": [
+  "Simply Chocolate 300",
+  "Simply Chocolate 400",
+  "Simply Chocolate 700",
+  "Simply Chocolate Condensed 700",
+  "Oswald 500",
+  "Oswald 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 4455,
+ "mobilePageHeight": 6800,
+ "mobileOverflowX": true
+}

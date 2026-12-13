@@ -1,0 +1,159 @@
+{
+ "id": "s0219",
+ "url": "http://neversitstill.tv",
+ "capturedAt": "2026-12-11T05:31:13.249Z",
+ "finalUrl": "https://neversitstill.com/",
+ "tokens": {
+  "title": "Home | Never Sit Still",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    29
+   ],
+   [
+    "rgb(255, 255, 255)",
+    23
+   ]
+  ],
+  "backgrounds": [
+   [
+    "",
+    5
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgb(242, 244, 246)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.75)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "MaisonNeue 400",
+    22
+   ],
+   [
+    "MaisonNeueMono 400",
+    13
+   ],
+   [
+    "MaisonNeue 500",
+    12
+   ],
+   [
+    "MaisonNeue 700",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "22px",
+    15
+   ],
+   [
+    "13.2px",
+    10
+   ],
+   [
+    "50.6px",
+    10
+   ],
+   [
+    "24px",
+    6
+   ],
+   [
+    "18px",
+    3
+   ],
+   [
+    "12px",
+    2
+   ],
+   [
+    "15px",
+    1
+   ],
+   [
+    "31px",
+    1
+   ],
+   [
+    "110px",
+    1
+   ],
+   [
+    "33px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    5
+   ],
+   [
+    "65px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    5
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Home | Never Sit Still",
+  "lang": "en",
+  "description": "We are a motion design company based in Sydney, Australia. We make things move, to help move people.",
+  "h1": [
+   "Never Sit Still",
+   "Featured"
+  ],
+  "nav": [
+   "Never Sit Still",
+   "About",
+   "Projects",
+   "Motion Branding",
+   "Process",
+   "Contact",
+   "About",
+   "Projects",
+   "Motion Branding",
+   "Process",
+   "Contact",
+   "Vimeo",
+   "Behance",
+   "Instagram"
+  ]
+ },
+ "fontsLoaded": [
+  "MaisonNeue 700",
+  "MaisonNeue 400",
+  "MaisonNeueMono 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 5,
+  "canvas": 0,
+  "video": 5,
+  "libs": []
+ },
+ "pageHeight": 2722,
+ "mobilePageHeight": 3019,
+ "mobileOverflowX": false
+}

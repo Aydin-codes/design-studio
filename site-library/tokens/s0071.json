@@ -1,0 +1,119 @@
+{
+ "id": "s0071",
+ "url": "https://www.letta.com",
+ "capturedAt": "2026-12-11T05:26:50.956Z",
+ "finalUrl": "https://www.letta.com/",
+ "tokens": {
+  "title": "Letta | Machines that learn",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--text": "#C9CDD1",
+   "--bg": "#202020",
+   "--accent": "#EC6242",
+   "--selection-bg": "#2200CC",
+   "--hero-indigo": "#0707AC",
+   "--mono": "'Fira Code',ui-monospace,SFMono-Regular,Menlo,monospace"
+  },
+  "textColors": [
+   [
+    "rgb(32, 32, 32)",
+    31
+   ],
+   [
+    "color(srgb 0.12549 0.12549 0.12549 / 0.6)",
+    11
+   ],
+   [
+    "color(srgb 0.12549 0.12549 0.12549 / 0.5)",
+    11
+   ],
+   [
+    "color(srgb 0.12549 0.12549 0.12549 / 0.45)",
+    6
+   ],
+   [
+    "color(srgb 0.12549 0.12549 0.12549 / 0.4)",
+    2
+   ],
+   [
+    "rgb(34, 0, 204)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(7, 7, 172)",
+    1
+   ],
+   [
+    "rgb(32, 32, 32)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Fira Code 400",
+    52
+   ],
+   [
+    "Fira Code 500",
+    10
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13px",
+    26
+   ],
+   [
+    "11px",
+    20
+   ],
+   [
+    "12.5px",
+    10
+   ],
+   [
+    "9px",
+    5
+   ],
+   [
+    "12px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Letta | Machines that learn",
+  "lang": "en",
+  "description": "Making machines that learn. Create stateful agents that remember everything, learn continuously, and improve themselves over time.",
+  "h1": [],
+  "nav": [
+   "Research",
+   "Blog",
+   "Join Us"
+  ]
+ },
+ "fontsLoaded": [
+  "Fira Code 400",
+  "Fira Code 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 3309,
+ "mobilePageHeight": 3315,
+ "mobileOverflowX": false
+}

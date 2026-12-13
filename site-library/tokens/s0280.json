@@ -1,0 +1,219 @@
+{
+ "id": "s0280",
+ "url": "https://mattrothenberg.com",
+ "capturedAt": "2026-12-11T05:32:45.906Z",
+ "finalUrl": "https://mattrothenberg.com/",
+ "tokens": {
+  "title": "Matt Rothenberg",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--muted": "45%",
+   "--color-accent-soft": "oklch(77.7% .152 181.912)",
+   "--color-accent-hover": "oklch(60% .118 184.704)"
+  },
+  "textColors": [
+   [
+    "rgb(44, 44, 44)",
+    210
+   ],
+   [
+    "oklch(0.553 0.013 58.071)",
+    62
+   ],
+   [
+    "oklab(0.216 0.00335142 0.00497674 / 0.45)",
+    14
+   ],
+   [
+    "oklch(0.216 0.006 56.043)",
+    10
+   ],
+   [
+    "rgb(255, 255, 255)",
+    8
+   ],
+   [
+    "oklch(0.444 0.011 73.639)",
+    2
+   ],
+   [
+    "oklab(0.709 0.0055544 0.00831557)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    47
+   ],
+   [
+    "oklab(0.97 -0.000282743 0.000959196 / 0.5)",
+    44
+   ],
+   [
+    "oklch(0.147 0.004 49.25)",
+    8
+   ],
+   [
+    "oklch(0.923 0.003 48.717)",
+    4
+   ],
+   [
+    "oklch(0.97 0.001 106.424)",
+    2
+   ],
+   [
+    "oklch(0.216 0.006 56.043)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Allo 400",
+    152
+   ],
+   [
+    "Paper Mono 400",
+    94
+   ],
+   [
+    "Allo 500",
+    32
+   ],
+   [
+    "Paper Mono 700",
+    30
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    154
+   ],
+   [
+    "30px",
+    46
+   ],
+   [
+    "18px",
+    36
+   ],
+   [
+    "24px",
+    30
+   ],
+   [
+    "27px",
+    12
+   ],
+   [
+    "17px",
+    10
+   ],
+   [
+    "11px",
+    8
+   ],
+   [
+    "14px",
+    6
+   ],
+   [
+    "20px",
+    4
+   ],
+   [
+    "12px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "5px",
+    42
+   ],
+   [
+    "3.35544e+07px",
+    34
+   ],
+   [
+    "4px",
+    22
+   ],
+   [
+    "0px 0px 8px",
+    8
+   ],
+   [
+    "8px",
+    7
+   ],
+   [
+    "3px",
+    6
+   ],
+   [
+    "12px",
+    3
+   ],
+   [
+    "1.5px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.15) 0px 1px 1px 0px",
+    2
+   ],
+   [
+    "rgb(44, 44, 44) 0px 0px 0px 2px inset, rgb(44, 44, 44) 0px 3px 0px 0px",
+    2
+   ],
+   [
+    "rgb(44, 44, 44) 0px 0px 0px 1px inset, rgb(255, 255, 255) 0px 0px 0px 1.5px, rgba(0, 0, 0, 0.16) 0px 2px 4px 0px",
+    2
+   ],
+   [
+    "oklch(0.2 0.02 60) 0px 0px 0px 1px inset, rgb(255, 255, 255) 0px 0px 0px 1.5px, rgba(0, 0, 0, 0.16) 0px 2px 4px 0px",
+    2
+   ],
+   [
+    "oklch(0.3 0.17 265) 0px 0px 0px 1px inset, rgb(255, 255, 255) 0px 0px 0px 1.5px, rgba(0, 0, 0, 0.16) 0px 2px 4px 0px",
+    2
+   ]
+  ],
+  "fontLinks": [
+   "https://mattrothenberg.com/fonts/allo/AlloLatin.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Matt Rothenberg",
+  "lang": "en",
+  "description": "Matt Rothenberg is a Designer and Front-End Developer based in Savannah, Georgia",
+  "h1": [
+   "I'm Matt Rothenberg, a designer and developer\nbased in New York City Savannah.",
+   "I'm Matt Rothenberg, a designer and developer\nbased in New York City Savannah."
+  ],
+  "nav": [
+   "Home",
+   "Notes",
+   "Home",
+   "Notes"
+  ]
+ },
+ "fontsLoaded": [
+  "Allo 400 700",
+  "Allo Fallback normal",
+  "Paper Mono 100 800"
+ ],
+ "motionHints": {
+  "runningAnimations": 20,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 5804,
+ "mobilePageHeight": 4492,
+ "mobileOverflowX": false
+}

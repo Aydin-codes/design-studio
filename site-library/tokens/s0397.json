@@ -1,0 +1,97 @@
+{
+ "id": "s0397",
+ "url": "https://arnaudalves.fr",
+ "capturedAt": "2026-12-11T05:35:52.371Z",
+ "finalUrl": "https://arnaudalves.fr/",
+ "tokens": {
+  "title": "Arnaud Alves — Independent​ Web & Product Designer",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--bg": "#fff",
+   "--ink": "#000",
+   "--muted": "rgba(0,0,0,.4)",
+   "--hover": "rgba(0,0,0,.03)",
+   "--orb-tint": "255 255 255",
+   "--orb-center-opacity": ".34",
+   "--gutter": "10px",
+   "--ease-out": "cubic-bezier(0.23, 1, 0.32, 1)",
+   "--band-ease": "cubic-bezier(0.23, 1, 0.32, 1)",
+   "--archive-bg": "rgba(0, 0, 0, .03)",
+   "--archive-media-bg": "rgba(0, 0, 0, .03)",
+   "--archive-ink": "#000",
+   "--archive-blur": "blur(75px)",
+   "--archive-hover": "rgba(0, 0, 0, .05)",
+   "--archive-toggle-hover": "rgba(0, 0, 0, .06)"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    177
+   ],
+   [
+    "rgb(255, 255, 255)",
+    20
+   ],
+   [
+    "rgba(0, 0, 0, 0.4)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "color(srgb 0 0 0 / 0.03)",
+    25
+   ],
+   [
+    "color(srgb 0 0 0 / 0.09)",
+    15
+   ],
+   [
+    "rgb(0, 0, 0)",
+    10
+   ],
+   [
+    "rgba(0, 0, 0, 0.03)",
+    5
+   ]
+  ],
+  "fonts": [
+   [
+    "ABC Areal 400",
+    201
+   ]
+  ],
+  "fontSizes": [
+   [
+    "10px",
+    201
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": [
+   "https://arnaudalves.fr/assets2021/fonts/ABCAreal-Regular.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Arnaud Alves — Independent​ Web & Product Designer",
+  "lang": "en",
+  "description": "Arnaud Alves, Independent​ Web & Product Designer",
+  "h1": [],
+  "nav": [
+   "EMAIL"
+  ]
+ },
+ "fontsLoaded": [
+  "ABC Areal normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 2,
+  "video": 10,
+  "libs": []
+ },
+ "pageHeight": 5850,
+ "mobilePageHeight": 5486,
+ "mobileOverflowX": false
+}

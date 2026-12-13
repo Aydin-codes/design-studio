@@ -1,0 +1,118 @@
+{
+ "id": "s0446",
+ "url": "https://www.commuting.to",
+ "capturedAt": "2026-12-11T05:36:58.556Z",
+ "finalUrl": "https://www.commuting.to/",
+ "tokens": {
+  "title": "local daily commute",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--background": "#fff",
+   "--foreground": "#171717"
+  },
+  "textColors": [
+   [
+    "rgba(142, 149, 151, 0.608)",
+    5
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(12, 114, 158)",
+    1
+   ],
+   [
+    "rgba(128, 128, 128, 0.2)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Departure Mono 400",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13px",
+    5
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    5
+   ],
+   [
+    "120px 0px 0px 120px",
+    1
+   ],
+   [
+    "84.5px 0px 0px 84.5px",
+    1
+   ],
+   [
+    "80.6px 0px 0px 80.6px",
+    1
+   ],
+   [
+    "78px 0px 0px 78px",
+    1
+   ],
+   [
+    "65px 0px 0px 65px",
+    1
+   ],
+   [
+    "62.4px 0px 0px 62.4px",
+    1
+   ],
+   [
+    "57.2px 0px 0px 57.2px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(27, 27, 27, 0.2) 2px 0px 10px 0px inset",
+    1
+   ],
+   [
+    "rgb(35, 35, 35) 3px -5px 50px 0px inset",
+    1
+   ],
+   [
+    "rgba(67, 65, 65, 0.5) 0px -15px 10px 0px inset",
+    1
+   ],
+   [
+    "rgb(61, 58, 58) -5px -3px 2px 0px, rgb(38, 37, 37) 0px 5px 2px 0px, rgb(38, 37, 37) 36px 30px 30px 0px",
+    1
+   ],
+   [
+    "rgb(228, 227, 222) -1px -1px 0px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "local daily commute",
+  "lang": "en",
+  "description": "",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Departure Mono normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 15,
+  "canvas": 0,
+  "video": 2,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

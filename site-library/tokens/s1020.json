@@ -1,0 +1,117 @@
+{
+ "id": "s1020",
+ "url": "https://www.powerhouse-company.com",
+ "capturedAt": "2026-12-11T05:49:48.591Z",
+ "finalUrl": "https://www.powerhouse-company.com/",
+ "tokens": {
+  "title": "Powerhouse Company",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    16
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    7
+   ],
+   [
+    "rgb(242, 242, 242)",
+    2
+   ],
+   [
+    "rgb(33, 45, 142)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Graphik 400",
+    8
+   ],
+   [
+    "Optima 500",
+    5
+   ],
+   [
+    "Graphik 500",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18px",
+    6
+   ],
+   [
+    "30px",
+    5
+   ],
+   [
+    "14px",
+    3
+   ],
+   [
+    "13px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "7px",
+    4
+   ],
+   [
+    "200px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(184, 177, 173, 0.22) 0px 7.65px 39.79px 0px, rgba(184, 177, 173, 0.15) 0px 4.605px 5.978px 0px",
+    2
+   ],
+   [
+    "rgba(184, 178, 174, 0.22) 0px 7.65px 39.79px 0px, rgba(184, 178, 174, 0.15) 0px 4.605px 5.978px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Powerhouse Company",
+  "lang": "en",
+  "description": "Award-winning architecture firm with offices in Rotterdam, Oslo, Munich and Nairobi. We give meaning to space through profound form and function.",
+  "h1": [],
+  "nav": [
+   "Projects",
+   "Team",
+   "Stories",
+   "About",
+   "Contact",
+   "Projects",
+   "Team",
+   "Stories",
+   "About",
+   "Contact"
+  ]
+ },
+ "fontsLoaded": [
+  "Graphik 400",
+  "Graphik 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 0,
+  "libs": [
+   "THREE"
+  ]
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

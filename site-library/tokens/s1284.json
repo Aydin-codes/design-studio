@@ -1,0 +1,110 @@
+{
+ "id": "s1284",
+ "url": "https://frontend.supply",
+ "capturedAt": "2026-12-11T05:56:55.294Z",
+ "finalUrl": "https://frontend.supply/",
+ "tokens": {
+  "title": "Frontend Supply | Monthly product design & development for fast startups",
+  "body": "rgb(253, 253, 252)",
+  "cssVars": {
+   "--font-geist": "Geist-4696280f771ca9b4,\"Geist-4696280f771ca9b4 fallback: Arial\",sans-serif"
+  },
+  "textColors": [
+   [
+    "rgb(17, 17, 17)",
+    71
+   ],
+   [
+    "rgba(0, 0, 0, 0.45)",
+    17
+   ],
+   [
+    "oklab(0.177637 0.00000810623 0.00000356138 / 0.7)",
+    14
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "oklab(0.177637 0.00000810623 0.00000356138 / 0.04)",
+    14
+   ],
+   [
+    "oklab(0.640393 0.209937 0.128571 / 0.15)",
+    3
+   ],
+   [
+    "oklab(0.177637 0.00000810623 0.00000356138 / 0.07)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Geist-4696280f771ca9b4 450",
+    93
+   ],
+   [
+    "Geist-4696280f771ca9b4 500",
+    11
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    104
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    29
+   ],
+   [
+    "4px",
+    4
+   ],
+   [
+    "3.35544e+07px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(255, 255, 255, 0.25) 0px 1px 1px 0px inset, rgba(0, 0, 0, 0.5) 0px -1px 2px 0px inset, rgba(0, 0, 0, 0.28) 0px 1px 3px 0px",
+    2
+   ]
+  ],
+  "fontLinks": [
+   "https://frontend.supply/_astro/fonts/9a59e7eb75c0284e.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Frontend Supply | Monthly product design & development for fast startups",
+  "lang": "en",
+  "description": "A senior frontend engineer and a set of AI agents, working on your product about 12 hours a day. $5,000 a month, no contract.",
+  "h1": [
+   "Monthly product design & development for fast startups"
+  ],
+  "nav": [
+   "Home",
+   "Process",
+   "About",
+   "X"
+  ]
+ },
+ "fontsLoaded": [
+  "Geist-4696280f771ca9b4 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 2968,
+ "mobilePageHeight": 3332,
+ "mobileOverflowX": false
+}

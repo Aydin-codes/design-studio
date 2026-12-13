@@ -1,0 +1,109 @@
+{
+ "id": "s0605",
+ "url": "https://useless.london",
+ "capturedAt": "2026-12-11T05:40:14.588Z",
+ "finalUrl": "https://useless.london/",
+ "tokens": {
+  "title": "USELESS",
+  "body": "rgb(252, 113, 93)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(28, 25, 169)",
+    22
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(28, 25, 169)",
+    8
+   ],
+   [
+    "rgb(255, 221, 0)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgb(252, 113, 93)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "GT-Walsheim 400",
+    13
+   ],
+   [
+    "GTFOpposit 900",
+    8
+   ],
+   [
+    "GT-Walsheim 500",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    7
+   ],
+   [
+    "32px",
+    5
+   ],
+   [
+    "150px",
+    5
+   ],
+   [
+    "24px",
+    4
+   ],
+   [
+    "180px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "USELESS",
+  "lang": "en",
+  "description": "",
+  "h1": [
+   "USE\nLESS"
+  ],
+  "nav": [
+   "USE\nLESS",
+   "Map",
+   "Online",
+   "Kit",
+   "Why",
+   "Submit"
+  ]
+ },
+ "fontsLoaded": [
+  "GT-Walsheim 400",
+  "GT-Walsheim 500",
+  "GTFOpposit 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 11700,
+ "mobilePageHeight": 10972,
+ "mobileOverflowX": false
+}

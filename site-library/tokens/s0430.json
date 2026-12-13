@@ -1,0 +1,226 @@
+{
+ "id": "s0430",
+ "url": "http://www.ilovecreatives.com",
+ "capturedAt": "2026-12-11T05:36:36.136Z",
+ "finalUrl": "https://ilovecreatives.com/",
+ "tokens": {
+  "title": "ilovecreatives",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(34, 34, 34)",
+    508
+   ],
+   [
+    "rgb(0, 0, 0)",
+    459
+   ],
+   [
+    "rgb(255, 255, 255)",
+    181
+   ],
+   [
+    "rgb(119, 119, 119)",
+    1
+   ],
+   [
+    "rgb(17, 17, 17)",
+    1
+   ],
+   [
+    "rgb(23, 23, 23)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    385
+   ],
+   [
+    "rgba(255, 255, 255, 0.5)",
+    10
+   ],
+   [
+    "rgb(0, 0, 0)",
+    7
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    5
+   ],
+   [
+    "rgb(240, 240, 240)",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0.08)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.98)",
+    1
+   ],
+   [
+    "rgb(34, 34, 34)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "SuisseRegular 100",
+    972
+   ],
+   [
+    "SuisseRegular 400",
+    97
+   ],
+   [
+    "Arial 100",
+    38
+   ],
+   [
+    "romana 100",
+    34
+   ],
+   [
+    "romana 400",
+    6
+   ],
+   [
+    "Helvetica Neue 500",
+    2
+   ],
+   [
+    "SuisseRegular 500",
+    1
+   ],
+   [
+    "Arial 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15px",
+    470
+   ],
+   [
+    "14px",
+    331
+   ],
+   [
+    "18px",
+    124
+   ],
+   [
+    "30px",
+    63
+   ],
+   [
+    "24px",
+    52
+   ],
+   [
+    "32px",
+    21
+   ],
+   [
+    "15.4px",
+    17
+   ],
+   [
+    "54px",
+    14
+   ],
+   [
+    "48.6px",
+    12
+   ],
+   [
+    "40px",
+    11
+   ]
+  ],
+  "radii": [
+   [
+    "450px",
+    345
+   ],
+   [
+    "20px",
+    181
+   ],
+   [
+    "300px",
+    20
+   ],
+   [
+    "40px",
+    14
+   ],
+   [
+    "1458px",
+    12
+   ],
+   [
+    "8px",
+    8
+   ],
+   [
+    "960px",
+    6
+   ],
+   [
+    "1056px",
+    5
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(121, 121, 121, 0.17) 2px 2px 20px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "ilovecreatives",
+  "lang": "en-US",
+  "description": "The Digital Trade School for Slashies looking to stack their creative skills alongside a good vibes community. Take an online course, connect with creatives, find creative jobs and events.",
+  "h1": [
+   "Still Going — the best Newsletter for Creatives (since 2014)."
+  ],
+  "nav": [
+   "✦Newsletter",
+   "Courses",
+   "✦Course Directory",
+   "Courses",
+   "• Motion Design Course",
+   "• Photography Course",
+   "• Shopify Course",
+   "• Graphic Design Course",
+   "• Video Creator Course",
+   "• 3D Blender Course",
+   "• Student Events 🗓️",
+   "Coming Soon",
+   "• Portfolio Course",
+   "• Course Requests"
+  ]
+ },
+ "fontsLoaded": [
+  "squarespace-ui-font normal",
+  "romana normal",
+  "SuisseRegular normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 5,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 8745,
+ "mobilePageHeight": 9584,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,98 @@
+{
+ "id": "s1117",
+ "url": "http://klassegrafik.de",
+ "capturedAt": "2026-12-11T05:52:14.242Z",
+ "finalUrl": "https://klassegrafik.de/",
+ "tokens": {
+  "title": "Analytische Grafik",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(17, 17, 17)",
+    888
+   ],
+   [
+    "rgb(255, 255, 255)",
+    96
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    72
+   ],
+   [
+    "rgb(17, 17, 17)",
+    22
+   ],
+   [
+    "",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "polder_grotesk 400",
+    984
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    961
+   ],
+   [
+    "12px",
+    22
+   ],
+   [
+    "24px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    22
+   ],
+   [
+    "3px",
+    8
+   ],
+   [
+    "",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    2
+   ]
+  ],
+  "fontLinks": [
+   "https://klassegrafik.de/css/font-awesome/css/font-awesome.min.css"
+  ]
+ },
+ "meta": {
+  "title": "Analytische Grafik",
+  "lang": "en",
+  "description": "Analytische Grafik",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "polder_grotesk normal",
+  "PolderArrows normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

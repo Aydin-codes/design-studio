@@ -1,0 +1,119 @@
+{
+ "id": "s1051",
+ "url": "https://goldkant.de",
+ "capturedAt": "2026-12-11T05:50:35.793Z",
+ "finalUrl": "https://goldkant.de/",
+ "tokens": {
+  "title": "Goldkant Interior Köln",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    75
+   ],
+   [
+    "rgb(158, 127, 65)",
+    10
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    9
+   ],
+   [
+    "rgb(240, 240, 240)",
+    9
+   ],
+   [
+    "rgb(245, 241, 234)",
+    3
+   ],
+   [
+    "rgba(255, 255, 255, 0.25)",
+    3
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(231, 221, 204)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Marr Sans 400",
+    75
+   ],
+   [
+    "Marr Sans Italic 400",
+    12
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16.2463px",
+    34
+   ],
+   [
+    "36.5541px",
+    29
+   ],
+   [
+    "20.3078px",
+    23
+   ],
+   [
+    "26.4002px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Goldkant Interior Köln",
+  "lang": "de",
+  "description": "Mitten in der Kölner Südstadt zeigen wir in unserem Laden ein sich stetig wechselndes Portfolio an Möbeln und Wohnaccessoires.",
+  "h1": [
+   "Zu Besuch mit Goldkant"
+  ],
+  "nav": [
+   "Goldkant Interior",
+   "Möbel",
+   "Leuchten",
+   "Accessoires",
+   "Laden",
+   "Leistungen",
+   "0221.29 833 980",
+   "hallo@goldkant.de",
+   "Fon 0221.29 833 980",
+   "Impressum",
+   "Datenschutzerklärung",
+   "Facebook",
+   "Instagram",
+   "Pinterest"
+  ]
+ },
+ "fontsLoaded": [
+  "Marr Sans 400",
+  "Marr Sans Italic 400 italic"
+ ],
+ "motionHints": {
+  "runningAnimations": 8,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 4538,
+ "mobilePageHeight": 4414,
+ "mobileOverflowX": false
+}

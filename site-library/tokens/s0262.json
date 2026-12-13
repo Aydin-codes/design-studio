@@ -1,0 +1,150 @@
+{
+ "id": "s0262",
+ "url": "https://openinghours.studio",
+ "capturedAt": "2026-12-11T05:32:17.452Z",
+ "finalUrl": "https://openinghours.studio/",
+ "tokens": {
+  "title": "OPENINGHOURS Studio",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--space": "1.2rem",
+   "--spacing": ".8rem",
+   "--padding": ".8rem",
+   "--gap": "var(--spacing)",
+   "--grid": "repeat(12, 1fr)",
+   "--typeCaption": "1rem",
+   "--typeSmall": "1.2rem",
+   "--typeBody": "1.4rem",
+   "--typeHeadingS": "2rem",
+   "--typeDisplay": "2.4rem",
+   "--typeHeadingL": "3.2rem",
+   "--lineHeight": "1.25",
+   "--lineHeightHeading": "1",
+   "--letterSpacing": "-.01em",
+   "--letterSpacingHeading": "-.02em",
+   "--radiusS": ".4rem",
+   "--radiusM": ".8rem",
+   "--radiusBox": "1.2rem",
+   "--radiusL": "1.6rem",
+   "--radiusXL": "3.2rem",
+   "--radiusPill": "999px",
+   "--white": "#fff",
+   "--black": "#000",
+   "--gray1": "#757575",
+   "--gray2": "#222",
+   "--grayLight": "#f9f9f9",
+   "--chrome": "#eeec",
+   "--chromeHover": "#e2e2e2e0",
+   "--chromeMuted": "#dddddde0",
+   "--chromeFg": "var(--black)",
+   "--chromeBlur": "14px",
+   "--border": "#ddd",
+   "--borderStrong": "#ccc",
+   "--muted": "#6c6c6c",
+   "--bg": "var(--white)",
+   "--text": "var(--black)",
+   "--textSecondary": "var(--gray1)",
+   "--layer": "var(--grayLight)",
+   "--easeEnter": "cubic-bezier(.25, .46, .45, .94)",
+   "--durationEnter": ".2s",
+   "--durationTheme": ".8s",
+   "--lightningcss-light": "initial",
+   "--lightningcss-dark": ""
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    33
+   ],
+   [
+    "rgb(0, 0, 0)",
+    19
+   ]
+  ],
+  "backgrounds": [
+   [
+    "",
+    16
+   ],
+   [
+    "rgba(238, 238, 238, 0.8)",
+    11
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "sans 700",
+    41
+   ],
+   [
+    "sans 500",
+    11
+   ]
+  ],
+  "fontSizes": [
+   [
+    "24px",
+    30
+   ],
+   [
+    "10px",
+    11
+   ],
+   [
+    "14px",
+    8
+   ],
+   [
+    "22px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    16
+   ],
+   [
+    "8px",
+    7
+   ],
+   [
+    "12px",
+    5
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    16
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "OPENINGHOURS Studio",
+  "lang": "en",
+  "description": "Exploratory design and technology studio crafting future-proof digital products, brands and experiences",
+  "h1": [
+   "OPENINGHOURS is for the dreamers."
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "sans 400 700",
+  "sans Fallback normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 6,
+  "canvas": 1,
+  "video": 16,
+  "libs": []
+ },
+ "pageHeight": 7313,
+ "mobilePageHeight": 6460,
+ "mobileOverflowX": false
+}

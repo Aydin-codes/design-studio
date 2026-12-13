@@ -1,0 +1,217 @@
+{
+ "id": "s1217",
+ "url": "https://aventuradentalarts.com",
+ "capturedAt": "2026-12-11T05:54:46.363Z",
+ "finalUrl": "https://aventuradentalarts.com/",
+ "tokens": {
+  "title": "Home | ADA",
+  "body": "rgb(20, 21, 29)",
+  "cssVars": {
+   "--viewport": "1440",
+   "--font-instrument": "\"InstrumentSerif\"",
+   "--font-inter": "\"InterTight\"",
+   "--default-ease": "ease-in-out",
+   "--ease-out-quint": "cubic-bezier(.22,1,.36,1)",
+   "--ease-menu": "cubic-bezier(.6,.14,0,1)",
+   "--c-black": "#000",
+   "--c-white": "#fff",
+   "--c-brand-navy": "#14151d",
+   "--c-brand-navy-linear": "linear-gradient(180deg,#2a2b35,#010203)",
+   "--c-brand-navy-radial": "radial-gradient(44.61% 50% at 48.59% 50%,#000 0%,#101013 46.9%,#474b55 100%)",
+   "--c-brand-gold": "#b38c61",
+   "--c-brand-gold-gradient": "linear-gradient(270deg,#b38b61,#dac8b7)",
+   "--c-light-base": "#eae8e8",
+   "--c-light-40": "hsla(0,5%,91%,.4)",
+   "--c-light-15": "hsla(0,5%,91%,.15)",
+   "--c-light-beige": "#d6d1d0",
+   "--c-dark-base": "#424346",
+   "--c-dark-40": "rgba(66,67,70,.4)",
+   "--c-dark-10": "rgba(66,67,70,.1)",
+   "--c-dark-brown": "#6f6968",
+   "--c-error": "#ff3c3c",
+   "--swiper-theme-color": "#007aff"
+  },
+  "textColors": [
+   [
+    "rgb(234, 232, 232)",
+    148
+   ],
+   [
+    "rgba(32, 35, 43, 0.15)",
+    146
+   ],
+   [
+    "rgb(66, 67, 70)",
+    70
+   ],
+   [
+    "rgba(233, 231, 231, 0.4)",
+    26
+   ],
+   [
+    "rgb(255, 255, 255)",
+    5
+   ],
+   [
+    "rgb(20, 21, 29)",
+    2
+   ],
+   [
+    "rgba(66, 67, 70, 0.4)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(234, 232, 232)",
+    11
+   ],
+   [
+    "rgba(66, 67, 70, 0.4)",
+    10
+   ],
+   [
+    "rgb(20, 21, 29)",
+    8
+   ],
+   [
+    "rgb(218, 213, 211)",
+    4
+   ],
+   [
+    "rgb(214, 209, 208)",
+    3
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "InstrumentSerif 400",
+    221
+   ],
+   [
+    "InterTight 500",
+    98
+   ],
+   [
+    "InterTight 700",
+    31
+   ],
+   [
+    "InterTight 600",
+    31
+   ],
+   [
+    "InterTight 400",
+    17
+   ]
+  ],
+  "fontSizes": [
+   [
+    "83px",
+    156
+   ],
+   [
+    "14px",
+    61
+   ],
+   [
+    "12px",
+    50
+   ],
+   [
+    "15px",
+    35
+   ],
+   [
+    "55px",
+    35
+   ],
+   [
+    "20px",
+    31
+   ],
+   [
+    "153px",
+    23
+   ],
+   [
+    "35px",
+    5
+   ],
+   [
+    "276px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    34
+   ],
+   [
+    "21000px",
+    6
+   ],
+   [
+    "64px",
+    5
+   ],
+   [
+    "0px 0px 30px 30px",
+    1
+   ],
+   [
+    "40px 40px 0px 0px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Home | ADA",
+  "lang": "en",
+  "description": "Designing smiles that are as healthy as they are beautiful",
+  "h1": [
+   "Your smile, effortlessly enhanced",
+   "Premium  Esthetic Dentistry"
+  ],
+  "nav": [
+   "Patient form",
+   "(305) 682-1414",
+   "Home\nHome",
+   "About us\nAbout us",
+   "Technology\nTechnology",
+   "Contact\nContact",
+   "Esthetic Dentistry",
+   "Restorative Dentistry",
+   "Preventive Care",
+   "Beyond the Smile",
+   "About Us\nAbout Us",
+   "Laboratory\nLaboratory",
+   "Technology\nTechnology",
+   "Contact\nContact"
+  ]
+ },
+ "fontsLoaded": [
+  "InstrumentSerif 400",
+  "InstrumentSerif 400 italic",
+  "InterTight 400",
+  "InterTight 500",
+  "InterTight 600",
+  "InterTight 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 8,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 18429,
+ "mobilePageHeight": 12028,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,164 @@
+{
+ "id": "s0165",
+ "url": "https://www.knitgrotesk.com",
+ "capturedAt": "2026-12-11T05:29:06.949Z",
+ "finalUrl": "https://www.knitgrotesk.com/character-set/",
+ "tokens": {
+  "title": "NN Knit Grotesk",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    94
+   ],
+   [
+    "rgb(20, 27, 160)",
+    13
+   ],
+   [
+    "rgb(255, 64, 0)",
+    5
+   ],
+   [
+    "rgb(0, 17, 255)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    16
+   ],
+   [
+    "rgb(20, 27, 160)",
+    10
+   ],
+   [
+    "rgb(255, 68, 0)",
+    4
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "custom_70672 300",
+    71
+   ],
+   [
+    "custom_70672 400",
+    20
+   ],
+   [
+    "custom_70672 700",
+    16
+   ],
+   [
+    "-apple-system 500",
+    4
+   ],
+   [
+    "custom_68324 400",
+    2
+   ],
+   [
+    "custom_68324 300",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "90px",
+    21
+   ],
+   [
+    "35px",
+    20
+   ],
+   [
+    "145px",
+    16
+   ],
+   [
+    "18px",
+    14
+   ],
+   [
+    "36px",
+    11
+   ],
+   [
+    "46px",
+    8
+   ],
+   [
+    "16px",
+    6
+   ],
+   [
+    "85px",
+    6
+   ],
+   [
+    "31px",
+    5
+   ],
+   [
+    "12px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "5px",
+    6
+   ],
+   [
+    "20px",
+    2
+   ],
+   [
+    "4px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://www.knitgrotesk.com/api/fonts/webtype/css",
+   "https://www.knitgrotesk.com/api/fonts/typetoday/css",
+   "https://fonts.googleapis.com/css?family=Inter:400&subset=latin,vietnamese,khmer,cyrillic-ext,greek-ext,greek,devanagari,latin-ext,cyrillic",
+   "https://fonts.googleapis.com/css?family=Inter:400&subset=latin,vietnamese,khmer,cyrillic-ext,greek-ext,greek,devanagari,latin-ext,cyrillic"
+  ]
+ },
+ "meta": {
+  "title": "NN Knit Grotesk",
+  "lang": "",
+  "description": "Knit Grotesk is the first typeface created for hand knitting.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "custom_66722 400",
+  "custom_66722 300",
+  "custom_68324 400",
+  "custom_68324 700",
+  "custom_70672 300",
+  "custom_70672 300 italic",
+  "custom_70672 400",
+  "custom_70672 400 italic",
+  "custom_70672 700",
+  "custom_70672 700 italic"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 14891,
+ "mobilePageHeight": 11874,
+ "mobileOverflowX": false
+}

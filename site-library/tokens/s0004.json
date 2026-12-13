@@ -1,0 +1,214 @@
+{
+ "id": "s0004",
+ "url": "https://bymonolog.com",
+ "capturedAt": "2026-12-11T04:59:35.818Z",
+ "finalUrl": "https://bymonolog.com/",
+ "tokens": {
+  "title": "MONOLOG | Brand and Web Design Studio founded By Huy",
+  "body": "rgb(232, 232, 227)",
+  "cssVars": {
+   "--font-khteka": "Khteka-68c8c9f4c89c1113,\"Khteka-68c8c9f4c89c1113 fallback: Arial\",\"Khteka-68c8c9f4c89c1113 fallback: Arial Bold\",sans-serif",
+   "--font-animo": "Animo-e7d753fc234afb6e,\"Animo-e7d753fc234afb6e fallback: Arial\",sans-serif",
+   "--font-suisse-mono": "\"Suisse Mono-8fe3d4df0cbf3054\",\"Suisse Mono-8fe3d4df0cbf3054 fallback: Arial\",sans-serif"
+  },
+  "textColors": [
+   [
+    "rgb(232, 232, 227)",
+    379
+   ],
+   [
+    "rgb(8, 8, 7)",
+    82
+   ],
+   [
+    "rgb(147, 143, 138)",
+    47
+   ],
+   [
+    "rgb(107, 100, 92)",
+    16
+   ],
+   [
+    "rgb(252, 252, 252)",
+    10
+   ],
+   [
+    "rgb(82, 77, 71)",
+    8
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgb(24, 23, 21)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(24, 23, 21)",
+    24
+   ],
+   [
+    "rgb(8, 8, 7)",
+    22
+   ],
+   [
+    "lab(91.8898 -0.639528 2.43751 / 0.1)",
+    20
+   ],
+   [
+    "rgb(232, 232, 227)",
+    11
+   ],
+   [
+    "lab(2.17671 -0.102662 0.380406 / 0.1)",
+    10
+   ],
+   [
+    "rgb(57, 54, 50)",
+    8
+   ],
+   [
+    "rgb(147, 143, 138)",
+    7
+   ],
+   [
+    "rgb(209, 209, 199)",
+    6
+   ]
+  ],
+  "fonts": [
+   [
+    "Khteka-68c8c9f4c89c1113 700",
+    317
+   ],
+   [
+    "Khteka-68c8c9f4c89c1113 500",
+    155
+   ],
+   [
+    "Suisse Mono-8fe3d4df0cbf3054 500",
+    44
+   ],
+   [
+    "Animo-e7d753fc234afb6e 400",
+    27
+   ],
+   [
+    "Khteka-68c8c9f4c89c1113 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "53px",
+    268
+   ],
+   [
+    "17.75px",
+    79
+   ],
+   [
+    "23.75px",
+    43
+   ],
+   [
+    "15.75px",
+    36
+   ],
+   [
+    "139.5px",
+    31
+   ],
+   [
+    "11.8px",
+    28
+   ],
+   [
+    "10.3px",
+    26
+   ],
+   [
+    "19.75px",
+    19
+   ],
+   [
+    "72.5px",
+    5
+   ],
+   [
+    "94px",
+    5
+   ]
+  ],
+  "radii": [
+   [
+    "2.4px",
+    60
+   ],
+   [
+    "1440px",
+    25
+   ],
+   [
+    "3000px",
+    4
+   ],
+   [
+    "5.6px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://bymonolog.com/_astro/fonts/a7d6036fed16b25d.woff2",
+   "https://bymonolog.com/_astro/fonts/4aaaddf20a888a84.woff2",
+   "https://bymonolog.com/_astro/fonts/9cd3e28145b5c5bf.woff2",
+   "https://bymonolog.com/_astro/fonts/662ae18a158cfcd3.woff2"
+  ]
+ },
+ "meta": {
+  "title": "MONOLOG | Brand and Web Design Studio founded By Huy",
+  "lang": "en",
+  "description": "We build brand identities and websites for ambitious B2B companies whose presence hasn’t caught up to their reputation. Trusted by Vinamilk, Shortscut, OH Architecture.",
+  "h1": [
+   "Websites\nand identities\nthat reflect\nyour ambition"
+  ],
+  "nav": [
+   "About",
+   "Work",
+   "Services",
+   "Process",
+   "Start a project",
+   "Home\n→",
+   "About\n→",
+   "Work\n→",
+   "Process\n→",
+   "Services\n→",
+   "Resources\n→",
+   "Start a project\n→",
+   "YouTube ↗",
+   "Linkedin ↗"
+  ]
+ },
+ "fontsLoaded": [
+  "Khteka-68c8c9f4c89c1113 500",
+  "Khteka-68c8c9f4c89c1113 700",
+  "Khteka-68c8c9f4c89c1113 fallback: Arial 500",
+  "Khteka-68c8c9f4c89c1113 fallback: Arial Bold 700",
+  "Animo-e7d753fc234afb6e 400",
+  "Suisse Mono-8fe3d4df0cbf3054 400",
+  "Suisse Mono-8fe3d4df0cbf3054 fallback: Arial 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 2,
+  "video": 10,
+  "libs": []
+ },
+ "pageHeight": 14230,
+ "mobilePageHeight": 14007,
+ "mobileOverflowX": false
+}

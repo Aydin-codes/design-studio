@@ -1,0 +1,355 @@
+{
+ "id": "s0312",
+ "url": "https://carterogunsola.com",
+ "capturedAt": "2026-12-11T05:33:27.870Z",
+ "finalUrl": "https://carterogunsola.com/",
+ "tokens": {
+  "title": "Carter Ogunsola :: Independent Designer & Developer",
+  "body": "rgb(30, 30, 30)",
+  "cssVars": {
+   "--s-0": "0rem",
+   "--s-2": ".125rem",
+   "--s-4": ".25rem",
+   "--s-6": ".375rem",
+   "--s-8": ".5rem",
+   "--s-10": ".625rem",
+   "--s-12": ".75rem",
+   "--s-14": ".875rem",
+   "--s-16": "1rem",
+   "--s-18": "1.125rem",
+   "--s-20": "1.25rem",
+   "--s-24": "1.5rem",
+   "--s-30": "1.875rem",
+   "--s-32": "2rem",
+   "--s-36": "2.25rem",
+   "--s-38": "2.375rem",
+   "--s-40": "2.5rem",
+   "--s-48": "3rem",
+   "--s-56": "3.5rem",
+   "--s-64": "4rem",
+   "--s-80": "5rem",
+   "--s-88": "5.5rem",
+   "--s-92": "5.75rem",
+   "--s-96": "6rem",
+   "--s-100": "6.25rem",
+   "--s-112": "7rem",
+   "--s-120": "7.5rem",
+   "--s-128": "8rem",
+   "--s-144": "9rem",
+   "--s-160": "10rem",
+   "--mono-100": "#f7f7f7",
+   "--mono-500": "#484848",
+   "--mono-900": "#1e1e1e",
+   "--surface-warm": "#fdfcfb",
+   "--white": "#fff",
+   "--r-xs": "var(--s-2)",
+   "--r-sm": "var(--s-4)",
+   "--r-md": ".375rem",
+   "--r-lg": "var(--s-8)",
+   "--r-xl": "var(--s-12)",
+   "--r-2xl": "var(--s-16)",
+   "--r-3xl": "var(--s-24)",
+   "--r-pill": "999px",
+   "--r-full": "50%",
+   "--ease-in-sine": "cubic-bezier(.12, 0, .39, 0)",
+   "--ease-out-sine": "cubic-bezier(.61, 1, .88, 1)",
+   "--ease-in-out-sine": "cubic-bezier(.37, 0, .63, 1)",
+   "--ease-in-quad": "cubic-bezier(.11, 0, .5, 0)",
+   "--ease-out-quad": "cubic-bezier(.5, 1, .89, 1)",
+   "--ease-in-out-quad": "cubic-bezier(.45, 0, .55, 1)",
+   "--ease-in-cubic": "cubic-bezier(.32, 0, .67, 0)",
+   "--ease-out-cubic": "cubic-bezier(.33, 1, .68, 1)",
+   "--ease-in-out-cubic": "cubic-bezier(.65, 0, .35, 1)",
+   "--ease-in-quart": "cubic-bezier(.5, 0, .75, 0)",
+   "--ease-out-quart": "cubic-bezier(.25, 1, .5, 1)",
+   "--ease-in-out-quart": "cubic-bezier(.76, 0, .24, 1)",
+   "--ease-in-quint": "cubic-bezier(.64, 0, .78, 0)",
+   "--ease-out-quint": "cubic-bezier(.22, 1, .36, 1)",
+   "--ease-in-out-quint": "cubic-bezier(.83, 0, .17, 1)",
+   "--ease-in-expo": "cubic-bezier(.7, 0, .84, 0)",
+   "--ease-out-expo": "cubic-bezier(.16, 1, .3, 1)",
+   "--ease-in-out-expo": "cubic-bezier(.87, 0, .13, 1)",
+   "--ease-in-circ": "cubic-bezier(.55, 0, 1, .45)",
+   "--ease-out-circ": "cubic-bezier(0, .55, .45, 1)",
+   "--ease-in-out-circ": "cubic-bezier(.85, 0, .15, 1)",
+   "--ease-in-back": "cubic-bezier(.36, 0, .66, -.56)",
+   "--ease-out-back": "cubic-bezier(.34, 1.56, .64, 1)",
+   "--ease-in-out-back": "cubic-bezier(.68, -.6, .32, 1.6)",
+   "--ease-front": "cubic-bezier(.76, 0, .2, 1)",
+   "--ease-back-soft": "cubic-bezier(.58, 0, .38, 1)",
+   "--ease": "var(--ease-out-expo)",
+   "--ease-in-out": "var(--ease-in-out-quart)",
+   "--font-sans": "\"Oracle\", \"Geist Variable\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+   "--font-mono": "\"PP Neue Montreal Mono\", \"Geist Mono Variable\", ui-monospace, \"SF Mono\", Menlo, Consolas, monospace",
+   "--font-pixel": "\"Geist Pixel Square\", \"Geist Mono Variable\", monospace",
+   "--fw-regular": "400",
+   "--fw-body": "360",
+   "--fw-medium": "580",
+   "--fw-semibold": "600",
+   "--fw-mono-regular": "400",
+   "--fw-mono-medium": "500",
+   "--fw-mono-semibold": "600",
+   "--lh-display": ".98",
+   "--lh-heading": "1.06",
+   "--lh-tight": "1.1",
+   "--lh-body": "1.4",
+   "--lh-auto": "normal",
+   "--track-display": "-.042em",
+   "--track-heading": "-.028em",
+   "--track": "-.02em",
+   "--track-hud": "-.04em",
+   "--track-print": ".08em",
+   "--fs-100": ".75rem",
+   "--fs-200": ".875rem",
+   "--fs-300": "1rem",
+   "--fs-400": "1.25rem",
+   "--fs-500": "1.75rem",
+   "--fs-600": "clamp(2.5rem, 6vw, 5rem)",
+   "--fs-700": "clamp(4rem, 12vw, 12rem)",
+   "--sp-1": ".5rem",
+   "--sp-2": "1rem",
+   "--sp-3": "1.5rem",
+   "--sp-4": "3rem",
+   "--sp-5": "6rem",
+   "--maxw": "1600px",
+   "--z-drawer": "40",
+   "--z-halftone": "50",
+   "--z-postmark": "55",
+   "--z-shine": "56",
+   "--z-scrim": "60",
+   "--z-active": "65",
+   "--z-exit": "70",
+   "--z-overlay": "900",
+   "--z-header": "950",
+   "--z-modal": "1000",
+   "--z-cursors": "1100",
+   "--z-toast": "1150",
+   "--z-veil": "1200",
+   "--z-header-veil": "1300",
+   "--sheet-tex": "var(--grain-dots), var(--grain-carton), var(--grain-tooth)",
+   "--fs-mega": "clamp(4rem, 1.8873rem + 9.0141vw, 10rem)",
+   "--fs-display": "clamp(3rem, 1.9437rem + 4.507vw, 6rem)",
+   "--fs-h1": "clamp(2.25rem, 1.6338rem + 2.6291vw, 4rem)",
+   "--fs-h2": "clamp(1.875rem, 1.4789rem + 1.6901vw, 3rem)",
+   "--fs-h3": "clamp(1.625rem, 1.3169rem + 1.3146vw, 2.5rem)",
+   "--fs-h4": "clamp(1.5rem, 1.3239rem + .7512vw, 2rem)",
+   "--fs-h5": "clamp(1.25rem, 1.162rem + .3756vw, 1.5rem)",
+   "--fs-h6": "clamp(1.125rem, 1.081rem + .1878vw, 1.25rem)",
+   "--fs-lead": "clamp(1.125rem, 1.081rem + .1878vw, 1.25rem)",
+   "--fs-body": "clamp(1rem, .956rem + .1878vw, 1.125rem)",
+   "--fs-body-sm": "1rem",
+   "--fs-caption": ".875rem",
+   "--fs-nav": "1rem",
+   "--fs-tag": ".875rem",
+   "--fs-eyebrow": ".75rem",
+   "--fs-label": ".75rem",
+   "--fs-meta": ".75rem",
+   "--fs-mono-label": ".875rem",
+   "--fs-mono-tag": ".75rem",
+   "--fs-mono-meta": ".75rem",
+   "--fs-mono-sm": ".625rem",
+   "--fs-hud": ".625rem",
+   "--container-max": "120rem",
+   "--measure": "42rem",
+   "--gutter": "clamp(1rem, .6919rem + 1.3146vw, 1.875rem)",
+   "--margin": "clamp(1rem, .6919rem + 1.3146vw, 1.875rem)"
+  },
+  "textColors": [
+   [
+    "rgb(247, 247, 247)",
+    121
+   ],
+   [
+    "color(srgb 0.968627 0.968627 0.968627 / 0.7)",
+    82
+   ],
+   [
+    "rgba(247, 247, 247, 0.56)",
+    32
+   ],
+   [
+    "color(srgb 0.968627 0.968627 0.968627 / 0.48)",
+    8
+   ],
+   [
+    "color(srgb 0.968627 0.968627 0.968627 / 0.74)",
+    7
+   ],
+   [
+    "rgb(30, 30, 30)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(247, 247, 247, 0.08)",
+    44
+   ],
+   [
+    "color(srgb 0.968627 0.968627 0.968627 / 0.14)",
+    19
+   ],
+   [
+    "rgb(72, 72, 72)",
+    18
+   ],
+   [
+    "color(srgb 0.185725 0.185725 0.185725)",
+    6
+   ],
+   [
+    "rgb(38, 38, 38)",
+    5
+   ],
+   [
+    "rgb(247, 247, 247)",
+    3
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgb(224, 106, 74)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Oracle 400",
+    205
+   ],
+   [
+    "Oracle 580",
+    28
+   ],
+   [
+    "PP Neue Montreal Mono 600",
+    15
+   ],
+   [
+    "Oracle 500",
+    2
+   ],
+   [
+    "PP Neue Montreal Mono 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    85
+   ],
+   [
+    "14px",
+    59
+   ],
+   [
+    "16px",
+    32
+   ],
+   [
+    "12.32px",
+    30
+   ],
+   [
+    "38.4px",
+    26
+   ],
+   [
+    "10px",
+    15
+   ],
+   [
+    "20px",
+    2
+   ],
+   [
+    "32px",
+    1
+   ],
+   [
+    "47.9998px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    55
+   ],
+   [
+    "999px",
+    39
+   ],
+   [
+    "0px 0px 2px 2px",
+    6
+   ],
+   [
+    "6px",
+    4
+   ],
+   [
+    "50%",
+    3
+   ],
+   [
+    "8px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.2) 0px 2px 6px -2px",
+    3
+   ],
+   [
+    "rgba(247, 247, 247, 0.04) 0px 0px 0px 1px, rgba(0, 0, 0, 0.15) 0px 1px 3px 0px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.55) 0px 12px 30px -18px",
+    2
+   ],
+   [
+    "rgb(38, 38, 38) 0px 0px 0px 2px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://carterogunsola.com/fonts/oracle/Oracle-Variable.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Carter Ogunsola :: Independent Designer & Developer",
+  "lang": "en",
+  "description": "Independent designer and developer in Utah. Brand websites with live 3D and motion, built by the person you talk to on the first call. Founder of Balky Studio.",
+  "h1": [
+   "Carter Ogunsola, Independent Designer & Developer"
+  ],
+  "nav": [
+   "C\nO",
+   "About",
+   "Lab",
+   "Writing",
+   "Studio",
+   "Contact"
+  ]
+ },
+ "fontsLoaded": [
+  "Oracle 200 1000",
+  "PP Neue Montreal Mono 300 450",
+  "PP Neue Montreal Mono 451 650"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 6,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

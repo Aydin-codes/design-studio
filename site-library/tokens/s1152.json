@@ -1,0 +1,144 @@
+{
+ "id": "s1152",
+ "url": "http://printedbysomerset.com",
+ "capturedAt": "2026-12-11T05:53:08.386Z",
+ "finalUrl": "https://www.printedbysomerset.com/",
+ "tokens": {
+  "title": "How to Enjoy Australia's Outdoors with a Portable CPAP Device | Printed by Somerset",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(33, 37, 41)",
+    56
+   ],
+   [
+    "rgb(24, 188, 156)",
+    13
+   ],
+   [
+    "rgba(33, 37, 41, 0.75)",
+    5
+   ],
+   [
+    "rgb(0, 0, 0)",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.65)",
+    3
+   ],
+   [
+    "rgb(149, 165, 166)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    5
+   ],
+   [
+    "rgba(255, 255, 255, 0.85)",
+    2
+   ],
+   [
+    "rgb(231, 76, 60)",
+    1
+   ],
+   [
+    "rgb(149, 165, 166)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Lato 400",
+    51
+   ],
+   [
+    "Lato 500",
+    30
+   ],
+   [
+    "Lato 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    46
+   ],
+   [
+    "32px",
+    18
+   ],
+   [
+    "20px",
+    7
+   ],
+   [
+    "14px",
+    5
+   ],
+   [
+    "40px",
+    5
+   ],
+   [
+    "11.2px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    8
+   ],
+   [
+    "5px 5px 0px 0px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.15) 0px 8px 16px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "How to Enjoy Australia's Outdoors with a Portable CPAP Device | Printed by Somerset",
+  "lang": "en-US",
+  "description": "Discover the benefits of portable CPAP devices for adventurous travelers, providing restful sleep with compact, adaptable designs and long-lasting battery life.",
+  "h1": [
+   "How to Enjoy Australia's Outdoors with a Portable CPAP Device"
+  ],
+  "nav": [
+   "Printed by Somerset",
+   "Home\n(current)",
+   "About Us",
+   "Terms and Conditions",
+   "Privacy Policy"
+  ]
+ },
+ "fontsLoaded": [
+  "Lato 400",
+  "Lato 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 4585,
+ "mobilePageHeight": 8591,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,225 @@
+{
+ "id": "s0750",
+ "url": "https://nor.ma",
+ "capturedAt": "2026-12-11T05:43:25.732Z",
+ "finalUrl": "https://nor.ma/",
+ "tokens": {
+  "title": "Norma: Block distracting apps by scanning a steel disc",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(10, 10, 10)",
+    87
+   ],
+   [
+    "rgb(107, 107, 107)",
+    72
+   ],
+   [
+    "rgb(255, 255, 255)",
+    37
+   ],
+   [
+    "rgb(161, 161, 161)",
+    20
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.9)",
+    8
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.85)",
+    4
+   ],
+   [
+    "oklab(0.999994 0.0000455677 0.0000200868 / 0.8)",
+    4
+   ],
+   [
+    "oklab(0.999994 0.0000455677 0.0000200868 / 0.6)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    50
+   ],
+   [
+    "rgb(245, 245, 245)",
+    24
+   ],
+   [
+    "rgb(17, 17, 17)",
+    22
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.15)",
+    12
+   ],
+   [
+    "rgb(10, 10, 10)",
+    11
+   ],
+   [
+    "",
+    10
+   ],
+   [
+    "oklab(0 0 0 / 0.35)",
+    8
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.1)",
+    6
+   ]
+  ],
+  "fonts": [
+   [
+    "suisse 400",
+    89
+   ],
+   [
+    "suisse 500",
+    88
+   ],
+   [
+    "suisse 600",
+    64
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    45
+   ],
+   [
+    "15px",
+    43
+   ],
+   [
+    "16px",
+    33
+   ],
+   [
+    "17px",
+    31
+   ],
+   [
+    "13px",
+    29
+   ],
+   [
+    "12px",
+    20
+   ],
+   [
+    "36px",
+    13
+   ],
+   [
+    "22px",
+    5
+   ],
+   [
+    "11px",
+    5
+   ],
+   [
+    "44px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    84
+   ],
+   [
+    "28px",
+    16
+   ],
+   [
+    "",
+    10
+   ],
+   [
+    "16px",
+    6
+   ],
+   [
+    "24px",
+    4
+   ],
+   [
+    "12px",
+    4
+   ],
+   [
+    "36px",
+    3
+   ],
+   [
+    "32px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    10
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.1) 0px 4px 6px -4px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.144787 0.00000661612 0.00000289828 / 0.05) 0px 0px 0px 1px, rgba(0, 0, 0, 0.12) 0px 2px 8px 0px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.5) 0px 10px 30px -10px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Norma: Block distracting apps by scanning a steel disc",
+  "lang": "en",
+  "description": "Norma is a stainless steel NFC disc. Scan it with your iPhone and the apps you choose are blocked until you scan again. No subscription, no battery.",
+  "h1": [
+   "Cut your screen time.\nIn one scan."
+  ],
+  "nav": [
+   "How it works",
+   "FAQ",
+   "Mac",
+   "Journal",
+   "Order",
+   "Order"
+  ]
+ },
+ "fontsLoaded": [
+  "suisse 400",
+  "suisse 400 italic",
+  "suisse 500",
+  "suisse 600",
+  "suisse 700",
+  "suisse Fallback normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 5,
+  "canvas": 1,
+  "video": 6,
+  "libs": []
+ },
+ "pageHeight": 11863,
+ "mobilePageHeight": 13909,
+ "mobileOverflowX": false
+}

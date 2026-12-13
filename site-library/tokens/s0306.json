@@ -1,0 +1,123 @@
+{
+ "id": "s0306",
+ "url": "https://www.danieltriendl.com",
+ "capturedAt": "2026-12-11T05:33:18.956Z",
+ "finalUrl": "https://www.danieltriendl.com/",
+ "tokens": {
+  "title": "Daniel Triendl",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    512
+   ],
+   [
+    "rgb(155, 155, 155)",
+    23
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(242, 242, 242)",
+    58
+   ],
+   [
+    "rgb(255, 255, 255)",
+    8
+   ],
+   [
+    "rgb(0, 0, 0)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "UniversalSans-425 400",
+    403
+   ],
+   [
+    "UniversalSans-625 500",
+    118
+   ],
+   [
+    "Rza 400",
+    14
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    478
+   ],
+   [
+    "10px",
+    43
+   ],
+   [
+    "24px",
+    14
+   ]
+  ],
+  "radii": [
+   [
+    "10px",
+    239
+   ],
+   [
+    "16px",
+    45
+   ],
+   [
+    "4px",
+    16
+   ],
+   [
+    "48px",
+    4
+   ],
+   [
+    "50%",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.1) 0px 4px 4px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Daniel Triendl",
+  "lang": "en",
+  "description": "Daniel Triendl is an illustrator exploring the interplay between bold colors, striking forms and abstract shapes.",
+  "h1": [],
+  "nav": [
+   "Email",
+   "Phone",
+   "Instagram",
+   "Twitter",
+   "Work",
+   "About",
+   "Daniel Triendl",
+   "Explore",
+   "Index"
+  ]
+ },
+ "fontsLoaded": [
+  "Rza 400",
+  "UniversalSans-425 400",
+  "UniversalSans-625 600"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 8512,
+ "mobilePageHeight": 20395,
+ "mobileOverflowX": false
+}

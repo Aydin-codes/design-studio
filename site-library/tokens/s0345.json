@@ -1,0 +1,107 @@
+{
+ "id": "s0345",
+ "url": "https://www.stabondar.com",
+ "capturedAt": "2026-12-11T05:34:18.189Z",
+ "finalUrl": "https://www.stabondar.com/",
+ "tokens": {
+  "title": "Stas Bondar — Creative Developer",
+  "body": "rgb(17, 17, 17)",
+  "cssVars": {
+   "--black": "#111",
+   "--red": "#eb4330",
+   "--white": "white",
+   "--white-bg": "#ebeae4",
+   "--cw": "1920",
+   "--to-rem": "var(--cw) * 100rem",
+   "--ease": ".8s cubic-bezier(.84, 0, .16, 1)",
+   "--fast-ease": ".6s cubic-bezier(.84, 0, .16, 1)",
+   "--color-ease": ".4s ease-out"
+  },
+  "textColors": [
+   [
+    "rgb(235, 67, 48)",
+    34
+   ],
+   [
+    "rgb(17, 17, 17)",
+    30
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(235, 67, 48)",
+    122
+   ],
+   [
+    "rgb(255, 255, 255)",
+    3
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "NeueMachina 300",
+    34
+   ],
+   [
+    "NeueMachina 400",
+    30
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18px",
+    34
+   ],
+   [
+    "13.5px",
+    30
+   ]
+  ],
+  "radii": [
+   [
+    "1440px",
+    5
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Stas Bondar — Creative Developer",
+  "lang": "en",
+  "description": "Stas Bondar is a creative developer and Awwwards Independent of the Year ’25 nominee building immersive WebGL websites, and Loopsii, an app for freelancers.",
+  "h1": [],
+  "nav": [
+   "HOME",
+   "CASES",
+   "CONTACTS",
+   "LET'S TALK"
+  ]
+ },
+ "fontsLoaded": [
+  "NeueMachina 300",
+  "NeueMachina 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 2,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 13500,
+ "mobilePageHeight": 10972,
+ "mobileOverflowX": false
+}

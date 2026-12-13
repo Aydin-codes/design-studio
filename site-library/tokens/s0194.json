@@ -1,0 +1,95 @@
+{
+ "id": "s0194",
+ "url": "https://arcade.la",
+ "capturedAt": "2026-12-11T05:30:28.898Z",
+ "finalUrl": "https://arcade.la/",
+ "tokens": {
+  "title": "Arcade Labs — Startup Design Studio — Los Angeles",
+  "body": "rgb(10, 10, 10)",
+  "cssVars": {
+   "--font-body": "\"DM Mono\", ui-monospace, SFMono-Regular, Menlo, monospace",
+   "--font-headline": "\"MBA Slice Mono\", var(--font-body)",
+   "--font-label": "\"Retro Computer\", var(--font-body)",
+   "--bg": "#0a0a0a",
+   "--fg": "#ffffff",
+   "--fg-dim": "#6e6e6e",
+   "--rule": "#3a3a3a",
+   "--pad": "32px"
+  },
+  "textColors": [
+   [
+    "rgb(110, 110, 110)",
+    18
+   ],
+   [
+    "rgb(255, 255, 255)",
+    4
+   ]
+  ],
+  "backgrounds": [],
+  "fonts": [
+   [
+    "DM Mono 400",
+    18
+   ],
+   [
+    "Retro Computer 400",
+    3
+   ],
+   [
+    "MBA Slice Mono 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13px",
+    18
+   ],
+   [
+    "14px",
+    2
+   ],
+   [
+    "12px",
+    1
+   ],
+   [
+    "48px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=DM+Mono:wght@400&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Arcade Labs — Startup Design Studio — Los Angeles",
+  "lang": "en",
+  "description": "Arcade Labs is a small creative lab based in Los Angeles founded by Mason Watson. I partner with early-stage startups designing zero to one brand and product design. I do web design, UI/UX design, industrial design, and brand identity design.",
+  "h1": [
+   "A FULL-STACK STORYTELLING STUDIO\nBUILDING BRANDS, PRODUCTS, & WORLDS"
+  ],
+  "nav": [
+   "LET'S BUILD"
+  ]
+ },
+ "fontsLoaded": [
+  "DM Mono 400",
+  "MBA Slice Mono 400",
+  "Retro Computer 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 1287,
+ "mobileOverflowX": false
+}

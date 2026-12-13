@@ -1,0 +1,215 @@
+{
+ "id": "s0119",
+ "url": "https://near.com",
+ "capturedAt": "2026-12-11T05:28:00.483Z",
+ "finalUrl": "https://near.com/",
+ "tokens": {
+  "title": "near.com | One Account for a Multichain World",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--twsa-safe-area-inset-top": "env(safe-area-inset-top)",
+   "--twsa-safe-area-inset-right": "env(safe-area-inset-right)",
+   "--twsa-safe-area-inset-bottom": "env(safe-area-inset-bottom)",
+   "--twsa-safe-area-inset-left": "env(safe-area-inset-left)"
+  },
+  "textColors": [
+   [
+    "lab(7.78201 -0.0000149012 0)",
+    37
+   ],
+   [
+    "lab(66.128 -0.0000298023 0.0000119209)",
+    34
+   ],
+   [
+    "rgb(255, 255, 255)",
+    27
+   ],
+   [
+    "lab(48.496 0 0)",
+    22
+   ],
+   [
+    "lab(84.92 0 -0.0000119209)",
+    6
+   ],
+   [
+    "lab(54.6311 -45.3434 18.6498)",
+    4
+   ],
+   [
+    "lab(41.1651 71.6251 30.3087)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    36
+   ],
+   [
+    "lab(15.204 0 -0.00000596046)",
+    15
+   ],
+   [
+    "oklab(0.830996 -0.179405 0.0708766 / 0.1)",
+    5
+   ],
+   [
+    "lab(98.26 0 0)",
+    4
+   ],
+   [
+    "lab(7.78201 -0.0000149012 0)",
+    3
+   ],
+   [
+    "lab(82.9197 -63.9155 27.4188)",
+    3
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.11)",
+    3
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.1)",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "Figtree 500",
+    113
+   ],
+   [
+    "Figtree 600",
+    18
+   ],
+   [
+    "Figtree 400",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    55
+   ],
+   [
+    "16px",
+    38
+   ],
+   [
+    "20px",
+    14
+   ],
+   [
+    "18px",
+    13
+   ],
+   [
+    "40px",
+    5
+   ],
+   [
+    "36px",
+    3
+   ],
+   [
+    "60px",
+    2
+   ],
+   [
+    "12px",
+    1
+   ],
+   [
+    "30px",
+    1
+   ],
+   [
+    "28px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    114
+   ],
+   [
+    "12px",
+    16
+   ],
+   [
+    "8px",
+    8
+   ],
+   [
+    "16px",
+    6
+   ],
+   [
+    "10px",
+    4
+   ],
+   [
+    "6px",
+    3
+   ],
+   [
+    "20px",
+    1
+   ],
+   [
+    "4px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.999994 0.0000455678 0.0000200868 / 0.08) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.08) 0px 0px 24px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, lab(84.92 0 -0.0000119209) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "near.com | One Account for a Multichain World",
+  "lang": "en",
+  "description": "Use crypto across chains from one account. Swap, send, earn, and manage assets with confidential features built in.",
+  "h1": [
+   "Your financial life,\nonchain & confidential."
+  ],
+  "nav": [
+   "Home",
+   "Log in",
+   "Contact support"
+  ]
+ },
+ "fontsLoaded": [
+  "Figtree 300 900",
+  "Figtree Fallback normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 6,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 6149,
+ "mobilePageHeight": 8086,
+ "mobileOverflowX": false
+}

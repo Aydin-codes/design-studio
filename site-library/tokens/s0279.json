@@ -1,0 +1,168 @@
+{
+ "id": "s0279",
+ "url": "https://balajmarius.com",
+ "capturedAt": "2026-12-11T05:32:44.497Z",
+ "finalUrl": "https://balajmarius.com/",
+ "tokens": {
+  "title": "Marius Bălaj",
+  "body": "rgb(14, 99, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(52, 56, 76)",
+    50
+   ],
+   [
+    "rgb(14, 99, 255)",
+    11
+   ],
+   [
+    "rgb(110, 115, 148)",
+    9
+   ],
+   [
+    "rgb(207, 224, 255)",
+    8
+   ],
+   [
+    "rgb(232, 232, 238)",
+    2
+   ],
+   [
+    "rgb(46, 44, 31)",
+    2
+   ],
+   [
+    "rgb(238, 232, 232)",
+    2
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    4
+   ],
+   [
+    "rgb(255, 246, 211)",
+    3
+   ],
+   [
+    "rgb(223, 224, 231)",
+    3
+   ],
+   [
+    "rgb(207, 224, 255)",
+    2
+   ],
+   [
+    "lab(93.6611 -1.64464 -4.84947 / 0.4)",
+    1
+   ],
+   [
+    "rgb(240, 220, 255)",
+    1
+   ],
+   [
+    "rgb(228, 247, 211)",
+    1
+   ],
+   [
+    "rgb(0, 0, 16)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "ui-sans-serif 400",
+    54
+   ],
+   [
+    "serif 400",
+    20
+   ],
+   [
+    "ui-sans-serif 500",
+    9
+   ],
+   [
+    "ui-serif 400",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    49
+   ],
+   [
+    "14px",
+    26
+   ],
+   [
+    "30px",
+    6
+   ],
+   [
+    "12px",
+    4
+   ],
+   [
+    "24px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "24px",
+    11
+   ],
+   [
+    "4px",
+    4
+   ],
+   [
+    "6px",
+    3
+   ],
+   [
+    "8px",
+    1
+   ],
+   [
+    "16px",
+    1
+   ],
+   [
+    "3.35544e+07px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Marius Bălaj",
+  "lang": "en",
+  "description": "Engineer turned founder.",
+  "h1": [
+   "Engineer turned founder.\nI build digital products and teams."
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "serif 500 italic"
+ ],
+ "motionHints": {
+  "runningAnimations": 9,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 3583,
+ "mobilePageHeight": 3942,
+ "mobileOverflowX": false
+}

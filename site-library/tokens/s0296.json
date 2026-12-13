@@ -1,0 +1,144 @@
+{
+ "id": "s0296",
+ "url": "https://pixels.studio",
+ "capturedAt": "2026-12-11T05:33:06.765Z",
+ "finalUrl": "https://pixels.studio/",
+ "tokens": {
+  "title": "Abhishek Kambli — Product Designer & Frontend Engineer",
+  "body": "rgb(13, 13, 13)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(247, 248, 248)",
+    64
+   ],
+   [
+    "rgba(255, 255, 255, 0.6)",
+    42
+   ],
+   [
+    "rgb(13, 13, 13)",
+    3
+   ],
+   [
+    "oklab(0.978364 -0.000972867 -0.000294209 / 0.35)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(247, 248, 248)",
+    31
+   ],
+   [
+    "oklab(0.978364 -0.000972867 -0.000294209 / 0.2)",
+    9
+   ],
+   [
+    "rgb(13, 13, 13)",
+    8
+   ],
+   [
+    "oklab(0.978364 -0.000972867 -0.000294209 / 0.1)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter Variable 400",
+    50
+   ],
+   [
+    "Inter Variable 500",
+    29
+   ],
+   [
+    "Inter Variable 600",
+    26
+   ],
+   [
+    "Inter Variable 700",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    37
+   ],
+   [
+    "12px",
+    25
+   ],
+   [
+    "18px",
+    20
+   ],
+   [
+    "14px",
+    19
+   ],
+   [
+    "56px",
+    5
+   ],
+   [
+    "30px",
+    3
+   ],
+   [
+    "64px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    66
+   ],
+   [
+    "3.35544e+07px",
+    5
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(13, 13, 13) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    28
+   ]
+  ],
+  "fontLinks": [
+   "https://pixels.studio/fonts/InterVariable.woff2",
+   "https://pixels.studio/fonts/FragmentMono-Regular.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Abhishek Kambli — Product Designer & Frontend Engineer",
+  "lang": "en",
+  "description": "Independent design and frontend engineering practice with over a decade of experience building products from zero to scale. Clarity, structure, and execution.",
+  "h1": [
+   "Product designer and frontend engineer for AI and SaaS"
+  ],
+  "nav": [
+   "WORK",
+   "INFORMATION",
+   "SERVICES",
+   "CONTACT",
+   "TWITTER",
+   "EMAIL"
+  ]
+ },
+ "fontsLoaded": [
+  "Inter Variable 100 900",
+  "Fragment Mono 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 3,
+  "canvas": 3,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 24313,
+ "mobilePageHeight": 13586,
+ "mobileOverflowX": false
+}

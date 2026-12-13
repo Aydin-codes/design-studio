@@ -1,0 +1,115 @@
+{
+ "id": "s1118",
+ "url": "https://waterworksproject.nl",
+ "capturedAt": "2026-12-11T05:52:15.163Z",
+ "finalUrl": "https://waterworksproject.nl/en",
+ "tokens": {
+  "title": "Waterworks",
+  "body": "rgb(50, 0, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    123
+   ],
+   [
+    "rgba(0, 0, 0, 0.75)",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.2)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    327
+   ],
+   [
+    "rgba(0, 0, 0, 0.2)",
+    129
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.5)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "IBM Plex Mono 500",
+    124
+   ],
+   [
+    "Helvetica Neue 400",
+    2
+   ],
+   [
+    "Helvetica Neue 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "11.25px",
+    123
+   ],
+   [
+    "12px",
+    3
+   ],
+   [
+    "9px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "4.5px",
+    131
+   ],
+   [
+    "100%",
+    54
+   ],
+   [
+    "9999px",
+    49
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 1px inset",
+    54
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Waterworks",
+  "lang": "en",
+  "description": "Initiated by Field Records, Waterworks is an installation project covering Dutch waterworks developed across Japan during the Meiji era.",
+  "h1": [],
+  "nav": [
+   "WATERWORKS",
+   "EN",
+   "JP"
+  ]
+ },
+ "fontsLoaded": [
+  "IBM Plex Mono 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 9,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 935,
+ "mobilePageHeight": 879,
+ "mobileOverflowX": false
+}

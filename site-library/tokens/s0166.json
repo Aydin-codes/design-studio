@@ -1,0 +1,132 @@
+{
+ "id": "s0166",
+ "url": "https://www.postaway.space",
+ "capturedAt": "2026-12-11T05:29:07.487Z",
+ "finalUrl": "https://www.postaway.space/",
+ "tokens": {
+  "title": "Postaway | Send a vintage postcard online",
+  "body": "rgb(255, 72, 0)",
+  "cssVars": {
+   "--cream": "#ede8df",
+   "--orange": "#ff4800",
+   "--white": "#fff",
+   "--design-w": "1439"
+  },
+  "textColors": [
+   [
+    "rgb(255, 72, 0)",
+    14
+   ],
+   [
+    "rgb(26, 18, 8)",
+    8
+   ],
+   [
+    "rgb(255, 255, 255)",
+    5
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    9
+   ],
+   [
+    "rgb(255, 72, 0)",
+    4
+   ],
+   [
+    "rgb(237, 232, 223)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Fragment Mono 600",
+    17
+   ],
+   [
+    "Fragment Mono 400",
+    10
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    11
+   ],
+   [
+    "14.08px",
+    8
+   ],
+   [
+    "16px",
+    4
+   ],
+   [
+    "280px",
+    1
+   ],
+   [
+    "28px",
+    1
+   ],
+   [
+    "18px",
+    1
+   ],
+   [
+    "19.2px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    8
+   ],
+   [
+    "2px",
+    6
+   ],
+   [
+    "1px",
+    3
+   ],
+   [
+    "999px",
+    2
+   ],
+   [
+    "4px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Postaway | Send a vintage postcard online",
+  "lang": "en",
+  "description": "Send a free vintage digital postcard in minutes, or join the Postaway Mail Club for real vintage postcards delivered by post to the US, UK, Australia, Singapore, India, and worldwide.",
+  "h1": [
+   "POSTAWAY"
+  ],
+  "nav": [
+   "Join the club",
+   "About"
+  ]
+ },
+ "fontsLoaded": [
+  "Fragment Mono 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 17,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 1415,
+ "mobilePageHeight": 979,
+ "mobileOverflowX": false
+}

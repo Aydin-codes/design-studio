@@ -1,0 +1,185 @@
+{
+ "id": "s0322",
+ "url": "https://bajgartoffice.com",
+ "capturedAt": "2026-12-11T05:33:45.290Z",
+ "finalUrl": "https://bajgartoffice.com/",
+ "tokens": {
+  "title": "Bajgart Design Office | Brand identity and websites for startups",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    120
+   ],
+   [
+    "rgb(255, 255, 255)",
+    10
+   ],
+   [
+    "rgba(255, 255, 255, 0.85)",
+    10
+   ],
+   [
+    "rgba(0, 0, 0, 0.65)",
+    7
+   ],
+   [
+    "rgb(135, 135, 135)",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.5)",
+    1
+   ],
+   [
+    "rgb(24, 158, 72)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    567
+   ],
+   [
+    "rgb(245, 245, 245)",
+    183
+   ],
+   [
+    "rgb(246, 246, 246)",
+    171
+   ],
+   [
+    "rgb(0, 0, 0)",
+    10
+   ],
+   [
+    "rgb(255, 20, 20)",
+    7
+   ],
+   [
+    "rgb(15, 0, 254)",
+    5
+   ],
+   [
+    "rgb(219, 18, 255)",
+    5
+   ],
+   [
+    "rgb(24, 158, 72)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "Saans Regular 400",
+    134
+   ],
+   [
+    "Rhymes Text Light 300",
+    8
+   ],
+   [
+    "Saans Medium 500",
+    5
+   ],
+   [
+    "Saans Regular 700",
+    3
+   ],
+   [
+    "Rhymes Text Light Italic 300",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    72
+   ],
+   [
+    "14px",
+    45
+   ],
+   [
+    "24px",
+    14
+   ],
+   [
+    "10px",
+    10
+   ],
+   [
+    "56px",
+    6
+   ],
+   [
+    "72px",
+    4
+   ],
+   [
+    "70px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "50px",
+    50
+   ],
+   [
+    "100%",
+    32
+   ],
+   [
+    "12px",
+    9
+   ],
+   [
+    "80px",
+    9
+   ],
+   [
+    "60px",
+    6
+   ],
+   [
+    "20px",
+    5
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Bajgart Design Office | Brand identity and websites for startups",
+  "lang": "en",
+  "description": "Brand identity and websites for startups, led by creative director Lucie Bajgart. Distinctive brands built on one idea only your company can own.",
+  "h1": [
+   "Your shortcut",
+   "to a brand that connects",
+   "meaning with  feeling."
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Rhymes Text Light 300",
+  "Saans Regular 400",
+  "Rhymes Text Light Italic 300 italic",
+  "Saans Medium 500",
+  "Rhymes Text Light Placeholder normal",
+  "Saans Regular Placeholder normal",
+  "Rhymes Text Light Italic Placeholder normal",
+  "Saans Medium Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 275,
+  "libs": []
+ },
+ "pageHeight": 14344,
+ "mobilePageHeight": 16332,
+ "mobileOverflowX": false
+}

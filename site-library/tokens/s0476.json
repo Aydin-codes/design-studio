@@ -1,0 +1,65 @@
+{
+ "id": "s0476",
+ "url": "http://samking.co",
+ "capturedAt": "2026-12-11T05:37:43.194Z",
+ "finalUrl": "https://samking.co/",
+ "tokens": {
+  "title": "Sam King",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(39, 40, 42)",
+    36
+   ],
+   [
+    "rgb(98, 99, 106)",
+    7
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(223, 224, 226)",
+    10
+   ]
+  ],
+  "fonts": [
+   [
+    "CommitMono 400",
+    43
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    43
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Sam King",
+  "lang": "en",
+  "description": "Freelance software engineer and designer with over 15 years of startup experience. Specializing in early-stage and creative projects, from concept to production. Based in Vancouver, Canada.",
+  "h1": [
+   "Sam King"
+  ],
+  "nav": [
+   "Sam King"
+  ]
+ },
+ "fontsLoaded": [
+  "CommitMono 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 1016,
+ "mobilePageHeight": 1123,
+ "mobileOverflowX": false
+}

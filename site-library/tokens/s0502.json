@@ -1,0 +1,106 @@
+{
+ "id": "s0502",
+ "url": "http://www.unpolished.art",
+ "capturedAt": "2026-12-11T05:38:19.769Z",
+ "finalUrl": "http://www.unpolished.art/",
+ "tokens": {
+  "title": "Unpolished truth—Digital Exhibition—Simon Scharinger",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 0, 0)",
+    18
+   ],
+   [
+    "rgba(255, 0, 0, 0.5)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.5)",
+    1
+   ],
+   [
+    "rgba(255, 0, 0, 0.3)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.5)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgba(255, 0, 0, 0.25)",
+    1
+   ],
+   [
+    "rgb(255, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Romana 400",
+    20
+   ],
+   [
+    "Romana 500",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    9
+   ],
+   [
+    "20px",
+    7
+   ],
+   [
+    "14px",
+    3
+   ],
+   [
+    "66.96px",
+    2
+   ],
+   [
+    "57.6px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Unpolished truth—Digital Exhibition—Simon Scharinger",
+  "lang": "en",
+  "description": "Nothing less than the truth. Raw and unpolished—the freedom of being unmasked is comfortably frightening. Authenticity is all too often something that has been intentionally buried or obscured by society. But the truth cannot be ignored, it will no longer be denied. The raw, unpolished truth deserves to be heard and remembered. I give it voice.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Romana 500",
+  "Romana 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 2,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

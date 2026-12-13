@@ -1,0 +1,189 @@
+{
+ "id": "s1227",
+ "url": "https://wonjyou.studio",
+ "capturedAt": "2026-12-11T05:55:04.798Z",
+ "finalUrl": "https://wonjyou.studio/",
+ "tokens": {
+  "title": "Won J. You Studios | Design Coaching & Mentorship",
+  "body": "rgb(10, 10, 10)",
+  "cssVars": {
+   "--almost-black": "rgb(10,10,10)",
+   "--dark-grey": "rgb(78,78,78)",
+   "--warm-sand": "rgb(254,233,206)",
+   "--peach-cream": "rgb(255,243,226)",
+   "--coral-red": "rgb(239,81,67)",
+   "--sunset-orange": "rgb(255,178,97)",
+   "--line-c-almost-black": "rgba(255,255,255,0.08)",
+   "--line-c-warm-sand": "rgba(0,0,0,0.1)",
+   "--black-008": "rgba(255,255,255,0.08)",
+   "--transparent": "transparent",
+   "--c-activeNav": "rgb(254,233,206)",
+   "--bg-nav": "rgb(5,5,5)",
+   "--border-social": "rgba(234,219,200,0.2)",
+   "--font-factor": "0.06",
+   "--font-line": "0.8",
+   "--layout-columns-count": "12",
+   "--layout-columns-gap": "1.0416666667vw",
+   "--layout-margin": "1.0416666667vw",
+   "--layout-width": "calc(100vw - (2 * var(--layout-margin) + var(--header-width)))",
+   "--layout-column-width": "calc((var(--layout-width) - ((var(--layout-columns-count) - 1) * var(--layout-columns-gap))) / var(--layout-columns-count))",
+   "--header-width": "7.2rem",
+   "--paddingLeftWithHeader": "calc(var(--header-width) + var(--layout-columns-gap))",
+   "--primary-ease": "cubic-bezier(0.215,0.61,0.355,1)"
+  },
+  "textColors": [
+   [
+    "rgb(239, 81, 67)",
+    83
+   ],
+   [
+    "rgb(254, 233, 206)",
+    81
+   ],
+   [
+    "rgb(78, 78, 78)",
+    38
+   ],
+   [
+    "rgb(255, 178, 97)",
+    13
+   ],
+   [
+    "rgb(255, 255, 255)",
+    7
+   ],
+   [
+    "rgb(10, 10, 10)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(239, 81, 67)",
+    21
+   ],
+   [
+    "rgb(10, 10, 10)",
+    9
+   ],
+   [
+    "rgb(254, 233, 206)",
+    7
+   ],
+   [
+    "rgb(255, 178, 97)",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0.71)",
+    2
+   ],
+   [
+    "rgb(255, 243, 226)",
+    2
+   ],
+   [
+    "rgb(5, 5, 5)",
+    1
+   ],
+   [
+    "rgb(33, 33, 33)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "avantt 700",
+    126
+   ],
+   [
+    "avantt 500",
+    70
+   ],
+   [
+    "avantt 800",
+    32
+   ]
+  ],
+  "fontSizes": [
+   [
+    "81px",
+    61
+   ],
+   [
+    "16px",
+    42
+   ],
+   [
+    "195px",
+    24
+   ],
+   [
+    "12px",
+    22
+   ],
+   [
+    "21px",
+    22
+   ],
+   [
+    "18px",
+    18
+   ],
+   [
+    "189.75px",
+    8
+   ],
+   [
+    "15px",
+    7
+   ],
+   [
+    "281.25px",
+    7
+   ],
+   [
+    "7.5px",
+    6
+   ]
+  ],
+  "radii": [
+   [
+    "1440px",
+    3
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Won J. You Studios | Design Coaching & Mentorship",
+  "lang": "en",
+  "description": "Won J. You Studios is a design mentor and coaching studio offering 1:1 mentorship and coaching in UX/UI design, with consulting available in a limited capacity.",
+  "h1": [
+   "You can call me"
+  ],
+  "nav": [
+   "I.\n\nINTRO",
+   "II.\n\nMENTORSHIP",
+   "III.\n\nABOUT",
+   "IV.\n\nBRAND EXPERIENCE",
+   "V.\n\nEDUCATION",
+   "VI.\n\nGET IN TOUCH"
+  ]
+ },
+ "fontsLoaded": [
+  "avantt 500",
+  "avantt 700",
+  "avantt 800"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 6,
+  "video": 6,
+  "libs": []
+ },
+ "pageHeight": 16464,
+ "mobilePageHeight": 9051,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,71 @@
+{
+ "id": "s0931",
+ "url": "https://bestand.org",
+ "capturedAt": "2026-12-11T05:47:50.511Z",
+ "finalUrl": "https://bestand.org/",
+ "tokens": {
+  "title": "Bestand",
+  "body": "rgb(220, 220, 220)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    35
+   ]
+  ],
+  "backgrounds": [],
+  "fonts": [
+   [
+    "klartextMono 400",
+    35
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18px",
+    25
+   ],
+   [
+    "16px",
+    5
+   ],
+   [
+    "24px",
+    4
+   ],
+   [
+    "36px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Bestand",
+  "lang": "de",
+  "description": "Verein zur Vermittlung und Förderung von Musik, Kunst und Kultur.",
+  "h1": [
+   "BESTAND",
+   "TERMINE",
+   "Re_late w/ DJ Tall, dia, J Tiwa"
+  ],
+  "nav": [
+   "BESTAND"
+  ]
+ },
+ "fontsLoaded": [
+  "klartextMono normal",
+  "klartextMono Fallback normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 1443,
+ "mobilePageHeight": 2012,
+ "mobileOverflowX": false
+}

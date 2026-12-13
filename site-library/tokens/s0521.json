@@ -1,0 +1,173 @@
+{
+ "id": "s0521",
+ "url": "https://facultydept.com",
+ "capturedAt": "2026-12-11T05:38:43.492Z",
+ "finalUrl": "https://facultydept.com/",
+ "tokens": {
+  "title": "Faculty Department",
+  "body": "rgb(252, 249, 238)",
+  "cssVars": {
+   "--wp--preset--font-size--normal": "16px",
+   "--wp--preset--font-size--huge": "42px",
+   "--cubic": "cubic-bezier(0.12,0.67,0.53,1)",
+   "--width-max": "1860px",
+   "--height-header": "180px",
+   "--font-sans": "\"Neue-Haas-Grotesk\"",
+   "--font-headline": "\"Tiempos-Headline\"",
+   "--font-text": "\"Tiempos-Text\"",
+   "--space-extra-small": "4px",
+   "--space-small": "8px",
+   "--space": "16px",
+   "--space-large": "32px",
+   "--space-extra-large": "62px",
+   "--z-index-header": "20",
+   "--z-index-menu-icon": "40",
+   "--z-index-mobile-nav": "50",
+   "--z-index-lightbox": "60",
+   "--duration-mobile-nav": "0.35s",
+   "--duration-lightbox": "0.35s",
+   "--duration-link-hover": "0.5s",
+   "--opacity-link-hover": "0.7",
+   "--transition-link-hover": "all var(--duration-link-hover) ease-in-out",
+   "--bg-header": "#fcf9ee",
+   "--color-border": "#dad9cd",
+   "--color-text": "#222",
+   "--color-text-light": "#6a6a6a"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    36
+   ],
+   [
+    "rgb(106, 106, 106)",
+    23
+   ],
+   [
+    "rgb(0, 0, 0)",
+    17
+   ],
+   [
+    "rgb(34, 34, 34)",
+    14
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(242, 239, 227)",
+    9
+   ],
+   [
+    "rgb(255, 255, 255)",
+    6
+   ],
+   [
+    "rgb(218, 217, 205)",
+    2
+   ],
+   [
+    "rgb(34, 34, 34)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Neue-Haas-Grotesk 400",
+    46
+   ],
+   [
+    "Tiempos-Headline 400",
+    23
+   ],
+   [
+    "Tiempos-Text 400",
+    15
+   ],
+   [
+    "Neue-Haas-Grotesk 500",
+    6
+   ]
+  ],
+  "fontSizes": [
+   [
+    "9px",
+    37
+   ],
+   [
+    "17px",
+    15
+   ],
+   [
+    "11px",
+    12
+   ],
+   [
+    "12px",
+    6
+   ],
+   [
+    "15px",
+    6
+   ],
+   [
+    "16px",
+    6
+   ],
+   [
+    "13px",
+    6
+   ],
+   [
+    "19px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    6
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://facultydept.com/wp-content/themes/faculty-dept/assets/fonts.css"
+  ]
+ },
+ "meta": {
+  "title": "Faculty Department",
+  "lang": "en-US",
+  "description": "A study on lifestyle.",
+  "h1": [],
+  "nav": [
+   "Stories",
+   "News",
+   "Making Sense",
+   "About",
+   "Index",
+   "Shop",
+   "Stories",
+   "News",
+   "Making Sense",
+   "About",
+   "Index",
+   "Shop",
+   "INSTAGRAM",
+   "FACEBOOK"
+  ]
+ },
+ "fontsLoaded": [
+  "Neue-Haas-Grotesk 400",
+  "Neue-Haas-Grotesk 500",
+  "Tiempos-Text 400",
+  "Tiempos-Headline 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 7998,
+ "mobilePageHeight": 7918,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,74 @@
+{
+ "id": "s0470",
+ "url": "https://www.chloeyan.me",
+ "capturedAt": "2026-12-11T05:37:31.294Z",
+ "finalUrl": "https://www.chloeyan.me/",
+ "tokens": {
+  "title": "Chloe Yan",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(111, 111, 111)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(235, 215, 188)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "JetBrains Mono 400",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    10
+   ],
+   [
+    "72px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Chloe Yan",
+  "lang": "",
+  "description": "A digital garden of explorations towards a playful, lively internet.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "JetBrains Mono normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 116,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

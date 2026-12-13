@@ -1,0 +1,197 @@
+{
+ "id": "s1001",
+ "url": "http://joycewang.com",
+ "capturedAt": "2026-12-11T05:49:26.068Z",
+ "finalUrl": "https://joycewangstudio.com/",
+ "tokens": {
+  "title": "Joyce Wang Studio",
+  "body": "rgb(251, 251, 249)",
+  "cssVars": {
+   "--wp--preset--font-size--normal": "16px",
+   "--wp--preset--font-size--huge": "42px",
+   "--blue": "#007bff",
+   "--indigo": "#6610f2",
+   "--purple": "#6f42c1",
+   "--pink": "#e83e8c",
+   "--red": "#dc3545",
+   "--orange": "#fd7e14",
+   "--yellow": "#ffc107",
+   "--green": "#28a745",
+   "--teal": "#20c997",
+   "--cyan": "#17a2b8",
+   "--white": "#fff",
+   "--gray": "#6c757d",
+   "--gray-dark": "#343a40",
+   "--primary": "#5533ff",
+   "--secondary": "#6c757d",
+   "--success": "#28a745",
+   "--info": "#17a2b8",
+   "--warning": "#ffc107",
+   "--danger": "#dc3545",
+   "--light": "#f8f9fa",
+   "--dark": "#343a40",
+   "--breakpoint-xs": "0",
+   "--breakpoint-sm": "576px",
+   "--breakpoint-md": "768px",
+   "--breakpoint-lg": "992px",
+   "--breakpoint-xl": "1200px",
+   "--font-family-sans-serif": "-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,\"Noto Sans\",sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"",
+   "--font-family-monospace": "SFMono-Regular,Menlo,Monaco,Consolas,\"Liberation Mono\",\"Courier New\",monospace"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    54
+   ],
+   [
+    "rgb(51, 51, 51)",
+    36
+   ],
+   [
+    "rgb(85, 51, 255)",
+    9
+   ],
+   [
+    "rgb(255, 255, 255)",
+    8
+   ],
+   [
+    "rgba(0, 0, 0, 0)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "",
+    4
+   ],
+   [
+    "rgb(240, 240, 240)",
+    3
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgb(51, 51, 51)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "-apple-system 400",
+    33
+   ],
+   [
+    "post_groteskmedium 300",
+    30
+   ],
+   [
+    "AnoRegular 400",
+    19
+   ],
+   [
+    "AnoBoldRegular 400",
+    18
+   ],
+   [
+    "post_grotesklight 300",
+    7
+   ],
+   [
+    "post_groteskbook 400",
+    5
+   ],
+   [
+    "post_groteskmedium 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    54
+   ],
+   [
+    "16px",
+    18
+   ],
+   [
+    "53px",
+    17
+   ],
+   [
+    "40px",
+    9
+   ],
+   [
+    "32px",
+    8
+   ],
+   [
+    "0px",
+    7
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    4
+   ],
+   [
+    "100px",
+    4
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0.2) 0px 0px 0px 0px",
+    2
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100;500&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Joyce Wang Studio",
+  "lang": "en-US",
+  "description": "Joyce Wang Studio, based in London and Hong Kong, is an award-winning interior design practice with a reputation for luxury interiors.",
+  "h1": [
+   "Lorem Ipsum dolor sit amet consectetur adipiscing",
+   "ACF layout 3",
+   "ACF layout 4"
+  ],
+  "nav": [
+   "Design",
+   "Bespoke",
+   "About",
+   "Contact",
+   "En",
+   "Cn"
+  ]
+ },
+ "fontsLoaded": [
+  "slick 400",
+  "AnoBoldRegular normal",
+  "post_groteskbook normal",
+  "post_grotesklight normal",
+  "post_groteskmedium normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 5,
+  "libs": []
+ },
+ "pageHeight": 3013,
+ "mobilePageHeight": 1928,
+ "mobileOverflowX": false
+}

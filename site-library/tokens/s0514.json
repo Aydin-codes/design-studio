@@ -1,0 +1,116 @@
+{
+ "id": "s0514",
+ "url": "https://ingahampton.com",
+ "capturedAt": "2026-12-11T05:38:39.293Z",
+ "finalUrl": "https://ingahampton.com/",
+ "tokens": {
+  "title": "Ingapng",
+  "body": "rgb(16, 16, 17)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(17, 17, 17)",
+    6
+   ],
+   [
+    "rgb(16, 15, 17)",
+    3
+   ],
+   [
+    "rgb(255, 255, 255)",
+    3
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(16, 16, 17)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Apple Garamond Light Italic 400",
+    6
+   ],
+   [
+    "Geist Mono 400",
+    4
+   ],
+   [
+    "Apple Garamond Light Regular 400",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "52px",
+    6
+   ],
+   [
+    "55px",
+    2
+   ],
+   [
+    "30px",
+    2
+   ],
+   [
+    "20px",
+    2
+   ],
+   [
+    "44px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "19px",
+    3
+   ],
+   [
+    "0px 0px 80px 80px",
+    1
+   ],
+   [
+    "20px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.gstatic.com/"
+  ]
+ },
+ "meta": {
+  "title": "Ingapng",
+  "lang": "en-GB",
+  "description": "Inga Hampton. Product, Brand and Illustration. Currently at Raycast. Previously at Reddit, Cue.app.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Geist Mono 400",
+  "Apple Garamond Light Regular normal",
+  "Apple Garamond Light Italic normal",
+  "Apple Garamond Light Regular Placeholder normal",
+  "Apple Garamond Light Italic Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 1800,
+ "mobilePageHeight": 1688,
+ "mobileOverflowX": false
+}

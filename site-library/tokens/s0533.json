@@ -1,0 +1,220 @@
+{
+ "id": "s0533",
+ "url": "https://iamrob.in",
+ "capturedAt": "2026-12-11T05:38:59.938Z",
+ "finalUrl": "https://iamrob.in/",
+ "tokens": {
+  "title": "Robin Spielmann — Design Engineer and Frontend Developer",
+  "body": "rgb(234, 232, 227)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(26, 25, 25)",
+    39
+   ],
+   [
+    "rgba(26, 25, 25, 0.7)",
+    35
+   ],
+   [
+    "rgb(234, 232, 227)",
+    12
+   ],
+   [
+    "rgb(0, 0, 0)",
+    8
+   ],
+   [
+    "oklab(0.931148 0.000208825 0.0070554 / 0.6)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(26, 25, 25)",
+    11
+   ],
+   [
+    "rgb(243, 242, 239)",
+    11
+   ],
+   [
+    "rgb(213, 159, 144)",
+    2
+   ],
+   [
+    "rgb(188, 162, 207)",
+    2
+   ],
+   [
+    "rgb(199, 168, 126)",
+    2
+   ],
+   [
+    "rgb(154, 174, 218)",
+    2
+   ],
+   [
+    "rgb(190, 138, 123)",
+    1
+   ],
+   [
+    "rgb(232, 173, 177)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Fira Mono 400",
+    64
+   ],
+   [
+    "apercu 400",
+    9
+   ],
+   [
+    "apercu 700",
+    9
+   ],
+   [
+    "apercu 600",
+    6
+   ],
+   [
+    "Fira Mono 700",
+    5
+   ],
+   [
+    "LiebeHeide 400",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15px",
+    36
+   ],
+   [
+    "18px",
+    14
+   ],
+   [
+    "13px",
+    12
+   ],
+   [
+    "7.2px",
+    8
+   ],
+   [
+    "14px",
+    8
+   ],
+   [
+    "8.8px",
+    6
+   ],
+   [
+    "4.8px",
+    3
+   ],
+   [
+    "11.2px",
+    3
+   ],
+   [
+    "61.2px",
+    2
+   ],
+   [
+    "16px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    17
+   ],
+   [
+    "2.4px",
+    9
+   ],
+   [
+    "3.2px",
+    8
+   ],
+   [
+    "6px",
+    4
+   ],
+   [
+    "60% 40% 55% 45% / 55% 60% 40% 45%",
+    4
+   ],
+   [
+    "8px",
+    4
+   ],
+   [
+    "0px 3.2px 3.2px",
+    4
+   ],
+   [
+    "45% 55% 40% 60% / 60% 45% 55% 40%",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklch(0.214548 0.00157693 17.3221 / 0.14) 0px 12px 24px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://iamrob.in/fonts/apercu-regular-pro.woff2",
+   "https://iamrob.in/fonts/apercu-bold-pro.woff2",
+   "https://iamrob.in/fonts/fira-mono-v14-latin-regular.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Robin Spielmann — Design Engineer and Frontend Developer",
+  "lang": "en",
+  "description": "I'm Robin Spielmann, a design engineer and frontend developer in Munich. This is where I keep projects, writing, photos and postcards.",
+  "h1": [
+   "Hey I am Robin Spielmann.\nA Design Engineer who enjoys working at the intersection of code, design and art."
+  ],
+  "nav": [
+   "iamrobin",
+   "About",
+   "Projects",
+   "Blog",
+   "Notes",
+   "Books",
+   "Series",
+   "Movies",
+   "Bookmarks",
+   "Postcards",
+   "Changelog",
+   "Legal notice",
+   "Colophon",
+   "Home"
+  ]
+ },
+ "fontsLoaded": [
+  "apercu 400",
+  "apercu 700",
+  "Fira Mono 400",
+  "Fira Mono 700",
+  "LiebeHeide 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 3023,
+ "mobilePageHeight": 3656,
+ "mobileOverflowX": false
+}

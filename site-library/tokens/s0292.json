@@ -1,0 +1,299 @@
+{
+ "id": "s0292",
+ "url": "http://studiobruch.com",
+ "capturedAt": "2026-12-11T05:33:02.147Z",
+ "finalUrl": "https://studiobruch.com/",
+ "tokens": {
+  "title": "Studio Bruch",
+  "body": "rgb(244, 102, 38)",
+  "cssVars": {
+   "--wp-block-synced-color": "#7a00df",
+   "--wp-block-synced-color--rgb": "122,0,223",
+   "--wp-bound-block-color": "var(--wp-block-synced-color)",
+   "--wp-editor-canvas-background": "#ddd",
+   "--wp-admin-theme-color": "#007cba",
+   "--wp-admin-theme-color--rgb": "0,124,186",
+   "--wp-admin-theme-color-darker-10": "#006ba1",
+   "--wp-admin-theme-color-darker-10--rgb": "0,107,160.5",
+   "--wp-admin-theme-color-darker-20": "#005a87",
+   "--wp-admin-theme-color-darker-20--rgb": "0,90,135",
+   "--wp-admin-border-width-focus": "2px",
+   "--wp--preset--font-size--normal": "16px",
+   "--wp--preset--font-size--huge": "42px",
+   "--wp--preset--aspect-ratio--square": "1",
+   "--wp--preset--aspect-ratio--4-3": "4/3",
+   "--wp--preset--aspect-ratio--3-4": "3/4",
+   "--wp--preset--aspect-ratio--3-2": "3/2",
+   "--wp--preset--aspect-ratio--2-3": "2/3",
+   "--wp--preset--aspect-ratio--16-9": "16/9",
+   "--wp--preset--aspect-ratio--9-16": "9/16",
+   "--wp--preset--aspect-ratio--4-5": "4/5",
+   "--wp--preset--aspect-ratio--5-4": "5/4",
+   "--wp--preset--aspect-ratio--2-1": "2/1",
+   "--wp--preset--aspect-ratio--21-9": "21/9",
+   "--wp--preset--color--black": "#212121",
+   "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+   "--wp--preset--color--white": "#ececec",
+   "--wp--preset--color--pale-pink": "#f78da7",
+   "--wp--preset--color--vivid-red": "#cf2e2e",
+   "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+   "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+   "--wp--preset--color--light-green-cyan": "#7bdcb5",
+   "--wp--preset--color--vivid-green-cyan": "#00d084",
+   "--wp--preset--color--pale-cyan-blue": "#8ed1fc",
+   "--wp--preset--color--vivid-cyan-blue": "#0693e3",
+   "--wp--preset--color--vivid-purple": "#9b51e0",
+   "--wp--preset--color--gray": "#d8d8d8",
+   "--wp--preset--color--gray-mid": "#21212163",
+   "--wp--preset--color--orange": "#f46626",
+   "--wp--preset--color--purple": "#b52c97",
+   "--wp--preset--color--red": "#ee3439",
+   "--wp--preset--color--green": "#2cb555",
+   "--wp--preset--color--yellow": "#fc0",
+   "--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple": "linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%)",
+   "--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan": "linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%)",
+   "--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange": "linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%)",
+   "--wp--preset--gradient--luminous-vivid-orange-to-vivid-red": "linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%)",
+   "--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray": "linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%)",
+   "--wp--preset--gradient--cool-to-warm-spectrum": "linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%)",
+   "--wp--preset--gradient--blush-light-purple": "linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%)",
+   "--wp--preset--gradient--blush-bordeaux": "linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%)",
+   "--wp--preset--gradient--luminous-dusk": "linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%)",
+   "--wp--preset--gradient--pale-ocean": "linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%)",
+   "--wp--preset--gradient--electric-grass": "linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%)",
+   "--wp--preset--gradient--midnight": "linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%)",
+   "--wp--preset--font-size--small": "13px",
+   "--wp--preset--font-size--medium": "20px",
+   "--wp--preset--font-size--large": "36px",
+   "--wp--preset--font-size--x-large": "42px",
+   "--wp--preset--font-size--16-18": "clamp(1rem, .9149rem + .2128vw, 1.125rem)",
+   "--wp--preset--font-size--16-20": "clamp(1rem, .8298rem + .4255vw, 1.25rem)",
+   "--wp--preset--font-size--18-20": "clamp(1.125rem, 1.0399rem + .2128vw, 1.25rem)",
+   "--wp--preset--font-size--18-22": "clamp(1.125rem, .9548rem + .4255vw, 1.375rem)",
+   "--wp--preset--font-size--18-24": "clamp(1.125rem, .8697rem + .6383vw, 1.5rem)",
+   "--wp--preset--font-size--24-30": "clamp(1.5rem, 1.2447rem + .6383vw, 1.875rem)",
+   "--wp--preset--font-size--26-30": "clamp(1.625rem, 1.4548rem + .4255vw, 1.875rem)",
+   "--wp--preset--font-size--24-32": "clamp(1.5rem, 1.1596rem + .8511vw, 2rem)",
+   "--wp--preset--font-size--26-32": "clamp(1.625rem, 1.3697rem + .6383vw, 2rem)",
+   "--wp--preset--font-size--20-36": "clamp(1.25rem, .5691rem + 1.7021vw, 2.25rem)",
+   "--wp--preset--font-size--24-36": "clamp(1.5rem, .9894rem + 1.2766vw, 2.25rem)",
+   "--wp--preset--font-size--30-36": "clamp(1.875rem, 1.6197rem + .6383vw, 2.25rem)",
+   "--wp--preset--font-size--30-40": "clamp(1.875rem, 1.4495rem + 1.0638vw, 2.5rem)",
+   "--wp--preset--font-size--24-48": "clamp(1.5rem, .4787rem + 2.5532vw, 3rem)",
+   "--wp--preset--font-size--28-44": "clamp(1.75rem, 1.0691rem + 1.7021vw, 2.75rem)",
+   "--wp--preset--font-size--34-44": "clamp(2.125rem, 1.6995rem + 1.0638vw, 2.75rem)",
+   "--wp--preset--font-size--28-50": "clamp(1.75rem, .8138rem + 2.3404vw, 3.125rem)",
+   "--wp--preset--font-size--40-50": "clamp(2.5rem, 2.0745rem + 1.0638vw, 3.125rem)",
+   "--wp--preset--font-size--50-86": "clamp(3.125rem, 1.5931rem + 3.8298vw, 5.375rem)",
+   "--wp--preset--font-size--50-100": "clamp(3.125rem, .9973rem + 5.3191vw, 6.25rem)",
+   "--wp--preset--font-size--50-110": "clamp(3.125rem, .5718rem + 6.383vw, 6.875rem)",
+   "--wp--preset--font-size--47-130": "clamp(2.9375rem, -.5944rem + 8.8298vw, 8.125rem)",
+   "--wp--preset--font-size--sm": ".875rem",
+   "--wp--preset--font-size--14": ".875rem",
+   "--wp--preset--font-size--base": "1rem",
+   "--wp--preset--font-size--16": "1rem",
+   "--wp--preset--font-size--lg": "1.125rem",
+   "--wp--preset--font-size--18": "1.125rem",
+   "--wp--preset--font-size--2-xl": "1.5rem",
+   "--wp--preset--font-size--28": "1.75rem",
+   "--wp--preset--font-family--sans": "GT Standard, sans-serif",
+   "--wp--preset--font-family--mono": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, Courier New, monospace",
+   "--wp--preset--font-family--slab": "ABC Daily Slab, serif",
+   "--wp--preset--spacing--20": "0.44rem",
+   "--wp--preset--spacing--30": "0.67rem",
+   "--wp--preset--spacing--40": "1rem",
+   "--wp--preset--spacing--50": "1.5rem",
+   "--wp--preset--spacing--60": "2.25rem",
+   "--wp--preset--spacing--70": "3.38rem",
+   "--wp--preset--spacing--80": "5.06rem",
+   "--wp--preset--spacing--4-18": "var(--spacing-4-18)",
+   "--wp--preset--spacing--20-40": "var(--spacing-20-40)",
+   "--wp--preset--spacing--40-80": "var(--spacing-40-80)",
+   "--wp--preset--spacing--50-100": "var(--spacing-50-100)",
+   "--wp--preset--spacing--80-100": "var(--spacing-80-100)",
+   "--wp--preset--spacing--72-144": "var(--spacing-72-144)",
+   "--wp--preset--spacing--56-160": "var(--spacing-56-160)",
+   "--wp--preset--spacing--80-160": "var(--spacing-80-160)",
+   "--wp--preset--spacing--80-200": "var(--spacing-80-200)",
+   "--wp--preset--spacing--120-250": "var(--spacing-120-250)",
+   "--wp--preset--shadow--natural": "6px 6px 9px rgba(0, 0, 0, 0.2)",
+   "--wp--preset--shadow--deep": "12px 12px 50px rgba(0, 0, 0, 0.4)",
+   "--wp--preset--shadow--sharp": "6px 6px 0px rgba(0, 0, 0, 0.2)",
+   "--wp--preset--shadow--outlined": "6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0)",
+   "--wp--preset--shadow--crisp": "6px 6px 0px rgb(0, 0, 0)",
+   "--wp--style--global--content-size": "98.75rem",
+   "--wp--style--global--wide-size": "98.75rem",
+   "--wp--style--block-gap": "24px",
+   "--background": "var(--color-gray)"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    54
+   ],
+   [
+    "rgb(33, 33, 33)",
+    51
+   ],
+   [
+    "rgb(145, 145, 145)",
+    26
+   ],
+   [
+    "rgb(205, 205, 205)",
+    19
+   ],
+   [
+    "",
+    12
+   ],
+   [
+    "rgb(236, 236, 236)",
+    4
+   ],
+   [
+    "rgb(244, 102, 38)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "",
+    36
+   ],
+   [
+    "rgb(216, 216, 216)",
+    22
+   ],
+   [
+    "rgb(244, 102, 38)",
+    21
+   ],
+   [
+    "rgb(236, 236, 236)",
+    7
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgb(33, 33, 33)",
+    1
+   ],
+   [
+    "rgb(145, 145, 145)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "GT Standard 600",
+    110
+   ],
+   [
+    "ABC Daily Slab 400",
+    45
+   ],
+   [
+    " ",
+    12
+   ]
+  ],
+  "fontSizes": [
+   [
+    "21.404px",
+    38
+   ],
+   [
+    "16px",
+    28
+   ],
+   [
+    "17.7027px",
+    21
+   ],
+   [
+    "18px",
+    18
+   ],
+   [
+    "92.5518px",
+    15
+   ],
+   [
+    "",
+    12
+   ],
+   [
+    "19.404px",
+    8
+   ],
+   [
+    "19.7027px",
+    6
+   ],
+   [
+    "22px",
+    6
+   ],
+   [
+    "28px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    44
+   ],
+   [
+    "",
+    36
+   ],
+   [
+    "9999px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    36
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Studio Bruch",
+  "lang": "de",
+  "description": "Idee und Form seit 2014. Wir erschaffen Welten, die berühren – ehrlich, nahbar und voller Charakter. Für Marken, Produkte und Institutionen, die mehr wollen als nur Aufmerksamkeit: eine echte Verbindung. Mit Kreativität und Weitblick gestalten wir massgeschneiderte Lösungen für Unternehmen mit Vision.",
+  "h1": [],
+  "nav": [
+   "Bruch",
+   "Work",
+   "Studio",
+   "Contact",
+   "+43 316 812525",
+   "LinkedIn",
+   "@studiobruch",
+   "post@studiobruch.com",
+   "De",
+   "En"
+  ]
+ },
+ "fontsLoaded": [
+  "GT Standard 600",
+  "ABC Daily Slab 400",
+  "ABC Daily Slab 400 italic"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 6,
+  "libs": []
+ },
+ "pageHeight": 8631,
+ "mobilePageHeight": 6271,
+ "mobileOverflowX": false
+}

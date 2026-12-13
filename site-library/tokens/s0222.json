@@ -1,0 +1,151 @@
+{
+ "id": "s0222",
+ "url": "https://littletroop.com",
+ "capturedAt": "2026-12-11T05:31:17.149Z",
+ "finalUrl": "https://littletroop.com/",
+ "tokens": {
+  "title": "Little Troop",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--border-radius": "30px",
+   "--site-gutter": "10px",
+   "--clr-black": "#000",
+   "--clr-offblack": "#0f0f0f",
+   "--clr-white": "#fff",
+   "--clr-accent": "#8bc3bd",
+   "--clr-hover": "#e78f4e",
+   "--unit-1": "4px",
+   "--unit-2": "8px",
+   "--unit-3": "12px",
+   "--unit-4": "16px",
+   "--font-arial-narrow": "\"Arial Narrow\",sans-serif",
+   "--font-times-now": "\"Times Now\",sans-serif",
+   "--font-helvetica": "\"HelveticaNeueLT\",sans-serif",
+   "--viewport-min": "320",
+   "--viewport-max": "767",
+   "--root": "10",
+   "--bs-breakpoint-xs": "0",
+   "--bs-breakpoint-sm": "576px",
+   "--bs-breakpoint-md": "768px",
+   "--bs-breakpoint-lg": "992px",
+   "--bs-breakpoint-xl": "1200px",
+   "--bs-breakpoint-xxl": "1400px",
+   "--swiper-theme-color": "#007aff",
+   "--swiper-navigation-size": "44px"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    314
+   ],
+   [
+    "rgb(255, 255, 255)",
+    21
+   ],
+   [
+    "rgb(0, 0, 238)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(145, 145, 145, 0.2)",
+    55
+   ],
+   [
+    "rgb(255, 255, 255)",
+    5
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Arial Narrow 700",
+    185
+   ],
+   [
+    "Arial Narrow 400",
+    150
+   ],
+   [
+    "Times Now 250",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    335
+   ],
+   [
+    "76px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "30px",
+    55
+   ],
+   [
+    "20px",
+    55
+   ],
+   [
+    "50px",
+    30
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Little Troop",
+  "lang": "en",
+  "description": "Little Troop is a design partnership bouncing between Brooklyn and Melbourne.",
+  "h1": [],
+  "nav": [
+   "Work",
+   "Info",
+   "Contact",
+   "Little Troop",
+   "View Project",
+   "View Project",
+   "View Project",
+   "View Project",
+   "View Project",
+   "View Project",
+   "View Project",
+   "View Project",
+   "View Project",
+   "View Project"
+  ]
+ },
+ "fontsLoaded": [
+  "Arial Narrow 400",
+  "Arial Narrow 400 italic",
+  "Arial Narrow 700",
+  "Times Now 200"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 35,
+  "libs": []
+ },
+ "pageHeight": 17188,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,399 @@
+{
+ "id": "s0045",
+ "url": "https://amie.so",
+ "capturedAt": "2026-12-11T05:25:33.483Z",
+ "finalUrl": "https://amie.so/",
+ "tokens": {
+  "title": "Amie - AI Note Taker",
+  "body": "rgb(250, 250, 250)",
+  "cssVars": {
+   "--foreground": "#262626",
+   "--color-amie-pink": "#f6a6a6",
+   "--shadow-wysiwyg-inner": "rgba(0,0,0,0.04)",
+   "--shadow-wysiwyg-outer": "rgba(0,0,0,0.12)",
+   "--color-recording-stripe": "0,0,0",
+   "--nav-width": "74px",
+   "--inbox-width": "200px",
+   "--grid-title-height": "36px",
+   "--grid-timezone-add-width": "20px",
+   "--grid-timezone-gutter": "10px",
+   "--grid-timezone-width": "42px",
+   "--grid-labels-width": "1px",
+   "--grid-allday-event-height": "24px",
+   "--grid-allday-height-uncapped": "24px",
+   "--grid-allday-height": "24px",
+   "--grid-row-height": "60px",
+   "--color-gray-950": "15,15,15",
+   "--color-gray-900": "23,23,23",
+   "--color-gray-885": "25,25,25",
+   "--color-gray-870": "27,27,27",
+   "--color-gray-850": "34,34,34",
+   "--color-gray-800": "46,46,46",
+   "--color-gray-750": "58,58,58",
+   "--color-gray-740": "49,49,49",
+   "--color-gray-700": "69,69,69",
+   "--color-gray-650": "81,81,81",
+   "--color-gray-600": "92,92,92",
+   "--color-gray-550": "104,104,104",
+   "--color-gray-500": "115,115,115",
+   "--color-gray-450": "130,130,130",
+   "--color-gray-400": "145,145,145",
+   "--color-gray-350": "160,160,160",
+   "--color-gray-300": "175,175,175",
+   "--color-gray-250": "190,190,190",
+   "--color-gray-200": "205,205,205",
+   "--color-gray-150": "220,220,220",
+   "--color-gray-100": "235,235,235",
+   "--color-gray-75": "242,242,242",
+   "--color-gray-50": "250,250,250",
+   "--color-rose-900": "90,59,66",
+   "--color-rose-800": "125,62,77",
+   "--color-rose-700": "163,60,85",
+   "--color-rose-600": "207,54,91",
+   "--color-rose-500": "255,43,95",
+   "--color-rose-400": "255,85,127",
+   "--color-rose-300": "255,128,159",
+   "--color-rose-200": "255,170,191",
+   "--color-rose-100": "255,213,223",
+   "--color-orange-900": "83,60,45",
+   "--color-orange-800": "117,72,42",
+   "--color-orange-700": "157,84,33",
+   "--color-orange-600": "203,94,19",
+   "--color-orange-500": "254,102,0",
+   "--color-orange-400": "254,133,51",
+   "--color-orange-300": "254,164,102",
+   "--color-orange-200": "255,194,153",
+   "--color-orange-100": "255,225,204",
+   "--color-purple-900": "82,70,97",
+   "--color-purple-800": "102,78,131",
+   "--color-purple-700": "122,82,168",
+   "--color-purple-600": "141,83,210",
+   "--color-purple-500": "160,80,255",
+   "--color-purple-400": "179,114,255",
+   "--color-purple-300": "198,149,255",
+   "--color-purple-200": "217,185,255",
+   "--color-purple-100": "236,220,255",
+   "--color-red-900": "90,58,60",
+   "--color-red-800": "124,61,66",
+   "--color-red-700": "162,60,67",
+   "--color-red-600": "205,54,64",
+   "--color-red-500": "253,43,56",
+   "--color-red-400": "253,85,97",
+   "--color-red-300": "254,128,136",
+   "--color-red-200": "254,170,176",
+   "--color-red-100": "255,213,215",
+   "--color-blue-900": "50,73,86",
+   "--color-blue-800": "50,95,120",
+   "--color-blue-700": "44,118,160",
+   "--color-blue-600": "33,143,205",
+   "--color-blue-500": "17,168,255",
+   "--color-blue-400": "65,186,255",
+   "--color-blue-300": "112,203,255",
+   "--color-blue-200": "160,221,255",
+   "--color-blue-100": "207,238,255",
+   "--color-green-900": "36,66,46",
+   "--color-green-800": "34,93,54",
+   "--color-green-700": "27,125,61",
+   "--color-green-600": "16,161,66",
+   "--color-green-500": "1,202,69",
+   "--color-green-400": "52,213,107",
+   "--color-green-300": "103,223,144",
+   "--color-green-200": "153,234,181",
+   "--color-green-100": "204,244,218",
+   "--color-yellow-900": "79,69,43",
+   "--color-yellow-800": "113,92,40",
+   "--color-yellow-700": "151,117,32",
+   "--color-yellow-600": "195,145,19",
+   "--color-yellow-500": "244,175,0",
+   "--color-yellow-400": "246,191,51",
+   "--color-yellow-300": "248,207,102",
+   "--color-yellow-200": "251,223,153",
+   "--color-yellow-100": "253,239,204",
+   "--color-pink-900": "92,61,77",
+   "--color-pink-800": "126,65,96",
+   "--color-pink-700": "164,64,116",
+   "--color-pink-600": "207,59,135",
+   "--color-pink-500": "255,50,154",
+   "--color-pink-400": "255,91,175",
+   "--color-pink-300": "255,132,195",
+   "--color-pink-200": "255,173,215",
+   "--color-pink-100": "255,214,235",
+   "--color-fuchsia-900": "87,65,90",
+   "--color-fuchsia-800": "115,72,122",
+   "--color-fuchsia-700": "146,75,157",
+   "--color-fuchsia-600": "180,74,196",
+   "--color-fuchsia-500": "217,70,239",
+   "--color-fuchsia-400": "225,107,242",
+   "--color-fuchsia-300": "232,144,245",
+   "--color-fuchsia-200": "240,181,249",
+   "--color-fuchsia-100": "247,218,252",
+   "--color-teal-900": "39,63,61",
+   "--color-teal-800": "39,88,83",
+   "--color-teal-700": "37,117,108",
+   "--color-teal-600": "30,148,135",
+   "--color-teal-500": "20,184,166",
+   "--color-teal-400": "67,198,184",
+   "--color-teal-300": "114,212,202",
+   "--color-teal-200": "161,227,219",
+   "--color-teal-100": "208,241,237",
+   "--color-cyan-900": "39,65,70",
+   "--color-cyan-800": "38,90,99",
+   "--color-cyan-700": "32,117,132",
+   "--color-cyan-600": "21,148,170",
+   "--color-cyan-500": "6,182,212",
+   "--color-cyan-400": "56,197,221",
+   "--color-cyan-300": "106,211,229",
+   "--color-cyan-200": "155,226,238",
+   "--color-cyan-100": "205,240,246",
+   "--color-indigo-900": "74,75,96",
+   "--color-indigo-800": "85,86,127",
+   "--color-indigo-700": "93,94,162",
+   "--color-indigo-600": "98,100,200",
+   "--color-indigo-500": "99,102,241",
+   "--color-indigo-400": "130,133,244",
+   "--color-indigo-300": "161,163,247",
+   "--color-indigo-200": "193,194,249",
+   "--color-indigo-100": "224,224,252",
+   "--color-violet-900": "80,73,96",
+   "--color-violet-800": "97,83,129",
+   "--color-violet-700": "112,89,164",
+   "--color-violet-600": "126,92,204",
+   "--color-violet-500": "139,92,246",
+   "--color-violet-400": "162,125,248",
+   "--color-violet-300": "185,157,250",
+   "--color-violet-200": "209,190,251",
+   "--color-violet-100": "232,222,253",
+   "--color-amber-900": "82,69,46",
+   "--color-amber-800": "115,89,45",
+   "--color-amber-700": "153,111,39",
+   "--color-amber-600": "198,134,28",
+   "--color-amber-500": "245,158,11",
+   "--color-amber-400": "247,177,60",
+   "--color-amber-300": "249,197,109",
+   "--color-amber-200": "251,216,157",
+   "--color-amber-100": "253,236,206",
+   "--color-lime-900": "59,70,43",
+   "--color-lime-800": "76,98,44",
+   "--color-lime-700": "94,129,40",
+   "--color-lime-600": "113,165,33",
+   "--color-lime-500": "132,204,22",
+   "--color-lime-400": "157,214,69",
+   "--color-lime-300": "181,224,115",
+   "--color-lime-200": "206,235,162",
+   "--color-lime-100": "230,245,208",
+   "--color-black": "0,0,0",
+   "--color-white": "255,255,255",
+   "--color-primary": "var(--color-gray-900)",
+   "--color-secondary": "var(--color-gray-600)",
+   "--color-tertiary": "var(--color-gray-350)",
+   "--color-accent": "var(--color-red-500)",
+   "--color-separator": "var(--color-black)",
+   "--color-background": "var(--color-gray-50)",
+   "--sidebar-left-width": "0px",
+   "--sidebar-right-width": "0px",
+   "--sidebar-top-height": "36px",
+   "--sidebar-bottom-height": "64px"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    97
+   ],
+   [
+    "rgb(92, 92, 92)",
+    68
+   ],
+   [
+    "rgb(255, 255, 255)",
+    24
+   ],
+   [
+    "rgb(160, 160, 160)",
+    9
+   ],
+   [
+    "rgb(17, 168, 255)",
+    3
+   ],
+   [
+    "rgb(44, 118, 160)",
+    2
+   ],
+   [
+    "rgb(255, 97, 84)",
+    1
+   ],
+   [
+    "rgb(115, 115, 115)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(205, 205, 205)",
+    9
+   ],
+   [
+    "rgb(17, 168, 255)",
+    8
+   ],
+   [
+    "rgb(255, 255, 255)",
+    5
+   ],
+   [
+    "rgb(235, 235, 235)",
+    5
+   ],
+   [
+    "rgba(235, 235, 235, 0.5)",
+    4
+   ],
+   [
+    "rgb(204, 244, 218)",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0.2)",
+    3
+   ],
+   [
+    "rgb(207, 238, 255)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 400",
+    81
+   ],
+   [
+    "Inter 500",
+    70
+   ],
+   [
+    "Inter 600",
+    39
+   ],
+   [
+    "Inter 700",
+    16
+   ],
+   [
+    "Inter 550",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    93
+   ],
+   [
+    "14px",
+    62
+   ],
+   [
+    "20px",
+    21
+   ],
+   [
+    "12px",
+    13
+   ],
+   [
+    "40px",
+    10
+   ],
+   [
+    "13px",
+    6
+   ],
+   [
+    "56px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    28
+   ],
+   [
+    "9999px",
+    22
+   ],
+   [
+    "8px",
+    16
+   ],
+   [
+    "4px",
+    13
+   ],
+   [
+    "6px",
+    6
+   ],
+   [
+    "32px 32px 0px 0px",
+    5
+   ],
+   [
+    "8px 8px 0px 0px",
+    3
+   ],
+   [
+    "0px 0px 16px 16px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.06) 0px 0px 0px 1px, rgba(0, 0, 0, 0.06) 0px 1px 1px -0.5px, rgba(0, 0, 0, 0.06) 0px 3px 3px -1.5px",
+    7
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 0px inset, rgba(0, 0, 0, 0.05) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    6
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 0px inset, rgba(0, 0, 0, 0.1) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.1) 0px 1px 2px -1px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Amie - AI Note Taker",
+  "lang": "",
+  "description": "Turn meeting notes into automated workflows. Handle meetings, summaries, todos and emails (soon) with your AI personal assistant.",
+  "h1": [],
+  "nav": [
+   "Pricing",
+   "Login",
+   "Get started"
+  ]
+ },
+ "fontsLoaded": [
+  "Inter 100 900",
+  "Inter Fallback normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 14147,
+ "mobilePageHeight": 15109,
+ "mobileOverflowX": false
+}

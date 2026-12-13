@@ -1,0 +1,237 @@
+{
+ "id": "s1099",
+ "url": "https://alphatek.no",
+ "capturedAt": "2026-12-11T05:51:45.380Z",
+ "finalUrl": "https://www.alphatek.ai/en",
+ "tokens": {
+  "title": "Make progress visible | Alphatek",
+  "body": "rgb(10, 10, 12)",
+  "cssVars": {
+   "--ax-theme-scheme": "light",
+   "--ax-theme-quote-bg": "var(--ax-green-03)",
+   "--ax-theme-quote-text": "#f5f5f5",
+   "--ax-theme-quote-muted": "#c5d4c9",
+   "--ax-theme-quote-accent": "var(--ax-green-09)",
+   "--ax-theme-paper": "#fafaf7",
+   "--ax-theme-paper-alt": "#eeefeb",
+   "--ax-theme-mist": "#eeefeb",
+   "--ax-theme-sage": "#e4ede5",
+   "--ax-theme-raised": "#fff",
+   "--ax-theme-text": "#141416",
+   "--ax-theme-text-2": "#333a35",
+   "--ax-theme-muted": "#4d574f",
+   "--ax-theme-dim": "#5a625b",
+   "--ax-theme-border": "#c9cfc9",
+   "--ax-theme-border-soft": "#d8ddd6",
+   "--ax-theme-surface": "rgb(18 40 25 / 3.5%)",
+   "--ax-theme-surface-hover": "rgb(18 40 25 / 6.5%)",
+   "--ax-theme-surface-strong": "rgb(18 40 25 / 10%)",
+   "--ax-theme-link": "#206f44",
+   "--ax-theme-link-hover": "#14301e",
+   "--ax-theme-secondary": "#996200",
+   "--ax-theme-danger": "#a80000",
+   "--ax-theme-glass": "rgb(250 250 247 / 75%)",
+   "--ax-theme-glass-panel": "rgb(250 250 247)",
+   "--ax-theme-header-border": "#d3d8d1",
+   "--ax-theme-logo-filter": "invert(1)",
+   "--ax-theme-logo-positive-display": "block",
+   "--ax-theme-logo-negative-display": "none",
+   "--ax-theme-map-filter": "grayscale(1) contrast(0.92) brightness(1.04)",
+   "--ax-theme-map-ground": "#e0e0e0",
+   "--ax-theme-map-pin-border": "#fff",
+   "--ax-theme-map-selected": "#0a0a0c",
+   "--ax-theme-map-attribution": "rgb(255 255 255 / 95%)",
+   "--ax-theme-demo-bg": "#f5f5f5",
+   "--ax-theme-demo-text": "#0a0a0c",
+   "--ax-theme-demo-text-2": "#19191b",
+   "--ax-theme-demo-muted": "#5a5a5c",
+   "--ax-theme-demo-border": "#c5c5c7",
+   "--ax-theme-demo-surface-hover": "#e0e0e0",
+   "--ax-theme-demo-context": "#e5fff0",
+   "--ax-theme-demo-notice": "#fff7e5",
+   "--ax-theme-demo-confirmation-text": "#373739"
+  },
+  "textColors": [
+   [
+    "rgb(77, 87, 79)",
+    21
+   ],
+   [
+    "rgb(51, 58, 53)",
+    19
+   ],
+   [
+    "rgb(224, 224, 224)",
+    16
+   ],
+   [
+    "rgb(245, 245, 245)",
+    15
+   ],
+   [
+    "rgb(20, 20, 22)",
+    14
+   ],
+   [
+    "rgb(32, 111, 68)",
+    10
+   ],
+   [
+    "rgb(161, 161, 163)",
+    9
+   ],
+   [
+    "rgb(10, 10, 12)",
+    7
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(133, 255, 182)",
+    6
+   ],
+   [
+    "rgb(238, 239, 235)",
+    5
+   ],
+   [
+    "rgb(20, 20, 22)",
+    5
+   ],
+   [
+    "rgb(250, 250, 247)",
+    2
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "rgb(10, 10, 12)",
+    2
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgba(250, 250, 247, 0.75)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Nimbus Sans 400",
+    100
+   ],
+   [
+    "Nimbus Sans 300",
+    19
+   ],
+   [
+    "Nimbus Sans 700",
+    7
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    32
+   ],
+   [
+    "14px",
+    22
+   ],
+   [
+    "20px",
+    15
+   ],
+   [
+    "44px",
+    15
+   ],
+   [
+    "12px",
+    14
+   ],
+   [
+    "15px",
+    7
+   ],
+   [
+    "13px",
+    7
+   ],
+   [
+    "18px",
+    5
+   ],
+   [
+    "53.28px",
+    4
+   ],
+   [
+    "26px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    2
+   ],
+   [
+    "rgb(32, 111, 68) 2px 0px 0px 0px inset",
+    1
+   ],
+   [
+    "rgba(10, 12, 14, 0.14) 0px 12px 32px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Make progress visible | Alphatek",
+  "lang": "en",
+  "description": "Alphatek connects physical measurement, live feedback and training for clinics, fitness centres, sport and education.",
+  "h1": [
+   "Make progress visible"
+  ],
+  "nav": [
+   "Skip to main content",
+   "Platform",
+   "Resources",
+   "About Alphatek",
+   "Request a demo",
+   "For you",
+   "Clinics",
+   "Fitness centres",
+   "Sport & education",
+   "For you",
+   "Resources",
+   "Research",
+   "Guides and articles",
+   "Privacy"
+  ]
+ },
+ "fontsLoaded": [
+  "Nimbus Sans L 300 400",
+  "Nimbus Sans L 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 11,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 4486,
+ "mobilePageHeight": 5376,
+ "mobileOverflowX": false
+}

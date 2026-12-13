@@ -1,0 +1,299 @@
+{
+ "id": "s1193",
+ "url": "https://www.photon.health",
+ "capturedAt": "2026-12-11T05:54:09.971Z",
+ "finalUrl": "https://photonhealth.com/",
+ "tokens": {
+  "title": "Photon | Transparent Prescription Marketplace — Compare Pharmacy Options",
+  "body": "rgb(241, 241, 241)",
+  "cssVars": {
+   "--pastel-lavender": "#cac4ff",
+   "--pastel-coral": "#ffa89f",
+   "--pastel-blue": "#bbdee6",
+   "--steel": "#003ca6",
+   "--success": "#2fb96b",
+   "--wash-health-systems": "var(--pastel-lavender)",
+   "--wash-developers": "var(--pastel-lavender)",
+   "--wash-urgent-care": "var(--pastel-coral)",
+   "--wash-tech-enabled-care": "var(--pastel-blue)",
+   "--radius-sm": "8px",
+   "--radius-md": "12px",
+   "--radius-field": "14px",
+   "--radius-card": "16px",
+   "--radius-pill": "999px",
+   "--elevation-button": "0 10px 24px -8px #472ff780",
+   "--elevation-card": "0 24px 70px #00000014",
+   "--elevation-header": "0 0 16px 0 #0003",
+   "--elevation-focus-ring": "0 0 0 3px #472ff752",
+   "--hairline": "#0017401f",
+   "--type-display": "clamp(40px, 8vw, 66px)",
+   "--type-headline": "clamp(32px, 6.5vw, 48px)",
+   "--type-headline-leading": "1.1",
+   "--type-h2": "clamp(26px, 5vw, 38px)",
+   "--type-subhead": "clamp(18px, 2.4vw, 24px)",
+   "--type-subhead-leading": "1.2",
+   "--type-body": "16px",
+   "--type-body-leading": "1.5",
+   "--type-cta": "14px",
+   "--type-eyebrow": "14px",
+   "--type-hero-display": "clamp(26px, 8vw, 66px)",
+   "--type-hero-lead": "clamp(17px, 1.5vw, 20px)",
+   "--type-hero-lead-leading": "1.55",
+   "--ink-hero-lead": "#001740c7",
+   "--weight-headline-light": "300",
+   "--weight-headline-bold": "500",
+   "--weight-body": "300",
+   "--weight-label": "400",
+   "--tracking-brand": ".02em",
+   "--measure-heading": "22em",
+   "--measure-display": "14em",
+   "--measure-prose": "40em",
+   "--measure-rows": "54em",
+   "--space-unit": "4px",
+   "--space-2": "8px",
+   "--space-3": "12px",
+   "--space-4": "16px",
+   "--space-6": "24px",
+   "--space-8": "32px",
+   "--space-10": "40px",
+   "--space-16": "clamp(40px, 7vw, 64px)",
+   "--space-20": "clamp(48px, 9vw, 80px)",
+   "--space-hero-top": "148px",
+   "--font-pressura": "Pressura, sans-serif",
+   "--ls-acid-grotesk": ".02em",
+   "--seafoam": "#0bd0de",
+   "--blue": "#472ff7",
+   "--dark-blue": "#001740",
+   "--gray": "#908e8e",
+   "--light-gray": "#f0f0f0",
+   "--med-gray": "#707070",
+   "--dark-gray": "#121212",
+   "--gradient-primary": "linear-gradient(180deg, #472ff7 0%, #ff5d52 50%, #b2dfe7 100%)",
+   "--gradient-secondary": "linear-gradient(180deg, #003ca6 0%, #001740 84.49%)",
+   "--gradient-secondary-reversed": "linear-gradient(180deg, #001740 0%, #003ca6 100%)",
+   "--gradient-tertiary": "linear-gradient(180deg, #fff 0%, #d9d8d8 100%)"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    47
+   ],
+   [
+    "rgb(255, 255, 255)",
+    20
+   ],
+   [
+    "rgb(107, 114, 128)",
+    11
+   ],
+   [
+    "rgb(18, 18, 18)",
+    10
+   ],
+   [
+    "rgb(0, 23, 64)",
+    9
+   ],
+   [
+    "rgba(0, 0, 0, 0)",
+    3
+   ],
+   [
+    "rgb(11, 208, 222)",
+    2
+   ],
+   [
+    "rgb(112, 112, 112)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    15
+   ],
+   [
+    "rgb(11, 208, 222)",
+    12
+   ],
+   [
+    "rgb(240, 240, 240)",
+    4
+   ],
+   [
+    "rgba(255, 255, 255, 0.3)",
+    3
+   ],
+   [
+    "rgb(0, 23, 64)",
+    2
+   ],
+   [
+    "rgb(209, 213, 219)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgb(232, 234, 240)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "acidGrotesk 300",
+    69
+   ],
+   [
+    "acidGrotesk 400",
+    14
+   ],
+   [
+    "pressura 300",
+    13
+   ],
+   [
+    "acidGrotesk 500",
+    5
+   ],
+   [
+    "acidGrotesk 600",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    47
+   ],
+   [
+    "16px",
+    19
+   ],
+   [
+    "15px",
+    11
+   ],
+   [
+    "38px",
+    9
+   ],
+   [
+    "18px",
+    5
+   ],
+   [
+    "24px",
+    4
+   ],
+   [
+    "20px",
+    4
+   ],
+   [
+    "28px",
+    3
+   ],
+   [
+    "52px",
+    1
+   ],
+   [
+    "66px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "9999px",
+    36
+   ],
+   [
+    "12px",
+    22
+   ],
+   [
+    "30px",
+    13
+   ],
+   [
+    "16px",
+    12
+   ],
+   [
+    "8px",
+    10
+   ],
+   [
+    "100%",
+    7
+   ],
+   [
+    "20px",
+    6
+   ],
+   [
+    "0px 0px 12px 12px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(11, 208, 222, 0.376) 0px 0px 7.71589px 3.85795px",
+    7
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 0px, rgb(255, 255, 255) 0px 0px 0px 4px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.2) 0px 0px 16px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Photon | Transparent Prescription Marketplace — Compare Pharmacy Options",
+  "lang": "en",
+  "description": "Photon is modern prescription infrastructure that lets patients compare pharmacies on price, availability, and convenience.",
+  "h1": [
+   "The prescription marketplace"
+  ],
+  "nav": [
+   "Sign In",
+   "Pricing",
+   "View Case Studies",
+   "Marketplace",
+   "Network",
+   "Pricing",
+   "Tech-Enabled Care",
+   "Health Systems",
+   "Blog",
+   "Case Studies",
+   "FAQ",
+   "Docs",
+   "About Us",
+   "Careers"
+  ]
+ },
+ "fontsLoaded": [
+  "acidGrotesk 300",
+  "acidGrotesk 300 italic",
+  "acidGrotesk 500",
+  "acidGrotesk 400",
+  "acidGrotesk 700",
+  "pressura 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 9,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 5847,
+ "mobilePageHeight": 8005,
+ "mobileOverflowX": false
+}

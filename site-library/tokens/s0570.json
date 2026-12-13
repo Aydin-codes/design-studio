@@ -1,0 +1,105 @@
+{
+ "id": "s0570",
+ "url": "https://serge-d.com/oto-fukei",
+ "capturedAt": "2026-12-11T05:39:40.361Z",
+ "finalUrl": "https://serge-d.com/oto-fukei/",
+ "tokens": {
+  "title": "Oto Fūkei",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(34, 34, 34)",
+    11
+   ],
+   [
+    "rgb(255, 255, 255)",
+    8
+   ],
+   [
+    "rgb(0, 120, 255)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(255, 255, 255, 0)",
+    3
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(255, 171, 45)",
+    2
+   ],
+   [
+    "rgb(249, 248, 246)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Poppins 400",
+    19
+   ],
+   [
+    "Poppins 700",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    12
+   ],
+   [
+    "40px",
+    7
+   ],
+   [
+    "140px",
+    1
+   ],
+   [
+    "36px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "36px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://serge-d.com/api/fonts/webtype/css",
+   "https://serge-d.com/api/fonts/typetoday/css",
+   "https://fonts.googleapis.com/css?family=Roboto:400%7CPoppins:400,700&subset=latin,vietnamese,khmer,cyrillic-ext,greek-ext,greek,devanagari,latin-ext,cyrillic",
+   "https://fonts.googleapis.com/css?family=Roboto:400%7CPoppins:400,700&subset=latin,vietnamese,khmer,cyrillic-ext,greek-ext,greek,devanagari,latin-ext,cyrillic",
+   "https://serge-d.com/api/fonts/typetoday/css"
+  ]
+ },
+ "meta": {
+  "title": "Oto Fūkei",
+  "lang": "",
+  "description": "音風景 (Oto Fūkei) — literally “soundscape.” Such a beautiful word to describe the atmosphere of a place through its sounds.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Poppins 400",
+  "Poppins 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 7,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

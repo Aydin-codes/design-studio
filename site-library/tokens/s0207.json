@@ -1,0 +1,170 @@
+{
+ "id": "s0207",
+ "url": "https://monolithstudio.com",
+ "capturedAt": "2026-12-11T05:30:51.582Z",
+ "finalUrl": "https://monolithstudio.com/",
+ "tokens": {
+  "title": "Monolith Studio • Contemporary Tattoo Studio — Brooklyn, NYC",
+  "body": "rgb(224, 224, 224)",
+  "cssVars": {
+   "--grey": "#e0e0e0",
+   "--black": "#010101",
+   "--white": "#f1f1f1",
+   "--black-2": "black",
+   "--white-2": "white",
+   "--plyr-color-main": "var(--colors--player-color)"
+  },
+  "textColors": [
+   [
+    "rgba(241, 241, 241, 0.6)",
+    278
+   ],
+   [
+    "rgb(241, 241, 241)",
+    269
+   ],
+   [
+    "rgb(1, 1, 1)",
+    110
+   ],
+   [
+    "rgb(224, 224, 224)",
+    13
+   ],
+   [
+    "rgb(51, 51, 51)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(224, 224, 224)",
+    51
+   ],
+   [
+    "rgb(1, 1, 1)",
+    9
+   ],
+   [
+    "rgb(241, 241, 241)",
+    4
+   ],
+   [
+    "rgba(224, 224, 224, 0)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.1)",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "SK Modernist 400",
+    617
+   ],
+   [
+    "SK Modernist 700",
+    55
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12.24px",
+    286
+   ],
+   [
+    "10.08px",
+    114
+   ],
+   [
+    "11.52px",
+    99
+   ],
+   [
+    "15.84px",
+    74
+   ],
+   [
+    "14.4px",
+    21
+   ],
+   [
+    "10.8px",
+    18
+   ],
+   [
+    "10.368px",
+    12
+   ],
+   [
+    "13.392px",
+    8
+   ],
+   [
+    "15.12px",
+    6
+   ],
+   [
+    "23.04px",
+    5
+   ]
+  ],
+  "radii": [
+   [
+    "100%",
+    31
+   ],
+   [
+    "2px",
+    28
+   ],
+   [
+    "3px",
+    27
+   ],
+   [
+    "1440px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Monolith Studio • Contemporary Tattoo Studio — Brooklyn, NYC",
+  "lang": "en-US",
+  "description": "Monolith Studio Brooklyn, NYC. Discover best tattoo artists, explore Fine Line Tattoo, Micro Realism Tattoo, Geometric tattoo and book your tattoo appointment.",
+  "h1": [
+   "MONOLITH"
+  ],
+  "nav": [
+   "MONOLITH STUDIO",
+   "ARTISTS",
+   "STUDIO",
+   "BOOK EXPERIENCE",
+   "BLOG",
+   "AVAILABLE DESIGNS",
+   "LAB (SOON)"
+  ]
+ },
+ "fontsLoaded": [
+  "SK Modernist 700",
+  "SK Modernist 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 2,
+  "video": 3,
+  "libs": [
+   "Lenis"
+  ]
+ },
+ "pageHeight": 15290,
+ "mobilePageHeight": 10981,
+ "mobileOverflowX": false
+}

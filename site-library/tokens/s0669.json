@@ -1,0 +1,243 @@
+{
+ "id": "s0669",
+ "url": "http://joandso.com",
+ "capturedAt": "2026-12-11T05:41:38.309Z",
+ "finalUrl": "https://www.joandso.com/",
+ "tokens": {
+  "title": "JO&SO | The Cool Hotels in Portugal by Two Portuguese Sisters",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--white": "var(--super-white)",
+   "--charcoal": "#131313",
+   "--black": "black",
+   "--white-smoke-2": "#e9e9e9",
+   "--teal-3": "#17685c",
+   "--light-grey": "#b1b1b1",
+   "--white-smoke": "whitesmoke",
+   "--spacer-l": "12em",
+   "--dark-goldenrod-2": "#b57d14",
+   "--spacer-s": "3em",
+   "--gainsboro": "#e4e3dd",
+   "--linen-2": "#f2ebe2",
+   "--dark-goldenrod": "#b8882a",
+   "--mustard": "#ff9d41",
+   "--accessible-components-dodger-blue": "#1378d1",
+   "--dark-grey": "#303030",
+   "--accessible-components-dark-grey": "#9b9b9b",
+   "--heading-xl-desktop": "5vw",
+   "--heading-xl-tablet": "var(--heading-xl-desktop)",
+   "--heading-xl-mobile": "9vw",
+   "--dark-slate-blue-2": "#0c459a",
+   "--allow-cookies": "#129657",
+   "--tomato": "#ff472a",
+   "--grey": "#7a7a7a",
+   "--spacer-regular": "6em",
+   "--spacer-m": "8em",
+   "--spacer-xxs": "5px",
+   "--light-pink": "#e390b0",
+   "--light-steel-blue": "#a9c4e1",
+   "--teal": "#e390b0",
+   "--teal-2": "#17685c",
+   "--dark-slate-blue": "#1e3f57",
+   "--dark-olive-green": "#4d7549",
+   "--medium-violet-red": "#aa5073",
+   "--linen": "#ebe4d7",
+   "--gainsboro-2": "#dfd9d0",
+   "--gainsboro-3": "#d4cdc2",
+   "--super-white": "white",
+   "--spacer-x": "10px",
+   "--solid-blue": "var(--accessible-components-dodger-blue)"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    151
+   ],
+   [
+    "rgb(48, 48, 48)",
+    11
+   ],
+   [
+    "rgb(0, 0, 0)",
+    6
+   ],
+   [
+    "rgb(19, 19, 19)",
+    6
+   ],
+   [
+    "rgb(51, 51, 51)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(123, 117, 106)",
+    18
+   ],
+   [
+    "rgb(19, 19, 19)",
+    13
+   ],
+   [
+    "rgb(181, 125, 20)",
+    8
+   ],
+   [
+    "rgb(255, 255, 255)",
+    8
+   ],
+   [
+    "rgb(0, 0, 0)",
+    6
+   ],
+   [
+    "rgb(122, 116, 106)",
+    6
+   ],
+   [
+    "rgb(123, 82, 21)",
+    5
+   ],
+   [
+    "rgb(29, 73, 84)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "SL Twklausanne 200",
+    100
+   ],
+   [
+    "SL Twklausanne 400",
+    77
+   ],
+   [
+    "SL Twklausanne 500",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "21px",
+    53
+   ],
+   [
+    "11.2px",
+    38
+   ],
+   [
+    "19.2px",
+    18
+   ],
+   [
+    "14px",
+    14
+   ],
+   [
+    "16px",
+    13
+   ],
+   [
+    "14.4px",
+    10
+   ],
+   [
+    "28px",
+    8
+   ],
+   [
+    "25.92px",
+    8
+   ],
+   [
+    "15.4px",
+    7
+   ],
+   [
+    "20.8px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "22.4px",
+    23
+   ],
+   [
+    "10px",
+    17
+   ],
+   [
+    "10px 10px 0px 0px",
+    8
+   ],
+   [
+    "0px 0px 10px 10px",
+    8
+   ],
+   [
+    "7.7px",
+    8
+   ],
+   [
+    "8px",
+    5
+   ],
+   [
+    "32px",
+    4
+   ],
+   [
+    "7.2px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.3) 1px 1px 30px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "JO&SO | The Cool Hotels in Portugal by Two Portuguese Sisters",
+  "lang": "en",
+  "description": "JO&SO is Portugal's insider boutique hotel guide, curated by two Portuguese sisters. Explore handpicked stays in Lisbon, Porto, Algarve, Comporta & beyond.",
+  "h1": [
+   "The cool places to stay in Portugal handpicked by two Portuguese sisters"
+  ],
+  "nav": [
+   "Hotels",
+   "Homes",
+   "Journal",
+   "About",
+   "Newsletter",
+   "Portugal",
+   "Lisbon",
+   "Porto",
+   "Algarve",
+   "Alentejo",
+   "Northern Portugal",
+   "Centre of Portugal",
+   "Azores",
+   "Madeira"
+  ]
+ },
+ "fontsLoaded": [
+  "SL Twklausanne 400",
+  "SL Twklausanne 200",
+  "SL Twklausanne 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 8094,
+ "mobilePageHeight": 10483,
+ "mobileOverflowX": false
+}

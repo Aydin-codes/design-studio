@@ -1,0 +1,125 @@
+{
+ "id": "s1086",
+ "url": "https://www.index-space.org",
+ "capturedAt": "2026-12-11T05:51:25.091Z",
+ "finalUrl": "https://www.index-space.org/",
+ "tokens": {
+  "title": "Index Space",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    85
+   ],
+   [
+    "rgba(0, 0, 0, 0.6)",
+    29
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(0, 0, 0, 0.05)",
+    42
+   ],
+   [
+    "rgb(255, 255, 255)",
+    19
+   ],
+   [
+    "rgb(0, 0, 0)",
+    5
+   ],
+   [
+    "rgb(158, 230, 196)",
+    5
+   ],
+   [
+    "rgb(255, 255, 165)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "kmrWaldenburg 400",
+    113
+   ],
+   [
+    "kmrWaldenburg 500",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    78
+   ],
+   [
+    "20px",
+    17
+   ],
+   [
+    "13px",
+    9
+   ],
+   [
+    "32px",
+    6
+   ],
+   [
+    "24px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    8
+   ],
+   [
+    "5px",
+    6
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Index Space",
+  "lang": "en",
+  "description": "Index is a mixed-use community center for non-conforming ideas and methods of creative exchange",
+  "h1": [
+   "Index NYC is a shared studio, event space, and community center in downtown NYC."
+  ],
+  "nav": [
+   "Index",
+   "Coworking",
+   "Courses",
+   "About",
+   "Nodes",
+   "Resources",
+   "Programming",
+   "Host",
+   "Join",
+   "Coworking",
+   "Courses",
+   "About",
+   "Nodes",
+   "Resources"
+  ]
+ },
+ "fontsLoaded": [
+  "kmrWaldenburg 400",
+  "kmrWaldenburg 500",
+  "kmrWaldenburg Fallback normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 6009,
+ "mobilePageHeight": 6930,
+ "mobileOverflowX": false
+}

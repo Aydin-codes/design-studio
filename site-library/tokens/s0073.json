@@ -1,0 +1,130 @@
+{
+ "id": "s0073",
+ "url": "https://www.isidor.ai",
+ "capturedAt": "2026-12-11T05:26:52.465Z",
+ "finalUrl": "https://www.isidor.ai/",
+ "tokens": {
+  "title": "Isidor | Frontier Enterprise AI",
+  "body": "rgb(1, 1, 1)",
+  "cssVars": {
+   "--font-from": "16",
+   "--font-to": "20",
+   "--vw-from": "calc(1920 / 100)",
+   "--vw-to": "calc(2640 / 100)",
+   "--coefficient": "calc((var(--font-to) - var(--font-from)) / (var(--vw-to) - var(--vw-from)))",
+   "--base": "calc((var(--font-from) - var(--vw-from) * var(--coefficient)) / 16)"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    42
+   ],
+   [
+    "rgba(255, 255, 255, 0.8)",
+    15
+   ],
+   [
+    "rgba(255, 255, 255, 0.62)",
+    8
+   ],
+   [
+    "rgb(0, 85, 223)",
+    5
+   ],
+   [
+    "rgba(255, 255, 255, 0.5)",
+    4
+   ],
+   [
+    "rgb(9, 67, 160)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(1, 1, 1)",
+    18
+   ],
+   [
+    "rgb(53, 53, 53)",
+    9
+   ],
+   [
+    "rgb(9, 67, 160)",
+    4
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgba(1, 1, 1, 0.3)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Aspekta 400 400",
+    44
+   ],
+   [
+    "Pp Supply Mono Center 400",
+    31
+   ]
+  ],
+  "fontSizes": [
+   [
+    "11.6667px",
+    27
+   ],
+   [
+    "13.3333px",
+    16
+   ],
+   [
+    "31.6667px",
+    13
+   ],
+   [
+    "40px",
+    11
+   ],
+   [
+    "15px",
+    5
+   ],
+   [
+    "20px",
+    3
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Isidor | Frontier Enterprise AI",
+  "lang": "en",
+  "description": "Isidor is an applied research and product company developing secure, vertically-integrated pipelines for Enterprise AI.",
+  "h1": [
+   "Frontier Enterprise AI\nIsidor develops secure, vertically-integrated pipelines for enterprise data"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Aspekta 400 400",
+  "Pp Supply Mono Center 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 2,
+  "video": 2,
+  "libs": [
+   "gsap",
+   "ScrollTrigger"
+  ]
+ },
+ "pageHeight": 4722,
+ "mobilePageHeight": 5227,
+ "mobileOverflowX": false
+}

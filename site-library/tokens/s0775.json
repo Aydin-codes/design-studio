@@ -1,0 +1,329 @@
+{
+ "id": "s0775",
+ "url": "https://www.palmer-dinnerware.com",
+ "capturedAt": "2026-12-11T05:44:04.264Z",
+ "finalUrl": "https://www.palmer-dinnerware.com/",
+ "tokens": {
+  "title": "Palmer - Explore Palmer's Dinnerware Collections",
+  "body": "rgb(245, 246, 238)",
+  "cssVars": {
+   "--_theme---color--background": "var(--swatch--light)",
+   "--_theme---color--body-text": "var(--swatch--dark)",
+   "--_theme---color--heading": "var(--swatch--dark)",
+   "--text-size--regular<deleted|variable-ab42a22f-2f14-5509-9418-fb33eaa20dd5>": "1em",
+   "--padding-global--desktop": "1.25em",
+   "--padding-global--tablet": "1em",
+   "--spacing--desktop-96px": "6em",
+   "--spacing--tablet-96px": "3.5em",
+   "--spacing--mobile-96px": "3em",
+   "--spacing--desktop-128px": "8em",
+   "--spacing--tablet-128px": "4em",
+   "--spacing--mobile-128px": "3.5em",
+   "--spacing--desktop-160px": "10em",
+   "--spacing--tablet-160px": "5em",
+   "--spacing--mobile-160px": "3.75em",
+   "--spacing--desktop-224px": "14em",
+   "--spacing--tablet-224px": "8em",
+   "--spacing--mobile-224px": "4.5em",
+   "--spacing--desktop-320px": "20em",
+   "--spacing--tablet-320px": "12em",
+   "--spacing--mobile-320px": "6em",
+   "--spacing--desktop-256px": "16em",
+   "--spacing--tablet-256px": "10em",
+   "--spacing--mobile-256px": "5em",
+   "--spacing--desktop-192px": "12em",
+   "--spacing--tablet-192px": "6em",
+   "--spacing--mobile-192px": "4em",
+   "--spacing--desktop-88px": "5.5em",
+   "--spacing--tablet-88px": "3em",
+   "--spacing--mobile-88px": "3em",
+   "--spacing--desktop-80px": "5em",
+   "--spacing--tablet-80px": "3em",
+   "--spacing--mobile-80px": "3em",
+   "--spacing--desktop-72px": "4.5em",
+   "--spacing--tablet-72px": "3em",
+   "--spacing--mobile-72px": "2.5em",
+   "--spacing--desktop-64px": "4em",
+   "--spacing--tablet-64px": "3em",
+   "--spacing--mobile-64px": "2em",
+   "--spacing--desktop-56px": "3.5em",
+   "--spacing--tablet-56px": "2.75em",
+   "--spacing--mobile-56px": "1.75em",
+   "--spacing--desktop-48px": "3em",
+   "--spacing--tablet-48px": "2.5em",
+   "--spacing--mobile-48px": "1.5em",
+   "--spacing--desktop-40px": "2.5em",
+   "--spacing--tablet-40px": "2em",
+   "--spacing--mobile-40px": "1.375em",
+   "--spacing--desktop-32px": "2em",
+   "--spacing--tablet-32px": "1.5em",
+   "--spacing--mobile-32px": "1.25em",
+   "--spacing--desktop-24px": "1.5em",
+   "--spacing--tablet-24px": "1.25em",
+   "--spacing--mobile-24px": "1.125em",
+   "--spacing--desktop-16px": "1em",
+   "--spacing--desktop-12px": ".75em",
+   "--spacing--desktop-8px": ".5em",
+   "--spacing--desktop-4px": ".25em",
+   "--spacing--desktop-2px": ".125em",
+   "--grid--gap-desktop": "2em",
+   "--grid--gap-tablet": "1.5em",
+   "--grid--gap-mobile": "1em",
+   "--element-button--gap<deleted|variable-0282ece1-564b-3134-a176-8a733f25aca8>": "1em",
+   "--swatch--dark": "#222",
+   "--swatch--gunmetal<deleted|variable-7aae26b0-9412-ed86-55f6-0d55abbd998f>": "#31383b",
+   "--swatch--grey": "#a1a19c",
+   "--swatch--eccentric-blue": "#bbc1c8",
+   "--swatch--light": "#f5f6ee",
+   "--swatch--loam-green": "#506157",
+   "--element-button--height<deleted|variable-d0d4f496-fb53-f8c5-27d6-19ba5c3f0b43>": "3rem",
+   "--element-button--radius-desktop<deleted|variable-f8d99249-c057-b20e-d4ea-c9ff0273add7>": ".5em",
+   "--element-button--radius-tablet<deleted|variable-5e60258f-bfd2-096e-5216-491e715da2a6>": ".25em",
+   "--element-button--radius-mobile<deleted|variable-3defd336-edc9-0654-9420-78e55b6eb313>": ".5em",
+   "--element-card--card-tablet<deleted|variable-8802b6d5-a8b9-c5b5-b6e7-ea525c156394>": "1.25em",
+   "--element-card--radius-mobile<deleted|variable-853e8ebc-2621-fa73-dacc-84aa8de9e8de>": "1em",
+   "--color-mode-default--background-transparent<deleted|variable-8a828534-93a1-419c-aaf6-274fb4d2cc93>": "var(--swatch--transparent-white)",
+   "--_theme---color--button-outline": "var(--swatch--dark)",
+   "--element-card--padding-tablet<deleted|variable-c28b41a6-a697-24b0-1cb7-c9d16b5f21d9>": "1em",
+   "--element-card--padding-mobile<deleted|variable-27437fc3-c1c5-926b-2762-44eab12995d9>": "1em",
+   "--color-mode-default--bp-card-bg<deleted|variable-4ed1ea21-6547-af99-3c69-f02950a385c2>": "var(--color-mode-default--bp-label-bg\\<deleted\\|variable-fd68ec54-23b7-4749-ebbb-80c097cd5cd4\\>)",
+   "--blueprint--gap": "1em",
+   "--blueprint--label-height": "3em",
+   "--element-label--radius-desktop<deleted|variable-7588adac-4063-43b9-b2c0-e98e068d41bb>": ".25em",
+   "--color-mode-default--bp-label-bg<deleted|variable-fd68ec54-23b7-4749-ebbb-80c097cd5cd4>": "var(--swatch--dark)",
+   "--typography--support-style<deleted|variable-164e4023-cfcf-c88c-30cd-e9cd01bde5ba>": "system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,Oxygen,Ubuntu,Cantarell,\"Fira Sans\",\"Droid Sans\",\"Helvetica Neue\",sans-serif",
+   "--blueprint--label-text-size": ".875em",
+   "--element-label--radius-tablet<deleted|variable-32c37fc7-7a2d-27cf-3450-597acbf4740b>": ".25em",
+   "--element-label--radius-mobile<deleted|variable-50db59c2-591f-ccbd-8db7-883048e9293b>": ".25em",
+   "--element-border--regular<deleted|variable-8015d590-9b6a-d5c6-03d9-d0ec4248d695>": "1px",
+   "--element-field--text-size<deleted|variable-bb6b4bc2-df1d-cb98-174b-12f265efaa7b>": "1em",
+   "--element-field--checkmarks<deleted|variable-c789989a-753e-68f7-2ece-c4da18b2a223>": ".875em",
+   "--element-field--label-text-size<deleted|variable-1935e2cc-7076-60f9-b096-049805c979b3>": ".875em",
+   "--element-label--gap<deleted|variable-8142a8e4-aa6a-fab1-8d32-88edc71fc83d>": ".5em",
+   "--color-mode-default--active-state<deleted|variable-43f921cb-bd7a-3666-9ac5-0f1d734b1a8f>": "var(--swatch--loam-green)",
+   "--color-mode-default--button-bg<deleted|variable-09c6d403-c69d-6535-5389-2450cdc1de75>": "transparent",
+   "--typography--eyebrow-style<deleted|variable-be8b669d-5c5b-2309-f3c7-39288f8f5c10>": "Georgia,Times,\"Times New Roman\",serif",
+   "--element-field--padding<deleted|variable-04151b8e-2d25-fe18-4d6f-ee1c48ad3804>": "1em",
+   "--element-field--text-area-padding<deleted|variable-fef68998-fe96-422c-105c-91c0def0d39f>": ".75em",
+   "--element-field--text-area-height<deleted|variable-fe010bcc-7d76-b7d5-6e12-278725850868>": "12em",
+   "--_theme---color-mode-green--body-text<deleted|variable-c5fff99a-9c05-9a85-8b33-a73a35c2f91c>": "var(--swatch--light)",
+   "--text-size--large<deleted|variable-cab2c45c-3573-f35b-133e-e0b601b84eb3>": "2em",
+   "--_theme---color--menu-background": "var(--swatch--dark)",
+   "--_theme---color--menu-text": "var(--swatch--light)",
+   "--_theme---color--border": "var(--swatch--grey)",
+   "--_theme---color--cursor-select-bg": "var(--swatch--dark)",
+   "--_theme---color--cursor-select-text": "var(--swatch--light)",
+   "--_theme---color--button-text": "var(--swatch--dark)",
+   "--padding-global--mobile": "1rem",
+   "--spacing--desktop-112px": "0px",
+   "--spacing--desktop-104px": "0px",
+   "--spacing--tablet-112px": "0px",
+   "--spacing--tablet-104px": "0px",
+   "--spacing--tablet-16px": "1em",
+   "--spacing--tablet-12px": ".75em",
+   "--spacing--tablet-8px": ".5em",
+   "--spacing--tablet-4px": ".25em",
+   "--spacing--tablet-2px": ".125em",
+   "--spacing--mobile-112px": "0px",
+   "--spacing--mobile-104px": "0px",
+   "--spacing--mobile-16px": "1em",
+   "--spacing--mobile-12px": ".75em",
+   "--spacing--mobile-8px": ".5em",
+   "--spacing--mobile-4px": ".25em",
+   "--spacing--mobile-2px": ".125em",
+   "--swatch--eccentric-brown": "#382317",
+   "--swatch--transparent-white": "#eef0f200",
+   "--swatch--transparent-black": "#171c1c00",
+   "--size-unit": "16",
+   "--size-container-ideal": "1920",
+   "--size-container-min": "1280px",
+   "--size-container-max": "1920px",
+   "--size-container": "clamp(var(--size-container-min), 100vw, var(--size-container-max))",
+   "--size-font": "calc(var(--size-container) / (var(--size-container-ideal) / var(--size-unit)))"
+  },
+  "textColors": [
+   [
+    "rgb(245, 246, 238)",
+    330
+   ],
+   [
+    "rgb(34, 34, 34)",
+    204
+   ],
+   [
+    "rgb(36, 36, 36)",
+    70
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(34, 34, 34)",
+    47
+   ],
+   [
+    "rgb(245, 246, 238)",
+    15
+   ],
+   [
+    "rgb(249, 250, 251)",
+    11
+   ],
+   [
+    "rgb(255, 255, 255)",
+    10
+   ],
+   [
+    "rgb(0, 0, 0)",
+    3
+   ],
+   [
+    "rgb(170, 0, 97)",
+    2
+   ],
+   [
+    "rgb(204, 204, 204)",
+    2
+   ],
+   [
+    "rgb(224, 225, 218)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "TWK Lausanne 500",
+    375
+   ],
+   [
+    "TWK Lausanne 300",
+    135
+   ],
+   [
+    "Arial 700",
+    45
+   ],
+   [
+    "TWK Lausanne 400",
+    24
+   ],
+   [
+    "Arial 400",
+    24
+   ],
+   [
+    "Arial 300",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    397
+   ],
+   [
+    "18px",
+    78
+   ],
+   [
+    "14px",
+    73
+   ],
+   [
+    "120px",
+    34
+   ],
+   [
+    "13.5px",
+    24
+   ],
+   [
+    "10.5px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "3px",
+    47
+   ],
+   [
+    "100px",
+    25
+   ],
+   [
+    "9px",
+    21
+   ],
+   [
+    "4px",
+    14
+   ],
+   [
+    "9999px",
+    6
+   ],
+   [
+    "8px",
+    4
+   ],
+   [
+    "24px",
+    3
+   ],
+   [
+    "10px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.05) 0px 1px 2px 0px",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.1) 0px 4px 6px -4px",
+    1
+   ],
+   [
+    "rgb(255, 255, 255) 0px -20px 20px 8px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Palmer - Explore Palmer's Dinnerware Collections",
+  "lang": "en",
+  "description": "Indulge your senses with Palmer's exquisite dinnerware collection. Designed to elevate every dining experience, our rich colors and textured finishes turn meals into celebrations. From Michelin-starred chefs to passionate home cooks, anticipate the finest seasonings with every dish. Taste with your eyes and savor the anticipation.",
+  "h1": [
+   "Explore Palmerdinnerware collections"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "TWK Lausanne 300",
+  "TWK Lausanne 500",
+  "TWK Lausanne 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": [
+   "gsap",
+   "Lenis",
+   "ScrollTrigger"
+  ]
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

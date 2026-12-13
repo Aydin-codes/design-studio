@@ -1,0 +1,125 @@
+{
+ "id": "s0621",
+ "url": "https://www.superhibasicincome.com",
+ "capturedAt": "2026-12-11T05:40:33.480Z",
+ "finalUrl": "https://www.superhibasicincome.com/",
+ "tokens": {
+  "title": "SuperHi Basic Income – Applications now closed",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--base-color": "#ffffff",
+   "--accent-color": "#2727e6",
+   "--hover-color": "#9de6fa",
+   "--button-text-color": "white",
+   "--form-bg-color": "white",
+   "--padding-gap": "16px",
+   "--button-padding": "48px"
+  },
+  "textColors": [
+   [
+    "rgb(39, 39, 230)",
+    201
+   ],
+   [
+    "rgb(255, 255, 255)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(39, 39, 230)",
+    2
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Basis 400",
+    82
+   ],
+   [
+    "Basis 700",
+    61
+   ],
+   [
+    "Basis 500",
+    52
+   ],
+   [
+    "DDC 400",
+    10
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    120
+   ],
+   [
+    "21px",
+    41
+   ],
+   [
+    "32px",
+    20
+   ],
+   [
+    "24px",
+    15
+   ],
+   [
+    "14px",
+    7
+   ],
+   [
+    "48px",
+    1
+   ],
+   [
+    "13px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "50px",
+    7
+   ],
+   [
+    "50%",
+    4
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "SuperHi Basic Income – Applications now closed",
+  "lang": "",
+  "description": "An experiment to give creative people $1,000 a month for six months to see if a financial buffer accelerates their career.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "DDC normal",
+  "Basis normal",
+  "Basis 500",
+  "Basis 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 7,
+  "canvas": 4,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 7080,
+ "mobilePageHeight": 10586,
+ "mobileOverflowX": false
+}

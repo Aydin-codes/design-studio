@@ -1,0 +1,236 @@
+{
+ "id": "s0940",
+ "url": "https://myplastic.app",
+ "capturedAt": "2026-12-11T05:48:05.212Z",
+ "finalUrl": "https://myplastic.app/",
+ "tokens": {
+  "title": "Plastic — Vinyl Record & CD Collection App",
+  "body": "rgb(245, 245, 245)",
+  "cssVars": {
+   "--bg": "#f5f5f5",
+   "--ink": "#090d0e",
+   "--accent": "#ce3300",
+   "--muted": "#4d4d4d",
+   "--dark-bg": "#090d0e",
+   "--on-dark": "#f5f5f5",
+   "--font": "\"Archivo\", ui-sans-serif, system-ui, -apple-system, \"Helvetica Neue\", sans-serif",
+   "--display-size": "clamp(46px, 2.8vw + 34px, 76px)",
+   "--h1-size": "clamp(40px, 1.9vw + 32px, 60px)",
+   "--h2-size": "clamp(32px, 1.3vw + 27px, 46px)",
+   "--h3-size": "clamp(21px, 0.3vw + 20px, 24px)",
+   "--body1-size": "clamp(15px, 0.2vw + 14px, 17px)",
+   "--body2-size": "14px"
+  },
+  "textColors": [
+   [
+    "rgb(9, 13, 14)",
+    43
+   ],
+   [
+    "rgba(0, 0, 0, 0.6)",
+    17
+   ],
+   [
+    "rgb(77, 77, 77)",
+    16
+   ],
+   [
+    "rgb(255, 255, 255)",
+    15
+   ],
+   [
+    "rgb(245, 245, 245)",
+    9
+   ],
+   [
+    "rgba(0, 0, 0, 0.55)",
+    9
+   ],
+   [
+    "rgb(206, 51, 0)",
+    5
+   ],
+   [
+    "rgb(18, 18, 13)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(216, 220, 221)",
+    8
+   ],
+   [
+    "rgb(42, 47, 49)",
+    6
+   ],
+   [
+    "rgb(213, 213, 213)",
+    5
+   ],
+   [
+    "rgb(255, 106, 0)",
+    4
+   ],
+   [
+    "rgb(232, 62, 140)",
+    4
+   ],
+   [
+    "rgb(45, 127, 249)",
+    4
+   ],
+   [
+    "rgb(18, 181, 166)",
+    4
+   ],
+   [
+    "rgb(43, 178, 76)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "Archivo 400",
+    67
+   ],
+   [
+    "Archivo 600",
+    34
+   ],
+   [
+    "Archivo 500",
+    9
+   ],
+   [
+    "Archivo 700",
+    8
+   ]
+  ],
+  "fontSizes": [
+   [
+    "11px",
+    26
+   ],
+   [
+    "14px",
+    24
+   ],
+   [
+    "16.88px",
+    15
+   ],
+   [
+    "24px",
+    14
+   ],
+   [
+    "12px",
+    10
+   ],
+   [
+    "69.1891px",
+    6
+   ],
+   [
+    "172.973px",
+    5
+   ],
+   [
+    "15px",
+    4
+   ],
+   [
+    "59.36px",
+    3
+   ],
+   [
+    "74.32px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    36
+   ],
+   [
+    "1px",
+    24
+   ],
+   [
+    "8px",
+    6
+   ],
+   [
+    "16px",
+    5
+   ],
+   [
+    "24px",
+    2
+   ],
+   [
+    "999px",
+    2
+   ],
+   [
+    "4px",
+    1
+   ],
+   [
+    "10px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.25) -2px 0px 2px 0px",
+    10
+   ],
+   [
+    "rgba(0, 0, 0, 0.3) 1px 1px 2px 0px",
+    8
+   ],
+   [
+    "rgba(0, 0, 0, 0.35) 0px 25px 50px -12px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 8px 18px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.25) 0px 25px 50px -12px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://myplastic.app/assets/fonts/archivo-latin.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Plastic — Vinyl Record & CD Collection App",
+  "lang": "en",
+  "description": "Plastic puts your vinyl and CD collection in your pocket and gives you a free public page to share your shelf. On the App Store and Google Play.",
+  "h1": [
+   "Your Vinyl & CD\nshelf in a pocket"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Archivo 400 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 12,
+  "canvas": 0,
+  "video": 6,
+  "libs": [
+   "gsap",
+   "ScrollTrigger"
+  ]
+ },
+ "pageHeight": 12220,
+ "mobilePageHeight": 10932,
+ "mobileOverflowX": false
+}

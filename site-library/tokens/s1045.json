@@ -1,0 +1,174 @@
+{
+ "id": "s1045",
+ "url": "https://www.harris.dk",
+ "capturedAt": "2026-12-11T05:50:25.173Z",
+ "finalUrl": "https://www.harris.dk/",
+ "tokens": {
+  "title": "Harris",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--mt-lg": "80px",
+   "--mb-lg": "40px",
+   "--my-lg": "calc(var(--mt-lg) + var(--mb-lg))",
+   "--mt-tablet": "80px",
+   "--black": "#000",
+   "--white": "#fff",
+   "--error": "#df5e3c",
+   "--gray": "#dadada",
+   "--darkgray": "#000000b2",
+   "--midgray": "#818180",
+   "--pink": "#f2a4b7",
+   "--turquoise": "#4cb1a9",
+   "--yellow": "#f2b439",
+   "--navy": "#221749",
+   "--mainFont": "\"Gramatika-Regular\",Helvetica,Arial,sans-serif",
+   "--secondaryFont": "\"Switzer-Regular\",Helvetica,Arial,sans-serif",
+   "--secondaryFont600": "\"Switzer-Semibold\",Helvetica,Arial,sans-serif"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    33
+   ],
+   [
+    "rgb(0, 0, 0)",
+    24
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    13
+   ],
+   [
+    "rgb(255, 255, 255)",
+    7
+   ],
+   [
+    "rgba(0, 0, 0, 0.4)",
+    5
+   ],
+   [
+    "rgb(218, 218, 218)",
+    2
+   ],
+   [
+    "rgb(242, 164, 183)",
+    1
+   ],
+   [
+    "rgb(242, 180, 57)",
+    1
+   ],
+   [
+    "rgb(76, 177, 169)",
+    1
+   ],
+   [
+    "rgb(34, 23, 73)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Switzer-Regular 400",
+    37
+   ],
+   [
+    "Gramatika-Regular 400",
+    20
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    26
+   ],
+   [
+    "16px",
+    16
+   ],
+   [
+    "50px",
+    6
+   ],
+   [
+    "11px",
+    3
+   ],
+   [
+    "40px",
+    2
+   ],
+   [
+    "28px",
+    2
+   ],
+   [
+    "12px",
+    1
+   ],
+   [
+    "44px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    3
+   ],
+   [
+    "6px 0px 0px",
+    1
+   ],
+   [
+    "0px 6px 0px 0px",
+    1
+   ],
+   [
+    "0px 0px 0px 6px",
+    1
+   ],
+   [
+    "0px 0px 6px",
+    1
+   ],
+   [
+    "10px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Harris",
+  "lang": "",
+  "description": "Et rum, der er sit eget. Det får du altid når du vælger tegl. Så er det op til dig, om det skal være markant, underspillet eller noget helt tredje. Bare spørg efter det, du ikke ser i kataloget.",
+  "h1": [],
+  "nav": [
+   "Katalog",
+   "Proces",
+   "Referencer",
+   "Omverden",
+   "Katalog",
+   "Proces",
+   "Referencer",
+   "Omverden"
+  ]
+ },
+ "fontsLoaded": [
+  "Gramatika-Regular 400",
+  "Switzer-Regular 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 1688,
+ "mobileOverflowX": false
+}

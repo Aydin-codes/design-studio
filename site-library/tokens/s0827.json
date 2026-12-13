@@ -1,0 +1,162 @@
+{
+ "id": "s0827",
+ "url": "https://www.clueperfumery.com",
+ "capturedAt": "2026-12-11T05:45:27.281Z",
+ "finalUrl": "https://www.clueperfumery.com/",
+ "tokens": {
+  "title": "Clue Perfumery",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--color-black": "#131313",
+   "--color-off-white": "#f1f2eb",
+   "--color-white": "#fff",
+   "--mobile-menu-height": "calc(var(--vh) - 85px)",
+   "--swiper-theme-color": "#007aff"
+  },
+  "textColors": [
+   [
+    "rgb(19, 19, 19)",
+    102
+   ],
+   [
+    "rgb(241, 242, 235)",
+    16
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "",
+    2
+   ],
+   [
+    "rgba(241, 242, 235, 0.4)",
+    1
+   ],
+   [
+    "rgb(19, 19, 19)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "ABC Diatype 500",
+    63
+   ],
+   [
+    "Signifier 400",
+    32
+   ],
+   [
+    "ABC Diatype 400",
+    25
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    61
+   ],
+   [
+    "16px",
+    26
+   ],
+   [
+    "20px",
+    22
+   ],
+   [
+    "64px",
+    2
+   ],
+   [
+    "96px",
+    2
+   ],
+   [
+    "48px",
+    2
+   ],
+   [
+    "12px",
+    2
+   ],
+   [
+    "18px",
+    2
+   ],
+   [
+    "128px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "0.6px",
+    33
+   ],
+   [
+    "6px",
+    14
+   ],
+   [
+    "8px",
+    11
+   ],
+   [
+    "100%",
+    3
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "12px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    2
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Clue Perfumery",
+  "lang": "en",
+  "description": "A new perfumery finding delight in unexpected sources.",
+  "h1": [],
+  "nav": [
+   "Shop",
+   "Visit",
+   "Stockists",
+   "Clue Perfumery",
+   "Info",
+   "Email",
+   "Instagram",
+   "Email",
+   "Instagram"
+  ]
+ },
+ "fontsLoaded": [
+  "ABC Diatype normal",
+  "ABC Diatype 500",
+  "Signifier 300",
+  "eleganseSNFont normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 5,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 15070,
+ "mobilePageHeight": 16111,
+ "mobileOverflowX": false
+}

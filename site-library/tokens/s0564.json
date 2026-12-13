@@ -1,0 +1,339 @@
+{
+ "id": "s0564",
+ "url": "http://infernino.com",
+ "capturedAt": "2026-12-11T05:39:31.654Z",
+ "finalUrl": "https://infernino.com/",
+ "tokens": {
+  "title": "Inferniño Apartments | Holiday Rentals in Santiago de Compostela",
+  "body": "rgb(236, 236, 236)",
+  "cssVars": {
+   "--wp--preset--aspect-ratio--square": "1",
+   "--wp--preset--aspect-ratio--4-3": "4/3",
+   "--wp--preset--aspect-ratio--3-4": "3/4",
+   "--wp--preset--aspect-ratio--3-2": "3/2",
+   "--wp--preset--aspect-ratio--2-3": "2/3",
+   "--wp--preset--aspect-ratio--16-9": "16/9",
+   "--wp--preset--aspect-ratio--9-16": "9/16",
+   "--wp--preset--color--black": "#000000",
+   "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+   "--wp--preset--color--white": "#ffffff",
+   "--wp--preset--color--pale-pink": "#f78da7",
+   "--wp--preset--color--vivid-red": "#cf2e2e",
+   "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+   "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+   "--wp--preset--color--light-green-cyan": "#7bdcb5",
+   "--wp--preset--color--vivid-green-cyan": "#00d084",
+   "--wp--preset--color--pale-cyan-blue": "#8ed1fc",
+   "--wp--preset--color--vivid-cyan-blue": "#0693e3",
+   "--wp--preset--color--vivid-purple": "#9b51e0",
+   "--wp--preset--color--neve-link-color": "var(--nv-primary-accent)",
+   "--wp--preset--color--neve-link-hover-color": "var(--nv-secondary-accent)",
+   "--wp--preset--color--nv-site-bg": "var(--nv-site-bg)",
+   "--wp--preset--color--nv-light-bg": "var(--nv-light-bg)",
+   "--wp--preset--color--nv-dark-bg": "var(--nv-dark-bg)",
+   "--wp--preset--color--neve-text-color": "var(--nv-text-color)",
+   "--wp--preset--color--nv-text-dark-bg": "var(--nv-text-dark-bg)",
+   "--wp--preset--color--nv-c-1": "var(--nv-c-1)",
+   "--wp--preset--color--nv-c-2": "var(--nv-c-2)",
+   "--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple": "linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%)",
+   "--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan": "linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%)",
+   "--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange": "linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%)",
+   "--wp--preset--gradient--luminous-vivid-orange-to-vivid-red": "linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%)",
+   "--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray": "linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%)",
+   "--wp--preset--gradient--cool-to-warm-spectrum": "linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%)",
+   "--wp--preset--gradient--blush-light-purple": "linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%)",
+   "--wp--preset--gradient--blush-bordeaux": "linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%)",
+   "--wp--preset--gradient--luminous-dusk": "linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%)",
+   "--wp--preset--gradient--pale-ocean": "linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%)",
+   "--wp--preset--gradient--electric-grass": "linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%)",
+   "--wp--preset--gradient--midnight": "linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%)",
+   "--wp--preset--font-size--small": "13px",
+   "--wp--preset--font-size--medium": "20px",
+   "--wp--preset--font-size--large": "36px",
+   "--wp--preset--font-size--x-large": "42px",
+   "--wp--preset--text-shadow--light": "0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3)",
+   "--wp--preset--text-shadow--strong": "0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5)",
+   "--wp--preset--spacing--20": "0.44rem",
+   "--wp--preset--spacing--30": "0.67rem",
+   "--wp--preset--spacing--40": "1rem",
+   "--wp--preset--spacing--50": "1.5rem",
+   "--wp--preset--spacing--60": "2.25rem",
+   "--wp--preset--spacing--70": "3.38rem",
+   "--wp--preset--spacing--80": "5.06rem",
+   "--wp--preset--shadow--natural": "6px 6px 9px rgba(0, 0, 0, 0.2)",
+   "--wp--preset--shadow--deep": "12px 12px 50px rgba(0, 0, 0, 0.4)",
+   "--wp--preset--shadow--sharp": "6px 6px 0px rgba(0, 0, 0, 0.2)",
+   "--wp--preset--shadow--outlined": "6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0)",
+   "--wp--preset--shadow--crisp": "6px 6px 0px rgb(0, 0, 0)",
+   "--page-title-display": "block",
+   "--swiper-theme-color": "#007aff",
+   "--swiper-navigation-size": "44px",
+   "--container": "748px",
+   "--postwidth": "100%",
+   "--primarybtnbg": "var(--nv-primary-accent)",
+   "--primarybtnhoverbg": "var(--nv-primary-accent)",
+   "--primarybtncolor": "#fff",
+   "--secondarybtncolor": "var(--nv-primary-accent)",
+   "--primarybtnhovercolor": "#fff",
+   "--secondarybtnhovercolor": "var(--nv-primary-accent)",
+   "--primarybtnborderradius": "3px",
+   "--secondarybtnborderradius": "3px",
+   "--secondarybtnborderwidth": "3px",
+   "--btnpadding": "13px 15px",
+   "--primarybtnpadding": "13px 15px",
+   "--secondarybtnpadding": "calc(13px - 3px) calc(15px - 3px)",
+   "--bodyfontfamily": "Lato",
+   "--bodyfontsize": "15px",
+   "--bodylineheight": "1.6em",
+   "--bodyletterspacing": "0px",
+   "--bodyfontweight": "400",
+   "--bodytexttransform": "none",
+   "--h1fontsize": "36px",
+   "--h1fontweight": "700",
+   "--h1lineheight": "1.2",
+   "--h1letterspacing": "0px",
+   "--h1texttransform": "none",
+   "--h2fontsize": "28px",
+   "--h2fontweight": "700",
+   "--h2lineheight": "1.3",
+   "--h2letterspacing": "0px",
+   "--h2texttransform": "none",
+   "--h3fontsize": "24px",
+   "--h3fontweight": "700",
+   "--h3lineheight": "1.4",
+   "--h3letterspacing": "0px",
+   "--h3texttransform": "none",
+   "--h4fontsize": "20px",
+   "--h4fontweight": "700",
+   "--h4lineheight": "1.6",
+   "--h4letterspacing": "0px",
+   "--h4texttransform": "none",
+   "--h5fontsize": "16px",
+   "--h5fontweight": "700",
+   "--h5lineheight": "1.6",
+   "--h5letterspacing": "0px",
+   "--h5texttransform": "none",
+   "--h6fontsize": "14px",
+   "--h6fontweight": "700",
+   "--h6lineheight": "1.6",
+   "--h6letterspacing": "0px",
+   "--h6texttransform": "none",
+   "--formfieldborderwidth": "2px",
+   "--formfieldborderradius": "3px",
+   "--formfieldbgcolor": "var(--nv-site-bg)",
+   "--formfieldbordercolor": "#dddddd",
+   "--formfieldcolor": "var(--nv-text-color)",
+   "--formfieldpadding": "10px 12px",
+   "--nv-primary-accent": "#a69b8f",
+   "--nv-secondary-accent": "#a69b8f",
+   "--nv-site-bg": "#ececec",
+   "--nv-light-bg": "#f4f5f7",
+   "--nv-dark-bg": "#121212",
+   "--nv-text-color": "#272626",
+   "--nv-text-dark-bg": "#ffffff",
+   "--nv-c-1": "#9463ae",
+   "--nv-c-2": "#be574b",
+   "--nv-fallback-ff": "Arial, Helvetica, sans-serif",
+   "--e-global-color-nvprimaryaccent": "#a69b8f",
+   "--e-global-color-nvsecondaryaccent": "#a69b8f",
+   "--e-global-color-nvsitebg": "#ececec",
+   "--e-global-color-nvlightbg": "#f4f5f7",
+   "--e-global-color-nvdarkbg": "#121212",
+   "--e-global-color-nvtextcolor": "#272626",
+   "--e-global-color-nvtextdarkbg": "#ffffff",
+   "--e-global-color-nvc1": "#9463ae",
+   "--e-global-color-nvc2": "#be574b"
+  },
+  "textColors": [
+   [
+    "rgb(12, 12, 12)",
+    46
+   ],
+   [
+    "rgb(0, 0, 0)",
+    39
+   ],
+   [
+    "rgb(255, 255, 255)",
+    19
+   ],
+   [
+    "rgb(39, 38, 38)",
+    9
+   ],
+   [
+    "rgb(166, 155, 143)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(0, 0, 0, 0.75)",
+    24
+   ],
+   [
+    "rgb(0, 0, 0)",
+    6
+   ],
+   [
+    "rgb(166, 155, 143)",
+    4
+   ],
+   [
+    "rgb(236, 236, 236)",
+    3
+   ],
+   [
+    "rgba(12, 12, 12, 0)",
+    2
+   ],
+   [
+    "rgb(12, 12, 12)",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.66)",
+    2
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Domaine 400",
+    56
+   ],
+   [
+    "Domaine 700",
+    22
+   ],
+   [
+    "Lato 400",
+    21
+   ],
+   [
+    "Domaine 600",
+    16
+   ]
+  ],
+  "fontSizes": [
+   [
+    "40px",
+    22
+   ],
+   [
+    "18px",
+    19
+   ],
+   [
+    "32px",
+    15
+   ],
+   [
+    "24px",
+    10
+   ],
+   [
+    "20px",
+    9
+   ],
+   [
+    "22px",
+    8
+   ],
+   [
+    "23px",
+    7
+   ],
+   [
+    "60px",
+    6
+   ],
+   [
+    "36px",
+    6
+   ],
+   [
+    "50px",
+    5
+   ]
+  ],
+  "radii": [
+   [
+    "50% 50% 0% 0%",
+    3
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://infernino.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/v4-shims.min.css?ver=1.1.1654536064",
+   "https://infernino.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/all.min.css?ver=1.1.1654536064",
+   "https://infernino.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/font-awesome.min.css?ver=1.1.1654536064",
+   "https://infernino.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/brands.css?ver=1.1.1654536064",
+   "https://infernino.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/fontawesome.css?ver=1.1.1654536064",
+   "https://infernino.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/solid.css?ver=1.1.1654536064",
+   "https://fonts.googleapis.com/css?family=Lato%3A400%2C700%2C500&display=swap&ver=4.0.1",
+   "https://fonts.googleapis.com/css?family=Roboto:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic%7CRoboto+Slab:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic%7CLato:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=auto&ver=7.2",
+   "https://infernino.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/fontawesome.min.css?ver=1.1.1654536064",
+   "https://infernino.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/solid.min.css?ver=1.1.1654536064",
+   "https://fonts.gstatic.com/"
+  ]
+ },
+ "meta": {
+  "title": "Inferniño Apartments | Holiday Rentals in Santiago de Compostela",
+  "lang": "en-GB",
+  "description": "Are you looking for holiday apartments in Santiago de Compostela? Inferniño has the best location and best views of the Santiago's Cathedral.",
+  "h1": [
+   "Inferniño",
+   "The best views of",
+   "Praza do Obradoiro"
+  ],
+  "nav": [
+   "Skip to content",
+   "Inferniño Apartments",
+   "Discover Inferniño",
+   "Apartments",
+   "Apartment 1",
+   "Apartment  2",
+   "Apartment  3",
+   "Apartment  4",
+   "Apartment  5",
+   "The Cabin",
+   "Where are we?",
+   "Our History",
+   "Blog",
+   "Downloads"
+  ]
+ },
+ "fontsLoaded": [
+  "Font Awesome 5 Free 900",
+  "swiper-icons 400",
+  "Lato 400",
+  "Roboto 400",
+  "Domaine normal",
+  "Domaine normal italic"
+ ],
+ "motionHints": {
+  "runningAnimations": 3,
+  "canvas": 0,
+  "video": 8,
+  "libs": [
+   "Swiper"
+  ]
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 7954,
+ "mobileOverflowX": false
+}

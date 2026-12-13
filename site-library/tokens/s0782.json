@@ -1,0 +1,272 @@
+{
+ "id": "s0782",
+ "url": "https://www.lavenhamjackets.com",
+ "capturedAt": "2026-12-11T05:44:15.187Z",
+ "finalUrl": "https://lavenhamjackets.com/",
+ "tokens": {
+  "title": "Lavenham Jackets",
+  "body": "rgb(240, 240, 240)",
+  "cssVars": {
+   "--swiper-theme-color": "#007aff",
+   "--swiper-navigation-size": "44px",
+   "--black": "#111111",
+   "--grey": "#4f4f4f",
+   "--lighter-grey": "#888888",
+   "--white": "#ffffff",
+   "--off-white": "#f0f0f0",
+   "--primary": "#11223d",
+   "--silver": "#bdbdbd",
+   "--gold": "#87754e",
+   "--headerHeight": "60px",
+   "--tShort": "50ms ease-out",
+   "--tMed": ".3s ease-out",
+   "--tLong": ".8s ease-out",
+   "--tBase": ".5s cubic-bezier(.4, 0, .2, 1)",
+   "--gutter": "20px",
+   "--margin": "20px",
+   "--coreGrid": "repeat(24, 1fr)",
+   "--pageTop": "calc(70px + var(--headerHeight))",
+   "--baseFontSize": "16px",
+   "--baseFontFamily": "\"Gill Sans\"",
+   "--headingFontFamily": "\"Plantin Light\"",
+   "--borderRadius": "3px",
+   "--sable-black": "var(--black)",
+   "--lamp-black": "var(--black)",
+   "--black-ink": "var(--black)",
+   "--black-pearl": "var(--black)",
+   "--black-onyx": "var(--black)",
+   "--dark-charcoal": "var(--black)",
+   "--pure-black": "var(--black)",
+   "--true-black": "var(--black)",
+   "--basketweave-black": "var(--black)",
+   "--sumikuro": "#525760",
+   "--blue": "#2a3a5a",
+   "--suffolk-navy": "var(--blue)",
+   "--deep-navy": "#0c1236",
+   "--maroon": "#380b25",
+   "--steel-grey": "#293845",
+   "--harbour-blue": "var(--blue)",
+   "--tapestry-blue": "var(--blue)",
+   "--navy-wool": "var(--blue)",
+   "--dark-navy": "var(--blue)",
+   "--navy": "var(--blue)",
+   "--sky-blue": "var(--blue)",
+   "--water-fountain": "var(--blue)",
+   "--dark-blue": "var(--blue)",
+   "--plum": "var(--blue)",
+   "--royal-purple": "var(--blue)",
+   "--shadow-sax": "var(--blue)",
+   "--pale-aqua": "var(--blue)",
+   "--classic-navy": "var(--blue)",
+   "--shadow-blue": "var(--blue)",
+   "--blue-melange": "var(--blue)",
+   "--indigo": "#374c81",
+   "--ash-blue": "#7192ce",
+   "--light-blue": "#a2c2eb",
+   "--taupe": "#b09a84",
+   "--dark-chocolate": "#b97a5d",
+   "--brown": "#9d684f",
+   "--cork": "var(--brown)",
+   "--floral-brown": "var(--brown)",
+   "--chocolate": "var(--brown)",
+   "--penines": "var(--brown)",
+   "--breen": "var(--brown)",
+   "--tobacco": "var(--brown)",
+   "--cumin": "var(--brown)",
+   "--dirty-dirty-base": "var(--brown)",
+   "--rosin-green": "#375c43",
+   "--lovat": "#96a573",
+   "--heather-green": "#809f85",
+   "--green": "#626c63",
+   "--dark-cedar": "var(--green)",
+   "--sage-green": "var(--green)",
+   "--olive-green": "var(--green)",
+   "--oliver-green": "var(--green)",
+   "--green-sward": "var(--green)",
+   "--seaspray-green": "var(--green)",
+   "--olive": "var(--green)",
+   "--dark-olive": "var(--green)",
+   "--dark-olive-green": "var(--green)",
+   "--dark-lovat": "var(--green)",
+   "--army": "var(--green)",
+   "--khaki": "var(--green)",
+   "--ash-green": "var(--green)",
+   "--olive-drab": "var(--green)",
+   "--leaf-green": "var(--green)",
+   "--khaki-brown": "var(--green)",
+   "--bottle-green": "var(--green)",
+   "--blackwatch": "var(--green)",
+   "--red": "#8d343b",
+   "--brick": "var(--red)",
+   "--pink": "var(--red)",
+   "--dead-rose": "var(--red)",
+   "--tabasco": "var(--red)",
+   "--garnet": "var(--red)",
+   "--pennines": "#7b523f",
+   "--marrone": "#bf7940",
+   "--yellow": "#daa85c",
+   "--york-yellow": "var(--yellow)",
+   "--mustard": "var(--yellow)",
+   "--ochre": "var(--yellow)",
+   "--dry-turf": "var(--yellow)",
+   "--drab": "#bea141",
+   "--sand": "#c9ba7e",
+   "--golden-khaki": "#ecbd45",
+   "--stone": "#dfdaa4",
+   "--light-grey": "#c5c5c2",
+   "--moonbeam-silver": "var(--light-grey)",
+   "--charcoal": "var(--light-grey)",
+   "--marl": "var(--light-grey)",
+   "--grey-marl": "var(--light-grey)",
+   "--silver-fog": "var(--light-grey)",
+   "--solid-grey": "var(--light-grey)",
+   "--ash": "var(--light-grey)",
+   "--heather-grey": "var(--light-grey)",
+   "--regent-grey": "var(--light-grey)",
+   "--dark-grey": "var(--light-grey)",
+   "--vulcan": "var(--light-grey)",
+   "--neutrals": "#f2efe8",
+   "--beige": "var(--neutrals)",
+   "--floral-cream": "var(--neutrals)",
+   "--ecru": "var(--neutrals)",
+   "--clay": "var(--neutrals)",
+   "--natural-clay": "var(--neutrals)",
+   "--kinari": "var(--neutrals)",
+   "--smoky-beige": "var(--neutrals)",
+   "--amber-beige": "var(--neutrals)",
+   "--natural-beige": "var(--neutrals)",
+   "--white-cliffs": "var(--neutrals)",
+   "--ivory": "var(--neutrals)",
+   "--optical-white": "var(--white)",
+   "--swym-remind-cta-bg-color": "#00a65a",
+   "--swym-remind-cta-text-color": "white",
+   "--swym-remind-cta-bg-color-v2": "#000000",
+   "--swym-remind-cta-text-color-v2": "white",
+   "--swym-subscribe-success-bg-color": "#AEE9D1",
+   "--swym-subscribe-success-text-color": "#202223",
+   "--swym-recently-viewed-pointer-pos": "92%"
+  },
+  "textColors": [
+   [
+    "rgb(79, 79, 79)",
+    721
+   ],
+   [
+    "rgb(255, 255, 255)",
+    218
+   ],
+   [
+    "rgb(17, 17, 17)",
+    122
+   ],
+   [
+    "rgb(136, 136, 136)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(240, 240, 240)",
+    7
+   ],
+   [
+    "rgb(17, 17, 17)",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.4)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Gill Sans 400",
+    1050
+   ],
+   [
+    "Plantin Light 400",
+    13
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13px",
+    873
+   ],
+   [
+    "16px",
+    169
+   ],
+   [
+    "32px",
+    12
+   ],
+   [
+    "12px",
+    8
+   ],
+   [
+    "26px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "3px",
+    51
+   ],
+   [
+    "1px",
+    14
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.2) 0px 0px 25px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Lavenham Jackets",
+  "lang": "en",
+  "description": "Lavenham manufactures superior quality quilted jackets and waistcoats. We manufacture our products in-house at our factory in Suffolk, from quilting to final quality inspection, overseeing every stage of production. Accept no imitations.",
+  "h1": [],
+  "nav": [
+   "STORIES",
+   "Just Made",
+   "Classics",
+   "Gilets",
+   "Jackets",
+   "Other Styles",
+   "Collaborations",
+   "All",
+   "Classics",
+   "Just Made",
+   "Wool Edit",
+   "Just Made",
+   "Classics",
+   "Gilets"
+  ]
+ },
+ "fontsLoaded": [
+  "Gill Sans normal",
+  "Plantin Light normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 0,
+  "libs": [
+   "Swiper"
+  ]
+ },
+ "pageHeight": 8110,
+ "mobilePageHeight": 9756,
+ "mobileOverflowX": false
+}

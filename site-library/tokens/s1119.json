@@ -1,0 +1,248 @@
+{
+ "id": "s1119",
+ "url": "https://www.shadergradient.co",
+ "capturedAt": "2026-12-11T05:52:16.884Z",
+ "finalUrl": "https://shadergradient.co/",
+ "tokens": {
+  "title": "Shader Gradient",
+  "body": "rgb(15, 15, 15)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    118
+   ],
+   [
+    "rgb(255, 52, 10)",
+    34
+   ],
+   [
+    "rgb(255, 0, 0)",
+    12
+   ],
+   [
+    "rgb(128, 128, 128)",
+    3
+   ],
+   [
+    "rgba(255, 255, 255, 0.5)",
+    2
+   ],
+   [
+    "rgb(255, 67, 10)",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.1)",
+    1
+   ],
+   [
+    "rgb(204, 204, 204)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    32
+   ],
+   [
+    "rgba(71, 194, 255, 0)",
+    13
+   ],
+   [
+    "rgba(255, 0, 0, 0)",
+    12
+   ],
+   [
+    "rgba(255, 168, 168, 0.8)",
+    12
+   ],
+   [
+    "rgba(255, 255, 255, 0.1)",
+    9
+   ],
+   [
+    "rgba(71, 255, 191, 0)",
+    8
+   ],
+   [
+    "rgba(250, 250, 250, 0.6)",
+    7
+   ],
+   [
+    "rgb(254, 95, 88)",
+    6
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 500",
+    63
+   ],
+   [
+    "Inter 400",
+    56
+   ],
+   [
+    "Lora 400",
+    37
+   ],
+   [
+    "Lora 500",
+    8
+   ],
+   [
+    "Roboto Mono 400",
+    4
+   ],
+   [
+    "JetBrains Mono 400",
+    3
+   ],
+   [
+    "Inter 600",
+    2
+   ],
+   [
+    "Anton 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    39
+   ],
+   [
+    "60px",
+    24
+   ],
+   [
+    "12px",
+    15
+   ],
+   [
+    "18px",
+    14
+   ],
+   [
+    "48px",
+    13
+   ],
+   [
+    "8px",
+    13
+   ],
+   [
+    "16px",
+    12
+   ],
+   [
+    "40px",
+    11
+   ],
+   [
+    "120px",
+    8
+   ],
+   [
+    "24px",
+    6
+   ]
+  ],
+  "radii": [
+   [
+    "45px",
+    18
+   ],
+   [
+    "5px",
+    12
+   ],
+   [
+    "10px 10px 0px 0px",
+    10
+   ],
+   [
+    "13px",
+    6
+   ],
+   [
+    "10px",
+    5
+   ],
+   [
+    "18px",
+    5
+   ],
+   [
+    "7px 0px 0px",
+    4
+   ],
+   [
+    "6px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(255, 0, 0, 0) 0px 0px 0px 2px inset",
+    14
+   ],
+   [
+    "rgb(255, 0, 0) 0px 0px 0px 2px inset",
+    12
+   ],
+   [
+    "rgba(0, 186, 255, 0.4) 0px 0px 22px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 1px 2px 0px, rgba(0, 0, 0, 0.1) 0px 2px 4px 0px, rgba(0, 0, 0, 0.1) 0px 4px 8px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.25) 0px 1px 22px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.gstatic.com/"
+  ]
+ },
+ "meta": {
+  "title": "Shader Gradient",
+  "lang": "en",
+  "description": "Create beautiful moving gradients on Framer, Figma and React",
+  "h1": [
+   "S\nh\na\nd\ne\nr\nG\nr\na\nd\ni\ne\nn\nt",
+   "M\na\nk\ne\n \nl\ni\nv\ne\n \nw\ne\nb\ns\ni\nt\ne\ns",
+   "o\nn\n \nF\nr\na\nm\ne\nr"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Anton 400",
+  "Lora 400",
+  "Lora 600",
+  "JetBrains Mono 400",
+  "Roboto Mono 400",
+  "Inter 300",
+  "Inter 500",
+  "Inter 600",
+  "Inter 400",
+  "Anton Placeholder normal",
+  "Lora Placeholder normal",
+  "Inter Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 8,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 15880,
+ "mobilePageHeight": 15440,
+ "mobileOverflowX": false
+}

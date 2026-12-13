@@ -1,0 +1,152 @@
+{
+ "id": "s0914",
+ "url": "https://podium.global",
+ "capturedAt": "2026-12-11T05:47:24.249Z",
+ "finalUrl": "https://podium.global/",
+ "tokens": {
+  "title": "Podium | Creative Studio & Video Production for Sports",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    68
+   ],
+   [
+    "rgb(255, 255, 255)",
+    35
+   ],
+   [
+    "rgb(196, 196, 196)",
+    11
+   ]
+  ],
+  "backgrounds": [
+   [
+    "",
+    27
+   ],
+   [
+    "rgb(0, 0, 0)",
+    12
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(253, 247, 247)",
+    1
+   ],
+   [
+    "rgb(221, 221, 221)",
+    1
+   ],
+   [
+    "rgb(202, 202, 202)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Futura 700",
+    71
+   ],
+   [
+    "Univers Condensed 400",
+    21
+   ],
+   [
+    "Futura 500",
+    12
+   ],
+   [
+    "Futura 400",
+    10
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    33
+   ],
+   [
+    "16px",
+    30
+   ],
+   [
+    "61.984px",
+    18
+   ],
+   [
+    "24px",
+    13
+   ],
+   [
+    "20px",
+    9
+   ],
+   [
+    "67.5px",
+    3
+   ],
+   [
+    "14px",
+    3
+   ],
+   [
+    "21.15px",
+    2
+   ],
+   [
+    "54.416px",
+    2
+   ],
+   [
+    "10px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    27
+   ],
+   [
+    "3.35544e+07px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    27
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Podium | Creative Studio & Video Production for Sports",
+  "lang": "en",
+  "description": "Creative direction, film production and photography for sports brands worldwide.",
+  "h1": [],
+  "nav": [
+   "Podium — Home"
+  ]
+ },
+ "fontsLoaded": [
+  "Futura 400",
+  "Futura 500",
+  "Futura 700",
+  "Univers Condensed 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 30,
+  "libs": []
+ },
+ "pageHeight": 7159,
+ "mobilePageHeight": 9661,
+ "mobileOverflowX": false
+}

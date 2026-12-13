@@ -1,0 +1,110 @@
+{
+ "id": "s0711",
+ "url": "https://www.malaproject.com",
+ "capturedAt": "2026-12-11T05:42:38.541Z",
+ "finalUrl": "https://www.malaproject.com/",
+ "tokens": {
+  "title": "MÁLÀ PROJECT",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--color-pink": "#ff5597",
+   "--color-lightPink": "#ff83b3",
+   "--color-red": "#f1001e",
+   "--color-darkRed": "#c00000",
+   "--color-paleRed": "#ffdac9",
+   "--color-peach": "#ff8f5f",
+   "--color-palePeach": "#ffcdab",
+   "--color-orange": "#ff4e00",
+   "--color-yellow": "#ffe71e",
+   "--color-brown": "#843113",
+   "--color-mint": "#96f08c",
+   "--color-green": "#006f1d",
+   "--color-paleGreen": "#e9f7ed",
+   "--color-teal": "#00d7b3",
+   "--color-blue": "#0076d0",
+   "--color-lilac": "#ab9bff",
+   "--color-purple": "#67287f",
+   "--color-palePurple": "#eedaf6",
+   "--color-cream": "#f4efed",
+   "--color-white": "#ffffff",
+   "--color-black": "#000000",
+   "--borderWidth": "1.5px",
+   "--boxShadow": ".05rem .2rem .25rem 0 #00000040",
+   "--boxShadow-focus": "0 0 0 var(--borderWidth) var(--color-blue), 0 0 0 calc(var(--borderWidth) * 2) white",
+   "--headerHeight": "1.8rem",
+   "--columnCount": "7",
+   "--columnPadding": "1rem",
+   "--columnGap": "1rem",
+   "--columnWidth": "calc( ( min(100vw, 1600px) - (2 * var(--columnPadding)) - ((var(--columnCount) - 1) * var(--columnGap)) ) / var(--columnCount) )"
+  },
+  "textColors": [
+   [
+    "rgb(192, 0, 0)",
+    20
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 205, 171)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Helveesti 500",
+    10
+   ],
+   [
+    "Hei 500",
+    10
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18px",
+    16
+   ],
+   [
+    "54px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "18px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "MÁLÀ PROJECT",
+  "lang": "en",
+  "description": "MáLà Project is a Chinese restaurant founded by four friends with a mission to deliver joy through the flavors of Sichuan cuisine. Michelin Bib recommend since its first year open, it’s a place to gather round with friends and family.",
+  "h1": [],
+  "nav": [
+   "About\n关于",
+   "Menu\n菜单",
+   "Gift\n礼品卡",
+   "Loyalty\n会员",
+   "Order\n订餐",
+   "Reserve\n预定",
+   "Cater\n大订单",
+   "Parties\n宴会包场"
+  ]
+ },
+ "fontsLoaded": [
+  "Hei 500",
+  "Helveesti 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 5,
+  "canvas": 0,
+  "video": 2,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

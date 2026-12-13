@@ -1,0 +1,222 @@
+{
+ "id": "s0726",
+ "url": "https://www.cotenyc.com",
+ "capturedAt": "2026-12-11T05:42:54.931Z",
+ "finalUrl": "https://www.cotekoreansteakhouse.com/",
+ "tokens": {
+  "title": "COTE Korean Steakhouse",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {
+   "--antique-white": "#f2e7d8",
+   "--dark-goldenrod": "#8c600a",
+   "--accessible-components-dark-grey": "#9b9b9b",
+   "--dark-slate-grey": "#1e4c31",
+   "--red": "#e7392f",
+   "--black": "#000",
+   "--orange": "#efad42",
+   "--dark-red": "#e7392f",
+   "--accessible-components-dodger-blue": "#1378d1",
+   "--magenta-hover": "#ff0082",
+   "--dark-turquoise": "#00bfa8",
+   "--lawn-green": "#00963c80",
+   "--green-hover": "#7de545",
+   "--antique-white-2": "#eaeaea",
+   "--dim-grey": "#575757"
+  },
+  "textColors": [
+   [
+    "rgb(242, 231, 216)",
+    286
+   ],
+   [
+    "rgb(0, 0, 0)",
+    55
+   ],
+   [
+    "rgb(140, 96, 10)",
+    33
+   ],
+   [
+    "rgb(255, 255, 255)",
+    17
+   ],
+   [
+    "rgb(34, 34, 34)",
+    3
+   ],
+   [
+    "rgb(0, 0, 238)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(242, 231, 216)",
+    46
+   ],
+   [
+    "rgb(140, 96, 10)",
+    23
+   ],
+   [
+    "rgba(0, 0, 0, 0.4)",
+    8
+   ],
+   [
+    "rgba(242, 231, 216, 0.9)",
+    7
+   ],
+   [
+    "rgb(0, 0, 0)",
+    4
+   ],
+   [
+    "",
+    4
+   ],
+   [
+    "rgba(255, 255, 255, 0.4)",
+    2
+   ],
+   [
+    "rgb(221, 221, 221)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Sangbleusans 400",
+    238
+   ],
+   [
+    "Sangbleusans 700",
+    123
+   ],
+   [
+    "Sangbleusans 500",
+    19
+   ],
+   [
+    "system-ui 400",
+    13
+   ],
+   [
+    "Sangbleusans 300",
+    2
+   ],
+   [
+    "Sangbleusans 1 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "17px",
+    151
+   ],
+   [
+    "16px",
+    131
+   ],
+   [
+    "15px",
+    43
+   ],
+   [
+    "28px",
+    20
+   ],
+   [
+    "12px",
+    18
+   ],
+   [
+    "24px",
+    10
+   ],
+   [
+    "42px",
+    9
+   ],
+   [
+    "18.6px",
+    3
+   ],
+   [
+    "30px",
+    3
+   ],
+   [
+    "14px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "100%",
+    5
+   ],
+   [
+    "",
+    4
+   ],
+   [
+    "5px",
+    3
+   ],
+   [
+    "100px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    4
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "COTE Korean Steakhouse",
+  "lang": "en",
+  "description": "COTE is America’s first and only Michelin-starred Korean Steakhouse. COTE blends the conviviality of Korean barbeque together with the hallmarks of a classic American steakhouse. The result is a unique and interactive atmosphere, accompanied by the highest quality USDA Prime beef, an impeccable award-winning 1200+ label wine list, and a suite of classic-but-creative cocktails.",
+  "h1": [
+   "🥩 + 🔥 + 🍸 = 😊",
+   "A feast for all your senses"
+  ],
+  "nav": [
+   "Flatiron",
+   "Undercote",
+   "550",
+   "Miami",
+   "Singapore",
+   "Vegas",
+   "Millim bar",
+   "All Locations",
+   "Flatiron",
+   "Undercote",
+   "550",
+   "Miami",
+   "Singapore",
+   "Millim Bar"
+  ]
+ },
+ "fontsLoaded": [
+  "Sangbleusans 700",
+  "Sangbleusans 300",
+  "Sangbleusans 500",
+  "Sangbleusans 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 2,
+  "libs": [
+   "Swiper"
+  ]
+ },
+ "pageHeight": 13834,
+ "mobilePageHeight": 11075,
+ "mobileOverflowX": false
+}

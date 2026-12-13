@@ -1,0 +1,185 @@
+{
+ "id": "s0121",
+ "url": "https://www.glowguide.com",
+ "capturedAt": "2026-12-11T05:28:07.853Z",
+ "finalUrl": "https://www.glowguide.com/",
+ "tokens": {
+  "title": "GlowGuide Suites — By Invitation - Treatment Progress",
+  "body": "rgb(252, 245, 242)",
+  "cssVars": {
+   "--hv2-ink": "#0e0d0b",
+   "--hv2-card-dark": "#1b1916",
+   "--hv2-clients-bg": "#3a372f",
+   "--hv2-paper": "#fcf8f2",
+   "--hv2-paper-warm": "#f8f3ec",
+   "--hv2-cream": "#f6eee3",
+   "--hv2-cream-bright": "#f8f3eb",
+   "--hv2-btn-cream": "#f0e6d6",
+   "--hv2-nav-text": "#f1dcc7",
+   "--hv2-muted-on-dark": "#b9b0a3",
+   "--hv2-muted-on-light": "#756f65",
+   "--hv2-muted-on-light-2": "#6f685d",
+   "--hv2-purple": "#6e5bc4",
+   "--hv2-lavender": "#a597ea",
+   "--hv2-lavender-light": "#cbc1ed",
+   "--hv2-rule-light": "#e6dfd2",
+   "--hv2-rule-dark": "rgba(241, 220, 199, 0.18)",
+   "--hv2-serif": "\"DM Serif Display\", Georgia, serif",
+   "--hv2-sans": "\"DM Sans\", \"Helvetica Neue\", Arial, sans-serif",
+   "--hv2-mono": "\"PP Right Serif Mono\", \"Courier New\", monospace"
+  },
+  "textColors": [
+   [
+    "rgb(185, 176, 163)",
+    4
+   ],
+   [
+    "rgb(165, 151, 234)",
+    3
+   ],
+   [
+    "rgb(246, 238, 227)",
+    3
+   ],
+   [
+    "rgb(14, 13, 11)",
+    2
+   ],
+   [
+    "rgb(95, 88, 80)",
+    1
+   ],
+   [
+    "rgba(246, 238, 227, 0.75)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(14, 13, 11)",
+    2
+   ],
+   [
+    "rgb(240, 230, 214)",
+    2
+   ],
+   [
+    "rgb(165, 151, 234)",
+    1
+   ],
+   [
+    "rgb(26, 24, 21)",
+    1
+   ],
+   [
+    "rgba(14, 13, 11, 0.72)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "DM Mono 400",
+    4
+   ],
+   [
+    "DM Sans 400",
+    3
+   ],
+   [
+    "DM Mono 500",
+    3
+   ],
+   [
+    "DM Serif Display 400",
+    2
+   ],
+   [
+    "DM Sans 700",
+    1
+   ],
+   [
+    "PP Right Serif Mono 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15px",
+    4
+   ],
+   [
+    "11px",
+    3
+   ],
+   [
+    "13px",
+    3
+   ],
+   [
+    "63px",
+    2
+   ],
+   [
+    "19px",
+    1
+   ],
+   [
+    "18px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "10px",
+    4
+   ],
+   [
+    "12px",
+    1
+   ],
+   [
+    "50%",
+    1
+   ],
+   [
+    "4px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://www.glowguide.com/static/fonts/BeltramTest-Regular.otf",
+   "https://www.glowguide.com/static/fonts/BeltramTest-Medium.otf",
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Mono:wght@400;500&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "GlowGuide Suites — By Invitation - Treatment Progress",
+  "lang": "en",
+  "description": "You've been nominated to apply for GlowGuide Suites. Enter your access code to learn more and apply.",
+  "h1": [
+   "Congrats!\nYou’ve been\nnominated\nto apply for\nGlowGuide Suites."
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "PP Right Serif Mono 400",
+  "DM Mono 400",
+  "DM Mono 500",
+  "DM Sans 400",
+  "DM Sans 700",
+  "DM Serif Display 400 italic",
+  "DM Serif Display 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 971,
+ "mobilePageHeight": 1328,
+ "mobileOverflowX": false
+}

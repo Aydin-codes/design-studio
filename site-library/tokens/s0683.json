@@ -1,0 +1,181 @@
+{
+ "id": "s0683",
+ "url": "https://lalospirits.com",
+ "capturedAt": "2026-12-11T05:41:55.835Z",
+ "finalUrl": "https://lalospirits.com/",
+ "tokens": {
+  "title": "Premium Tequila Blanco | Tequila with Only 3 Ingredients",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--swiper-theme-color": "#007aff",
+   "--font-display": "\"GTSectraDisplay-Light\",\"serif\"",
+   "--font-display-italic": "\"GTSectraDisplay-RegularItalic\",\"serif\"",
+   "--font-heading": "\"GTAmericaExt-Medium\",\"sans-serif\"",
+   "--font-body": "\"GTAmerica-Regular\",\"sans-serif\"",
+   "--font-condensed": "\"GTAmericaCond-Light\"",
+   "--font-expanded": "\"GTAmericaExp-Medium\"",
+   "--color-black": "#111",
+   "--color-blue": "#221CC6",
+   "--color-cognac": "#984d3c",
+   "--color-gold": "#cca84b",
+   "--color-cove": "#808bc5",
+   "--color-gray": "#a0aec0",
+   "--color-mischka": "#cfd7df",
+   "--color-silver": "#e4e4e4",
+   "--color-white": "#fff",
+   "--transition": "300ms ease",
+   "--rc-color": "#040404",
+   "--rc-active-bg": "#efefef",
+   "--rc-active-color": "#000000"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    34
+   ],
+   [
+    "rgb(34, 28, 198)",
+    33
+   ],
+   [
+    "rgb(204, 168, 75)",
+    10
+   ],
+   [
+    "rgb(51, 51, 51)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(34, 28, 198)",
+    5
+   ],
+   [
+    "rgb(255, 255, 255)",
+    3
+   ],
+   [
+    "",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "GTAmerica-Regular 400",
+    30
+   ],
+   [
+    "GTAmericaExt-Medium 400",
+    23
+   ],
+   [
+    "GTSectraDisplay-Light 400",
+    18
+   ],
+   [
+    "GTAmericaExp-Medium 400",
+    4
+   ],
+   [
+    "GTAmericaCond-Light 400",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    22
+   ],
+   [
+    "13px",
+    15
+   ],
+   [
+    "48px",
+    12
+   ],
+   [
+    "12px",
+    6
+   ],
+   [
+    "17px",
+    6
+   ],
+   [
+    "36px",
+    5
+   ],
+   [
+    "14px",
+    4
+   ],
+   [
+    "18px",
+    4
+   ],
+   [
+    "15px",
+    2
+   ],
+   [
+    "10.88px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    2
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Premium Tequila Blanco | Tequila with Only 3 Ingredients",
+  "lang": "en",
+  "description": "LALO's premium tequila blanco represents the truest & purest spirit on Earth. We only produce tequila blanco purely crafted with no aging process and only three ingredients for a clean, pure tequila taste.",
+  "h1": [
+   "Are you of legal drinking age?"
+  ],
+  "nav": [
+   "EN",
+   "ES",
+   "SHOP",
+   "STORY",
+   "PROCESS",
+   "FIND US",
+   "RECIPES",
+   "JOURNAL",
+   "EN",
+   "ES",
+   "Story",
+   "Process",
+   "Find Us",
+   "Journal"
+  ]
+ },
+ "fontsLoaded": [
+  "GTSectraDisplay-Light normal",
+  "GTAmericaExt-Medium normal",
+  "GTAmerica-Regular normal",
+  "GTAmericaCond-Light normal",
+  "GTAmericaExp-Medium normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 4184,
+ "mobilePageHeight": 5627,
+ "mobileOverflowX": false
+}

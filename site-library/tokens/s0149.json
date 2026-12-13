@@ -1,0 +1,174 @@
+{
+ "id": "s0149",
+ "url": "https://rightclicklogo.com",
+ "capturedAt": "2026-12-11T05:28:47.358Z",
+ "finalUrl": "https://rightclicklogo.com/",
+ "tokens": {
+  "title": "Add a right-click brand menu to your website logo.",
+  "body": "rgb(253, 252, 250)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgba(98, 92, 59, 0.55)",
+    27
+   ],
+   [
+    "rgba(98, 92, 59, 0.4)",
+    12
+   ],
+   [
+    "rgba(98, 92, 59, 0.45)",
+    7
+   ],
+   [
+    "rgb(12, 12, 13)",
+    7
+   ],
+   [
+    "rgb(248, 243, 235)",
+    5
+   ],
+   [
+    "rgba(98, 92, 59, 0.5)",
+    4
+   ],
+   [
+    "rgba(98, 92, 59, 0.9)",
+    3
+   ],
+   [
+    "rgba(98, 92, 59, 0.6)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    15
+   ],
+   [
+    "rgba(255, 255, 255, 0.7)",
+    7
+   ],
+   [
+    "rgb(248, 243, 235)",
+    3
+   ],
+   [
+    "rgb(98, 92, 59)",
+    3
+   ],
+   [
+    "rgba(248, 243, 235, 0.5)",
+    1
+   ],
+   [
+    "rgb(12, 12, 13)",
+    1
+   ],
+   [
+    "rgb(77, 72, 48)",
+    1
+   ],
+   [
+    "rgba(98, 92, 59, 0.1)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 400",
+    45
+   ],
+   [
+    "Inter 600",
+    23
+   ],
+   [
+    "ui-monospace 400",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    33
+   ],
+   [
+    "14px",
+    29
+   ],
+   [
+    "11px",
+    8
+   ],
+   [
+    "28px",
+    1
+   ],
+   [
+    "20px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    29
+   ],
+   [
+    "8px",
+    15
+   ],
+   [
+    "12px",
+    8
+   ],
+   [
+    "9999px",
+    7
+   ],
+   [
+    "4px",
+    5
+   ],
+   [
+    "0px 0px 12px 12px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 0px, rgba(98, 92, 59, 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    3
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Add a right-click brand menu to your website logo.",
+  "lang": "en",
+  "description": "Paste our prompt into your AI coding tool and it wires the simple menu to your site logo.",
+  "h1": [
+   "Add a right-click brand menu to your website logo."
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Inter 400",
+  "Inter 600"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 1001,
+ "mobilePageHeight": 1446,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,141 @@
+{
+ "id": "s1155",
+ "url": "https://omrbeauty.com",
+ "capturedAt": "2026-12-11T05:53:15.959Z",
+ "finalUrl": "https://omrbeauty.com/",
+ "tokens": {
+  "title": "OMR Beauty",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    68
+   ],
+   [
+    "rgb(0, 0, 0)",
+    38
+   ],
+   [
+    "rgb(77, 77, 77)",
+    17
+   ],
+   [
+    "rgb(116, 116, 116)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    4
+   ],
+   [
+    "",
+    4
+   ],
+   [
+    "rgb(0, 0, 0)",
+    3
+   ],
+   [
+    "rgb(202, 187, 207)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.5)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Akzidenz-Grotesk 500",
+    68
+   ],
+   [
+    "Akzidenz-Grotesk 400",
+    55
+   ],
+   [
+    "Akzidenz-Grotesk 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    69
+   ],
+   [
+    "16px",
+    28
+   ],
+   [
+    "20px",
+    13
+   ],
+   [
+    "64px",
+    10
+   ],
+   [
+    "12px",
+    3
+   ],
+   [
+    "128px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    4
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    4
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "OMR Beauty",
+  "lang": "en",
+  "description": "OMR Beauty was founded to challenge the beauty industry, break norms, and inspire people to embrace their true selves every day. Our products are developed with a strong belief that you shouldn’t limit yourself—nor should any beauty product.",
+  "h1": [],
+  "nav": [
+   "eau de parfum",
+   "perfume oil",
+   "scented candle",
+   "collection",
+   "essentials",
+   "Account",
+   "account",
+   "cart (0)",
+   "view all",
+   "view all",
+   "view all",
+   "Our story",
+   "Contact",
+   "FAQ"
+  ]
+ },
+ "fontsLoaded": [
+  "Akzidenz-Grotesk 400",
+  "Akzidenz-Grotesk 500",
+  "Akzidenz-Grotesk 500 italic",
+  "Akzidenz-Grotesk 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 2,
+  "libs": []
+ },
+ "pageHeight": 6401,
+ "mobilePageHeight": 5359,
+ "mobileOverflowX": false
+}

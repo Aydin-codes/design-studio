@@ -1,0 +1,152 @@
+{
+ "id": "s1240",
+ "url": "https://isadeburgh.com",
+ "capturedAt": "2026-12-11T05:55:31.713Z",
+ "finalUrl": "https://isadeburgh.com/",
+ "tokens": {
+  "title": "Isa de Burgh – CPG Brand Architect & Creative Director",
+  "body": "rgb(255, 254, 252)",
+  "cssVars": {
+   "--vh": "1vh"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    143
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    18
+   ],
+   [
+    "rgb(0, 0, 0)",
+    8
+   ],
+   [
+    "rgb(253, 251, 247)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "FoundersGroteskCondensedMedium 500",
+    99
+   ],
+   [
+    "PPNeueMontrealBold 700",
+    15
+   ],
+   [
+    "EditorialNewUltraLight 200",
+    14
+   ],
+   [
+    "EditorialNewUltralight 200",
+    6
+   ],
+   [
+    "FoundersGroteskMedium 500",
+    5
+   ],
+   [
+    "FoundersGroteskCondensedMedium 400",
+    2
+   ],
+   [
+    "FoundersGroteskCondensedMedium 600",
+    1
+   ],
+   [
+    "EditorialnewUltraLight 300",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "128px",
+    53
+   ],
+   [
+    "16px",
+    34
+   ],
+   [
+    "24.0048px",
+    14
+   ],
+   [
+    "47.9952px",
+    13
+   ],
+   [
+    "32px",
+    11
+   ],
+   [
+    "13.9968px",
+    11
+   ],
+   [
+    "64px",
+    5
+   ],
+   [
+    "96.0048px",
+    1
+   ],
+   [
+    "48px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    9
+   ],
+   [
+    "30%",
+    5
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://isadeburgh.com/fonts/EditorialNew/EditorialNew-Bold.otf",
+   "https://isadeburgh.com/fonts/EditorialNew/EditorialNew-Heavy.otf",
+   "https://isadeburgh.com/fonts/EditorialNew/EditorialNew-Light.otf",
+   "https://isadeburgh.com/fonts/EditorialNew/EditorialNew-Medium.otf",
+   "https://isadeburgh.com/fonts/EditorialNew/EditorialNew-Regular.otf",
+   "https://isadeburgh.com/fonts/EditorialNew/EditorialNew-Thin.otf",
+   "https://isadeburgh.com/fonts/EditorialNew/EditorialNew-Ultrabold.otf",
+   "https://isadeburgh.com/fonts/EditorialNew/EditorialNew-Ultralight.otf"
+  ]
+ },
+ "meta": {
+  "title": "Isa de Burgh – CPG Brand Architect & Creative Director",
+  "lang": "en",
+  "description": "Isa de Burgh is a CPG brand architect and creative director helping food, beverage, and skincare brands build clarity, trust, and momentum through strategic design and brand marketing.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "PPNeueMontrealBold normal",
+  "FoundersGroteskCondensedMedium normal",
+  "FoundersGroteskMedium normal",
+  "EditorialNewUltralight normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 2,
+  "libs": [
+   "gsap",
+   "Lenis",
+   "ScrollTrigger"
+  ]
+ },
+ "pageHeight": 8554,
+ "mobilePageHeight": 6453,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,290 @@
+{
+ "id": "s1127",
+ "url": "https://www.withdelphi.com",
+ "capturedAt": "2026-12-11T05:52:28.215Z",
+ "finalUrl": "https://www.delphi.co/",
+ "tokens": {
+  "title": "Delphi - Home for Human Knowledge",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--silk-100-lvh-dvh-pct": "max(100%,100vh)",
+   "--dialog-scrim": "#0006",
+   "--app-viewport-h": "min(100svh,var(--visible-viewport-height,100svh))",
+   "--surface-primary": "white",
+   "--surface-secondary": "var(--sand-2)",
+   "--overlay": "var(--surface-primary)",
+   "--fg-high": "var(--sand-12)",
+   "--fg-mid": "var(--sand-11)",
+   "--fg-low": "var(--sand-10)",
+   "--fg-placeholder": "var(--sand-8)",
+   "--fg-inverted": "white",
+   "--fg-error": "var(--red-10)",
+   "--fg-success": "var(--green-11)",
+   "--fg-warning": "var(--amber-11)",
+   "--fg-info": "var(--blue-11)",
+   "--brand-accent": "oklch(var(--tangerine-9-oklch))",
+   "--bubble-accent": "var(--brand-accent)",
+   "--tangerine-1-oklch": ".99 .0096 42",
+   "--tangerine-2-oklch": ".97 .0192 42",
+   "--tangerine-3-oklch": ".94 .036 42",
+   "--tangerine-4-oklch": ".9 .06 42",
+   "--tangerine-5-oklch": ".85 .096 42",
+   "--tangerine-6-oklch": ".79 .132 42",
+   "--tangerine-7-oklch": ".72 .18 42",
+   "--tangerine-8-oklch": ".68 .21 42",
+   "--tangerine-9-oklch": ".67 .22 42",
+   "--tangerine-10-oklch": ".6 .21 42",
+   "--tangerine-11-oklch": ".5 .18 42",
+   "--tangerine-12-oklch": ".4 .14 42",
+   "--mind-novice": "#ff5a01",
+   "--mind-skilled": "#e52310",
+   "--mind-expert": "#7c009e",
+   "--mind-master": "#4e7daa",
+   "--mind-sage": "#17572b",
+   "--mind-legendary": "#c79041",
+   "--mind-eternal": "#000",
+   "--background": "var(--surface-primary)",
+   "--foreground": "var(--fg-high)",
+   "--card": "var(--surface-primary)",
+   "--card-foreground": "var(--fg-high)",
+   "--popover": "var(--overlay)",
+   "--popover-foreground": "var(--fg-high)",
+   "--primary": "var(--sand-12)",
+   "--primary-foreground": "var(--fg-inverted)",
+   "--secondary": "var(--surface-secondary)",
+   "--secondary-foreground": "var(--fg-high)",
+   "--muted": "var(--surface-secondary)",
+   "--muted-foreground": "var(--fg-mid)",
+   "--accent": "var(--surface-secondary)",
+   "--accent-foreground": "var(--fg-high)",
+   "--destructive": "var(--red-9)",
+   "--success": "var(--green-9)",
+   "--warning": "var(--amber-9)",
+   "--info": "var(--blue-9)",
+   "--border": "var(--sand-6)",
+   "--input": "var(--sand-9)",
+   "--ring": "oklch(var(--tangerine-9-oklch))",
+   "--chart-1": "oklch(var(--tangerine-9-oklch))",
+   "--chart-2": "var(--sand-9)",
+   "--chart-3": "var(--sand-7)",
+   "--chart-4": "var(--sand-5)",
+   "--chart-5": "oklch(var(--tangerine-7-oklch))",
+   "--radius": ".625rem",
+   "--sidebar": "var(--surface-secondary)",
+   "--sidebar-foreground": "var(--fg-high)",
+   "--sidebar-primary": "var(--sand-12)",
+   "--sidebar-primary-foreground": "var(--fg-inverted)",
+   "--sidebar-accent": "var(--surface-secondary)",
+   "--sidebar-accent-foreground": "var(--fg-high)",
+   "--sidebar-border": "var(--sand-6)",
+   "--sidebar-ring": "oklch(var(--tangerine-9-oklch))",
+   "--z-dropdown": "100",
+   "--z-modal": "200",
+   "--z-tooltip": "300",
+   "--z-toast": "400",
+   "--border-hairline": "1px",
+   "--duration-exit": "90ms",
+   "--duration-enter": ".14s",
+   "--duration-move": ".22s",
+   "--avatar-shadow": "0 32.25px 32.25px 0 #0000001a, 0 17.2px 17.2px -8.6px #0000001a, 0 8.6px 8.6px -4.3px #00000008, 0 4.3px 4.3px -2.15px #0000000d, 0 1.075px 1.075px -.538px #0000000d, 0 2px 4px 0 #ffffff80 inset, 0 -2px 4px 0 #fff6 inset",
+   "--avatar-shadow-inset": "0 2px 4px 0 #ffffff80 inset, 0 -2px 4px 0 #fff6 inset"
+  },
+  "textColors": [
+   [
+    "rgb(33, 32, 28)",
+    174
+   ],
+   [
+    "rgb(99, 99, 94)",
+    70
+   ],
+   [
+    "rgb(130, 130, 124)",
+    47
+   ],
+   [
+    "oklch(0.67 0.22 42)",
+    9
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(233, 232, 230)",
+    97
+   ],
+   [
+    "rgb(255, 255, 255)",
+    42
+   ],
+   [
+    "oklab(0.641295 -0.00290838 0.0098139 / 0.1)",
+    25
+   ],
+   [
+    "rgb(249, 249, 248)",
+    24
+   ],
+   [
+    "rgba(28, 24, 20, 0.06)",
+    20
+   ],
+   [
+    "rgb(218, 217, 214)",
+    5
+   ],
+   [
+    "oklch(0.67 0.22 42)",
+    3
+   ],
+   [
+    "rgb(33, 32, 28)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Delphi Inter 400",
+    176
+   ],
+   [
+    "Delphi Inter 500",
+    71
+   ],
+   [
+    "Delphi Pythia 500",
+    37
+   ],
+   [
+    "Delphi Inter 600",
+    18
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    127
+   ],
+   [
+    "18px",
+    97
+   ],
+   [
+    "16px",
+    25
+   ],
+   [
+    "13px",
+    24
+   ],
+   [
+    "12px",
+    12
+   ],
+   [
+    "48px",
+    11
+   ],
+   [
+    "22px",
+    6
+   ]
+  ],
+  "radii": [
+   [
+    "80px",
+    96
+   ],
+   [
+    "26px",
+    77
+   ],
+   [
+    "3.35544e+07px",
+    53
+   ],
+   [
+    "22px",
+    52
+   ],
+   [
+    "11px",
+    20
+   ],
+   [
+    "24px",
+    20
+   ],
+   [
+    "14px",
+    18
+   ],
+   [
+    "20px",
+    12
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(255, 255, 255) 0px 0px 0px 2px",
+    30
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(60, 40, 20, 0.05) 0px 6px 12px 0px",
+    26
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(255, 255, 255) 0px 0px 0px 3px, rgba(60, 40, 20, 0.12) 0px 6px 14px 0px",
+    20
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(249, 249, 248) 0px 0px 0px 2px",
+    18
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(28, 24, 20, 0.06) 0px 0px 0px 1px inset",
+    10
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Delphi - Home for Human Knowledge",
+  "lang": "en",
+  "description": "Delphi is the home for human knowledge. Bring a question or describe what you’re facing, and get perspectives from people with relevant experience, from scientists and bestselling authors to entrepreneurs, parents and people who have already lived through it. Each person’s profile is built from their own verified ideas and experience, so you can ask about your situation and hear how they would think it through. And if you’ve learned something worth passing on, you can create your own, so the next person facing it doesn’t have to start from scratch.",
+  "h1": [
+   "Get perspectives from\npeople who get it"
+  ],
+  "nav": [
+   "Log in",
+   "Sign up",
+   "Discover",
+   "About Delphi",
+   "Blog",
+   "Premium",
+   "Ask an Expert",
+   "Use Cases",
+   "Help Center",
+   "Careers"
+  ]
+ },
+ "fontsLoaded": [
+  "Delphi Inter 100 900",
+  "Delphi Pythia 600",
+  "Delphi Inter Fallback 100 500",
+  "Delphi Inter Fallback 600 900",
+  "Delphi Pythia Fallback 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 27,
+  "canvas": 26,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

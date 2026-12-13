@@ -1,0 +1,197 @@
+{
+ "id": "s1268",
+ "url": "https://nvgt.jp",
+ "capturedAt": "2026-12-11T05:56:31.897Z",
+ "finalUrl": "https://nvgt.jp/",
+ "tokens": {
+  "title": "nvgt - Startup Growth Design Studio",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(153, 153, 153)",
+    79
+   ],
+   [
+    "rgb(255, 255, 255)",
+    50
+   ],
+   [
+    "rgb(77, 77, 77)",
+    3
+   ],
+   [
+    "rgb(0, 255, 194)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(14, 14, 16)",
+    40
+   ],
+   [
+    "rgb(153, 153, 153)",
+    17
+   ],
+   [
+    "rgb(0, 255, 194)",
+    11
+   ],
+   [
+    "rgb(27, 27, 31)",
+    4
+   ],
+   [
+    "rgb(0, 0, 0)",
+    3
+   ],
+   [
+    "rgb(44, 44, 44)",
+    2
+   ],
+   [
+    "rgba(13, 13, 15, 0.3)",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.05)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Neue Montreal Regular 400",
+    73
+   ],
+   [
+    "Neue Montreal Medium 400",
+    50
+   ],
+   [
+    "Inter 400",
+    7
+   ],
+   [
+    "Inter 500",
+    5
+   ],
+   [
+    "Neue Montreal Medium 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "17px",
+    78
+   ],
+   [
+    "20px",
+    30
+   ],
+   [
+    "34px",
+    10
+   ],
+   [
+    "64px",
+    7
+   ],
+   [
+    "14px",
+    5
+   ],
+   [
+    "72px",
+    3
+   ],
+   [
+    "16px",
+    1
+   ],
+   [
+    "36px",
+    1
+   ],
+   [
+    "15px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "24px",
+    132
+   ],
+   [
+    "40px",
+    74
+   ],
+   [
+    "100px",
+    35
+   ],
+   [
+    "100%",
+    26
+   ],
+   [
+    "64px",
+    8
+   ],
+   [
+    "32px",
+    7
+   ],
+   [
+    "67px",
+    5
+   ],
+   [
+    "65px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 1px inset",
+    3
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "nvgt - Startup Growth Design Studio",
+  "lang": "en",
+  "description": "nvgt is a startup growth design studio dedicated to transforming visions into reality. We empower startups to secure funding and scale successfully through innovative branding, strategic pitch materials, and engaging digital experiences.",
+  "h1": [
+   "We’ve empowered startups to secure $1B+ in funding through impactful design.",
+   "Transforming startup visions into reality without a giant pricetag.",
+   "At nvgt — we partner with startups to create impactful and engaging experiences that drive success."
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Neue Montreal Regular normal",
+  "Neue Montreal Medium normal",
+  "Inter 400",
+  "Inter 500",
+  "Neue Montreal Regular Placeholder normal",
+  "Neue Montreal Medium Placeholder normal",
+  "Inter Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 3,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 10025,
+ "mobilePageHeight": 11208,
+ "mobileOverflowX": false
+}

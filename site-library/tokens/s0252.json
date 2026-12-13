@@ -1,0 +1,243 @@
+{
+ "id": "s0252",
+ "url": "https://halaska.com",
+ "capturedAt": "2026-12-11T05:32:04.955Z",
+ "finalUrl": "https://halaska.com/",
+ "tokens": {
+  "title": "Halaska / Design studio for funded tech teams",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--frame-bg": "#F7F7F7",
+   "--pal-bg": "#FFFFFF",
+   "--pal-bgElevated": "#FFFFFF",
+   "--pal-bgSubtle": "#F7F7F7",
+   "--pal-bgMuted": "#F2F2F2",
+   "--pal-bgHover": "#F5F5F5",
+   "--pal-bgInput": "#FFFFFF",
+   "--pal-border": "#D9D9D9",
+   "--pal-borderSubtle": "#F0F0F0",
+   "--pal-borderInput": "rgba(0,0,0,0.14)",
+   "--pal-borderFocus": "#000000",
+   "--pal-text": "#000000",
+   "--pal-textSecondary": "#6F6F6F",
+   "--pal-textTertiary": "#858585",
+   "--pal-textMuted": "#C7C7C7",
+   "--pal-textInverse": "#FFFFFF",
+   "--pal-shadow": "rgba(0,0,0,0.04)",
+   "--pal-shadowMd": "rgba(0,0,0,0.06)",
+   "--pal-shadowLg": "rgba(0,0,0,0.1)",
+   "--pal-accent": "#000000",
+   "--pal-accentHover": "#444444",
+   "--pal-accentBg": "rgba(0,0,0,0.05)",
+   "--pal-accentText": "#000000",
+   "--pal-success": "#22c55e",
+   "--pal-successHover": "#16a34a",
+   "--pal-successBg": "#f0fdf4",
+   "--pal-warning": "#f59e0b",
+   "--pal-warningHover": "#d97706",
+   "--pal-warningBg": "#fffbeb",
+   "--pal-danger": "#ef4444",
+   "--pal-dangerHover": "#dc2626",
+   "--pal-dangerBg": "#fef2f2",
+   "--pal-bgCard": "#FAFAFA",
+   "--pal-bgCardHover": "#F3F3F3",
+   "--pal-borderCard": "transparent",
+   "--pal-shadowCard": "none",
+   "--type-hero": "56px",
+   "--type-page": "48px",
+   "--type-h2": "36px",
+   "--type-h3": "24px",
+   "--type-quote": "24px",
+   "--type-card": "18px",
+   "--text-lead": "16px",
+   "--text-body": "16px",
+   "--text-read": "17px",
+   "--text-card": "15px",
+   "--text-button": "15px",
+   "--text-button-sm": "13px",
+   "--text-small": "14px",
+   "--text-xs": "12px",
+   "--lh-title": "1.05",
+   "--lh-h3": "1.15",
+   "--lh-card": "1.3",
+   "--font-display": "\"Suisse Intl Display\", var(--halaska-sans,\"Geist\"), -apple-system, \"Helvetica Neue\", sans-serif",
+   "--weight-display": "500",
+   "--track-display": "-.032em",
+   "--track-hero": "-.042em",
+   "--track-page": "-.038em",
+   "--track-h2": "-.032em",
+   "--track-h3": "-.024em",
+   "--track-card": "-.016em",
+   "--hover-bg": "var(--pal-bgHover)",
+   "--hover-card": "var(--pal-bgCardHover)",
+   "--hover-fade": ".22s ease",
+   "--lh-lead": "1.45",
+   "--lh-body": "1.55",
+   "--track-text": "-.011em",
+   "--track-title": "-.018em",
+   "--space-1": "4px",
+   "--space-2": "8px",
+   "--space-3": "12px",
+   "--space-4": "16px",
+   "--space-5": "24px",
+   "--space-6": "32px",
+   "--space-7": "48px",
+   "--space-8": "64px",
+   "--space-9": "96px",
+   "--space-10": "128px",
+   "--space-page-top": "96px",
+   "--space-section": "96px",
+   "--space-intro-end": "48px",
+   "--space-head-body": "48px",
+   "--space-label": "16px",
+   "--space-title-lead": "16px",
+   "--space-title-lead-page": "24px",
+   "--space-lead-cta": "32px",
+   "--space-para": "16px",
+   "--space-row": "12px",
+   "--space-row-loose": "16px",
+   "--space-card": "24px",
+   "--space-card-gap": "12px",
+   "--ease-out": "cubic-bezier(.22, 1, .36, 1)",
+   "--ease-in-out": "cubic-bezier(.65, 0, .35, 1)",
+   "--d-fast": ".16s",
+   "--d-base": ".24s",
+   "--d-slow": ".6s",
+   "--d-travel": "1.2s",
+   "--d-pulse": "2.4s",
+   "--beat": ".4s",
+   "--stagger": "80ms",
+   "--illo-alt": "#7c5cfa",
+   "--gutter": "40px",
+   "--frame-gap": "8px",
+   "--frame-radius": "14px",
+   "--button-radius": "999px",
+   "--measure-page": "13em",
+   "--measure-section": "18em",
+   "--measure-quote": "70%",
+   "--measure-lead": "32em",
+   "--measure-body": "38em",
+   "--measure-column": "680px",
+   "--col-text": "640px",
+   "--col-wide": "880px"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    7
+   ],
+   [
+    "rgb(111, 111, 111)",
+    6
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(247, 247, 247)",
+    24
+   ],
+   [
+    "rgb(133, 133, 133)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.72)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Geist 400",
+    10
+   ],
+   [
+    "Geist 500",
+    3
+   ],
+   [
+    "Geist 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    6
+   ],
+   [
+    "13px",
+    4
+   ],
+   [
+    "16px",
+    1
+   ],
+   [
+    "28px",
+    1
+   ],
+   [
+    "9px",
+    1
+   ],
+   [
+    "12px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "999px",
+    2
+   ],
+   [
+    "8px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(240, 240, 240) 0px 0px 0px 1px, rgba(0, 0, 0, 0.06) 0px 8px 24px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://halaska.com/fonts/FKRasterRomanCompact-Smooth.woff2",
+   "https://halaska.com/fonts/Geist-Variable.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Halaska / Design studio for funded tech teams",
+  "lang": "en",
+  "description": "We partner with funded tech teams to create stand-out brands, high-converting websites and revenue-driving products. Founded by Chris Halaska, ex-Google.",
+  "h1": [
+   "Halaska, a strategic design studio for funded tech teams"
+  ],
+  "nav": [
+   "About",
+   "Get in touch",
+   "Close",
+   "Notes"
+  ]
+ },
+ "fontsLoaded": [
+  "Geist 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 13,
+  "canvas": 0,
+  "video": 8,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

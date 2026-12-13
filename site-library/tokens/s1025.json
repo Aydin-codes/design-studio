@@ -1,0 +1,181 @@
+{
+ "id": "s1025",
+ "url": "https://bumblebeespaces.com",
+ "capturedAt": "2026-12-11T05:49:56.296Z",
+ "finalUrl": "https://bumblebeespaces.com/",
+ "tokens": {
+  "title": "Bumblebee: The Space Company",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(33, 33, 33)",
+    29
+   ],
+   [
+    "rgb(0, 0, 0)",
+    17
+   ],
+   [
+    "rgb(66, 68, 72)",
+    11
+   ],
+   [
+    "rgb(255, 255, 255)",
+    7
+   ],
+   [
+    "rgb(156, 163, 175)",
+    3
+   ],
+   [
+    "rgb(107, 114, 128)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    8
+   ],
+   [
+    "rgba(255, 255, 255, 0.3)",
+    6
+   ],
+   [
+    "rgba(107, 114, 128, 0)",
+    3
+   ],
+   [
+    "rgb(0, 107, 214)",
+    2
+   ],
+   [
+    "rgba(220, 220, 220, 0.5)",
+    2
+   ],
+   [
+    "",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "MaisonNeue 500",
+    41
+   ],
+   [
+    "MaisonNeue 300",
+    21
+   ],
+   [
+    "MaisonNeue-Light 300",
+    4
+   ],
+   [
+    "MaisonNeue 400",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    35
+   ],
+   [
+    "25.008px",
+    16
+   ],
+   [
+    "36.8px",
+    9
+   ],
+   [
+    "17.6px",
+    3
+   ],
+   [
+    "12.8px",
+    3
+   ],
+   [
+    "64px",
+    1
+   ],
+   [
+    "20.8px",
+    1
+   ],
+   [
+    "15.9765px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "100px",
+    14
+   ],
+   [
+    "9999px",
+    3
+   ],
+   [
+    "",
+    1
+   ],
+   [
+    "10px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Bumblebee: The Space Company",
+  "lang": "en",
+  "description": "Bumblebee spaces: making space for what matters",
+  "h1": [
+   "Live Different",
+   "Expand space by moving your furniture and things to the ceiling. With Bumblebee, space is fully intelligent and multifunctional.",
+   "Order Bumblebee Today"
+  ],
+  "nav": [
+   "Press",
+   "Developers",
+   "Design Studio",
+   "Order Now",
+   "Developers",
+   "Design Studio",
+   "Press",
+   "Contact",
+   "Gallery",
+   "FAQ",
+   "Instagram",
+   "Twitter"
+  ]
+ },
+ "fontsLoaded": [
+  "MaisonNeue-Light normal",
+  "MaisonNeue 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 1,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 9206,
+ "mobilePageHeight": 8882,
+ "mobileOverflowX": false
+}

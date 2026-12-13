@@ -1,0 +1,323 @@
+{
+ "id": "s0793",
+ "url": "https://www.kitandace.com",
+ "capturedAt": "2026-12-11T05:44:32.338Z",
+ "finalUrl": "https://www.kitandace.com/en-us",
+ "tokens": {
+  "title": "Kit + Ace: Always Works. – Kit and Ace",
+  "body": "rgb(241, 242, 239)",
+  "cssVars": {
+   "--animation-delay": ".1s",
+   "--animation-timing": ".6s",
+   "--animation-ease": "cubic-bezier(.59, .28, .39, .83)",
+   "--animation-loop": "1",
+   "--animation-type": "transform",
+   "--animation-transform": "0, 0",
+   "--animation-target": "all",
+   "--header-text-color": "$black",
+   "--swiper-theme-color": "#007aff",
+   "--swiper-navigation-size": "44px",
+   "--oke-widget-spaceAbove": "0",
+   "--oke-widget-spaceBelow": "0",
+   "--oke-starRating-spaceAbove": "0",
+   "--oke-starRating-spaceBelow": "0",
+   "--oke-button-backgroundColor": "#1c2646",
+   "--oke-button-backgroundColorHover": "#19213e",
+   "--oke-button-backgroundColorActive": "#1c2646",
+   "--oke-button-textColor": "#fff",
+   "--oke-button-textColorHover": "#fff",
+   "--oke-button-textColorActive": "#fff",
+   "--oke-button-borderColor": "#1c2646",
+   "--oke-button-borderColorHover": "#1f62b5",
+   "--oke-button-borderColorActive": "#1c2646",
+   "--oke-button-borderRadius": "0",
+   "--oke-button-borderWidth": "0",
+   "--oke-button-fontWeight": "700",
+   "--oke-button-fontSize": "var(--oke-text-regular,14px)",
+   "--oke-button-fontFamily": "inherit",
+   "--oke-border-color": "#e5e5e5",
+   "--oke-border-width": "1px",
+   "--oke-text-primaryColor": "#000",
+   "--oke-text-secondaryColor": "#797a7e",
+   "--oke-text-small": "14px",
+   "--oke-text-regular": "16px",
+   "--oke-text-large": "28px",
+   "--oke-text-fontFamily": "inherit",
+   "--oke-avatar-size": "60px",
+   "--oke-avatar-backgroundColor": "#f4f1ec",
+   "--oke-avatar-placeholderTextColor": "#000",
+   "--oke-highlightColor": "#1c2646",
+   "--oke-shadingColor": "#f7f7f8",
+   "--oke-productImageSize": "64px",
+   "--oke-attributeBar-shadingColor": "#1c2646",
+   "--oke-attributeBar-borderColor": "#9a9db1",
+   "--oke-attributeBar-backgroundColor": "#797a7e",
+   "--oke-attributeBar-markerColor": "undefined",
+   "--oke-filter-backgroundColor": "#fff",
+   "--oke-filter-backgroundColorActive": "#676986",
+   "--oke-filter-borderColor": "#dbdde4",
+   "--oke-filter-borderColorActive": "#676986",
+   "--oke-filter-textColor": "#000",
+   "--oke-filter-textColorActive": "#fff",
+   "--oke-filter-borderRadius": "100px",
+   "--oke-filter-searchHighlightColor": "#1c2646",
+   "--oke-mediaGrid-chevronColor": "#676986",
+   "--oke-stars-foregroundColor": "#ffcf2a",
+   "--oke-stars-backgroundColor": "#e5e5e5",
+   "--oke-stars-borderWidth": "0",
+   "--kl-reviews-color-light-gray": "#e9e9eb"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    414
+   ],
+   [
+    "rgb(255, 255, 255)",
+    350
+   ],
+   [
+    "rgb(104, 57, 150)",
+    313
+   ],
+   [
+    "rgb(51, 51, 51)",
+    308
+   ],
+   [
+    "rgb(31, 37, 51)",
+    194
+   ],
+   [
+    "rgb(121, 122, 126)",
+    64
+   ],
+   [
+    "rgb(26, 35, 58)",
+    24
+   ],
+   [
+    "rgb(16, 43, 112)",
+    21
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(104, 57, 150)",
+    331
+   ],
+   [
+    "rgb(236, 234, 228)",
+    164
+   ],
+   [
+    "rgb(242, 247, 250)",
+    110
+   ],
+   [
+    "rgb(240, 240, 240)",
+    54
+   ],
+   [
+    "rgb(255, 255, 255)",
+    43
+   ],
+   [
+    "rgb(26, 35, 58)",
+    20
+   ],
+   [
+    "rgb(241, 242, 239)",
+    17
+   ],
+   [
+    "rgb(226, 227, 220)",
+    15
+   ]
+  ],
+  "fonts": [
+   [
+    "Montserrat 500",
+    782
+   ],
+   [
+    "Montserrat 600",
+    320
+   ],
+   [
+    "RiformaLLWeb 400",
+    179
+   ],
+   [
+    "RiformaLLWeb 300",
+    145
+   ],
+   [
+    "Riforma 300",
+    103
+   ],
+   [
+    "Riforma 400",
+    59
+   ],
+   [
+    "Riforma 700",
+    40
+   ],
+   [
+    "Montserrat 700",
+    28
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    408
+   ],
+   [
+    "13px",
+    356
+   ],
+   [
+    "12px",
+    329
+   ],
+   [
+    "10px",
+    308
+   ],
+   [
+    "14px",
+    177
+   ],
+   [
+    "11px",
+    71
+   ],
+   [
+    "0px",
+    16
+   ],
+   [
+    "24px",
+    13
+   ],
+   [
+    "15px",
+    10
+   ],
+   [
+    "20px",
+    9
+   ]
+  ],
+  "radii": [
+   [
+    "10px",
+    315
+   ],
+   [
+    "6px",
+    309
+   ],
+   [
+    "50%",
+    258
+   ],
+   [
+    "5px",
+    130
+   ],
+   [
+    "100%",
+    17
+   ],
+   [
+    "3px",
+    16
+   ],
+   [
+    "4px",
+    11
+   ],
+   [
+    "50px",
+    8
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.2) 0px 2px 4px 0px",
+    12
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 2px 4px 0px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.3) 0px 5px 15px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.4) 0px 0px 15px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.2) -2px 0px 6px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.gstatic.com/",
+   "https://cdn.rebuyengine.com/onsite/css/fontawesome-embed.3422a4cc844b1c79fe87.min.css",
+   "https://fonts.bunny.net/",
+   "https://fonts.bunny.net/css?family=Inter:wght@100&family=Poppins&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Kit + Ace: Always Works. – Kit and Ace",
+  "lang": "en",
+  "description": "Our timeless, technical pieces are designed to look polished, feel incredible, and move with you—from work to weekend. Designed for comfort, versatility, and ease—our pieces do more so you can do it all.",
+  "h1": [
+   "Kit + Ace: Always Works."
+  ],
+  "nav": [
+   "Back to main menu",
+   "Men's New Arrivals",
+   "Women's New Arrivals",
+   "Back to main menu",
+   "Shop All Women",
+   "Shop Sweaters",
+   "Shop all Featured",
+   "Shop All Women",
+   "The Office Edit",
+   "The Travel Edit",
+   "The Lounge Edit",
+   "The Essentials Edit",
+   "Shop all Bestsellers",
+   "New Arrivals"
+  ]
+ },
+ "fontsLoaded": [
+  "RiformaLLWeb 400",
+  "RiformaLLWeb 300",
+  "RiformaLLWeb 700",
+  "Font Awesome 5 Pro 300",
+  "Nunito Sans 300",
+  "Nunito Sans 400",
+  "Poppins 400",
+  "Poppins 700",
+  "RiformaBold 700",
+  "RiformaBold 300",
+  "RiformaBold 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 6101,
+ "mobilePageHeight": 5594,
+ "mobileOverflowX": false
+}

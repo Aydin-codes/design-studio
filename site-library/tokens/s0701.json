@@ -1,0 +1,182 @@
+{
+ "id": "s0701",
+ "url": "http://thisplacejournal.com",
+ "capturedAt": "2026-12-11T05:42:22.883Z",
+ "finalUrl": "http://thisplacejournal.com/",
+ "tokens": {
+  "title": "This Place Journal — Stories rooted in the places that shape us",
+  "body": "rgb(245, 240, 232)",
+  "cssVars": {
+   "--primary": "#2C2A1E",
+   "--secondary": "#5C5640",
+   "--accent": "#B85C2A",
+   "--bg": "#F5F0E8",
+   "--text": "#1E1C14"
+  },
+  "textColors": [
+   [
+    "rgb(30, 28, 20)",
+    25
+   ],
+   [
+    "color(srgb 0.117647 0.109804 0.0784314 / 0.55)",
+    24
+   ],
+   [
+    "rgb(44, 42, 30)",
+    20
+   ],
+   [
+    "color(srgb 0.117647 0.109804 0.0784314 / 0.35)",
+    20
+   ],
+   [
+    "color(srgb 0.117647 0.109804 0.0784314 / 0.45)",
+    1
+   ],
+   [
+    "color(srgb 0.117647 0.109804 0.0784314 / 0.6)",
+    1
+   ],
+   [
+    "rgb(184, 92, 42)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "color(srgb 0.927059 0.907922 0.876549)",
+    20
+   ],
+   [
+    "color(srgb 0.910196 0.891294 0.859922)",
+    20
+   ],
+   [
+    "color(srgb 0.172549 0.164706 0.117647 / 0.15)",
+    20
+   ],
+   [
+    "color(srgb 0.117647 0.109804 0.0784314 / 0.05)",
+    6
+   ],
+   [
+    "color(srgb 0.117647 0.109804 0.0784314 / 0.12)",
+    1
+   ],
+   [
+    "rgb(44, 42, 30)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Barlow 500",
+    25
+   ],
+   [
+    "Bebas Neue 400",
+    24
+   ],
+   [
+    "Barlow 400",
+    22
+   ],
+   [
+    "Barlow 700",
+    20
+   ],
+   [
+    "Bebas Neue 700",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    20
+   ],
+   [
+    "19.2px",
+    20
+   ],
+   [
+    "14.4px",
+    20
+   ],
+   [
+    "12.48px",
+    20
+   ],
+   [
+    "13.6px",
+    4
+   ],
+   [
+    "16px",
+    3
+   ],
+   [
+    "28px",
+    1
+   ],
+   [
+    "12.8px",
+    1
+   ],
+   [
+    "88px",
+    1
+   ],
+   [
+    "16.8px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    47
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "This Place Journal — Stories rooted in the places that shape us",
+  "lang": "en",
+  "description": "Stories rooted in the places that shape us",
+  "h1": [
+   "This Place Journal"
+  ],
+  "nav": [
+   "This Place Journal",
+   "1",
+   "2",
+   "Next →"
+  ]
+ },
+ "fontsLoaded": [
+  "Barlow 400",
+  "Barlow 500",
+  "Barlow 700",
+  "Bebas Neue 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 6625,
+ "mobilePageHeight": 10288,
+ "mobileOverflowX": false
+}

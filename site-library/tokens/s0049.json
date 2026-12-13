@@ -1,0 +1,275 @@
+{
+ "id": "s0049",
+ "url": "https://osmo.supply",
+ "capturedAt": "2026-12-11T05:25:45.448Z",
+ "finalUrl": "https://www.osmo.supply/",
+ "tokens": {
+  "title": "Osmo Supply - Dev Toolkit Built to Flex",
+  "body": "rgb(244, 244, 244)",
+  "cssVars": {
+   "--color-neutral-200": "#f4f4f4",
+   "--color-neutral-800": "#201d1d",
+   "--color-purple": "#6840ff",
+   "--dash-side-width": "19em",
+   "--color-neutral-300": "#eaeaea",
+   "--color-neutral-450": "#d8d8d8",
+   "--color-light": "var(--color-neutral-200)",
+   "--dash-hero-height-top-shrinked": "7em",
+   "--color-dark": "var(--color-neutral-800)",
+   "--color-neutral-500": "#817f7f",
+   "--color-coral": "#f84131",
+   "--color-neutral-700": "#2a2727",
+   "--dash-side-width-ignore": "19em",
+   "--dash-end-padding": "4em",
+   "--dash-col-gap": "1.5em",
+   "--dash-col-width": "0em",
+   "--dash-col-width-half": "0em",
+   "--color-neutral-400": "#e1e1e1",
+   "--dash-content-width": "0em",
+   "--dash-content-max-width": "60em",
+   "--dash-hero-height-bottom": "5.5em",
+   "--color-neutral-600": "#312e2e",
+   "--color-electric": "#a1ff62",
+   "--dash-mobile-nav-height": "calc(1.25em + 1.25em + 3em)",
+   "--dash-hero-height-top": "11em",
+   "--padding-m": "7.5em",
+   "--btn-height": "2.5em",
+   "--color-neutral-550": "#393636",
+   "--stroke-weight": "1px",
+   "--gap-xxl": "2.5em",
+   "--gap-l": "1.875em",
+   "--padding-s": "5em",
+   "--gap-xl": "2em",
+   "--gap-sm": "1.25em",
+   "--gap-xxs": ".5em",
+   "--input-height": "3em",
+   "--color-neutral-475": "#b8b8b8",
+   "--gap-xs": ".75em",
+   "--gap-m": "1.5em",
+   "--gap-s": "1em",
+   "--padding-l": "10em",
+   "--padding-xl": "12.5em",
+   "--color-neutral-950": "black",
+   "--color-black": "var(--color-neutral-900)",
+   "--nav-bar-height": "4.625em",
+   "--nav-bar-max-width-small": "38em",
+   "--container-padding": "1.875em",
+   "--color-neutral-900": "#151313",
+   "--padding-xs": "3.75em",
+   "--color-neutral-100": "white",
+   "--color-neutral-525": "#4f4c4c",
+   "--color-white": "var(--color-neutral-100)",
+   "--dash-side-width-collapsed": "5.5em",
+   "--color-purple-copy": "#6840ff"
+  },
+  "textColors": [
+   [
+    "rgb(244, 244, 244)",
+    181
+   ],
+   [
+    "rgb(32, 29, 29)",
+    132
+   ],
+   [
+    "rgb(161, 255, 98)",
+    19
+   ],
+   [
+    "rgb(248, 65, 49)",
+    5
+   ],
+   [
+    "rgb(129, 127, 127)",
+    2
+   ],
+   [
+    "rgb(216, 216, 216)",
+    2
+   ],
+   [
+    "rgb(21, 19, 19)",
+    2
+   ],
+   [
+    "rgb(122, 122, 122)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(32, 29, 29)",
+    60
+   ],
+   [
+    "rgb(244, 244, 244)",
+    26
+   ],
+   [
+    "rgb(104, 64, 255)",
+    24
+   ],
+   [
+    "rgb(49, 46, 46)",
+    20
+   ],
+   [
+    "rgb(234, 234, 234)",
+    20
+   ],
+   [
+    "rgb(161, 255, 98)",
+    17
+   ],
+   [
+    "color(srgb 0.956863 0.956863 0.956863 / 0.1)",
+    12
+   ],
+   [
+    "rgb(184, 184, 184)",
+    10
+   ]
+  ],
+  "fonts": [
+   [
+    "Haffer VF 400",
+    203
+   ],
+   [
+    "Haffer Mono 400",
+    80
+   ],
+   [
+    "Haffer XH 400",
+    42
+   ],
+   [
+    "Brisa Pro 400",
+    17
+   ],
+   [
+    "Haffer VF 500",
+    2
+   ],
+   [
+    "Haffer VF 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18px",
+    91
+   ],
+   [
+    "11px",
+    72
+   ],
+   [
+    "16px",
+    55
+   ],
+   [
+    "13px",
+    18
+   ],
+   [
+    "25px",
+    17
+   ],
+   [
+    "20px",
+    13
+   ],
+   [
+    "40px",
+    9
+   ],
+   [
+    "24px",
+    8
+   ],
+   [
+    "112px",
+    8
+   ],
+   [
+    "19px",
+    8
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    69
+   ],
+   [
+    "4px",
+    38
+   ],
+   [
+    "1600px",
+    34
+   ],
+   [
+    "5px",
+    34
+   ],
+   [
+    "3px",
+    34
+   ],
+   [
+    "16px",
+    28
+   ],
+   [
+    "48px",
+    21
+   ],
+   [
+    "160px",
+    11
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    2
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/css?family=Inter:400,700&display=swap",
+   "https://fonts.googleapis.com/css?family=Inter:400,700&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Osmo Supply - Dev Toolkit Built to Flex",
+  "lang": "en",
+  "description": "Unlock the Osmo Vault packed with Webflow & HTML resources. Get exclusive access to the elements, techniques and code behind award-winning work. The toolkit for creative developers.",
+  "h1": [
+   "Dev Toolkit"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Haffer VF 100 1000",
+  "Haffer XH 400",
+  "Haffer Mono 400",
+  "Brisa Pro 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 6,
+  "canvas": 0,
+  "video": 36,
+  "libs": [
+   "gsap",
+   "Lenis",
+   "ScrollTrigger",
+   "barba"
+  ]
+ },
+ "pageHeight": 10922,
+ "mobilePageHeight": 11422,
+ "mobileOverflowX": false
+}

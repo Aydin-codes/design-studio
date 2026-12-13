@@ -1,0 +1,284 @@
+{
+ "id": "s0058",
+ "url": "https://ponder.ai",
+ "capturedAt": "2026-12-11T05:26:33.136Z",
+ "finalUrl": "https://ponder.ai/",
+ "tokens": {
+  "title": "Ponder AI | The AI Video Editor That Cuts in Your Style",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {
+   "--black": "#020202",
+   "--white": "#f1f1f1",
+   "--secondary": "#ffffffb3",
+   "--ds-bg": "#000",
+   "--ds-surface": "#171717",
+   "--ds-surface-2": "#252525",
+   "--ds-border": "#ffffff14",
+   "--ds-border-strong": "#ffffff24",
+   "--ds-text": "#fafafa",
+   "--ds-text-2": "#fafafa94",
+   "--ds-text-3": "#fafafa61",
+   "--ds-accent": "#4a9eed",
+   "--ds-font": "\"Lay Grotesk\", Arial, sans-serif",
+   "--ds-mono": "\"Fragment Mono\", ui-monospace, monospace",
+   "--ds-display": "clamp(28px, 2.3vw, 34px)",
+   "--ds-title": "clamp(22px, 1.7vw, 26px)",
+   "--ds-body-lg": "18px",
+   "--ds-body": "16px",
+   "--ds-small": "14px",
+   "--ds-xs": "12px",
+   "--ds-radius-sm": "6px",
+   "--ds-radius": "10px",
+   "--ds-radius-lg": "14px",
+   "--ds-container": "1240px",
+   "--ds-gutter": "clamp(16px, 4vw, 40px)",
+   "--ds-section": "clamp(72px, 9vw, 128px)",
+   "--creator-bar": "0px",
+   "--ds-page-top": "calc(3.75rem + var(--creator-bar) + clamp(56px, 8vw, 120px))",
+   "--ds-ease": "cubic-bezier(.455, .03, .515, .955)"
+  },
+  "textColors": [
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.4)",
+    667
+   ],
+   [
+    "rgb(255, 255, 255)",
+    302
+   ],
+   [
+    "oklab(0.999994 0.0000455677 0.0000200868 / 0.8)",
+    225
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.5)",
+    186
+   ],
+   [
+    "rgb(250, 250, 250)",
+    139
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.25)",
+    133
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.2)",
+    128
+   ],
+   [
+    "oklch(0.87 0 0)",
+    69
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(29, 54, 90)",
+    480
+   ],
+   [
+    "rgb(29, 29, 29)",
+    300
+   ],
+   [
+    "oklab(0 0 0 / 0.8)",
+    220
+   ],
+   [
+    "rgb(255, 255, 255)",
+    116
+   ],
+   [
+    "oklch(0.708 0 0)",
+    105
+   ],
+   [
+    "rgb(165, 175, 189)",
+    91
+   ],
+   [
+    "rgb(37, 37, 37)",
+    22
+   ],
+   [
+    "rgb(23, 23, 23)",
+    21
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter Variable 450",
+    1538
+   ],
+   [
+    "Inter Variable 500",
+    335
+   ],
+   [
+    "Lay Grotesk 500",
+    223
+   ],
+   [
+    "Inter Variable 600",
+    31
+   ],
+   [
+    "Inter Variable 400",
+    19
+   ],
+   [
+    "-apple-system 400",
+    5
+   ],
+   [
+    "-apple-system 600",
+    3
+   ],
+   [
+    "Lay Grotesk 400",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "11px",
+    1045
+   ],
+   [
+    "12px",
+    373
+   ],
+   [
+    "10px",
+    347
+   ],
+   [
+    "13px",
+    143
+   ],
+   [
+    "14px",
+    92
+   ],
+   [
+    "16px",
+    28
+   ],
+   [
+    "18px",
+    26
+   ],
+   [
+    "12.96px",
+    12
+   ],
+   [
+    "24.48px",
+    10
+   ],
+   [
+    "12.1882px",
+    9
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    634
+   ],
+   [
+    "2px",
+    279
+   ],
+   [
+    "1px 1px 0px 0px",
+    240
+   ],
+   [
+    "1px",
+    115
+   ],
+   [
+    "6px",
+    70
+   ],
+   [
+    "999px",
+    37
+   ],
+   [
+    "8px",
+    34
+   ],
+   [
+    "3.35544e+07px",
+    29
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.2) 0px 0px 0px 1px inset",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0.35) 0px 30.6px 80px 0px",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0.2) 0px 0px 0px 0.5px inset",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.45) 0px 14px 30px 0px, rgba(255, 255, 255, 0.08) 0px 0px 0px 1px inset",
+    3
+   ],
+   [
+    "rgba(255, 255, 255, 0.14) 0px 0px 0px 1px inset",
+    2
+   ]
+  ],
+  "fontLinks": [
+   "https://ponder.ai/fonts/LayGrotesk-Medium.woff2",
+   "https://ponder.ai/fonts/Inter-Variable.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Ponder AI | The AI Video Editor That Cuts in Your Style",
+  "lang": "en-US",
+  "description": "Give Ponder your footage, describe the cut you want and get a first cut back in minutes. Works with Premiere, DaVinci, Final Cut and CapCut. Free to try.",
+  "h1": [
+   "The AI video editor for filmmakers.\nDescribe the cut you want. Get it back in minutes."
+  ],
+  "nav": [
+   "Ponder",
+   "Manifesto",
+   "Careers",
+   "Pricing",
+   "Docs",
+   "Download for Windows",
+   "Open web app",
+   "Home",
+   "Manifesto",
+   "Careers",
+   "Pricing",
+   "Docs",
+   "Sign in",
+   "Home"
+  ]
+ },
+ "fontsLoaded": [
+  "Inter 100 900",
+  "Inter Variable 100 900",
+  "YDYoonche 500",
+  "Lay Grotesk 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 41,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 12606,
+ "mobilePageHeight": 14060,
+ "mobileOverflowX": false
+}

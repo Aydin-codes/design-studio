@@ -1,0 +1,195 @@
+{
+ "id": "s0068",
+ "url": "https://ardor.cloud",
+ "capturedAt": "2026-12-11T05:26:37.132Z",
+ "finalUrl": "https://ardor.cloud/",
+ "tokens": {
+  "title": "Ardor — Your Cloud AI Agent, Reachable From Anywhere",
+  "body": "rgb(242, 243, 241)",
+  "cssVars": {
+   "--ui-scale": "1.25",
+   "--viewport-height": "100vh"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    245
+   ],
+   [
+    "rgba(0, 0, 0, 0.62)",
+    88
+   ],
+   [
+    "rgb(255, 255, 255)",
+    18
+   ],
+   [
+    "rgba(0, 0, 0, 0.52)",
+    8
+   ],
+   [
+    "oklab(0 0 0 / 0.9)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(255, 255, 255, 0.75)",
+    33
+   ],
+   [
+    "rgb(211, 211, 211)",
+    26
+   ],
+   [
+    "rgb(0, 0, 0)",
+    25
+   ],
+   [
+    "",
+    14
+   ],
+   [
+    "oklab(0 0 0 / 0.06)",
+    10
+   ],
+   [
+    "oklab(0 0 0 / 0.15)",
+    6
+   ],
+   [
+    "oklab(0 0 0 / 0.1)",
+    6
+   ],
+   [
+    "oklab(0 0 0 / 0.07)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Roboto Flex 400",
+    345
+   ],
+   [
+    "Doto 900",
+    16
+   ],
+   [
+    "Roboto Flex 500",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13px",
+    226
+   ],
+   [
+    "19px",
+    36
+   ],
+   [
+    "9.97527px",
+    28
+   ],
+   [
+    "12.3858px",
+    20
+   ],
+   [
+    "17.8909px",
+    18
+   ],
+   [
+    "32px",
+    16
+   ],
+   [
+    "11.2px",
+    9
+   ],
+   [
+    "11.6378px",
+    6
+   ],
+   [
+    "10px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "2.68435e+07px",
+    52
+   ],
+   [
+    "19.218px",
+    45
+   ],
+   [
+    "20px",
+    24
+   ],
+   [
+    "6.65018px",
+    14
+   ],
+   [
+    "8px",
+    14
+   ],
+   [
+    "",
+    14
+   ],
+   [
+    "12px",
+    9
+   ],
+   [
+    "0px 0px 0px 2.49382px",
+    4
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    14
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Ardor — Your Cloud AI Agent, Reachable From Anywhere",
+  "lang": "en",
+  "description": "Ardor is your AI agent in the cloud. Research, documents, apps, reports: start at your desk, check in from your phone, and it carries on with the laptop closed.",
+  "h1": [
+   "Your cloud agent. Reachable from anywhere.\nYour cloud agent.\nReachable from anywhere.",
+   "Your cloud agent. Reachable from anywhere.\nx+˚. x.x++ ++..x˚\nx+˚xx+˚x˚ +.˚x ˚+x+x+xx."
+  ],
+  "nav": [
+   "PricingPricingPricing",
+   "BlogBlogBlog",
+   "AboutAboutAbout",
+   "ContactContactContact",
+   "Pricing\nPricing",
+   "Blog\nBlog",
+   "Start Free\nStart Free"
+  ]
+ },
+ "fontsLoaded": [
+  "Doto 100 900",
+  "Roboto Flex 100 1000",
+  "Roboto Flex Fallback normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 37,
+  "canvas": 4,
+  "video": 14,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 8590,
+ "mobileOverflowX": false
+}

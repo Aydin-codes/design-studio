@@ -1,0 +1,78 @@
+{
+ "id": "s0413",
+ "url": "http://martinwecke.de",
+ "capturedAt": "2026-12-11T05:36:15.405Z",
+ "finalUrl": "https://martinwecke.de/",
+ "tokens": {
+  "title": "Martin Wecke",
+  "body": "rgb(187, 187, 187)",
+  "cssVars": {
+   "--color--bg": "#bbb",
+   "--color--text": "#111",
+   "--color--accent--1": "#7f23ff",
+   "--color--accent--2": "yellow",
+   "--type--family--1": "\"Times Newer Roman Web\",Times,serif",
+   "--type--size--1": "14px"
+  },
+  "textColors": [
+   [
+    "rgb(17, 17, 17)",
+    4
+   ],
+   [
+    "rgb(127, 35, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(187, 187, 187)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Times Newer Roman Web 400",
+    4
+   ],
+   [
+    "Times Newer Roman Web 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "64.8px",
+    4
+   ],
+   [
+    "32px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Martin Wecke",
+  "lang": "en",
+  "description": "Martin Wecke is a designer and creative developer based in Berlin. Currently at ON SIGNALS.",
+  "h1": [
+   "Martin Wecke"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Times Newer Roman Web 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

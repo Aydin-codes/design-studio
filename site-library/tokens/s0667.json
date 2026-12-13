@@ -1,0 +1,228 @@
+{
+ "id": "s0667",
+ "url": "https://www.alethia.earth",
+ "capturedAt": "2026-12-11T05:41:29.979Z",
+ "finalUrl": "https://www.alethia.earth/",
+ "tokens": {
+  "title": "Alethia",
+  "body": "rgb(15, 31, 16)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(15, 31, 16)",
+    44
+   ],
+   [
+    "rgb(255, 255, 255)",
+    32
+   ],
+   [
+    "rgb(213, 238, 188)",
+    23
+   ],
+   [
+    "rgb(245, 244, 242)",
+    16
+   ],
+   [
+    "rgba(255, 255, 255, 0.4)",
+    5
+   ],
+   [
+    "rgb(198, 241, 157)",
+    4
+   ],
+   [
+    "rgba(15, 30, 15, 0.7)",
+    2
+   ],
+   [
+    "rgba(15, 31, 16, 0.6)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(198, 241, 157)",
+    29
+   ],
+   [
+    "rgb(255, 255, 255)",
+    11
+   ],
+   [
+    "rgb(15, 31, 16)",
+    10
+   ],
+   [
+    "rgb(0, 0, 0)",
+    9
+   ],
+   [
+    "rgb(245, 244, 242)",
+    7
+   ],
+   [
+    "rgba(243, 243, 243, 0.1)",
+    5
+   ],
+   [
+    "rgb(153, 238, 255)",
+    4
+   ],
+   [
+    "rgba(255, 255, 255, 0.1)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "Geist Mono 500",
+    40
+   ],
+   [
+    "Geist Mono 400",
+    21
+   ],
+   [
+    "Geist 400",
+    19
+   ],
+   [
+    "Geist Medium 500",
+    18
+   ],
+   [
+    "Geist Mono 600",
+    11
+   ],
+   [
+    "Geist Regular 400",
+    11
+   ],
+   [
+    "Geist 500",
+    5
+   ],
+   [
+    "Geist 600",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    38
+   ],
+   [
+    "16px",
+    13
+   ],
+   [
+    "15px",
+    11
+   ],
+   [
+    "24px",
+    11
+   ],
+   [
+    "18px",
+    10
+   ],
+   [
+    "40px",
+    9
+   ],
+   [
+    "12px",
+    8
+   ],
+   [
+    "72px",
+    7
+   ],
+   [
+    "20px",
+    5
+   ],
+   [
+    "10.74px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    16
+   ],
+   [
+    "24px",
+    15
+   ],
+   [
+    "3px",
+    13
+   ],
+   [
+    "100%",
+    8
+   ],
+   [
+    "99px",
+    8
+   ],
+   [
+    "12px",
+    5
+   ],
+   [
+    "5px",
+    4
+   ],
+   [
+    "8px",
+    4
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.gstatic.com/",
+   "https://fonts.gstatic.com/"
+  ]
+ },
+ "meta": {
+  "title": "Alethia",
+  "lang": "en-US",
+  "description": "Know your impact—precisely.  End-to-end environmental intelligence powered by science, blockchain, and transparent data you can trust.",
+  "h1": [
+   "Where Ecosystem Science and Enterprise Strategy Meet"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Geist 400",
+  "Geist Mono 400",
+  "Geist Mono 600",
+  "Geist 600",
+  "Geist 500",
+  "Geist Mono 500",
+  "Geist Medium 500",
+  "Geist Regular 400",
+  "Geist SemiBold 600",
+  "Geist Regular normal",
+  "Geist Placeholder normal",
+  "Geist Medium Placeholder normal",
+  "Geist Regular Placeholder normal",
+  "Geist SemiBold Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 4,
+  "canvas": 1,
+  "video": 5,
+  "libs": []
+ },
+ "pageHeight": 13472,
+ "mobilePageHeight": 13358,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,144 @@
+{
+ "id": "s1282",
+ "url": "https://www.digitaledoetank.nl",
+ "capturedAt": "2026-12-11T05:56:53.745Z",
+ "finalUrl": "https://www.digitaledoetank.nl/",
+ "tokens": {
+  "title": "Digitale Doetank – Wegwijs in Europese technologie",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(23, 22, 20)",
+    103
+   ],
+   [
+    "rgb(255, 255, 255)",
+    87
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    19
+   ],
+   [
+    "rgba(23, 22, 20, 0.64)",
+    4
+   ],
+   [
+    "rgb(23, 22, 20)",
+    3
+   ],
+   [
+    "rgb(247, 243, 237)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.2)",
+    1
+   ],
+   [
+    "rgb(13, 128, 13)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Aspekta 500 400",
+    94
+   ],
+   [
+    "Aspekta 600 400",
+    75
+   ],
+   [
+    "Aspekta 400 400",
+    22
+   ]
+  ],
+  "fontSizes": [
+   [
+    "56px",
+    83
+   ],
+   [
+    "64px",
+    40
+   ],
+   [
+    "96px",
+    26
+   ],
+   [
+    "16px",
+    24
+   ],
+   [
+    "14px",
+    7
+   ],
+   [
+    "12px",
+    4
+   ],
+   [
+    "48px",
+    4
+   ],
+   [
+    "18.4px",
+    2
+   ],
+   [
+    "142px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "16px",
+    5
+   ],
+   [
+    "8px",
+    4
+   ],
+   [
+    "500px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Digitale Doetank – Wegwijs in Europese technologie",
+  "lang": "nl",
+  "description": "Digitale Doetank helpt publieke organisaties kiezen voor open, onafhankelijke technologie. Praktisch, actiegericht en toekomstbestendig.",
+  "h1": [
+   "Wij helpen bedrijven en overheden om digitale soevereiniteit concreet en uitvoerbaar te maken.",
+   "Ambitiebepaling",
+   "Actieplannen & uitvoering"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Aspekta 500 normal",
+  "Aspekta 600 normal",
+  "Aspekta 400 normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 6381,
+ "mobilePageHeight": 7066,
+ "mobileOverflowX": false
+}

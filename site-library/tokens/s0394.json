@@ -1,0 +1,224 @@
+{
+ "id": "s0394",
+ "url": "https://thomaswilliams.co",
+ "capturedAt": "2026-12-11T05:35:47.414Z",
+ "finalUrl": "https://thomaswilliams.co/",
+ "tokens": {
+  "title": "Thomas Williams – Design & Product",
+  "body": "rgb(17, 17, 17)",
+  "cssVars": {
+   "--font": "\"GT America\",-apple-system,BlinkMacSystemFont,sans-serif",
+   "--font-mono": "\"GT America Mono\",ui-monospace,monospace",
+   "--font-display": "\"Feature Deck\",Georgia,serif",
+   "--display-size": "29px",
+   "--display-line-height": "1.4",
+   "--hello-size": "44px",
+   "--hello-gap": "20px",
+   "--book-media-gap": "64px",
+   "--margin": "40px",
+   "--content-max-width": "720px",
+   "--sidebar-width": "300px",
+   "--icon-size": "20px",
+   "--nav-width": "200px",
+   "--nav-height": "44px",
+   "--nav-gap": "16px",
+   "--chrome-top": "calc(var(--margin) + env(safe-area-inset-top,0px))",
+   "--chrome-bottom": "calc(var(--chrome-top) + var(--icon-size) / 2 + var(--nav-height) / 2)",
+   "--bg": "#eceae6",
+   "--sidebar-bg": "#f4f2ee",
+   "--surface-raised": "#dedbd5",
+   "--card-1": "#e3e0db",
+   "--card-2": "#dad6d0",
+   "--card-3": "#cec9c2",
+   "--icon": "#231f20",
+   "--icon-muted": "#9a958e",
+   "--nav-bg": "#e3e0db",
+   "--nav-glass": "#ddd9d499",
+   "--nav-pill": "#d8d4ce",
+   "--radius": ".75rem",
+   "--background": "var(--bg)",
+   "--foreground": "#231f20",
+   "--card": "#f4f2ee",
+   "--card-foreground": "#231f20",
+   "--popover": "#f4f2ee",
+   "--popover-foreground": "#231f20",
+   "--primary": "#231f20",
+   "--primary-foreground": "#eceae6",
+   "--secondary": "var(--nav-pill)",
+   "--secondary-foreground": "#231f20",
+   "--muted": "var(--nav-bg)",
+   "--muted-foreground": "#57524d",
+   "--placeholder": "#9a958e",
+   "--note": "#b3aea7",
+   "--copy": "#231f20",
+   "--copy-accent": "#57524d",
+   "--input-bg": "var(--sidebar-bg)",
+   "--accent": "var(--nav-pill)",
+   "--accent-foreground": "#231f20",
+   "--destructive": "#dc2626",
+   "--border": "#d9d5cf",
+   "--input": "#d9d5cf",
+   "--ring": "#9a958e",
+   "--theme-transition": "background-color .4s ease,color .4s ease,border-color .4s ease",
+   "--active-index": "0"
+  },
+  "textColors": [
+   [
+    "rgb(163, 159, 153)",
+    95
+   ],
+   [
+    "rgb(238, 235, 230)",
+    84
+   ],
+   [
+    "rgb(90, 86, 81)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(33, 33, 33)",
+    38
+   ],
+   [
+    "rgb(34, 34, 34)",
+    5
+   ],
+   [
+    "rgb(238, 235, 230)",
+    3
+   ],
+   [
+    "rgb(142, 138, 132)",
+    2
+   ],
+   [
+    "rgba(27, 27, 27, 0.6)",
+    1
+   ],
+   [
+    "rgb(163, 159, 153)",
+    1
+   ],
+   [
+    "rgb(17, 17, 17)",
+    1
+   ],
+   [
+    "rgb(46, 46, 46)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "GT America Mono 400",
+    118
+   ],
+   [
+    "Feature Deck 300",
+    38
+   ],
+   [
+    "GT America 400",
+    26
+   ],
+   [
+    "GT America 500",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "17px",
+    129
+   ],
+   [
+    "29px",
+    37
+   ],
+   [
+    "18px",
+    9
+   ],
+   [
+    "15px",
+    3
+   ],
+   [
+    "13px",
+    3
+   ],
+   [
+    "14px",
+    1
+   ],
+   [
+    "44px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    36
+   ],
+   [
+    "10px",
+    12
+   ],
+   [
+    "22px",
+    4
+   ],
+   [
+    "999px",
+    4
+   ],
+   [
+    "3.35544e+07px",
+    2
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 1px 2px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Thomas Williams – Design & Product",
+  "lang": "en",
+  "description": "Ask me about Thomas Williams — VP, AI & Design at Xero.",
+  "h1": [
+   "Ask about Thomas."
+  ],
+  "nav": [
+   "LinkedIn"
+  ]
+ },
+ "fontsLoaded": [
+  "GT America 400",
+  "Feature Deck 300",
+  "Feature Deck 300 italic"
+ ],
+ "motionHints": {
+  "runningAnimations": 43,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 11137,
+ "mobilePageHeight": 7619,
+ "mobileOverflowX": false
+}

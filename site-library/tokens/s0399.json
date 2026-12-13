@@ -1,0 +1,243 @@
+{
+ "id": "s0399",
+ "url": "https://intmagic.com",
+ "capturedAt": "2026-12-11T05:35:56.950Z",
+ "finalUrl": "https://intmagic.com/",
+ "tokens": {
+  "title": "International Magic – Experience Design Studio, UK",
+  "body": "rgb(247, 247, 247)",
+  "cssVars": {
+   "--ui-breakpoint-xs": "0",
+   "--ui-breakpoint-sm": "768px",
+   "--ui-breakpoint-md": "1024px",
+   "--ui-breakpoint-lg": "1680px",
+   "--csstools-color-scheme--dark": "",
+   "--surface-bg": "#000",
+   "--surface-bg-muted": "#1a1a1a",
+   "--surface-bg-subtle": "#0d0d0d",
+   "--surface-bg-emphasis": "#f7f7f7",
+   "--surface-fg": "#f7f7f7",
+   "--surface-fg-muted": "hsla(0,0%,97%,.55)",
+   "--surface-fg-subtle": "hsla(0,0%,97%,.3)",
+   "--surface-fg-emphasis": "#000",
+   "--surface-bg-subtle-rgb": "13,13,13",
+   "--surface-border-subtle": "hsla(0,0%,100%,.15)",
+   "--surface-shadow": "rgba(0,0,0,.18)",
+   "--caption-bg": "rgba(77,77,77,.5)",
+   "--logo-color": "var(--surface-fg)",
+   "--native-accent": "#1a66ff",
+   "--bottom-control-height": "3.5rem",
+   "--bottom-control-offset": "1rem",
+   "--bottom-control-gap": "var(--bottom-control-offset)",
+   "--bottom-control-padding-y": "0.25rem",
+   "--bottom-control-inner-height": "calc(var(--bottom-control-height) - var(--bottom-control-padding-y)*2)",
+   "--button-border-radius-sm": "12px",
+   "--button-border-radius": "14px",
+   "--button-border-radius-lg": "16px",
+   "--button-border-radius-xl": "18px",
+   "--button-border-radius-rounded": "9999px",
+   "--button-border-width": "2px",
+   "--button-color-focus-ring": "hsla(0,0%,92%,.25)",
+   "--button-color-disabled-bg": "hsla(0,0%,92%,.06)",
+   "--button-color-disabled-fg": "hsla(0,0%,92%,.65)",
+   "--button-color-primary-bg": "#ebebeb",
+   "--button-color-primary-fg": "#000",
+   "--button-color-primary-fg-emphasis": "#ebebeb",
+   "--button-color-primary-outline-border": "#ebebeb",
+   "--button-color-primary-hover-bg": "#f7f7f7",
+   "--button-color-primary-active-bg": "#ebebeb",
+   "--button-color-primary-light-bg": "hsla(0,0%,100%,.1)",
+   "--button-color-primary-light-outline-border": "hsla(0,0%,100%,.1)",
+   "--button-color-primary-light-hover-bg": "hsla(0,0%,100%,.15)",
+   "--button-color-primary-light-active-bg": "hsla(0,0%,100%,.15)",
+   "--button-color-primary-ghost-hover-bg": "hsla(0,0%,100%,.1)",
+   "--button-color-primary-ghost-active-bg": "hsla(0,0%,100%,.1)",
+   "--button-color-secondary-bg": "rgba(82,82,82,.45)",
+   "--button-color-secondary-fg": "hsla(0,0%,92%,.55)",
+   "--button-color-secondary-fg-emphasis": "hsla(0,0%,92%,.45)",
+   "--button-color-secondary-outline-border": "hsla(0,0%,55%,.45)",
+   "--button-color-secondary-hover-bg": "hsla(0,0%,55%,.45)",
+   "--button-color-secondary-active-bg": "hsla(0,0%,100%,.15)",
+   "--button-color-secondary-light-bg": "rgba(51,51,51,.45)",
+   "--button-color-secondary-light-outline-border": "rgba(82,82,82,.45)",
+   "--button-color-secondary-light-hover-bg": "rgba(77,77,77,.45)",
+   "--button-color-secondary-light-active-bg": "rgba(77,77,77,.45)",
+   "--button-color-secondary-ghost-hover-bg": "rgba(51,51,51,.45)",
+   "--button-color-secondary-ghost-active-bg": "rgba(51,51,51,.45)",
+   "--button-color-tertiary-bg": "#666",
+   "--button-color-tertiary-fg": "#000",
+   "--button-color-tertiary-fg-emphasis": "hsla(0,0%,92%,.45)",
+   "--button-color-tertiary-outline-border": "hsla(0,0%,55%,.45)",
+   "--button-color-tertiary-hover-bg": "#8c8c8c",
+   "--button-color-tertiary-active-bg": "hsla(0,0%,100%,.15)",
+   "--button-color-tertiary-light-bg": "rgba(51,51,51,.45)",
+   "--button-color-tertiary-light-outline-border": "rgba(82,82,82,.45)",
+   "--button-color-tertiary-light-hover-bg": "rgba(77,77,77,.45)",
+   "--button-color-tertiary-light-active-bg": "rgba(77,77,77,.45)",
+   "--button-color-tertiary-ghost-hover-bg": "rgba(51,51,51,.45)",
+   "--button-color-tertiary-ghost-active-bg": "rgba(51,51,51,.45)",
+   "--button-color-accent-bg": "#1966ff",
+   "--button-color-accent-fg": "#ebebeb",
+   "--button-color-accent-fg-emphasis": "#4d88ff",
+   "--button-color-accent-outline-border": "#1966ff",
+   "--button-color-accent-hover-bg": "#004ce6",
+   "--button-color-accent-active-bg": "#004ce6",
+   "--button-color-accent-light-bg": "rgba(0,51,153,.45)",
+   "--button-color-accent-light-outline-border": "rgba(0,68,204,.45)",
+   "--button-color-accent-light-hover-bg": "rgba(0,51,153,.45)",
+   "--button-color-accent-light-active-bg": "rgba(0,51,153,.45)",
+   "--button-color-accent-ghost-hover-bg": "rgba(0,34,102,.45)",
+   "--button-color-accent-ghost-active-bg": "rgba(0,34,102,.45)",
+   "--button-color-danger-bg": "#ff4b19",
+   "--button-color-danger-fg": "#ebebeb",
+   "--button-color-danger-fg-emphasis": "#ff734d",
+   "--button-color-danger-outline-border": "#ff4b19",
+   "--button-color-danger-hover-bg": "#e63200",
+   "--button-color-danger-active-bg": "#e63200",
+   "--button-color-danger-light-bg": "rgba(102,22,0,.45)",
+   "--button-color-danger-light-outline-border": "rgba(204,44,0,.45)",
+   "--button-color-danger-light-hover-bg": "rgba(153,33,0,.45)",
+   "--button-color-danger-light-active-bg": "rgba(153,33,0,.45)",
+   "--button-color-danger-ghost-hover-bg": "rgba(102,22,0,.45)",
+   "--button-color-danger-ghost-active-bg": "rgba(102,22,0,.45)",
+   "--button-focus-ring": "4px",
+   "--button-sizing-height-sm": "32px",
+   "--button-sizing-height": "40px",
+   "--button-sizing-height-lg": "48px",
+   "--button-sizing-height-xl": "56px",
+   "--button-spacing-padding-sm": "12px",
+   "--button-spacing-padding": "16px",
+   "--button-spacing-padding-lg": "20px",
+   "--button-spacing-padding-xl": "24px",
+   "--button-spacing-gap-sm": "6px",
+   "--button-spacing-gap": "8px",
+   "--button-spacing-gap-lg": "10px",
+   "--button-spacing-gap-xl": "12px",
+   "--button-spacing-label": "2px",
+   "--checkbox-spacing": "0.5rem",
+   "--checkbox-background-image": "url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgZmlsbD0ibm9uZSIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBzdHJva2U9IiNmZmYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSIyIiBkPSJtNCAxMyA0LjI5MyA0LjI5M2ExIDEgMCAwIDAgMS40MTQgMEwyMCA3Ii8+PC9zdmc+\")",
+   "--checkbox-border-radius-sm": "5px",
+   "--checkbox-border-radius": "7px",
+   "--checkbox-border-radius-lg": "9px",
+   "--checkbox-border-width": "1px",
+   "--checkbox-color-fg": "#fff",
+   "--checkbox-color-focus-ring": "rgba(25,102,255,.25)",
+   "--checkbox-color-disabled-bg": "rgba(129,136,152,.06)",
+   "--checkbox-color-disabled-fg": "rgba(129,136,152,.25)",
+   "--checkbox-color-disabled-border": "rgba(129,136,152,.15)",
+   "--checkbox-color-unchecked-outline-border": "rgba(103,111,126,.55)",
+   "--checkbox-color-unchecked-solid-bg": "rgba(129,136,152,.25)",
+   "--checkbox-color-unchecked-focus-border": "#1966ff",
+   "--checkbox-color-unchecked-active-border": "#004ce6",
+   "--checkbox-color-checked-bg": "#1966ff",
+   "--checkbox-color-checked-focus-bg": "#1966ff",
+   "--checkbox-color-checked-active-bg": "#004ce6",
+   "--checkbox-color-error-border": "#ff4b19",
+   "--checkbox-color-error-fg": "#e63200",
+   "--checkbox-focus-ring": "4px",
+   "--checkbox-sizing-sm": "16px",
+   "--checkbox-sizing": "20px",
+   "--checkbox-sizing-lg": "24px",
+   "--checkbox-symbol-sm": "12px",
+   "--checkbox-symbol": "16px",
+   "--checkbox-symbol-lg": "20px"
+  },
+  "textColors": [
+   [
+    "rgb(18, 18, 18)",
+    25
+   ],
+   [
+    "rgb(77, 77, 77)",
+    22
+   ],
+   [
+    "rgba(18, 18, 18, 0.58)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(255, 255, 255, 0.5)",
+    2
+   ],
+   [
+    "rgb(18, 18, 18)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.08)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Wand UI Pro 500",
+    28
+   ],
+   [
+    "Wand UI Pro 475",
+    21
+   ]
+  ],
+  "fontSizes": [
+   [
+    "32px",
+    43
+   ],
+   [
+    "15px",
+    4
+   ],
+   [
+    "11px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "3px",
+    47
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.25) 0px 64px 72px 0px",
+    20
+   ],
+   [
+    "rgba(0, 0, 0, 0.12) 0px 12px 32px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://intmagic.com/_nuxt/fonts/WandUIProVF.ea13846.woff2",
+   "https://intmagic.com/_nuxt/fonts/WandUIProVF.f7a61af.woff"
+  ]
+ },
+ "meta": {
+  "title": "International Magic – Experience Design Studio, UK",
+  "lang": "en",
+  "description": "International Magic operates across communication, innovation and entertainment. We work with brands, institutions and artists on Creative Direction, Identity Design, Cultural Strategy and Platform Experience.",
+  "h1": [
+   "International Magic operates across communication, innovation and entertainment. We work with brands, institutions and artists on Creative Direction, Identity Design, Cultural Strategy and Platform Experience."
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Wand UI Pro 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 32,
+  "libs": []
+ },
+ "pageHeight": 66605,
+ "mobilePageHeight": 30698,
+ "mobileOverflowX": false
+}

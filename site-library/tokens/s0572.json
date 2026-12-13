@@ -1,0 +1,198 @@
+{
+ "id": "s0572",
+ "url": "https://editorialnew.com",
+ "capturedAt": "2026-12-11T05:39:42.007Z",
+ "finalUrl": "https://editorialnew.com/",
+ "tokens": {
+  "title": "Ēdìtørîaļ Něw | Pangram Pangram® Foundry + Locomotive®",
+  "body": "rgb(244, 244, 244)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(26, 26, 26)",
+    491
+   ],
+   [
+    "rgb(244, 244, 244)",
+    16
+   ],
+   [
+    "rgb(255, 255, 255)",
+    14
+   ],
+   [
+    "rgb(36, 36, 36)",
+    7
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(244, 244, 244)",
+    37
+   ],
+   [
+    "rgb(26, 26, 26)",
+    6
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(219, 219, 219)",
+    1
+   ],
+   [
+    "rgb(246, 246, 246)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Editorial New 400",
+    386
+   ],
+   [
+    "Neue Montreal 400",
+    46
+   ],
+   [
+    "Editorial New 300",
+    44
+   ],
+   [
+    "Editorial New 200",
+    24
+   ],
+   [
+    "Neue Montreal 500",
+    14
+   ],
+   [
+    "Editorial New 500",
+    10
+   ],
+   [
+    "Editorial New 900",
+    2
+   ],
+   [
+    "Editorial New 100",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "22.2222px",
+    381
+   ],
+   [
+    "16px",
+    90
+   ],
+   [
+    "44.4445px",
+    13
+   ],
+   [
+    "1111.11px",
+    8
+   ],
+   [
+    "864px",
+    6
+   ],
+   [
+    "72.889px",
+    5
+   ],
+   [
+    "12.4445px",
+    4
+   ],
+   [
+    "37.44px",
+    3
+   ],
+   [
+    "9.77776px",
+    3
+   ],
+   [
+    "57.7778px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    382
+   ],
+   [
+    "22.2222px",
+    7
+   ],
+   [
+    "36.4445px",
+    2
+   ],
+   [
+    "45.3333px",
+    2
+   ],
+   [
+    "10px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Ēdìtørîaļ Něw | Pangram Pangram® Foundry + Locomotive®",
+  "lang": "en",
+  "description": "A precise and elegant narrow serif that was designed for the long-form copy with a big enough personality to make a statement as a title. It is perfect to give your design that mid 90s retro feel while being rich and contemporary.",
+  "h1": [
+   "Editorial New",
+   "Editorial New"
+  ],
+  "nav": [
+   "Locomotive®",
+   "Editorial New",
+   "Get the font",
+   "Introduction",
+   "Customization",
+   "Characters",
+   "Font Sampler",
+   "Applications",
+   "Special Characters",
+   "Get (the font)",
+   "→ Locomotive®",
+   "Terms & Conditions",
+   "FAQ",
+   "Contact"
+  ]
+ },
+ "fontsLoaded": [
+  "Editorial New 1 999",
+  "Neue Montreal 400",
+  "Neue Montreal 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 5,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 19699,
+ "mobilePageHeight": 10356,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,181 @@
+{
+ "id": "s1253",
+ "url": "https://www.speeddial.design",
+ "capturedAt": "2026-12-11T05:56:17.623Z",
+ "finalUrl": "https://speeddialdesign.framer.website/",
+ "tokens": {
+  "title": "Speed Dial – Design Partner",
+  "body": "rgb(252, 251, 252)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(15, 20, 26)",
+    49
+   ],
+   [
+    "rgb(83, 100, 113)",
+    41
+   ],
+   [
+    "rgb(255, 255, 255)",
+    5
+   ],
+   [
+    "rgb(0, 0, 238)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    29
+   ],
+   [
+    "rgb(15, 20, 26)",
+    8
+   ],
+   [
+    "rgba(15, 20, 26, 0)",
+    6
+   ],
+   [
+    "rgba(15, 20, 26, 0.1)",
+    5
+   ],
+   [
+    "rgb(252, 251, 252)",
+    4
+   ],
+   [
+    "rgb(0, 0, 0)",
+    4
+   ],
+   [
+    "rgb(0, 113, 77)",
+    1
+   ],
+   [
+    "rgb(179, 255, 223)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 400",
+    58
+   ],
+   [
+    "Geist 600",
+    20
+   ],
+   [
+    "Inter 600",
+    14
+   ],
+   [
+    "Inter 700",
+    3
+   ],
+   [
+    "sans-serif 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    72
+   ],
+   [
+    "20px",
+    11
+   ],
+   [
+    "42px",
+    5
+   ],
+   [
+    "32px",
+    4
+   ],
+   [
+    "14px",
+    3
+   ],
+   [
+    "12px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "999px",
+    13
+   ],
+   [
+    "51px",
+    3
+   ],
+   [
+    "8px",
+    2
+   ],
+   [
+    "11px",
+    2
+   ],
+   [
+    "4px",
+    1
+   ],
+   [
+    "10px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(0, 0, 0) 0px 0px 0px 1px inset",
+    2
+   ],
+   [
+    "rgba(17, 17, 17, 0.04) 0px 0.602187px 2.04744px -0.5px, rgba(17, 17, 17, 0.05) 0px 2.28853px 7.78101px -1px, rgba(17, 17, 17, 0.08) 0px 10px 34px -1.5px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.17) 0px 0.602187px 1.56569px -1.5px, rgba(0, 0, 0, 0.14) 0px 2.28853px 5.95019px -3px, rgba(0, 0, 0, 0.02) 0px 10px 26px -4.5px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.gstatic.com/",
+   "https://fonts.gstatic.com/"
+  ]
+ },
+ "meta": {
+  "title": "Speed Dial – Design Partner",
+  "lang": "en",
+  "description": "Premium design support for early-stage startups to raise faster, build 0–1 sooner, and make an impact",
+  "h1": [
+   "Design Partner for Startup Founders"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Geist 600",
+  "Inter 400",
+  "Inter 600",
+  "Inter 700",
+  "Geist Placeholder normal",
+  "Inter Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 5,
+  "canvas": 0,
+  "video": 3,
+  "libs": []
+ },
+ "pageHeight": 8214,
+ "mobilePageHeight": 7151,
+ "mobileOverflowX": false
+}

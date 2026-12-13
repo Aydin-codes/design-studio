@@ -1,0 +1,95 @@
+{
+ "id": "s0359",
+ "url": "https://ginabartzok.de",
+ "capturedAt": "2026-12-11T05:34:51.228Z",
+ "finalUrl": "https://ginabartzok.de/",
+ "tokens": {
+  "title": "Gina Bartzok",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--width-underline": "1px"
+  },
+  "textColors": [
+   [
+    "rgb(105, 105, 105)",
+    35
+   ],
+   [
+    "rgb(0, 0, 0)",
+    26
+   ],
+   [
+    "rgb(184, 184, 184)",
+    12
+   ],
+   [
+    "rgba(255, 255, 255, 0.9)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(255, 255, 255, 0.59)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "NeueMontreal 400",
+    74
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14.4px",
+    73
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.07) 0px 0px 0px 1px inset",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Gina Bartzok",
+  "lang": "en",
+  "description": "",
+  "h1": [],
+  "nav": [
+   "Gina Bartzok",
+   "VoiceLine",
+   "Mail",
+   "Instagram",
+   "Bookshelf"
+  ]
+ },
+ "fontsLoaded": [
+  "NeueMontreal 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 8,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

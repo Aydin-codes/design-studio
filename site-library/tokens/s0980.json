@@ -1,0 +1,62 @@
+{
+ "id": "s0980",
+ "url": "https://www.tampicolastinglove.com",
+ "capturedAt": "2026-12-11T05:48:57.651Z",
+ "finalUrl": "https://www.tampicolastinglove.com/",
+ "tokens": {
+  "title": "Tampico Lasting Love",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    5
+   ],
+   [
+    "rgb(51, 51, 51)",
+    1
+   ]
+  ],
+  "backgrounds": [],
+  "fonts": [
+   [
+    "Authenticsans condensed 90 400",
+    6
+   ]
+  ],
+  "fontSizes": [
+   [
+    "24px",
+    5
+   ],
+   [
+    "46px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Tampico Lasting Love",
+  "lang": "",
+  "description": "",
+  "h1": [
+   "Music scientifically engineered by NASA scientists to groove relatively hard."
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Authenticsans condensed 90 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

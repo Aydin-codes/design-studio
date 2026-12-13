@@ -1,0 +1,158 @@
+{
+ "id": "s1252",
+ "url": "https://uselessfund.com",
+ "capturedAt": "2026-12-11T05:56:16.313Z",
+ "finalUrl": "https://uselessfund.com/",
+ "tokens": {
+  "title": "The Useless Fund | Give money. Expect nothing.",
+  "body": "rgb(0, 128, 128)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    24
+   ],
+   [
+    "rgb(255, 255, 255)",
+    12
+   ],
+   [
+    "rgb(0, 0, 170)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(192, 192, 192)",
+    17
+   ],
+   [
+    "rgb(255, 255, 255)",
+    5
+   ],
+   [
+    "rgb(220, 220, 220)",
+    2
+   ],
+   [
+    "rgb(0, 0, 128)",
+    1
+   ],
+   [
+    "rgb(244, 211, 94)",
+    1
+   ],
+   [
+    "rgb(0, 160, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Tahoma 700",
+    18
+   ],
+   [
+    "Tahoma 400",
+    11
+   ],
+   [
+    "Courier New 400",
+    5
+   ],
+   [
+    "Courier New 700",
+    2
+   ],
+   [
+    "Arial 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    11
+   ],
+   [
+    "14px",
+    8
+   ],
+   [
+    "16px",
+    6
+   ],
+   [
+    "18px",
+    4
+   ],
+   [
+    "24px",
+    3
+   ],
+   [
+    "42px",
+    1
+   ],
+   [
+    "58px",
+    1
+   ],
+   [
+    "32px",
+    1
+   ],
+   [
+    "25px",
+    1
+   ],
+   [
+    "13px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.35) 5px 5px 0px 0px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.35) 10px 10px 0px 0px",
+    1
+   ],
+   [
+    "rgb(64, 64, 64) -3px -3px 0px 0px inset, rgba(0, 0, 0, 0.25) 4px 4px 0px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.25) 4px 4px 0px 0px",
+    1
+   ],
+   [
+    "rgb(0, 96, 0) -2px -2px 0px 0px inset",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "The Useless Fund | Give money. Expect nothing.",
+  "lang": "en",
+  "description": "THE USELESS FUND is an independent internet art project. People may voluntarily contribute money while expecting absolutely nothing in return.",
+  "h1": [
+   "USELESS FUND"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

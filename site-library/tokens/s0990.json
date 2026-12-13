@@ -1,0 +1,151 @@
+{
+ "id": "s0990",
+ "url": "https://www.houseofhoney.com",
+ "capturedAt": "2026-12-11T05:49:13.313Z",
+ "finalUrl": "https://www.houseofhoney.com/",
+ "tokens": {
+  "title": "House of Honey | Interior Design Studio",
+  "body": "rgb(14, 14, 14)",
+  "cssVars": {
+   "--vt-duration": "1s",
+   "--vt-easing": "cubic-bezier(.7, 0, .25, 1)"
+  },
+  "textColors": [
+   [
+    "rgb(51, 25, 23)",
+    34
+   ],
+   [
+    "rgb(237, 204, 190)",
+    31
+   ],
+   [
+    "rgb(252, 114, 196)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(237, 204, 190)",
+    22
+   ],
+   [
+    "rgb(51, 25, 23)",
+    7
+   ],
+   [
+    "oklab(0.249303 0.0380599 0.0178903 / 0.2)",
+    4
+   ],
+   [
+    "rgb(14, 14, 14)",
+    1
+   ],
+   [
+    "color(srgb 0.929412 0.8 0.745098 / 0.3)",
+    1
+   ],
+   [
+    "rgb(252, 114, 196)",
+    1
+   ],
+   [
+    "oklab(0.249303 0.0380599 0.0178903 / 0.5)",
+    1
+   ],
+   [
+    "oklab(0.869408 0.0301102 0.0293909 / 0.2)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "neueHaasGrotesk 400",
+    49
+   ],
+   [
+    "noeText 400",
+    16
+   ],
+   [
+    "canora 400",
+    6
+   ]
+  ],
+  "fontSizes": [
+   [
+    "19.7388px",
+    22
+   ],
+   [
+    "15.7388px",
+    13
+   ],
+   [
+    "17.7388px",
+    12
+   ],
+   [
+    "44.8653px",
+    8
+   ],
+   [
+    "536.898px",
+    6
+   ],
+   [
+    "30.9551px",
+    5
+   ],
+   [
+    "60.8653px",
+    2
+   ],
+   [
+    "15.4776px",
+    2
+   ],
+   [
+    "21.4776px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "9999px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "House of Honey | Interior Design Studio",
+  "lang": "en",
+  "description": "House of Honey designs soulful, expressive interiors where life is celebrated. A California-based studio creating spaces with warmth, craft and character.",
+  "h1": [],
+  "nav": [
+   "Studio",
+   "Spaces",
+   "The Buzz",
+   "Dear Honey",
+   "Press Room",
+   "Get in Touch"
+  ]
+ },
+ "fontsLoaded": [
+  "canora 400",
+  "noeText 400",
+  "noeText Fallback normal",
+  "neueHaasGrotesk 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 7,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 8435,
+ "mobilePageHeight": 8883,
+ "mobileOverflowX": false
+}

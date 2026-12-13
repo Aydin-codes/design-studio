@@ -1,0 +1,93 @@
+{
+ "id": "s1048",
+ "url": "https://arkitektkontoretvest.no",
+ "capturedAt": "2026-12-11T05:50:29.220Z",
+ "finalUrl": "https://arkitektkontoretvest.no/",
+ "tokens": {
+  "title": "Arkitektkontoret Vest",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--wp-internal-comment": "\"Placeholder for wp_hoist_late_printed_styles() to replace with the global-styles printed at wp_footer.\""
+  },
+  "textColors": [
+   [
+    "rgb(52, 52, 52)",
+    1168
+   ],
+   [
+    "rgb(227, 219, 207)",
+    25
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(52, 52, 52)",
+    25
+   ],
+   [
+    "rgb(245, 242, 237)",
+    7
+   ]
+  ],
+  "fonts": [
+   [
+    "bastardo 400",
+    1193
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    615
+   ],
+   [
+    "18px",
+    516
+   ],
+   [
+    "20px",
+    48
+   ],
+   [
+    "16px",
+    12
+   ],
+   [
+    "12px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "9999px",
+    26
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Arkitektkontoret Vest",
+  "lang": "en-US",
+  "description": "Vi har bred erfaring med alt fra hytter og boliger til kontorbygg og offentlige bygg, og har Sandnes, Stavanger og Jæren som sitt nedslagsfelt.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "bastardo 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": [
+   "gsap",
+   "Lenis",
+   "ScrollTrigger",
+   "barba"
+  ]
+ },
+ "pageHeight": 15520,
+ "mobilePageHeight": 13532,
+ "mobileOverflowX": false
+}

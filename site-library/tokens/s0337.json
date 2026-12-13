@@ -1,0 +1,189 @@
+{
+ "id": "s0337",
+ "url": "https://yavorovskyiartem.com",
+ "capturedAt": "2026-12-11T05:34:01.262Z",
+ "finalUrl": "https://yavorovskyiartem.com/",
+ "tokens": {
+  "title": "Artem Yavorovskyi — Web Designer & Webflow Developer",
+  "body": "rgb(10, 9, 9)",
+  "cssVars": {
+   "--black-main": "#0a0909",
+   "--_sizes---80px": "5rem",
+   "--_sizes---72px": "4.5rem",
+   "--_sizes---52px": "3.25rem",
+   "--_sizes---44px": "2.75rem",
+   "--white-main": "#f2f2f2",
+   "--_sizes---40px": "2.5rem",
+   "--_sizes---32px": "2rem",
+   "--_sizes---28px": "1.75rem",
+   "--_sizes---24px": "1.5rem",
+   "--_sizes---16px": "1rem",
+   "--_sizes---4px": ".25rem",
+   "--_sizes---12px": ".75rem",
+   "--grey-additional": "#959595",
+   "--error-red": "#c91212",
+   "--_sizes---20px": "1.25rem",
+   "--_sizes---8px": ".5rem",
+   "--_sizes---1px": ".0625rem",
+   "--stroke": "#262525",
+   "--_sizes---120px": "7.5rem",
+   "--_sizes---100px": "6.25rem",
+   "--_sizes---140px": "8.75rem",
+   "--_sizes---0px": "0rem",
+   "--grey-dark": "#676666",
+   "--_sizes---64px": "4rem",
+   "--_sizes---56px": "3.5rem",
+   "--_sizes---200px": "12.5rem",
+   "--grey-light": "#e8e8e8",
+   "--stroke-hover": "#e3e3e3",
+   "--stroke-pressed": "#d9d9d9",
+   "--_sizes---2px": ".125rem",
+   "--_sizes---18px": "1.125rem",
+   "--_sizes---22px": "1.375rem",
+   "--_sizes---36px": "2.25rem",
+   "--_sizes---48px": "3rem",
+   "--_sizes---92px": "5.75rem",
+   "--_sizes---112px": "7rem",
+   "--font-from": "16",
+   "--font-to": "16",
+   "--vw-from": "calc(1920 / 100)",
+   "--vw-to": "calc(2400 / 100)",
+   "--coefficient": "calc((var(--font-to) - var(--font-from)) / (var(--vw-to) - var(--vw-from)))",
+   "--base": "calc((var(--font-from) - var(--vw-from) * var(--coefficient)) / 16)"
+  },
+  "textColors": [
+   [
+    "rgb(242, 242, 242)",
+    122
+   ],
+   [
+    "rgb(10, 9, 9)",
+    40
+   ],
+   [
+    "rgb(103, 102, 102)",
+    29
+   ],
+   [
+    "rgb(149, 149, 149)",
+    5
+   ],
+   [
+    "rgb(201, 18, 18)",
+    2
+   ],
+   [
+    "rgb(51, 51, 51)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(255, 255, 255, 0)",
+    17
+   ],
+   [
+    "rgb(232, 232, 232)",
+    13
+   ],
+   [
+    "rgb(242, 242, 242)",
+    11
+   ],
+   [
+    "rgba(221, 221, 221, 0)",
+    1
+   ],
+   [
+    "rgba(237, 237, 237, 0)",
+    1
+   ],
+   [
+    "rgba(239, 239, 239, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Helveticaneuecyr Roman 400",
+    162
+   ],
+   [
+    "Helveticaneuecyr 300",
+    36
+   ],
+   [
+    "Arial 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    99
+   ],
+   [
+    "10.5px",
+    64
+   ],
+   [
+    "28px",
+    28
+   ],
+   [
+    "45.5px",
+    6
+   ],
+   [
+    "21px",
+    1
+   ],
+   [
+    "70px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "7px",
+    8
+   ],
+   [
+    "50%",
+    2
+   ],
+   [
+    "100%",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Artem Yavorovskyi — Web Designer & Webflow Developer",
+  "lang": "en",
+  "description": "Web designer and Webflow developer from Kharkiv, Ukraine. I help businesses build websites that work for their goals — design, branding, development",
+  "h1": [
+   "Websites for businesses ready to stand out online"
+  ],
+  "nav": [
+   "Works",
+   "About",
+   "Blog"
+  ]
+ },
+ "fontsLoaded": [
+  "Helveticaneuecyr Roman 400",
+  "Helveticaneuecyr 300"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 5335,
+ "mobilePageHeight": 9423,
+ "mobileOverflowX": false
+}

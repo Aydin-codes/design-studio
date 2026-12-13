@@ -1,0 +1,238 @@
+{
+ "id": "s0458",
+ "url": "https://thetinypod.com",
+ "capturedAt": "2026-12-11T05:37:17.614Z",
+ "finalUrl": "https://thetinypod.com/",
+ "tokens": {
+  "title": "𝘁𝗶𝗻𝘆Pod",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    44
+   ],
+   [
+    "rgb(255, 255, 255)",
+    10
+   ],
+   [
+    "rgb(32, 96, 255)",
+    8
+   ],
+   [
+    "rgba(0, 0, 0, 0.7)",
+    6
+   ],
+   [
+    "rgba(54, 54, 54, 0.7)",
+    5
+   ],
+   [
+    "rgb(107, 107, 107)",
+    4
+   ],
+   [
+    "rgb(117, 117, 117)",
+    4
+   ],
+   [
+    "rgb(26, 26, 26)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    17
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    3
+   ],
+   [
+    "rgb(32, 96, 255)",
+    3
+   ],
+   [
+    "rgba(242, 242, 242, 0.9)",
+    3
+   ],
+   [
+    "rgba(242, 242, 242, 0.56)",
+    3
+   ],
+   [
+    "rgb(153, 238, 255)",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.4)",
+    3
+   ],
+   [
+    "rgba(255, 0, 0, 0)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Albert Sans 600",
+    42
+   ],
+   [
+    "Albert Sans 500",
+    24
+   ],
+   [
+    "Albert Sans 700",
+    8
+   ],
+   [
+    "General Sans 400",
+    6
+   ],
+   [
+    "Albert Sans 400",
+    3
+   ],
+   [
+    "Satoshi 700",
+    3
+   ],
+   [
+    "Albert Sans 300",
+    2
+   ],
+   [
+    "ITC Garamond Std Light Narrow 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "30px",
+    16
+   ],
+   [
+    "15px",
+    12
+   ],
+   [
+    "22px",
+    11
+   ],
+   [
+    "14px",
+    11
+   ],
+   [
+    "24px",
+    8
+   ],
+   [
+    "0px",
+    5
+   ],
+   [
+    "58px",
+    4
+   ],
+   [
+    "19px",
+    4
+   ],
+   [
+    "15.5px",
+    3
+   ],
+   [
+    "16px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "200px",
+    86
+   ],
+   [
+    "20px",
+    45
+   ],
+   [
+    "16px",
+    21
+   ],
+   [
+    "13px",
+    7
+   ],
+   [
+    "287px",
+    4
+   ],
+   [
+    "30px",
+    3
+   ],
+   [
+    "70px",
+    3
+   ],
+   [
+    "140px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(208, 210, 214, 0.36) 0px 0.602187px 2.04744px -1.33333px, rgba(208, 210, 214, 0.31) 0px 2.28853px 7.78101px -2.66667px, rgba(208, 210, 214, 0.09) 0px 10px 34px -4px",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0.12) 0px 0.517525px 1.13855px -1.125px, rgba(0, 0, 0, 0.11) 0px 1.56943px 3.45274px -2.25px, rgba(0, 0, 0, 0.09) 0px 4.14872px 9.12719px -3.375px, rgba(0, 0, 0, 0.01) 0px 13px 28.6px -4.5px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.12) 0px 0.517525px 1.13855px -1.125px, rgba(0, 0, 0, 0.114) 0px 1.56943px 3.45274px -2.25px, rgba(0, 0, 0, 0.09) 0px 4.14872px 9.12719px -3.375px, rgba(0, 0, 0, 0.016) 0px 13px 28.6px -4.5px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.gstatic.com/"
+  ]
+ },
+ "meta": {
+  "title": "𝘁𝗶𝗻𝘆Pod",
+  "lang": "en",
+  "description": "Your phone away from phone.",
+  "h1": [
+   "Say hello to tinyPod."
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Albert Sans 300",
+  "Albert Sans 400",
+  "Albert Sans 500",
+  "Albert Sans 600",
+  "Albert Sans 700",
+  "ITC Garamond Std Light Condensed normal",
+  "ITC Garamond Std Light Narrow normal",
+  "General Sans 400",
+  "Satoshi 700",
+  "Albert Sans Placeholder normal",
+  "General Sans Placeholder normal",
+  "Satoshi Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 4,
+  "canvas": 0,
+  "video": 4,
+  "libs": []
+ },
+ "pageHeight": 16804,
+ "mobilePageHeight": 18027,
+ "mobileOverflowX": false
+}

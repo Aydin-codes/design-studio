@@ -1,0 +1,67 @@
+{
+ "id": "s0981",
+ "url": "http://chrisread.tv",
+ "capturedAt": "2026-12-11T05:48:58.325Z",
+ "finalUrl": "http://chrisread.tv/",
+ "tokens": {
+  "title": "Chris Read",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "",
+    18
+   ]
+  ],
+  "fonts": [
+   [
+    "ReaderRegular 400",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    18
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    18
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Chris Read",
+  "lang": "",
+  "description": "Chris Read",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "ReaderRegular normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 18,
+  "libs": []
+ },
+ "pageHeight": 5149,
+ "mobilePageHeight": 3949,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,240 @@
+{
+ "id": "s0102",
+ "url": "https://safestep.org.uk",
+ "capturedAt": "2026-12-11T05:27:32.849Z",
+ "finalUrl": "https://safestep.org.uk/",
+ "tokens": {
+  "title": "Alcohol support app with personalised check-ins",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(10, 12, 14)",
+    90
+   ],
+   [
+    "rgb(255, 255, 255)",
+    36
+   ],
+   [
+    "rgb(99, 99, 96)",
+    24
+   ],
+   [
+    "rgb(79, 93, 88)",
+    20
+   ],
+   [
+    "rgb(13, 158, 126)",
+    16
+   ],
+   [
+    "rgb(93, 109, 103)",
+    12
+   ],
+   [
+    "rgb(125, 138, 133)",
+    9
+   ],
+   [
+    "rgb(97, 113, 107)",
+    9
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    21
+   ],
+   [
+    "rgb(212, 235, 227)",
+    20
+   ],
+   [
+    "rgb(237, 247, 243)",
+    17
+   ],
+   [
+    "rgb(246, 250, 248)",
+    16
+   ],
+   [
+    "rgb(10, 12, 14)",
+    15
+   ],
+   [
+    "rgb(238, 246, 242)",
+    9
+   ],
+   [
+    "rgb(13, 158, 126)",
+    8
+   ],
+   [
+    "rgba(13, 158, 126, 0.7)",
+    8
+   ]
+  ],
+  "fonts": [
+   [
+    "ui-sans-serif 400",
+    103
+   ],
+   [
+    "ui-sans-serif 600",
+    60
+   ],
+   [
+    "ui-sans-serif 500",
+    55
+   ],
+   [
+    "emilio 300",
+    32
+   ],
+   [
+    "SFMono-Regular 500",
+    30
+   ],
+   [
+    "SFMono-Regular 600",
+    24
+   ],
+   [
+    "ui-sans-serif 700",
+    15
+   ],
+   [
+    "emilio 400",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "11px",
+    64
+   ],
+   [
+    "14px",
+    50
+   ],
+   [
+    "12px",
+    44
+   ],
+   [
+    "13px",
+    39
+   ],
+   [
+    "10px",
+    36
+   ],
+   [
+    "15px",
+    26
+   ],
+   [
+    "17px",
+    10
+   ],
+   [
+    "16px",
+    10
+   ],
+   [
+    "62px",
+    8
+   ],
+   [
+    "18px",
+    8
+   ]
+  ],
+  "radii": [
+   [
+    "9999px",
+    188
+   ],
+   [
+    "22px",
+    13
+   ],
+   [
+    "28px",
+    12
+   ],
+   [
+    "16px",
+    8
+   ],
+   [
+    "30px",
+    8
+   ],
+   [
+    "60px",
+    6
+   ],
+   [
+    "38px",
+    6
+   ],
+   [
+    "24px",
+    4
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(255, 236, 165, 0.45) 0px 0px 22px 0px, rgba(255, 222, 120, 0.18) 0px 0px 48px 0px",
+    20
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.18) 0px 24px 60px 0px",
+    10
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(17, 21, 24, 0.06) 0px 16px 36px 0px",
+    8
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(17, 21, 24, 0.18) 0px 42px 110px 0px",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(17, 21, 24, 0.04) 0px 10px 20px 0px",
+    6
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Alcohol support app with personalised check-ins",
+  "lang": "en",
+  "description": "SafeStep is an alcohol support app with personalised check-ins, guided sessions, medication reminders, and practical next steps.",
+  "h1": [
+   "Alcohol recovery is personal. Support should be too."
+  ],
+  "nav": [
+   "SafeStep",
+   "About",
+   "How it works",
+   "Get involved",
+   "Resources",
+   "Partner with us"
+  ]
+ },
+ "fontsLoaded": [
+  "emilio 300"
+ ],
+ "motionHints": {
+  "runningAnimations": 26,
+  "canvas": 0,
+  "video": 2,
+  "libs": []
+ },
+ "pageHeight": 8598,
+ "mobilePageHeight": 12025,
+ "mobileOverflowX": false
+}

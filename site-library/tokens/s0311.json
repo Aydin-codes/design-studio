@@ -1,0 +1,299 @@
+{
+ "id": "s0311",
+ "url": "https://bleibtgleich.dev",
+ "capturedAt": "2026-12-11T05:33:27.110Z",
+ "finalUrl": "https://bleibtgleich.dev/",
+ "tokens": {
+  "title": "bleibtgleich - UX/UI Designer & Developer",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--_fonts---font-body": "\"Akzidenz Grotesk Pro\",Arial,sans-serif",
+   "--_colors---content--primary": "var(--_global-colors---black--100)",
+   "--_fonts---font-display": "\"Akzidenz Grotesk Pro\",Arial,sans-serif",
+   "--_fonts---h1--size": "calc(90rem/var(--_special-units---global--scale-ratio))",
+   "--_fonts---h1--line-height": "88%",
+   "--_fonts---h1--letter-spacing": "-.30938rem",
+   "--_fonts---h2--size": "calc(40rem/var(--_special-units---global--scale-ratio))",
+   "--_fonts---h2--line-height": "80%",
+   "--_fonts---h2--letter-spacing": "-.1rem",
+   "--_fonts---h3--size": "0rem",
+   "--_fonts---h3--line-height": "0%",
+   "--_fonts---h3--letter-spacing": "0em",
+   "--_fonts---h4--size": "0rem",
+   "--_fonts---h4--line-height": "0%",
+   "--_fonts---h4--letter-spacing": "0em",
+   "--_fonts---h5--size": "0rem",
+   "--_fonts---h5--line-height": "0%",
+   "--_fonts---h5--letter-spacing": "0em",
+   "--_fonts---h6--size": "0rem",
+   "--_fonts---h6--line-height": "0%",
+   "--_fonts---h6--letter-spacing": "0em",
+   "--_fonts---p1--size": "calc(14rem/var(--_special-units---global--scale-ratio))",
+   "--_fonts---p1--line-height": "107.143%",
+   "--_fonts---p1--letter-spacing": "-.02625rem",
+   "--_units---u-0": "var(--0px)",
+   "--_special-units---global--100vh": "100vh",
+   "--_units---u-120": "var(--120px)",
+   "--_units---u-104": "var(--104px)",
+   "--_special-units---1-cell": "calc(162rem/var(--_special-units---global--scale-ratio))",
+   "--_special-units---grid-gap": "var(--16px)",
+   "--_special-units---global--scale-ratio": "14.4",
+   "--_colors---base-1000--primary<deleted|variable-e3bd1c8d-553d-0b31-6f51-9832056faf72>": "var(--_global-colors---black--100)",
+   "--_units---u-240": "var(--240px)",
+   "--_colors---content--secondary": "var(--_global-colors---black--50)",
+   "--_special-units---offset-r<deleted|variable-a0e89c53-377b-3777-d58c-e4df6e7ab1ac>": "var(--_units---u-96)",
+   "--_special-units---offset-l<deleted|variable-30466633-11b6-a046-992f-eb88a27f8196>": "var(--_units---u-96)",
+   "--_special-units---stroke": "calc(.25rem/var(--_special-units---global--scale-ratio))",
+   "--_colors---border--100": "var(--_global-colors---black--100)",
+   "--_units---u-72": "var(--72px)",
+   "--_units---u-4": "var(--4px)",
+   "--_units---u-8": "var(--8px)",
+   "--_units---u-12": "var(--12px)",
+   "--_units---u-16": "var(--16px)",
+   "--_units---u-24": "var(--24px)",
+   "--_units---u-32": "var(--32px)",
+   "--_units---u-48": "var(--48px)",
+   "--_units---u-56<deleted|variable-97f9ea58-bf7b-f00d-289a-613711710c7e>": "var(--56px)",
+   "--_units---u-64": "var(--64px)",
+   "--_units---u-72<deleted|variable-65c271e0-fac9-e30f-7e0f-bc719f77cad2>": "var(--72px)",
+   "--_units---u-96": "var(--96px)",
+   "--_units---u-144": "var(--144px)",
+   "--_colors---base-0--primary<deleted|variable-f1179a9d-30b5-1e3f-96f6-899fd417379c>": "var(--_global-colors---white--100)",
+   "--_colors---base-1000--gray-text<deleted|variable-645e4484-5744-3503-a72c-ae6a6768a162>": "var(--_global-colors---black--50)",
+   "--_colors---additional--success": "#1ba64b",
+   "--_colors---additional--alert": "#ffa800",
+   "--_colors---additional--error": "#e23d3d",
+   "--_units---u-192": "var(--192px)",
+   "--_fonts---l1--size": "1rem",
+   "--_fonts---l1--line-height": "100%",
+   "--_fonts---l1--letter-spacing": "-.016em",
+   "--_colors---background--transparent": "transparent",
+   "--_colors---background--bg": "var(--_global-colors---white--100)",
+   "--_colors---base-1000--disabled<deleted|variable-4bea2a64-c1bd-a9f2-0bae-bb923fd86333>": "var(--_global-colors---black--30)",
+   "--_colors---brand-500--primary<deleted|variable-91ff398b-1b86-c83e-9325-f542c634d71f>": "var(--_global-colors---brand-500--100\\<deleted\\|variable-39f736b9-5144-ec20-1cef-43d0e29fc9c5\\>)",
+   "--_special-units---global--padding": "var(--_units---u-16)",
+   "--_global-colors---black--5": "#0000000d",
+   "--_global-colors---black--10": "#0000001a",
+   "--_colors--nav---indicator--fill": "var(--_global-colors---black--100)",
+   "--_colors--nav---indicator--content-active": "var(--_global-colors---white--100)",
+   "--_colors---fill--tertiary": "var(--_global-colors---black--5)",
+   "--_colors--nav---background--bg-1": "var(--_global-colors---gray--base-200)",
+   "--_colors--nav---background--bg-3": "var(--_global-colors---gray--base-075)",
+   "--_colors--nav---background--bg-2": "var(--_global-colors---gray--base-150)",
+   "--_colors--nav---indicator--border": "var(--_colors---border--100)",
+   "--_colors--nav---indicator--content": "var(--_global-colors---black--100)",
+   "--104px": "calc(104rem/var(--_special-units---global--scale-ratio))",
+   "--72px": "calc(72rem/var(--_special-units---global--scale-ratio))",
+   "--_units---u-20": "var(--20px)",
+   "--_units---u-80": "var(--80px)",
+   "--_units---u-6": "var(--6px)",
+   "--64px": "calc(64rem/var(--_special-units---global--scale-ratio))",
+   "--_colors---fill--primary": "var(--_global-colors---black--100)",
+   "--_colors---border--10": "var(--_global-colors---black--10)",
+   "--_units---u-200": "var(--200px)",
+   "--_colors---background--bg-2": "#f2f2f2",
+   "--_units---u-128": "var(--128px)",
+   "--96px": "calc(96rem/var(--_special-units---global--scale-ratio))",
+   "--_colors---content-diff--primary": "var(--_global-colors---white--100)",
+   "--_global-colors---white--100": "white",
+   "--_units---u-10": "var(--10px)",
+   "--_colors---content--tertiary": "var(--_global-colors---black--30)",
+   "--_units---u-2": "var(--2px)",
+   "--_global-colors---black--100": "#000",
+   "--_units---u-40": "var(--40px)",
+   "--0px": "calc(0rem/var(--_special-units---global--scale-ratio))",
+   "--1px": "calc(1rem/var(--_special-units---global--scale-ratio))",
+   "--2px": "calc(2rem/var(--_special-units---global--scale-ratio))",
+   "--4px": "calc(4rem/var(--_special-units---global--scale-ratio))",
+   "--6px": "calc(6rem/var(--_special-units---global--scale-ratio))",
+   "--8px": "calc(8rem/var(--_special-units---global--scale-ratio))",
+   "--10px": "calc(10rem/var(--_special-units---global--scale-ratio))",
+   "--12px": "calc(12rem/var(--_special-units---global--scale-ratio))",
+   "--16px": "calc(16rem/var(--_special-units---global--scale-ratio))",
+   "--20px": "calc(20rem/var(--_special-units---global--scale-ratio))",
+   "--24px": "calc(24rem/var(--_special-units---global--scale-ratio))",
+   "--28px": "calc(28rem/var(--_special-units---global--scale-ratio))",
+   "--32px": "calc(32rem/var(--_special-units---global--scale-ratio))",
+   "--36px": "calc(36rem/var(--_special-units---global--scale-ratio))",
+   "--40px": "calc(40rem/var(--_special-units---global--scale-ratio))",
+   "--44px": "calc(44rem/var(--_special-units---global--scale-ratio))",
+   "--48px": "calc(48rem/var(--_special-units---global--scale-ratio))",
+   "--52px": "calc(52rem/var(--_special-units---global--scale-ratio))",
+   "--56px": "calc(56rem/var(--_special-units---global--scale-ratio))",
+   "--60px": "calc(60rem/var(--_special-units---global--scale-ratio))",
+   "--68px": "calc(68rem/var(--_special-units---global--scale-ratio))",
+   "--80px": "calc(80rem/var(--_special-units---global--scale-ratio))",
+   "--88px": "calc(88rem/var(--_special-units---global--scale-ratio))",
+   "--112px": "calc(112rem/var(--_special-units---global--scale-ratio))",
+   "--120px": "calc(120rem/var(--_special-units---global--scale-ratio))",
+   "--128px": "calc(128rem/var(--_special-units---global--scale-ratio))",
+   "--144px": "calc(144rem/var(--_special-units---global--scale-ratio))",
+   "--168px": "calc(168rem/var(--_special-units---global--scale-ratio))",
+   "--192px": "calc(192rem/var(--_special-units---global--scale-ratio))",
+   "--200px": "calc(200rem/var(--_special-units---global--scale-ratio))",
+   "--240px": "calc(240rem/var(--_special-units---global--scale-ratio))",
+   "--_units---u-36": "var(--36px)",
+   "--_global-colors---black--50": "#00000080",
+   "--_global-colors---black--30": "#0000004d",
+   "--_global-colors---white--50": "#ffffff80",
+   "--_global-colors---white--30": "#ffffff4d",
+   "--_global-colors---white--10": "#ffffff1a",
+   "--_global-colors---white--5": "#ffffff0d",
+   "--_global-colors---limestone--100": "#cebdb2",
+   "--_global-colors---limestone--50": "#cebdb280",
+   "--_global-colors---limestone--30": "#cebdb24d",
+   "--_global-colors---limestone--10": "#cebdb21a",
+   "--_global-colors---limestone--5": "#cebdb20d",
+   "--_global-colors---gray--base-200": "#cbcccd",
+   "--_global-colors---gray--base-150": "#d8d9da",
+   "--_global-colors---gray--base-075": "#e6e6e6",
+   "--_global-colors---сoncrete--base": "#bec1ca",
+   "--_global-colors---сoncrete--base-200": "#989aa2",
+   "--_global-colors---сoncrete--base-150": "#a2a4ac",
+   "--_global-colors---сoncrete--base-075": "#b0b3bb",
+   "--_global-colors---rust--base": "#ff633d",
+   "--_global-colors---rust--base-200": "#cc4f31",
+   "--_global-colors---rust--base-150": "#d95434",
+   "--_global-colors---rust--base-075": "#ec5c38",
+   "--_global-colors---verdigris--base": "#919e44",
+   "--_global-colors---verdigris--base-200": "#747e36",
+   "--_global-colors---verdigris--base-150": "#7b863a",
+   "--_global-colors---verdigris--base-075": "#86923f",
+   "--_global-colors---blood--base": "#c31f26",
+   "--_global-colors---blood--base-200": "#9c191e",
+   "--_global-colors---blood--base-150": "#a61a20",
+   "--_global-colors---blood--base-075": "#b41d23",
+   "--_global-colors---white--100<deleted|variable-5ee9a23f-4f79-65bc-f6cc-19f390ee7a75>": "white",
+   "--_global-colors---white--50<deleted|variable-45894836-16f2-46d0-012a-3ea711506a68>": "#ffffff80",
+   "--_global-colors---white--30<deleted|variable-da05c4a3-2d8b-1932-f67d-3f17b9da5175>": "#ffffff4d",
+   "--_global-colors---brand-500--100<deleted|variable-39f736b9-5144-ec20-1cef-43d0e29fc9c5>": "#7d45f5",
+   "--dur-s": "0.4s",
+   "--dur-m": "0.8s",
+   "--dur-l": "1.2s",
+   "--ease-in-out": "cubic-bezier(0.76, 0, 0.24, 1)",
+   "--ease-out": "cubic-bezier(0.25, 1, 0.5, 1)",
+   "--ease-in": "cubic-bezier(0.5, 0, 0.75, 0)",
+   "--ease": "cubic-bezier(0.25, 0.1, 0.25, 1)",
+   "--ease-write": "cubic-bezier(0.333, 0, 0.667, 1)",
+   "--_100svh": "100vh"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    199
+   ],
+   [
+    "rgb(255, 255, 255)",
+    9
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(0, 0, 0, 0.05)",
+    24
+   ],
+   [
+    "rgb(0, 0, 0)",
+    4
+   ],
+   [
+    "rgb(216, 217, 218)",
+    2
+   ],
+   [
+    "rgb(203, 204, 205)",
+    1
+   ],
+   [
+    "rgb(230, 230, 230)",
+    1
+   ],
+   [
+    "rgb(242, 242, 242)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.1)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Akzidenz Grotesk Pro 500",
+    208
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    138
+   ],
+   [
+    "90px",
+    40
+   ],
+   [
+    "40px",
+    30
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    11
+   ],
+   [
+    "16px",
+    1
+   ],
+   [
+    "32px",
+    1
+   ],
+   [
+    "8px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "bleibtgleich - UX/UI Designer & Developer",
+  "lang": "en",
+  "description": "UX/UI designer and creative developer building award-winning digital products. From interface design to animated Webflow, GSAP and WebGL builds.",
+  "h1": [
+   "Maksym",
+   "Bleibtgleich",
+   "Design"
+  ],
+  "nav": [
+   "1HomeHome",
+   "2WorkWork",
+   "3ContactContact",
+   "ExperimentsExperiments"
+  ]
+ },
+ "fontsLoaded": [
+  "Akzidenz Grotesk Pro 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 3,
+  "video": 0,
+  "libs": [
+   "gsap",
+   "THREE",
+   "Lenis",
+   "ScrollTrigger",
+   "barba"
+  ]
+ },
+ "pageHeight": 6713,
+ "mobilePageHeight": 5718,
+ "mobileOverflowX": false
+}

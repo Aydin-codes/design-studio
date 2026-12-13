@@ -1,0 +1,258 @@
+{
+ "id": "s1157",
+ "url": "https://www.ever.co.id",
+ "capturedAt": "2026-12-11T05:53:20.300Z",
+ "finalUrl": "https://www.ever.co.id/",
+ "tokens": {
+  "title": "Ever Beauty In Every Detail",
+  "body": "rgb(122, 96, 71)",
+  "cssVars": {
+   "--color--background": "var(--dark--background)",
+   "--_typography---font-styles--body": "Maax, Arial, sans-serif",
+   "--color--text": "var(--color--button-hover-text)",
+   "--_typography---font-styles--heading": "Bradfordll, Georgia, sans-serif",
+   "--button--text": "var(--_primitives---colors--white)",
+   "--_primitives---colors--white": "white",
+   "--_primitives---colors--neutral-darkest": "#000",
+   "--text-color--text-alternate<deleted|relume-variable-text-color-3>": "var(--base-color-neutral--white\\<deleted\\|relume-variable-color-neutral-2\\>)",
+   "--color--button-background": "var(--dark--button-background)",
+   "--color--button-text": "var(--dark--button-text)",
+   "--button--border-hover<deleted|relume-variable-color-scheme-1-accent>": "var(--_primitives---colors--color)",
+   "--button--background-hover<deleted|variable-ac85f106-9db6-ae09-43d5-e7e0e7f4a8e5>": "var(--_primitives---colors--color)",
+   "--button--text-hover<deleted|variable-48924453-693e-93be-09ca-88d6f866b2fd>": "var(--_primitives---colors--beige)",
+   "--_primitives---opacity--transparent": "transparent",
+   "--_ui-styles---radius--large": "50px",
+   "--_primitives---opacity--neutral-darkest-60": "#0009",
+   "--_primitives---opacity--white-60": "#fff9",
+   "--_ui-styles---stroke--border-width": "1px",
+   "--button--border<deleted|relume-variable-color-scheme-1-border>": "var(--_primitives---colors--color-3)",
+   "--_ui-styles---radius--medium": "0px",
+   "--foreground<deleted|relume-variable-color-scheme-1-foreground>": "var(--_primitives---colors--neutral-lightest)",
+   "--background-color--background-secondary<deleted|relume-variable-background-color-2>": "var(--base-color-neutral--neutral-lightest\\<deleted\\|relume-variable-color-neutral-3\\>)",
+   "--border-color--border-primary<deleted|relume-variable-border-color-1>": "var(--base-color-neutral--black\\<deleted\\|relume-variable-color-neutral-1\\>)",
+   "--_ui-styles---radius--small": "0px",
+   "--button--background<deleted|relume-variable-color-scheme-1-background>": "var(--_primitives---colors--color-3)",
+   "--_primitives---colors--neutral-lightest": "#eee",
+   "--_primitives---colors--color-2": "#9b754d",
+   "--_primitives---colors--color-3": "#7a6047",
+   "--_ui-styles---stroke--divider-width": "1px",
+   "--dark--background": "var(--_primitives---colors--color-3)",
+   "--base-color-neutral--neutral-lightest<deleted|relume-variable-color-neutral-3>": "#eee",
+   "--color--border-color": "var(--dark--border-color)",
+   "--_primitives---opacity--white-10": "#ffffff1a",
+   "--_primitives---colors--color": "#96846f",
+   "--_primitives---colors--neutral-lighter": "#ccc",
+   "--black-archive<deleted|variable-dccb7db6>": "black",
+   "--_primitives---colors--color-4": "#9b764e",
+   "--base-color-neutral--black<deleted|relume-variable-color-neutral-1>": "black",
+   "--base-color-neutral--white<deleted|relume-variable-color-neutral-2>": "white",
+   "--_primitives---opacity--neutral-darkest-5": "#0000000d",
+   "--_primitives---colors--beige": "#f9f6f1",
+   "--_z-index---z-index-1": "1",
+   "--_z-index---z-index-2": "2",
+   "--_z-index---z-index-3": "3",
+   "--light--background": "var(--_primitives---colors--beige)",
+   "--light--text": "var(--_primitives---colors--color-3)",
+   "--light--button-background": "var(--_primitives---colors--color-3)",
+   "--light--button-text": "var(--_primitives---colors--white)",
+   "--light--border-color": "var(--_primitives---colors--color)",
+   "--dark--text": "var(--_primitives---colors--white)",
+   "--dark--button-background": "var(--_primitives---colors--beige)",
+   "--dark--button-text": "var(--_primitives---colors--color-4)",
+   "--dark--border-color": "var(--_primitives---colors--beige)",
+   "--color--button-background-hover": "white",
+   "--color--button-hover-text": "white",
+   "--color--button-hover-border-color": "white",
+   "--_primitives---colors--neutral-light": "#aaa",
+   "--_primitives---colors--neutral": "#666",
+   "--_primitives---colors--neutral-dark": "#444",
+   "--_primitives---colors--neutral-darker": "#222",
+   "--_primitives---opacity--white-5": "#ffffff0d",
+   "--_primitives---opacity--white-15": "#ffffff26",
+   "--_primitives---opacity--white-20": "#fff3",
+   "--_primitives---opacity--white-30": "#ffffff4d",
+   "--_primitives---opacity--white-40": "#fff6",
+   "--_primitives---opacity--white-50": "#ffffff80",
+   "--_primitives---opacity--neutral-darkest-10": "#0000001a",
+   "--_primitives---opacity--neutral-darkest-15": "#00000026",
+   "--_primitives---opacity--neutral-darkest-20": "#0003",
+   "--_primitives---opacity--neutral-darkest-30": "#0000004d",
+   "--_primitives---opacity--neutral-darkest-40": "#0006",
+   "--_primitives---opacity--neutral-darkest-50": "#00000080"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    324
+   ],
+   [
+    "rgb(122, 96, 71)",
+    54
+   ],
+   [
+    "rgb(155, 118, 78)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(122, 96, 71)",
+    19
+   ],
+   [
+    "rgb(249, 246, 241)",
+    15
+   ],
+   [
+    "rgb(255, 255, 255)",
+    13
+   ],
+   [
+    "rgb(150, 132, 111)",
+    10
+   ],
+   [
+    "rgb(216, 216, 216)",
+    7
+   ],
+   [
+    "",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0.1)",
+    2
+   ],
+   [
+    "rgba(221, 221, 221, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Maax 400",
+    177
+   ],
+   [
+    "Maax 300",
+    175
+   ],
+   [
+    "Bradfordll 700",
+    24
+   ],
+   [
+    "Bradfordll 500",
+    3
+   ],
+   [
+    "Maax 500",
+    2
+   ],
+   [
+    "Maax 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18px",
+    151
+   ],
+   [
+    "16px",
+    83
+   ],
+   [
+    "12px",
+    48
+   ],
+   [
+    "14px",
+    26
+   ],
+   [
+    "48px",
+    24
+   ],
+   [
+    "80px",
+    21
+   ],
+   [
+    "176px",
+    15
+   ],
+   [
+    "14.4px",
+    6
+   ],
+   [
+    "135px",
+    4
+   ],
+   [
+    "40px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    4
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    4
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Ever Beauty In Every Detail",
+  "lang": "en",
+  "description": "Nikmati layanan premium Ever: lash extension, lash lift, brow bomber & lainnya. Tersedia di Jakarta & Surabaya.",
+  "h1": [
+   "Beauty in every detail",
+   "THE ART OF UNDERSTATED BEAUTY"
+  ],
+  "nav": [
+   "MENU",
+   "FACEBOOK",
+   "INSTAGRAM",
+   "001Lash Extension",
+   "002Keratiné Filler Lift",
+   "004Brow Bomber",
+   "006Manicure",
+   "007Nail Art",
+   "008Pedicure",
+   "009Waxing",
+   "011Everbody",
+   "/ OUR STORY",
+   "/ JOURNAL",
+   "/ LOCATION"
+  ]
+ },
+ "fontsLoaded": [
+  "Maax 300",
+  "Maax 400",
+  "Maax 500",
+  "Bradfordll 500",
+  "Maax 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 1,
+  "video": 2,
+  "libs": [
+   "gsap",
+   "Lenis",
+   "ScrollTrigger"
+  ]
+ },
+ "pageHeight": 10499,
+ "mobilePageHeight": 11125,
+ "mobileOverflowX": false
+}

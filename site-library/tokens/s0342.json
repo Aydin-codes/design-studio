@@ -1,0 +1,106 @@
+{
+ "id": "s0342",
+ "url": "https://jsandrieu.com",
+ "capturedAt": "2026-12-11T05:34:11.244Z",
+ "finalUrl": "https://jsandrieu.com/",
+ "tokens": {
+  "title": "Jules Andrieu - Senior Creative Product Designer",
+  "body": "rgb(241, 240, 236)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(26, 26, 26)",
+    294
+   ],
+   [
+    "rgb(255, 255, 255)",
+    20
+   ],
+   [
+    "rgba(27, 27, 27, 0.9)",
+    7
+   ],
+   [
+    "rgb(29, 29, 29)",
+    1
+   ],
+   [
+    "rgb(27, 27, 27)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(241, 240, 236)",
+    5
+   ],
+   [
+    "rgb(253, 254, 252)",
+    1
+   ],
+   [
+    "rgb(241, 240, 237)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "ABC Arizona Flare Variable Unlicensed Trial Variable Regular 400",
+    317
+   ],
+   [
+    "Circular Std Bold 700",
+    6
+   ]
+  ],
+  "fontSizes": [
+   [
+    "42.08px",
+    294
+   ],
+   [
+    "45px",
+    20
+   ],
+   [
+    "18px",
+    7
+   ],
+   [
+    "278.892px",
+    1
+   ],
+   [
+    "173px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Jules Andrieu - Senior Creative Product Designer",
+  "lang": "en",
+  "description": "Freelance Senior Product Designer combining creative strategy, UX and visual design across digital products, e-commerce and brand experiences.\nCreative Strategy & Digital Concepts\nProduct Design & UX \nDesign Systems & Collaboration\n",
+  "h1": [
+   "Jules Andrieu"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "ABC Arizona Flare Variable Unlicensed Trial Variable Regular 400",
+  "Circular Std Bold 700",
+  "ABC Arizona Flare Variable Unlicensed Trial Variable Regular Placeholder normal",
+  "Circular Std Bold Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 9831,
+ "mobilePageHeight": 9220,
+ "mobileOverflowX": false
+}

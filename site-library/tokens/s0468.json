@@ -1,0 +1,128 @@
+{
+ "id": "s0468",
+ "url": "http://mmarfil.com",
+ "capturedAt": "2026-12-11T05:37:27.417Z",
+ "finalUrl": "https://mmarfil.com/",
+ "tokens": {
+  "title": "Marcelo Marfil",
+  "body": "rgb(29, 18, 41)",
+  "cssVars": {
+   "--accent-color": "238, 71, 146",
+   "--accent-dark": "rgba(var(--accent-color), 1)",
+   "--accent-medium": "rgba(var(--accent-color), 0.4)",
+   "--accent-light": "rgba(var(--accent-color), 0.1)",
+   "--black-color": "0, 0, 0",
+   "--primary": "#edecee",
+   "--secondary": "#edecee",
+   "--tertiary": "#61ffca",
+   "--quaternary": "rgba(var(--black-color), 0.1)",
+   "--quinary": "rgba(var(--black-color), 0.05)",
+   "--purple": "#a277ff",
+   "--teal": "#61ffca"
+  },
+  "textColors": [
+   [
+    "rgb(237, 236, 238)",
+    4
+   ],
+   [
+    "rgb(97, 255, 202)",
+    3
+   ],
+   [
+    "rgb(162, 119, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(238, 71, 146)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "GTW 500",
+    4
+   ],
+   [
+    "GTW 400",
+    3
+   ],
+   [
+    "GTW 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    3
+   ],
+   [
+    "14px",
+    3
+   ],
+   [
+    "30px",
+    1
+   ],
+   [
+    "17px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "20px",
+    3
+   ],
+   [
+    "40px",
+    1
+   ],
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(238, 71, 146, 0.32) 0px 8px 64px 0px, rgba(238, 71, 146, 0.4) 0px 2px 10px 0px",
+    1
+   ],
+   [
+    "rgba(238, 71, 146, 0.4) 0px -2px 0px 0px inset",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://mmarfil.com/assets/fonts/GT-W-Regular.woff2",
+   "https://mmarfil.com/assets/fonts/GT-W-Medium.woff2",
+   "https://mmarfil.com/assets/fonts/GT-W-Bold.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Marcelo Marfil",
+  "lang": "en",
+  "description": "I’m a Brazilian product maker based in Aveiro, Portugal. Design brain, now with dependencies.",
+  "h1": [
+   "Marcelo Marfil"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "GTW 400",
+  "GTW 500",
+  "GTW 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 3,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

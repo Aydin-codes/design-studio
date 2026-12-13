@@ -1,0 +1,156 @@
+{
+ "id": "s0267",
+ "url": "https://slowrat.com",
+ "capturedAt": "2026-12-11T05:32:23.692Z",
+ "finalUrl": "https://slowrat.com/",
+ "tokens": {
+  "title": "SLOWRAT • Brand Identity & Web Design Studio in Prague",
+  "body": "rgb(238, 235, 225)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(45, 45, 45)",
+    90
+   ],
+   [
+    "rgb(238, 235, 225)",
+    24
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(45, 45, 45)",
+    15
+   ],
+   [
+    "rgb(238, 235, 225)",
+    12
+   ],
+   [
+    "rgb(0, 0, 0)",
+    7
+   ],
+   [
+    "rgb(253, 120, 255)",
+    3
+   ],
+   [
+    "rgb(35, 35, 35)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "PP Editorial New Regular 400",
+    50
+   ],
+   [
+    "SuisseIntl-Bold ¶ 700",
+    35
+   ],
+   [
+    "SuisseIntl-Book ¶ 450",
+    29
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    43
+   ],
+   [
+    "14px",
+    34
+   ],
+   [
+    "24px",
+    15
+   ],
+   [
+    "16px",
+    11
+   ],
+   [
+    "43px",
+    4
+   ],
+   [
+    "10px",
+    2
+   ],
+   [
+    "25px",
+    1
+   ],
+   [
+    "40px",
+    1
+   ],
+   [
+    "23px",
+    1
+   ],
+   [
+    "136.41px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    27
+   ],
+   [
+    "100px",
+    7
+   ],
+   [
+    "100%",
+    6
+   ],
+   [
+    "20px",
+    5
+   ],
+   [
+    "4px",
+    5
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 1px inset",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "SLOWRAT • Brand Identity & Web Design Studio in Prague",
+  "lang": "en",
+  "description": "We design brands and build websites for companies ready to be taken seriously. Strategy, design, and code – no handoffs. Based in Prague, working across Europe.",
+  "h1": [
+   "We make brands and websites for companies ready to be taken seriously."
+  ],
+  "nav": [
+   "SERVICES",
+   "WORK",
+   "ABOUT",
+   "CONTACT"
+  ]
+ },
+ "fontsLoaded": [
+  "SuisseIntl-Book ¶ 450",
+  "SuisseIntl-Bold ¶ 700",
+  "PP Editorial New Regular 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 7,
+  "libs": []
+ },
+ "pageHeight": 5859,
+ "mobilePageHeight": 4659,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,169 @@
+{
+ "id": "s0270",
+ "url": "https://milkinside.com",
+ "capturedAt": "2026-12-11T05:32:28.570Z",
+ "finalUrl": "https://www.milkinside.com/",
+ "tokens": {
+  "title": "Design Studio from San Francisco - Product Design at intersection strategy and art",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    110
+   ],
+   [
+    "rgba(255, 255, 255, 0.5)",
+    53
+   ],
+   [
+    "rgb(0, 0, 0)",
+    9
+   ],
+   [
+    "rgba(0, 0, 0, 0)",
+    6
+   ],
+   [
+    "rgb(10, 10, 10)",
+    4
+   ],
+   [
+    "rgb(99, 102, 122)",
+    4
+   ],
+   [
+    "rgba(255, 255, 255, 0.4)",
+    1
+   ],
+   [
+    "rgb(72, 74, 89)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    46
+   ],
+   [
+    "rgba(255, 255, 255, 0.2)",
+    11
+   ],
+   [
+    "rgb(255, 255, 255)",
+    10
+   ],
+   [
+    "",
+    10
+   ],
+   [
+    "rgba(99, 102, 122, 0.5)",
+    6
+   ],
+   [
+    "rgb(10, 10, 10)",
+    4
+   ],
+   [
+    "rgb(237, 238, 244)",
+    1
+   ],
+   [
+    "rgb(211, 211, 211)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "aktivGrotesk 400",
+    66
+   ],
+   [
+    "aktivGrotesk 300",
+    64
+   ],
+   [
+    "Helvetica Neue 700",
+    58
+   ]
+  ],
+  "fontSizes": [
+   [
+    "22.5072px",
+    67
+   ],
+   [
+    "10.4976px",
+    46
+   ],
+   [
+    "13.5072px",
+    44
+   ],
+   [
+    "46.4976px",
+    26
+   ],
+   [
+    "74.9952px",
+    4
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    10
+   ],
+   [
+    "100%",
+    6
+   ],
+   [
+    "50%",
+    6
+   ],
+   [
+    "1.4976px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    10
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Design Studio from San Francisco - Product Design at intersection strategy and art",
+  "lang": "en",
+  "description": "Milkinside - Leading design studio in San Francisco, California. World-class design services for global brands. Contact us for exceptional creative solutions.",
+  "h1": [],
+  "nav": [
+   "Work Work",
+   "ABOUT\nABOUT",
+   "LET'S TALK\nLET'S TALK"
+  ]
+ },
+ "fontsLoaded": [
+  "aktivGrotesk 300",
+  "aktivGrotesk 400",
+  "aktivGrotesk Fallback normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 12,
+  "canvas": 1,
+  "video": 10,
+  "libs": []
+ },
+ "pageHeight": 10350,
+ "mobilePageHeight": 8524,
+ "mobileOverflowX": false
+}

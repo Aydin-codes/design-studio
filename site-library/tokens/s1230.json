@@ -1,0 +1,173 @@
+{
+ "id": "s1230",
+ "url": "https://www.aspensearch.com",
+ "capturedAt": "2026-12-11T05:55:06.708Z",
+ "finalUrl": "https://www.aspensearch.com/",
+ "tokens": {
+  "title": "Aspen Search - Executive Search for Quantitative Finance & Tech",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--site-header-height": "calc(var(--spacing) * 60)",
+   "--sbw": "0px"
+  },
+  "textColors": [
+   [
+    "rgb(35, 35, 35)",
+    348
+   ],
+   [
+    "rgb(255, 255, 255)",
+    120
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.65)",
+    4
+   ],
+   [
+    "oklab(0.256152 0.0000116825 0.000005126 / 0.65)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(35, 35, 35)",
+    48
+   ],
+   [
+    "rgb(161, 255, 203)",
+    29
+   ],
+   [
+    "rgb(255, 255, 255)",
+    28
+   ],
+   [
+    "rgb(224, 224, 224)",
+    4
+   ],
+   [
+    "rgb(217, 217, 217)",
+    4
+   ],
+   [
+    "rgb(8, 34, 90)",
+    2
+   ],
+   [
+    "rgb(0, 75, 135)",
+    1
+   ],
+   [
+    "rgb(0, 154, 166)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "suisseIntl 450",
+    241
+   ],
+   [
+    "suisseIntlMono 400",
+    140
+   ],
+   [
+    "suisseIntl 400",
+    89
+   ],
+   [
+    "suisseIntl 500",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    117
+   ],
+   [
+    "12px",
+    116
+   ],
+   [
+    "16px",
+    75
+   ],
+   [
+    "37.9102px",
+    35
+   ],
+   [
+    "80px",
+    32
+   ],
+   [
+    "24px",
+    24
+   ],
+   [
+    "132.163px",
+    24
+   ],
+   [
+    "114.776px",
+    22
+   ],
+   [
+    "30.9551px",
+    17
+   ],
+   [
+    "180.669px",
+    7
+   ]
+  ],
+  "radii": [],
+  "shadows": [
+   [
+    "rgb(35, 35, 35) 0px 1px 0px 0px",
+    3
+   ],
+   [
+    "rgb(35, 35, 35) 0px 1px 0px 0px inset",
+    2
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Aspen Search - Executive Search for Quantitative Finance & Tech",
+  "lang": "en",
+  "description": "Boutique executive search specialists connecting exceptional engineering and research talent with leading quantitative trading firms and venture-backed technology companies",
+  "h1": [
+   "Aspen",
+   "Aspen"
+  ],
+  "nav": [
+   "About",
+   "Clients",
+   "Testimonials",
+   "Team",
+   "About",
+   "Clients",
+   "Testimonials",
+   "Team"
+  ]
+ },
+ "fontsLoaded": [
+  "suisseIntl 400",
+  "suisseIntl 450",
+  "suisseIntl Fallback normal",
+  "suisseIntlMono 400",
+  "suisseIntlMono Fallback normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 7,
+  "canvas": 5,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 10847,
+ "mobilePageHeight": 14358,
+ "mobileOverflowX": false
+}

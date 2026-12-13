@@ -1,0 +1,294 @@
+{
+ "id": "s1275",
+ "url": "https://wegems.co",
+ "capturedAt": "2026-12-11T05:56:42.722Z",
+ "finalUrl": "https://wegems.co/",
+ "tokens": {
+  "title": "Wegems Studio: Webflow Design & Development for B2B SaaS & Tech",
+  "body": "rgb(0, 20, 15)",
+  "cssVars": {
+   "--color-bg-primary": "#00140f",
+   "--color-bg-subtle": "#002e22",
+   "--color-bg-deep": "#001a13",
+   "--color-text-heading": "#f8f4f1",
+   "--color-text-body": "#c6c7c4",
+   "--color-text-dark": "#101010",
+   "--color-primary": "#9fe870",
+   "--color-accent": "#ffd4cd",
+   "--color-alert": "#f67858",
+   "--font-display": "'BricolageGrotesque', sans-serif",
+   "--font-body": "'Inter', sans-serif",
+   "--text-h1": "4rem",
+   "--text-h2": "3rem",
+   "--text-h3": "2.5rem",
+   "--text-h4": "2.25rem",
+   "--text-h5": "1.75rem",
+   "--text-h6": "1.25rem",
+   "--text-subhead": "1.25rem",
+   "--text-body-lg": "1.25rem",
+   "--text-body-md": "1.125rem",
+   "--text-body-sm": "1rem",
+   "--text-btn": "1.375rem",
+   "--text-btn-sm": "1.125rem",
+   "--text-tag": "1rem",
+   "--lh-display": "1.1",
+   "--lh-relaxed": "1.6",
+   "--lh-normal": "1.4",
+   "--lh-btn": "1.4",
+   "--ls-display": "-0.01em",
+   "--ls-normal": "0em",
+   "--space-2": "0.125rem",
+   "--space-4": "0.25rem",
+   "--space-8": "0.5rem",
+   "--space-10": "0.625rem",
+   "--space-12": "0.75rem",
+   "--space-16": "1rem",
+   "--space-20": "1.25rem",
+   "--space-24": "1.5rem",
+   "--space-32": "2rem",
+   "--space-36": "2.25rem",
+   "--space-40": "2.5rem",
+   "--space-48": "3rem",
+   "--space-56": "3.5rem",
+   "--space-64": "4rem",
+   "--space-73": "4.5625rem",
+   "--space-80": "5rem",
+   "--space-120": "7.5rem",
+   "--container-width": "80.875rem",
+   "--container-large-width": "90rem",
+   "--section-padding": "7.5rem",
+   "--title-gap": "4rem",
+   "--grid-gap": "2rem",
+   "--radius-sm": "0.5rem",
+   "--radius-md": "0.625rem",
+   "--radius-lg": "0.75rem",
+   "--radius-xl": "1.25rem",
+   "--border-subtle": "1px solid rgba(250, 249, 245, 0.08)",
+   "--border-default": "1px solid rgba(250, 249, 245, 0.1)",
+   "--border-emphasis": "1.5px solid rgba(250, 249, 245, 0.25)",
+   "--shadow-card": "0 0 0 4px #001a13, 0 0 0 5px rgba(255, 255, 255, 0.1)"
+  },
+  "textColors": [
+   [
+    "rgb(248, 244, 241)",
+    107
+   ],
+   [
+    "rgb(0, 20, 15)",
+    66
+   ],
+   [
+    "rgb(198, 199, 196)",
+    41
+   ],
+   [
+    "rgba(248, 244, 241, 0.8)",
+    10
+   ],
+   [
+    "rgb(16, 16, 16)",
+    9
+   ],
+   [
+    "rgb(255, 255, 255)",
+    6
+   ],
+   [
+    "rgb(255, 212, 205)",
+    2
+   ],
+   [
+    "rgb(159, 232, 112)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(159, 232, 112)",
+    18
+   ],
+   [
+    "rgb(0, 46, 34)",
+    12
+   ],
+   [
+    "rgb(0, 20, 15)",
+    11
+   ],
+   [
+    "rgb(248, 244, 241)",
+    11
+   ],
+   [
+    "rgba(248, 244, 241, 0.1)",
+    8
+   ],
+   [
+    "rgb(246, 120, 88)",
+    5
+   ],
+   [
+    "rgb(255, 212, 205)",
+    5
+   ],
+   [
+    "rgb(236, 226, 218)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 500",
+    152
+   ],
+   [
+    "Inter 600",
+    51
+   ],
+   [
+    "BricolageGrotesque 700",
+    27
+   ],
+   [
+    "BricolageGrotesque 600",
+    7
+   ],
+   [
+    "BricolageGrotesque 500",
+    3
+   ],
+   [
+    "BricolageGrotesque 400",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18px",
+    111
+   ],
+   [
+    "20px",
+    65
+   ],
+   [
+    "16px",
+    27
+   ],
+   [
+    "48px",
+    7
+   ],
+   [
+    "40px",
+    7
+   ],
+   [
+    "14px",
+    7
+   ],
+   [
+    "22px",
+    5
+   ],
+   [
+    "64px",
+    4
+   ],
+   [
+    "32px",
+    4
+   ],
+   [
+    "28px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    29
+   ],
+   [
+    "8px",
+    16
+   ],
+   [
+    "2px",
+    11
+   ],
+   [
+    "50%",
+    10
+   ],
+   [
+    "32px",
+    10
+   ],
+   [
+    "16px",
+    7
+   ],
+   [
+    "20px",
+    3
+   ],
+   [
+    "6px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(0, 20, 15) 0px 0px 0px 3px, rgba(255, 255, 255, 0.1) 0px 0px 0px 4px",
+    10
+   ],
+   [
+    "rgb(0, 26, 19) 0px 0px 0px 4px, rgba(255, 255, 255, 0.1) 0px 0px 0px 5px",
+    2
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Wegems Studio: Webflow Design & Development for B2B SaaS & Tech",
+  "lang": "en",
+  "description": "Wegems Studio helps B2B SaaS and tech companies fix websites that don't convert. Webflow design and development from $2,499. Delivered in 3 weeks.",
+  "h1": [
+   "High-converting websites\n that convert visitors into customers."
+  ],
+  "nav": [
+   "Our works",
+   "Our process",
+   "Pricing",
+   "FAQ",
+   "Book a call",
+   "Our works",
+   "Our process",
+   "Pricing",
+   "FAQ",
+   "Book a Call",
+   "Work",
+   "Pricing",
+   "FAQ",
+   "Book a strategy call."
+  ]
+ },
+ "fontsLoaded": [
+  "BricolageGrotesque 600",
+  "BricolageGrotesque 700",
+  "Inter 500",
+  "Inter 600",
+  "Inter 500 italic",
+  "Inter 600 italic"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 12414,
+ "mobilePageHeight": 17326,
+ "mobileOverflowX": false
+}

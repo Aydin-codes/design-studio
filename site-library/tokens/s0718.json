@@ -1,0 +1,144 @@
+{
+ "id": "s0718",
+ "url": "https://stonegroovespirits.com",
+ "capturedAt": "2026-12-11T05:42:44.673Z",
+ "finalUrl": "https://stonegroovespirits.com/",
+ "tokens": {
+  "title": "Stone Groove Spirits | The Spirit of Music™",
+  "body": "rgb(5, 25, 35)",
+  "cssVars": {
+   "--navy": "#082430",
+   "--ink": "#071c29",
+   "--cream": "#f5ebd7",
+   "--copper": "#b9562d",
+   "--orange": "#e28a3c",
+   "--red": "#b52f2c",
+   "--blue": "#137da1",
+   "--line": "#d9be99",
+   "--mono": "'Courier New',Courier,monospace"
+  },
+  "textColors": [
+   [
+    "rgb(200, 154, 115)",
+    1
+   ],
+   [
+    "rgb(247, 240, 229)",
+    1
+   ],
+   [
+    "rgb(201, 203, 208)",
+    1
+   ],
+   [
+    "rgb(19, 34, 54)",
+    1
+   ],
+   [
+    "rgb(243, 234, 224)",
+    1
+   ],
+   [
+    "rgb(166, 171, 180)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(13, 27, 45)",
+    1
+   ],
+   [
+    "rgba(14, 28, 44, 0.92)",
+    1
+   ],
+   [
+    "rgb(184, 137, 96)",
+    1
+   ],
+   [
+    "rgb(197, 154, 116)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 700",
+    3
+   ],
+   [
+    "Inter 400",
+    2
+   ],
+   [
+    "Georgia 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "11px",
+    3
+   ],
+   [
+    "10px",
+    1
+   ],
+   [
+    "44px",
+    1
+   ],
+   [
+    "14px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.22) 0px 20px 70px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Stone Groove Spirits | The Spirit of Music™",
+  "lang": "en",
+  "description": "Stone Groove Spirits — fanatically selected, expertly blended, Musically Mastered™ whiskey from Anaheim, California. Discover Country, Blues, Classic Rock, and Jazz Fusion.",
+  "h1": [
+   "EVERY SPIRITHAS A STORY.OURS IS WRITTENIN MUSIC."
+  ],
+  "nav": [
+   "THE COLLECTION",
+   "MUSICALLY MASTERED™",
+   "WHERE TO BUY",
+   "OUR CRAFT",
+   "OUR STORY",
+   "TRADE & PARTNERSHIPS",
+   "OUR HI-FI BAR",
+   "THE DROP LIST",
+   "THE COLLECTION",
+   "MUSICALLY MASTERED™",
+   "WHERE TO BUY",
+   "OUR CRAFT",
+   "OUR STORY",
+   "TRADE & PARTNERSHIPS"
+  ]
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 4262,
+ "mobilePageHeight": 9342,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,182 @@
+{
+ "id": "s0739",
+ "url": "https://www.nationaltrust.org.uk",
+ "capturedAt": "2026-12-11T05:43:12.059Z",
+ "finalUrl": "https://www.nationaltrust.org.uk/",
+ "tokens": {
+  "title": "Home | National Trust",
+  "body": "rgb(250, 248, 248)",
+  "cssVars": {
+   "--zoomist-wrapper-bg-color": "#efefef",
+   "--zoomist-slider-bg-color": "rgba(255,255,255,.8)",
+   "--zoomist-slider-border-radius": "0 0 4px 0",
+   "--zoomist-slider-padding-x": "20px",
+   "--zoomist-slider-padding-y": "20px",
+   "--zoomist-slider-track-color": "#ddd",
+   "--zoomist-slider-track-color-hover": "#ccc",
+   "--zoomist-slider-bar-size": "120px",
+   "--zoomist-slider-bar-side": "2px",
+   "--zoomist-slider-bar-border-radius": "2px",
+   "--zoomist-slider-bar-color": "#666",
+   "--zoomist-slider-bar-color-hover": "#444",
+   "--zoomist-slider-button-size": "12px",
+   "--zoomist-slider-button-color": "#fff",
+   "--zoomist-zoomer-button-size": "48px",
+   "--zoomist-zoomer-button-color": "rgba(255,255,255,.8)",
+   "--zoomist-zoomer-button-color-hover": "rgba(255,255,255,.9)",
+   "--zoomist-zoomer-button-color-disabled": "rgba(255,255,255,.8)",
+   "--zoomist-zoomer-button-opacity-disabled": ".7",
+   "--zoomist-zoomer-icon-size": "14px",
+   "--zoomist-zoomer-icon-color": "#333",
+   "--zoomist-zoomer-icon-color-hover": "#111",
+   "--zoomist-zoomer-icon-color-disabled": "#999",
+   "--zoomist-modules-tranistion-duration": ".3s"
+  },
+  "textColors": [
+   [
+    "rgb(31, 31, 31)",
+    144
+   ],
+   [
+    "rgb(255, 255, 255)",
+    91
+   ],
+   [
+    "rgb(112, 112, 112)",
+    20
+   ],
+   [
+    "rgb(0, 122, 59)",
+    13
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    50
+   ],
+   [
+    "rgb(0, 122, 59)",
+    19
+   ],
+   [
+    "rgb(250, 248, 248)",
+    14
+   ],
+   [
+    "rgb(31, 31, 31)",
+    12
+   ],
+   [
+    "rgba(0, 0, 0, 0.35)",
+    11
+   ],
+   [
+    "rgb(237, 236, 233)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Arial 400",
+    178
+   ],
+   [
+    "NationalTrustTT 400",
+    90
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    139
+   ],
+   [
+    "28px",
+    33
+   ],
+   [
+    "20px",
+    31
+   ],
+   [
+    "14px",
+    30
+   ],
+   [
+    "19px",
+    13
+   ],
+   [
+    "18px",
+    10
+   ],
+   [
+    "58px",
+    6
+   ],
+   [
+    "36px",
+    6
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    32
+   ],
+   [
+    "4px",
+    21
+   ],
+   [
+    "80px",
+    19
+   ],
+   [
+    "100px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Home | National Trust",
+  "lang": "en",
+  "description": "We look after the places you love, from houses, buildings and gardens to coast and countryside. Join us and help protect them.",
+  "h1": [
+   "Make festive memories",
+   "Gift membership this Christmas",
+   "Every visit helps us"
+  ],
+  "nav": [
+   "Search",
+   "My Account",
+   "Donate",
+   "Visit",
+   "Discover & learn",
+   "Our cause",
+   "Membership",
+   "Support us",
+   "Holidays",
+   "Shop",
+   "Find a place near you",
+   "Find a place to visit",
+   "View places on a map",
+   "What’s open today?"
+  ]
+ },
+ "fontsLoaded": [
+  "NationalTrustTT 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 6208,
+ "mobilePageHeight": 6293,
+ "mobileOverflowX": false
+}

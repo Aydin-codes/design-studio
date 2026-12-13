@@ -1,0 +1,106 @@
+{
+ "id": "s1039",
+ "url": "http://www.jinkuramoto.com",
+ "capturedAt": "2026-12-11T05:50:18.448Z",
+ "finalUrl": "https://www.jinkuramoto.com/",
+ "tokens": {
+  "title": "JIN KURAMOTO STUDIO",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--theme-aclr": "#f00",
+   "--theme-aclr-rgb": "255,0,0",
+   "--theme-bg-clr": "#fff",
+   "--theme-bd-clr": "#000",
+   "--theme-clr": "#000",
+   "--theme-clr-rgb": "0,0,0",
+   "--theme-pad": "1.25rem",
+   "--theme-max-width": "calc(960px + var(--theme-pad) * 2)"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    102
+   ],
+   [
+    "rgb(255, 255, 255)",
+    10
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "NHaasGroteskTXStd-65Md 400",
+    48
+   ],
+   [
+    "NHaasGroteskDSStd-35XLt 400",
+    47
+   ],
+   [
+    "NHaasGroteskTXStd-55Rg 400",
+    17
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    95
+   ],
+   [
+    "11.5px",
+    5
+   ],
+   [
+    "77px",
+    5
+   ],
+   [
+    "28px",
+    5
+   ],
+   [
+    "13px",
+    2
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "JIN KURAMOTO STUDIO",
+  "lang": "ja",
+  "description": "",
+  "h1": [
+   "木端の椅子",
+   "Pleats",
+   "Pod"
+  ],
+  "nav": [
+   "NEWS",
+   "PROJECT",
+   "ABOUT",
+   "PUBLICITY",
+   "CONTACT"
+  ]
+ },
+ "fontsLoaded": [
+  "NHaasGroteskDSStd-35XLt normal",
+  "NHaasGroteskTXStd-55Rg normal",
+  "NHaasGroteskTXStd-65Md normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 10455,
+ "mobilePageHeight": 8747,
+ "mobileOverflowX": false
+}

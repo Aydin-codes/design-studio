@@ -1,0 +1,263 @@
+{
+ "id": "s0029",
+ "url": "https://posthog.com",
+ "capturedAt": "2026-12-11T05:24:49.275Z",
+ "finalUrl": "https://posthog.com/",
+ "tokens": {
+  "title": "PostHog – Your product’s context layer",
+  "body": "rgb(238, 239, 233)",
+  "cssVars": {
+   "--squeak-primary-color": "0,0,0",
+   "--squeak-default-avatar-fill": "255,255,255",
+   "--squeak-button-color": "245,78,0",
+   "--swiper-pagination-color": "#f54e00",
+   "--swiper-pagination-bullet-inactive-color": "#000",
+   "--swiper-theme-color": "#007aff"
+  },
+  "textColors": [
+   [
+    "rgb(101, 103, 94)",
+    79
+   ],
+   [
+    "rgb(17, 17, 17)",
+    68
+   ],
+   [
+    "rgb(55, 65, 81)",
+    52
+   ],
+   [
+    "rgb(17, 24, 39)",
+    35
+   ],
+   [
+    "rgb(158, 160, 150)",
+    34
+   ],
+   [
+    "rgb(255, 255, 255)",
+    31
+   ],
+   [
+    "rgba(101, 103, 94, 0.6)",
+    10
+   ],
+   [
+    "rgb(35, 37, 29)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(253, 253, 248)",
+    36
+   ],
+   [
+    "rgb(83, 255, 203)",
+    24
+   ],
+   [
+    "rgb(73, 186, 197)",
+    24
+   ],
+   [
+    "rgb(158, 160, 150)",
+    16
+   ],
+   [
+    "rgb(255, 255, 255)",
+    15
+   ],
+   [
+    "rgb(229, 231, 224)",
+    11
+   ],
+   [
+    "rgb(245, 78, 0)",
+    10
+   ],
+   [
+    "rgb(106, 168, 79)",
+    9
+   ]
+  ],
+  "fonts": [
+   [
+    "RoundHog 600",
+    113
+   ],
+   [
+    "RoundHog 500",
+    98
+   ],
+   [
+    "ui-monospace 500",
+    75
+   ],
+   [
+    "RoundHog 700",
+    38
+   ],
+   [
+    "Source Code Pro 500",
+    9
+   ],
+   [
+    "RoundHog 400",
+    4
+   ],
+   [
+    "RoundHog 800",
+    2
+   ],
+   [
+    "Source Code Pro 700",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    59
+   ],
+   [
+    "15px",
+    58
+   ],
+   [
+    "12px",
+    42
+   ],
+   [
+    "13px",
+    38
+   ],
+   [
+    "11px",
+    27
+   ],
+   [
+    "13.5px",
+    20
+   ],
+   [
+    "18px",
+    19
+   ],
+   [
+    "12.8297px",
+    13
+   ],
+   [
+    "9px",
+    12
+   ],
+   [
+    "12.5px",
+    9
+   ]
+  ],
+  "radii": [
+   [
+    "40%",
+    48
+   ],
+   [
+    "9999px",
+    45
+   ],
+   [
+    "4px",
+    39
+   ],
+   [
+    "6px",
+    29
+   ],
+   [
+    "2px",
+    26
+   ],
+   [
+    "5px",
+    16
+   ],
+   [
+    "5.64506px",
+    10
+   ],
+   [
+    "20px",
+    7
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 1px 2px 0px",
+    17
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(210, 211, 204) 0px 2.30934px 0px 0px",
+    9
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.25) 0px 25px 50px -12px",
+    7
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.25) 0px 0px 0px 0.5px inset, rgba(0, 0, 0, 0.25) 0px 1px 2px 0px",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.1) 0px 2px 4px -2px",
+    2
+   ]
+  ],
+  "fontLinks": [
+   "https://posthog.com/fonts/squeak-bold-webfont.woff2",
+   "https://posthog.com/fonts/squeak-bold-webfont.woff"
+  ]
+ },
+ "meta": {
+  "title": "PostHog – Your product’s context layer",
+  "lang": "en",
+  "description": "PostHog automatically diagnoses problems, fixes bugs, and generates pull requests – all without you having to prompt it.",
+  "h1": [
+   "Your product's context layer"
+  ],
+  "nav": [
+   "Home",
+   "MCP",
+   "Self-driving",
+   "Pricing",
+   "Docs",
+   "Demo",
+   "Talk to a human",
+   "About us",
+   "Changelog",
+   "Company handbook",
+   "Store",
+   "Careers",
+   "Trash",
+   "Home"
+  ]
+ },
+ "fontsLoaded": [
+  "Source Code Pro 400",
+  "RoundHog 400",
+  "RoundHog 500",
+  "RoundHog 500 italic",
+  "RoundHog 700",
+  "RoundHog 800"
+ ],
+ "motionHints": {
+  "runningAnimations": 25,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

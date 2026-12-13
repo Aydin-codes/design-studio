@@ -1,0 +1,90 @@
+{
+ "id": "s1004",
+ "url": "http://www.gowhastings.com",
+ "capturedAt": "2026-12-11T05:49:28.065Z",
+ "finalUrl": "https://www.gowhastings.com/",
+ "tokens": {
+  "title": "Gow Hastings Architects",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    42
+   ],
+   [
+    "rgb(0, 0, 0)",
+    17
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    7
+   ],
+   [
+    "rgba(0, 0, 0, 0.6)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "F Grotesk Demi 400",
+    62
+   ],
+   [
+    "F Grotesk Book 400",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    52
+   ],
+   [
+    "115.2px",
+    15
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Gow Hastings Architects",
+  "lang": "en",
+  "description": "Gow Hastings Architects provides architecture and interior design solutions for our clients' educational, institutional, and public building projects.",
+  "h1": [],
+  "nav": [
+   "GOW HASTINGS ARCHITECTS",
+   "416-920-0031",
+   "INFO@GOWHASTINGS.COM",
+   "CAREERS@GOWHASTINGS.COM",
+   "INSTAGRAM",
+   "LINKEDIN",
+   "VALERIE GOW\n×222",
+   "PHILIP HASTINGS\n×221",
+   "JIM BURKITT\n×225",
+   "HUGO MARTINS\n×224",
+   "JANICE LEE\n×232",
+   "REBECCA WEI\n×237",
+   "STEPHEN WENZEL\n×230",
+   "LUCY TIMBERS\n×243"
+  ]
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 3,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

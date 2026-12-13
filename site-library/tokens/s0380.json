@@ -1,0 +1,104 @@
+{
+ "id": "s0380",
+ "url": "http://cgthompson.com",
+ "capturedAt": "2026-12-11T05:35:27.943Z",
+ "finalUrl": "https://cgthompson.com/",
+ "tokens": {
+  "title": "Christopher G.Thompson",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(41, 41, 41)",
+    28
+   ],
+   [
+    "rgb(86, 86, 86)",
+    13
+   ],
+   [
+    "rgb(255, 255, 255)",
+    8
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(255, 255, 255, 0)",
+    1
+   ],
+   [
+    "rgb(41, 41, 41)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgb(254, 210, 173)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Vremena 400",
+    49
+   ]
+  ],
+  "fontSizes": [
+   [
+    "23px",
+    31
+   ],
+   [
+    "20px",
+    13
+   ],
+   [
+    "34px",
+    3
+   ],
+   [
+    "32px",
+    1
+   ],
+   [
+    "50px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Christopher G.Thompson",
+  "lang": "en",
+  "description": "",
+  "h1": [
+   "Paul Smith AW15 Campaign",
+   "Paul Smith SS16 Campaign",
+   "The Yawn Chorus"
+  ],
+  "nav": [
+   "Christopher G.Thompson",
+   "MenuClose",
+   "Work",
+   "About",
+   "Notes"
+  ]
+ },
+ "fontsLoaded": [
+  "Vremena normal",
+  "Vremena normal italic"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 4743,
+ "mobilePageHeight": 4639,
+ "mobileOverflowX": false
+}

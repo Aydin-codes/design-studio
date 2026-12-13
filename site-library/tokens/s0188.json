@@ -1,0 +1,80 @@
+{
+ "id": "s0188",
+ "url": "https://obys.agency",
+ "capturedAt": "2026-12-11T05:30:07.424Z",
+ "finalUrl": "https://obys.agency/",
+ "tokens": {
+  "title": "Obys Agency",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--white": "#fff",
+   "--black": "#000",
+   "--g": "1rem",
+   "--m-x": "1rem",
+   "--m-y": "1rem",
+   "--c": "calc((100vw - (var(--m-x)*2 + var(--g)*11))/12)"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    491
+   ],
+   [
+    "rgb(255, 255, 255)",
+    5
+   ],
+   [
+    "rgb(201, 201, 201)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Obys 400",
+    497
+   ]
+  ],
+  "fontSizes": [
+   [
+    "11px",
+    459
+   ],
+   [
+    "79.9999px",
+    38
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Obys Agency",
+  "lang": "en",
+  "description": "Concept-driven design studio based in the EU. Crafting award-winning brand and web experiences shaped by storytelling and strong visual systems.",
+  "h1": [],
+  "nav": [
+   "Work",
+   "About"
+  ]
+ },
+ "fontsLoaded": [
+  "Obys 400",
+  "ObysSans4 normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 4329,
+ "mobileOverflowX": false
+}

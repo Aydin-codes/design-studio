@@ -1,0 +1,135 @@
+{
+ "id": "s0765",
+ "url": "https://www.esrbespoke.au",
+ "capturedAt": "2026-12-11T05:43:51.600Z",
+ "finalUrl": "https://www.esrbespoke.au/",
+ "tokens": {
+  "title": "ESR",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--foreground-rgb": "0,0,0",
+   "--background-rgb": "255,255,255",
+   "--border-rgb": "0,0,0",
+   "--scrollbarWidth": "0px"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    551
+   ],
+   [
+    "rgb(255, 255, 255)",
+    143
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    8
+   ],
+   [
+    "rgb(255, 255, 255)",
+    6
+   ],
+   [
+    "rgb(124, 124, 124)",
+    1
+   ],
+   [
+    "rgb(180, 180, 180)",
+    1
+   ],
+   [
+    "rgb(68, 68, 68)",
+    1
+   ],
+   [
+    "rgb(188, 188, 188)",
+    1
+   ],
+   [
+    "rgb(62, 62, 62)",
+    1
+   ],
+   [
+    "rgb(25, 25, 25)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "__headingFont_a39ca7 300",
+    615
+   ],
+   [
+    "__bodyFont_0f148b 500",
+    79
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    615
+   ],
+   [
+    "62px",
+    59
+   ],
+   [
+    "92px",
+    12
+   ],
+   [
+    "20px",
+    6
+   ],
+   [
+    "40px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "ESR",
+  "lang": "en",
+  "description": "Three decades of restoring excellence and reigniting the joy of the drive.",
+  "h1": [
+   "Exceptional is our standard"
+  ],
+  "nav": [
+   "ESR BESPOKE",
+   "SERVICES",
+   "PARTNERS",
+   "ABOUT",
+   "CONTACT",
+   "CAREERS",
+   "SERVICES",
+   "PARTNERS",
+   "ABOUT",
+   "CONTACT",
+   "CAREERS"
+  ]
+ },
+ "fontsLoaded": [
+  "__bodyFont_0f148b 400",
+  "__bodyFont_0f148b 500",
+  "__headingFont_a39ca7 normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 18,
+  "video": 3,
+  "libs": []
+ },
+ "pageHeight": 6870,
+ "mobilePageHeight": 4578,
+ "mobileOverflowX": false
+}

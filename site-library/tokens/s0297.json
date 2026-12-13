@@ -1,0 +1,93 @@
+{
+ "id": "s0297",
+ "url": "https://manuelmoreale.dev",
+ "capturedAt": "2026-12-11T05:33:08.628Z",
+ "finalUrl": "https://manuelmoreale.dev/",
+ "tokens": {
+  "title": "Manu – I code",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    40
+   ],
+   [
+    "rgb(204, 204, 204)",
+    38
+   ],
+   [
+    "rgb(102, 102, 102)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(17, 17, 17)",
+    4
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "GM 450",
+    42
+   ],
+   [
+    "GM 550",
+    39
+   ],
+   [
+    "GM 650",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    82
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://manuelmoreale.dev/assets/css/fonts/GeistMono[wght].woff2"
+  ]
+ },
+ "meta": {
+  "title": "Manu – I code",
+  "lang": "",
+  "description": "I'm a freelance developer in my mid-30s and I enjoy collaborating with designers and studios to create beautifully simple websites.",
+  "h1": [
+   "Manuel Moreale"
+  ],
+  "nav": [
+   "manu@manuelmoreale.dev"
+  ]
+ },
+ "fontsLoaded": [
+  "GM 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 19047,
+ "mobilePageHeight": 13163,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,102 @@
+{
+ "id": "s1026",
+ "url": "https://www.elijahgall.com",
+ "capturedAt": "2026-12-11T05:49:56.870Z",
+ "finalUrl": "https://elijahgall.com/",
+ "tokens": {
+  "title": "Elijah Gall — Design & Art Direction",
+  "body": "rgb(255, 254, 254)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    16
+   ],
+   [
+    "rgb(18, 18, 18)",
+    4
+   ],
+   [
+    "rgb(27, 214, 10)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "",
+    7
+   ],
+   [
+    "rgba(255, 255, 255, 0.45)",
+    1
+   ],
+   [
+    "rgb(255, 254, 254)",
+    1
+   ],
+   [
+    "rgb(18, 18, 18)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Caslon Ionic 400",
+    16
+   ],
+   [
+    "P P Neue Corp 700",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "20px",
+    16
+   ],
+   [
+    "34px",
+    3
+   ],
+   [
+    "36px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    7
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    7
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Elijah Gall — Design & Art Direction",
+  "lang": "",
+  "description": "Elijah Gall is a Graphic Designer & Art Director working across brands and campaigns through print, digital, and motion.",
+  "h1": [
+   "ELIJAH GALL is a Graphic Designer & Art Director working across brands and campaigns through print, digital, and motion."
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Caslon Ionic 400",
+  "P P Neue Corp 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 5601,
+ "mobilePageHeight": 3150,
+ "mobileOverflowX": false
+}

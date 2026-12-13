@@ -1,0 +1,184 @@
+{
+ "id": "s0133",
+ "url": "https://simeon.sh",
+ "capturedAt": "2026-12-11T05:28:22.735Z",
+ "finalUrl": "https://simeon.sh/",
+ "tokens": {
+  "title": "SIMEON SH • The revenue OS you can talk to",
+  "body": "rgb(8, 10, 9)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgba(255, 255, 255, 0.8)",
+    194
+   ],
+   [
+    "rgb(255, 255, 255)",
+    34
+   ],
+   [
+    "rgb(8, 9, 10)",
+    5
+   ],
+   [
+    "rgba(255, 255, 255, 0.7)",
+    5
+   ],
+   [
+    "rgb(184, 184, 184)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(19, 21, 23)",
+    63
+   ],
+   [
+    "rgb(255, 255, 255)",
+    7
+   ],
+   [
+    "rgb(35, 35, 38)",
+    7
+   ],
+   [
+    "rgb(243, 255, 201)",
+    4
+   ],
+   [
+    "rgb(8, 10, 9)",
+    2
+   ],
+   [
+    "rgb(212, 177, 68)",
+    2
+   ],
+   [
+    "rgba(15, 15, 15, 0.9)",
+    1
+   ],
+   [
+    "rgb(158, 250, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Geist Mono 500",
+    150
+   ],
+   [
+    "Geist Mono 400",
+    54
+   ],
+   [
+    "Geist 500",
+    34
+   ],
+   [
+    "Geist Mono 300",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    158
+   ],
+   [
+    "12px",
+    54
+   ],
+   [
+    "48px",
+    12
+   ],
+   [
+    "14px",
+    6
+   ],
+   [
+    "38px",
+    5
+   ],
+   [
+    "11px",
+    3
+   ],
+   [
+    "32px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    103
+   ],
+   [
+    "9999px",
+    17
+   ],
+   [
+    "8px",
+    7
+   ],
+   [
+    "14px",
+    1
+   ],
+   [
+    "2px",
+    1
+   ],
+   [
+    "6px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.05) 0px 0px 0px 1px inset",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.gstatic.com/",
+   "https://fonts.gstatic.com/"
+  ]
+ },
+ "meta": {
+  "title": "SIMEON SH • The revenue OS you can talk to",
+  "lang": "en",
+  "description": "Stripe here, Gumroad there, invoices in a spreadsheet somewhere else. Simeon brings your revenue, invoicing, and manual entries into one real-time system — so running your business finances takes minutes, not Sunday nights.",
+  "h1": [
+   "Your whole business, in one place. Now you can just ask it."
+  ],
+  "nav": [
+   "Features",
+   "Integrations",
+   "Ask Your AI",
+   "Security",
+   "Pricing",
+   "Start for Free",
+   "Start for free",
+   "See what's new"
+  ]
+ },
+ "fontsLoaded": [
+  "Geist Mono 300",
+  "Geist Mono 400",
+  "Geist Mono 500",
+  "Geist 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 4,
+  "libs": []
+ },
+ "pageHeight": 6354,
+ "mobilePageHeight": 8442,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,93 @@
+{
+ "id": "s0360",
+ "url": "https://jarcos.work",
+ "capturedAt": "2026-12-11T05:34:52.798Z",
+ "finalUrl": "https://jarcos.work/",
+ "tokens": {
+  "title": "JARCOS",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(128, 128, 128)",
+    111
+   ],
+   [
+    "rgb(0, 0, 0)",
+    46
+   ],
+   [
+    "rgb(255, 255, 255)",
+    19
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    14
+   ],
+   [
+    "rgb(255, 255, 255)",
+    6
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter Display 600",
+    176
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    173
+   ],
+   [
+    "24px",
+    2
+   ],
+   [
+    "10.8px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    4
+   ],
+   [
+    "4px",
+    3
+   ],
+   [
+    "1000px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "JARCOS",
+  "lang": "en",
+  "description": "JARCOS is a design practice led by João Ferreira, a Brazilian multidisciplinary designer with over 14 years of experience in branding and digital design.",
+  "h1": [
+   "JARCOS is the design practice by João Ferreira\na brazilian multidisciplinary designer",
+   "working across brand and digital"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Inter Display 600"
+ ],
+ "motionHints": {
+  "runningAnimations": 249,
+  "canvas": 0,
+  "video": 6,
+  "libs": []
+ },
+ "pageHeight": 4884,
+ "mobilePageHeight": 5678,
+ "mobileOverflowX": false
+}

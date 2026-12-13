@@ -1,0 +1,246 @@
+{
+ "id": "s0109",
+ "url": "https://www.cookedapps.com/eight-shot",
+ "capturedAt": "2026-12-11T05:27:43.429Z",
+ "finalUrl": "https://www.cookedapps.com/eight-shot/index.html",
+ "tokens": {
+  "title": "Eight Shot — The instant camera you'll never run out of",
+  "body": "rgb(249, 243, 237)",
+  "cssVars": {
+   "--c-page": "#F9F3ED",
+   "--c-ink": "#000000",
+   "--c-ink-soft": "#24231D",
+   "--c-white": "#FFFFFF",
+   "--c-card-film": "#FCF9F7",
+   "--c-card-step": "#FCF8F6",
+   "--c-card-booth": "#F3EDEF",
+   "--c-card-collage": "#F0F1EC",
+   "--c-card-drops": "#F2F0EB",
+   "--c-card-quote": "#F8F5F3",
+   "--c-cta": "#A299BF",
+   "--c-eyebrow-plum": "#9562A8",
+   "--c-eyebrow-plum-lg": "#B465A8",
+   "--c-eyebrow-green": "#219777",
+   "--c-accent-red": "#E2544F",
+   "--shell": "1350px",
+   "--shell-pad": "20px",
+   "--r-sm": "6px",
+   "--r-md": "10px",
+   "--r-lg": "18px",
+   "--r-xl": "20px",
+   "--r-2xl": "24px",
+   "--sh-card": "0 3px 2px rgba(0,0,0,.10)",
+   "--sh-quote": "0 2px 2px rgba(0,0,0,.10)",
+   "--sh-panel": "0 2px 2px rgba(0,0,0,.10)",
+   "--sh-lift": "0 18px 34px -18px rgba(36,35,29,.34)",
+   "--sh-btn": "0 10px 22px -10px rgba(0,0,0,.55)",
+   "--e-out": "cubic-bezier(.22,.61,.36,1)",
+   "--e-soft": "cubic-bezier(.4,0,.2,1)",
+   "--e-pop": "cubic-bezier(.34,1.4,.64,1)",
+   "--e-emerge": "cubic-bezier(.16,.84,.32,1)",
+   "--t-fast": "140ms",
+   "--t-med": "240ms",
+   "--t-slow": "620ms"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    41
+   ],
+   [
+    "rgb(36, 35, 29)",
+    4
+   ],
+   [
+    "rgb(149, 98, 168)",
+    4
+   ],
+   [
+    "rgb(255, 255, 255)",
+    4
+   ],
+   [
+    "rgb(249, 243, 237)",
+    2
+   ],
+   [
+    "rgb(33, 151, 119)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(252, 248, 246)",
+    3
+   ],
+   [
+    "rgb(248, 245, 243)",
+    3
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "color(srgb 0.976471 0.952941 0.929412 / 0.5)",
+    2
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(252, 249, 247)",
+    1
+   ],
+   [
+    "rgb(243, 237, 239)",
+    1
+   ],
+   [
+    "rgb(240, 241, 236)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Be Vietnam Pro 600",
+    21
+   ],
+   [
+    "Be Vietnam Pro 500",
+    19
+   ],
+   [
+    "Be Vietnam Pro 700",
+    16
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    19
+   ],
+   [
+    "15px",
+    8
+   ],
+   [
+    "14px",
+    7
+   ],
+   [
+    "12px",
+    5
+   ],
+   [
+    "20px",
+    4
+   ],
+   [
+    "23px",
+    3
+   ],
+   [
+    "31px",
+    3
+   ],
+   [
+    "58px",
+    2
+   ],
+   [
+    "37px",
+    2
+   ],
+   [
+    "35px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "10px",
+    7
+   ],
+   [
+    "50%",
+    4
+   ],
+   [
+    "18px",
+    4
+   ],
+   [
+    "20px",
+    3
+   ],
+   [
+    "0px 0px 6px",
+    1
+   ],
+   [
+    "6px",
+    1
+   ],
+   [
+    "24px",
+    1
+   ],
+   [
+    "4px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.1) 0px 2px 2px 0px",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 3px 2px 0px",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://www.cookedapps.com/eight-shot/assets/fonts/be-vietnam-pro.css"
+  ]
+ },
+ "meta": {
+  "title": "Eight Shot — The instant camera you'll never run out of",
+  "lang": "en",
+  "description": "Shoot real 8 shot film packs, collect memories together and create your own custom film.",
+  "h1": [
+   "The instant\ncamera you’ll\nnever run out of."
+  ],
+  "nav": [
+   "Features",
+   "Film Packs",
+   "Create",
+   "About",
+   "Download",
+   "Privacy Policy",
+   "Terms of Service",
+   "Cookies",
+   "Contact"
+  ]
+ },
+ "fontsLoaded": [
+  "Be Vietnam Pro 500",
+  "Be Vietnam Pro 600",
+  "Be Vietnam Pro 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 13,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 7135,
+ "mobilePageHeight": 10625,
+ "mobileOverflowX": false
+}

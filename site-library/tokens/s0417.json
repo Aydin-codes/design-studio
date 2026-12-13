@@ -1,0 +1,119 @@
+{
+ "id": "s0417",
+ "url": "https://christopherdoyle.co",
+ "capturedAt": "2026-12-11T05:36:22.677Z",
+ "finalUrl": "https://christopherdoyle.co/",
+ "tokens": {
+  "title": "Christopher Doyle & Co",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--body-l": "1.28",
+   "--small-l": "1.28",
+   "--medium-l": "1.21",
+   "--large-l": ".72",
+   "--small": ".71875rem",
+   "--body": ".71875rem",
+   "--medium": ".875rem",
+   "--large": "clamp(5.0625rem,21.875vw - 15.609375rem,9rem)",
+   "--black": "#191919",
+   "--black-rgb": "25,25,25",
+   "--white": "#fff",
+   "--gutter": "15px",
+   "--gutter-2": "calc(var(--gutter)*2)",
+   "--gutter-3": "calc(var(--gutter)*3)",
+   "--gutter-4": "calc(var(--gutter)*4)",
+   "--gutter-5": "calc(var(--gutter)*5)",
+   "--menuHeight": "84px",
+   "--topGutter": "calc(var(--menuHeight) + 40vh)",
+   "--gutterParagraph": "10px",
+   "--color-background": "#fff",
+   "--color-text": "var(--black)",
+   "--color-text-tint": "rgba(var(--black-rgb),.33)",
+   "--color-text-tint-light": "rgba(var(--black-rgb),.08)",
+   "--color-text-tint-darker": "rgba(var(--black-rgb),.15)",
+   "--color-background-reverse": "var(--black)",
+   "--color-text-reverse": "#fff",
+   "--color-text-zero": "rgba(var(--black-rgb),0)",
+   "--color-text-light-tint": "hsla(0,0%,100%,.33)"
+  },
+  "textColors": [
+   [
+    "rgb(25, 25, 25)",
+    16
+   ],
+   [
+    "rgba(25, 25, 25, 0.33)",
+    14
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    5
+   ],
+   [
+    "rgb(25, 25, 25)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Die Grotesk A Regular 400",
+    19
+   ],
+   [
+    "Founders Grotesk X Condensed Semibold 400",
+    8
+   ],
+   [
+    "Die Grotesk A Medium 400",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "11.5px",
+    21
+   ],
+   [
+    "81px",
+    8
+   ],
+   [
+    "14px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Christopher Doyle & Co",
+  "lang": "en-AU",
+  "description": "Christopher Doyle & Co. is an independent creative studio based in Sydney. We specialise in brand identity including visual identity, naming and verbal identity, creative direction, campaigns and digital design.",
+  "h1": [],
+  "nav": [
+   "CD&CO.",
+   "PROJECTS",
+   "PROFILE",
+   "CD&CO.",
+   "Projects",
+   "Profile"
+  ]
+ },
+ "fontsLoaded": [
+  "Die Grotesk A Regular 400",
+  "Die Grotesk A Medium 400",
+  "Founders Grotesk X Condensed Semibold 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 1745,
+ "mobilePageHeight": 1276,
+ "mobileOverflowX": false
+}

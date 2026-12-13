@@ -1,0 +1,180 @@
+{
+ "id": "s0899",
+ "url": "https://popmontreal.com",
+ "capturedAt": "2026-12-11T05:47:02.142Z",
+ "finalUrl": "https://popmontreal.com/",
+ "tokens": {
+  "title": "POP Montreal | International Music Festival",
+  "body": "rgb(250, 247, 244)",
+  "cssVars": {
+   "--swiper-theme-color": "#007aff",
+   "--swiper-navigation-size": "44px"
+  },
+  "textColors": [
+   [
+    "rgb(35, 31, 32)",
+    98
+   ],
+   [
+    "rgb(255, 255, 255)",
+    7
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(233, 120, 71)",
+    12
+   ],
+   [
+    "rgb(255, 255, 255)",
+    10
+   ],
+   [
+    "rgb(238, 233, 228)",
+    8
+   ],
+   [
+    "rgb(35, 31, 32)",
+    2
+   ],
+   [
+    "rgba(35, 31, 32, 0.55)",
+    1
+   ],
+   [
+    "rgb(250, 247, 244)",
+    1
+   ],
+   [
+    "rgba(219, 212, 206, 0.4)",
+    1
+   ],
+   [
+    "rgb(214, 225, 231)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Radikal 900",
+    72
+   ],
+   [
+    "Radikal 400",
+    25
+   ],
+   [
+    "Radikal 500",
+    8
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18px",
+    47
+   ],
+   [
+    "14px",
+    30
+   ],
+   [
+    "19px",
+    7
+   ],
+   [
+    "21px",
+    5
+   ],
+   [
+    "26px",
+    5
+   ],
+   [
+    "34px",
+    3
+   ],
+   [
+    "44px",
+    3
+   ],
+   [
+    "16px",
+    2
+   ],
+   [
+    "36px",
+    1
+   ],
+   [
+    "42px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "30px",
+    10
+   ],
+   [
+    "9999px",
+    7
+   ],
+   [
+    "3px",
+    5
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(233, 120, 71, 0.45) 1px 2px 12px 0px",
+    3
+   ],
+   [
+    "rgba(252, 207, 30, 0.45) 1px 2px 12px 0px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 2px 12px 12px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "POP Montreal | International Music Festival",
+  "lang": "en",
+  "description": "The festival offers performances, talks, workshops, family activities, craft fairs, visual art, film screenings and more.",
+  "h1": [],
+  "nav": [
+   "Events",
+   "POP Montreal Music",
+   "Puces POP",
+   "Film POP",
+   "POP Symposium",
+   "Art POP",
+   "Kids POP",
+   "Marché des Possibles",
+   "Artists",
+   "POP Montreal Music",
+   "Puces POP",
+   "Film POP",
+   "POP Symposium",
+   "Art POP"
+  ]
+ },
+ "fontsLoaded": [
+  "Radikal 400",
+  "Radikal 500",
+  "Radikal 700",
+  "Radikal 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 5359,
+ "mobilePageHeight": 7481,
+ "mobileOverflowX": false
+}

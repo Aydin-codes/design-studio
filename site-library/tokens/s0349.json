@@ -1,0 +1,83 @@
+{
+ "id": "s0349",
+ "url": "https://www.marcokoenig.de",
+ "capturedAt": "2026-12-11T05:34:21.963Z",
+ "finalUrl": "https://www.marcokoenig.de/",
+ "tokens": {
+  "title": "Marco Koenig",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(140, 140, 140)",
+    12
+   ],
+   [
+    "rgb(154, 154, 154)",
+    6
+   ],
+   [
+    "rgb(0, 0, 0)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    4
+   ],
+   [
+    "rgb(2, 4, 3)",
+    2
+   ],
+   [
+    "rgb(247, 247, 247)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Courier Prime 400",
+    21
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    18
+   ],
+   [
+    "12px",
+    3
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.gstatic.com/"
+  ]
+ },
+ "meta": {
+  "title": "Marco Koenig",
+  "lang": "en",
+  "description": "Interdisciplinary Designer based in Germany, shaping enduring brands, products, websites, and apps.",
+  "h1": [],
+  "nav": [
+   "marco koenig",
+   "work",
+   "info"
+  ]
+ },
+ "fontsLoaded": [
+  "Courier Prime 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 3884,
+ "mobilePageHeight": 2674,
+ "mobileOverflowX": false
+}

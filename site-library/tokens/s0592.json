@@ -1,0 +1,233 @@
+{
+ "id": "s0592",
+ "url": "http://beaubourg-paris.com",
+ "capturedAt": "2026-12-11T05:40:00.389Z",
+ "finalUrl": "https://www.beaubourg-paris.com/",
+ "tokens": {
+  "title": "Beaubourg Paris : les professionnels uniques et remarquables",
+  "body": "rgb(247, 245, 240)",
+  "cssVars": {
+   "--tubulure-i0": "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48' fill='none'>%3Cg opacity='.14' stroke='%23ffffff' stroke-width='1'>%3Cpath d='M0 0L48 48M48 0L0 48'/>%3Cpath d='M0 .5H48M0 47.5H48' stroke-width='1.6'/>%3C/g>%3C/svg>\")",
+   "--tubulure-i1": "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='22' viewBox='0 0 160 22' fill='none'>%3Cpath d='M4 11H128Q140 11 140 20' stroke='%23d8ae62' stroke-width='5'/>%3Crect x='30' y='6' width='4' height='10' fill='%23ffffff'/>%3Crect x='70' y='6' width='4' height='10' fill='%23ffffff'/>%3Crect x='110' y='6' width='4' height='10' fill='%23ffffff'/>%3C/svg>\")",
+   "--tubulure-i2": "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='22' viewBox='0 0 160 22' fill='none'>%3Cpath d='M4 11H128Q140 11 140 20' stroke='%231c2f52' stroke-width='5'/>%3Crect x='30' y='6' width='4' height='10' fill='%23d8ae62'/>%3Crect x='70' y='6' width='4' height='10' fill='%23d8ae62'/>%3Crect x='110' y='6' width='4' height='10' fill='%23d8ae62'/>%3C/svg>\")",
+   "--u-primary": "#1c2f52",
+   "--u-pd": "#111c33",
+   "--u-primary-l": "#efe8da",
+   "--u-on-primary": "#fff",
+   "--u-on-pd": "#fff",
+   "--u-on-primary-l": "#111c33",
+   "--u-anchor": "#111c33",
+   "--gok-wide": "1268px",
+   "--gok-lire": "800px",
+   "--gok-creme": "#f7f5f0",
+   "--gok-papier": "#ffffff",
+   "--gok-sable": "#efe8da",
+   "--gok-encre": "#1c2128",
+   "--gok-doux": "#5a6170",
+   "--gok-bleu": "#1c2f52",
+   "--gok-nuit": "#111c33",
+   "--gok-vert": "#1c2f52",
+   "--gok-vert-c": "#f3e8d0",
+   "--gok-laiton": "#d8ae62",
+   "--gok-laiton-t": "#111c33",
+   "--gok-laiton-c": "#f3e8d0",
+   "--gok-trait": "rgba(20,25,35,.12)",
+   "--gok-trait-f": "rgba(20,25,35,.24)",
+   "--gok-ecart": "clamp(19.08px,4.24vw,46.64px)",
+   "--gok-round": "0px",
+   "--gok-titre": "\"Fraunces\",\"Tubulure Titre Secours\",Georgia,serif",
+   "--gok-texte": "\"Plus Jakarta Sans\",\"Tubulure Texte Secours\",\"Segoe UI\",Arial,sans-serif",
+   "--de2-ink": "var(--gok-encre)",
+   "--de2-soft": "var(--gok-doux)",
+   "--de2-stroke": "var(--gok-trait)",
+   "--de2-card": "var(--gok-papier)",
+   "--de2-base": "var(--gok-creme)",
+   "--de2-surface": "var(--gok-papier)",
+   "--de2-round": "0px"
+  },
+  "textColors": [
+   [
+    "rgb(28, 33, 40)",
+    372
+   ],
+   [
+    "rgb(28, 47, 82)",
+    65
+   ],
+   [
+    "rgb(90, 97, 112)",
+    10
+   ],
+   [
+    "rgb(17, 28, 51)",
+    3
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(243, 232, 208)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    20
+   ],
+   [
+    "rgb(239, 232, 218)",
+    17
+   ],
+   [
+    "rgba(20, 25, 35, 0.12)",
+    5
+   ],
+   [
+    "rgb(28, 47, 82)",
+    3
+   ],
+   [
+    "rgb(17, 28, 51)",
+    1
+   ],
+   [
+    "rgb(216, 174, 98)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Plus Jakarta Sans 400",
+    286
+   ],
+   [
+    "Plus Jakarta Sans 700",
+    134
+   ],
+   [
+    "Fraunces 800",
+    13
+   ],
+   [
+    "Fraunces 700",
+    12
+   ],
+   [
+    "Fraunces 500",
+    6
+   ],
+   [
+    "Fraunces 600",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18px",
+    358
+   ],
+   [
+    "14.4px",
+    38
+   ],
+   [
+    "25.44px",
+    11
+   ],
+   [
+    "19.52px",
+    8
+   ],
+   [
+    "16.0128px",
+    6
+   ],
+   [
+    "16.96px",
+    5
+   ],
+   [
+    "12.8px",
+    5
+   ],
+   [
+    "15.68px",
+    4
+   ],
+   [
+    "16.32px",
+    4
+   ],
+   [
+    "44.096px",
+    2
+   ]
+  ],
+  "radii": [],
+  "shadows": [
+   [
+    "rgba(20, 25, 35, 0.24) 0px 0px 0px 1.1px inset",
+    10
+   ],
+   [
+    "rgba(0, 0, 0, 0.35) 0px 14.8px 31.8px -19.1px",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0.06) 0px 1.1px 2.1px 0px, rgba(0, 0, 0, 0.07) 0px 8.5px 23.3px 0px",
+    5
+   ],
+   [
+    "rgba(20, 25, 35, 0.24) 0px 1.1px 0px 0px",
+    1
+   ],
+   [
+    "rgb(216, 174, 98) 0px -4.2px 0px 0px inset",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://www.beaubourg-paris.com/wp-content/cache/fonts/381/jakarta-normal-400-700.woff2",
+   "https://www.beaubourg-paris.com/wp-content/cache/fonts/381/fraunces-normal-400-700.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Beaubourg Paris : les professionnels uniques et remarquables",
+  "lang": "fr-FR",
+  "description": "Beaubourg Paris présente les entreprises et les métiers parisiens remarquables : services aux professionnels, commerces, artisans et lieux à découvrir.",
+  "h1": [
+   "Les professionnels parisiens uniques et remarquables"
+  ],
+  "nav": [
+   "Commerces à Paris",
+   "Pressing et nettoyage",
+   "Bureaux et équipements",
+   "Vie parisienne",
+   "Les professionnels",
+   "Contact",
+   "Commerces à Paris",
+   "2",
+   "Suivant\n›",
+   "Écrire à la rédaction",
+   "Toutes les pages",
+   "Mentions légales"
+  ]
+ },
+ "fontsLoaded": [
+  "Fraunces 400 700",
+  "Plus Jakarta Sans 400 700",
+  "Tubulure Titre Secours normal",
+  "Tubulure Texte Secours normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 30885,
+ "mobilePageHeight": 65480,
+ "mobileOverflowX": false
+}

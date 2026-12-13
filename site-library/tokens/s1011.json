@@ -1,0 +1,100 @@
+{
+ "id": "s1011",
+ "url": "https://www.adelebates.com.au",
+ "capturedAt": "2026-12-11T05:49:38.932Z",
+ "finalUrl": "https://www.adelebates.com.au/",
+ "tokens": {
+  "title": "Adele Bates",
+  "body": "rgb(247, 248, 231)",
+  "cssVars": {
+   "--wp-block-synced-color": "#7a00df",
+   "--wp-block-synced-color--rgb": "122,0,223",
+   "--wp-bound-block-color": "var(--wp-block-synced-color)",
+   "--wp-editor-canvas-background": "#ddd",
+   "--wp-admin-theme-color": "#007cba",
+   "--wp-admin-theme-color--rgb": "0,124,186",
+   "--wp-admin-theme-color-darker-10": "#006ba1",
+   "--wp-admin-theme-color-darker-10--rgb": "0,107,160.5",
+   "--wp-admin-theme-color-darker-20": "#005a87",
+   "--wp-admin-theme-color-darker-20--rgb": "0,90,135",
+   "--wp-admin-border-width-focus": "2px",
+   "--wp--preset--font-size--normal": "16px",
+   "--wp--preset--font-size--huge": "42px"
+  },
+  "textColors": [
+   [
+    "rgb(41, 46, 29)",
+    6
+   ],
+   [
+    "rgb(255, 255, 255)",
+    3
+   ],
+   [
+    "rgb(167, 170, 159)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(247, 248, 231)",
+    4
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Gerstner Programm 500",
+    12
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    9
+   ],
+   [
+    "25px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Adele Bates",
+  "lang": "en",
+  "description": "",
+  "h1": [],
+  "nav": [
+   "Studio",
+   "Projects",
+   "STUDIO",
+   "PROJECTS",
+   "CONTACT",
+   "Instagram",
+   "linkedin"
+  ]
+ },
+ "fontsLoaded": [
+  "Gerstner Programm 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

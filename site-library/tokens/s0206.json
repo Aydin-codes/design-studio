@@ -1,0 +1,127 @@
+{
+ "id": "s0206",
+ "url": "https://dothingsnyc.com",
+ "capturedAt": "2026-12-11T05:30:48.085Z",
+ "finalUrl": "https://dothingsnyc.com/",
+ "tokens": {
+  "title": "DoThings Homepage",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--size": "390",
+   "--clamp": "20px"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    67
+   ],
+   [
+    "rgb(255, 255, 255)",
+    22
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(0, 0, 0, 0.5)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgb(153, 87, 61)",
+    1
+   ],
+   [
+    "rgb(208, 108, 65)",
+    1
+   ],
+   [
+    "rgb(190, 133, 49)",
+    1
+   ],
+   [
+    "rgb(190, 191, 193)",
+    1
+   ],
+   [
+    "rgb(193, 160, 126)",
+    1
+   ],
+   [
+    "rgb(146, 41, 21)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "the-sans 500",
+    70
+   ],
+   [
+    "the-serif 500",
+    19
+   ]
+  ],
+  "fontSizes": [
+   [
+    "19.2px",
+    63
+   ],
+   [
+    "67.2px",
+    12
+   ],
+   [
+    "48px",
+    7
+   ],
+   [
+    "453.6px",
+    5
+   ],
+   [
+    "13.44px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "3.84px",
+    21
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "DoThings Homepage",
+  "lang": "en",
+  "description": "A New York creative agency crafting desire, from lipsticks to buildings, for startups and established brands alike.",
+  "h1": [],
+  "nav": [
+   "Work\n32",
+   "Studio",
+   "Contact",
+   "Beauty & Lifestyle",
+   "New York 12:30 AM",
+   "347.335.0532",
+   "hello@dothingsnyc.com"
+  ]
+ },
+ "fontsLoaded": [
+  "the-sans 500",
+  "the-serif 400 italic",
+  "the-serif 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 4,
+  "libs": []
+ },
+ "pageHeight": 8065,
+ "mobilePageHeight": 10262,
+ "mobileOverflowX": false
+}

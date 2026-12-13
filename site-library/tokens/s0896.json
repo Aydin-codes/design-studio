@@ -1,0 +1,111 @@
+{
+ "id": "s0896",
+ "url": "https://otonove.studiokhi.com",
+ "capturedAt": "2026-12-11T05:46:58.236Z",
+ "finalUrl": "https://otonove.studiokhi.com/",
+ "tokens": {
+  "title": "Oto Nove Fest by Studio Khi",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    107
+   ],
+   [
+    "rgb(255, 255, 255)",
+    9
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    85
+   ],
+   [
+    "rgb(218, 83, 65)",
+    27
+   ],
+   [
+    "rgb(243, 106, 69)",
+    7
+   ],
+   [
+    "rgb(193, 49, 49)",
+    6
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 400",
+    89
+   ],
+   [
+    "Galgo 400",
+    27
+   ]
+  ],
+  "fontSizes": [
+   [
+    "20px",
+    54
+   ],
+   [
+    "432px",
+    24
+   ],
+   [
+    "25.92px",
+    20
+   ],
+   [
+    "18px",
+    8
+   ],
+   [
+    "23.04px",
+    6
+   ],
+   [
+    "180px",
+    3
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    27
+   ],
+   [
+    "5.4px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Oto Nove Fest by Studio Khi",
+  "lang": "en",
+  "description": "",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Inter normal",
+  "Galgo normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

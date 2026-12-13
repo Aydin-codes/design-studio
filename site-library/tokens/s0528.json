@@ -1,0 +1,76 @@
+{
+ "id": "s0528",
+ "url": "http://averyreview.com",
+ "capturedAt": "2026-12-11T05:38:54.631Z",
+ "finalUrl": "https://averyreview.com/",
+ "tokens": {
+  "title": "The Avery Review | home",
+  "body": "rgb(246, 246, 246)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 51)",
+    60
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgb(255, 204, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Maria Pro 400",
+    32
+   ],
+   [
+    "Perpetua 400",
+    28
+   ]
+  ],
+  "fontSizes": [
+   [
+    "54px",
+    57
+   ],
+   [
+    "16px",
+    2
+   ],
+   [
+    "24px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "The Avery Review | home",
+  "lang": "en",
+  "description": "The Avery Review is an online journal dedicated to thinking about books, buildings, and other architectural media.",
+  "h1": [
+   "The Avery Review"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Maria Pro normal",
+  "Perpetua normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 4836,
+ "mobilePageHeight": 3103,
+ "mobileOverflowX": false
+}

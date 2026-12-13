@@ -1,0 +1,177 @@
+{
+ "id": "s0584",
+ "url": "http://www.uncubemagazine.com",
+ "capturedAt": "2026-12-11T05:39:54.959Z",
+ "finalUrl": "https://www.uncubemagazine.com/",
+ "tokens": {
+  "title": "Evolution of Casino Architecture: From Palaces to Resorts",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {
+   "--bs-breakpoint-xs": "0",
+   "--bs-breakpoint-sm": "576px",
+   "--bs-breakpoint-md": "768px",
+   "--bs-breakpoint-lg": "992px",
+   "--bs-breakpoint-xl": "1200px",
+   "--bs-breakpoint-xxl": "1400px",
+   "--body-bg-color": "#000000",
+   "--body-text-color": "#ffffff",
+   "--heading-color": "#ffffff",
+   "--hero-gradient1": "#667eea",
+   "--hero-gradient2": "#764ba2",
+   "--footer-bg-color": "#381c3f",
+   "--link-color": "#c300ff",
+   "--header-bg-color": "#ffffff",
+   "--font-family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen,\n    Ubuntu, Cantarell, sans-serif",
+   "--nav-link-color": "#ffffff",
+   "--footer-text-color": "#ffffff",
+   "--header-text-color": "#ffffffff"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    31
+   ],
+   [
+    "rgb(195, 0, 255)",
+    4
+   ],
+   [
+    "rgb(220, 220, 220)",
+    4
+   ],
+   [
+    "rgb(13, 110, 253)",
+    3
+   ],
+   [
+    "rgb(106, 69, 117)",
+    3
+   ],
+   [
+    "rgb(219, 218, 218)",
+    3
+   ],
+   [
+    "rgb(170, 170, 170)",
+    1
+   ],
+   [
+    "rgb(187, 187, 187)",
+    1
+   ]
+  ],
+  "backgrounds": [],
+  "fonts": [
+   [
+    "-apple-system 400",
+    25
+   ],
+   [
+    "-apple-system 500",
+    8
+   ],
+   [
+    "Lora 400",
+    6
+   ],
+   [
+    "-apple-system 700",
+    4
+   ],
+   [
+    "Cinzel 500",
+    4
+   ],
+   [
+    "Cinzel 600",
+    2
+   ],
+   [
+    "Lora 500",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    33
+   ],
+   [
+    "32px",
+    10
+   ],
+   [
+    "27.2px",
+    3
+   ],
+   [
+    "15.2px",
+    3
+   ],
+   [
+    "40px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    4
+   ],
+   [
+    "16px",
+    3
+   ],
+   [
+    "21px",
+    3
+   ],
+   [
+    "12.8px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.6) 0px 8px 25px 0px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.7) 0px 4px 15px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.6) 0px -4px 20px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+  ]
+ },
+ "meta": {
+  "title": "Evolution of Casino Architecture: From Palaces to Resorts",
+  "lang": "en",
+  "description": "From royal halls to high-tech resorts, explore the fascinating history of casino architecture.",
+  "h1": [
+   "The Architectural Journey of Casinos Through History"
+  ],
+  "nav": [
+   "Casino Interiors",
+   "Iconic Casino Buildings",
+   "Iconic Sports Stadiums"
+  ]
+ },
+ "fontsLoaded": [
+  "bootstrap-icons normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 3952,
+ "mobilePageHeight": 9666,
+ "mobileOverflowX": false
+}

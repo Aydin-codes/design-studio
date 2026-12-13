@@ -1,0 +1,218 @@
+{
+ "id": "s0176",
+ "url": "https://berd.xyz",
+ "capturedAt": "2026-12-11T05:29:31.867Z",
+ "finalUrl": "https://berd.xyz/",
+ "tokens": {
+  "title": "Berd — Less chatting, more building.",
+  "body": "rgb(228, 228, 224)",
+  "cssVars": {
+   "--font-cash-sans": "\"Cash Sans\"",
+   "--font-cash-sans-mono": "\"Cash Sans Mono\"",
+   "--app-font-sans": "var(--font-cash-sans), system-ui, sans-serif",
+   "--app-font-mono": "var(--font-cash-sans-mono), ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace",
+   "--background": "oklch(100% 0 0)",
+   "--foreground": "oklch(14.5% 0 0)",
+   "--card": "oklch(100% 0 0)",
+   "--card-foreground": "oklch(14.5% 0 0)",
+   "--popover": "oklch(100% 0 0)",
+   "--popover-foreground": "oklch(14.5% 0 0)",
+   "--primary": "oklch(20.5% 0 0)",
+   "--primary-foreground": "oklch(98.5% 0 0)",
+   "--secondary": "oklch(97% 0 0)",
+   "--secondary-foreground": "oklch(20.5% 0 0)",
+   "--muted": "rgba(5, 5, 5, 0.28)",
+   "--muted-foreground": "oklch(55.6% 0 0)",
+   "--accent": "oklch(97% 0 0)",
+   "--accent-foreground": "oklch(20.5% 0 0)",
+   "--destructive": "oklch(57.7% .245 27.325)",
+   "--border": "oklch(92.2% 0 0)",
+   "--input": "oklch(92.2% 0 0)",
+   "--ring": "oklch(70.8% 0 0)",
+   "--radius": ".625rem",
+   "--billing-hero": "oklch(24% .004 50)",
+   "--buzz-yellow": "#d7d72e",
+   "--buzz-ink": "#231e1e",
+   "--buzz-dot": "rgba(35, 30, 30, .16)",
+   "--paper": "#e4e4e0",
+   "--ink": "#050505",
+   "--dot": "#c9cac4",
+   "--grid-x": "32px",
+   "--grid-y": "32px",
+   "--dot-size": "1px",
+   "--pink": "#ff00a8",
+   "--green": "#79c45c",
+   "--orange": "#ff7f00",
+   "--yellow": "#fbff00",
+   "--red": "#c64937",
+   "--section-progress": "0",
+   "--mx": "0",
+   "--my": "0"
+  },
+  "textColors": [
+   [
+    "rgb(5, 5, 5)",
+    65
+   ],
+   [
+    "rgba(0, 0, 0, 0.52)",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0.5)",
+    6
+   ],
+   [
+    "rgb(0, 0, 0)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "",
+    16
+   ],
+   [
+    "rgb(228, 228, 224)",
+    8
+   ],
+   [
+    "rgb(0, 0, 0)",
+    6
+   ],
+   [
+    "rgb(245, 245, 245)",
+    2
+   ],
+   [
+    "rgb(17, 17, 17)",
+    2
+   ],
+   [
+    "rgb(233, 233, 233)",
+    2
+   ],
+   [
+    "rgb(227, 227, 227)",
+    2
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Cash Sans 400",
+    34
+   ],
+   [
+    "Cash Sans 300",
+    18
+   ],
+   [
+    "Cash Sans 500",
+    16
+   ],
+   [
+    "Cash Sans Mono 400",
+    13
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    24
+   ],
+   [
+    "10px",
+    13
+   ],
+   [
+    "13px",
+    10
+   ],
+   [
+    "28px",
+    7
+   ],
+   [
+    "16px",
+    6
+   ],
+   [
+    "12.672px",
+    6
+   ],
+   [
+    "30.24px",
+    6
+   ],
+   [
+    "14px",
+    5
+   ],
+   [
+    "10.5px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    16
+   ],
+   [
+    "4px",
+    6
+   ],
+   [
+    "50%",
+    5
+   ],
+   [
+    "3px",
+    3
+   ],
+   [
+    "25.92px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    16
+   ]
+  ],
+  "fontLinks": [
+   "https://berd.xyz/fonts/CashSans/CashSans-Regular.woff2",
+   "https://berd.xyz/fonts/CashSans/CashSans-Bold.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Berd — Less chatting, more building.",
+  "lang": "en",
+  "description": "Berd is a weird, playful desktop app for building with AI agents.",
+  "h1": [],
+  "nav": [
+   "Privacy Policy"
+  ]
+ },
+ "fontsLoaded": [
+  "Cash Sans 400",
+  "Cash Sans 300",
+  "Cash Sans 500",
+  "Cash Sans Mono 400",
+  "Inter var 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 15,
+  "canvas": 4,
+  "video": 36,
+  "libs": []
+ },
+ "pageHeight": 4886,
+ "mobilePageHeight": 4458,
+ "mobileOverflowX": false
+}

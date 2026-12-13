@@ -1,0 +1,160 @@
+{
+ "id": "s0729",
+ "url": "http://dietdissonance.com",
+ "capturedAt": "2026-12-11T05:42:59.982Z",
+ "finalUrl": "https://www.dietdissonance.com/",
+ "tokens": {
+  "title": "秀文笔文学网 - 最新网络小说,免费在线阅读",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(102, 102, 102)",
+    247
+   ],
+   [
+    "rgba(0, 100, 150, 0.9)",
+    169
+   ],
+   [
+    "rgb(255, 255, 255)",
+    12
+   ],
+   [
+    "rgb(136, 136, 136)",
+    6
+   ],
+   [
+    "rgb(255, 102, 0)",
+    1
+   ],
+   [
+    "rgb(51, 51, 51)",
+    1
+   ],
+   [
+    "rgb(178, 178, 178)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(0, 100, 150, 0.1)",
+    10
+   ],
+   [
+    "rgba(0, 100, 150, 0.01)",
+    7
+   ],
+   [
+    "rgba(255, 255, 255, 0.75)",
+    6
+   ],
+   [
+    "rgba(0, 100, 150, 0.5)",
+    2
+   ],
+   [
+    "rgba(0, 100, 150, 0.05)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "sans-serif 400",
+    418
+   ],
+   [
+    "sans-serif 700",
+    18
+   ],
+   [
+    "Arial 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15px",
+    268
+   ],
+   [
+    "18px",
+    142
+   ],
+   [
+    "21px",
+    9
+   ],
+   [
+    "19.5px",
+    8
+   ],
+   [
+    "16.2px",
+    6
+   ],
+   [
+    "0px",
+    2
+   ],
+   [
+    "30px",
+    1
+   ],
+   [
+    "24px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "3.6px 0px 0px 3.6px",
+    1
+   ],
+   [
+    "0px 3.6px 3.6px 0px",
+    1
+   ],
+   [
+    "3px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://cdn.staticfile.org/font-awesome/4.7.0/css/font-awesome.min.css"
+  ]
+ },
+ "meta": {
+  "title": "秀文笔文学网 - 最新网络小说,免费在线阅读",
+  "lang": "zh",
+  "description": "秀文笔文学网是广大书友最值得收藏的热门小说阅读网,收录了当前最新最火热的网络小说,免费提供高质量的小说最新章节,全文免费在线阅读,小说TXT下载,是广大网络小说爱好者必备的小说阅读网。",
+  "h1": [],
+  "nav": [
+   "书架",
+   "秀文笔文学网",
+   "首页",
+   "精品",
+   "百合",
+   "耽美",
+   "都市",
+   "玄幻",
+   "仙侠",
+   "穿越",
+   "网游",
+   "排行榜",
+   "记录"
+  ]
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 3080,
+ "mobilePageHeight": 6924,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,328 @@
+{
+ "id": "s1080",
+ "url": "https://platform-seven.com",
+ "capturedAt": "2026-12-11T05:51:14.218Z",
+ "finalUrl": "https://platformseven.com/",
+ "tokens": {
+  "title": "Home - Platform Seven - The Mentoring Platform",
+  "body": "rgb(244, 241, 237)",
+  "cssVars": {
+   "--wp--preset--aspect-ratio--square": "1",
+   "--wp--preset--aspect-ratio--4-3": "4/3",
+   "--wp--preset--aspect-ratio--3-4": "3/4",
+   "--wp--preset--aspect-ratio--3-2": "3/2",
+   "--wp--preset--aspect-ratio--2-3": "2/3",
+   "--wp--preset--aspect-ratio--16-9": "16/9",
+   "--wp--preset--aspect-ratio--9-16": "9/16",
+   "--wp--preset--color--black": "#000000",
+   "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+   "--wp--preset--color--white": "#ffffff",
+   "--wp--preset--color--pale-pink": "#f78da7",
+   "--wp--preset--color--vivid-red": "#cf2e2e",
+   "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+   "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+   "--wp--preset--color--light-green-cyan": "#7bdcb5",
+   "--wp--preset--color--vivid-green-cyan": "#00d084",
+   "--wp--preset--color--pale-cyan-blue": "#8ed1fc",
+   "--wp--preset--color--vivid-cyan-blue": "#0693e3",
+   "--wp--preset--color--vivid-purple": "#9b51e0",
+   "--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple": "linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%)",
+   "--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan": "linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%)",
+   "--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange": "linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%)",
+   "--wp--preset--gradient--luminous-vivid-orange-to-vivid-red": "linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%)",
+   "--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray": "linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%)",
+   "--wp--preset--gradient--cool-to-warm-spectrum": "linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%)",
+   "--wp--preset--gradient--blush-light-purple": "linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%)",
+   "--wp--preset--gradient--blush-bordeaux": "linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%)",
+   "--wp--preset--gradient--luminous-dusk": "linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%)",
+   "--wp--preset--gradient--pale-ocean": "linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%)",
+   "--wp--preset--gradient--electric-grass": "linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%)",
+   "--wp--preset--gradient--midnight": "linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%)",
+   "--wp--preset--font-size--small": "13px",
+   "--wp--preset--font-size--medium": "20px",
+   "--wp--preset--font-size--large": "36px",
+   "--wp--preset--font-size--x-large": "42px",
+   "--wp--preset--text-shadow--light": "0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3)",
+   "--wp--preset--text-shadow--strong": "0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5)",
+   "--wp--preset--spacing--20": "0.44rem",
+   "--wp--preset--spacing--30": "0.67rem",
+   "--wp--preset--spacing--40": "1rem",
+   "--wp--preset--spacing--50": "1.5rem",
+   "--wp--preset--spacing--60": "2.25rem",
+   "--wp--preset--spacing--70": "3.38rem",
+   "--wp--preset--spacing--80": "5.06rem",
+   "--wp--preset--shadow--natural": "6px 6px 9px rgba(0, 0, 0, 0.2)",
+   "--wp--preset--shadow--deep": "12px 12px 50px rgba(0, 0, 0, 0.4)",
+   "--wp--preset--shadow--sharp": "6px 6px 0px rgba(0, 0, 0, 0.2)",
+   "--wp--preset--shadow--outlined": "6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0)",
+   "--wp--preset--shadow--crisp": "6px 6px 0px rgb(0, 0, 0)",
+   "--wp--style--global--content-size": "800px",
+   "--wp--style--global--wide-size": "1200px",
+   "--wp--style--block-gap": "24px",
+   "--direction-multiplier": "1",
+   "--page-title-display": "none",
+   "--swiper-theme-color": "#007aff",
+   "--swiper-navigation-size": "44px"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    104
+   ],
+   [
+    "rgb(43, 44, 48)",
+    92
+   ],
+   [
+    "rgb(102, 102, 102)",
+    41
+   ],
+   [
+    "rgba(255, 255, 255, 0.7)",
+    17
+   ],
+   [
+    "rgb(130, 85, 44)",
+    4
+   ],
+   [
+    "rgb(119, 119, 119)",
+    4
+   ],
+   [
+    "rgb(106, 106, 106)",
+    3
+   ],
+   [
+    "rgb(221, 195, 158)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    41
+   ],
+   [
+    "rgb(43, 44, 48)",
+    23
+   ],
+   [
+    "rgba(255, 255, 255, 0.1)",
+    7
+   ],
+   [
+    "rgb(125, 92, 73)",
+    4
+   ],
+   [
+    "rgb(244, 241, 237)",
+    3
+   ],
+   [
+    "rgba(43, 44, 48, 0)",
+    3
+   ],
+   [
+    "rgb(60, 61, 65)",
+    1
+   ],
+   [
+    "rgb(254, 249, 243)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 500",
+    54
+   ],
+   [
+    "Inter 400",
+    54
+   ],
+   [
+    "Inter 300",
+    45
+   ],
+   [
+    "Merriweather 400",
+    35
+   ],
+   [
+    "Merriweather 700",
+    26
+   ],
+   [
+    "Inter 600",
+    23
+   ],
+   [
+    "Merriweather 600",
+    15
+   ],
+   [
+    "Inter 700",
+    7
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18px",
+    97
+   ],
+   [
+    "16px",
+    92
+   ],
+   [
+    "14px",
+    25
+   ],
+   [
+    "42px",
+    15
+   ],
+   [
+    "20px",
+    15
+   ],
+   [
+    "32px",
+    10
+   ],
+   [
+    "25px",
+    4
+   ],
+   [
+    "48px",
+    3
+   ],
+   [
+    "15px",
+    3
+   ],
+   [
+    "13px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    40
+   ],
+   [
+    "50%",
+    24
+   ],
+   [
+    "40px",
+    14
+   ],
+   [
+    "99px",
+    5
+   ],
+   [
+    "100%",
+    3
+   ],
+   [
+    "3px",
+    2
+   ],
+   [
+    "12px 12px 0px 0px",
+    2
+   ],
+   [
+    "9px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(106, 106, 106, 0.1) 0px 0px 24px 0px",
+    3
+   ],
+   [
+    "rgba(106, 106, 106, 0.12) 0px 0px 12px 0px",
+    2
+   ],
+   [
+    "rgba(73, 104, 126, 0.16) 0px 16px 24px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.15) 0px 1.93465px 7.73859px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://platformseven.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/all.min.css?ver=4.4.3",
+   "https://platformseven.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/v4-shims.min.css?ver=4.4.3",
+   "https://platformseven.com/wp-content/plugins/happy-elementor-addons/assets/fonts/style.min.css?ver=3.54.1",
+   "https://platformseven.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/font-awesome.min.css?ver=4.7.0",
+   "https://platformseven.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/brands.css?ver=5.15.3",
+   "https://platformseven.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/fontawesome.css?ver=5.15.3",
+   "https://platformseven.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/solid.css?ver=5.15.3",
+   "https://fonts.googleapis.com/css?family=Merriweather:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+   "https://fonts.googleapis.com/css?family=Inter:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+   "https://fonts.googleapis.com/css?family=Figtree:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+   "https://fonts.googleapis.com/css?family=Montserrat:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Home - Platform Seven - The Mentoring Platform",
+  "lang": "en",
+  "description": "Starting a business has never been easier. Building one has never been harder. The internet gives you more information. Platform Seven gives you the people, perspective and opportunities to turn ambition into progress. Join Platform Seven Explore Membership Community Grow Together Daily Weekly Mentoring Live Sessions Every Tuesday Courses Learn What Matters Pitch Competition Coming",
+  "h1": [
+   "Starting a business has never been easier.\nBuilding one has never been harder."
+  ],
+  "nav": [
+   "About Us",
+   "Membership",
+   "Testimonials",
+   "Resources",
+   "Contact",
+   "Book A Call",
+   "Join Platform Seven",
+   "About Us",
+   "Membership",
+   "Testimonials",
+   "Resources",
+   "Contact",
+   "Join Platform Seven",
+   "Book A Call"
+  ]
+ },
+ "fontsLoaded": [
+  "Merriweather 400 italic",
+  "Merriweather 600 italic",
+  "Merriweather 400",
+  "Merriweather 500",
+  "Merriweather 600",
+  "Merriweather 700",
+  "Inter 600 italic",
+  "Inter 400",
+  "Inter 500",
+  "Inter 600",
+  "Inter 700",
+  "Figtree 400",
+  "Figtree 700",
+  "Montserrat 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 8,
+  "canvas": 0,
+  "video": 0,
+  "libs": [
+   "Swiper"
+  ]
+ },
+ "pageHeight": 8147,
+ "mobilePageHeight": 12592,
+ "mobileOverflowX": false
+}

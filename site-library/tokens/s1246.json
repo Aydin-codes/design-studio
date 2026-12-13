@@ -1,0 +1,170 @@
+{
+ "id": "s1246",
+ "url": "https://www.jumpseatupgrades.com",
+ "capturedAt": "2026-12-11T05:56:02.705Z",
+ "finalUrl": "https://www.jumpseatupgrades.com/",
+ "tokens": {
+  "title": "Jump Seat",
+  "body": "rgb(247, 247, 245)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(6, 7, 97)",
+    44
+   ],
+   [
+    "rgb(247, 247, 245)",
+    16
+   ],
+   [
+    "rgb(209, 250, 48)",
+    1
+   ],
+   [
+    "rgb(77, 78, 173)",
+    1
+   ],
+   [
+    "rgb(88, 89, 172)",
+    1
+   ],
+   [
+    "rgb(129, 153, 32)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(247, 247, 245)",
+    27
+   ],
+   [
+    "rgb(6, 7, 97)",
+    11
+   ],
+   [
+    "rgb(209, 250, 48)",
+    9
+   ],
+   [
+    "rgb(237, 237, 250)",
+    7
+   ],
+   [
+    "rgb(255, 255, 255)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "Product Sans 400",
+    39
+   ],
+   [
+    "Nohemi Bf 6438 Cc 588 B 5 E 5 600",
+    15
+   ],
+   [
+    "Product Sans 700",
+    6
+   ],
+   [
+    "Nohemi Bf 6438 Cc 5812315 700",
+    3
+   ],
+   [
+    "Arial 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12.32px",
+    15
+   ],
+   [
+    "17.5px",
+    15
+   ],
+   [
+    "10.5px",
+    12
+   ],
+   [
+    "52.5px",
+    6
+   ],
+   [
+    "87.5px",
+    5
+   ],
+   [
+    "35px",
+    5
+   ],
+   [
+    "26.32px",
+    3
+   ],
+   [
+    "20.16px",
+    2
+   ],
+   [
+    "14px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "100%",
+    20
+   ],
+   [
+    "8.82px",
+    7
+   ],
+   [
+    "17.5px",
+    6
+   ],
+   [
+    "26.32px",
+    1
+   ],
+   [
+    "8.75px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Jump Seat",
+  "lang": "",
+  "description": "",
+  "h1": [
+   "Don’t just"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Product Sans 400",
+  "Nohemi Bf 6438 Cc 5812315 700",
+  "Nohemi Bf 6438 Cc 588 B 5 E 5 600"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": [
+   "gsap",
+   "Lenis",
+   "ScrollTrigger"
+  ]
+ },
+ "pageHeight": 13279,
+ "mobilePageHeight": 11680,
+ "mobileOverflowX": false
+}

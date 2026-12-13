@@ -1,0 +1,54 @@
+{
+ "id": "s0343",
+ "url": "http://piotrsamborski.com",
+ "capturedAt": "2026-12-11T05:34:13.592Z",
+ "finalUrl": "http://piotrsamborski.com/",
+ "tokens": {
+  "title": "Piotr Samborski - Portfolio",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [],
+  "fonts": [
+   [
+    "Lato 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/css?family=Lato:300,400,500,600,700,900&subset=latin-ext"
+  ]
+ },
+ "meta": {
+  "title": "Piotr Samborski - Portfolio",
+  "lang": "en",
+  "description": "Portfolio",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Lato 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 6,
+  "libs": []
+ },
+ "pageHeight": 3011,
+ "mobilePageHeight": 3450,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,139 @@
+{
+ "id": "s0917",
+ "url": "https://www.hedroom.fm",
+ "capturedAt": "2026-12-11T05:47:28.888Z",
+ "finalUrl": "https://www.hedroom.fm/",
+ "tokens": {
+  "title": "HEDROOM™",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--font-display": "\"Helvetica Now Display\",\"Helvetica Neue\",Helvetica,Arial,sans-serif",
+   "--font-text": "\"Helvetica Now Text\",\"Helvetica Neue\",Helvetica,Arial,sans-serif",
+   "--font-mono": "\"GT America Mono\",\"SFMono-Regular\",\"Menlo\",monospace",
+   "--studio-inspector-section-gap": "16px",
+   "--studio-ui-bg": "#fbfbfb",
+   "--studio-ui-stroke": "#f1f1f1",
+   "--studio-ui-stroke-foreground": "#c4c4c4",
+   "--studio-ui-text": "#000",
+   "--display-title-size": "clamp(24px,calc(42.034/1400*100vw),72px)",
+   "--display-title-line": "1.095",
+   "--background": "0 0% 100%",
+   "--foreground": "0 0% 6%",
+   "--card": "0 0% 100%",
+   "--card-foreground": "0 0% 6%",
+   "--popover": "0 0% 100%",
+   "--popover-foreground": "0 0% 6%",
+   "--primary": "0 0% 6%",
+   "--primary-foreground": "0 0% 98%",
+   "--secondary": "0 0% 96%",
+   "--secondary-foreground": "0 0% 10%",
+   "--muted": "0 0% 96%",
+   "--muted-foreground": "0 0% 45%",
+   "--accent": "0 0% 96%",
+   "--accent-foreground": "0 0% 10%",
+   "--destructive": "0 84% 60%",
+   "--destructive-foreground": "0 0% 98%",
+   "--border": "0 0% 90%",
+   "--input": "0 0% 90%",
+   "--ring": "0 0% 20%",
+   "--radius": ".5rem",
+   "--app-blur-grain-image": "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.05' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23noise)' opacity='0.12'/%3E%3C/svg%3E\")",
+   "--app-blur-grain-size": "180px",
+   "--app-blur-grain-blend-mode": "soft-light"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    9
+   ],
+   [
+    "rgb(196, 196, 196)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(196, 196, 196)",
+    8
+   ],
+   [
+    "rgb(255, 255, 255)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "Helvetica Now Display 400",
+    9
+   ],
+   [
+    "Helvetica Now Text 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "32px",
+    5
+   ],
+   [
+    "30px",
+    2
+   ],
+   [
+    "22px",
+    2
+   ],
+   [
+    "12px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "28px",
+    14
+   ],
+   [
+    "3.35544e+07px",
+    9
+   ],
+   [
+    "4px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(15, 15, 15, 0.14) 0px 18px 44px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "HEDROOM™",
+  "lang": "en",
+  "description": "HEDROOM™ is a space for music makers to share their sound.",
+  "h1": [],
+  "nav": [
+   "Login",
+   "Join",
+   "Login",
+   "Join"
+  ]
+ },
+ "fontsLoaded": [
+  "Helvetica Now Display 400",
+  "Helvetica Now Text 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 4,
+  "canvas": 3,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

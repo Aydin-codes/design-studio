@@ -1,0 +1,510 @@
+{
+ "id": "s0788",
+ "url": "https://kosbiotic.com",
+ "capturedAt": "2026-12-11T05:44:29.761Z",
+ "finalUrl": "https://kosbiotic.com/",
+ "tokens": {
+  "title": "Kosbiotic",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--settings-button-primary-border-radius": "0px",
+   "--settings-button-primary-border-width": "1px",
+   "--settings-button-primary-text-case": "uppercase",
+   "--settings-button-secondary-border-radius": "0px",
+   "--settings-button-secondary-border-width": "0px",
+   "--settings-button-secondary-text-case": "uppercase",
+   "--settings-badge-primary-border-radius": "0px",
+   "--settings-badge-primary-border-width": "0px",
+   "--settings-badge-primary-text-case": "uppercase",
+   "--settings-badge-secondary-border-radius": "0px",
+   "--settings-badge-secondary-border-width": "0px",
+   "--settings-badge-secondary-text-case": "default",
+   "--settings-badge-tertiary-border-radius": "0px",
+   "--settings-badge-tertiary-border-width": "0px",
+   "--settings-badge-tertiary-text-case": "default",
+   "--settings-product-card-line-clamp": "0",
+   "--color-white": "#fff",
+   "--color-off-white": "#f5f5f5",
+   "--color-extra-light-grey": "#f7f7f7",
+   "--color-light-grey": "#d9d9d9",
+   "--color-medium-grey": "#8b8b8b",
+   "--color-dark-grey": "#595959",
+   "--color-charcoal": "#404040",
+   "--color-black": "#000",
+   "--color-black-20": "#0003",
+   "--color-black-40": "#0006",
+   "--color-black-60": "#0009",
+   "--color-white-10": "#ffffff1a",
+   "--color-red": "#dc2626",
+   "--color-green": "#16a34a",
+   "--color-orange": "#f48917",
+   "--color-background-default": "var(--color-white)",
+   "--color-background-primary": "var(--color-black)",
+   "--color-background-disabled": "var(--color-off-white)",
+   "--color-background-warning": "var(--color-orange)",
+   "--color-border-default": "var(--color-light-grey)",
+   "--color-border-primary": "var(--color-black)",
+   "--color-content-default": "var(--color-black)",
+   "--color-content-primary": "var(--color-black)",
+   "--color-content-disabled": "var(--color-medium-grey)",
+   "--color-content-error": "var(--color-red)",
+   "--color-content-success": "var(--color-green)",
+   "--color-slim-my-body": "#ffba91",
+   "--color-digest-delight": "#fff7ad",
+   "--color-calm-my-mind": "#c1b0ff",
+   "--color-calm-my-mind-digest-delight": "var(--color-light-grey)",
+   "--color-slim-my-body-calm-my-mind": "var(--color-light-grey)",
+   "--color-slim-my-body-digest-delight": "var(--color-light-grey)",
+   "--color-pack-3-formules": "var(--color-light-grey)",
+   "--space-0": "0px",
+   "--space-50": "2px",
+   "--space-100": "4px",
+   "--space-150": "6px",
+   "--space-200": "8px",
+   "--space-250": "10px",
+   "--space-300": "12px",
+   "--space-350": "14px",
+   "--space-400": "16px",
+   "--space-450": "18px",
+   "--space-500": "20px",
+   "--space-550": "22px",
+   "--space-600": "24px",
+   "--space-700": "28px",
+   "--space-750": "30px",
+   "--space-800": "32px",
+   "--space-850": "34px",
+   "--space-900": "40px",
+   "--space-1000": "48px",
+   "--space-1050": "52px",
+   "--space-1100": "56px",
+   "--space-1150": "60px",
+   "--space-1200": "64px",
+   "--space-1300": "72px",
+   "--space-1400": "80px",
+   "--space-3500": "120px",
+   "--space-4300": "172px",
+   "--space-section": "var(--space-600)",
+   "--spacing-gutter": "var(--space-250)",
+   "--spacing-gutter-side": "var(--space-250)",
+   "--base-design-viewport-width": "428",
+   "--grid-columns": "6",
+   "--font-family-diatype": "\"Diatype\", \"Helvetica\", sans-serif",
+   "--font-family-diatype-semi-mono": "\"Diatype Semi-Mono\", \"Helvetica\", sans-serif",
+   "--font-weight-400": "400",
+   "--font-weight-500": "500",
+   "--font-weight-700": "700",
+   "--font-size-11": ".6875rem",
+   "--font-size-12": ".75rem",
+   "--font-size-14": ".875rem",
+   "--font-size-16": "1rem",
+   "--font-size-20": "1.25rem",
+   "--font-size-24": "1.5rem",
+   "--font-size-28": "1.75rem",
+   "--font-size-30": "1.875rem",
+   "--font-size-36": "2.25rem",
+   "--font-size-40": "2.5rem",
+   "--font-size-44": "2.75rem",
+   "--font-size-52": "3.25rem",
+   "--font-size-54": "3.375rem",
+   "--font-size-92": "5.75rem",
+   "--line-height-92": ".92",
+   "--line-height-100": "1",
+   "--line-height-110": "1.1",
+   "--line-height-120": "1.2",
+   "--line-height-130": "1.3",
+   "--line-height-140": "1.4",
+   "--letter-spacing-minus40": "-.04em",
+   "--letter-spacing-minus30": "-.03em",
+   "--letter-spacing-minus20": "-.02em",
+   "--letter-spacing-minus10": "-.01em",
+   "--letter-spacing-17": ".017em",
+   "--letter-spacing-20": ".02em",
+   "--letter-spacing-50": ".05em",
+   "--font-heading": "var(--font-family-diatype)",
+   "--font-body": "var(--font-family-diatype)",
+   "--font-body-mono": "var(--font-family-diatype-semi-mono)",
+   "--title-display-font-size": "var(--font-size-54)",
+   "--title-display-line-height": "var(--line-height-100)",
+   "--title-display-font-weight": "var(--font-weight-700)",
+   "--title-display-letter-spacing": "var(--letter-spacing-minus30)",
+   "--title-h1-font-size": "var(--font-size-40)",
+   "--title-h1-line-height": "var(--line-height-100)",
+   "--title-h1-font-weight": "var(--font-weight-700)",
+   "--title-h1-letter-spacing": "var(--letter-spacing-minus30)",
+   "--title-h2-font-size": "var(--font-size-30)",
+   "--title-h2-line-height": "var(--line-height-110)",
+   "--title-h2-font-weight": "var(--font-weight-700)",
+   "--title-h2-letter-spacing": "var(--letter-spacing-minus30)",
+   "--title-h3-font-size": "var(--font-size-24)",
+   "--title-h3-line-height": "var(--line-height-110)",
+   "--title-h3-font-weight": "var(--font-weight-700)",
+   "--title-h3-letter-spacing": "var(--letter-spacing-minus40)",
+   "--title-h4-font-size": "var(--font-size-20)",
+   "--title-h4-line-height": "var(--line-height-120)",
+   "--title-h4-font-weight": "var(--font-weight-500)",
+   "--title-h4-letter-spacing": "var(--letter-spacing-minus20)",
+   "--title-h5-font-size": "var(--font-size-20)",
+   "--title-h5-line-height": "var(--line-height-110)",
+   "--title-h5-font-weight": "var(--font-weight-500)",
+   "--title-h5-letter-spacing": "var(--letter-spacing-minus10)",
+   "--eyebrow-font-size": "var(--font-size-12)",
+   "--eyebrow-line-height": "var(--line-height-120)",
+   "--eyebrow-font-weight": "var(--font-weight-500)",
+   "--eyebrow-letter-spacing": "var(--letter-spacing-50)",
+   "--text-body-font-size": "var(--font-size-14)",
+   "--text-body-line-height": "var(--line-height-140)",
+   "--text-body-letter-spacing": "var(--letter-spacing-minus10)",
+   "--text-body-font-weight": "var(--font-weight-400)",
+   "--text-body-l-medium-font-size": "var(--font-size-16)",
+   "--text-body-l-medium-line-height": "normal",
+   "--text-body-l-medium-letter-spacing": "var(--letter-spacing-minus10)",
+   "--text-body-l-medium-font-weight": "var(--font-weight-500)",
+   "--text-body-small-font-size": "var(--font-size-12)",
+   "--text-body-small-line-height": "var(--line-height-130)",
+   "--text-body-small-font-weight": "var(--font-weight-400)",
+   "--text-body-small-letter-spacing": "0",
+   "--text-body-mono-font-size": "var(--font-size-12)",
+   "--text-body-mono-line-height": "var(--line-height-130)",
+   "--text-body-mono-letter-spacing": "var(--letter-spacing-minus30)",
+   "--text-body-mono-font-weight": "var(--font-weight-400)",
+   "--button-font-size": "var(--font-size-12)",
+   "--button-line-height": "var(--line-height-100)",
+   "--button-letter-spacing": "var(--letter-spacing-17)",
+   "--button-font-weight": "var(--font-weight-700)",
+   "--small-link-font-size": "var(--font-size-12)",
+   "--small-link-line-height": "var(--line-height-100)",
+   "--small-link-font-weight": "var(--font-weight-500)",
+   "--animation-duration-80": "80ms",
+   "--animation-duration-150": ".15s",
+   "--animation-duration-200": ".2s",
+   "--animation-duration-250": ".25s",
+   "--animation-duration-300": ".3s",
+   "--animation-duration-400": ".4s",
+   "--animation-duration-500": ".5s",
+   "--animation-duration-600": ".6s",
+   "--animation-duration-1000": "1s",
+   "--animation-duration-1400": "1.4s",
+   "--animation-duration-1800": "1.8s",
+   "--animation-duration-2000": "2s",
+   "--animation-easing-smooth": "cubic-bezier(.16, 1, .3, 1)",
+   "--animation-easing-spring": "cubic-bezier(.34, 1.56, .64, 1)",
+   "--animation-easing-snappy": "cubic-bezier(.4, 0, .2, 1)",
+   "--animation-easing-unroll": "cubic-bezier(.628, .052, .046, .878)",
+   "--animation-easing-linear": "linear",
+   "--animation-easing-default": "ease",
+   "--animation-easing-in": "cubic-bezier(.55, .055, .675, .19)",
+   "--animation-easing-out": "ease-out",
+   "--animation-easing-in-out": "cubic-bezier(.77, 0, .175, 1)",
+   "--animation-easing-in-back": "cubic-bezier(.6, -.28, .735, .045)",
+   "--animation-easing-out-back": "cubic-bezier(.175, .885, .32, 1.275)",
+   "--animation-easing-in-out-back": "cubic-bezier(.68, -.55, .27, 1.55)",
+   "--animation-easing-in-circ": "cubic-bezier(.6, .04, .98, .335)",
+   "--animation-easing-out-circ": "cubic-bezier(.075, .82, .165, 1)",
+   "--animation-easing-in-out-circ": "cubic-bezier(.785, .135, .15, .86)",
+   "--animation-easing-out-cubic": "cubic-bezier(.33, 1, .68, 1)",
+   "--animation-easing-in-out-cubic": "cubic-bezier(.65, 0, .35, 1)",
+   "--animation-easing-in-quad": "cubic-bezier(.55, .085, .68, .53)",
+   "--animation-easing-out-quad": "cubic-bezier(.25, .46, .45, .94)",
+   "--animation-easing-in-out-quad": "cubic-bezier(.455, .03, .515, .955)",
+   "--animation-easing-in-quint": "cubic-bezier(.755, .05, .855, .06)",
+   "--animation-easing-out-quint": "cubic-bezier(.23, 1, .32, 1)",
+   "--animation-easing-in-out-quint": "cubic-bezier(.86, 0, .07, 1)",
+   "--animation-easing-in-sine": "cubic-bezier(.47, 0, .745, .715)",
+   "--animation-easing-out-sine": "cubic-bezier(.39, .575, .565, 1)",
+   "--animation-easing-in-out-sine": "cubic-bezier(.445, .05, .55, .95)",
+   "--animation-easing-in-expo": "cubic-bezier(.95, .05, .795, .035)",
+   "--animation-easing-out-expo": "cubic-bezier(.19, 1, .22, 1)",
+   "--animation-easing-in-out-expo": "cubic-bezier(1, 0, 0, 1)",
+   "--animation-fast": "var(--animation-duration-150) var(--animation-easing-smooth)",
+   "--animation-base": "var(--animation-duration-250) var(--animation-easing-smooth)",
+   "--animation-slow": "var(--animation-duration-500) var(--animation-easing-smooth)",
+   "--animation-slow-out": "var(--animation-duration-600) var(--animation-easing-out)",
+   "--animation-press": "var(--animation-duration-80) var(--animation-easing-snappy)",
+   "--animation-micro": "var(--animation-duration-250) var(--animation-easing-spring)",
+   "--animation-overlay": "var(--animation-duration-250) var(--animation-easing-smooth)",
+   "--animation-page": "var(--animation-duration-300) var(--animation-easing-smooth)",
+   "--animation-emphasis": "var(--animation-duration-600) var(--animation-easing-spring)",
+   "--animation-reveal": "var(--animation-duration-600) var(--animation-easing-out-sine)",
+   "--animation-stagger-delay": "50ms",
+   "--radius-0": "0",
+   "--radius-2": "2px",
+   "--radius-4": "4px",
+   "--radius-6": "6px",
+   "--radius-8": "8px",
+   "--radius-10": "10px",
+   "--radius-20": "20px",
+   "--radius-full": "9999px",
+   "--border-width-0": "0",
+   "--border-width-1": "1px",
+   "--border-width-2": "2px",
+   "--border-width-4": "4px",
+   "--border-style-solid": "solid",
+   "--border-style-dashed": "dashed",
+   "--border-style-dotted": "dotted",
+   "--border-radius-sm": "var(--radius-4)",
+   "--border-radius-md": "var(--radius-6)",
+   "--border-radius-lg": "var(--radius-8)",
+   "--border-radius-xl": "var(--radius-10)",
+   "--border-radius-2xl": "var(--radius-20)",
+   "--border-radius-full": "var(--radius-full)",
+   "--border-width-md": "var(--border-width-1)",
+   "--border-width-lg": "var(--border-width-2)",
+   "--shadow-sm-x": "0px",
+   "--shadow-sm-y": "2px",
+   "--shadow-sm-blur": "6px",
+   "--shadow-sm-spread": "3px",
+   "--shadow-sm-color": "#0000000f",
+   "--shadow-md-x": "0px",
+   "--shadow-md-y": "4px",
+   "--shadow-md-blur": "24px",
+   "--shadow-md-spread": "0px",
+   "--shadow-md-color": "#0000003d",
+   "--box-shadow-sm": "var(--shadow-sm-x) var(--shadow-sm-y) var(--shadow-sm-blur) var(--shadow-sm-spread) var(--shadow-sm-color)",
+   "--box-shadow-md": "var(--shadow-md-x) var(--shadow-md-y) var(--shadow-md-blur) var(--shadow-md-spread) var(--shadow-md-color)",
+   "--z-minus100": "-100",
+   "--z-0": "0",
+   "--z-10": "10",
+   "--z-20": "20",
+   "--z-100": "100",
+   "--z-200": "200",
+   "--z-300": "300",
+   "--z-400": "400",
+   "--z-500": "500",
+   "--z-1000": "1000",
+   "--z-9999": "9999",
+   "--z-bottom": "var(--z-minus100)",
+   "--z-top": "var(--z-9999)",
+   "--z-default": "var(--z-0)",
+   "--z-raised": "var(--z-10)",
+   "--z-elevated": "var(--z-20)",
+   "--z-dropdown": "var(--z-100)",
+   "--z-sticky": "var(--z-200)",
+   "--z-nav": "var(--z-300)",
+   "--z-backdrop": "var(--z-400)",
+   "--z-modal": "var(--z-500)",
+   "--z-toast": "var(--z-1000)",
+   "--jdgm-primary-color": "#1f1f1f",
+   "--jdgm-secondary-color": "rgba(31,31,31,0.1)",
+   "--jdgm-star-color": "#1f1f1f",
+   "--jdgm-write-review-text-color": "white",
+   "--jdgm-write-review-bg-color": "#1f1f1f",
+   "--jdgm-paginate-color": "#1f1f1f",
+   "--jdgm-border-radius": "10",
+   "--jdgm-reviewer-name-color": "#1f1f1f",
+   "--kl-reviews-color-light-gray": "#e9e9eb",
+   "--header-desktop-height": "58px",
+   "--header-mobile-height": "54px",
+   "--header-nav-gap-desktop": "var(--space-400)",
+   "--header-actions-gap": "var(--space-400)",
+   "--header-actions-gap-mobile": "var(--space-250)"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    333
+   ],
+   [
+    "rgb(255, 255, 255)",
+    76
+   ],
+   [
+    "rgb(89, 89, 89)",
+    26
+   ],
+   [
+    "rgb(139, 139, 139)",
+    25
+   ],
+   [
+    "rgb(95, 95, 95)",
+    2
+   ],
+   [
+    "rgb(12, 12, 12)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    25
+   ],
+   [
+    "rgb(230, 126, 65)",
+    12
+   ],
+   [
+    "rgb(136, 109, 235)",
+    12
+   ],
+   [
+    "rgb(240, 218, 17)",
+    12
+   ],
+   [
+    "rgb(139, 139, 139)",
+    7
+   ],
+   [
+    "rgb(0, 0, 0)",
+    6
+   ],
+   [
+    "",
+    4
+   ],
+   [
+    "rgb(245, 245, 245)",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "Diatype 400",
+    274
+   ],
+   [
+    "Diatype 500",
+    105
+   ],
+   [
+    "Diatype Semi-Mono 400",
+    55
+   ],
+   [
+    "Diatype 700",
+    23
+   ],
+   [
+    "Mono 400",
+    6
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    285
+   ],
+   [
+    "12px",
+    84
+   ],
+   [
+    "28px",
+    44
+   ],
+   [
+    "20px",
+    25
+   ],
+   [
+    "16px",
+    10
+   ],
+   [
+    "52px",
+    6
+   ],
+   [
+    "0px",
+    3
+   ],
+   [
+    "14.4px",
+    2
+   ],
+   [
+    "10px",
+    2
+   ],
+   [
+    "36px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    4
+   ],
+   [
+    "4px",
+    3
+   ],
+   [
+    "5px",
+    3
+   ],
+   [
+    "8px",
+    2
+   ],
+   [
+    "50%",
+    1
+   ],
+   [
+    "8px 0px 0px 8px",
+    1
+   ],
+   [
+    "0px 0px 5px 5px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0.2) 0px 0px 18px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.15) 0px 0px 30px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Kosbiotic",
+  "lang": "fr-FR",
+  "description": "Laboratoire français, expert des probiotiques, nous réalisons des formules composéees exclusivement de souches probiotiques brevetées et testées cliniquement.",
+  "h1": [
+   "Kosbiotic"
+  ],
+  "nav": [
+   "Études cliniques",
+   "FAQ",
+   "Compte",
+   "Perte de poids",
+   "Ventre plat",
+   "Stress",
+   "Sommeil",
+   "Digestion",
+   "Immunité",
+   "Minceur\n•\nDigestion",
+   "Minceur\n•\nAnti-stress",
+   "Digestion\n•\nAnti-stress",
+   "Ingrédients",
+   "Philosophie"
+  ]
+ },
+ "fontsLoaded": [
+  "Diatype 400",
+  "Diatype 500",
+  "Diatype 700",
+  "Diatype Semi-Mono 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 4,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 4475,
+ "mobilePageHeight": 5885,
+ "mobileOverflowX": false
+}

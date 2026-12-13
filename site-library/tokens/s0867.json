@@ -1,0 +1,211 @@
+{
+ "id": "s0867",
+ "url": "http://elektrafestival.ca",
+ "capturedAt": "2026-12-11T05:46:20.764Z",
+ "finalUrl": "https://www.elektramontreal.ca/",
+ "tokens": {
+  "title": "ELEKTRA MONTRÉAL | Arts numériques en galerie, festival, biennale et en ligne.",
+  "body": "rgb(245, 245, 245)",
+  "cssVars": {
+   "--color--background": "whitesmoke",
+   "--fonts--regular": "\"Tt Hoves Pro\", Arial, sans-serif",
+   "--color--foreground": "#141414",
+   "--size--8": ".5em",
+   "--size--16": "1em",
+   "--size--20": "1.25em",
+   "--size--4": ".25em",
+   "--color--pure": "white",
+   "--_site-container---section": "var(--size--96)",
+   "--_site-container---hero-top": "var(--size--32)",
+   "--_site-container---hero-bottom": "var(--size--64)",
+   "--size--24": "1.5em",
+   "--size--32": "2em",
+   "--_site-container---container": "2440px",
+   "--_site-container---site-padding": "2.5em",
+   "--size--18": "1.125em",
+   "--size--12": ".75em",
+   "--color--light-20": "#f0f0f033",
+   "--radius--super-round": "64em",
+   "--radius--default": "var(--size--12)",
+   "--color--transparent": "#fff0",
+   "--size--64": "4em",
+   "--size--96": "6em",
+   "--color--always-white": "whitesmoke",
+   "--size--48": "3em",
+   "--color--light-80": "#f0f0f0d9",
+   "--size--40": "2.5em",
+   "--color--always-black": "#141414",
+   "--fonts--medium": "\"Tt Hoves Pro\", Arial, sans-serif",
+   "--radius--sharp": "var(--size--8)",
+   "--color--dark-20": "#14141433",
+   "--size--120": "7.5em",
+   "--size--128": "8em",
+   "--size--72": "4.5em",
+   "--radius--rounder": "var(--size--24)",
+   "--size--14": ".88em",
+   "--color--toggle-switch": "0em",
+   "--dark--foreground": "whitesmoke",
+   "--dark--background": "#161516",
+   "--dark--dark-80": "#f0f0f0d9",
+   "--dark--dark-20": "#f0f0f033",
+   "--dark--light-80": "#141414d9",
+   "--dark--light-20": "#14141433",
+   "--dark--pure": "black",
+   "--dark--toggle-switch": "var(--size--20)",
+   "--fonts--italic": "\"Tt Hoves Pro\", Arial, sans-serif",
+   "--fonts--medium-italic": "\"Tt Hoves Pro\", Arial, sans-serif",
+   "--color--dark-80": "#141414d9"
+  },
+  "textColors": [
+   [
+    "rgb(20, 20, 20)",
+    85
+   ],
+   [
+    "rgb(245, 245, 245)",
+    66
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(20, 20, 20)",
+    35
+   ],
+   [
+    "rgb(245, 245, 245)",
+    24
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    5
+   ],
+   [
+    "rgba(20, 20, 20, 0.2)",
+    4
+   ],
+   [
+    "rgb(255, 255, 255)",
+    3
+   ],
+   [
+    "rgba(240, 240, 240, 0.85)",
+    1
+   ],
+   [
+    "rgba(240, 240, 240, 0.2)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Tt Hoves Pro 400",
+    96
+   ],
+   [
+    "Tt Hoves Pro 500",
+    50
+   ],
+   [
+    "Tt Hoves Pro 600",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14.4px",
+    52
+   ],
+   [
+    "28.8px",
+    27
+   ],
+   [
+    "10.8px",
+    19
+   ],
+   [
+    "21.6px",
+    19
+   ],
+   [
+    "36px",
+    6
+   ],
+   [
+    "18px",
+    5
+   ],
+   [
+    "14px",
+    5
+   ],
+   [
+    "172.8px",
+    4
+   ],
+   [
+    "16.56px",
+    4
+   ],
+   [
+    "64.8px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "921.6px",
+    25
+   ],
+   [
+    "7.2px",
+    19
+   ],
+   [
+    "10.8px",
+    11
+   ],
+   [
+    "4px",
+    8
+   ],
+   [
+    "21.6px",
+    4
+   ],
+   [
+    "2304px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "ELEKTRA MONTRÉAL | Arts numériques en galerie, festival, biennale et en ligne.",
+  "lang": "fr-CA",
+  "description": "ELEKTRA est un organisme montréalais dédié à la création, à la diffusion et à la promotion des arts numériques au niveau local et international.",
+  "h1": [
+   "Biennale 2026",
+   "F(R)ICTION : art et jeux",
+   "Matériel gaming et informatique de seconde main"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Tt Hoves Pro 400",
+  "Tt Hoves Pro 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": [
+   "gsap",
+   "ScrollTrigger"
+  ]
+ },
+ "pageHeight": 6641,
+ "mobilePageHeight": 8979,
+ "mobileOverflowX": false
+}

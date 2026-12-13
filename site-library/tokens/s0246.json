@@ -1,0 +1,326 @@
+{
+ "id": "s0246",
+ "url": "https://wearebou.com",
+ "capturedAt": "2026-12-11T05:31:50.541Z",
+ "finalUrl": "https://wearebou.com/",
+ "tokens": {
+  "title": "Bou – The Brand Company",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--colors-transparent": "transparent",
+   "--colors-dark": "#0a0a0a",
+   "--colors-dark-alt": "#535353",
+   "--colors-dark-opacity-background": "#0a0a0a0D",
+   "--colors-light": "#fff",
+   "--colors-light-alt": "#EBEBEB",
+   "--colors-light-opacity-background": "##ffffff14",
+   "--colors-border-dark": "#0a0a0a26",
+   "--colors-border-light": "#ffffff4D",
+   "--colors-grey": "#DBD9DC",
+   "--colors-grey-mid": "#8c8c8c",
+   "--colors-blue": "#0d6cbf",
+   "--colors-blue-alt": "#aed9ff",
+   "--colors-yellow": "#f7b500",
+   "--colors-yellow-alt": "#e6a400",
+   "--colors-black-5": "rgba(0,0,0,.05)",
+   "--colors-white-5": "rgba(255,255,255,.05)",
+   "--font-family-main": "StabilGrotesk, helvetica, sans-serif",
+   "--durations-long": ".6s cubic-bezier(.29,.48,.5,.99)",
+   "--durations-regular": ".3s cubic-bezier(.29,.48,.5,.99)",
+   "--easings-in-out": "cubic-bezier(.65, 0, .35, 1)",
+   "--easings-out": "cubic-bezier(.33, 1, .68, 1)",
+   "--z-index-modal": "100",
+   "--spacings-small": "clamp(6px, .42vw, 8px)",
+   "--spacings-regular": "clamp(12px, .83vw, 16px)",
+   "--spacings-medium": "clamp(24px, 1.67vw, 32px)",
+   "--spacings-large": "clamp(36px, 2.5vw, 48px)",
+   "--spacings-x-large": "clamp(90px, 6.25vw, 120px)",
+   "--spacings-page-margin": "clamp(20px, 4.17vw, 80px)",
+   "--spacings-block-padding": "clamp(30px, 2.08vw, 40px)",
+   "--spacings-padding-block": "clamp(40px, 3.13vw, 60px)",
+   "--spacings-gap-small": "clamp(10px, .52vw, 10px)",
+   "--spacings-gap-large": "clamp(30px, 2.08vw, 40px)",
+   "--spacings-gap-row": "clamp(30px, 2.08vw, 40px)",
+   "--spacings-gap-column": "clamp(23px, 1.56vw, 30px)",
+   "--spacings-gap-default": "clamp(14px, 1.56vw, 30px)",
+   "--spacings-gap-medium": "clamp(34px, 2.34vw, 45px)",
+   "--spacings-d-0": "clamp(0px, 0vw, 0px)",
+   "--spacings-d-4": "clamp(3px, .21vw, 4px)",
+   "--spacings-d-8": "clamp(6px, .42vw, 8px)",
+   "--spacings-d-10": "clamp(8px, .52vw, 10px)",
+   "--spacings-d-12": "clamp(9px, .63vw, 12px)",
+   "--spacings-d-16": "clamp(12px, .83vw, 16px)",
+   "--spacings-d-20": "clamp(15px, 1.04vw, 20px)",
+   "--spacings-d-24": "clamp(18px, 1.25vw, 24px)",
+   "--spacings-d-30": "clamp(23px, 1.56vw, 30px)",
+   "--spacings-d-32": "clamp(24px, 1.67vw, 32px)",
+   "--spacings-d-40": "clamp(30px, 2.08vw, 40px)",
+   "--spacings-d-48": "clamp(36px, 2.5vw, 48px)",
+   "--spacings-d-52": "clamp(39px, 2.71vw, 52px)",
+   "--spacings-d-56": "clamp(42px, 2.92vw, 56px)",
+   "--spacings-d-60": "clamp(45px, 3.13vw, 60px)",
+   "--spacings-d-64": "clamp(48px, 3.33vw, 64px)",
+   "--spacings-d-72": "clamp(54px, 3.75vw, 72px)",
+   "--spacings-d-80": "clamp(60px, 4.17vw, 80px)",
+   "--spacings-d-96": "clamp(72px, 5vw, 96px)",
+   "--spacings-d-100": "clamp(75px, 5.21vw, 100px)",
+   "--spacings-d-120": "clamp(90px, 6.25vw, 120px)",
+   "--spacings-d-128": "clamp(96px, 6.67vw, 128px)",
+   "--spacings-d-140": "clamp(105px, 7.29vw, 140px)",
+   "--spacings-d-160": "clamp(120px, 8.33vw, 160px)",
+   "--spacings-d-192": "clamp(144px, 10vw, 192px)",
+   "--spacings-d-256": "clamp(192px, 13.33vw, 256px)",
+   "--spacings-m-30": "clamp(23px, 4.69vw, 30px)",
+   "--spacings-m-40": "clamp(30px, 6.25vw, 40px)",
+   "--font-sizes-button-regular": "clamp(16px, 1.04vw, 20px)",
+   "--font-sizes-button-small": "clamp(12px, .83vw, 16px)",
+   "--font-sizes-tag-small": "10px",
+   "--font-sizes-body-x-small": "clamp(13px, .73vw, 14px)",
+   "--font-sizes-body-small": "clamp(14px, .83vw, 16px)",
+   "--font-sizes-body-regular": "clamp(16px, .94vw, 18px)",
+   "--font-sizes-body-large": "clamp(16px, 1.15vw, 22px)",
+   "--font-sizes-body-x-large": "clamp(20px, 1.25vw, 24px)",
+   "--font-sizes-heading-pre": "clamp(12px, .83vw, 16px)",
+   "--font-sizes-heading-xx-small": "clamp(20px, 1.25vw, 24px)",
+   "--font-sizes-heading-x-small": "clamp(24px, 1.67vw, 32px)",
+   "--font-sizes-heading-small": "clamp(26px, 2.08vw, 40px)",
+   "--font-sizes-heading-regular": "clamp(28px, 2.5vw, 48px)",
+   "--font-sizes-heading-medium": "clamp(28px, 2.92vw, 56px)",
+   "--font-sizes-heading-large": "clamp(32px, 3.75vw, 72px)",
+   "--sizes-width-xxx-small": "clamp(413px, 28.65vw, 550px)",
+   "--sizes-width-xx-small": "clamp(475px, 32.97vw, 633px)",
+   "--sizes-width-x-small": "clamp(527px, 36.56vw, 702px)",
+   "--sizes-width-small": "clamp(694px, 48.18vw, 925px)",
+   "--sizes-width-regular": "clamp(825px, 57.29vw, 1100px)",
+   "--sizes-width-medium": "clamp(1080px, 75vw, 1440px)",
+   "--sizes-width-large": "clamp(1238px, 85.99vw, 1651px)",
+   "--sizes-width-max-screen-width": "1920px",
+   "--sizes-width-columns-1": "clamp(83px, 5.73vw, 110px)",
+   "--sizes-width-columns-2": "clamp(188px, 13.02vw, 250px)",
+   "--sizes-width-columns-3": "clamp(293px, 20.31vw, 390px)",
+   "--sizes-width-columns-4": "clamp(398px, 27.6vw, 530px)",
+   "--sizes-width-columns-5": "clamp(503px, 34.9vw, 670px)",
+   "--sizes-width-columns-6": "clamp(608px, 42.19vw, 810px)",
+   "--sizes-width-columns-7": "clamp(713px, 49.48vw, 950px)",
+   "--sizes-width-columns-8": "clamp(818px, 56.77vw, 1090px)",
+   "--sizes-width-columns-9": "clamp(923px, 64.06vw, 1230px)",
+   "--sizes-width-columns-10": "clamp(1028px, 71.35vw, 1370px)",
+   "--sizes-width-columns-11": "clamp(1133px, 78.65vw, 1510px)",
+   "--sizes-width-columns-12": "clamp(1238px, 85.94vw, 1650px)",
+   "--sizes-height-navigation": "80px",
+   "--sizes-height-announcement": "36px",
+   "--sizes-height-hero": "calc(100vh - var(--sizes-height-navigation))",
+   "--sizes-height-large-card-logo-mobile": "clamp(22px, 2.81vw, 54px)",
+   "--sizes-height-logo-footer": "clamp(20px, 1.41vw, 27px)",
+   "--sizes-height-logo-nav": "clamp(20px, 1.41vw, 27px)",
+   "--sizes-height-some-icon-footer": "clamp(18px, 1.25vw, 24px)",
+   "--radii-small": "4px",
+   "--radii-regular": "8px",
+   "--radii-medium": "10px",
+   "--radii-medium-large": "12px",
+   "--radii-large": "16px",
+   "--radii-round": "100px",
+   "--wt-wipe-duration": "250ms",
+   "--wt-wipe-easing": "linear"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    216
+   ],
+   [
+    "rgb(10, 10, 10)",
+    83
+   ],
+   [
+    "rgb(83, 83, 83)",
+    24
+   ],
+   [
+    "color(srgb 0.0392157 0.0392157 0.0392157 / 0.5)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(235, 235, 235)",
+    62
+   ],
+   [
+    "rgb(255, 255, 255)",
+    30
+   ],
+   [
+    "rgb(10, 10, 10)",
+    28
+   ],
+   [
+    "",
+    25
+   ],
+   [
+    "rgba(0, 0, 0, 0.05)",
+    20
+   ],
+   [
+    "color(srgb 0 0 0 / 0)",
+    7
+   ],
+   [
+    "color(srgb 1 1 1 / 0.25)",
+    2
+   ],
+   [
+    "color(srgb 1 1 1 / 0.1)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "StabilGrotesk 300",
+    226
+   ],
+   [
+    "StabilGrotesk 500",
+    60
+   ],
+   [
+    "StabilGrotesk 600",
+    41
+   ],
+   [
+    "StabilGrotesk 400",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    166
+   ],
+   [
+    "20px",
+    55
+   ],
+   [
+    "10px",
+    21
+   ],
+   [
+    "13px",
+    21
+   ],
+   [
+    "16px",
+    16
+   ],
+   [
+    "29.952px",
+    14
+   ],
+   [
+    "16.56px",
+    10
+   ],
+   [
+    "12px",
+    10
+   ],
+   [
+    "42.048px",
+    8
+   ],
+   [
+    "36px",
+    7
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    129
+   ],
+   [
+    "100px",
+    26
+   ],
+   [
+    "",
+    25
+   ],
+   [
+    "1400px",
+    21
+   ],
+   [
+    "1600px",
+    10
+   ],
+   [
+    "500px",
+    7
+   ],
+   [
+    "8px",
+    3
+   ],
+   [
+    "10px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(10, 10, 10, 0.15) 1px 0px 0px 0px, rgba(10, 10, 10, 0.15) 0px 1px 0px 0px",
+    48
+   ],
+   [
+    "",
+    25
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 4px 6px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://wearebou.com/fonts/StabilGrotesk-Variable.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Bou – The Brand Company",
+  "lang": "en",
+  "description": "Bou is a holistic brand company, working with 200+ trendsetting brands around Europe and the US.",
+  "h1": [
+   "Bou is a brand company working across marketing, design, communications & PR, and web development."
+  ],
+  "nav": [
+   "Work",
+   "Services",
+   "Clients",
+   "About",
+   "Careers",
+   "Bou & Co.",
+   "Contact",
+   "Work",
+   "Services",
+   "Clients",
+   "About",
+   "Careers",
+   "Bou & Co.",
+   "Contact"
+  ]
+ },
+ "fontsLoaded": [
+  "StabilGrotesk 100 800"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 2,
+  "video": 9,
+  "libs": []
+ },
+ "pageHeight": 7714,
+ "mobilePageHeight": 10771,
+ "mobileOverflowX": false
+}

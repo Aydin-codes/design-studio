@@ -1,0 +1,177 @@
+{
+ "id": "s0452",
+ "url": "https://emptyshelf.design",
+ "capturedAt": "2026-12-11T05:37:08.661Z",
+ "finalUrl": "https://connelly.work/",
+ "tokens": {
+  "title": "Connelly®Work",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    37
+   ],
+   [
+    "rgb(190, 191, 194)",
+    29
+   ],
+   [
+    "rgb(255, 255, 255)",
+    8
+   ],
+   [
+    "rgb(136, 138, 139)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(245, 247, 250)",
+    7
+   ],
+   [
+    "rgb(0, 0, 0)",
+    6
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 400",
+    47
+   ],
+   [
+    "Inter 500",
+    23
+   ],
+   [
+    "FT88 400",
+    2
+   ],
+   [
+    "Inter 300",
+    1
+   ],
+   [
+    "FT88 100",
+    1
+   ],
+   [
+    "FT88 200",
+    1
+   ],
+   [
+    "Néo-castel 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    61
+   ],
+   [
+    "40px",
+    9
+   ],
+   [
+    "137.137px",
+    2
+   ],
+   [
+    "32px",
+    1
+   ],
+   [
+    "137.138px",
+    1
+   ],
+   [
+    "190.587px",
+    1
+   ],
+   [
+    "18px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    23
+   ],
+   [
+    "8px",
+    22
+   ],
+   [
+    "8.08081% / 14.0226%",
+    9
+   ],
+   [
+    "100%",
+    6
+   ],
+   [
+    "24px",
+    3
+   ],
+   [
+    "32px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.15) 0px 0.636953px 1.4013px -0.75px, rgba(0, 0, 0, 0.14) 0px 1.9316px 4.24953px -1.5px, rgba(0, 0, 0, 0.13) 0px 5.10612px 11.2335px -2.25px, rgba(0, 0, 0, 0.1) 0px 16px 35.2px -3px",
+    7
+   ],
+   [
+    "rgba(0, 0, 0, 0.02) 0px 0.80621px 2.74111px -0.1875px, rgba(0, 0, 0, 0.02) 0px 1.91086px 6.49693px -0.375px, rgba(0, 0, 0, 0.02) 0px 3.48561px 11.8511px -0.5625px, rgba(0, 0, 0, 0.02) 0px 5.79481px 19.7024px -0.75px, rgba(0, 0, 0, 0.02) 0px 9.35815px 31.8177px -0.9375px, rgba(0, 0, 0, 0.02) 0px 15.3184px 52.0825px -1.125px, rgba(0, 0, 0, 0.03) 0px 26.3772px 89.6825px -1.3125px, rgba(0, 0, 0, 0.03) 0px 48px 163.2px -1.5px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.02) 0px 0.78363px 1.09708px -0.214286px inset, rgba(0, 0, 0, 0.02) 0px 1.91965px 2.68751px -0.428571px inset, rgba(0, 0, 0, 0.02) 0px 3.63745px 5.09244px -0.642857px inset, rgba(0, 0, 0, 0.02) 0px 6.35004px 8.89006px -0.857143px inset, rgba(0, 0, 0, 0.02) 0px 11.0519px 15.4726px -1.07143px inset, rgba(0, 0, 0, 0.03) 0px 20.2428px 28.3399px -1.28571px inset, rgba(0, 0, 0, 0.03) 0px 40px 56px -1.5px inset",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 1.34368px 6.71842px 0px, rgba(0, 0, 0, 0) 0px 3.18477px 15.9238px 0px, rgba(0, 0, 0, 0) 0px 5.80935px 29.0467px 0px, rgba(0, 0, 0, 0.01) 0px 9.65802px 48.2901px 0px, rgba(0, 0, 0, 0.01) 0px 15.5969px 77.9846px 0px, rgba(0, 0, 0, 0.02) 0px 25.5306px 127.653px 0px, rgba(0, 0, 0, 0.03) 0px 43.962px 219.81px 0px, rgba(0, 0, 0, 0.05) 0px 80px 400px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.gstatic.com/"
+  ]
+ },
+ "meta": {
+  "title": "Connelly®Work",
+  "lang": "en",
+  "description": "Framer Expert based in OKC specializing in brand, web design, and development. I help startups switch to Framer, slashing $50k+ a year in development costs. Take charge of your website and start rolling out updates without touching code.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Inter 400",
+  "Inter 300",
+  "Inter 500",
+  "FT88 400",
+  "FT88 100",
+  "FT88 200",
+  "FT88 400 italic",
+  "Néo-castel normal",
+  "Inter Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 7210,
+ "mobilePageHeight": 5179,
+ "mobileOverflowX": false
+}

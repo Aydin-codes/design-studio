@@ -1,0 +1,110 @@
+{
+ "id": "s1306",
+ "url": "https://interface.fh-potsdam.de/ma-speculative-software",
+ "capturedAt": "2026-12-11T05:57:22.014Z",
+ "finalUrl": "https://interface.fh-potsdam.de/ma-speculative-software/",
+ "tokens": {
+  "title": "MA Studio Speculative Software",
+  "body": "rgb(244, 244, 245)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(31, 81, 255)",
+    145
+   ],
+   [
+    "rgb(255, 255, 255)",
+    27
+   ],
+   [
+    "rgb(244, 244, 245)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(31, 81, 255)",
+    3
+   ],
+   [
+    "rgb(244, 244, 245)",
+    2
+   ],
+   [
+    "rgba(31, 81, 255, 0.2)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Scope 300",
+    126
+   ],
+   [
+    "Geologica 300",
+    45
+   ],
+   [
+    "Geologica 700",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "96px",
+    71
+   ],
+   [
+    "16px",
+    49
+   ],
+   [
+    "230.4px",
+    27
+   ],
+   [
+    "24px",
+    15
+   ],
+   [
+    "12.8px",
+    5
+   ],
+   [
+    "32px",
+    4
+   ],
+   [
+    "210.24px",
+    3
+   ],
+   [
+    "0px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "MA Studio Speculative Software",
+  "lang": "en",
+  "description": "The Master Studio Speculative Software is dedicated to the design and exploration of creative, experimental software user interfaces.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Scope normal",
+  "Geologica normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 7694,
+ "mobilePageHeight": 9064,
+ "mobileOverflowX": false
+}

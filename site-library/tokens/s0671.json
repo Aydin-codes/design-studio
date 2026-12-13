@@ -1,0 +1,86 @@
+{
+ "id": "s0671",
+ "url": "https://www.careofchan.com",
+ "capturedAt": "2026-12-11T05:41:40.039Z",
+ "finalUrl": "https://www.careofchan.com/",
+ "tokens": {
+  "title": "Care of Chan",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    13
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgb(226, 255, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Tobias 400",
+    11
+   ],
+   [
+    "Monument Grotesk 700",
+    1
+   ],
+   [
+    "Monument Grotesk 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    11
+   ],
+   [
+    "20px",
+    1
+   ],
+   [
+    "32px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Care of Chan",
+  "lang": "en",
+  "description": "Care of Chan is a hospitality-driven experiential marketing agency creating category-defining experiences for brands that care about culture, connection, and impact.",
+  "h1": [
+   "GATHER WITH GREATER EASE"
+  ],
+  "nav": [
+   "ARE YOU READY TO HOST?"
+  ]
+ },
+ "fontsLoaded": [
+  "Monument Grotesk 400",
+  "Tobias 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

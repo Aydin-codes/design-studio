@@ -1,0 +1,131 @@
+{
+ "id": "s0319",
+ "url": "https://www.jonhowell.com",
+ "capturedAt": "2026-12-11T05:33:41.649Z",
+ "finalUrl": "https://www.jonhowell.com/",
+ "tokens": {
+  "title": "Jon Howell → Brand Experience Design Portfolio",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(229, 229, 229)",
+    71
+   ],
+   [
+    "rgb(59, 59, 59)",
+    3
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgba(112, 112, 112, 0.5)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    11
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "KH Teka Regular 400",
+    48
+   ],
+   [
+    "Copyright The Type Founders 400",
+    16
+   ],
+   [
+    "KH Teka Medium 400",
+    11
+   ],
+   [
+    "KH Teka Medium 500",
+    2
+   ],
+   [
+    "sans-serif 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "20px",
+    48
+   ],
+   [
+    "10px",
+    16
+   ],
+   [
+    "40px",
+    10
+   ],
+   [
+    "80px",
+    2
+   ],
+   [
+    "60px",
+    1
+   ],
+   [
+    "200.538px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    4
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.gstatic.com/"
+  ]
+ },
+ "meta": {
+  "title": "Jon Howell → Brand Experience Design Portfolio",
+  "lang": "en",
+  "description": "Jon Howell is a Principal Product Designer at Ramp and Founder of Freelance Studio, specializing in the intersection of brand and product design.",
+  "h1": [],
+  "nav": [
+   "Work",
+   "Profile",
+   "News",
+   "Contact"
+  ]
+ },
+ "fontsLoaded": [
+  "Copyright The Type Founders, LLC dba Connary Fagen Fonts Not for desktop use 400",
+  "Copyright The Type Founders, LLC dba Connary Fagen Fonts Not for desktop use normal",
+  "KH Teka Medium 500",
+  "KH Teka Regular normal",
+  "KH Teka Medium normal",
+  "KH Teka Regular 400",
+  "Copyright The Type Founders, LLC dba Connary Fagen Fonts Not for desktop use Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 7938,
+ "mobilePageHeight": 9392,
+ "mobileOverflowX": false
+}

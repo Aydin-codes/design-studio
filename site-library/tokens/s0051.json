@@ -1,0 +1,242 @@
+{
+ "id": "s0051",
+ "url": "https://www.titan.com",
+ "capturedAt": "2026-12-11T05:25:47.881Z",
+ "finalUrl": "https://www.titan.com/",
+ "tokens": {
+  "title": "Titan | Wealth Management for Tech Professionals",
+  "body": "rgb(253, 254, 250)",
+  "cssVars": {
+   "--radius": ".625rem",
+   "--brand-00": "#fdfefa",
+   "--brand-10": "#f6f7f3",
+   "--brand-20": "#e9eae6",
+   "--brand-30": "#e2e2de",
+   "--brand-40": "#d0d0cc",
+   "--brand-50": "#878784",
+   "--brand-60": "#595755",
+   "--brand-70": "#403e3c",
+   "--brand-80": "#2a2826",
+   "--brand-90": "#1d1b19",
+   "--brand-100": "#12100e",
+   "--alpha-15": "#fdfefa26",
+   "--gradient-primary": "#8b8885",
+   "--gradient-secondary": "#9e9fa2",
+   "--success": "#556b2f",
+   "--success-2": "#adb97f",
+   "--success-bg": "#adb97f26",
+   "--warning": "#9f6b17",
+   "--warning-2": "#d49b48",
+   "--warning-bg": "#d49b4826",
+   "--progress-1": "#9f6b17",
+   "--progress-2": "#d49b48",
+   "--progress-bg": "#d49b4826",
+   "--error": "#7e2828",
+   "--error-2": "#b0807f",
+   "--error-bg": "#b0807f26",
+   "--white": "#fdfefa",
+   "--black": "#12100e",
+   "--green": "#556b2f",
+   "--modal-background": "#f6f7f3f2",
+   "--surface": "var(--brand-10)",
+   "--border": "var(--brand-30)",
+   "--lead": "var(--brand-100)",
+   "--primary": "var(--brand-90)",
+   "--secondary": "var(--brand-60)",
+   "--mute": "var(--brand-50)",
+   "--background": "var(--brand-00)",
+   "--foreground": "var(--lead)",
+   "--card": "var(--surface)",
+   "--card-foreground": "var(--lead)",
+   "--popover": "var(--brand-00)",
+   "--popover-foreground": "var(--lead)",
+   "--primary-foreground": "var(--brand-10)",
+   "--secondary-foreground": "var(--brand-90)",
+   "--muted": "var(--brand-20)",
+   "--muted-foreground": "var(--mute)",
+   "--accent": "var(--brand-20)",
+   "--accent-foreground": "var(--brand-90)",
+   "--input": "var(--border)",
+   "--ring": "var(--brand-40)",
+   "--sidebar": "var(--brand-00)",
+   "--sidebar-foreground": "var(--brand-50)",
+   "--sidebar-primary": "var(--brand-100)",
+   "--sidebar-primary-foreground": "var(--brand-00)",
+   "--sidebar-accent": "var(--brand-30)",
+   "--sidebar-accent-foreground": "var(--brand-80)",
+   "--sidebar-border": "var(--brand-30)",
+   "--sidebar-ring": "var(--brand-40)",
+   "--brand-primary": "var(--success)",
+   "--brand-secondary": "var(--brand-60)",
+   "--brand": "var(--success)",
+   "--light-gray": "var(--brand-20)",
+   "--gray": "var(--brand-30)",
+   "--dark-gray": "var(--brand-40)",
+   "--nav-intro-hold": ".25s",
+   "--nav-intro-brand-duration": ".5s",
+   "--nav-intro-rest-duration": ".5s",
+   "--nav-intro-rest-delay": "calc(var(--nav-intro-hold) + var(--nav-intro-brand-duration))",
+   "--font-neue-montreal": "'neueMontreal', 'neueMontreal Fallback'"
+  },
+  "textColors": [
+   [
+    "rgb(135, 135, 132)",
+    31
+   ],
+   [
+    "rgb(64, 62, 60)",
+    30
+   ],
+   [
+    "rgb(18, 16, 14)",
+    24
+   ],
+   [
+    "rgb(253, 254, 250)",
+    7
+   ],
+   [
+    "rgb(246, 247, 243)",
+    5
+   ],
+   [
+    "rgb(89, 87, 85)",
+    5
+   ],
+   [
+    "rgb(29, 27, 25)",
+    5
+   ],
+   [
+    "lab(7.78201 -0.0000149012 0)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(18, 16, 14)",
+    8
+   ],
+   [
+    "rgb(253, 254, 250)",
+    7
+   ],
+   [
+    "rgb(29, 27, 25)",
+    5
+   ],
+   [
+    "rgb(226, 226, 222)",
+    5
+   ],
+   [
+    "",
+    4
+   ],
+   [
+    "oklab(0.995159 -0.00246048 0.00474834 / 0.2)",
+    2
+   ],
+   [
+    "rgb(135, 135, 132)",
+    2
+   ],
+   [
+    "oklab(0.174657 0.00201744 0.0048485 / 0.15)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "neueMontreal 400",
+    117
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    56
+   ],
+   [
+    "10px",
+    15
+   ],
+   [
+    "48px",
+    14
+   ],
+   [
+    "20px",
+    13
+   ],
+   [
+    "14px",
+    8
+   ],
+   [
+    "24px",
+    7
+   ],
+   [
+    "12px",
+    3
+   ],
+   [
+    "28px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    19
+   ],
+   [
+    "16px",
+    13
+   ],
+   [
+    "",
+    4
+   ],
+   [
+    "0px 0px 16px 16px",
+    1
+   ],
+   [
+    "16px 0px 0px 16px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    4
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Titan | Wealth Management for Tech Professionals",
+  "lang": "en",
+  "description": "Titan is a modern wealth management platform that pairs clients with a dedicated human financial advisor for equity compensation planning, RSU strategy, tax optimization, investment management, and retirement planning.",
+  "h1": [
+   "The wealth manager for tech professionals.",
+   "We manage your investments, equity compensation,\ntax planning, retirement, and beyond.\nOne team, all in one place.",
+   "Titan\nDiversify"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "neueMontreal 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 5,
+  "canvas": 0,
+  "video": 9,
+  "libs": []
+ },
+ "pageHeight": 17988,
+ "mobilePageHeight": 11434,
+ "mobileOverflowX": false
+}

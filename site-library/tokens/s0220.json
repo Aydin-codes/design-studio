@@ -1,0 +1,169 @@
+{
+ "id": "s0220",
+ "url": "https://studio-pic.com",
+ "capturedAt": "2026-12-11T05:31:15.323Z",
+ "finalUrl": "https://studio-pic.com/",
+ "tokens": {
+  "title": "Home | Partners in Crime",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--columns": "8",
+   "--margin": "8rem",
+   "--gutter": "8rem",
+   "--max-width": "1920px",
+   "--context": "1440",
+   "--context-max": "1920px",
+   "--context-min": "375px",
+   "--bleed": "false",
+   "--lvh": "1lvh",
+   "--viewWidth": "min(var(--context-max), 100vw)",
+   "--xxl": "380rem",
+   "--l": "40rem",
+   "--m": "26rem",
+   "--s": "20rem",
+   "--xs": "12rem",
+   "--p": "14rem",
+   "--cta": "25rem",
+   "--nav": "16rem",
+   "--nav-d": "16rem",
+   "--xxl-line_height": "85%",
+   "--l-line_height": "100%",
+   "--m-line_height": "95%",
+   "--s-line_height": "115%",
+   "--xs-line_height": "115%",
+   "--p-line_height": "115%",
+   "--cta-line_height": "85%",
+   "--nav-line_height": "95%",
+   "--nav-d-line_height": "95%",
+   "--xxl-letter_spacing": "calc(var(--xxl) * -.03)",
+   "--l-letter_spacing": "calc(var(--l) * -.03)",
+   "--m-letter_spacing": "calc(var(--m) * -.03)",
+   "--s-letter_spacing": "calc(var(--s) * -.03)",
+   "--xs-letter_spacing": "normal",
+   "--p-letter_spacing": "normal",
+   "--cta-letter_spacing": "calc(var(--cta) * -.03)",
+   "--nav-letter_spacing": "calc(var(--nav) * -.03)",
+   "--nav-d-letter_spacing": "calc(var(--nav) * -.03)"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    93
+   ],
+   [
+    "rgb(255, 255, 255)",
+    38
+   ],
+   [
+    "rgb(217, 217, 217)",
+    38
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(217, 217, 217)",
+    62
+   ],
+   [
+    "",
+    23
+   ],
+   [
+    "rgb(255, 255, 255)",
+    5
+   ]
+  ],
+  "fonts": [
+   [
+    "Aeonik 400",
+    164
+   ],
+   [
+    "Aeonik 500",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "20px",
+    76
+   ],
+   [
+    "12px",
+    74
+   ],
+   [
+    "16px",
+    5
+   ],
+   [
+    "14px",
+    5
+   ],
+   [
+    "26px",
+    4
+   ],
+   [
+    "40px",
+    3
+   ],
+   [
+    "1px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    31
+   ],
+   [
+    "",
+    23
+   ],
+   [
+    "2px",
+    5
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    23
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Home | Partners in Crime",
+  "lang": "en",
+  "description": "Home",
+  "h1": [
+   "A Creative Systems Company."
+  ],
+  "nav": [
+   "Projects",
+   "About",
+   "Lab",
+   "hello@studio-pic.com",
+   "Instagram",
+   "Behance",
+   "Discord",
+   "TikTok",
+   "X"
+  ]
+ },
+ "fontsLoaded": [
+  "Aeonik 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 31,
+  "libs": []
+ },
+ "pageHeight": 9656,
+ "mobilePageHeight": 9034,
+ "mobileOverflowX": false
+}

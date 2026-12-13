@@ -1,0 +1,123 @@
+{
+ "id": "s0948",
+ "url": "https://www.malicide.com",
+ "capturedAt": "2026-12-11T05:48:14.259Z",
+ "finalUrl": "https://www.malicide.com/",
+ "tokens": {
+  "title": "Malicide | New metal album 2023 | Thrash metal band from San Antonio, Texas",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    44
+   ],
+   [
+    "rgb(253, 0, 0)",
+    36
+   ],
+   [
+    "rgb(0, 0, 0)",
+    16
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    47
+   ],
+   [
+    "rgb(0, 0, 0)",
+    7
+   ],
+   [
+    "rgb(253, 0, 0)",
+    6
+   ],
+   [
+    "rgb(204, 204, 204)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Montserrat 400",
+    70
+   ],
+   [
+    "DuskTillDawn 400",
+    26
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    41
+   ],
+   [
+    "20px",
+    14
+   ],
+   [
+    "18px",
+    14
+   ],
+   [
+    "96px",
+    9
+   ],
+   [
+    "24px",
+    9
+   ],
+   [
+    "48px",
+    5
+   ],
+   [
+    "36px",
+    4
+   ]
+  ],
+  "radii": [],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.3) 0px 10px 15px -3px, rgba(0, 0, 0, 0.3) 0px 4px 6px -4px",
+    31
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.1) 0px 2px 4px -2px",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.3) 0px -8px 8px -8px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.3) 0px 0px 16px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Malicide | New metal album 2023 | Thrash metal band from San Antonio, Texas",
+  "lang": "",
+  "description": "Malicide is a thrash metal band from San Antonio, Texas.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Montserrat normal",
+  "DuskTillDawn normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 11421,
+ "mobilePageHeight": 15960,
+ "mobileOverflowX": false
+}

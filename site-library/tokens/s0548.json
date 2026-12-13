@@ -1,0 +1,125 @@
+{
+ "id": "s0548",
+ "url": "http://www.offscreenmag.com",
+ "capturedAt": "2026-12-11T05:39:14.760Z",
+ "finalUrl": "https://www.offscreenmag.com/",
+ "tokens": {
+  "title": "Offscreen Magazine – The Human Side of Technology",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgba(0, 0, 0, 0.8)",
+    77
+   ],
+   [
+    "rgba(255, 255, 255, 0.9)",
+    22
+   ],
+   [
+    "rgba(0, 0, 0, 0.5)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(241, 241, 241)",
+    21
+   ],
+   [
+    "rgba(0, 0, 0, 0.8)",
+    6
+   ],
+   [
+    "rgb(219, 215, 208)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "acumin-pro 400",
+    51
+   ],
+   [
+    "acumin-pro 600",
+    48
+   ],
+   [
+    "acumin-pro 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14.7px",
+    61
+   ],
+   [
+    "16.8px",
+    28
+   ],
+   [
+    "26.25px",
+    8
+   ],
+   [
+    "36.75px",
+    2
+   ],
+   [
+    "69.3px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.3) 0px 2px 3px 0px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.3) 0px 0px 55px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Offscreen Magazine – The Human Side of Technology",
+  "lang": "en",
+  "description": "Offscreen is an independent print magazine that examines how we shape technology and how technology shapes us.",
+  "h1": [
+   "The Human Side of Technology",
+   "An Alternative View on Technology",
+   "What Readers Say"
+  ],
+  "nav": [
+   "Buy Now",
+   "Magazine",
+   "About",
+   "Blog",
+   "Buy Now",
+   "Purpose",
+   "Production",
+   "Stockists",
+   "FAQ",
+   "Patrons",
+   "Contact"
+  ]
+ },
+ "fontsLoaded": [
+  "acumin-pro 400 italic",
+  "acumin-pro 400",
+  "acumin-pro 600",
+  "acumin-pro 600 italic"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 3609,
+ "mobilePageHeight": 3706,
+ "mobileOverflowX": false
+}

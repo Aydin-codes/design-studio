@@ -1,0 +1,110 @@
+{
+ "id": "s0370",
+ "url": "https://sylvain-jule.fr/en",
+ "capturedAt": "2026-12-11T05:35:15.428Z",
+ "finalUrl": "https://sylvain-jule.fr/en",
+ "tokens": {
+  "title": "Sylvain Julé",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    153
+   ],
+   [
+    "rgb(175, 175, 175)",
+    21
+   ],
+   [
+    "rgb(255, 255, 255)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "",
+    17
+   ],
+   [
+    "rgb(224, 224, 224)",
+    5
+   ],
+   [
+    "rgb(239, 239, 239)",
+    4
+   ],
+   [
+    "rgb(250, 250, 250)",
+    2
+   ],
+   [
+    "rgb(212, 212, 212)",
+    2
+   ],
+   [
+    "rgb(234, 234, 234)",
+    2
+   ],
+   [
+    "rgb(227, 227, 227)",
+    1
+   ],
+   [
+    "rgb(67, 74, 80)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Helvetica 400",
+    177
+   ]
+  ],
+  "fontSizes": [
+   [
+    "30px",
+    127
+   ],
+   [
+    "20px",
+    50
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    17
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    17
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Sylvain Julé",
+  "lang": "en",
+  "description": "Graphic design and front-end development.",
+  "h1": [
+   "Sylvain Julé"
+  ],
+  "nav": [
+   "Informations",
+   "Lire en français"
+  ]
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 17,
+  "libs": []
+ },
+ "pageHeight": 11849,
+ "mobilePageHeight": 6961,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,145 @@
+{
+ "id": "s0879",
+ "url": "https://www.davisrow.com",
+ "capturedAt": "2026-12-11T05:46:37.912Z",
+ "finalUrl": "https://www.davisrow.com/",
+ "tokens": {
+  "title": "Davis Row",
+  "body": "rgb(246, 250, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(3, 3, 3)",
+    11
+   ],
+   [
+    "rgb(62, 62, 62)",
+    3
+   ],
+   [
+    "rgb(246, 250, 255)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(3, 3, 3)",
+    7
+   ],
+   [
+    "rgb(246, 250, 255)",
+    4
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Public Sans 300",
+    8
+   ],
+   [
+    "Helvetica Neue 700",
+    3
+   ],
+   [
+    "Public Sans 400",
+    2
+   ],
+   [
+    "Public Sans 700",
+    2
+   ],
+   [
+    "Clarkson 500",
+    1
+   ],
+   [
+    "Clarkson 400",
+    1
+   ],
+   [
+    "Clarkson 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "20.456px",
+    7
+   ],
+   [
+    "15.272px",
+    5
+   ],
+   [
+    "11px",
+    2
+   ],
+   [
+    "10px",
+    1
+   ],
+   [
+    "68.84px",
+    1
+   ],
+   [
+    "12px",
+    1
+   ],
+   [
+    "17px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "300px",
+    2
+   ],
+   [
+    "4px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.1) -2px 1px 6px 1px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Davis Row",
+  "lang": "en-US",
+  "description": "",
+  "h1": [],
+  "nav": [
+   "Skip to Content",
+   "Davis Row",
+   "Davis Row"
+  ]
+ },
+ "fontsLoaded": [
+  "Public Sans 300 italic",
+  "Public Sans 700",
+  "Public Sans 300"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 933,
+ "mobileOverflowX": false
+}

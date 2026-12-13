@@ -1,0 +1,74 @@
+{
+ "id": "s0546",
+ "url": "https://williamjansson.com",
+ "capturedAt": "2026-12-11T05:39:11.659Z",
+ "finalUrl": "https://williamjansson.com/",
+ "tokens": {
+  "title": "William Jansson",
+  "body": "rgb(242, 242, 242)",
+  "cssVars": {
+   "--lh": "1.5em",
+   "--pad": ".16666em",
+   "--bg": "#f2f2f2",
+   "--dim": "#888",
+   "--select-bg": "#ddd",
+   "--select-fg": "#000",
+   "--code-bg": "#e5e5e5",
+   "--code-border": "#d5d5d5",
+   "--code-select-bg": "#777"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    26
+   ]
+  ],
+  "backgrounds": [],
+  "fonts": [
+   [
+    "monospace 400",
+    26
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13px",
+    26
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "William Jansson",
+  "lang": "en",
+  "description": "Exploring minimalism, wellness and open source software.",
+  "h1": [
+   "William Jansson"
+  ],
+  "nav": [
+   "CT x A = M",
+   "ThinkPad endgame",
+   "European summer",
+   "Living small",
+   "Zooming out",
+   "Ginger tea",
+   "My writing machine",
+   "Living",
+   "IndieWeb Carnival",
+   "Things to keep private",
+   "Editors"
+  ]
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,137 @@
+{
+ "id": "s1291",
+ "url": "https://rsquad.io",
+ "capturedAt": "2026-12-11T05:57:05.177Z",
+ "finalUrl": "https://rsquad.io/",
+ "tokens": {
+  "title": "RSquad Blockchain Lab",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--red": "#ff1c1c"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    224
+   ],
+   [
+    "rgb(255, 255, 255)",
+    15
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(204, 195, 255)",
+    28
+   ],
+   [
+    "rgb(255, 255, 255)",
+    4
+   ],
+   [
+    "rgb(255, 28, 28)",
+    3
+   ],
+   [
+    "",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Elma Mono Variable Demo 300",
+    80
+   ],
+   [
+    "Helvetica 300",
+    72
+   ],
+   [
+    "Intervariable 300",
+    50
+   ],
+   [
+    "Cortese Trial 100",
+    22
+   ],
+   [
+    "Cortese Trial 300",
+    15
+   ]
+  ],
+  "fontSizes": [
+   [
+    "19.8px",
+    100
+   ],
+   [
+    "8.33334px",
+    72
+   ],
+   [
+    "18px",
+    48
+   ],
+   [
+    "63.6px",
+    15
+   ],
+   [
+    "15px",
+    2
+   ],
+   [
+    "15.6px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    2
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css?family=Inter:300,400,500,600,700"
+  ]
+ },
+ "meta": {
+  "title": "RSquad Blockchain Lab",
+  "lang": "en",
+  "description": "Experts in Blockchain, DeFi, and cryptography. From swaps to nodes — we build what others pitch.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Intervariable 100 900",
+  "Elma Mono Variable Demo 200 800",
+  "Cortese Trial 300",
+  "Cortese Trial 100",
+  "Inter 300",
+  "Inter 400",
+  "Inter 500",
+  "Inter 600",
+  "Inter 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 3,
+  "video": 1,
+  "libs": [
+   "THREE",
+   "lottie",
+   "barba"
+  ]
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,263 @@
+{
+ "id": "s0935",
+ "url": "https://www.kellyclarkson.com",
+ "capturedAt": "2026-12-11T05:47:57.351Z",
+ "finalUrl": "https://www.kellyclarkson.com/",
+ "tokens": {
+  "title": "KELLY CLARKSON",
+  "body": "rgb(246, 243, 236)",
+  "cssVars": {
+   "--sk-color-5a7": "#382F28FF",
+   "--sk-color-ac1": "#5E3828FF",
+   "--sk-color-4c5": "#A45428FF",
+   "--sk-color-92a": "#E49126FF",
+   "--sk-color-9b5": "#0A0603FF",
+   "--sk-color-e8d": "#F0C040FF",
+   "--sk-color-a25": "#F0C0406D",
+   "--sk-color-9cf": "#F5E6C7FF",
+   "--sk-color-c73": "#00000000"
+  },
+  "textColors": [
+   [
+    "rgb(245, 230, 199)",
+    13
+   ],
+   [
+    "rgb(54, 48, 42)",
+    12
+   ],
+   [
+    "rgb(245, 230, 200)",
+    10
+   ],
+   [
+    "rgb(168, 120, 64)",
+    10
+   ],
+   [
+    "rgb(246, 243, 236)",
+    9
+   ],
+   [
+    "rgb(240, 192, 64)",
+    8
+   ],
+   [
+    "rgb(252, 246, 212)",
+    4
+   ],
+   [
+    "rgb(62, 62, 62)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(240, 192, 64, 0.08)",
+    34
+   ],
+   [
+    "rgba(240, 192, 64, 0.25)",
+    18
+   ],
+   [
+    "rgb(246, 243, 236)",
+    12
+   ],
+   [
+    "rgba(10, 6, 3, 0.82)",
+    10
+   ],
+   [
+    "rgb(10, 6, 3)",
+    7
+   ],
+   [
+    "rgba(54, 48, 42, 0.5)",
+    5
+   ],
+   [
+    "rgba(240, 192, 64, 0.06)",
+    4
+   ],
+   [
+    "rgb(54, 48, 42)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Montserrat 400",
+    20
+   ],
+   [
+    "Oswald 400",
+    20
+   ],
+   [
+    "BNMinay 400",
+    13
+   ],
+   [
+    "Montserrat 700",
+    11
+   ],
+   [
+    "sans-serif 400",
+    7
+   ],
+   [
+    "BNMinay 700",
+    2
+   ],
+   [
+    "Poppins 400",
+    1
+   ],
+   [
+    "Clarkson 500",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    19
+   ],
+   [
+    "10px",
+    11
+   ],
+   [
+    "13px",
+    10
+   ],
+   [
+    "12.8px",
+    6
+   ],
+   [
+    "14.4px",
+    5
+   ],
+   [
+    "20px",
+    4
+   ],
+   [
+    "44.8px",
+    2
+   ],
+   [
+    "52px",
+    2
+   ],
+   [
+    "58.24px",
+    2
+   ],
+   [
+    "34.32px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    58
+   ],
+   [
+    "4px",
+    11
+   ],
+   [
+    "2px",
+    10
+   ],
+   [
+    "0px 0px 2px 2px",
+    10
+   ],
+   [
+    "15px",
+    7
+   ],
+   [
+    "50px",
+    1
+   ],
+   [
+    "100px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(240, 160, 0, 0.22) 0px 24px 60px 0px",
+    1
+   ],
+   [
+    "rgba(240, 160, 0, 0.3) 0px 20px 80px 0px",
+    1
+   ],
+   [
+    "rgba(240, 160, 0, 0.15) 0px 0px 80px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) -2px 1px 6px 1px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,400;0,700;1,100;1,400;1,700&display=swap",
+   "https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css",
+   "https://fonts.googleapis.com/",
+   "https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Oswald:wght@300;400&display=swap",
+   "https://fonts.googleapis.com/",
+   "https://fonts.googleapis.com/css2?family=Oswald:wght@300;400&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "KELLY CLARKSON",
+  "lang": "en-US",
+  "description": "",
+  "h1": [
+   "KELLY CLARKSON"
+  ],
+  "nav": [
+   "Skip to Content",
+   "Home",
+   "MERCH",
+   "LISTEN",
+   "TOUR",
+   "GALLERY",
+   "SUBSCRIBE",
+   "KELLY CLARKSON",
+   "Home",
+   "MERCH",
+   "LISTEN",
+   "TOUR",
+   "GALLERY",
+   "SUBSCRIBE"
+  ]
+ },
+ "fontsLoaded": [
+  "Poppins 400",
+  "BNMinay normal",
+  "OPTI Radiant DemiBold normal",
+  "Montserrat 400",
+  "Montserrat 700",
+  "tabler-icons 400",
+  "Oswald 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 5257,
+ "mobilePageHeight": 4837,
+ "mobileOverflowX": false
+}

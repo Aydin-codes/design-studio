@@ -1,0 +1,146 @@
+{
+ "id": "s0838",
+ "url": "http://detour.hk/2016",
+ "capturedAt": "2026-12-11T05:45:45.156Z",
+ "finalUrl": "https://detour.hk/2016/en/",
+ "tokens": {
+  "title": "deTour HK 2016 | Game Changer",
+  "body": "rgb(254, 254, 254)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    352
+   ],
+   [
+    "rgb(87, 87, 87)",
+    2
+   ],
+   [
+    "rgb(170, 170, 170)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    292
+   ],
+   [
+    "rgb(204, 204, 204)",
+    6
+   ],
+   [
+    "rgba(225, 225, 225, 0.3)",
+    2
+   ],
+   [
+    "rgb(254, 254, 254)",
+    1
+   ],
+   [
+    "rgb(51, 51, 51)",
+    1
+   ],
+   [
+    "rgb(255, 206, 0)",
+    1
+   ],
+   [
+    "rgb(250, 202, 158)",
+    1
+   ],
+   [
+    "rgb(221, 5, 5)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "MarkPro 800",
+    298
+   ],
+   [
+    "MarkPro 500",
+    57
+   ]
+  ],
+  "fontSizes": [
+   [
+    "48px",
+    292
+   ],
+   [
+    "30px",
+    27
+   ],
+   [
+    "36px",
+    21
+   ],
+   [
+    "18px",
+    6
+   ],
+   [
+    "20px",
+    5
+   ],
+   [
+    "14px",
+    2
+   ],
+   [
+    "12px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    12
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "deTour HK 2016 | Game Changer",
+  "lang": "",
+  "description": "Game Changer\n\n“Innovation makes life better, while creativity determines our future.”\n\nWith an increasing number of the world’s population living with modern technology, innovative design is a key investment in smart cities like Hong Kong. But what makes a better future, how do we benefit from innovative lifestyle and how do we achieve ingenious advancement? In deTour 2016, we approach arts, design, technology and society to start new conversations, imagine new futures and forge human connections across the city. Our vision is to converge a spectrum of creative ideas that are malleable and idiosyncratic, presenting diverse opinions on how we see the future of our world.\n\nGAME CHANGER - we mean this in its dual sense; firstly, how creativity and designs can completely change the way we perceive and act in the world, and more importantly, whether and how we can change our perception of what design really is, and how it should be carried out. Being a game changer transforms the way people approach what they do; they observe and approach problems from multiple perspectives, empathise, ideate, design and iterate, leading the role up front.\n\nCreativity ranges from practitioners and thinkers, spectacular and complex, to playful and emotional. Commissioned artists may respond in any media as long as the resulting work is visionary. Ultimately we hope to create a captivating atmosphere and transformative experiences, to arouse public consciousness and to influence creative practices.",
+  "h1": [
+   "Ping Bing Pong",
+   "For Architecture – Every Word Counts",
+   "Resonance Aura IV"
+  ],
+  "nav": [
+   "中",
+   "EN",
+   "About",
+   "Programmes",
+   "Satellite Events",
+   "Snap!",
+   "Map & Contact"
+  ]
+ },
+ "fontsLoaded": [
+  "MarkPro 500",
+  "MarkPro 800",
+  "icomoon normal",
+  "source-han-sans-traditional 700",
+  "source-han-sans-traditional 900",
+  "source-han-sans-traditional 500",
+  "source-han-sans-traditional normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 74,
+  "canvas": 1,
+  "video": 0,
+  "libs": [
+   "THREE"
+  ]
+ },
+ "pageHeight": 3926,
+ "mobilePageHeight": 4586,
+ "mobileOverflowX": false
+}

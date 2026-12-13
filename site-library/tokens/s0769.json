@@ -1,0 +1,236 @@
+{
+ "id": "s0769",
+ "url": "https://aather.com",
+ "capturedAt": "2026-12-11T05:43:58.586Z",
+ "finalUrl": "https://aather.com/",
+ "tokens": {
+  "title": "Luxury Scented Candles – AATHER",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--color-white": "#ffffff",
+   "--color-black": "#000000",
+   "--color-grey": "rgba(0, 0, 0, 0.5)",
+   "--color-text": "#000000",
+   "--color-text-rgb": "0, 0, 0",
+   "--color-body-text": "#000000",
+   "--color-sale-text": "#000000",
+   "--color-small-button-text-border": "#747474",
+   "--color-text-field": "#ffffff",
+   "--color-text-field-text": "#000000",
+   "--color-text-field-text-rgb": "0, 0, 0",
+   "--color-btn-primary": "#000000",
+   "--color-btn-primary-darker": "#000000",
+   "--color-btn-primary-text": "#000000",
+   "--color-blankstate": "rgba(0, 0, 0, 0.35)",
+   "--color-blankstate-border": "rgba(0, 0, 0, 0.2)",
+   "--color-blankstate-background": "rgba(0, 0, 0, 0.1)",
+   "--color-text-focus": "#808080",
+   "--color-overlay-text-focus": "#e6e6e6",
+   "--color-btn-primary-focus": "#808080",
+   "--color-btn-social-focus": "#cfcfcf",
+   "--color-small-button-text-border-focus": "#5b5b5b",
+   "--predictive-search-focus": "#f2f2f2",
+   "--color-body": "#ffffff",
+   "--color-bg": "#ffffff",
+   "--color-bg-rgb": "255, 255, 255",
+   "--color-bg-alt": "rgba(0, 0, 0, 0.05)",
+   "--color-bg-currency-selector": "rgba(0, 0, 0, 0.2)",
+   "--color-overlay-title-text": "#ffffff",
+   "--color-image-overlay": "#685858",
+   "--color-image-overlay-rgb": "104, 88, 88",
+   "--opacity-image-overlay": "0.4",
+   "--hover-overlay-opacity": "0.8",
+   "--color-border": "#e8e8e8",
+   "--color-border-form": "#8f8d8b",
+   "--color-border-form-darker": "#767471",
+   "--svg-select-icon": "url(//aather.com/cdn/shop/t/8/assets/ico-select.svg?v=29003672709104678581627417505)",
+   "--slick-img-url": "url(//aather.com/cdn/shop/t/8/assets/ajax-loader.gif?v=41356863302472015721627417461)",
+   "--font-weight-body--bold": "700",
+   "--font-weight-body--bolder": "700",
+   "--font-stack-header": "'Gestura Text Thin', serif",
+   "--font-style-header": "normal",
+   "--font-weight-header": "200",
+   "--font-stack-body": "'Gestura Text Extra Light', serif",
+   "--font-style-body": "normal",
+   "--font-weight-body": "100",
+   "--font-size-header": "35",
+   "--font-size-base": "20",
+   "--font-size-base-mobile": "17",
+   "--font-h1-desktop": "100",
+   "--font-h1-mobile": "50",
+   "--font-h2-desktop": "45",
+   "--font-h2-mobile": "25",
+   "--font-h3-tablet": "30",
+   "--font-h3-mobile": "28",
+   "--font-h4-desktop": "30",
+   "--font-h4-mobile": "20",
+   "--font-h5-desktop": "25",
+   "--font-h6-desktop": "20",
+   "--font-mega-title-large-desktop": "87",
+   "--font-rich-text-large": "23",
+   "--font-rich-text-small": "17",
+   "--color-video-bg": "#f2f2f2",
+   "--global-color-image-loader-primary": "rgba(0, 0, 0, 0.06)",
+   "--global-color-image-loader-secondary": "rgba(0, 0, 0, 0.12)"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    67
+   ],
+   [
+    "rgba(0, 0, 0, 0.5)",
+    11
+   ],
+   [
+    "rgb(255, 255, 255)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    7
+   ],
+   [
+    "rgb(247, 247, 247)",
+    2
+   ],
+   [
+    "rgb(222, 195, 157)",
+    1
+   ],
+   [
+    "rgba(225, 225, 225, 0.3)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Untitled Sans Light 100",
+    22
+   ],
+   [
+    "Gestura Text Extra Light 100",
+    19
+   ],
+   [
+    "Untitled Sans Light 200",
+    17
+   ],
+   [
+    "Untitled Sans Regular 400",
+    11
+   ],
+   [
+    "Gestura Text Extra Light 200",
+    4
+   ],
+   [
+    "Gestura Text Thin 200",
+    4
+   ],
+   [
+    "Gestura Text Light 200",
+    2
+   ],
+   [
+    "Untitled Sans Regular 200",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "20px",
+    21
+   ],
+   [
+    "13px",
+    18
+   ],
+   [
+    "14px",
+    8
+   ],
+   [
+    "12px",
+    7
+   ],
+   [
+    "9px",
+    7
+   ],
+   [
+    "24px",
+    5
+   ],
+   [
+    "16px",
+    5
+   ],
+   [
+    "18px",
+    4
+   ],
+   [
+    "35px",
+    4
+   ],
+   [
+    "11px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "2px 0px 0px 2px",
+    1
+   ],
+   [
+    "0px 2px 2px 0px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.shopify.com/"
+  ]
+ },
+ "meta": {
+  "title": "Luxury Scented Candles – AATHER",
+  "lang": "en",
+  "description": "Shop Aather's Collection of Scented Candles. Free UK shipping.",
+  "h1": [],
+  "nav": [
+   "Cart",
+   "Close",
+   "Candles",
+   "Gift Card",
+   "Home",
+   "An Introduction",
+   "Making",
+   "Candle Care",
+   "Stories"
+  ]
+ },
+ "fontsLoaded": [
+  "Gestura Text Thin normal",
+  "Gestura Text Extra Light normal",
+  "Gestura Text Light normal",
+  "Untitled Sans Light normal",
+  "Untitled Sans Regular normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 8,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 4648,
+ "mobilePageHeight": 4443,
+ "mobileOverflowX": false
+}

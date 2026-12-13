@@ -1,0 +1,352 @@
+{
+ "id": "s0933",
+ "url": "https://solea-dj.com",
+ "capturedAt": "2026-12-11T05:47:53.875Z",
+ "finalUrl": "https://solea-dj.com/",
+ "tokens": {
+  "title": "Free DJ software for Mac with live stems · Solea",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {
+   "--p-black": "#000",
+   "--p-ink-900": "#1a1816",
+   "--p-ink-800": "#2a2724",
+   "--p-ink-700": "#37332f",
+   "--p-ink-600": "#4f4a44",
+   "--p-ink-500": "#6b655e",
+   "--p-ink-400": "#8c857c",
+   "--p-paper": "#ced0c3",
+   "--p-paper-rgb": "206 208 195",
+   "--p-orange": "#e2411a",
+   "--p-orange-rgb": "226 65 26",
+   "--p-slate": "#30415d",
+   "--p-slate-light": "#4c7be0",
+   "--p-bronze": "#846642",
+   "--p-red": "#ff3a04",
+   "--p-amber": "#ffb006",
+   "--p-cue-1": "#ed5ca3",
+   "--p-cue-2": "#ed6b61",
+   "--p-cue-3": "#f09e4d",
+   "--p-cue-4": "#ebd15c",
+   "--p-cue-5": "#73d180",
+   "--p-cue-6": "#5ccce6",
+   "--p-cue-7": "#6b8cf2",
+   "--p-cue-8": "#ad85ed",
+   "--p-4": ".25rem",
+   "--p-8": ".5rem",
+   "--p-12": ".75rem",
+   "--p-16": "1rem",
+   "--p-24": "1.5rem",
+   "--p-32": "2rem",
+   "--p-48": "3rem",
+   "--p-64": "4rem",
+   "--p-96": "6rem",
+   "--p-128": "8rem",
+   "--color-bg": "var(--p-black)",
+   "--color-surface-1": "var(--p-ink-900)",
+   "--color-surface-2": "var(--p-ink-800)",
+   "--color-surface-3": "var(--p-ink-700)",
+   "--color-hairline": "var(--p-ink-700)",
+   "--color-outline": "var(--p-ink-600)",
+   "--color-text": "var(--p-paper)",
+   "--color-text-secondary": "rgb(var(--p-paper-rgb) / .7)",
+   "--color-text-tertiary": "var(--p-ink-400)",
+   "--color-caption": "var(--p-ink-400)",
+   "--color-placeholder": "rgb(var(--p-paper-rgb) / .5)",
+   "--color-muted": "var(--p-ink-500)",
+   "--color-active": "var(--p-orange)",
+   "--color-on-active": "var(--p-paper)",
+   "--color-active-wash": "rgb(var(--p-orange-rgb) / .12)",
+   "--color-scrim": "#0009",
+   "--color-warning": "var(--p-amber)",
+   "--color-peak": "var(--p-red)",
+   "--color-knob-moved": "var(--p-slate)",
+   "--color-fader": "var(--p-bronze)",
+   "--color-wave-low": "var(--p-slate-light)",
+   "--color-wave-mid": "var(--p-bronze)",
+   "--color-wave-high": "var(--p-orange)",
+   "--color-wave-line": "var(--p-paper)",
+   "--color-dot-off": "var(--p-ink-800)",
+   "--color-cue-1": "var(--p-cue-1)",
+   "--color-cue-2": "var(--p-cue-2)",
+   "--color-cue-3": "var(--p-cue-3)",
+   "--color-cue-4": "var(--p-cue-4)",
+   "--color-cue-5": "var(--p-cue-5)",
+   "--color-cue-6": "var(--p-cue-6)",
+   "--color-cue-7": "var(--p-cue-7)",
+   "--color-cue-8": "var(--p-cue-8)",
+   "--color-selection": "var(--p-orange)",
+   "--font-sans": "var(--font-inter), ui-sans-serif, system-ui, sans-serif",
+   "--font-display": "var(--font-supply), var(--font-inter), ui-sans-serif, sans-serif",
+   "--weight-text": "400",
+   "--weight-label": "500",
+   "--weight-title": "500",
+   "--weight-mark": "600",
+   "--type-display-xxl": "clamp(4.5rem, 1.6rem + 12.4vw, 16rem)",
+   "--type-display-xl": "clamp(3.25rem, 1.9rem + 5.8vw, 8.5rem)",
+   "--type-display-l": "clamp(2.5rem, 1.7rem + 3.4vw, 5.5rem)",
+   "--type-display-m": "clamp(2rem, 1.55rem + 1.9vw, 3.5rem)",
+   "--type-display-s": "clamp(1.5rem, 1.3rem + .85vw, 2.25rem)",
+   "--tracking-display": "-.035em",
+   "--leading-display": ".92",
+   "--type-lede": "clamp(1.25rem, 1.1rem + .65vw, 1.75rem)",
+   "--type-title": "clamp(1.125rem, 1.05rem + .3vw, 1.375rem)",
+   "--type-body-l": "clamp(1rem, .96rem + .18vw, 1.125rem)",
+   "--type-body": ".9375rem",
+   "--type-caption": ".8125rem",
+   "--type-micro": ".6875rem",
+   "--tracking-lede": "-.02em",
+   "--tracking-title": "-.014em",
+   "--tracking-body": "-.006em",
+   "--tracking-caption": ".004em",
+   "--tracking-micro": ".02em",
+   "--leading-tight": "1.15",
+   "--leading-body": "1.5",
+   "--space-1": "var(--p-4)",
+   "--space-2": "var(--p-8)",
+   "--space-3": "var(--p-12)",
+   "--space-4": "var(--p-16)",
+   "--space-6": "var(--p-24)",
+   "--space-8": "var(--p-32)",
+   "--space-12": "var(--p-48)",
+   "--space-16": "var(--p-64)",
+   "--space-24": "var(--p-96)",
+   "--space-32": "var(--p-128)",
+   "--gap-control": "var(--space-1)",
+   "--gap-cluster": "var(--space-2)",
+   "--gap-group": "var(--space-4)",
+   "--gap-section": "var(--space-6)",
+   "--gutter": "4px",
+   "--tile-pad": "clamp(1rem, .75rem + 1vw, 1.75rem)",
+   "--page-margin": "clamp(1rem, .5rem + 2.4vw, 3rem)",
+   "--page-max": "1680px",
+   "--grid-columns": "4",
+   "--grid-gap": "clamp(.75rem, .5rem + 1vw, 1.5rem)",
+   "--section-space": "clamp(4.5rem, 2.5rem + 6vw, 9rem)",
+   "--section-space-s": "clamp(3rem, 2rem + 4vw, 6rem)",
+   "--nav-height": "3.5rem",
+   "--measure": "38rem",
+   "--dot": "4px",
+   "--radius-tile": "4px",
+   "--radius-chip": "2px",
+   "--radius-round": "999px",
+   "--control-s": "2rem",
+   "--control-m": "2.5rem",
+   "--control-l": "3.25rem",
+   "--ease-glide": "cubic-bezier(.16, 1, .3, 1)",
+   "--ease-out": "cubic-bezier(.25, 1, .5, 1)",
+   "--ease-in-out": "cubic-bezier(.65, 0, .35, 1)",
+   "--dur-hover-in": "90ms",
+   "--dur-hover-out": ".16s",
+   "--dur-micro": ".12s",
+   "--dur-overlay": ".18s",
+   "--dur-settle": ".34s",
+   "--dur-reveal": "1.1s",
+   "--z-base": "0",
+   "--z-raised": "10",
+   "--z-nav": "100",
+   "--z-overlay": "200"
+  },
+  "textColors": [
+   [
+    "rgb(206, 208, 195)",
+    397
+   ],
+   [
+    "rgba(206, 208, 195, 0.7)",
+    112
+   ],
+   [
+    "rgb(140, 133, 124)",
+    93
+   ],
+   [
+    "rgba(0, 0, 0, 0)",
+    85
+   ],
+   [
+    "rgb(107, 101, 94)",
+    27
+   ],
+   [
+    "rgb(226, 65, 26)",
+    13
+   ],
+   [
+    "rgba(206, 208, 195, 0.2)",
+    3
+   ],
+   [
+    "rgba(206, 208, 195, 0.5)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(26, 24, 22)",
+    66
+   ],
+   [
+    "rgb(226, 65, 26)",
+    51
+   ],
+   [
+    "rgb(42, 39, 36)",
+    38
+   ],
+   [
+    "rgb(206, 208, 195)",
+    24
+   ],
+   [
+    "rgb(55, 51, 47)",
+    16
+   ],
+   [
+    "rgba(206, 208, 195, 0.7)",
+    16
+   ],
+   [
+    "rgb(0, 0, 0)",
+    15
+   ],
+   [
+    "rgb(48, 65, 93)",
+    6
+   ]
+  ],
+  "fonts": [
+   [
+    "supply 200",
+    280
+   ],
+   [
+    "inter 500",
+    262
+   ],
+   [
+    "inter 400",
+    190
+   ],
+   [
+    "inter 600",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "76.16px",
+    176
+   ],
+   [
+    "15px",
+    150
+   ],
+   [
+    "13px",
+    102
+   ],
+   [
+    "85.5px",
+    39
+   ],
+   [
+    "113.92px",
+    37
+   ],
+   [
+    "21.12px",
+    34
+   ],
+   [
+    "12.42px",
+    26
+   ],
+   [
+    "12.9845px",
+    26
+   ],
+   [
+    "11px",
+    24
+   ],
+   [
+    "10.72px",
+    24
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    103
+   ],
+   [
+    "2px",
+    63
+   ],
+   [
+    "50%",
+    30
+   ],
+   [
+    "10px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(226, 65, 26) 0px 0px 0px 1px inset",
+    4
+   ],
+   [
+    "rgb(206, 208, 195) 0px 5.64544px 0px -4.51635px",
+    1
+   ],
+   [
+    "rgb(55, 51, 47) 0px -1px 0px 0px inset",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Free DJ software for Mac with live stems · Solea",
+  "lang": "en",
+  "description": "Solea is free DJ software for the Mac: live stems on any track, beatgrids that land on the kick, key detection, controller mappings built in and USB export for CDJs without rekordbox.",
+  "h1": [
+   "DJing, reinvented.\nDJing, reinvented.\nLive, free, on your Mac.\nLive, free, on your Mac."
+  ],
+  "nav": [
+   "Solea",
+   "Perform",
+   "Workflow",
+   "Modes",
+   "Controllers",
+   "Features",
+   "Engine",
+   "FAQ",
+   "Download",
+   "Perform",
+   "Workflow",
+   "Modes",
+   "Controllers",
+   "Features"
+  ]
+ },
+ "fontsLoaded": [
+  "inter 400",
+  "inter 500",
+  "inter 600",
+  "inter Fallback normal",
+  "supply 200",
+  "SupplyFallback normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 16,
+  "canvas": 20,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 15492,
+ "mobilePageHeight": 17895,
+ "mobileOverflowX": false
+}

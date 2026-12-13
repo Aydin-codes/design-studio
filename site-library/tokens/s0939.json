@@ -1,0 +1,137 @@
+{
+ "id": "s0939",
+ "url": "https://jumpfactory.ch",
+ "capturedAt": "2026-12-11T05:48:02.751Z",
+ "finalUrl": "https://jumpfactory.ch/",
+ "tokens": {
+  "title": "Jump Factory – Trampolinpark in Basel, Biberist und Wohlen",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--swiper-theme-color": "#007aff",
+   "--swiper-navigation-size": "44px",
+   "--wp-internal-comment": "\"Placeholder for wp_hoist_late_printed_styles() to replace with the global-styles printed at wp_footer.\""
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    9
+   ],
+   [
+    "rgb(223, 13, 41)",
+    5
+   ],
+   [
+    "rgb(39, 44, 197)",
+    2
+   ],
+   [
+    "rgb(17, 17, 17)",
+    1
+   ],
+   [
+    "rgb(238, 233, 210)",
+    1
+   ],
+   [
+    "rgb(33, 33, 37)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(92, 149, 237)",
+    1
+   ],
+   [
+    "rgb(39, 44, 197)",
+    1
+   ],
+   [
+    "rgb(234, 234, 234)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Plus Jakarta Sans 500",
+    9
+   ],
+   [
+    "agn 500",
+    7
+   ],
+   [
+    "Plus Jakarta Sans 700",
+    2
+   ],
+   [
+    "agn 600",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15px",
+    8
+   ],
+   [
+    "30.08px",
+    3
+   ],
+   [
+    "24.32px",
+    3
+   ],
+   [
+    "14px",
+    2
+   ],
+   [
+    "24px",
+    1
+   ],
+   [
+    "18.88px",
+    1
+   ],
+   [
+    "18px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Jump Factory – Trampolinpark in Basel, Biberist und Wohlen",
+  "lang": "de-DE",
+  "description": "Jump Factory Basel. Jump Factory Biberist. Jump Factory Wohlen. Freizeitparks in Basel, Solothurn und im Aargau. Trampolinpark, Ninja Warrior und Hochseilgarten. Jetzt tickets sichern!",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Plus Jakarta Sans 500",
+  "Plus Jakarta Sans 700",
+  "agn 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": [
+   "Lenis",
+   "barba",
+   "Swiper",
+   "anime"
+  ]
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

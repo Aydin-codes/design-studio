@@ -1,0 +1,115 @@
+{
+ "id": "s0288",
+ "url": "https://byamandaguo.com",
+ "capturedAt": "2026-12-11T05:32:57.099Z",
+ "finalUrl": "https://byamandaguo.com/",
+ "tokens": {
+  "title": "Amanda Guo Design",
+  "body": "rgb(247, 246, 246)",
+  "cssVars": {
+   "--light-primary-color": "#151515",
+   "--dark-primary-color": "#e6e8e0",
+   "--light-primary-opacity": "rgba(255, 255, 255, 0.128)",
+   "--dark-primary-opacity": "#04040417",
+   "--light-secondary-color": "#747474",
+   "--dark-secondary-color": "#838880",
+   "--light-bg-color": "#f7f6f6",
+   "--dark-bg-color": "rgb(28, 28, 28)",
+   "--light-bg-opacity": "rgba(0, 0, 0, 0.04)",
+   "--dark-bg-opacity": "rgba(255, 255, 255, 0.04)",
+   "--dark-grad": "linear-gradient(0deg, #c4c4c4 0%, #ffffff 35%, #fbfbfb 100%)",
+   "--light-grad": "linear-gradient(0deg, #111111 90%, #111111 100%, #111111 100%)",
+   "--sans": "\"Macaulay\", monospace",
+   "--mono": "\"DM Mono\", monospace",
+   "--card-height": "1rem",
+   "--card-width": "auto",
+   "--body-copy": "1rem",
+   "--caption-copy": "calc(var(--body-copy) * 0.7)",
+   "--heading-copy": "calc(var(--body-copy) * 1.2)",
+   "--space-bar-0": "0.4rem",
+   "--space-bar-1": "0.6rem",
+   "--space-bar-2": "calc(var(--space-bar-1) * 1.8)",
+   "--space-bar-3": "4rem",
+   "--space-page-margin": "2rem",
+   "--blur": "0.08rem",
+   "--button-corner": "0.1rem",
+   "--button-style": "solid 0.03rem light-dark(\n            var(--light-secondary-color),\n            var(--dark-secondary-color)\n        )"
+  },
+  "textColors": [
+   [
+    "rgb(21, 21, 21)",
+    77
+   ],
+   [
+    "rgb(247, 246, 246)",
+    2
+   ],
+   [
+    "rgb(116, 116, 116)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    3
+   ],
+   [
+    "rgb(21, 21, 21)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Macaulay 400",
+    50
+   ],
+   [
+    "DM Mono 400",
+    30
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    50
+   ],
+   [
+    "11.2px",
+    29
+   ],
+   [
+    "13.3333px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "1.6px",
+    28
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Amanda Guo Design",
+  "lang": "",
+  "description": "",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "DM Mono 400",
+  "Macaulay normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 2388,
+ "mobilePageHeight": 4875,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,179 @@
+{
+ "id": "s1285",
+ "url": "https://www.kinder-und-klinik.de",
+ "capturedAt": "2026-12-11T05:56:55.495Z",
+ "finalUrl": "https://www.kinder-und-klinik.de/",
+ "tokens": {
+  "title": "Kinder Praxis & Klinik - Kinderzahnarzt in Böblingen",
+  "body": "rgb(70, 75, 214)",
+  "cssVars": {
+   "--swiper-theme-color": "#007aff",
+   "--swiper-navigation-size": "44px",
+   "--blue": "#464bd6",
+   "--white": "#fff",
+   "--lightblue": "#39c2ff",
+   "--turquoise": "#c5ffe7",
+   "--green": "#bcf4a2",
+   "--lightgreen": "#c5ffe7",
+   "--purple": "#9463ff",
+   "--pink": "#ffb9ee",
+   "--background": "var(--blue)",
+   "--typo": "var(--white)",
+   "--swiper-navigation-sides-offset": "-100px",
+   "--swiper-navigation-color": "var(--blue)"
+  },
+  "textColors": [
+   [
+    "rgb(70, 75, 214)",
+    45
+   ],
+   [
+    "rgb(255, 255, 255)",
+    24
+   ],
+   [
+    "rgb(0, 0, 0)",
+    7
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    12
+   ],
+   [
+    "rgba(0, 0, 0, 0.15)",
+    12
+   ],
+   [
+    "rgb(197, 255, 231)",
+    11
+   ],
+   [
+    "rgb(255, 185, 238)",
+    7
+   ],
+   [
+    "rgb(57, 194, 255)",
+    3
+   ],
+   [
+    "rgb(188, 244, 162)",
+    2
+   ],
+   [
+    "rgb(148, 99, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Gilroy 400",
+    39
+   ],
+   [
+    "Gilroy 700",
+    29
+   ],
+   [
+    "Gilroy 900",
+    8
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16.2px",
+    29
+   ],
+   [
+    "18px",
+    24
+   ],
+   [
+    "49.5px",
+    8
+   ],
+   [
+    "33.3px",
+    6
+   ],
+   [
+    "19.8px",
+    6
+   ],
+   [
+    "27px",
+    1
+   ],
+   [
+    "108px",
+    1
+   ],
+   [
+    "63px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "40px",
+    15
+   ],
+   [
+    "30px",
+    9
+   ],
+   [
+    "20px",
+    7
+   ],
+   [
+    "100%",
+    6
+   ],
+   [
+    "10px",
+    6
+   ],
+   [
+    "0px 0px 30px 40px",
+    1
+   ],
+   [
+    "40px 40px 0px 0px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Kinder Praxis & Klinik - Kinderzahnarzt in Böblingen",
+  "lang": "de",
+  "description": "Für kleine und große Zähne – die Kinder Praxis & Klinik in Böblingen bei Sindelfingen. Dein Kinderzahnarzt für Kleinkinder & Teenager.",
+  "h1": [
+   "DEINE KINDERZAHNÄRZTE IN BÖBLINGEN"
+  ],
+  "nav": [
+   "Leistungen",
+   "Kids & Teens",
+   "Praxis",
+   "Team",
+   "FAQ",
+   "Kontakt"
+  ]
+ },
+ "fontsLoaded": [
+  "Gilroy 400",
+  "Gilroy 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 6,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 11354,
+ "mobilePageHeight": 13463,
+ "mobileOverflowX": false
+}

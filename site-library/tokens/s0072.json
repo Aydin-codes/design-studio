@@ -1,0 +1,192 @@
+{
+ "id": "s0072",
+ "url": "https://flshfrm.com",
+ "capturedAt": "2026-12-11T05:26:50.972Z",
+ "finalUrl": "https://www.flshfrm.com/",
+ "tokens": {
+  "title": "Flashfom: the fastest and easiest way to connect with your customer",
+  "body": "rgb(17, 22, 6)",
+  "cssVars": {
+   "--black": "#111606",
+   "--white": "#ffffff",
+   "--red": "#e73737",
+   "--accent": "#b1dd40"
+  },
+  "textColors": [
+   [
+    "rgb(177, 221, 64)",
+    202
+   ],
+   [
+    "rgb(17, 22, 6)",
+    35
+   ],
+   [
+    "rgb(231, 55, 55)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(177, 221, 64)",
+    29
+   ],
+   [
+    "rgb(17, 22, 6)",
+    20
+   ],
+   [
+    "rgba(184, 184, 184, 0.1)",
+    12
+   ],
+   [
+    "rgba(255, 255, 255, 0.02)",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.05)",
+    1
+   ],
+   [
+    "rgb(107, 107, 107)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "NeueHaas 500",
+    112
+   ],
+   [
+    "Aeonik 400",
+    92
+   ],
+   [
+    "Recife 350",
+    16
+   ],
+   [
+    "Arial 400",
+    12
+   ],
+   [
+    "NeueHaas 600",
+    4
+   ],
+   [
+    "NeueHaas 400",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "52.5px",
+    58
+   ],
+   [
+    "15px",
+    38
+   ],
+   [
+    "375px",
+    35
+   ],
+   [
+    "12px",
+    25
+   ],
+   [
+    "112.5px",
+    21
+   ],
+   [
+    "10.5px",
+    12
+   ],
+   [
+    "150px",
+    8
+   ],
+   [
+    "18px",
+    7
+   ],
+   [
+    "37.5px",
+    7
+   ],
+   [
+    "36px",
+    5
+   ]
+  ],
+  "radii": [
+   [
+    "0px 20px 20px",
+    7
+   ],
+   [
+    "20px",
+    5
+   ],
+   [
+    "50% 50% 0px 0px",
+    4
+   ],
+   [
+    "12px",
+    1
+   ],
+   [
+    "50%",
+    1
+   ],
+   [
+    "7px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(177, 221, 64, 0.16) 0px -16px 44px 0px",
+    2
+   ]
+  ],
+  "fontLinks": [
+   "https://www.flshfrm.com/fonts/Aeonik-Regular.woff2",
+   "https://www.flshfrm.com/fonts/NeueHaasDisplay-Medium.woff2",
+   "https://www.flshfrm.com/fonts/NeueHaasDisplay-Roman.woff2",
+   "https://www.flshfrm.com/fonts/RecifeDisplayWeb-BookItalic.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Flashfom: the fastest and easiest way to connect with your customer",
+  "lang": "en",
+  "description": "Flashform is an easy in use data sender from a website’s contact form to different messengers and emails: What’s App, Discord, Telegram and etc.",
+  "h1": [
+   "We \n're\njust sending forms"
+  ],
+  "nav": [
+   "WHY FLASHFORM",
+   "INTEGRATION",
+   "BENEFITS",
+   "ROADMAP",
+   "FAQ"
+  ]
+ },
+ "fontsLoaded": [
+  "Aeonik 400",
+  "Recife 350",
+  "NeueHaas 600",
+  "NeueHaas 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 11,
+  "canvas": 3,
+  "video": 3,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

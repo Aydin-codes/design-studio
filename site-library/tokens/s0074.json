@@ -1,0 +1,242 @@
+{
+ "id": "s0074",
+ "url": "https://www.soma-health.co",
+ "capturedAt": "2026-12-11T05:26:52.853Z",
+ "finalUrl": "https://www.soma-health.co/",
+ "tokens": {
+  "title": "Soma / a fitness tracker for your mind",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--lightningcss-light": "initial",
+   "--lightningcss-dark": ""
+  },
+  "textColors": [
+   [
+    "rgb(46, 46, 39)",
+    50
+   ],
+   [
+    "rgb(252, 252, 250)",
+    44
+   ],
+   [
+    "rgb(27, 27, 22)",
+    22
+   ],
+   [
+    "rgb(181, 181, 168)",
+    17
+   ],
+   [
+    "rgb(89, 89, 78)",
+    11
+   ],
+   [
+    "rgb(55, 34, 8)",
+    8
+   ],
+   [
+    "rgb(157, 156, 143)",
+    7
+   ],
+   [
+    "rgb(132, 132, 118)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(252, 252, 250)",
+    10
+   ],
+   [
+    "rgb(166, 178, 174)",
+    10
+   ],
+   [
+    "",
+    7
+   ],
+   [
+    "rgba(252, 252, 250, 0.12)",
+    7
+   ],
+   [
+    "rgb(27, 27, 22)",
+    6
+   ],
+   [
+    "rgb(247, 245, 240)",
+    5
+   ],
+   [
+    "rgba(228, 226, 215, 0.8)",
+    5
+   ],
+   [
+    "rgb(10, 10, 10)",
+    5
+   ]
+  ],
+  "fonts": [
+   [
+    "grotesk 415",
+    53
+   ],
+   [
+    "grotesk 400",
+    34
+   ],
+   [
+    "grotesk 440",
+    31
+   ],
+   [
+    "grotesk 515",
+    17
+   ],
+   [
+    "grotesk 500",
+    14
+   ],
+   [
+    "martina 400",
+    8
+   ],
+   [
+    "grotesk 430",
+    8
+   ]
+  ],
+  "fontSizes": [
+   [
+    "21px",
+    47
+   ],
+   [
+    "14px",
+    33
+   ],
+   [
+    "13px",
+    19
+   ],
+   [
+    "9px",
+    11
+   ],
+   [
+    "36px",
+    10
+   ],
+   [
+    "7.12921px",
+    6
+   ],
+   [
+    "14.9545px",
+    6
+   ],
+   [
+    "16.6348px",
+    5
+   ],
+   [
+    "12px",
+    5
+   ],
+   [
+    "11px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "9999px",
+    13
+   ],
+   [
+    "791.343px",
+    11
+   ],
+   [
+    "32px",
+    11
+   ],
+   [
+    "10.4246px",
+    10
+   ],
+   [
+    "50%",
+    8
+   ],
+   [
+    "",
+    7
+   ],
+   [
+    "0.792135px",
+    6
+   ],
+   [
+    "12.6742px",
+    5
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    7
+   ],
+   [
+    "rgba(27, 27, 22, 0.18) 0px 19.0112px 38.0225px 0px",
+    5
+   ],
+   [
+    "rgba(255, 255, 255, 0.36) 0px 0.5px 0px 0px inset",
+    4
+   ],
+   [
+    "rgba(255, 255, 255, 0.2) 0px 0.5px 0px 0px inset, rgba(0, 0, 0, 0.26) 0px 0.495px 0.692px -0.375px, rgba(0, 0, 0, 0.25) 0px 0.494px 0.69px -0.375px, rgba(0, 0, 0, 0.25) 0px 1.266px 1.77px -0.75px, rgba(0, 0, 0, 0.25) 0px 2.538px 3.552px -1.125px, rgba(0, 0, 0, 0.25) 0px 4.806px 6.726px -1.5px, rgba(0, 0, 0, 0.18) 0px 9.552px 13.373px -1.875px, rgba(0, 0, 0, 0.25) 0px 21px 29.4px -2.25px",
+    2
+   ],
+   [
+    "rgb(10, 10, 10) 0px 0px 0px 0.792135px",
+    2
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Soma / a fitness tracker for your mind",
+  "lang": "en",
+  "description": "Soma is a fitness tracker for your mind: on Mac and iPhone, it reads signals in your voice to show how you’re thinking and feeling, and what helps.",
+  "h1": [
+   "Know your mind"
+  ],
+  "nav": [
+   "About",
+   "Science",
+   "Somatics",
+   "X\n(opens in a new tab)",
+   "Email",
+   "Terms of Service",
+   "Privacy Policy",
+   "Careers"
+  ]
+ },
+ "fontsLoaded": [
+  "grotesk 100 900",
+  "martina 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 8,
+  "canvas": 4,
+  "video": 5,
+  "libs": []
+ },
+ "pageHeight": 13563,
+ "mobilePageHeight": 8657,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,190 @@
+{
+ "id": "s1007",
+ "url": "https://www.studio-office.fun",
+ "capturedAt": "2026-12-11T05:49:35.662Z",
+ "finalUrl": "https://www.studio-office.fun/",
+ "tokens": {
+  "title": "Studio Office | An office you can studio in",
+  "body": "rgb(118, 127, 100)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(29, 23, 5)",
+    39
+   ],
+   [
+    "rgb(216, 209, 189)",
+    10
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(29, 23, 5, 0.24)",
+    15
+   ],
+   [
+    "rgb(216, 209, 189)",
+    10
+   ],
+   [
+    "",
+    8
+   ],
+   [
+    "rgb(29, 23, 5)",
+    6
+   ],
+   [
+    "rgb(118, 127, 100)",
+    5
+   ],
+   [
+    "rgba(255, 255, 255, 0.4)",
+    5
+   ],
+   [
+    "rgba(29, 23, 5, 0.67)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Oswald 700",
+    24
+   ],
+   [
+    "Tiro Tamil 400",
+    16
+   ],
+   [
+    "Oswald 400",
+    10
+   ]
+  ],
+  "fontSizes": [
+   [
+    "19.2px",
+    13
+   ],
+   [
+    "35.2px",
+    12
+   ],
+   [
+    "16px",
+    8
+   ],
+   [
+    "48px",
+    4
+   ],
+   [
+    "22.4px",
+    3
+   ],
+   [
+    "25.6px",
+    3
+   ],
+   [
+    "28.8px",
+    2
+   ],
+   [
+    "40px",
+    2
+   ],
+   [
+    "32px",
+    2
+   ],
+   [
+    "24px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "9.6px",
+    37
+   ],
+   [
+    "16px",
+    15
+   ],
+   [
+    "",
+    8
+   ],
+   [
+    "100%",
+    7
+   ],
+   [
+    "200%",
+    2
+   ],
+   [
+    "400%",
+    1
+   ],
+   [
+    "98%",
+    1
+   ],
+   [
+    "20px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    8
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css?family=Oswald:200,300,400,500,600,700%7CTiro+Tamil:regular%7CArchivo:regular,600"
+  ]
+ },
+ "meta": {
+  "title": "Studio Office | An office you can studio in",
+  "lang": "",
+  "description": "Independent co-working space in Denver, Colorado. Located in LOHI, Studio Office is perfect for creatives, developers, and influencers needing a spot to drop in and grind. Excellent for pop-up shops or other creative event ideas.",
+  "h1": [
+   "An Everythingist Space",
+   "2959 Wyandot ✹ Denver, Colorado"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Archivo 400",
+  "Archivo 600",
+  "Oswald 200",
+  "Oswald 300",
+  "Oswald 400",
+  "Oswald 500",
+  "Oswald 600",
+  "Oswald 700",
+  "Tiro Tamil 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 4,
+  "libs": []
+ },
+ "pageHeight": 8561,
+ "mobilePageHeight": 8170,
+ "mobileOverflowX": false
+}

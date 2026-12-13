@@ -1,0 +1,81 @@
+{
+ "id": "s1059",
+ "url": "https://owlfurnitureandobjects.com",
+ "capturedAt": "2026-12-11T05:50:43.535Z",
+ "finalUrl": "https://owlfurnitureandobjects.com/",
+ "tokens": {
+  "title": "OWL",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--color-white": "#fff",
+   "--color-black": "#000",
+   "--color-blue": "#0038a3",
+   "--color-grey": "#0038a3",
+   "--vh": "1vh",
+   "--headerHeight": "150.74",
+   "--circleRadius": "0.625rem",
+   "--columns": "12",
+   "--margin": "0.6875rem",
+   "--gutter": "0rem",
+   "--max-width": "100vw"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(0, 56, 163)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "ABC Diatype 400",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    4
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "OWL",
+  "lang": "",
+  "description": "OWL is a Barcelona-based design studio led by Alfredo Lopez, which designs and manufactures unique furniture and objects, mainly but not exclusively in wood.",
+  "h1": [],
+  "nav": [
+   "SHOP",
+   "GALLERY",
+   "ABOUT"
+  ]
+ },
+ "fontsLoaded": [
+  "ABC Diatype 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 4050,
+ "mobileOverflowX": false
+}

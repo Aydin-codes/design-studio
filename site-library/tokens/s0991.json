@@ -1,0 +1,278 @@
+{
+ "id": "s0991",
+ "url": "http://www.vmdo.com",
+ "capturedAt": "2026-12-11T05:49:15.190Z",
+ "finalUrl": "https://www.vmdo.com/",
+ "tokens": {
+  "title": "VMDO Architects - Architecture and Design for Education and Community",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--wp--preset--aspect-ratio--square": "1",
+   "--wp--preset--aspect-ratio--4-3": "4/3",
+   "--wp--preset--aspect-ratio--3-4": "3/4",
+   "--wp--preset--aspect-ratio--3-2": "3/2",
+   "--wp--preset--aspect-ratio--2-3": "2/3",
+   "--wp--preset--aspect-ratio--16-9": "16/9",
+   "--wp--preset--aspect-ratio--9-16": "9/16",
+   "--wp--preset--color--black": "#000000",
+   "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+   "--wp--preset--color--white": "#ffffff",
+   "--wp--preset--color--pale-pink": "#f78da7",
+   "--wp--preset--color--vivid-red": "#cf2e2e",
+   "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+   "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+   "--wp--preset--color--light-green-cyan": "#7bdcb5",
+   "--wp--preset--color--vivid-green-cyan": "#00d084",
+   "--wp--preset--color--pale-cyan-blue": "#8ed1fc",
+   "--wp--preset--color--vivid-cyan-blue": "#0693e3",
+   "--wp--preset--color--vivid-purple": "#9b51e0",
+   "--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple": "linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%)",
+   "--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan": "linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%)",
+   "--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange": "linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%)",
+   "--wp--preset--gradient--luminous-vivid-orange-to-vivid-red": "linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%)",
+   "--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray": "linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%)",
+   "--wp--preset--gradient--cool-to-warm-spectrum": "linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%)",
+   "--wp--preset--gradient--blush-light-purple": "linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%)",
+   "--wp--preset--gradient--blush-bordeaux": "linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%)",
+   "--wp--preset--gradient--luminous-dusk": "linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%)",
+   "--wp--preset--gradient--pale-ocean": "linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%)",
+   "--wp--preset--gradient--electric-grass": "linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%)",
+   "--wp--preset--gradient--midnight": "linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%)",
+   "--wp--preset--font-size--small": "13px",
+   "--wp--preset--font-size--medium": "20px",
+   "--wp--preset--font-size--large": "36px",
+   "--wp--preset--font-size--x-large": "42px",
+   "--wp--preset--font-family--inter": "\"Inter\", sans-serif",
+   "--wp--preset--font-family--cardo": "Cardo",
+   "--wp--preset--spacing--20": "0.44rem",
+   "--wp--preset--spacing--30": "0.67rem",
+   "--wp--preset--spacing--40": "1rem",
+   "--wp--preset--spacing--50": "1.5rem",
+   "--wp--preset--spacing--60": "2.25rem",
+   "--wp--preset--spacing--70": "3.38rem",
+   "--wp--preset--spacing--80": "5.06rem",
+   "--wp--preset--shadow--natural": "6px 6px 9px rgba(0, 0, 0, 0.2)",
+   "--wp--preset--shadow--deep": "12px 12px 50px rgba(0, 0, 0, 0.4)",
+   "--wp--preset--shadow--sharp": "6px 6px 0px rgba(0, 0, 0, 0.2)",
+   "--wp--preset--shadow--outlined": "6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0)",
+   "--wp--preset--shadow--crisp": "6px 6px 0px rgb(0, 0, 0)",
+   "--woocommerce": "#720eec",
+   "--wc-green": "#008a20",
+   "--wc-red": "#a00",
+   "--wc-orange": "#ffba00",
+   "--wc-blue": "#2ea2cc",
+   "--wc-primary": "#720eec",
+   "--wc-primary-text": "#fcfbfe",
+   "--wc-secondary": "#e9e6ed",
+   "--wc-secondary-text": "#515151",
+   "--wc-highlight": "#958e09",
+   "--wc-highligh-text": "white",
+   "--wc-content-bg": "#fff",
+   "--wc-subtext": "#767676",
+   "--wc-form-border-color": "rgba(32, 7, 7, 0.8)",
+   "--wc-form-border-radius": "4px",
+   "--wc-form-border-width": "1px",
+   "--wc-card-border-radius": "8px",
+   "--font-sans": "\"Interface\", system-ui, sans-serif",
+   "--font-serif": "freight-text-pro, Charter, \"Bitstream Charter\", \"Sitka Text\", Cambria, serif",
+   "--base-font-size": "16px",
+   "--font-size--2": "clamp(0.7813rem, 0.7366rem + 0.2234vw, 0.96rem)",
+   "--font-size--1": "clamp(0.9375rem, 0.8719rem + 0.3281vw, 1.2rem)",
+   "--font-size-0": "clamp(1.125rem, 1.0313rem + 0.4688vw, 1.5rem)",
+   "--font-size-1": "clamp(1.35rem, 1.2188rem + 0.6563vw, 1.875rem)",
+   "--font-size-2": "clamp(1.62rem, 1.4391rem + 0.9047vw, 2.3438rem)",
+   "--font-size-3": "clamp(1.944rem, 1.6976rem + 1.2321vw, 2.9297rem)",
+   "--font-size-4": "clamp(2.3328rem, 2.0005rem + 1.6616vw, 3.6621rem)",
+   "--font-size-5": "clamp(2.7994rem, 2.3548rem + 2.2228vw, 4.5776rem)",
+   "--font-size-6": "clamp(3.3592rem, 2.7685rem + 2.9535vw, 5.722rem)",
+   "--font-size-7": "clamp(4.0311rem, 3.2507rem + 3.9018vw, 7.1526rem)",
+   "--font-size-8": "clamp(4.8373rem, 3.8114rem + 5.1293vw, 8.9407rem)",
+   "--font-size-9": "clamp(5.8048rem, 4.462rem + 6.7139vw, 11.1759rem)",
+   "--font-size-10": "clamp(6.9657rem, 5.2147rem + 8.7552vw, 13.9698rem)",
+   "--space-3xs": "clamp(0.25rem, 0.2344rem + 0.0781vw, 0.3125rem)",
+   "--space-2xs": "clamp(0.5rem, 0.4688rem + 0.1563vw, 0.625rem)",
+   "--space-xs": "clamp(0.75rem, 0.7031rem + 0.2344vw, 0.9375rem)",
+   "--space-s": "clamp(1rem, 0.9375rem + 0.3125vw, 1.25rem)",
+   "--space-m": "clamp(1.5rem, 1.4063rem + 0.4688vw, 1.875rem)",
+   "--space-l": "clamp(2rem, 1.875rem + 0.625vw, 2.5rem)",
+   "--space-xl": "clamp(3rem, 2.8125rem + 0.9375vw, 3.75rem)",
+   "--space-2xl": "clamp(4rem, 3.75rem + 1.25vw, 5rem)",
+   "--space-3xl": "clamp(6rem, 5.625rem + 1.875vw, 7.5rem)",
+   "--space-3xs-2xs": "clamp(0.25rem, 0.1563rem + 0.4688vw, 0.625rem)",
+   "--space-2xs-xs": "clamp(0.5rem, 0.3906rem + 0.5469vw, 0.9375rem)",
+   "--space-xs-s": "clamp(0.75rem, 0.625rem + 0.625vw, 1.25rem)",
+   "--space-s-m": "clamp(1rem, 0.7813rem + 1.0938vw, 1.875rem)",
+   "--space-m-l": "clamp(1.5rem, 1.25rem + 1.25vw, 2.5rem)",
+   "--space-l-xl": "clamp(2rem, 1.5625rem + 2.1875vw, 3.75rem)",
+   "--space-xl-2xl": "clamp(3rem, 2.5rem + 2.5vw, 5rem)",
+   "--space-2xl-3xl": "clamp(4rem, 3.125rem + 4.375vw, 7.5rem)",
+   "--space-s-l": "clamp(1rem, 0.625rem + 1.875vw, 2.5rem)",
+   "--color-black": "#111820",
+   "--color-black-l": "#292f36",
+   "--color-black-ll": "#41464d",
+   "--color-black-lll": "#7a7e82",
+   "--color-dark-gray": "#63666a",
+   "--color-light-gray": "#eff0f0",
+   "--color-light-gray-d": "#d7d8d8",
+   "--color-text-gray": "#949494",
+   "--color-border-d": "color-mix(in srgb, var(--color-black), transparent 75%)",
+   "--color-border": "color-mix(in srgb, var(--color-black), transparent 87.5%)",
+   "--space-stack": "var(--space-m)",
+   "--site-gutter": "var(--space-s)",
+   "--block-width": "1200px",
+   "--block-width-l": "1400px",
+   "--measure": "70ch",
+   "--radius-s": "0.25rem",
+   "--radius-m": "1rem",
+   "--radius-l": "2rem",
+   "--radius-pill": "50px",
+   "--ease-dramatic": "cubic-bezier(0.19, 1, 0.22, 1)",
+   "--swiper-theme-color": "#007aff",
+   "--swiper-navigation-size": "44px",
+   "--direction-multiplier": "1",
+   "--page-title-display": "none"
+  },
+  "textColors": [
+   [
+    "rgb(17, 24, 32)",
+    38
+   ],
+   [
+    "rgb(255, 255, 255)",
+    17
+   ],
+   [
+    "rgb(148, 148, 148)",
+    7
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    11
+   ],
+   [
+    "rgb(17, 24, 32)",
+    6
+   ],
+   [
+    "rgba(255, 255, 255, 0.75)",
+    3
+   ],
+   [
+    "rgb(239, 240, 240)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Interface 400",
+    61
+   ],
+   [
+    "freight-text-pro 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18.675px",
+    29
+   ],
+   [
+    "18px",
+    9
+   ],
+   [
+    "23.2515px",
+    7
+   ],
+   [
+    "108.197px",
+    4
+   ],
+   [
+    "28.9515px",
+    4
+   ],
+   [
+    "32px",
+    3
+   ],
+   [
+    "69.6851px",
+    2
+   ],
+   [
+    "36.0533px",
+    2
+   ],
+   [
+    "15.0026px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    4
+   ],
+   [
+    "100%",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.googleapis.com/css?family=Sora:300,400,500,600&ver=1.1.0",
+   "https://www.vmdo.com/wp-content/plugins/neuron-builder/assets/fonts/n-icons/n-icons.css?ver=1.1.0.2",
+   "https://www.vmdo.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/all.min.css?ver=4.0.8",
+   "https://www.vmdo.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/v4-shims.min.css?ver=4.0.8",
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/"
+  ]
+ },
+ "meta": {
+  "title": "VMDO Architects - Architecture and Design for Education and Community",
+  "lang": "en-US",
+  "description": "VMDO creates community-centered environments that connect people and place through architecture. We believe quality and enduring design can transform a place and elevate the human experience.",
+  "h1": [
+   "VMDO Architects - Home",
+   "VMDO Architects",
+   "VMDO Architects - Home"
+  ],
+  "nav": [
+   "VMDO Architects - Home",
+   "Approach",
+   "Work",
+   "Firm",
+   "People",
+   "Recognition",
+   "Careers",
+   "Updates + Insights",
+   "Contact",
+   "50th Anniversary",
+   "View All",
+   "View All",
+   "Approach",
+   "Work"
+  ]
+ },
+ "fontsLoaded": [
+  "interface 400",
+  "freight-text-pro 400",
+  "swiper-icons 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": [
+   "Swiper"
+  ]
+ },
+ "pageHeight": 3643,
+ "mobilePageHeight": 5337,
+ "mobileOverflowX": false
+}

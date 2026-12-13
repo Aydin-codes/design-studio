@@ -1,0 +1,59 @@
+{
+ "id": "s0259",
+ "url": "https://noteworthy.studio",
+ "capturedAt": "2026-12-11T05:32:13.417Z",
+ "finalUrl": "https://noteworthy.studio/",
+ "tokens": {
+  "title": "noteworthy studio",
+  "body": "lab(98.2686 -0.0991821 0.364304)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "lab(48.1343 1.07002 1.95798)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [],
+  "fonts": [
+   [
+    "Inter 500",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    3
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "noteworthy studio",
+  "lang": "en",
+  "description": "We are a creative studio blending design, code, data, and art to craft outstanding digital products and data visualisations.",
+  "h1": [
+   "noteworthy studio"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Inter 100 900",
+  "Inter Fallback normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,71 @@
+{
+ "id": "s1216",
+ "url": "https://gianlucagradogna.com",
+ "capturedAt": "2026-12-11T05:54:42.035Z",
+ "finalUrl": "https://gianlucagradogna.com/",
+ "tokens": {
+  "title": "Gianluca Gradogna — Multidisciplinary Designer",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(224, 223, 223)",
+    2
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    3
+   ],
+   [
+    "rgb(13, 13, 13)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Neue-Montreal 400",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "35.9977px",
+    1
+   ],
+   [
+    "13.9991px",
+    1
+   ],
+   [
+    "151.99px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Gianluca Gradogna — Multidisciplinary Designer",
+  "lang": "en",
+  "description": "Gianluca Gradogna is a versatile Multidisciplinary Designer based in Florence. With expertise spanning design, advertising, coding and photography, he brings a passion for crafting beauty and meaningful visuals into every project. Constantly inspired by the world around him, Gianluca combines creativity with a keen eye for detail, delivering work that resonates and captivates.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 10937,
+ "mobileOverflowX": false
+}

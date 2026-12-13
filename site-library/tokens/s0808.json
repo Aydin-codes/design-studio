@@ -1,0 +1,243 @@
+{
+ "id": "s0808",
+ "url": "https://get.timeline.com",
+ "capturedAt": "2026-12-11T05:44:50.999Z",
+ "finalUrl": "https://www.timeline.com/",
+ "tokens": {
+  "title": "Mitopure® | #1 Doctor Recommended Urolithin A - Timeline",
+  "body": "rgb(255, 255, 252)",
+  "cssVars": {
+   "--swiper-theme-color": "#007aff",
+   "--header-height": "0px",
+   "--header-offset": "var(--header-height)",
+   "--header-transition": ".2s ease-in-out",
+   "--sf-z-index-program-widget-modal": "2147480000"
+  },
+  "textColors": [
+   [
+    "rgb(39, 39, 36)",
+    4709
+   ],
+   [
+    "rgb(41, 41, 35)",
+    234
+   ],
+   [
+    "rgba(0, 0, 0, 0.56)",
+    99
+   ],
+   [
+    "rgb(255, 255, 252)",
+    11
+   ],
+   [
+    "rgb(204, 17, 44)",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0.48)",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.8)",
+    2
+   ],
+   [
+    "rgb(252, 252, 250)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(0, 0, 0, 0.05)",
+    755
+   ],
+   [
+    "rgb(238, 238, 238)",
+    57
+   ],
+   [
+    "rgb(243, 243, 236)",
+    30
+   ],
+   [
+    "rgb(41, 41, 35)",
+    23
+   ],
+   [
+    "rgb(255, 255, 252)",
+    21
+   ],
+   [
+    "rgb(39, 39, 36)",
+    10
+   ],
+   [
+    "rgba(255, 255, 255, 0.24)",
+    7
+   ],
+   [
+    "rgba(0, 0, 0, 0.08)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "sans-serif 700",
+    2385
+   ],
+   [
+    "sans-serif 400",
+    2287
+   ],
+   [
+    "Suisse Intl 450",
+    219
+   ],
+   [
+    "Suisse Intl 400",
+    73
+   ],
+   [
+    "sans-serif 600",
+    38
+   ],
+   [
+    "Suisse Intl 500",
+    38
+   ],
+   [
+    "Tool Serif 360",
+    14
+   ],
+   [
+    "-apple-system 400",
+    6
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15px",
+    4653
+   ],
+   [
+    "12px",
+    225
+   ],
+   [
+    "12.946px",
+    56
+   ],
+   [
+    "14.946px",
+    30
+   ],
+   [
+    "29.954px",
+    21
+   ],
+   [
+    "16.946px",
+    21
+   ],
+   [
+    "10px",
+    11
+   ],
+   [
+    "24px",
+    9
+   ],
+   [
+    "45.934px",
+    9
+   ],
+   [
+    "39.98px",
+    9
+   ]
+  ],
+  "radii": [
+   [
+    "15px",
+    755
+   ],
+   [
+    "4px",
+    77
+   ],
+   [
+    "60px",
+    57
+   ],
+   [
+    "7.5px",
+    51
+   ],
+   [
+    "12px",
+    17
+   ],
+   [
+    "32px",
+    9
+   ],
+   [
+    "6px",
+    7
+   ],
+   [
+    "9999px",
+    7
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.02) 0px 0px 0px 1px, rgba(0, 0, 0, 0.06) 0px 1px 4px 0px, rgba(0, 0, 0, 0.06) 0px 6px 24px 0px",
+    7
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Open+Sans:wght@400;500;600;700&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Mitopure® | #1 Doctor Recommended Urolithin A - Timeline",
+  "lang": "en-US",
+  "description": "Optimize your cellular health with Mitopure® by Timeline, the first and only Urolithin A supplement clinically-proven to target the root causes of aging.",
+  "h1": [
+   "True longevity starts with healthy mitochondria"
+  ],
+  "nav": [
+   "Supplements",
+   "Bundles",
+   "Samples",
+   "Accessories",
+   "Topicals",
+   "Mitopure Gummies",
+   "Mitopure Softgels",
+   "SHOP SKINCARE",
+   "Science of Mitopure®",
+   "How Mitopure® works",
+   "Benefits",
+   "Studies",
+   "Patents",
+   "Science of Mitopure®"
+  ]
+ },
+ "fontsLoaded": [
+  "Tool Serif 340",
+  "Suisse Intl 400",
+  "Suisse Intl 450",
+  "Suisse Intl 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 5,
+  "canvas": 0,
+  "video": 10,
+  "libs": []
+ },
+ "pageHeight": 6098,
+ "mobilePageHeight": 7189,
+ "mobileOverflowX": false
+}

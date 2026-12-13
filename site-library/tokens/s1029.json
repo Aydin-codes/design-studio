@@ -1,0 +1,90 @@
+{
+ "id": "s1029",
+ "url": "https://seis.studio",
+ "capturedAt": "2026-12-11T05:50:01.690Z",
+ "finalUrl": "https://sebastienelidrissi.com/",
+ "tokens": {
+  "title": "Sébastien El Idrissi | Industrial Design",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--vh": "100vh"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    52
+   ],
+   [
+    "rgb(255, 255, 255)",
+    7
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgb(28, 28, 28)",
+    1
+   ],
+   [
+    "rgb(235, 235, 235)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Toto 400",
+    59
+   ]
+  ],
+  "fontSizes": [
+   [
+    "24px",
+    59
+   ]
+  ],
+  "radii": [],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.5) 0px -3px 6px 0px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.2) 0px -50px 50px 0px, rgba(0, 0, 0, 0.5) 0px -4px 8px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Sébastien El Idrissi | Industrial Design",
+  "lang": "en",
+  "description": "Industrial Design | Furniture, products, lighting, appliances, interiors, exhibitions",
+  "h1": [
+   "Sébastien El Idrissi."
+  ],
+  "nav": [
+   "Sébastien El Idrissi"
+  ]
+ },
+ "fontsLoaded": [
+  "Toto 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 2,
+  "video": 0,
+  "libs": [
+   "THREE"
+  ]
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

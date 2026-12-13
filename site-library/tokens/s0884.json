@@ -1,0 +1,95 @@
+{
+ "id": "s0884",
+ "url": "https://graphicdesignfestivalscotland.com",
+ "capturedAt": "2026-12-11T05:46:43.538Z",
+ "finalUrl": "https://graphicdesignfestivalscotland.com/2020/",
+ "tokens": {
+  "title": "Graphic Design Festival Scotland Announcement",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    35
+   ],
+   [
+    "rgb(128, 128, 128)",
+    2
+   ]
+  ],
+  "backgrounds": [],
+  "fonts": [
+   [
+    "NHaasGroteskDSW01-65Md 400",
+    21
+   ],
+   [
+    "NeueHaasGroteskText W01 400",
+    16
+   ]
+  ],
+  "fontSizes": [
+   [
+    "33.6px",
+    23
+   ],
+   [
+    "48px",
+    6
+   ],
+   [
+    "16px",
+    4
+   ],
+   [
+    "32px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "50px",
+    12
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 1px 0px",
+    12
+   ]
+  ],
+  "fontLinks": [
+   "https://fast.fonts.net/t/1.css?apiType=js&projectid=9ca5a264-3e99-46de-87e2-a6e1dc70b471"
+  ]
+ },
+ "meta": {
+  "title": "Graphic Design Festival Scotland Announcement",
+  "lang": "en",
+  "description": "Graphic Design Festival Scotland is now operating as INTL.",
+  "h1": [
+   "Graphic Design Festival Scotland is now operating as INTL."
+  ],
+  "nav": [
+   "Menu",
+   "Shop",
+   "INTL.International",
+   "Olympia Gallery",
+   "Facebook",
+   "Instagram",
+   "Twitter"
+  ]
+ },
+ "fontsLoaded": [
+  "NHaasGroteskDSW01-65Md normal",
+  "NeueHaasGroteskText W01 normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 5535,
+ "mobilePageHeight": 3327,
+ "mobileOverflowX": false
+}

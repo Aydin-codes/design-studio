@@ -1,0 +1,224 @@
+{
+ "id": "s1237",
+ "url": "https://tempo.xyz",
+ "capturedAt": "2026-12-11T05:55:25.456Z",
+ "finalUrl": "https://tempo.com/",
+ "tokens": {
+  "title": "Tempo — Move money at internet speed | Payments blockchain",
+  "body": "rgb(245, 245, 245)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    72
+   ],
+   [
+    "rgba(255, 255, 255, 0.6)",
+    31
+   ],
+   [
+    "color(srgb 0 0 0 / 0.56)",
+    27
+   ],
+   [
+    "rgb(112, 112, 112)",
+    16
+   ],
+   [
+    "rgb(19, 169, 99)",
+    11
+   ],
+   [
+    "rgb(255, 255, 255)",
+    10
+   ],
+   [
+    "rgb(245, 245, 245)",
+    9
+   ],
+   [
+    "rgb(153, 153, 153)",
+    8
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(112, 112, 112)",
+    16
+   ],
+   [
+    "rgb(0, 0, 0)",
+    14
+   ],
+   [
+    "rgb(255, 255, 255)",
+    14
+   ],
+   [
+    "rgb(245, 245, 245)",
+    7
+   ],
+   [
+    "rgb(240, 240, 240)",
+    6
+   ],
+   [
+    "color(srgb 0 0 0 / 0.04)",
+    3
+   ],
+   [
+    "rgb(231, 246, 239)",
+    2
+   ],
+   [
+    "color(srgb 1 1 1 / 0.12)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Pilat 500",
+    118
+   ],
+   [
+    "Pilat 400",
+    68
+   ],
+   [
+    "Tempo JetBrains Mono 400",
+    8
+   ],
+   [
+    "HB Set 300",
+    1
+   ],
+   [
+    "-apple-system 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    94
+   ],
+   [
+    "12px",
+    27
+   ],
+   [
+    "16px",
+    21
+   ],
+   [
+    "20px",
+    16
+   ],
+   [
+    "10px",
+    12
+   ],
+   [
+    "36px",
+    10
+   ],
+   [
+    "8.21344px",
+    4
+   ],
+   [
+    "30px",
+    3
+   ],
+   [
+    "8.21313px",
+    2
+   ],
+   [
+    "24px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "29.44px",
+    17
+   ],
+   [
+    "22.08px",
+    16
+   ],
+   [
+    "58.88px",
+    5
+   ],
+   [
+    "999px",
+    4
+   ],
+   [
+    "14.72px",
+    2
+   ],
+   [
+    "9.06729px",
+    1
+   ],
+   [
+    "50%",
+    1
+   ],
+   [
+    "11.04px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "color(srgb 1 1 1 / 0.24) 0px 0px 0px 1px inset",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://tempo.com/fonts/Pilat/Pilat-Book.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Tempo — Move money at internet speed | Payments blockchain",
+  "lang": "en",
+  "description": "Tempo is a purpose-built blockchain for stablecoin financial products. Build global payments, stablecoin accounts, and institutional settlement.",
+  "h1": [
+   "Move money at internet speed"
+  ],
+  "nav": [
+   "Skip to contents",
+   "Customers",
+   "Partners",
+   "Contact",
+   "Earn",
+   "Routes",
+   "Zones",
+   "Agentic payments",
+   "Credit",
+   "Cross-border payments",
+   "Stablecoin accounts",
+   "Tokenized deposits",
+   "Documentation",
+   "Tempo Explorer"
+  ]
+ },
+ "fontsLoaded": [
+  "Pilat 400 500",
+  "HB Set 300",
+  "Tempo JetBrains Mono 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 215,
+  "canvas": 5,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 10784,
+ "mobilePageHeight": 11237,
+ "mobileOverflowX": false
+}

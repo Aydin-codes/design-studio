@@ -1,0 +1,128 @@
+{
+ "id": "s0617",
+ "url": "https://blacklivesmatters.carrd.co",
+ "capturedAt": "2026-12-11T05:40:26.026Z",
+ "finalUrl": "https://blacklivesmatters.carrd.co/",
+ "tokens": {
+  "title": "Ways To Help",
+  "body": "rgb(237, 237, 237)",
+  "cssVars": {
+   "--background-height": "100vh",
+   "--site-language-alignment": "left",
+   "--site-language-direction": "ltr",
+   "--site-language-flex-alignment": "flex-start",
+   "--site-language-indent-left": "1",
+   "--site-language-indent-right": "0",
+   "--site-language-margin-left": "0",
+   "--site-language-margin-right": "auto",
+   "--viewport-height": "100vh"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    141
+   ],
+   [
+    "rgba(0, 0, 0, 0.498)",
+    1
+   ]
+  ],
+  "backgrounds": [],
+  "fonts": [
+   [
+    "Bentham 400",
+    120
+   ],
+   [
+    "Abril Fatface 400",
+    20
+   ],
+   [
+    "-apple-system 400",
+    1
+   ],
+   [
+    "Arial 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "26px",
+    35
+   ],
+   [
+    "30.3333px",
+    33
+   ],
+   [
+    "21.6667px",
+    30
+   ],
+   [
+    "28.1667px",
+    25
+   ],
+   [
+    "34.6667px",
+    9
+   ],
+   [
+    "17.3333px",
+    4
+   ],
+   [
+    "32.5px",
+    2
+   ],
+   [
+    "19.5px",
+    1
+   ],
+   [
+    "15.1667px",
+    1
+   ],
+   [
+    "23.8333px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "34.6667px",
+    35
+   ],
+   [
+    "24px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/css2?display=swap&family=Abril+Fatface:ital,wght@0,400;1,400&family=Bentham:ital,wght@0,400;1,400"
+  ]
+ },
+ "meta": {
+  "title": "Ways To Help",
+  "lang": "en",
+  "description": "Ways To Help",
+  "h1": [
+   "Other Causes That Could Use Your Attention"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Abril Fatface 400",
+  "Bentham 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 1261,
+ "mobilePageHeight": 1100,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,73 @@
+{
+ "id": "s1094",
+ "url": "http://exhibitions.guggenheim.org/storylines",
+ "capturedAt": "2026-12-11T05:51:42.043Z",
+ "finalUrl": "http://exhibitions.guggenheim.org/storylines/",
+ "tokens": {
+  "title": "Storylines: Contemporary Art at the Guggenheim",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    15
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "walsheim 200",
+    13
+   ],
+   [
+    "Visuelt Light 200",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    8
+   ],
+   [
+    "16px",
+    7
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Storylines: Contemporary Art at the Guggenheim",
+  "lang": "",
+  "description": "Every work of art has a story. Explore 100+ contemporary works from the @Solomon R. Guggenheim Museum collection in Storylines",
+  "h1": [],
+  "nav": [
+   "Buy Tickets",
+   "View Artists & Writers"
+  ]
+ },
+ "fontsLoaded": [
+  "walsheim 400",
+  "klim 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 10,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

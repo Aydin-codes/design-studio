@@ -1,0 +1,127 @@
+{
+ "id": "s0550",
+ "url": "https://www.lucasdidthis.com",
+ "capturedAt": "2026-12-11T05:39:17.196Z",
+ "finalUrl": "https://www.lucasrees.com/",
+ "tokens": {
+  "title": "Lucas Rees",
+  "body": "rgba(250, 250, 248, 0.75)",
+  "cssVars": {
+   "--basic": "1em",
+   "--spacing": "1.45em"
+  },
+  "textColors": [
+   [
+    "rgba(35, 35, 40, 0.9)",
+    132
+   ],
+   [
+    "rgb(36, 128, 237)",
+    37
+   ],
+   [
+    "rgba(16, 35, 54, 0.9)",
+    13
+   ],
+   [
+    "rgb(180, 83, 80)",
+    5
+   ],
+   [
+    "rgba(35, 35, 40, 0.5)",
+    3
+   ],
+   [
+    "rgb(255, 65, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(253, 253, 253, 0.84)",
+    6
+   ],
+   [
+    "rgba(210, 210, 216, 0.35)",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "SatoshiVar 400",
+    190
+   ],
+   [
+    "SatoshiVar 500",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "19px",
+    144
+   ],
+   [
+    "16px",
+    47
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    6
+   ],
+   [
+    "6px",
+    3
+   ],
+   [
+    "42px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(1, 1, 75, 0.008) 0px -1.06693px 2.66734px 0px, rgba(1, 1, 75, 0.01) 0px 0.533467px 0.533467px -1.06693px, rgba(1, 1, 75, 0.01) 0px 1.06693px 1.06693px -1.06693px, rgba(1, 1, 75, 0.01) 0px 2.66734px 2.66734px -1.06693px, rgba(1, 1, 75, 0.016) 0px 4.80121px 4.80121px -1.06693px, rgba(1, 1, 75, 0.02) 0px 8.53548px 8.53548px -1.06693px",
+    6
+   ],
+   [
+    "rgba(35, 35, 40, 0.06) 0px 0px 0px 1px, rgba(35, 35, 40, 0.23) 0px 1px 2px -1px, rgba(35, 35, 40, 0.05) 0px 2px 4px 0px",
+    6
+   ]
+  ],
+  "fontLinks": [
+   "https://www.lucasrees.com/assets/fonts/Satoshi/Satoshi-Variable.woff2",
+   "https://www.lucasrees.com/assets/fonts/Satoshi/Satoshi-VariableItalic.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Lucas Rees",
+  "lang": "en",
+  "description": "The personal website of ‘Gestaltingenieur’ Lucas Rees (born Lucas Hölzenbein) • designer, code writer, maker of things • habitual beginner and learn-aholic",
+  "h1": [
+   "Lucas Rees"
+  ],
+  "nav": [
+   "About\n[\n]",
+   "Experience",
+   "Design Ethos",
+   "Projects",
+   "Contact",
+   "Influences"
+  ]
+ },
+ "fontsLoaded": [
+  "SatoshiVar normal",
+  "SatoshiVar normal italic"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 9529,
+ "mobilePageHeight": 9998,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,104 @@
+{
+ "id": "s0365",
+ "url": "https://myleslucas.com",
+ "capturedAt": "2026-12-11T05:35:07.450Z",
+ "finalUrl": "https://myleslucas.com/",
+ "tokens": {
+  "title": "Graphic design & branding. Ramsgate, Kent",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    82
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(46, 44, 43)",
+    1
+   ],
+   [
+    "rgb(216, 45, 35)",
+    1
+   ],
+   [
+    "rgb(255, 221, 0)",
+    1
+   ],
+   [
+    "rgb(167, 177, 108)",
+    1
+   ],
+   [
+    "rgb(89, 23, 33)",
+    1
+   ],
+   [
+    "rgb(234, 9, 22)",
+    1
+   ],
+   [
+    "rgb(183, 110, 36)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "font-1 400",
+    64
+   ],
+   [
+    "font-2 400",
+    18
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    40
+   ],
+   [
+    "19px",
+    24
+   ],
+   [
+    "38px",
+    18
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": [
+   "https://myleslucas.com/assets/fonts/font-1.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Graphic design & branding. Ramsgate, Kent",
+  "lang": "en",
+  "description": "A design and branding studio n Ramsgate, Kent",
+  "h1": [],
+  "nav": [
+   "MYLES LUCAS STUDIO",
+   "WORK",
+   "INFO"
+  ]
+ },
+ "fontsLoaded": [
+  "font-1 normal",
+  "font-2 normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 10308,
+ "mobilePageHeight": 9725,
+ "mobileOverflowX": false
+}

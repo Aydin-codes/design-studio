@@ -1,0 +1,63 @@
+{
+ "id": "s0932",
+ "url": "https://simon-scharinger.at",
+ "capturedAt": "2026-12-11T05:47:53.782Z",
+ "finalUrl": "https://www.simon-scharinger.at/#88",
+ "tokens": {
+  "title": "Simon Scharinger (Artist)",
+  "body": "rgb(237, 237, 237)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    269
+   ],
+   [
+    "rgb(255, 255, 255)",
+    7
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(237, 237, 237)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "sans-serif 400",
+    273
+   ],
+   [
+    "Arial 400",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18px",
+    276
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Simon Scharinger (Artist)",
+  "lang": "en",
+  "description": "Simon Scharinger is an Austrian creative with over a decade of experience across design, photography, and fine art. His shift from (ui/ux) design into painting marked a profound shift towards a intimate, expressive visual language.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

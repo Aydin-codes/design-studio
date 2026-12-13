@@ -1,0 +1,179 @@
+{
+ "id": "s0531",
+ "url": "https://every.gay",
+ "capturedAt": "2026-12-11T05:38:56.118Z",
+ "finalUrl": "https://every.gay/",
+ "tokens": {
+  "title": "EVERY GAY",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--color-white": "#fff",
+   "--color-black": "#000",
+   "--color-blue": "#61D5FF",
+   "--color-blue-dark": "#009FD9",
+   "--color-blue-light": "#EDFAFF",
+   "--color-red": "#BD0000",
+   "--color-red-light": "#FFF5F5",
+   "--color-yellow": "#FFF600",
+   "--color-yellow-dark": "#6B6800",
+   "--color-yellow-light": "#FFFDD2",
+   "--color-pink": "#D648FF",
+   "--color-pink-dark": "#C423F2",
+   "--color-pink-light": "#FDF4FF",
+   "--color-navy": "#0030BF",
+   "--color-navy-light": "#F3F6FF",
+   "--color-gray-100": "#F5F5F5",
+   "--color-gray-200": "#C4C4C4",
+   "--color-gray-500": "#4F4F4F",
+   "--featured-color": "#fff",
+   "--featured-color-text": "#000",
+   "--ease-in-sine": "cubic-bezier(.47, 0, .745, .715)",
+   "--ease-out-sine": "cubic-bezier(.39, .575, .565, 1)",
+   "--ease-in-out-sine": "cubic-bezier(.445, .05, .55, .95)",
+   "--ease-in-quad": "cubic-bezier(.55, .085, .68, .53)",
+   "--ease-out-quad": "cubic-bezier(.25, .46, .45, .94)",
+   "--ease-in-out-quad": "cubic-bezier(.455, .03, .515, .955)",
+   "--ease-in-cubic": "cubic-bezier(.55, .055, .675, .19)",
+   "--ease-out-cubic": "cubic-bezier(.215, .61, .355, 1)",
+   "--ease-in-out-cubic": "cubic-bezier(.645, .045, .355, 1)",
+   "--ease-in-quart": "cubic-bezier(.895, .03, .685, .22)",
+   "--ease-out-quart": "cubic-bezier(.165, .84, .44, 1)",
+   "--ease-in-out-quart": "cubic-bezier(.77, 0, .175, 1)",
+   "--ease-in-quint": "cubic-bezier(.755, .05, .855, .06)",
+   "--ease-out-quint": "cubic-bezier(.23, 1, .32, 1)",
+   "--ease-in-out-quint": "cubic-bezier(.86, 0, .07, 1)",
+   "--ease-in-expo": "cubic-bezier(.95, .05, .795, .035)",
+   "--ease-out-expo": "cubic-bezier(.19, 1, .22, 1)",
+   "--ease-in-out-expo": "cubic-bezier(1, 0, 0, 1)",
+   "--ease-in-circ": "cubic-bezier(.6, .04, .98, .335)",
+   "--ease-out-circ": "cubic-bezier(.075, .82, .165, 1)",
+   "--ease-in-out-circ": "cubic-bezier(.785, .135, .15, .86)",
+   "--ease-in-back": "cubic-bezier(.6, -.28, .735, .045)",
+   "--ease-out-back": "cubic-bezier(.175, .885, .32, 1.275)",
+   "--ease-in-out-back": "cubic-bezier(.68, -.55, .265, 1.55)"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    38
+   ],
+   [
+    "rgb(255, 255, 255)",
+    19
+   ],
+   [
+    "rgb(189, 0, 0)",
+    6
+   ],
+   [
+    "rgb(196, 35, 242)",
+    1
+   ],
+   [
+    "rgb(107, 104, 0)",
+    1
+   ],
+   [
+    "rgb(0, 159, 217)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 245, 245)",
+    6
+   ],
+   [
+    "rgb(189, 0, 0)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgb(253, 244, 255)",
+    1
+   ],
+   [
+    "rgb(255, 253, 210)",
+    1
+   ],
+   [
+    "rgb(237, 250, 255)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "suisse-intl 400",
+    56
+   ],
+   [
+    "freight-text-pro 400",
+    10
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    25
+   ],
+   [
+    "10px",
+    20
+   ],
+   [
+    "16px",
+    18
+   ],
+   [
+    "30px",
+    2
+   ],
+   [
+    "259.2px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.1) 2px 2px 3px 0px",
+    11
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "EVERY GAY",
+  "lang": "en",
+  "description": "Curated for the gay community.",
+  "h1": [],
+  "nav": [
+   "Art",
+   "Design",
+   "Style",
+   "Watch",
+   "Objects",
+   "Follow"
+  ]
+ },
+ "fontsLoaded": [
+  "suisse-intl 500",
+  "freight-text-pro 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 3236,
+ "mobilePageHeight": 3535,
+ "mobileOverflowX": false
+}

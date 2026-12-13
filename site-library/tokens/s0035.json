@@ -1,0 +1,418 @@
+{
+ "id": "s0035",
+ "url": "https://screentune.app",
+ "capturedAt": "2026-12-11T05:25:06.326Z",
+ "finalUrl": "https://screentune.app/",
+ "tokens": {
+  "title": "ScreenTune — macOS screen recorder & screenshot editor",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--accent-rgb": "209, 148, 97",
+   "--accent-warm-rgb": "232, 180, 135",
+   "--text-dark": "#0a0a0a",
+   "--text-dark-inv": "#fff",
+   "--text-muted": "rgba(var(--ink-rgb), .6)",
+   "--text-dim": "#999",
+   "--accent": "rgb(var(--accent-rgb))",
+   "--accent-glow": "rgba(var(--accent-rgb), .4)",
+   "--border-light": "rgba(0, 0, 0, .08)",
+   "--ink-rgb": "10, 10, 10",
+   "--font-heading": "\"Stack Sans Headline\", \"Noto Sans JP\", -apple-system, BlinkMacSystemFont, sans-serif",
+   "--font-body": "\"Instrument Sans\", \"Noto Sans JP\", -apple-system, BlinkMacSystemFont, sans-serif",
+   "--fs-caption": ".8125rem",
+   "--fs-small": ".8125rem",
+   "--fs-body-sm": ".875rem",
+   "--fs-body": "1rem",
+   "--fs-lead": "1.125rem",
+   "--fs-title-page": "clamp(2rem, 3vw, 2.75rem)",
+   "--fs-display-section": "4rem",
+   "--lh-display-section": "1.08",
+   "--ls-display": "-.022em",
+   "--fw-display": "300",
+   "--fw-body": "400",
+   "--fw-heading": "500",
+   "--fw-action": "600",
+   "--fs-pillar-title": "clamp(2.25rem, 3.62vw, 3rem)",
+   "--fs-card-title": "1.75rem",
+   "--fs-item-title": "1.125rem",
+   "--fs-eyebrow": ".8125rem",
+   "--fw-card-title": "400",
+   "--lh-card-title": "1.25",
+   "--lh-item-title": "1.5",
+   "--lh-label": "1.5",
+   "--ls-card-title": "-.015em",
+   "--ls-copy": "0",
+   "--ls-caption": ".04em",
+   "--lh-body": "1.6",
+   "--ls-eyebrow": ".18em",
+   "--ls-label": ".12em",
+   "--space-3xs": "clamp(.25rem, calc(.225rem + .125vw) , .375rem)",
+   "--space-2xs": "clamp(.5rem, calc(.45rem + .25vw) , .75rem)",
+   "--space-xs": "clamp(.75rem, calc(.675rem + .375vw) , 1.125rem)",
+   "--space-sm": "clamp(1rem, calc(.9rem + .5vw) , 1.5rem)",
+   "--space-md": "clamp(1.5rem, calc(1.35rem + .75vw) , 2.25rem)",
+   "--space-lg": "clamp(2rem, calc(1.8rem + 1vw) , 3rem)",
+   "--space-xl": "clamp(3rem, calc(2.7rem + 1.5vw) , 4.5rem)",
+   "--space-2xl": "clamp(4rem, calc(3.6rem + 2vw) , 6rem)",
+   "--radius-xs": "6px",
+   "--radius-sm": "12px",
+   "--radius-md": "16px",
+   "--radius-lg": "24px",
+   "--radius-full": "999px",
+   "--frame-radius": "clamp(14px, 3vw, 22px)",
+   "--frame-radius-inner": "clamp(8px, 2vw, 14px)",
+   "--px": "clamp(1.25rem, 3vw, 3rem)",
+   "--section-gap": "clamp(6rem, 10vw, 10rem)",
+   "--section-pad-y": "clamp(4rem, 7vw + 1rem, 8.5rem)",
+   "--gap-label": "var(--space-xs)",
+   "--gap-copy": "var(--space-sm)",
+   "--gap-media-copy": "var(--space-md)",
+   "--gap-section-content": "var(--space-xl)",
+   "--gap-controls": "var(--space-md)",
+   "--card-inset": "clamp(1.5rem, 4vw, 3rem)",
+   "--plan-inset": "clamp(1.5rem, 2.5vw, 2.25rem)",
+   "--cta-height": "52px",
+   "--download-cta-width": "226px",
+   "--cw-narrow": "640px",
+   "--cw-default": "960px",
+   "--cw-wide": "1200px",
+   "--bg-page": "#F6F0EB",
+   "--bg-chapter": "#fcfcfb",
+   "--dur-micro": ".15s",
+   "--dur-fast": ".2s",
+   "--dur-press": ".18s",
+   "--dur-smooth": ".3s",
+   "--dur-slow": ".4s",
+   "--dur-slower": ".5s",
+   "--dur-long": ".6s",
+   "--dur-ambient": ".8s",
+   "--ease": "ease",
+   "--ease-in-out": "ease-in-out",
+   "--ease-out-quart": "cubic-bezier(.16, 1, .3, 1)",
+   "--ease-out-expo": "cubic-bezier(.22, 1, .36, 1)",
+   "--ease-spring": "cubic-bezier(.34, 1.56, .64, 1)",
+   "--shadow-inset-rim": "inset 0 1px 0 rgba(255, 255, 255, .2), inset 0 0 0 1px rgba(255, 255, 255, .075)",
+   "--shadow-inset-rim-light": "inset 0 1px 0 rgba(255, 255, 255, .92), inset 0 0 0 1px rgba(10, 10, 10, .035)",
+   "--shadow-control-rest": "inset 0 1px 0 rgba(255, 255, 255, .18), inset 0 0 0 1px rgba(255, 255, 255, .065), 0 16px 36px rgba(10, 10, 10, .22), 0 4px 12px rgba(10, 10, 10, .16)",
+   "--shadow-control-hover": "inset 0 1px 0 rgba(255, 255, 255, .24), inset 0 0 0 1px rgba(255, 255, 255, .09), 0 20px 48px rgba(10, 10, 10, .3), 0 7px 18px rgba(10, 10, 10, .2)",
+   "--shadow-control-light-rest": "inset 0 1px 0 rgba(255, 255, 255, .88), inset 0 0 0 1px rgba(10, 10, 10, .035), 0 14px 32px rgba(10, 10, 10, .2), 0 3px 10px rgba(10, 10, 10, .12)",
+   "--shadow-control-light-hover": "inset 0 1px 0 rgba(255, 255, 255, 1), inset 0 0 0 1px rgba(10, 10, 10, .04), 0 18px 42px rgba(10, 10, 10, .26), 0 6px 16px rgba(10, 10, 10, .14)",
+   "--shadow-glass": "0 8px 30px rgba(0, 0, 0, .25), 0 2px 8px rgba(0, 0, 0, .12), inset 0 1px 0 rgba(255, 255, 255, .06)",
+   "--shadow-glass-light": "0 8px 30px rgba(10, 10, 10, .08), 0 2px 8px rgba(10, 10, 10, .05), inset 0 1px 0 rgba(255, 255, 255, .7)",
+   "--shadow-hero": "0 8px 40px rgba(0, 0, 0, .4)",
+   "--rim-top-lit": "linear-gradient(180deg, rgba(255, 255, 255, .14) 0%, rgba(255, 255, 255, .04) 30%, rgba(255, 255, 255, .03) 72%, rgba(255, 255, 255, .06) 100%)",
+   "--z-base": "0",
+   "--z-raised": "1",
+   "--z-above": "2",
+   "--z-control": "3",
+   "--z-ui": "10",
+   "--z-sticky": "100",
+   "--z-floating": "1200",
+   "--z-grain": "1300",
+   "--z-skip-link": "10000",
+   "--ss-bg": "#F6F0EB",
+   "--ss-text-dark": "#0a0a0a",
+   "--ss-text-muted": "#6b6b6b",
+   "--ss-btn-bg": "rgba(0,0,0,.28)",
+   "--ss-btn-color": "#ffffff",
+   "--ss-btn-radius": "12px",
+   "--demo-surface": "#232323",
+   "--demo-surface-page": "#1a1a1a",
+   "--demo-surface-deep": "#1a1a1a",
+   "--demo-surface-card": "#151515",
+   "--demo-surface-raised": "rgba(45,45,45,.72)",
+   "--demo-surface-control": "rgba(45,45,45,.28)",
+   "--demo-surface-control-hover": "rgba(45,45,45,.45)",
+   "--demo-surface-toolbar": "rgba(30,30,30,.85)",
+   "--demo-surface-rgb": "35, 35, 35",
+   "--demo-text-max": "rgba(255,255,255,.95)",
+   "--demo-text-hi": "rgba(255,255,255,.9)",
+   "--demo-text": "rgba(255,255,255,.55)",
+   "--demo-text-dim": "rgba(255,255,255,.45)",
+   "--demo-text-hover": "rgba(255,255,255,.7)",
+   "--demo-text-ghost": "rgba(255,255,255,.2)",
+   "--demo-border-faint": "rgba(255,255,255,.06)",
+   "--demo-border-hairline": "rgba(255,255,255,.08)",
+   "--demo-border-subtle": "rgba(255,255,255,.1)",
+   "--demo-border-light": "rgba(255,255,255,.12)",
+   "--demo-fill-muted": "rgba(255,255,255,.04)",
+   "--demo-fill-hover": "rgba(255,255,255,.08)",
+   "--demo-fill-active": "rgba(255,255,255,.15)",
+   "--demo-accent": "var(--accent)",
+   "--demo-accent-bg": "rgba(var(--accent-rgb), .18)",
+   "--demo-accent-border": "rgba(var(--accent-rgb), .4)",
+   "--demo-accent-solid": "rgba(var(--accent-rgb), .85)",
+   "--demo-accent-glow": "var(--accent-glow)",
+   "--glass-card-fill": "rgba(255,255,255,.05)",
+   "--glass-active-fill": "rgba(255,255,255,.1)",
+   "--glass-card-stroke": "rgba(255,255,255,.09)",
+   "--glass-active-border": "rgba(255,255,255,.85)",
+   "--glass-active-glow": "rgba(255,255,255,.18)",
+   "--glass-well-fill": "rgba(0,0,0,.26)",
+   "--glass-surface-top": "rgba(255,255,255,.16)",
+   "--glass-surface-bottom": "rgba(0,0,0,.22)",
+   "--glass-panel-base": "rgba(17,17,17,.68)",
+   "--glass-panel-tint": "rgba(22,22,22,.56)",
+   "--glass-panel-hairline": "rgba(255,255,255,.09)",
+   "--glass-slider-mid": "rgba(255,255,255,.04)",
+   "--glass-slider-end": "rgba(255,255,255,.1)",
+   "--glass-slider-active-mid": "rgba(255,255,255,.0425)",
+   "--glass-slider-active-end": "rgba(255,255,255,.153)",
+   "--glass-slider-tick-off": "rgba(255,255,255,.13)",
+   "--glass-slider-tick-on": "rgba(255,255,255,.47)",
+   "--demo-glass": "blur(20px) saturate(1.2)",
+   "--demo-glass-heavy": "blur(32px) saturate(1.4)",
+   "--demo-dur-micro": ".12s",
+   "--demo-dur-snappy": ".15s",
+   "--demo-dur-smooth": ".2s",
+   "--demo-dur-slow": ".4s",
+   "--demo-radius-xs": "var(--radius-xs)",
+   "--demo-radius-sm": "8px",
+   "--demo-radius-md": "14px",
+   "--demo-radius-lg": "var(--radius-md)",
+   "--demo-export-panel-width": "292px",
+   "--z-popover": "6",
+   "--z-overlay": "100",
+   "--z-aperture": "1000",
+   "--z-aperture-overlay": "1100"
+  },
+  "textColors": [
+   [
+    "rgba(255, 255, 255, 0.55)",
+    19
+   ],
+   [
+    "rgba(255, 255, 255, 0.85)",
+    17
+   ],
+   [
+    "rgb(246, 240, 235)",
+    11
+   ],
+   [
+    "rgb(10, 10, 10)",
+    10
+   ],
+   [
+    "rgba(23, 24, 23, 0.78)",
+    10
+   ],
+   [
+    "rgba(23, 24, 23, 0.62)",
+    10
+   ],
+   [
+    "rgb(116, 117, 112)",
+    9
+   ],
+   [
+    "rgba(246, 240, 235, 0.54)",
+    7
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(255, 255, 255, 0.13)",
+    27
+   ],
+   [
+    "rgba(255, 255, 255, 0.47)",
+    17
+   ],
+   [
+    "rgba(255, 255, 255, 0.05)",
+    15
+   ],
+   [
+    "rgb(10, 10, 10)",
+    7
+   ],
+   [
+    "rgb(255, 255, 255)",
+    5
+   ],
+   [
+    "rgb(61, 61, 61)",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.26)",
+    3
+   ],
+   [
+    "rgb(209, 148, 97)",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "Instrument Sans 400",
+    45
+   ],
+   [
+    "Instrument Sans 500",
+    32
+   ],
+   [
+    "-apple-system 600",
+    20
+   ],
+   [
+    "-apple-system 500",
+    17
+   ],
+   [
+    "Stack Sans Headline 300",
+    16
+   ],
+   [
+    "Instrument Sans 600",
+    9
+   ],
+   [
+    "Stack Sans Headline 400",
+    5
+   ],
+   [
+    "-apple-system 400",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13px",
+    40
+   ],
+   [
+    "16px",
+    27
+   ],
+   [
+    "18px",
+    20
+   ],
+   [
+    "14px",
+    16
+   ],
+   [
+    "12px",
+    12
+   ],
+   [
+    "11px",
+    11
+   ],
+   [
+    "64px",
+    6
+   ],
+   [
+    "28px",
+    4
+   ],
+   [
+    "64.8px",
+    3
+   ],
+   [
+    "48px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "999px",
+    51
+   ],
+   [
+    "10px",
+    42
+   ],
+   [
+    "50%",
+    14
+   ],
+   [
+    "22px",
+    13
+   ],
+   [
+    "6px",
+    10
+   ],
+   [
+    "12px",
+    10
+   ],
+   [
+    "16px",
+    9
+   ],
+   [
+    "9px",
+    6
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.08) 0px 2px 5px 0px",
+    24
+   ],
+   [
+    "rgba(255, 255, 255, 0.1) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.25) 0px 1px 2px 0px",
+    15
+   ],
+   [
+    "rgba(255, 255, 255, 0.16) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0.22) 0px -1px 0px 0px inset, rgba(0, 0, 0, 0.25) 0px 1px 2px 0px",
+    11
+   ],
+   [
+    "rgba(0, 0, 0, 0.4) 0px 1px 2px 0px",
+    8
+   ],
+   [
+    "rgba(0, 0, 0, 0.15) 0px 0px 0px 1px inset",
+    3
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "ScreenTune — macOS screen recorder & screenshot editor",
+  "lang": "en",
+  "description": "Record Mac demos, annotate screenshots, and follow clicks with Auto Zoom. Edit and export in one app. Try every feature free for 7 days.",
+  "h1": [
+   "ScreenTune —\nAnything on screen,\nready to share."
+  ],
+  "nav": [
+   "ScreenTune",
+   "Features",
+   "Pricing",
+   "FAQ",
+   "FEATURES",
+   "PRICING",
+   "FAQ",
+   "CHANGELOG",
+   "CONTACT",
+   "PRIVACY",
+   "TERMS",
+   "日本語"
+  ]
+ },
+ "fontsLoaded": [
+  "Stack Sans Headline 300 700",
+  "Instrument Sans 400 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 19,
+  "canvas": 6,
+  "video": 17,
+  "libs": [
+   "Lenis"
+  ]
+ },
+ "pageHeight": 10843,
+ "mobilePageHeight": 8542,
+ "mobileOverflowX": false
+}

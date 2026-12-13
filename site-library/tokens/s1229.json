@@ -1,0 +1,245 @@
+{
+ "id": "s1229",
+ "url": "https://labs.chaingpt.org",
+ "capturedAt": "2026-12-11T05:55:06.372Z",
+ "finalUrl": "https://labs.chaingpt.org/",
+ "tokens": {
+  "title": "ChainGPT Labs | Fund, Incubate and Accelerate Web3 Projects",
+  "body": "rgb(228, 228, 228)",
+  "cssVars": {
+   "--lightgrey": "#e4e4e4",
+   "--dark": "#0e0e0e",
+   "--16px-size": "1rem",
+   "--grey": "#9e9e9e",
+   "--light": "#f6f6f6",
+   "--orange": "#ff7120",
+   "--transparent": "#fff0",
+   "--12px-size": ".75rem",
+   "--14px-size": ".875rem",
+   "--18px-static": "18px",
+   "--dark-60": "#636363",
+   "--darklighter": "#1b1b1b",
+   "--12px-mob-size": ".857rem",
+   "--lightergrey": "#bebebe",
+   "--white": "white",
+   "--48px-size": "3rem",
+   "--64px-size": "4rem",
+   "--72px-size": "4.5rem",
+   "--14px-mob-size": "1rem",
+   "--black": "black",
+   "--darkgrey": "#848484",
+   "--11px-size": ".6875rem",
+   "--18px-size": "1.125rem",
+   "--20px-size": "1.25rem"
+  },
+  "textColors": [
+   [
+    "rgb(14, 14, 14)",
+    287
+   ],
+   [
+    "rgb(99, 99, 99)",
+    120
+   ],
+   [
+    "rgb(27, 27, 27)",
+    30
+   ],
+   [
+    "rgba(0, 0, 0, 0)",
+    17
+   ],
+   [
+    "rgb(246, 246, 246)",
+    2
+   ],
+   [
+    "rgb(158, 158, 158)",
+    1
+   ],
+   [
+    "rgb(132, 132, 132)",
+    1
+   ],
+   [
+    "rgb(255, 0, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 113, 32)",
+    223
+   ],
+   [
+    "rgb(246, 246, 246)",
+    219
+   ],
+   [
+    "rgb(158, 158, 158)",
+    123
+   ],
+   [
+    "rgb(228, 228, 228)",
+    44
+   ],
+   [
+    "rgb(0, 0, 0)",
+    22
+   ],
+   [
+    "rgb(190, 190, 190)",
+    22
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    9
+   ],
+   [
+    "rgb(163, 163, 163)",
+    7
+   ]
+  ],
+  "fonts": [
+   [
+    "RobotoMono 400",
+    416
+   ],
+   [
+    "LabsAmiga 400",
+    43
+   ],
+   [
+    "RobotoMono 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    134
+   ],
+   [
+    "12px",
+    113
+   ],
+   [
+    "20px",
+    63
+   ],
+   [
+    "198px",
+    30
+   ],
+   [
+    "22px",
+    30
+   ],
+   [
+    "16px",
+    21
+   ],
+   [
+    "18px",
+    20
+   ],
+   [
+    "0px",
+    17
+   ],
+   [
+    "13px",
+    10
+   ],
+   [
+    "15px",
+    6
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    68
+   ],
+   [
+    "51% 49% 48% 52% / 62% 44% 56% 38%",
+    50
+   ],
+   [
+    "0px 0px 0px 8px",
+    22
+   ],
+   [
+    "0px 4px",
+    22
+   ],
+   [
+    "0px 8px",
+    22
+   ],
+   [
+    "6px",
+    20
+   ],
+   [
+    "14px 3px 16px",
+    15
+   ],
+   [
+    "0px 2px",
+    14
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    6
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "ChainGPT Labs | Fund, Incubate and Accelerate Web3 Projects",
+  "lang": "en",
+  "description": "ChainGPT Labs | Backing the very best web3 builders -transforming visionary ideas into real-world growth. Apply for funding, acceleration and incubation now.",
+  "h1": [
+   "BACKING",
+   "TOMORROW",
+   "BACKING"
+  ],
+  "nav": [
+   "Our Programs",
+   "Portfolio",
+   "Media",
+   "Reviews",
+   "Team",
+   "FAQ",
+   "Residency Program",
+   "Blog",
+   "MAIN WEBSITE",
+   "CRYPTO AI HUB",
+   "AI NFT GENERATOR",
+   "OUR LAUNCHPAD",
+   "OUR LAUNCHPAD",
+   "IDO platform"
+  ]
+ },
+ "fontsLoaded": [
+  "LabsAmiga 400",
+  "RobotoMono 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 58,
+  "canvas": 1,
+  "video": 3,
+  "libs": [
+   "gsap",
+   "Lenis",
+   "ScrollTrigger",
+   "Swiper"
+  ]
+ },
+ "pageHeight": 8895,
+ "mobilePageHeight": 7246,
+ "mobileOverflowX": false
+}

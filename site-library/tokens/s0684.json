@@ -1,0 +1,264 @@
+{
+ "id": "s0684",
+ "url": "https://willo.farm",
+ "capturedAt": "2026-12-11T05:41:56.278Z",
+ "finalUrl": "https://willo.farm/",
+ "tokens": {
+  "title": "Willo Indoor Farms – The Purest Produce on the Planet",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--text-xs": "clamp(0.75rem,  0.7rem  + 0.25vw, 0.875rem)",
+   "--text-sm": "clamp(0.875rem, 0.8rem  + 0.35vw, 1rem)",
+   "--text-base": "clamp(1rem,     0.95rem + 0.25vw, 1.125rem)",
+   "--text-lg": "clamp(1.125rem, 1rem    + 0.75vw, 1.5rem)",
+   "--text-xl": "clamp(1.5rem,   1.2rem  + 1.25vw, 2.25rem)",
+   "--text-2xl": "clamp(2rem,     1.2rem  + 2.5vw,  3.5rem)",
+   "--text-3xl": "clamp(2.5rem,   1rem    + 4vw,    5rem)",
+   "--text-hero": "clamp(3rem,     0.5rem  + 7vw,    8rem)",
+   "--space-1": "0.25rem",
+   "--space-2": "0.5rem",
+   "--space-3": "0.75rem",
+   "--space-4": "1rem",
+   "--space-5": "1.25rem",
+   "--space-6": "1.5rem",
+   "--space-8": "2rem",
+   "--space-10": "2.5rem",
+   "--space-12": "3rem",
+   "--space-16": "4rem",
+   "--space-20": "5rem",
+   "--space-24": "6rem",
+   "--space-32": "8rem",
+   "--color-bg": "#ffffff",
+   "--color-bg-warm": "#f9f7f2",
+   "--color-bg-cream": "#f5f0e8",
+   "--color-surface": "#f9f8f5",
+   "--color-border": "#e2ddd6",
+   "--color-divider": "#ede9e2",
+   "--color-text": "#111111",
+   "--color-text-muted": "#4a4a4a",
+   "--color-text-faint": "#888888",
+   "--color-primary": "#3d6142",
+   "--color-primary-hover": "#2a4530",
+   "--color-primary-light": "#ddeae0",
+   "--color-accent": "#59735c",
+   "--color-accent-muted": "#e8f0e9",
+   "--color-terracotta": "#c25b3a",
+   "--radius-sm": "0.25rem",
+   "--radius-md": "0.5rem",
+   "--radius-lg": "0.75rem",
+   "--radius-xl": "1.25rem",
+   "--radius-full": "9999px",
+   "--shadow-sm": "0 1px 3px rgba(0,0,0,0.08)",
+   "--shadow-md": "0 4px 16px rgba(0,0,0,0.10)",
+   "--shadow-lg": "0 12px 40px rgba(0,0,0,0.13)",
+   "--font-display": "'Halant', 'Georgia', serif",
+   "--font-body": "'Figtree', 'Helvetica Neue', sans-serif",
+   "--content-narrow": "640px",
+   "--content-default": "960px",
+   "--content-wide": "1240px",
+   "--nav-height": "80px"
+  },
+  "textColors": [
+   [
+    "rgb(17, 17, 17)",
+    45
+   ],
+   [
+    "rgb(74, 74, 74)",
+    20
+   ],
+   [
+    "rgb(61, 97, 66)",
+    20
+   ],
+   [
+    "rgb(255, 255, 255)",
+    11
+   ],
+   [
+    "rgba(255, 255, 255, 0.7)",
+    11
+   ],
+   [
+    "rgb(232, 168, 0)",
+    3
+   ],
+   [
+    "rgba(255, 255, 255, 0.4)",
+    3
+   ],
+   [
+    "rgba(255, 255, 255, 0.3)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(221, 234, 224)",
+    11
+   ],
+   [
+    "rgb(255, 255, 255)",
+    7
+   ],
+   [
+    "rgb(61, 97, 66)",
+    6
+   ],
+   [
+    "rgb(245, 240, 232)",
+    6
+   ],
+   [
+    "rgb(17, 17, 17)",
+    5
+   ],
+   [
+    "rgb(249, 247, 242)",
+    3
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.92)",
+    1
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Figtree 400",
+    32
+   ],
+   [
+    "Figtree 600",
+    29
+   ],
+   [
+    "Figtree 700",
+    23
+   ],
+   [
+    "Figtree 500",
+    17
+   ],
+   [
+    "Halant 500",
+    16
+   ],
+   [
+    "Halant 400",
+    5
+   ],
+   [
+    "Halant 600",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    43
+   ],
+   [
+    "16px",
+    25
+   ],
+   [
+    "18px",
+    13
+   ],
+   [
+    "11px",
+    11
+   ],
+   [
+    "10px",
+    8
+   ],
+   [
+    "36px",
+    7
+   ],
+   [
+    "55.2px",
+    6
+   ],
+   [
+    "24px",
+    5
+   ],
+   [
+    "86.4px",
+    2
+   ],
+   [
+    "56px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "9999px",
+    27
+   ],
+   [
+    "20px",
+    13
+   ],
+   [
+    "2px",
+    3
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Halant:wght@400;500;600&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Willo Indoor Farms – The Purest Produce on the Planet",
+  "lang": "en",
+  "description": "Willo grows certified organic, pesticide-free baby kale, baby bok choy, spring mix, and baby mizuna right here in Arizona. Find us at all Arizona Whole Foods Market stores.",
+  "h1": [
+   "The Purest Produce\non the Planet"
+  ],
+  "nav": [
+   "PRODUCE",
+   "FIND US",
+   "RECIPES",
+   "ABOUT US",
+   "FIND US"
+  ]
+ },
+ "fontsLoaded": [
+  "Figtree 400 italic",
+  "Figtree 400",
+  "Figtree 500",
+  "Figtree 600",
+  "Figtree 700",
+  "Halant 400",
+  "Halant 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 7029,
+ "mobilePageHeight": 9136,
+ "mobileOverflowX": false
+}

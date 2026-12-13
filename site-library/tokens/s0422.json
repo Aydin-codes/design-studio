@@ -1,0 +1,182 @@
+{
+ "id": "s0422",
+ "url": "https://vspicer.com",
+ "capturedAt": "2026-12-11T05:36:26.297Z",
+ "finalUrl": "https://vspicer.com/",
+ "tokens": {
+  "title": "Receptor-Mediated Signaling and Inhibitor Dynamics",
+  "body": "rgb(248, 250, 252)",
+  "cssVars": {
+   "--primary-color": "#1e3a8a",
+   "--primary-hover": "#1d4ed8",
+   "--bg-color": "#f8fafc",
+   "--card-bg": "#ffffff",
+   "--text-main": "#0f172a",
+   "--text-muted": "#64748b",
+   "--border-color": "#e2e8f0",
+   "--max-width": "1200px"
+  },
+  "textColors": [
+   [
+    "rgb(15, 23, 42)",
+    229
+   ],
+   [
+    "rgb(71, 85, 105)",
+    103
+   ],
+   [
+    "rgb(30, 58, 138)",
+    2
+   ],
+   [
+    "rgb(26, 60, 112)",
+    1
+   ],
+   [
+    "rgb(43, 162, 204)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgb(96, 165, 250)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    224
+   ],
+   [
+    "rgb(226, 232, 240)",
+    114
+   ],
+   [
+    "rgb(238, 242, 246)",
+    103
+   ],
+   [
+    "rgb(30, 58, 138)",
+    1
+   ],
+   [
+    "rgb(250, 250, 250)",
+    1
+   ],
+   [
+    "rgb(15, 23, 42)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "-apple-system 600",
+    217
+   ],
+   [
+    "-apple-system 500",
+    115
+   ],
+   [
+    "-apple-system 700",
+    3
+   ],
+   [
+    "-apple-system 800",
+    1
+   ],
+   [
+    "-apple-system 300",
+    1
+   ],
+   [
+    "Arial 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    114
+   ],
+   [
+    "15.2px",
+    110
+   ],
+   [
+    "12px",
+    103
+   ],
+   [
+    "13.6px",
+    5
+   ],
+   [
+    "28.8px",
+    2
+   ],
+   [
+    "24px",
+    2
+   ],
+   [
+    "13.3333px",
+    1
+   ],
+   [
+    "19.2px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    222
+   ],
+   [
+    "6px",
+    103
+   ],
+   [
+    "4px 0px 0px 4px",
+    1
+   ],
+   [
+    "0px 4px 4px 0px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Receptor-Mediated Signaling and Inhibitor Dynamics",
+  "lang": "en",
+  "description": "",
+  "h1": [],
+  "nav": [
+   "vspicer\n.com",
+   "Home",
+   "About Us",
+   "Research Area",
+   "Archives",
+   "Author",
+   "Contact Us",
+   "Resources"
+  ]
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 7945,
+ "mobilePageHeight": 30085,
+ "mobileOverflowX": false
+}

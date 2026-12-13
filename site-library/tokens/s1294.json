@@ -1,0 +1,207 @@
+{
+ "id": "s1294",
+ "url": "https://appandflow.com",
+ "capturedAt": "2026-12-11T05:57:08.834Z",
+ "finalUrl": "https://appandflow.com/",
+ "tokens": {
+  "title": "App&Flow: Agentic and Design Engineering",
+  "body": "rgb(240, 240, 240)",
+  "cssVars": {
+   "--color-bg-primary": "#f0f0f0",
+   "--color-bg-primary-rgb": "240,240,240",
+   "--color-bg-secondary": "#ffffff",
+   "--color-bg-menu": "#ffffff7e",
+   "--color-footer-bg": "#f0f0f080",
+   "--color-text-primary": "#121212",
+   "--color-text-secondary": "#828282",
+   "--color-border": "#1212120f",
+   "--color-brand-primary": "#3891ffff",
+   "--color-brand-primary-transparent": "#3892ff22",
+   "--color-brand-primary-blur-filter": "#e438ffb5"
+  },
+  "textColors": [
+   [
+    "rgb(130, 130, 130)",
+    75
+   ],
+   [
+    "rgb(18, 18, 18)",
+    50
+   ],
+   [
+    "rgb(56, 145, 255)",
+    6
+   ],
+   [
+    "rgb(240, 240, 240)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    11
+   ],
+   [
+    "rgba(18, 18, 18, 0.06)",
+    10
+   ],
+   [
+    "rgb(240, 240, 240)",
+    6
+   ],
+   [
+    "rgb(18, 18, 18)",
+    6
+   ],
+   [
+    "rgb(56, 145, 255)",
+    6
+   ],
+   [
+    "rgba(56, 146, 255, 0.133)",
+    2
+   ],
+   [
+    "rgba(240, 240, 240, 0.5)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.494)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 500",
+    80
+   ],
+   [
+    "DM Mono 500",
+    15
+   ],
+   [
+    "Inter 600",
+    12
+   ],
+   [
+    "Maru 600",
+    9
+   ],
+   [
+    "Maru 500",
+    7
+   ],
+   [
+    "Inter 700",
+    6
+   ],
+   [
+    "Maru 700",
+    2
+   ],
+   [
+    "Maru 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    66
+   ],
+   [
+    "16px",
+    25
+   ],
+   [
+    "10px",
+    21
+   ],
+   [
+    "24px",
+    8
+   ],
+   [
+    "20px",
+    7
+   ],
+   [
+    "32px",
+    6
+   ]
+  ],
+  "radii": [
+   [
+    "40px",
+    36
+   ],
+   [
+    "8px",
+    14
+   ],
+   [
+    "18px",
+    12
+   ],
+   [
+    "24px",
+    5
+   ],
+   [
+    "26px",
+    5
+   ],
+   [
+    "16px",
+    3
+   ],
+   [
+    "99px",
+    3
+   ],
+   [
+    "6px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(18, 18, 18, 0.06) 0px 4px 12px 0px",
+    1
+   ],
+   [
+    "rgba(56, 146, 255, 0.133) 0px 0px 2.03882px 2.03882px inset",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.15) 0px 4px 16px -4px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "App&Flow: Agentic and Design Engineering",
+  "lang": "en",
+  "description": "App&Flow is a Montréal agentic and design engineering house. We partner with the world's leading brands to build and maintain their flagship apps.",
+  "h1": [
+   "Savoir-faire,\nat Machine Speed."
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Inter 100 900",
+  "DM Mono 500",
+  "maru normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 35,
+  "canvas": 4,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 6980,
+ "mobilePageHeight": 7223,
+ "mobileOverflowX": false
+}

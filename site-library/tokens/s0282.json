@@ -1,0 +1,163 @@
+{
+ "id": "s0282",
+ "url": "https://www.belenjones.com",
+ "capturedAt": "2026-12-11T05:32:47.548Z",
+ "finalUrl": "https://www.belenjones.com/",
+ "tokens": {
+  "title": "Belen Jones",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgba(0, 0, 0, 0)",
+    43
+   ],
+   [
+    "rgb(0, 0, 0)",
+    13
+   ],
+   [
+    "rgb(255, 255, 255)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(212, 193, 232)",
+    5
+   ],
+   [
+    "rgb(255, 242, 0)",
+    5
+   ],
+   [
+    "rgb(116, 114, 114)",
+    5
+   ],
+   [
+    "rgb(151, 168, 217)",
+    5
+   ],
+   [
+    "rgb(232, 185, 199)",
+    5
+   ],
+   [
+    "rgb(222, 196, 175)",
+    5
+   ],
+   [
+    "rgb(184, 212, 217)",
+    4
+   ],
+   [
+    "rgb(166, 172, 161)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "Monument Extended Ultrabold 400",
+    44
+   ],
+   [
+    "Monument Extended Regular 400",
+    8
+   ],
+   [
+    "Robotomono Regular 400",
+    7
+   ],
+   [
+    "Times New Roman 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "109.333px",
+    44
+   ],
+   [
+    "11.2px",
+    6
+   ],
+   [
+    "16px",
+    4
+   ],
+   [
+    "8.8px",
+    3
+   ],
+   [
+    "10.4px",
+    2
+   ],
+   [
+    "8px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "999px",
+    4
+   ],
+   [
+    "20px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.18) 0px 4px 12px 0px",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0.12) 0px 8px 48px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://www.belenjones.com/fonts/robotomono-regular.woff2",
+   "https://www.belenjones.com/fonts/MonumentExtended-Regular.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Belen Jones",
+  "lang": "en",
+  "description": "Belen Jones is a Berlin-based creative developer with nearly a decade building bespoke digital work — Three.js, WebGL, animation and interaction for brands like Bvlgari, GANT and ASAP Rocky.",
+  "h1": [],
+  "nav": [
+   "SENSE",
+   "ASAP ROCKY",
+   "BVLGARI",
+   "M.A.C",
+   "GANT",
+   "TRIDENT",
+   "DIGITAL STUDIO",
+   "NOT IN MIAMI",
+   "GEMINI",
+   "KSAWERY",
+   "PANDA EXPRESS",
+   "SENSE",
+   "ASAP ROCKY",
+   "BVLGARI"
+  ]
+ },
+ "fontsLoaded": [
+  "Monument Extended Regular 400",
+  "Monument Extended Ultrabold 800",
+  "Robotomono Regular 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 14770,
+ "mobileOverflowX": false
+}

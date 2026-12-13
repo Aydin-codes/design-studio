@@ -1,0 +1,109 @@
+{
+ "id": "s0423",
+ "url": "http://jontydavies.com",
+ "capturedAt": "2026-12-11T05:36:26.936Z",
+ "finalUrl": "https://jontydavies.com/",
+ "tokens": {
+  "title": "Jonty Davies",
+  "body": "rgb(252, 252, 252)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(17, 17, 17)",
+    68
+   ],
+   [
+    "rgb(249, 249, 249)",
+    11
+   ],
+   [
+    "rgb(119, 119, 119)",
+    9
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgb(102, 102, 102)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(235, 235, 235)",
+    63
+   ],
+   [
+    "rgb(252, 252, 252)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.9)",
+    1
+   ],
+   [
+    "rgb(17, 17, 17)",
+    1
+   ],
+   [
+    "rgba(30, 30, 30, 0.75)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "-apple-system 400",
+    72
+   ],
+   [
+    "-apple-system 600",
+    18
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18px",
+    71
+   ],
+   [
+    "13px",
+    19
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(150, 150, 150, 0.2) 0px 0px 40px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Jonty Davies",
+  "lang": "",
+  "description": "Jonty Davies is Photographer and Director based between London and New York working across multi platform projects within the fashion, beauty, celebrity and advertising industries. ",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,204 @@
+{
+ "id": "s0601",
+ "url": "https://non-linear.studio",
+ "capturedAt": "2026-12-11T05:40:12.141Z",
+ "finalUrl": "https://non-linear.studio/",
+ "tokens": {
+  "title": "Non-Linear Studio — Design Studio Building Tomorrow’s Brands.™",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {
+   "--cc-font-family": "-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\"",
+   "--cc-modal-border-radius": ".5rem",
+   "--cc-btn-border-radius": ".4rem",
+   "--cc-modal-transition-duration": ".25s",
+   "--cc-link-color": "var(--cc-btn-primary-bg)",
+   "--cc-modal-margin": "1rem",
+   "--cc-z-index": "2147483647",
+   "--cc-bg": "#fff",
+   "--cc-primary-color": "#2c2f31",
+   "--cc-secondary-color": "#5e6266",
+   "--cc-btn-primary-bg": "#30363c",
+   "--cc-btn-primary-color": "#fff",
+   "--cc-btn-primary-border-color": "var(--cc-btn-primary-bg)",
+   "--cc-btn-primary-hover-bg": "#000",
+   "--cc-btn-primary-hover-color": "#fff",
+   "--cc-btn-primary-hover-border-color": "var(--cc-btn-primary-hover-bg)",
+   "--cc-btn-secondary-bg": "#eaeff2",
+   "--cc-btn-secondary-color": "var(--cc-primary-color)",
+   "--cc-btn-secondary-border-color": "var(--cc-btn-secondary-bg)",
+   "--cc-btn-secondary-hover-bg": "#d4dae0",
+   "--cc-btn-secondary-hover-color": "#000",
+   "--cc-btn-secondary-hover-border-color": "#d4dae0",
+   "--cc-separator-border-color": "#f0f4f7",
+   "--cc-toggle-on-bg": "var(--cc-btn-primary-bg)",
+   "--cc-toggle-off-bg": "#667481",
+   "--cc-toggle-on-knob-bg": "#fff",
+   "--cc-toggle-off-knob-bg": "var(--cc-toggle-on-knob-bg)",
+   "--cc-toggle-enabled-icon-color": "var(--cc-bg)",
+   "--cc-toggle-disabled-icon-color": "var(--cc-bg)",
+   "--cc-toggle-readonly-bg": "#d5dee2",
+   "--cc-toggle-readonly-knob-bg": "#fff",
+   "--cc-toggle-readonly-knob-icon-color": "var(--cc-toggle-readonly-bg)",
+   "--cc-section-category-border": "var(--cc-cookie-category-block-bg)",
+   "--cc-cookie-category-block-bg": "#f0f4f7",
+   "--cc-cookie-category-block-border": "#f0f4f7",
+   "--cc-cookie-category-block-hover-bg": "#e9eff4",
+   "--cc-cookie-category-block-hover-border": "#e9eff4",
+   "--cc-cookie-category-expanded-block-bg": "transparent",
+   "--cc-cookie-category-expanded-block-hover-bg": "#dee4e9",
+   "--cc-overlay-bg": "rgba(0,0,0,.65)",
+   "--cc-webkit-scrollbar-bg": "var(--cc-section-category-border)",
+   "--cc-webkit-scrollbar-hover-bg": "var(--cc-btn-primary-hover-bg)",
+   "--cc-footer-bg": "var(--cc-btn-secondary-bg)",
+   "--cc-footer-color": "var(--cc-secondary-color)",
+   "--cc-footer-border-color": "#e4eaed",
+   "--cc-pm-toggle-border-radius": "4em"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    218
+   ],
+   [
+    "rgb(226, 226, 226)",
+    170
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgba(255, 0, 0, 0.5)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(226, 226, 226)",
+    38
+   ],
+   [
+    "rgb(109, 88, 255)",
+    10
+   ],
+   [
+    "rgb(201, 201, 201)",
+    8
+   ],
+   [
+    "rgb(0, 0, 0)",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0.2)",
+    2
+   ],
+   [
+    "rgb(204, 204, 204)",
+    1
+   ],
+   [
+    "rgb(26, 26, 26)",
+    1
+   ],
+   [
+    "rgb(248, 244, 235)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "NonSans 500",
+    284
+   ],
+   [
+    "NonSans 400",
+    102
+   ],
+   [
+    "PPEditorialNew 400",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "24px",
+    272
+   ],
+   [
+    "48px",
+    94
+   ],
+   [
+    "12px",
+    13
+   ],
+   [
+    "80px",
+    7
+   ],
+   [
+    "144px",
+    3
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    2
+   ],
+   [
+    "50%",
+    1
+   ],
+   [
+    "20px 20px 0px 0px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Non-Linear Studio — Design Studio Building Tomorrow’s Brands.™",
+  "lang": "en",
+  "description": "Independent creative studio crafting digital experiences connecting design and technology, with offices in New York City, the Wasatch Mountains of Utah and the Baltic Sea in Tallinn.",
+  "h1": [
+   "NLS IS AN INDEPENDENT STUDIO CRAFTING DIGITAL EXPERIENCES CONNECTING BRAND, DESIGN, AND TECHNOLOGY."
+  ],
+  "nav": [
+   "Work",
+   "Studio",
+   "Services",
+   "Contact",
+   "Archive",
+   "Work",
+   "Studio",
+   "Services",
+   "Contact",
+   "Archive",
+   "Home",
+   "Work",
+   "Studio",
+   "Services"
+  ]
+ },
+ "fontsLoaded": [
+  "NonSans 500",
+  "NonSans 400",
+  "PPEditorialNew 300"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 2,
+  "video": 2,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 6613,
+ "mobileOverflowX": false
+}

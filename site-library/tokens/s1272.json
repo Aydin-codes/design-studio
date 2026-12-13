@@ -1,0 +1,289 @@
+{
+ "id": "s1272",
+ "url": "https://ohhmydesign.com",
+ "capturedAt": "2026-12-11T05:56:37.769Z",
+ "finalUrl": "https://www.ohhmydesign.com/",
+ "tokens": {
+  "title": "OhhMyDesign | Design & Development Studio for Brands That Convert",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--canvas": "#AFD8F0",
+   "--frame": "#FFFFFF",
+   "--ink": "#14202B",
+   "--ink-soft": "#4A6173",
+   "--ink-faint": "#8AA6B8",
+   "--brand": "#F0531C",
+   "--brand-deep": "#D2410E",
+   "--tool": "#0D99FF",
+   "--blue": "var(--tool)",
+   "--faint": "var(--ink-faint)",
+   "--grid": "#EFEEE9",
+   "--line": "#14202b12",
+   "--line-2": "#14202b22",
+   "--soft": "#F1F6FA",
+   "--sh": "0 20px 50px -32px rgba(20,19,16,.32)",
+   "--mono": "'Space Mono',ui-monospace,monospace",
+   "--display": "'Host Grotesk',sans-serif",
+   "--body": "'Instrument Sans',system-ui,sans-serif",
+   "--hand": "'Shantell Sans',cursive",
+   "--omFace": "url(\"data:image/svg+xml,%3Csvg%20width%3D%2232%22%20height%3D%2232%22%20viewBox%3D%220%200%2032%2032%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Cmask%20id%3D%22mask0_807_41%22%20style%3D%22mask-type%3Aluminance%22%20maskUnits%3D%22userSpaceOnUse%22%20x%3D%220%22%20y%3D%220%22%20width%3D%2232%22%20height%3D%2232%22%3E%0A%3Cpath%20d%3D%22M31.9164%204.94356L5.01674%200L0%2026.5073L26.8996%2031.4509L31.9164%204.94356Z%22%20fill%3D%22white%22%2F%3E%0A%3C%2Fmask%3E%0A%3Cg%20mask%3D%22url%28%23mask0_807_41%29%22%3E%0A%3Cpath%20d%3D%22M26.8981%2017.7281C25.6118%2024.5247%2019.2161%2027.764%2013.3826%2026.692C7.54911%2025.6199%203.47731%2021.8333%204.76362%2015.0366C6.05002%208.24001%2011.8283%203.59382%2017.6616%204.66587C23.495%205.73792%2028.1844%2010.9314%2026.8981%2017.7281Z%22%20fill%3D%22white%22%20stroke%3D%22black%22%20stroke-width%3D%220.795669%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%0A%3Cpath%20d%3D%22M14.99%208.19639C14.0166%2010.8481%2011.0259%2012.6787%209.34145%2012.1123C7.65698%2011.5458%207.30681%209.2616%207.9748%206.90721C8.64278%204.55282%2010.7564%202.93081%2012.6924%203.28663C14.6285%203.64245%2015.9611%205.55056%2014.99%208.19639Z%22%20fill%3D%22white%22%20stroke%3D%22black%22%20stroke-width%3D%220.795669%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%0A%3Cpath%20d%3D%22M15.7032%207.75663C15.5127%2010.8652%2017.4861%2013.3271%2019.512%2013.4142C21.5378%2013.5011%2023.6763%2011.5604%2023.6042%208.88217C23.5348%206.30849%2022.5153%204.89836%2020.3637%204.17349C18.3136%203.48287%2015.8932%204.65495%2015.7032%207.75663Z%22%20fill%3D%22white%22%20stroke%3D%22black%22%20stroke-width%3D%220.795669%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%0A%3Cpath%20d%3D%22M19.5217%2021.2808C18.9343%2025.1212%2016.7396%2026.1341%2013.4693%2025.5331C8.88263%2024.6901%207.08546%2022.9436%207.67301%2019.1032C8.26047%2015.2629%2010.7211%2012.5106%2013.9913%2013.1116C17.2616%2013.7126%2020.1092%2017.4405%2019.5217%2021.2808Z%22%20fill%3D%22black%22%2F%3E%0A%3Cpath%20d%3D%22M19.1543%208.95577C19.1437%209.0132%2019.1213%209.0679%2019.0882%209.11679C19.0551%209.16558%2019.0119%209.20762%2018.9612%209.24037C18.9104%209.27321%2018.8531%209.29611%2018.7926%209.30774C18.7321%209.31947%2018.6695%209.31966%2018.6086%209.30849C18.5475%209.29723%2018.4892%209.27481%2018.437%209.24243C18.3849%209.21006%2018.3399%209.1683%2018.3045%209.1197C18.2692%209.07119%2018.2443%209.01657%2018.2313%208.95924C18.2182%208.90191%2018.2172%208.84289%2018.2286%208.78565C18.239%208.72822%2018.2615%208.67352%2018.2946%208.62463C18.3277%208.57574%2018.3709%208.5338%2018.4216%208.50096C18.4724%208.46821%2018.5296%208.44531%2018.5901%208.43368C18.6507%208.42195%2018.7132%208.42176%2018.7742%208.43293C18.8353%208.44419%2018.8935%208.46661%2018.9457%208.49899C18.9979%208.53136%2019.0429%208.57302%2019.0783%208.62163C19.1135%208.67023%2019.1385%208.72475%2019.1515%208.78208C19.1646%208.83942%2019.1655%208.89844%2019.1543%208.95577Z%22%20stroke%3D%22black%22%20stroke-width%3D%220.795669%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%0A%3Cpath%20d%3D%22M12.7184%207.93541C12.708%207.99284%2012.6855%208.04755%2012.6523%208.09643C12.6192%208.14523%2012.576%208.18726%2012.5253%208.22001C12.4746%208.25285%2012.4174%208.27575%2012.3569%208.28739C12.2963%208.29911%2012.2338%208.2993%2012.1727%208.28814C12.1117%208.27688%2012.0535%208.25445%2012.0013%208.22208C11.9491%208.18961%2011.904%208.14795%2011.8687%208.09934C11.8334%208.05083%2011.8085%207.99622%2011.7954%207.93889C11.7824%207.88155%2011.7815%207.82253%2011.7927%207.76529C11.8032%207.70787%2011.8256%207.65316%2011.8588%207.60427C11.8919%207.55539%2011.935%207.51344%2011.9858%207.4806C12.0365%207.44785%2012.0938%207.42496%2012.1543%207.41332C12.2148%207.40159%2012.2774%207.40141%2012.3384%207.41257C12.3994%207.42383%2012.4577%207.44626%2012.5099%207.47863C12.5621%207.511%2012.6071%207.55267%2012.6424%207.60127C12.6778%207.64988%2012.7026%207.7044%2012.7157%207.76173C12.7287%207.81906%2012.7297%207.87808%2012.7184%207.93541Z%22%20stroke%3D%22black%22%20stroke-width%3D%220.795669%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%0A%3C%2Fg%3E%0A%3C%2Fsvg%3E%0A\")"
+  },
+  "textColors": [
+   [
+    "rgb(20, 32, 43)",
+    254
+   ],
+   [
+    "rgb(74, 97, 115)",
+    132
+   ],
+   [
+    "rgb(240, 83, 28)",
+    105
+   ],
+   [
+    "rgb(255, 255, 255)",
+    93
+   ],
+   [
+    "rgb(138, 166, 184)",
+    41
+   ],
+   [
+    "rgba(255, 255, 255, 0.82)",
+    14
+   ],
+   [
+    "rgba(0, 0, 0, 0)",
+    7
+   ],
+   [
+    "rgba(255, 255, 255, 0.72)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    199
+   ],
+   [
+    "rgb(13, 153, 255)",
+    47
+   ],
+   [
+    "rgba(20, 32, 43, 0.043)",
+    47
+   ],
+   [
+    "rgb(240, 83, 28)",
+    39
+   ],
+   [
+    "rgb(14, 22, 32)",
+    39
+   ],
+   [
+    "rgb(238, 241, 245)",
+    23
+   ],
+   [
+    "rgba(255, 255, 255, 0.42)",
+    20
+   ],
+   [
+    "rgba(255, 255, 255, 0.16)",
+    18
+   ]
+  ],
+  "fonts": [
+   [
+    "Host Grotesk 700",
+    218
+   ],
+   [
+    "Space Mono 700",
+    174
+   ],
+   [
+    "Instrument Sans 500",
+    79
+   ],
+   [
+    "Instrument Sans 700",
+    52
+   ],
+   [
+    "Instrument Sans 400",
+    50
+   ],
+   [
+    "Host Grotesk 800",
+    48
+   ],
+   [
+    "Space Mono 400",
+    32
+   ],
+   [
+    "Instrument Sans 600",
+    30
+   ]
+  ],
+  "fontSizes": [
+   [
+    "62px",
+    113
+   ],
+   [
+    "11px",
+    69
+   ],
+   [
+    "14px",
+    68
+   ],
+   [
+    "15px",
+    67
+   ],
+   [
+    "9px",
+    62
+   ],
+   [
+    "44px",
+    35
+   ],
+   [
+    "10px",
+    31
+   ],
+   [
+    "70px",
+    31
+   ],
+   [
+    "12px",
+    22
+   ],
+   [
+    "10.5px",
+    20
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    163
+   ],
+   [
+    "50%",
+    101
+   ],
+   [
+    "20px",
+    80
+   ],
+   [
+    "10px",
+    30
+   ],
+   [
+    "14px",
+    28
+   ],
+   [
+    "9px",
+    21
+   ],
+   [
+    "5px 5px 5px 1px",
+    19
+   ],
+   [
+    "999px",
+    18
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(20, 32, 43, 0.3) 0px 26px 48px -30px",
+    17
+   ],
+   [
+    "rgb(240, 83, 28) 0px 12px 26px -12px",
+    6
+   ],
+   [
+    "rgba(20, 19, 16, 0.32) 0px 20px 50px -32px",
+    6
+   ],
+   [
+    "rgba(13, 153, 255, 0.7) 0px -6px 16px -8px",
+    6
+   ],
+   [
+    "rgba(20, 19, 16, 0.2) 0px 8px 20px -12px",
+    6
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Urbanist:wght@100..900&family=Hanken+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Shantell+Sans:wght@500;600&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,100..900,0..100,0..1;1,9..144,100..900,0..100,0..1&display=swap",
+   "https://api.fontshare.com/",
+   "https://fonts.googleapis.com/css2?family=Anton&display=swap",
+   "https://api.fontshare.com/v2/css?f[]=clash-display@600,700&display=swap",
+   "https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800;900&display=swap",
+   "https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&display=swap",
+   "https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap",
+   "https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@300;400;500;600;700;800&display=swap",
+   "https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "OhhMyDesign | Design & Development Studio for Brands That Convert",
+  "lang": "en",
+  "description": "OhhMyDesign is a design and development studio building bold brands, websites, and products that are impossible to ignore. Available for projects worldwide.",
+  "h1": [
+   "IMPOSSIBLETO IGNORE ."
+  ],
+  "nav": [
+   "Home",
+   "About",
+   "Services",
+   "Work",
+   "Reviews",
+   "Pricing",
+   "Free trial",
+   "Contact",
+   "Book a call",
+   "See the work"
+  ]
+ },
+ "fontsLoaded": [
+  "Space Mono 400",
+  "Space Mono 700",
+  "Anton 400",
+  "Host Grotesk 500",
+  "Host Grotesk 600",
+  "Host Grotesk 700",
+  "Host Grotesk 800",
+  "Instrument Sans 400 italic",
+  "Instrument Sans 500 italic",
+  "Instrument Sans 400",
+  "Instrument Sans 500",
+  "Instrument Sans 600",
+  "Instrument Sans 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 49,
+  "canvas": 3,
+  "video": 7,
+  "libs": []
+ },
+ "pageHeight": 16303,
+ "mobilePageHeight": 16898,
+ "mobileOverflowX": false
+}

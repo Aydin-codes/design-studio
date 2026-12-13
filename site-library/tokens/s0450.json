@@ -1,0 +1,80 @@
+{
+ "id": "s0450",
+ "url": "https://joosthuver.com",
+ "capturedAt": "2026-12-11T05:37:03.694Z",
+ "finalUrl": "https://joosthuver.com/",
+ "tokens": {
+  "title": "Joost Huver — Design Direction",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {
+   "--following-width": "-400px",
+   "--following-animation-duration": "450ms"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    56
+   ],
+   [
+    "rgba(255, 255, 255, 0.4)",
+    5
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(0, 0, 0, 0.004)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Neue Haas Grotesk 400",
+    61
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12.96px",
+    59
+   ],
+   [
+    "14.256px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "100%",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.1) 0px 0px 0px 0px",
+    103
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Joost Huver — Design Direction",
+  "lang": "en",
+  "description": "Cargo",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Icons normal",
+  "Icons 400",
+  "Neue Haas Grotesk normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 37129,
+ "mobilePageHeight": 13441,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,259 @@
+{
+ "id": "s1164",
+ "url": "https://beautyqueenhk.com",
+ "capturedAt": "2026-12-11T05:53:26.344Z",
+ "finalUrl": "https://beautyqueenhk.com/",
+ "tokens": {
+  "title": "BEAUTY QUEEN | Official Online Store",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--announcement-height": "0px",
+   "--header-height": "0px",
+   "--breadcrumbs-height": "0px",
+   "--spaced-section": "5rem",
+   "--color-shadow": "var(--color-foreground)",
+   "--border-radius-media": "0px",
+   "--font-body-family": "Helvetica, Arial, sans-serif",
+   "--font-body-style": "normal",
+   "--font-body-weight": "400",
+   "--font-body-scale": "1.1",
+   "--font-body-second-scale": "1.1",
+   "--font-body-line-height": "1.1",
+   "--font-heading-family": "Helvetica, Arial, sans-serif",
+   "--font-heading-style": "normal",
+   "--font-heading-weight": "700",
+   "--font-heading-letter-spacing": "0.1em",
+   "--font-heading-line-height": "1.1",
+   "--font-subtitle-family": "Helvetica, Arial, sans-serif",
+   "--font-subtitle-style": "normal",
+   "--font-subtitle-weight": "400",
+   "--font-subtitle-text-transform": "uppercase",
+   "--font-subtitle-scale": "1.22",
+   "--font-heading-h1-scale": "1.0",
+   "--font-heading-h2-scale": "1.0",
+   "--font-heading-h3-scale": "1.0",
+   "--font-heading-card-family": "Helvetica, Arial, sans-serif",
+   "--font-heading-card-style": "normal",
+   "--font-heading-card-weight": "400",
+   "--font-text-card-family": "Helvetica, Arial, sans-serif",
+   "--font-text-card-style": "normal",
+   "--font-text-card-weight": "400",
+   "--font-heading-card-letter-spacing": "0em",
+   "--font-heading-card-scale": "1.08",
+   "--font-text-card-scale": "1.4",
+   "--font-button-scale": "1.22",
+   "--font-button-family": "Helvetica, Arial, sans-serif",
+   "--font-button-style": "normal",
+   "--font-button-weight": "400",
+   "--font-button-text-transform": "uppercase",
+   "--font-button-letter-spacing": "0em",
+   "--font-subtitle-letter-spacing": "0em",
+   "--font-header-menu-family": "Helvetica, Arial, sans-serif",
+   "--font-header-menu-style": "normal",
+   "--font-header-menu-weight": "400",
+   "--font-header-menu-scale": "1.22",
+   "--font-header-menu-letter-spacing": "0.1em",
+   "--font-header-menu-text-transform": "uppercase",
+   "--font-footer-menu-family": "Helvetica, Arial, sans-serif",
+   "--font-footer-menu-style": "normal",
+   "--font-footer-menu-weight": "400",
+   "--font-footer-menu-scale": "1.22",
+   "--font-footer-menu-letter-spacing": "0.1em",
+   "--font-footer-menu-text-transform": "uppercase",
+   "--font-popups-heading-family": "Helvetica, Arial, sans-serif",
+   "--font-popups-heading-style": "normal",
+   "--font-popups-heading-weight": "700",
+   "--font-popups-text-family": "Helvetica, Arial, sans-serif",
+   "--font-popups-text-style": "normal",
+   "--font-popups-text-weight": "400",
+   "--font-popup-heading-scale": "1.23",
+   "--font-popup-desc-scale": "1.0",
+   "--font-popup-text-scale": "1.0",
+   "--font-notification-heading-scale": "1.0",
+   "--font-notification-text-scale": "1.0",
+   "--border-radius-button": "2px",
+   "--payment-terms-background-color": "",
+   "--color-card-price-new": "29, 29, 28",
+   "--color-card-price-old": "140, 140, 140",
+   "--color-badge-sale-background": "255, 255, 255",
+   "--color-badge-sale-text": "107, 107, 107",
+   "--color-badge-soldout-background": "0, 0, 0",
+   "--color-badge-soldout-text": "144, 144, 144",
+   "--color-badge-custom-background": "255, 255, 255",
+   "--color-badge-custom-text": "144, 144, 144",
+   "--color-product-card-slider-control": "0, 0, 0",
+   "--swiper-theme-color": "#007aff",
+   "--swiper-navigation-size": "44px",
+   "--color-error": "204, 44, 41",
+   "--color-error-border": "199, 38, 27",
+   "--color-error-background": "255, 245, 245",
+   "--duration-short": "100ms",
+   "--duration-default": "300ms",
+   "--duration-long": "500ms",
+   "--duration-xl": "600ms",
+   "--ann-height": "0px",
+   "--countdown-bar-height": "0px",
+   "--countdown-height": "0px",
+   "--modal-transition": "all 600ms ease",
+   "--alpha-link": "0.5",
+   "--alpha-button-background": "1",
+   "--alpha-button-border": "1",
+   "--color-placeholder-input": "0, 0, 0",
+   "--alpha-placeholder-input": "0.5",
+   "--swiper-pagination-bullet-width": "6px",
+   "--swiper-pagination-bullet-height": "6px"
+  },
+  "textColors": [
+   [
+    "rgb(29, 32, 37)",
+    157
+   ],
+   [
+    "rgb(255, 255, 255)",
+    26
+   ],
+   [
+    "rgb(29, 29, 28)",
+    20
+   ],
+   [
+    "rgb(140, 140, 140)",
+    12
+   ],
+   [
+    "rgb(26, 25, 25)",
+    3
+   ],
+   [
+    "rgba(29, 32, 37, 0.7)",
+    2
+   ],
+   [
+    "rgb(118, 117, 117)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    19
+   ],
+   [
+    "rgb(0, 0, 0)",
+    5
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    4
+   ],
+   [
+    "rgb(17, 17, 17)",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.6)",
+    3
+   ],
+   [
+    "rgba(29, 32, 37, 0.05)",
+    2
+   ],
+   [
+    "rgb(26, 25, 25)",
+    1
+   ],
+   [
+    "rgba(240, 240, 240, 0.3)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Helvetica 400",
+    206
+   ],
+   [
+    "Helvetica 700",
+    15
+   ]
+  ],
+  "fontSizes": [
+   [
+    "11px",
+    102
+   ],
+   [
+    "10.98px",
+    70
+   ],
+   [
+    "12.96px",
+    24
+   ],
+   [
+    "14px",
+    8
+   ],
+   [
+    "15px",
+    8
+   ],
+   [
+    "17px",
+    7
+   ],
+   [
+    "13px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    19
+   ],
+   [
+    "50%",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "BEAUTY QUEEN | Official Online Store",
+  "lang": "en",
+  "description": "Explore the latest collections, news and events. Shop the skincare, hair, supplements and fragrance collections on the Official Beauty Queen online...",
+  "h1": [],
+  "nav": [
+   "HIGHLIGHTS",
+   "SHOP",
+   "NEW ARRIVALS",
+   "BESTSELLERS",
+   "GIFTS",
+   "SKINCARE",
+   "View All Skincare",
+   "Cleansers",
+   "Eye Care",
+   "Face Serums",
+   "Face Creams",
+   "Sun Protection",
+   "Face Masks",
+   "Discover the Selection"
+  ]
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 3,
+  "canvas": 0,
+  "video": 0,
+  "libs": [
+   "gsap",
+   "ScrollTrigger",
+   "Swiper"
+  ]
+ },
+ "pageHeight": 5338,
+ "mobilePageHeight": 5368,
+ "mobileOverflowX": false
+}

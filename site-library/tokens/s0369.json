@@ -1,0 +1,86 @@
+{
+ "id": "s0369",
+ "url": "https://www.snogproductions.com",
+ "capturedAt": "2026-12-11T05:35:13.559Z",
+ "finalUrl": "https://www.snogproductions.com/",
+ "tokens": {
+  "title": "Snog Productions",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--red-flash": "#ee242f",
+   "--white": "white",
+   "--crimson": "#df2836",
+   "--black": "black",
+   "--crimson2": "#e1242f"
+  },
+  "textColors": [
+   [
+    "rgb(238, 36, 47)",
+    18
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(238, 36, 47)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Gt zirkon 400",
+    10
+   ],
+   [
+    "Druk 400",
+    8
+   ]
+  ],
+  "fontSizes": [
+   [
+    "172.8px",
+    8
+   ],
+   [
+    "79.2px",
+    5
+   ],
+   [
+    "14px",
+    3
+   ],
+   [
+    "20px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "200px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Snog Productions",
+  "lang": "",
+  "description": "",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Gt zirkon 400",
+  "Druk 700",
+  "Druk 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 7210,
+ "mobileOverflowX": false
+}

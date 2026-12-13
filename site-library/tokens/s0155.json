@@ -1,0 +1,238 @@
+{
+ "id": "s0155",
+ "url": "https://reframeit.figma.site",
+ "capturedAt": "2026-12-11T05:28:55.107Z",
+ "finalUrl": "https://reframeit.figma.site/",
+ "tokens": {
+  "title": "Reframe",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--font-size": "16px",
+   "--background": "#fff",
+   "--foreground": "oklch(14.5% 0 0)",
+   "--card": "#fff",
+   "--card-foreground": "oklch(14.5% 0 0)",
+   "--popover": "oklch(100% 0 0)",
+   "--popover-foreground": "oklch(14.5% 0 0)",
+   "--primary": "#030213",
+   "--primary-foreground": "oklch(100% 0 0)",
+   "--secondary": "oklch(95% .0058 264.53)",
+   "--secondary-foreground": "#030213",
+   "--muted": "#ececf0",
+   "--muted-foreground": "#717182",
+   "--accent": "#e9ebef",
+   "--accent-foreground": "#030213",
+   "--destructive": "#d4183d",
+   "--destructive-foreground": "#fff",
+   "--border": "#0000001a",
+   "--input": "transparent",
+   "--input-background": "#f3f3f5",
+   "--switch-background": "#cbced4",
+   "--font-weight-medium": "500",
+   "--font-weight-normal": "400",
+   "--ring": "oklch(70.8% 0 0)",
+   "--chart-1": "oklch(64.6% .222 41.116)",
+   "--chart-2": "oklch(60% .118 184.704)",
+   "--chart-3": "oklch(39.8% .07 227.392)",
+   "--chart-4": "oklch(82.8% .189 84.429)",
+   "--chart-5": "oklch(76.9% .188 70.08)",
+   "--radius": ".625rem",
+   "--sidebar": "oklch(98.5% 0 0)",
+   "--sidebar-foreground": "oklch(14.5% 0 0)",
+   "--sidebar-primary": "#030213",
+   "--sidebar-primary-foreground": "oklch(98.5% 0 0)",
+   "--sidebar-accent": "oklch(97% 0 0)",
+   "--sidebar-accent-foreground": "oklch(20.5% 0 0)",
+   "--sidebar-border": "oklch(92.2% 0 0)",
+   "--sidebar-ring": "oklch(70.8% 0 0)"
+  },
+  "textColors": [
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.4)",
+    21
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.25)",
+    13
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.35)",
+    7
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.2)",
+    7
+   ],
+   [
+    "rgb(255, 255, 255)",
+    6
+   ],
+   [
+    "rgb(30, 30, 30)",
+    2
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.1)",
+    1
+   ],
+   [
+    "oklch(0.145 0 0)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(255, 255, 255, 0.06)",
+    10
+   ],
+   [
+    "rgb(255, 255, 255)",
+    7
+   ],
+   [
+    "rgba(13, 13, 13, 0.8)",
+    2
+   ],
+   [
+    "rgb(30, 30, 30)",
+    2
+   ],
+   [
+    "rgb(13, 13, 13)",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.12)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.35)",
+    1
+   ],
+   [
+    "rgb(26, 26, 46)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 400",
+    35
+   ],
+   [
+    "Inter 700",
+    12
+   ],
+   [
+    "Inter 600",
+    10
+   ],
+   [
+    "ui-sans-serif 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "10px",
+    20
+   ],
+   [
+    "12px",
+    19
+   ],
+   [
+    "11px",
+    10
+   ],
+   [
+    "56px",
+    4
+   ],
+   [
+    "9px",
+    2
+   ],
+   [
+    "17px",
+    1
+   ],
+   [
+    "13px",
+    1
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "10px",
+    39
+   ],
+   [
+    "14px",
+    17
+   ],
+   [
+    "4px",
+    10
+   ],
+   [
+    "7px",
+    4
+   ],
+   [
+    "3.35544e+07px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.15) 0px 4px 4px 0px, rgba(255, 255, 255, 0.1) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0.1) 0px 1px 0px 0px",
+    12
+   ],
+   [
+    "rgba(0, 0, 0, 0.3) 0px -1px 0px 0px inset, rgba(255, 255, 255, 0.06) 0px 1px 0px 0px inset",
+    10
+   ],
+   [
+    "rgba(0, 0, 0, 0.3) 0px 4px 4px 0px, rgba(0, 0, 0, 0.15) 0px 1px 0px 0px, rgba(255, 255, 255, 0.06) 0px 1px 0px 0px inset",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.15) 0px 2px 12px 0px, rgba(255, 255, 255, 0.1) 0px 0px 0px 1px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.2) 0px 8px 16px 0px, rgba(0, 0, 0, 0.35) 0px 40px 80px 0px",
+    2
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Reframe",
+  "lang": "en",
+  "description": "Easily upload and reframe images for social media with customizable sizes, colors, and effects, perfect for artists and creators looking to showcase their work.",
+  "h1": [
+   "Don'tbeplain.Reframe."
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Inter 400",
+  "Inter 600",
+  "Inter 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 2,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

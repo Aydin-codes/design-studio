@@ -1,0 +1,79 @@
+{
+ "id": "s0179",
+ "url": "https://cursouls.xyz",
+ "capturedAt": "2026-12-11T05:29:48.320Z",
+ "finalUrl": "https://cursouls.xyz/",
+ "tokens": {
+  "title": "Cursouls",
+  "body": "rgb(253, 246, 227)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(15, 14, 10)",
+    5
+   ],
+   [
+    "lab(3.96999 -0.118576 1.82338 / 0.6)",
+    4
+   ],
+   [
+    "rgb(253, 246, 227)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(15, 14, 10)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Pix32 400",
+    10
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    7
+   ],
+   [
+    "36px",
+    1
+   ],
+   [
+    "16px",
+    1
+   ],
+   [
+    "14px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Cursouls",
+  "lang": "en",
+  "description": "Turn your Cursor AI agents into tiny pixel characters who live in a cozy café, reacting, assisting, and keeping you company while you work.",
+  "h1": [
+   "Cursouls"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Pix32 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,201 @@
+{
+ "id": "s0480",
+ "url": "https://www.nicolasbussiere.com",
+ "capturedAt": "2026-12-11T05:37:46.613Z",
+ "finalUrl": "https://www.nicolasbussiere.com/",
+ "tokens": {
+  "title": "Nicolas Bussière — Multidisciplinary Designer",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--color-text": "#111213",
+   "--color-text-fixed": "#111213",
+   "--color-text-muted": "#888",
+   "--color-text-inverse": "#fff",
+   "--color-text-contrast": "#111213",
+   "--color-border": "#111213",
+   "--color-border-inverse": "#fff",
+   "--color-background": "#f3f3f3",
+   "--color-background-contrast": "#111213",
+   "--color-background-neutral": "#fff",
+   "--color-background-dark": "#000",
+   "--color-background-light": "#f9f9f9",
+   "--color-background-inverse": "#fff",
+   "--color-background-accent": "#ff5aeb",
+   "--color-ui": "#111213",
+   "--color-ui-alpha": "#11121326",
+   "--color-ui-inverse": "#fff",
+   "--color-ui-inverse-alpha": "#fff3",
+   "--spacing-01": ".25rem",
+   "--spacing-02": ".5rem",
+   "--spacing-03": ".75rem",
+   "--spacing-04": "1rem",
+   "--spacing-05": "1rem",
+   "--spacing-06": "1.5rem",
+   "--spacing-07": "2rem",
+   "--spacing-08": "3rem",
+   "--spacing-09": "4rem",
+   "--spacing-10": "4rem",
+   "--spacing-11": "6rem",
+   "--grid-max-width": "120rem",
+   "--grid-gutter": "3.125vw",
+   "--grid-gutter-external": "3.125vw",
+   "--z-index-header": "10",
+   "--ratio-portrait": ".8",
+   "--ratio-portrait-high": ".5",
+   "--ratio-landscape": "1.6",
+   "--ratio-landscape-alt": "1.64",
+   "--ratio-full": "2",
+   "--ratio-square": "1",
+   "--ratio-logo": "2",
+   "--height-header": "3.5rem",
+   "--transition-img": ".5s ease"
+  },
+  "textColors": [
+   [
+    "rgb(17, 18, 19)",
+    77
+   ],
+   [
+    "rgb(255, 255, 255)",
+    56
+   ],
+   [
+    "rgb(136, 136, 136)",
+    8
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(17, 18, 19)",
+    6
+   ],
+   [
+    "",
+    5
+   ],
+   [
+    "rgb(188, 188, 188)",
+    3
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(255, 90, 235)",
+    1
+   ],
+   [
+    "rgb(66, 66, 66)",
+    1
+   ],
+   [
+    "rgb(60, 60, 60)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Favorit 400",
+    86
+   ],
+   [
+    "ArizonaFlare 400",
+    48
+   ],
+   [
+    "Times New Roman 400",
+    7
+   ]
+  ],
+  "fontSizes": [
+   [
+    "20px",
+    42
+   ],
+   [
+    "16px",
+    42
+   ],
+   [
+    "32px",
+    15
+   ],
+   [
+    "48px",
+    15
+   ],
+   [
+    "288px",
+    15
+   ],
+   [
+    "24px",
+    9
+   ],
+   [
+    "108px",
+    2
+   ],
+   [
+    "40px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    5
+   ],
+   [
+    "",
+    5
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    5
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Nicolas Bussière — Multidisciplinary Designer",
+  "lang": "en",
+  "description": "For more than 12 years, I have been designing and shaping digital products for exceptional people and brands. ",
+  "h1": [
+   "MULTI¬\nDISCIPLINARY\nDESIGNER"
+  ],
+  "nav": [
+   "HOMEPAGE",
+   "Contact",
+   "WORK",
+   "INDEX",
+   "NOTES",
+   "SERVICES",
+   "PROFILE",
+   "LAB",
+   "CONTACT",
+   "Instagram",
+   "LinkedIn"
+  ]
+ },
+ "fontsLoaded": [
+  "ArizonaFlare 300 400",
+  "Favorit 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 5,
+  "libs": []
+ },
+ "pageHeight": 14531,
+ "mobilePageHeight": 11191,
+ "mobileOverflowX": false
+}

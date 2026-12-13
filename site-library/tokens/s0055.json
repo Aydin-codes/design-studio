@@ -1,0 +1,123 @@
+{
+ "id": "s0055",
+ "url": "https://www.newcoin.org",
+ "capturedAt": "2026-12-11T05:26:01.568Z",
+ "finalUrl": "https://www.newcoin.org/",
+ "tokens": {
+  "title": "Newcoin | Newcoin",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--grid-unit": "32px",
+   "--minor-grid-size": "16px",
+   "--major-grid-size": "80px",
+   "--grid-color-major": "#FFE0E0",
+   "--grid-color-minor": "#FFF0F0",
+   "--text-color": "#000000",
+   "--bg-color": "#FFFFFF",
+   "--font-huge": "5.4rem",
+   "--font-big": "2.88rem",
+   "--font-medium": "1.89rem",
+   "--font-small": "1.53rem",
+   "--font-tiny": "1.125rem",
+   "--line-height-tight": "1.05",
+   "--line-height-normal": "1.35",
+   "--line-height-relaxed": "1.5",
+   "--font-weight-light": "300",
+   "--font-weight-regular": "400",
+   "--breakpoint-mobile": "768px",
+   "--breakpoint-tablet": "1200px",
+   "--breakpoint-desktop": "1400px",
+   "--breakpoint-large": "2048px",
+   "--easing-luxury": "cubic-bezier(0.22, 1, 0.36, 1)",
+   "--easing-heavy": "cubic-bezier(0.25, 1, 0.5, 1)"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    45
+   ],
+   [
+    "rgb(255, 255, 255)",
+    40
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Newfoundation Whyte 300",
+    63
+   ],
+   [
+    "Newfoundation Whyte 400",
+    22
+   ]
+  ],
+  "fontSizes": [
+   [
+    "17.136px",
+    39
+   ],
+   [
+    "21.168px",
+    37
+   ],
+   [
+    "12.6px",
+    6
+   ],
+   [
+    "32.256px",
+    2
+   ],
+   [
+    "60.48px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Newcoin | Newcoin",
+  "lang": "en",
+  "description": "Newcoin is the coordination layer for networked artificial general intelligence. A peer-to-peer protocol enabling AI agents to exchange learning signals, evaluate performance, and accumulate trust.",
+  "h1": [
+   "Newcoin"
+  ],
+  "nav": [
+   "Vision",
+   "'G' Consensus",
+   "Evolutionary Search",
+   "Open Learning",
+   "Mine Newcoin",
+   "Ecosystem",
+   "Research"
+  ]
+ },
+ "fontsLoaded": [
+  "Newfoundation Whyte 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": [
+   "gsap",
+   "Lenis",
+   "ScrollTrigger"
+  ]
+ },
+ "pageHeight": 3919,
+ "mobilePageHeight": 6264,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,519 @@
+{
+ "id": "s0697",
+ "url": "http://gartenrast.at",
+ "capturedAt": "2026-12-11T05:42:16.858Z",
+ "finalUrl": "https://www.gartenrast.at/",
+ "tokens": {
+  "title": "Gartenrast - Der Backhendlwirt in Radenthein",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--Disco": "#881F4F",
+   "--Black": "#000000",
+   "--GrayNurse": "#E9EDE9",
+   "--White": "#FFFFFF",
+   "--ast-post-nav-space": "0",
+   "--ast-container-default-xlg-padding": "6.67em",
+   "--ast-container-default-lg-padding": "5.67em",
+   "--ast-container-default-slg-padding": "4.34em",
+   "--ast-container-default-md-padding": "3.34em",
+   "--ast-container-default-sm-padding": "6.67em",
+   "--ast-container-default-xs-padding": "2.4em",
+   "--ast-container-default-xxs-padding": "1.4em",
+   "--ast-code-block-background": "#EEEEEE",
+   "--ast-comment-inputs-background": "#FAFAFA",
+   "--ast-normal-container-width": "1200px",
+   "--ast-narrow-container-width": "750px",
+   "--ast-blog-title-font-weight": "normal",
+   "--ast-blog-meta-weight": "inherit",
+   "--ast-global-color-primary": "var(--ast-global-color-5)",
+   "--ast-global-color-secondary": "var(--ast-global-color-4)",
+   "--ast-global-color-alternate-background": "var(--ast-global-color-7)",
+   "--ast-global-color-subtle-background": "var(--ast-global-color-6)",
+   "--ast-bg-style-guide": "var( --ast-global-color-secondary,var(--ast-global-color-5) )",
+   "--ast-shadow-style-guide": "0px 0px 4px 0 #00000057",
+   "--ast-global-dark-bg-style": "#fff",
+   "--ast-global-dark-lfs": "#fbfbfb",
+   "--ast-widget-bg-color": "#fafafa",
+   "--ast-wc-container-head-bg-color": "#fbfbfb",
+   "--ast-title-layout-bg": "#eeeeee",
+   "--ast-search-border-color": "#e7e7e7",
+   "--ast-lifter-hover-bg": "#e6e6e6",
+   "--ast-gallery-block-color": "#000",
+   "--srfm-color-input-label": "var(--ast-global-color-2)",
+   "--ast-global-color-0": "#881f4f",
+   "--ast-global-color-1": "#3a3a3a",
+   "--ast-global-color-2": "#3a3a3a",
+   "--ast-global-color-3": "#4B4F58",
+   "--ast-global-color-4": "#F5F5F5",
+   "--ast-global-color-5": "#FFFFFF",
+   "--ast-global-color-6": "#F2F5F7",
+   "--ast-global-color-7": "#424242",
+   "--ast-global-color-8": "#000000",
+   "--ast-border-color": "#dddddd",
+   "--brlbs-tw-border-spacing-x": "0",
+   "--brlbs-tw-border-spacing-y": "0",
+   "--brlbs-tw-translate-x": "0",
+   "--brlbs-tw-translate-y": "0",
+   "--brlbs-tw-rotate": "0",
+   "--brlbs-tw-skew-x": "0",
+   "--brlbs-tw-skew-y": "0",
+   "--brlbs-tw-scale-x": "1",
+   "--brlbs-tw-scale-y": "1",
+   "--brlbs-tw-pan-x": "",
+   "--brlbs-tw-pan-y": "",
+   "--brlbs-tw-pinch-zoom": "",
+   "--brlbs-tw-scroll-snap-strictness": "proximity",
+   "--brlbs-tw-gradient-from-position": "",
+   "--brlbs-tw-gradient-via-position": "",
+   "--brlbs-tw-gradient-to-position": "",
+   "--brlbs-tw-ordinal": "",
+   "--brlbs-tw-slashed-zero": "",
+   "--brlbs-tw-numeric-figure": "",
+   "--brlbs-tw-numeric-spacing": "",
+   "--brlbs-tw-numeric-fraction": "",
+   "--brlbs-tw-ring-inset": "",
+   "--brlbs-tw-ring-offset-width": "0px",
+   "--brlbs-tw-ring-offset-color": "#fff",
+   "--brlbs-tw-ring-color": "rgba(59,130,246,.5)",
+   "--brlbs-tw-ring-offset-shadow": "0 0 #0000",
+   "--brlbs-tw-ring-shadow": "0 0 #0000",
+   "--brlbs-tw-shadow": "0 0 #0000",
+   "--brlbs-tw-shadow-colored": "0 0 #0000",
+   "--brlbs-tw-blur": "",
+   "--brlbs-tw-brightness": "",
+   "--brlbs-tw-contrast": "",
+   "--brlbs-tw-grayscale": "",
+   "--brlbs-tw-hue-rotate": "",
+   "--brlbs-tw-invert": "",
+   "--brlbs-tw-saturate": "",
+   "--brlbs-tw-sepia": "",
+   "--brlbs-tw-drop-shadow": "",
+   "--brlbs-tw-backdrop-blur": "",
+   "--brlbs-tw-backdrop-brightness": "",
+   "--brlbs-tw-backdrop-contrast": "",
+   "--brlbs-tw-backdrop-grayscale": "",
+   "--brlbs-tw-backdrop-hue-rotate": "",
+   "--brlbs-tw-backdrop-invert": "",
+   "--brlbs-tw-backdrop-opacity": "",
+   "--brlbs-tw-backdrop-saturate": "",
+   "--brlbs-tw-backdrop-sepia": "",
+   "--brlbs-tw-contain-size": "",
+   "--brlbs-tw-contain-layout": "",
+   "--brlbs-tw-contain-paint": "",
+   "--brlbs-tw-contain-style": "",
+   "--content-blocker-background-color": "#000",
+   "--content-blocker-button-color": "#0063e3",
+   "--content-blocker-button-color-hover": "#1a66ff",
+   "--content-blocker-button-text-color": "#fff",
+   "--content-blocker-button-text-color-hover": "#fff",
+   "--content-blocker-font-family": "inherit",
+   "--content-blocker-link-color": "#2277ff",
+   "--content-blocker-link-color-hover": "#1a66ff",
+   "--content-blocker-separator-color": "#2277ff",
+   "--content-blocker-text-color": "#fff",
+   "--content-blocker-border-radius-top-left": "4px",
+   "--content-blocker-border-radius-top-right": "4px",
+   "--content-blocker-border-radius-bottom-left": "4px",
+   "--content-blocker-border-radius-bottom-right": "4px",
+   "--content-blocker-button-border-radius-top-left": "4px",
+   "--content-blocker-button-border-radius-top-right": "4px",
+   "--content-blocker-button-border-radius-bottom-left": "4px",
+   "--content-blocker-button-border-radius-bottom-right": "4px",
+   "--content-blocker-font-size": "14px",
+   "--content-blocker-separator-width": "1px",
+   "--content-blocker-background-opacity": "0.8",
+   "--content-blocker-background": "rgba(0, 0, 0 ,0.8)",
+   "--dialog-animation-delay": "2s",
+   "--dialog-animation-duration": "1s",
+   "--dialog-backdrop-background-color": "#000",
+   "--dialog-background-color": "#fff",
+   "--dialog-button-accept-all-color": "#881f4f",
+   "--dialog-button-accept-all-color-hover": "#881f4f",
+   "--dialog-button-accept-all-text-color": "#fff",
+   "--dialog-button-accept-all-text-color-hover": "#fff",
+   "--dialog-button-accept-only-essential-color": "#000",
+   "--dialog-button-accept-only-essential-color-hover": "#262626",
+   "--dialog-button-accept-only-essential-text-color": "#fff",
+   "--dialog-button-accept-only-essential-text-color-hover": "#fff",
+   "--dialog-button-close-color": "#000",
+   "--dialog-button-close-color-hover": "#262626",
+   "--dialog-button-close-text-color": "#fff",
+   "--dialog-button-close-text-color-hover": "#fff",
+   "--dialog-button-preferences-color": "#000",
+   "--dialog-button-preferences-color-hover": "#262626",
+   "--dialog-button-preferences-text-color": "#fff",
+   "--dialog-button-preferences-text-color-hover": "#fff",
+   "--dialog-button-save-consent-color": "#000",
+   "--dialog-button-save-consent-color-hover": "#262626",
+   "--dialog-button-save-consent-text-color": "#fff",
+   "--dialog-button-save-consent-text-color-hover": "#fff",
+   "--dialog-button-selection-color": "#000",
+   "--dialog-button-selection-color-hover": "#262626",
+   "--dialog-button-selection-text-color": "#fff",
+   "--dialog-button-selection-text-color-hover": "#fff",
+   "--dialog-checkbox-background-color-active": "#881f4f",
+   "--dialog-checkbox-background-color-disabled": "#e6e6e6",
+   "--dialog-checkbox-background-color-inactive": "#fff",
+   "--dialog-checkbox-border-color-active": "#881f4f",
+   "--dialog-checkbox-border-color-disabled": "#e6e6e6",
+   "--dialog-checkbox-border-color-inactive": "#a72828",
+   "--dialog-checkbox-check-mark-color-active": "#fff",
+   "--dialog-checkbox-check-mark-color-disabled": "#999",
+   "--dialog-card-background-color": "#f7f7f7",
+   "--dialog-card-control-element-color": "#881f4f",
+   "--dialog-card-control-element-color-hover": "#881f4f",
+   "--dialog-card-separator-color": "#881f4f",
+   "--dialog-card-text-color": "#555",
+   "--dialog-control-element-color": "#0063e3",
+   "--dialog-control-element-color-hover": "#0063e3",
+   "--dialog-footer-background-color": "#fff",
+   "--dialog-footer-text-color": "#555",
+   "--dialog-link-primary-color": "#881f4f",
+   "--dialog-link-primary-color-hover": "#881f4f",
+   "--dialog-link-secondary-color": "#555",
+   "--dialog-link-secondary-color-hover": "#262626",
+   "--dialog-list-item-background-color-even": "#f7f7f7",
+   "--dialog-list-item-background-color-odd": "#f7f7f7",
+   "--dialog-list-item-text-color-even": "#555",
+   "--dialog-list-item-text-color-odd": "#555",
+   "--dialog-list-item-control-element-color": "#881f4f",
+   "--dialog-list-item-control-element-color-hover": "#881f4f",
+   "--dialog-list-item-control-element-separator-color": "#262626",
+   "--dialog-list-item-separator-color": "#881f4f",
+   "--dialog-search-bar-input-background-color": "#fff",
+   "--dialog-search-bar-input-border-color-default": "#881f4f",
+   "--dialog-search-bar-input-border-color-focus": "#881f4f",
+   "--dialog-search-bar-input-text-color": "#555",
+   "--dialog-separator-color": "#881f4f",
+   "--dialog-switch-button-background-color-active": "#0063e3",
+   "--dialog-switch-button-background-color-inactive": "#bdc1c8",
+   "--dialog-switch-button-color-active": "#fff",
+   "--dialog-switch-button-color-inactive": "#fff",
+   "--dialog-tab-bar-tab-background-color-active": "#881f4f",
+   "--dialog-tab-bar-tab-background-color-inactive": "#fff",
+   "--dialog-tab-bar-tab-border-color-bottom-active": "#881f4f",
+   "--dialog-tab-bar-tab-border-color-bottom-inactive": "#881f4f",
+   "--dialog-tab-bar-tab-border-color-left-active": "#881f4f",
+   "--dialog-tab-bar-tab-border-color-left-inactive": "#fff",
+   "--dialog-tab-bar-tab-border-color-right-active": "#881f4f",
+   "--dialog-tab-bar-tab-border-color-right-inactive": "#fff",
+   "--dialog-tab-bar-tab-border-color-top-active": "#881f4f",
+   "--dialog-tab-bar-tab-border-color-top-inactive": "#fff",
+   "--dialog-tab-bar-tab-text-color-active": "#fff",
+   "--dialog-tab-bar-tab-text-color-inactive": "#555",
+   "--dialog-table-row-background-color-even": "#fff",
+   "--dialog-table-row-background-color-odd": "#fff",
+   "--dialog-table-row-text-color-even": "#555",
+   "--dialog-table-row-text-color-odd": "#555",
+   "--dialog-table-row-border-color": "#eee",
+   "--dialog-text-color": "#555",
+   "--dialog-font-family": "inherit",
+   "--dialog-border-radius-bottom-left": "4px",
+   "--dialog-border-radius-bottom-right": "4px",
+   "--dialog-border-radius-top-left": "4px",
+   "--dialog-border-radius-top-right": "4px",
+   "--dialog-button-border-radius-bottom-left": "4px",
+   "--dialog-button-border-radius-bottom-right": "4px",
+   "--dialog-button-border-radius-top-left": "4px",
+   "--dialog-button-border-radius-top-right": "4px",
+   "--dialog-card-border-radius-bottom-left": "0px",
+   "--dialog-card-border-radius-bottom-right": "0px",
+   "--dialog-card-border-radius-top-left": "0px",
+   "--dialog-card-border-radius-top-right": "0px",
+   "--dialog-card-list-padding-medium-screen-bottom": "24px",
+   "--dialog-card-list-padding-medium-screen-left": "24px",
+   "--dialog-card-list-padding-medium-screen-right": "24px",
+   "--dialog-card-list-padding-medium-screen-top": "0px",
+   "--dialog-card-list-padding-small-screen-bottom": "16px",
+   "--dialog-card-list-padding-small-screen-left": "16px",
+   "--dialog-card-list-padding-small-screen-right": "16px",
+   "--dialog-card-list-padding-small-screen-top": "0px",
+   "--dialog-checkbox-border-radius-bottom-left": "4px",
+   "--dialog-checkbox-border-radius-bottom-right": "4px",
+   "--dialog-checkbox-border-radius-top-left": "4px",
+   "--dialog-checkbox-border-radius-top-right": "4px",
+   "--dialog-font-size": "14px",
+   "--dialog-list-border-radius-bottom-left": "0px",
+   "--dialog-list-border-radius-bottom-right": "0px",
+   "--dialog-list-border-radius-top-left": "0px",
+   "--dialog-list-border-radius-top-right": "0px",
+   "--dialog-list-item-separator-width": "1px",
+   "--dialog-list-padding-medium-screen-bottom": "12px",
+   "--dialog-list-padding-medium-screen-left": "12px",
+   "--dialog-list-padding-medium-screen-right": "12px",
+   "--dialog-list-padding-medium-screen-top": "12px",
+   "--dialog-list-padding-small-screen-bottom": "8px",
+   "--dialog-list-padding-small-screen-left": "8px",
+   "--dialog-list-padding-small-screen-right": "8px",
+   "--dialog-list-padding-small-screen-top": "8px",
+   "--dialog-search-bar-input-border-radius-bottom-left": "4px",
+   "--dialog-search-bar-input-border-radius-bottom-right": "4px",
+   "--dialog-search-bar-input-border-radius-top-left": "4px",
+   "--dialog-search-bar-input-border-radius-top-right": "4px",
+   "--dialog-search-bar-input-border-width-bottom": "1px",
+   "--dialog-search-bar-input-border-width-left": "1px",
+   "--dialog-search-bar-input-border-width-right": "1px",
+   "--dialog-search-bar-input-border-width-top": "1px",
+   "--dialog-tab-bar-tab-border-width-bottom-active": "2px",
+   "--dialog-tab-bar-tab-border-width-left-active": "0px",
+   "--dialog-tab-bar-tab-border-width-right-active": "0px",
+   "--dialog-tab-bar-tab-border-width-top-active": "0px",
+   "--dialog-tab-bar-tab-border-width-bottom-inactive": "2px",
+   "--dialog-tab-bar-tab-border-width-left-inactive": "0px",
+   "--dialog-tab-bar-tab-border-width-right-inactive": "0px",
+   "--dialog-tab-bar-tab-border-width-top-inactive": "0px",
+   "--dialog-tab-bar-tab-border-radius-bottom-left-active": "0px",
+   "--dialog-tab-bar-tab-border-radius-bottom-right-active": "0px",
+   "--dialog-tab-bar-tab-border-radius-top-left-active": "4px",
+   "--dialog-tab-bar-tab-border-radius-top-right-active": "4px",
+   "--dialog-tab-bar-tab-border-radius-bottom-left-inactive": "0px",
+   "--dialog-tab-bar-tab-border-radius-bottom-right-inactive": "0px",
+   "--dialog-tab-bar-tab-border-radius-top-left-inactive": "4px",
+   "--dialog-tab-bar-tab-border-radius-top-right-inactive": "4px",
+   "--dialog-table-border-radius-bottom-left": "0px",
+   "--dialog-table-border-radius-bottom-right": "0px",
+   "--dialog-table-border-radius-top-left": "0px",
+   "--dialog-table-border-radius-top-right": "0px",
+   "--dialog-table-cell-padding-bottom": "8px",
+   "--dialog-table-cell-padding-left": "8px",
+   "--dialog-table-cell-padding-right": "8px",
+   "--dialog-table-cell-padding-top": "8px",
+   "--dialog-backdrop-background-opacity": "0.8",
+   "--widget-background-color": "#fafafa",
+   "--widget-color": "#555",
+   "--widget-position": "bottom-left",
+   "--widget-border-radius-bottom-left": "28px",
+   "--widget-border-radius-bottom-right": "28px",
+   "--widget-border-radius-top-left": "28px",
+   "--widget-border-radius-top-right": "28px",
+   "--widget-background-opacity": "0.85"
+  },
+  "textColors": [
+   [
+    "rgb(136, 31, 79)",
+    63
+   ],
+   [
+    "rgb(0, 0, 0)",
+    29
+   ],
+   [
+    "rgb(85, 85, 85)",
+    17
+   ],
+   [
+    "rgb(255, 255, 255)",
+    15
+   ],
+   [
+    "rgb(29, 29, 35)",
+    1
+   ],
+   [
+    "rgb(34, 119, 255)",
+    1
+   ],
+   [
+    "rgb(51, 51, 51)",
+    1
+   ],
+   [
+    "rgb(0, 120, 168)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    14
+   ],
+   [
+    "rgb(136, 31, 79)",
+    8
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    6
+   ],
+   [
+    "rgba(255, 0, 0, 0)",
+    5
+   ],
+   [
+    "rgba(255, 255, 255, 0.9)",
+    4
+   ],
+   [
+    "rgb(0, 0, 0)",
+    3
+   ],
+   [
+    "rgba(219, 148, 35, 0)",
+    1
+   ],
+   [
+    "rgb(0, 99, 227)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Poppins 400",
+    47
+   ],
+   [
+    "Poppins 700",
+    40
+   ],
+   [
+    "Scala Bold 400",
+    31
+   ],
+   [
+    "Poppins 600",
+    7
+   ],
+   [
+    "Lucida Console 700",
+    2
+   ],
+   [
+    "Helvetica Neue 400",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15px",
+    35
+   ],
+   [
+    "14px",
+    22
+   ],
+   [
+    "16px",
+    19
+   ],
+   [
+    "22px",
+    19
+   ],
+   [
+    "12.25px",
+    15
+   ],
+   [
+    "45px",
+    10
+   ],
+   [
+    "25px",
+    2
+   ],
+   [
+    "18px",
+    2
+   ],
+   [
+    "11.25px",
+    2
+   ],
+   [
+    "13px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    11
+   ],
+   [
+    "50%",
+    8
+   ],
+   [
+    "100%",
+    8
+   ],
+   [
+    "3.75px",
+    3
+   ],
+   [
+    "2px",
+    1
+   ],
+   [
+    "2px 2px 0px 0px",
+    1
+   ],
+   [
+    "0px 0px 2px 2px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 2px inset",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 0px 0px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.25) 0px 25px 50px -12px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://www.gartenrast.at/wp-content/astra-local-fonts/poppins/pxiEyp8kv8JHgFVrJJfecg.woff2",
+   "https://www.gartenrast.at/wp-content/plugins/bb-plugin/fonts/fontawesome/7.3.1/webfonts/fa-solid-900.woff2",
+   "https://www.gartenrast.at/wp-content/plugins/bb-plugin/fonts/fontawesome/7.3.1/webfonts/fa-regular-400.woff2",
+   "https://www.gartenrast.at/wp-content/plugins/bb-plugin/fonts/fontawesome/7.3.1/webfonts/fa-brands-400.woff2",
+   "https://www.gartenrast.at/wp-content/astra-local-fonts/astra-local-fonts.css",
+   "https://www.gartenrast.at/wp-content/plugins/bb-plugin/fonts/fontawesome/7.3.1/css/all.min.css"
+  ]
+ },
+ "meta": {
+  "title": "Gartenrast - Der Backhendlwirt in Radenthein",
+  "lang": "de",
+  "description": "Inmitten der Kärntner Nockberge, unweit des Millstätter Sees gibt’s im Restaurant Gartenrast die wohl besten Backhendl der Welt.",
+  "h1": [],
+  "nav": [
+   "Speisen",
+   "Zum Mitnehmen",
+   "Wir & die Region",
+   "Gutscheine",
+   "Kontakt & Anfahrt",
+   "Speisen",
+   "Zum Mitnehmen",
+   "Wir & die Region",
+   "Reservieren",
+   "Kontakt & Anfahrt",
+   "Online Reservieren",
+   "+43 4246 2017",
+   "+43 4246 2017",
+   "Speisen"
+  ]
+ },
+ "fontsLoaded": [
+  "Scala Bold 700",
+  "Astra normal",
+  "Poppins 400",
+  "Font Awesome 7 Brands 400",
+  "Font Awesome 7 Free 900",
+  "revicons normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 6,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 10851,
+ "mobilePageHeight": 11366,
+ "mobileOverflowX": false
+}

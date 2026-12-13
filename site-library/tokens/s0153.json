@@ -1,0 +1,163 @@
+{
+ "id": "s0153",
+ "url": "https://www.matwidget.com",
+ "capturedAt": "2026-12-11T05:28:52.997Z",
+ "finalUrl": "https://www.matwidget.com/",
+ "tokens": {
+  "title": "Mat: Photo Widget Maker | Cutout collage widgets for iPhone",
+  "body": "rgb(244, 241, 232)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 51, 42)",
+    18
+   ],
+   [
+    "rgba(0, 51, 42, 0.58)",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(244, 241, 232)",
+    2
+   ],
+   [
+    "rgb(189, 177, 143)",
+    1
+   ],
+   [
+    "rgb(102, 96, 78)",
+    1
+   ],
+   [
+    "rgba(0, 51, 42, 0.7)",
+    1
+   ],
+   [
+    "rgba(0, 51, 42, 0.36)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(1, 140, 112)",
+    2
+   ],
+   [
+    "rgb(244, 241, 232)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Nunito 800",
+    13
+   ],
+   [
+    "Nunito 700",
+    4
+   ],
+   [
+    "Nunito 500",
+    4
+   ],
+   [
+    "Writer 500",
+    4
+   ],
+   [
+    "Nunito 400",
+    3
+   ],
+   [
+    "Momo Signature 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    12
+   ],
+   [
+    "24px",
+    9
+   ],
+   [
+    "86px",
+    7
+   ],
+   [
+    "18px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    3
+   ],
+   [
+    "11px",
+    3
+   ],
+   [
+    "2000px",
+    3
+   ],
+   [
+    "5px",
+    2
+   ],
+   [
+    "4px",
+    2
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.22) 0px 0.622418px 0.622418px -0.75px, rgba(0, 0, 0, 0.21) 0px 1.69501px 1.69501px -1.5px, rgba(0, 0, 0, 0.2) 0px 3.72162px 3.72162px -2.25px, rgba(0, 0, 0, 0.17) 0px 8.26116px 8.26116px -3px, rgba(0, 0, 0, 0.08) 0px 21px 21px -3.75px",
+    2
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.gstatic.com/"
+  ]
+ },
+ "meta": {
+  "title": "Mat: Photo Widget Maker | Cutout collage widgets for iPhone",
+  "lang": "en-US",
+  "description": "Turn your favorite moments into cutouts, arrange them on a collage, and keep it as a widget on your iPhone home screen. Make one with a friend. No feed, no likes.",
+  "h1": [
+   "Live camera cutouts, collage widgets.",
+   "Live camera cutouts, collage widgets."
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Momo Signature 400",
+  "Nunito 700",
+  "Nunito 800",
+  "Nunito 400",
+  "Nunito 500 italic",
+  "Writer 500",
+  "Momo Signature Placeholder normal",
+  "Nunito Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 3,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 3362,
+ "mobilePageHeight": 2738,
+ "mobileOverflowX": false
+}

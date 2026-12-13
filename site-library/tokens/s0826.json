@@ -1,0 +1,270 @@
+{
+ "id": "s0826",
+ "url": "https://nomennescio.fi",
+ "capturedAt": "2026-12-11T05:45:26.448Z",
+ "finalUrl": "https://nomennescio.fi/",
+ "tokens": {
+  "title": "Nomen Nescio",
+  "body": "rgb(253, 253, 250)",
+  "cssVars": {
+   "--container-max-width": "100%",
+   "--container-xxs-max-width": "27.5rem",
+   "--container-xs-max-width": "42.5rem",
+   "--container-sm-max-width": "61.25rem",
+   "--container-md-max-width": "71.875rem",
+   "--container-lg-max-width": "78.75rem",
+   "--container-xl-max-width": "85rem",
+   "--container-gutter": "1rem",
+   "--section-vertical-spacing": "2.25rem",
+   "--section-vertical-spacing-tight": "2.5rem",
+   "--section-stack-gap": "1.75rem",
+   "--section-stack-gap-tight": "1.75rem",
+   "--form-gap": "1.25rem",
+   "--fieldset-gap": "1rem",
+   "--form-control-gap": "0.625rem",
+   "--checkbox-control-gap": "0.75rem",
+   "--input-padding-block": "0.65rem",
+   "--input-padding-inline": "0.8rem",
+   "--checkbox-size": "0.875rem",
+   "--sticky-area-height": "calc(var(--announcement-bar-is-sticky, 0) * var(--announcement-bar-height, 0px) + var(--header-is-sticky, 0) * var(--header-is-visible, 1) * var(--header-height, 0px))",
+   "--transform-logical-flip": "1",
+   "--transform-origin-start": "left",
+   "--transform-origin-end": "right",
+   "--heading-font-family": "\"NomenNesciopro\", sans-serif",
+   "--heading-font-weight": "400",
+   "--heading-font-style": "normal",
+   "--heading-text-transform": "normal",
+   "--heading-letter-spacing": "-0.02em",
+   "--text-font-family": "\"NomenNesciopro\", sans-serif",
+   "--text-font-weight": "400",
+   "--text-font-style": "normal",
+   "--text-letter-spacing": "-0.02em",
+   "--button-font": "var(--text-font-style) var(--text-font-weight) var(--text-sm) / 1.65 var(--text-font-family)",
+   "--button-text-transform": "normal",
+   "--button-letter-spacing": "0.0em",
+   "--text-heading-size-factor": "1.2",
+   "--text-h1": "max(0.75rem, clamp(1.375rem, 1.146341463414634rem + 0.975609756097561vw, 2rem) * var(--text-heading-size-factor))",
+   "--text-h2": "max(0.75rem, clamp(1.25rem, 1.0670731707317074rem + 0.7804878048780488vw, 1.75rem) * var(--text-heading-size-factor))",
+   "--text-h3": "max(0.75rem, clamp(1.125rem, 1.0335365853658536rem + 0.3902439024390244vw, 1.375rem) * var(--text-heading-size-factor))",
+   "--text-h4": "max(0.75rem, clamp(1rem, 0.9542682926829268rem + 0.1951219512195122vw, 1.125rem) * var(--text-heading-size-factor))",
+   "--text-h5": "max(0.70rem, calc(0.875rem * var(--text-heading-size-factor)))",
+   "--text-h6": "max(0.70rem, calc(0.75rem * var(--text-heading-size-factor)))",
+   "--text-xs": "0.875rem",
+   "--text-sm": "0.9375rem",
+   "--text-base": "1.0rem",
+   "--text-lg": "1.125rem",
+   "--text-xl": "1.25rem",
+   "--rounded-full": "9999px",
+   "--button-border-radius": "0.0rem",
+   "--input-border-radius": "0.0rem",
+   "--shadow-sm": "0 2px 8px rgb(0 0 0 / 0.05)",
+   "--shadow": "0 5px 15px rgb(0 0 0 / 0.05)",
+   "--shadow-md": "0 5px 30px rgb(0 0 0 / 0.05)",
+   "--shadow-block": "px px px rgb(var(--text-primary) / 0.0)",
+   "--product-card-text-transform": "inherit",
+   "--checkmark-svg-url": "url(//nomennescio.fi/cdn/shop/t/64/assets/checkmark.svg?v=98735309616063984021786435176)",
+   "--cursor-zoom-in-svg-url": "url(//nomennescio.fi/cdn/shop/t/64/assets/cursor-zoom-in.svg?v=62631197865211549721786435176)",
+   "--page-overlay": "0 0 0 / 0.4",
+   "--page-background": "",
+   "--on-sale-text": "43 43 46",
+   "--on-sale-badge-background": "43 43 46",
+   "--on-sale-badge-text": "255 255 255",
+   "--sold-out-badge-background": "253 253 250",
+   "--sold-out-badge-text": "0 0 0 / 0.65",
+   "--custom-badge-background": "253 253 250",
+   "--custom-badge-text": "0 0 0 / 0.65",
+   "--star-color": "43 43 46",
+   "--success-background": "212 227 203",
+   "--success-text": "48 122 7",
+   "--warning-background": "253 241 224",
+   "--warning-text": "237 138 0",
+   "--error-background": "243 204 204",
+   "--error-text": "203 43 43",
+   "--modal-scheme-background": "253 253 250",
+   "--modal-scheme-background-gradient": "",
+   "--modal-scheme-text-color": "43 43 46",
+   "--jdgm-primary-color": "#2B2B2E",
+   "--jdgm-secondary-color": "rgba(43,43,46,0.1)",
+   "--jdgm-star-color": "#2B2B2E",
+   "--jdgm-write-review-text-color": "white",
+   "--jdgm-write-review-bg-color": "#2B2B2E",
+   "--jdgm-paginate-color": "#2B2B2E",
+   "--jdgm-border-radius": "0",
+   "--jdgm-reviewer-name-color": "#2B2B2E",
+   "--announcement-bar-is-sticky": "0",
+   "--header-scroll-tracker-offset": "var(--announcement-bar-height)",
+   "--header-is-sticky": "1"
+  },
+  "textColors": [
+   [
+    "rgba(43, 43, 46, 0.65)",
+    711
+   ],
+   [
+    "rgb(43, 43, 46)",
+    67
+   ],
+   [
+    "rgb(253, 253, 250)",
+    46
+   ],
+   [
+    "rgb(190, 188, 180)",
+    3
+   ],
+   [
+    "rgb(255, 255, 255)",
+    3
+   ],
+   [
+    "rgba(43, 43, 46, 0.6)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgb(134, 134, 134)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(253, 253, 250)",
+    9
+   ],
+   [
+    "rgb(255, 255, 255)",
+    3
+   ],
+   [
+    "rgb(43, 43, 46)",
+    1
+   ],
+   [
+    "rgb(221, 221, 219)",
+    1
+   ],
+   [
+    "rgba(64, 64, 64, 0.97)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "NomenNesciopro 400",
+    827
+   ],
+   [
+    "Arial 700",
+    4
+   ],
+   [
+    "Arial 400",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "19px",
+    812
+   ],
+   [
+    "14px",
+    5
+   ],
+   [
+    "21.6px",
+    4
+   ],
+   [
+    "15px",
+    4
+   ],
+   [
+    "13px",
+    3
+   ],
+   [
+    "13.3333px",
+    1
+   ],
+   [
+    "16.8px",
+    1
+   ],
+   [
+    "53.76px",
+    1
+   ],
+   [
+    "12px",
+    1
+   ],
+   [
+    "10px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "9999px",
+    3
+   ],
+   [
+    "5px",
+    2
+   ],
+   [
+    "10px 10px 0px 0px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px -1px 0px 0px inset",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.shopifycdn.com/"
+  ]
+ },
+ "meta": {
+  "title": "Nomen Nescio",
+  "lang": "en",
+  "description": "Nomen Nescio is a Helsinki based design studio focused on minimalistic aesthetics and values.",
+  "h1": [
+   "Nomen Nescio"
+  ],
+  "nav": [
+   "Nomen Nescio",
+   "Shop",
+   "About",
+   "Journal",
+   "Search\nSearch",
+   "Cart\nCart (0)",
+   "Journal",
+   "All products",
+   "Denim",
+   "Down",
+   "Coats",
+   "Jackets",
+   "Knitwear",
+   "Tops"
+  ]
+ },
+ "fontsLoaded": [
+  "NomenNesciopro 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 2677,
+ "mobilePageHeight": 3357,
+ "mobileOverflowX": false
+}

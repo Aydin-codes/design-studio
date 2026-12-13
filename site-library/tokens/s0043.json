@@ -1,0 +1,207 @@
+{
+ "id": "s0043",
+ "url": "https://www.usevault.ai",
+ "capturedAt": "2026-12-11T05:25:25.083Z",
+ "finalUrl": "https://www.usevault.ai/",
+ "tokens": {
+  "title": "Vault AI | Cash Flow Management Software for Small and Medium Business",
+  "body": "rgb(3, 2, 11)",
+  "cssVars": {
+   "--font-outfit": "\"Outfit\", \"Outfit Fallback\"",
+   "--font-clash": "\"clashDisplay\", Clash Display Fallback, Arial, sans-serif",
+   "--font-geologica": "\"geologica\", Geologica Fallback, Arial, sans-serif",
+   "--font-unbounded": "\"unbounded\", Unbounded Fallback, Arial, sans-serif",
+   "--header-height": "calc(3.5rem + env(safe-area-inset-top))"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    80
+   ],
+   [
+    "oklab(0.999994 0.0000455677 0.0000200868 / 0.6)",
+    46
+   ],
+   [
+    "oklab(0.999994 0.0000455677 0.0000200868 / 0.8)",
+    9
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.5)",
+    8
+   ],
+   [
+    "rgb(9, 10, 17)",
+    4
+   ],
+   [
+    "rgb(191, 191, 191)",
+    2
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.2)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.05)",
+    20
+   ],
+   [
+    "rgb(255, 255, 255)",
+    7
+   ],
+   [
+    "rgb(5, 4, 12)",
+    4
+   ],
+   [
+    "rgba(255, 255, 255, 0.02)",
+    3
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.08)",
+    2
+   ],
+   [
+    "rgb(3, 2, 11)",
+    1
+   ],
+   [
+    "rgb(10, 55, 226)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Outfit 400",
+    64
+   ],
+   [
+    "clashDisplay 600",
+    53
+   ],
+   [
+    "Outfit 500",
+    29
+   ],
+   [
+    "Outfit 700",
+    3
+   ],
+   [
+    "Outfit 300",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    65
+   ],
+   [
+    "36px",
+    46
+   ],
+   [
+    "18px",
+    15
+   ],
+   [
+    "11px",
+    8
+   ],
+   [
+    "20px",
+    8
+   ],
+   [
+    "14px",
+    5
+   ],
+   [
+    "28px",
+    2
+   ],
+   [
+    "64px",
+    1
+   ],
+   [
+    "48px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    37
+   ],
+   [
+    "3.35544e+07px",
+    13
+   ],
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.12) 0px 0.5px 0.5px 0px inset, rgba(255, 255, 255, 0.1) 0px 1px 3px 0px inset, rgba(255, 255, 255, 0.04) 0px 2px 8px 0px inset, rgba(8, 1, 20, 0.03) 0px 0.5px 0.5px 0px, rgba(8, 1, 20, 0.03) 0px 1px 1px -0.5px, rgba(8, 1, 20, 0.03) 0px 2px 2px -1px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.06) 0px 1px 6px 0px, rgba(0, 0, 0, 0.16) 0px 2px 32px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://www.usevault.ai/fonts/92684e4acde7/outfit-latin.woff2",
+   "https://www.usevault.ai/fonts/e0ec5644c93b/ClashDisplay-Variable.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Vault AI | Cash Flow Management Software for Small and Medium Business",
+  "lang": "en",
+  "description": "Real-time P&L, cash flow and management accounts from all your bank accounts, currencies and crypto wallets — cut by project, client or business line.",
+  "h1": [
+   "Financial data shaped\naround your business"
+  ],
+  "nav": [
+   "Pricing",
+   "EN\nEnglish",
+   "UA\nУкраїнська",
+   "Log in",
+   "P&L",
+   "Cash flow",
+   "Payment calendar",
+   "Integrations",
+   "Dashboard builder",
+   "Multi-currency",
+   "Custom dimensions",
+   "Access control",
+   "Import and export",
+   "IT companies"
+  ]
+ },
+ "fontsLoaded": [
+  "Outfit 100 900",
+  "clashDisplay normal",
+  "Outfit Fallback normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 9,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 6262,
+ "mobilePageHeight": 8312,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,363 @@
+{
+ "id": "s0747",
+ "url": "https://www.graza.co",
+ "capturedAt": "2026-12-11T05:43:23.901Z",
+ "finalUrl": "https://www.graza.co/",
+ "tokens": {
+  "title": "GRAZA | High Quality Olive Oil | Graza",
+  "body": "rgb(246, 230, 217)",
+  "cssVars": {
+   "--font-heading": "\"ITC Garamond Condensed\",\"serif\"",
+   "--font-body": "\"GT Alpina Typewriter\",\"monospace\"",
+   "--font-tag": "\"Apercu\",\"sans-serif\"",
+   "--container-width": "clamp(0,100vw,1440px)",
+   "--column-count": "2",
+   "--gutter-count": "calc(var(--column-count) + 1)",
+   "--gutter": "20px",
+   "--column": "calc((1440px - var(--gutter)*var(--gutter-count))/var(--column-count))",
+   "--inner-container": "100%",
+   "--bar-color": "currentColor",
+   "--bar-radius": "0",
+   "--bar-height": "1px",
+   "--inner-height": "11px",
+   "--inner-width": "16px",
+   "--outer-padding": "0",
+   "--bar-gap": "calc(var(--inner-height)/2 - var(--bar-height)*3/2)",
+   "--bar-margin": "calc(var(--bar-gap) + var(--bar-height))",
+   "--outer-height": "calc(var(--inner-height) + var(--outer-padding)*2)",
+   "--outer-width": "calc(var(--inner-width) + var(--outer-padding)*2)",
+   "--swiper-theme-color": "#007aff",
+   "--swiper-navigation-size": "44px",
+   "--oke-widget-spaceAbove": "20px",
+   "--oke-widget-spaceBelow": "20px",
+   "--oke-starRating-spaceAbove": "0",
+   "--oke-starRating-spaceBelow": "0",
+   "--oke-button-backgroundColor": "#d1e030",
+   "--oke-button-backgroundColorHover": "#d1e030",
+   "--oke-button-backgroundColorActive": "#d1e030",
+   "--oke-button-textColor": "#3c422e",
+   "--oke-button-textColorHover": "#3c422e",
+   "--oke-button-textColorActive": "#3c422e",
+   "--oke-button-borderColor": "#3c422e",
+   "--oke-button-borderColorHover": "#3c422e",
+   "--oke-button-borderColorActive": "#3c422e",
+   "--oke-button-borderRadius": "30px",
+   "--oke-button-borderWidth": "1px",
+   "--oke-button-fontWeight": "500",
+   "--oke-button-fontSize": "16px",
+   "--oke-button-fontFamily": "inherit",
+   "--oke-border-color": "#3c422e",
+   "--oke-border-width": "1px",
+   "--oke-text-primaryColor": "#3c422e",
+   "--oke-text-secondaryColor": "#3c422e",
+   "--oke-text-small": "14px",
+   "--oke-text-regular": "16px",
+   "--oke-text-large": "20px",
+   "--oke-text-fontFamily": "inherit",
+   "--oke-avatar-size": "48px",
+   "--oke-avatar-backgroundColor": "#3c422e",
+   "--oke-avatar-placeholderTextColor": "#f6e6d9",
+   "--oke-highlightColor": "#3c422e",
+   "--oke-shadingColor": "#e8d6c8",
+   "--oke-productImageSize": "48px",
+   "--oke-attributeBar-shadingColor": "#9a9db1",
+   "--oke-attributeBar-borderColor": "undefined",
+   "--oke-attributeBar-backgroundColor": "#d3d4dd",
+   "--oke-attributeBar-markerColor": "#00caaa",
+   "--oke-filter-backgroundColor": "#f6e6d9",
+   "--oke-filter-backgroundColorActive": "#d1e030",
+   "--oke-filter-borderColor": "#3c422e",
+   "--oke-filter-borderColorActive": "#3c422e",
+   "--oke-filter-textColor": "#3c422e",
+   "--oke-filter-textColorActive": "#3c422e",
+   "--oke-filter-borderRadius": "100px",
+   "--oke-filter-searchHighlightColor": "#b2f9e9",
+   "--oke-mediaGrid-chevronColor": "#676986",
+   "--oke-stars-foregroundColor": "#3c422e",
+   "--oke-stars-backgroundColor": "#ccc0b6",
+   "--oke-stars-borderWidth": "0",
+   "--sf-z-index-program-widget-modal": "2147480000",
+   "--height-promo": "20px",
+   "--header-link-opacity": "1",
+   "--header-link-pointer": "auto",
+   "--color-header": "var(--color-text)",
+   "--margin-main": "var(--height-header)",
+   "--height-bar": "60px",
+   "--height-header": "calc(var(--height-bar) + var(--height-promo))",
+   "--color-brand": "#D1E030",
+   "--color-accent": "#9EEF80",
+   "--color-secondary": "#FBD535",
+   "--color-text": "#3C422E",
+   "--color-background": "#F6E6D9",
+   "--color-highlight": "#FFF4EC",
+   "--color-stroke": "#9FCD7A",
+   "--checkout-input-background-color-mode": "transparent",
+   "--aa-search-input-height": "44px",
+   "--aa-input-icon-size": "20px",
+   "--aa-base-unit": "16",
+   "--aa-spacing-factor": "1",
+   "--aa-spacing": "calc(var(--aa-base-unit)*var(--aa-spacing-factor)*1px)",
+   "--aa-spacing-half": "calc(var(--aa-spacing)/2)",
+   "--aa-panel-max-height-max": "650px",
+   "--aa-panel-max-height": "var(--aa-panel-max-height-max)",
+   "--aa-base-z-index": "9999",
+   "--aa-font-size": "calc(var(--aa-base-unit)*1px)",
+   "--aa-font-family": "inherit",
+   "--aa-font-weight-medium": "500",
+   "--aa-font-weight-semibold": "600",
+   "--aa-font-weight-bold": "700",
+   "--aa-icon-size": "20px",
+   "--aa-icon-stroke-width": "1.6",
+   "--aa-icon-color-rgb": "119,119,163",
+   "--aa-icon-color-alpha": "1",
+   "--aa-action-icon-size": "20px",
+   "--aa-text-color-rgb": "38,38,39",
+   "--aa-text-color-alpha": "1",
+   "--aa-primary-color-rgb": "62,52,211",
+   "--aa-primary-color-alpha": "0.2",
+   "--aa-muted-color-rgb": "128,126,163",
+   "--aa-muted-color-alpha": "0.6",
+   "--aa-highlight-color-rgb": "62,52,211",
+   "--aa-panel-border-color-rgb": "128,126,163",
+   "--aa-panel-border-color-alpha": "0.3",
+   "--aa-input-border-color-rgb": "128,126,163",
+   "--aa-input-border-color-alpha": "0.8",
+   "--aa-background-color-rgb": "255,255,255",
+   "--aa-background-color-alpha": "1",
+   "--aa-input-background-color-rgb": "255,255,255",
+   "--aa-input-background-color-alpha": "1",
+   "--aa-selected-color-rgb": "179,173,214",
+   "--aa-selected-color-alpha": "0.205",
+   "--aa-description-highlight-background-color-rgb": "245,223,77",
+   "--aa-description-highlight-background-color-alpha": "0.5",
+   "--aa-detached-media-query": "(max-width:680px)",
+   "--aa-detached-modal-media-query": "(min-width:680px)",
+   "--aa-detached-modal-max-width": "680px",
+   "--aa-detached-modal-max-height": "500px",
+   "--aa-overlay-color-rgb": "115,114,129",
+   "--aa-overlay-color-alpha": "0.4",
+   "--aa-panel-shadow": "0 0 0 1px rgba(35,38,59,.1),0 6px 16px -4px rgba(35,38,59,.15)",
+   "--aa-scrollbar-width": "13px",
+   "--aa-scrollbar-track-background-color-rgb": "234,234,234",
+   "--aa-scrollbar-track-background-color-alpha": "1",
+   "--aa-scrollbar-thumb-background-color-rgb": "var(--aa-background-color-rgb)",
+   "--aa-scrollbar-thumb-background-color-alpha": "1"
+  },
+  "textColors": [
+   [
+    "rgb(60, 66, 46)",
+    147
+   ],
+   [
+    "rgb(255, 244, 236)",
+    11
+   ],
+   [
+    "rgb(0, 0, 0)",
+    4
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "",
+    20
+   ],
+   [
+    "rgb(246, 230, 217)",
+    13
+   ],
+   [
+    "rgb(255, 244, 236)",
+    6
+   ],
+   [
+    "rgb(209, 224, 48)",
+    4
+   ],
+   [
+    "rgb(158, 239, 128)",
+    3
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.4)",
+    2
+   ],
+   [
+    "rgb(251, 213, 53)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "GT Alpina Typewriter 500",
+    75
+   ],
+   [
+    "GT Alpina Typewriter 400",
+    59
+   ],
+   [
+    "ITC Garamond Condensed 400",
+    22
+   ],
+   [
+    "Apercu 400",
+    3
+   ],
+   [
+    "ITC Garamond Condensed 500",
+    2
+   ],
+   [
+    "GT Alpina Typewriter 600",
+    1
+   ],
+   [
+    "Schibsted Grotesk 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    113
+   ],
+   [
+    "72px",
+    10
+   ],
+   [
+    "20px",
+    9
+   ],
+   [
+    "12px",
+    9
+   ],
+   [
+    "46px",
+    6
+   ],
+   [
+    "102px",
+    5
+   ],
+   [
+    "18px",
+    4
+   ],
+   [
+    "13px",
+    3
+   ],
+   [
+    "120px",
+    2
+   ],
+   [
+    "48px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "20px",
+    34
+   ],
+   [
+    "",
+    20
+   ],
+   [
+    "100%",
+    11
+   ],
+   [
+    "10px",
+    7
+   ],
+   [
+    "10px 0px 0px 10px",
+    6
+   ],
+   [
+    "0px 10px 10px 0px",
+    6
+   ],
+   [
+    "9999px",
+    3
+   ],
+   [
+    "8px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    20
+   ],
+   [
+    "rgba(0, 0, 0, 0.35) 0px 2px 12px -2px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://www.graza.co/cdn/shop/t/38/assets/fonts.static.css?v=87305598693487421181770251827",
+   "https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Open+Sans:wght@400;500;600;700&display=swap",
+   "https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600&display=swap",
+   "https://wsv3cdn.audioeye-services.com/static-scripts/v2/2026-12-09/css/brand-fonts.css"
+  ]
+ },
+ "meta": {
+  "title": "GRAZA | High Quality Olive Oil | Graza",
+  "lang": "en",
+  "description": "Every kitchen deserves good, fresh olive oil that’s affordable enough to be used every day. Our extra virgin olive oil is just that, and it comes in squeeze bottles + 100% recyclable refill cans that make everything easier and more fun.",
+  "h1": [
+   "Extra Virgin Olive Oil makes everything better.",
+   "Made by people who take olives very seriously."
+  ],
+  "nav": [
+   "Get Refills",
+   "About",
+   "Glog",
+   "Cart\n[0]",
+   "View “The Trio”",
+   "View “Original” Mayo",
+   "SHOP ALL PRODUCTS",
+   "Olive Oil",
+   "Mayo",
+   "Chips",
+   "Bundles",
+   "More",
+   "Subscribe & Save",
+   "Find Us"
+  ]
+ },
+ "fontsLoaded": [
+  "GT Alpina Typewriter 400",
+  "GT Alpina Typewriter 500",
+  "ITC Garamond Condensed 400",
+  "Apercu 600",
+  "launcher_icons_v2 400",
+  "Schibsted Grotesk 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 25,
+  "canvas": 0,
+  "video": 10,
+  "libs": []
+ },
+ "pageHeight": 8699,
+ "mobilePageHeight": 8542,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,98 @@
+{
+ "id": "s1017",
+ "url": "https://designobjekt.se",
+ "capturedAt": "2026-12-11T05:49:46.097Z",
+ "finalUrl": "https://designobjekt.se/",
+ "tokens": {
+  "title": "Designobjekt",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(25, 25, 25)",
+    100
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(248, 248, 248)",
+    22
+   ],
+   [
+    "rgba(248, 248, 248, 0.035)",
+    2
+   ],
+   [
+    "rgba(248, 248, 248, 0.08)",
+    2
+   ],
+   [
+    "rgba(248, 248, 248, 0.004)",
+    1
+   ],
+   [
+    "rgba(248, 248, 248, 0.01)",
+    1
+   ],
+   [
+    "rgba(248, 248, 248, 0.047)",
+    1
+   ],
+   [
+    "rgba(248, 248, 248, 0.06)",
+    1
+   ],
+   [
+    "rgba(248, 248, 248, 0.03)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Graphik-Light 400",
+    75
+   ],
+   [
+    "Graphik-Extralight 400",
+    25
+   ]
+  ],
+  "fontSizes": [
+   [
+    "17.28px",
+    47
+   ],
+   [
+    "25.92px",
+    28
+   ],
+   [
+    "51.84px",
+    25
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Designobjekt",
+  "lang": "",
+  "description": "Celebrating beautifully designed items through a curated feed.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Graphik-Light 400",
+  "Graphik-Extralight 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 84,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 16363,
+ "mobilePageHeight": 10558,
+ "mobileOverflowX": false
+}

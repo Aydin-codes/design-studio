@@ -1,0 +1,93 @@
+{
+ "id": "s0489",
+ "url": "https://peeeeps.vercel.app",
+ "capturedAt": "2026-12-11T05:38:02.413Z",
+ "finalUrl": "https://peeeeps.vercel.app/",
+ "tokens": {
+  "title": "Peeeeps Pop",
+  "body": "rgb(253, 251, 249)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    1352
+   ],
+   [
+    "rgb(17, 17, 17)",
+    4
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(253, 251, 249)",
+    9
+   ],
+   [
+    "rgb(59, 130, 246)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Times New Roman 400",
+    1352
+   ],
+   [
+    "-apple-system 500",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    1352
+   ],
+   [
+    "13px",
+    5
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    9
+   ],
+   [
+    "20px",
+    4
+   ],
+   [
+    "16px",
+    4
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.25) 0px 1px 2px 0px",
+    4
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Peeeeps Pop",
+  "lang": "en",
+  "description": "Peeeeps Pop - Dancing Peeps, Vibing Together. An interactive crowd of illustrated peeps bobbing, swinging, and dancing together. Built with Open Peeps. Change the motion, speed, and vibe.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 686,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

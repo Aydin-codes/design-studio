@@ -1,0 +1,76 @@
+{
+ "id": "s0346",
+ "url": "https://nordebrink.com",
+ "capturedAt": "2026-12-11T05:34:18.814Z",
+ "finalUrl": "https://nordebrink.com/",
+ "tokens": {
+  "title": "Gustav Nordebrink",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--gutter": "1.6rem",
+   "--pageMarginTotal": "1.6rem",
+   "--negPageMargin": "calc(var(--pageMarginTotal) * -1)",
+   "--fullBleedWidth": "calc(100% + (var(--pageMarginTotal) * 2))",
+   "--innerWidth": "calc(100% - (var(--pageMarginTotal) * 2))",
+   "--pageMargin": "calc(var(--pageMarginTotal) - (var(--gutter) / 2))",
+   "--easeOut": "cubic-bezier(.16, 1, .3, 1)",
+   "--easeInOut": "cubic-bezier(.83, 0, .17, 1)",
+   "--black": "0, 0, 0",
+   "--dark-1": "0, 0, 0",
+   "--gray-0": "240, 240, 240",
+   "--gray-1": "148, 148, 148",
+   "--white": "255, 255, 255"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    311
+   ],
+   [
+    "rgb(148, 148, 148)",
+    129
+   ],
+   [
+    "rgba(0, 0, 0, 0.8)",
+    17
+   ]
+  ],
+  "backgrounds": [],
+  "fonts": [
+   [
+    "universnextpro 400",
+    457
+   ]
+  ],
+  "fontSizes": [
+   [
+    "20.7px",
+    457
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Gustav Nordebrink",
+  "lang": "en",
+  "description": "",
+  "h1": [
+   "Gustav Nordebrink"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "universnextpro 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 8490,
+ "mobilePageHeight": 6970,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,169 @@
+{
+ "id": "s0708",
+ "url": "https://www.lenclume.co.uk",
+ "capturedAt": "2026-12-11T05:42:29.823Z",
+ "finalUrl": "https://www.lenclume.co.uk/",
+ "tokens": {
+  "title": "L'Enclume | Home",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--lightblack": "#2C2C2C",
+   "--lightblack_rgb": "44, 44, 44",
+   "--darkblack": "#1A1A1A",
+   "--darkblack_rgb": "26, 26, 26",
+   "--black": "#000000",
+   "--black_rgb": "0, 0, 0",
+   "--white": "#FFFFFF",
+   "--white_rgb": "255, 255, 255",
+   "--offwhite": "#F4F4EC",
+   "--offwhite_rgb": "244, 244, 236",
+   "--grey": "#C5C5C5",
+   "--grey_rgb": "197, 197, 197",
+   "--darkgrey": "#3C3A37",
+   "--darkgrey_rgb": "60, 58, 55",
+   "--lightgrey": "#D8D8D8",
+   "--lightgrey_rgb": "216, 216, 216",
+   "--darkgreen": "#3E4026",
+   "--darkgreen_rgb": "62, 64, 38",
+   "--lightgreen": "#8FA482",
+   "--lightgreen_rgb": "143, 164, 130",
+   "--gold": "#6C6034",
+   "--gold_rgb": "108, 96, 52",
+   "--yellow": "#FFDD03",
+   "--yellow_rgb": "255, 221, 3",
+   "--red": "#AB2A09",
+   "--red_rgb": "171, 42, 9",
+   "--beige": "#E7E2DB",
+   "--beige_rgb": "231, 226, 219",
+   "--error": "#D10000",
+   "--error_rgb": "209, 0, 0",
+   "--highlight-color": "null"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    101
+   ],
+   [
+    "rgb(44, 44, 44)",
+    9
+   ],
+   [
+    "rgb(197, 197, 197)",
+    4
+   ],
+   [
+    "rgb(244, 244, 236)",
+    2
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(143, 164, 130)",
+    15
+   ],
+   [
+    "rgb(255, 255, 255)",
+    4
+   ],
+   [
+    "rgb(60, 58, 55)",
+    2
+   ],
+   [
+    "rgb(197, 197, 197)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(255, 221, 3)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Maison Neue 400",
+    118
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15px",
+    43
+   ],
+   [
+    "12px",
+    27
+   ],
+   [
+    "40px",
+    23
+   ],
+   [
+    "20px",
+    16
+   ],
+   [
+    "18px",
+    7
+   ],
+   [
+    "16px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "26px",
+    5
+   ],
+   [
+    "50%",
+    3
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "L'Enclume | Home",
+  "lang": "en-GB",
+  "description": "Home",
+  "h1": [],
+  "nav": [
+   "DINE",
+   "STAY",
+   "Reservations",
+   "FAQS",
+   "SHOP",
+   "OUR FARM",
+   "CONTACT",
+   "Simon Rogan",
+   "Dine",
+   "Stay",
+   "Reservations",
+   "FAQS",
+   "Shop",
+   "Our Farm"
+  ]
+ },
+ "fontsLoaded": [
+  "Maison Neue normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 4140,
+ "mobilePageHeight": 4313,
+ "mobileOverflowX": false
+}

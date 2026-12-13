@@ -1,0 +1,52 @@
+{
+ "id": "s0518",
+ "url": "http://corygibbons.com",
+ "capturedAt": "2026-12-11T05:38:42.790Z",
+ "finalUrl": "http://corygibbons.com/",
+ "tokens": {
+  "title": "Cory Gibbons",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "oklch(0.145 0 none)",
+    3
+   ]
+  ],
+  "backgrounds": [],
+  "fonts": [
+   [
+    "s 400",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "20px",
+    3
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Cory Gibbons",
+  "lang": "en",
+  "description": "Cory Gibbons is a systems-focused developer and designer working to create fast, scalable, and enjoyable digital experiences.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "s 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

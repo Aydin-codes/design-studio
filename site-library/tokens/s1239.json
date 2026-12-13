@@ -1,0 +1,172 @@
+{
+ "id": "s1239",
+ "url": "https://www.topology.vc",
+ "capturedAt": "2026-12-11T05:55:31.266Z",
+ "finalUrl": "https://www.topology.vc/",
+ "tokens": {
+  "title": "Topology",
+  "body": "rgb(21, 21, 21)",
+  "cssVars": {
+   "--scrollbar": "#000",
+   "--black": "#000",
+   "--white": "#fff",
+   "--light-gray": "#E4E2D8",
+   "--light-gray2": "#DBDBDB",
+   "--mid-gray": "#9B9B9B",
+   "--dark-gray": "#151515",
+   "--blue-gray": "#A7B4BA",
+   "--border-edge": "rgba(224, 232, 236, .3019607843)",
+   "--border-corner": "#E4E2D8",
+   "--bp-xsm": "(min-width: 375px)",
+   "--bp-sm": "(min-width: 768px)",
+   "--bp-md": "(min-width: 1024px)",
+   "--bp-lg": "(min-width: 1366px)",
+   "--bp-xlg": "(min-width: 1536px)",
+   "--bp-xxlg": "(min-width: 1921px)",
+   "--bp-touch": "(pointer: coarse)",
+   "--bp-nottouch": "(hover: hover) and (pointer: fine)",
+   "--bp-ipadpro": "(hover: none) and (pointer: coarse) and (min-width: 1024px)",
+   "--lvh": "1vh"
+  },
+  "textColors": [
+   [
+    "rgb(228, 226, 216)",
+    40
+   ],
+   [
+    "rgb(155, 155, 155)",
+    33
+   ],
+   [
+    "rgb(66, 66, 66)",
+    7
+   ],
+   [
+    "rgb(219, 219, 219)",
+    3
+   ],
+   [
+    "rgb(167, 180, 186)",
+    3
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(228, 226, 216)",
+    8
+   ]
+  ],
+  "fonts": [
+   [
+    "Space Mono 400",
+    53
+   ],
+   [
+    "Magnetik 300",
+    12
+   ],
+   [
+    "Magnetik 400",
+    9
+   ],
+   [
+    "LazareGrotesk 300",
+    9
+   ],
+   [
+    "LazareGrotesk 400",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14.25px",
+    21
+   ],
+   [
+    "12px",
+    18
+   ],
+   [
+    "45px",
+    8
+   ],
+   [
+    "9px",
+    6
+   ],
+   [
+    "48px",
+    5
+   ],
+   [
+    "22.5px",
+    4
+   ],
+   [
+    "21px",
+    4
+   ],
+   [
+    "8.25px",
+    4
+   ],
+   [
+    "36px",
+    4
+   ],
+   [
+    "18px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "3.75px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(224, 232, 236, 0.3) 1px 0px 0px 0px, rgba(224, 232, 236, 0.3) 0px 1px 0px 0px",
+    8
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Topology",
+  "lang": "en",
+  "description": "",
+  "h1": [],
+  "nav": [
+   "Home",
+   "About",
+   "Principles",
+   "Team",
+   "Portfolio",
+   "Public goods",
+   "Research",
+   "Careers"
+  ]
+ },
+ "fontsLoaded": [
+  "LazareGrotesk 300",
+  "LazareGrotesk 400",
+  "Magnetik 300",
+  "Space Mono 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 10283,
+ "mobilePageHeight": 10759,
+ "mobileOverflowX": false
+}

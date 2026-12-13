@@ -1,0 +1,228 @@
+{
+ "id": "s0082",
+ "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html",
+ "capturedAt": "2026-12-11T05:27:02.874Z",
+ "finalUrl": "https://www.formula1.com/en-us/subscribe-to-f1-tv",
+ "tokens": {
+  "title": "Stream Formula 1 live | F1 TV",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    129
+   ],
+   [
+    "rgb(21, 21, 30)",
+    19
+   ],
+   [
+    "rgb(0, 0, 0)",
+    19
+   ],
+   [
+    "rgb(185, 185, 188)",
+    9
+   ],
+   [
+    "rgb(43, 51, 63)",
+    7
+   ],
+   [
+    "rgb(91, 91, 98)",
+    7
+   ],
+   [
+    "rgb(96, 96, 102)",
+    3
+   ],
+   [
+    "rgb(208, 208, 210)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    19
+   ],
+   [
+    "rgb(21, 21, 30)",
+    10
+   ],
+   [
+    "rgb(225, 6, 0)",
+    9
+   ],
+   [
+    "rgba(0, 0, 0, 0.6)",
+    7
+   ],
+   [
+    "rgb(0, 0, 0)",
+    3
+   ],
+   [
+    "rgb(243, 243, 244)",
+    3
+   ],
+   [
+    "rgba(255, 98, 12, 0.2)",
+    2
+   ],
+   [
+    "rgba(225, 6, 0, 0.5)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Fira Sans 400",
+    53
+   ],
+   [
+    "Fira Sans 300",
+    44
+   ],
+   [
+    "Titillium Web 400",
+    26
+   ],
+   [
+    "Titillium Web 600",
+    20
+   ],
+   [
+    "Titillium Web 700",
+    14
+   ],
+   [
+    "F1Bold 400",
+    14
+   ],
+   [
+    "F1Regular 400",
+    13
+   ],
+   [
+    "F1Black 400",
+    8
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14.4px",
+    68
+   ],
+   [
+    "12px",
+    39
+   ],
+   [
+    "16px",
+    30
+   ],
+   [
+    "17px",
+    12
+   ],
+   [
+    "18px",
+    11
+   ],
+   [
+    "24px",
+    11
+   ],
+   [
+    "15px",
+    10
+   ],
+   [
+    "42px",
+    7
+   ],
+   [
+    "14px",
+    5
+   ],
+   [
+    "60px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    9
+   ],
+   [
+    "8px",
+    2
+   ],
+   [
+    "2px",
+    2
+   ],
+   [
+    "0px 8px",
+    1
+   ],
+   [
+    "16px",
+    1
+   ],
+   [
+    "0px 16px 0px 0px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(225, 6, 0) 0px 0px 0px 2px inset",
+    8
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.1) 0px 4px 6px -4px",
+    2
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/css?family=Fira+Sans"
+  ]
+ },
+ "meta": {
+  "title": "Stream Formula 1 live | F1 TV",
+  "lang": "en",
+  "description": "Watch all F1 sessions live with F1 TV. See more of the drivers with the 20 onboard cameras, live team radios and exclusive live timing.",
+  "h1": [
+   "WATCH F1 LIVE",
+   "THE ULTIMATE VIEWING EXPERIENCE: APPLE TV + F1 TV PREMIUM",
+   "IN THE RACE, LIKE NEVER BEFORE"
+  ],
+  "nav": [
+   "SIGN IN",
+   "SUBSCRIBE",
+   "SUBSCRIBE"
+  ]
+ },
+ "fontsLoaded": [
+  "Titillium Web 400",
+  "Titillium Web 600",
+  "F1Regular 400",
+  "F1Bold 400",
+  "F1Black 400",
+  "icomoon 400",
+  "VideoJS 400",
+  "Fira Sans 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 5909,
+ "mobilePageHeight": 7603,
+ "mobileOverflowX": false
+}

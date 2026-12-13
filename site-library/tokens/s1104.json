@@ -1,0 +1,125 @@
+{
+ "id": "s1104",
+ "url": "http://onesharedhouse2030.com",
+ "capturedAt": "2026-12-11T05:51:57.589Z",
+ "finalUrl": "https://onesharedhouse2030.com/",
+ "tokens": {
+  "title": "ONE SHARED HOUSE 2030",
+  "body": "rgb(255, 57, 117)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(100, 14, 205)",
+    230
+   ],
+   [
+    "rgb(33, 167, 67)",
+    123
+   ],
+   [
+    "rgb(255, 255, 255)",
+    112
+   ],
+   [
+    "rgb(0, 0, 0)",
+    32
+   ],
+   [
+    "rgb(255, 57, 117)",
+    11
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    11
+   ],
+   [
+    "rgb(100, 14, 205)",
+    8
+   ],
+   [
+    "rgb(255, 57, 117)",
+    3
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Univers LT W01_65 Bold1475968 700",
+    507
+   ],
+   [
+    "Arial 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "60px",
+    233
+   ],
+   [
+    "24px",
+    179
+   ],
+   [
+    "10px",
+    94
+   ],
+   [
+    "12px",
+    1
+   ],
+   [
+    "32px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    21
+   ],
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fast.fonts.net/lt/1.css?apiType=css&c=3ce62d78-fbfd-4bb8-8ff7-d784b04ce7b8&fontids=1475968"
+  ]
+ },
+ "meta": {
+  "title": "ONE SHARED HOUSE 2030",
+  "lang": "",
+  "description": "A playful research project by Anton & Irene + SPACE10.",
+  "h1": [],
+  "nav": [
+   "survey",
+   "results",
+   "about",
+   "resources",
+   "SURVEY",
+   "ABOUT",
+   "RESULTS",
+   "RESOURCES"
+  ]
+ },
+ "fontsLoaded": [
+  "Univers LT W01_65 Bold1475968 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 780,
+ "mobileOverflowX": false
+}

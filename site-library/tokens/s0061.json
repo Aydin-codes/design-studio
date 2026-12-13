@@ -1,0 +1,245 @@
+{
+ "id": "s0061",
+ "url": "https://antimetal.com",
+ "capturedAt": "2026-12-11T05:26:33.136Z",
+ "finalUrl": "https://antimetal.com/",
+ "tokens": {
+  "title": "Antimetal",
+  "body": "rgb(245, 246, 241)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgba(0, 0, 0, 0)",
+    198
+   ],
+   [
+    "rgb(26, 22, 20)",
+    70
+   ],
+   [
+    "oklab(0.510908 0.00188326 0.0058115)",
+    48
+   ],
+   [
+    "rgb(92, 89, 86)",
+    40
+   ],
+   [
+    "rgb(171, 169, 166)",
+    24
+   ],
+   [
+    "rgb(53, 59, 55)",
+    24
+   ],
+   [
+    "rgb(73, 70, 67)",
+    19
+   ],
+   [
+    "rgb(187, 187, 183)",
+    14
+   ]
+  ],
+  "backgrounds": [
+   [
+    "oklab(0.986217 -0.00246662 0.00475878 / 0.1)",
+    42
+   ],
+   [
+    "rgb(26, 22, 20)",
+    14
+   ],
+   [
+    "rgb(255, 255, 255)",
+    13
+   ],
+   [
+    "color(srgb 0.57423 0.631666 0.67382 / 0.88)",
+    12
+   ],
+   [
+    "oklab(0.204184 0.0050325 0.00565431 / 0.1)",
+    12
+   ],
+   [
+    "rgba(250, 251, 249, 0.72)",
+    12
+   ],
+   [
+    "color(srgb 0.788265 0.542773 0.401578 / 0.88)",
+    10
+   ],
+   [
+    "oklab(0.225952 0.00490195 0.00551579)",
+    9
+   ]
+  ],
+  "fonts": [
+   [
+    "signifier 400",
+    252
+   ],
+   [
+    "GeistSans 500",
+    114
+   ],
+   [
+    "GeistSans 400",
+    112
+   ],
+   [
+    "GeistMono 400",
+    33
+   ],
+   [
+    "GeistMono 500",
+    13
+   ],
+   [
+    "GeistSans 600",
+    9
+   ],
+   [
+    "GeistSans 650",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "39.6px",
+    182
+   ],
+   [
+    "12px",
+    68
+   ],
+   [
+    "11px",
+    50
+   ],
+   [
+    "13px",
+    35
+   ],
+   [
+    "54px",
+    26
+   ],
+   [
+    "11.0004px",
+    26
+   ],
+   [
+    "28.8px",
+    26
+   ],
+   [
+    "15px",
+    25
+   ],
+   [
+    "18px",
+    25
+   ],
+   [
+    "20px",
+    18
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    71
+   ],
+   [
+    "6px",
+    43
+   ],
+   [
+    "8px",
+    29
+   ],
+   [
+    "10px",
+    24
+   ],
+   [
+    "3px",
+    22
+   ],
+   [
+    "9999px",
+    17
+   ],
+   [
+    "999px",
+    15
+   ],
+   [
+    "3.35544e+07px",
+    10
+   ]
+  ],
+  "shadows": [
+   [
+    "oklab(0 none none / 0.45) 0px 0.75px 0.75px 0px inset, oklab(1 0 5.96046e-8 / 0.06) 0px -0.75px 0.5px 0px inset, oklab(1 0 5.96046e-8 / 0.05) 0px 0.75px 0px 0px",
+    67
+   ],
+   [
+    "oklab(0.432325 0.0537908 0.0636099 / 0.1) 0px 1px 3px 0px",
+    13
+   ],
+   [
+    "rgba(255, 255, 255, 0.2) 0px 0px 0px 1px inset",
+    5
+   ],
+   [
+    "rgba(46, 68, 87, 0.25) 0px 18px 36px -14px, rgba(24, 42, 52, 0.07) 0px 2px 4px 0px",
+    5
+   ],
+   [
+    "rgba(255, 255, 255, 0.08) 0px 0px 0px 1px inset",
+    4
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Antimetal",
+  "lang": "en",
+  "description": "The autonomous system for production.",
+  "h1": [
+   "Production that runs itself.\nProduction that runs itself."
+  ],
+  "nav": [
+   "Antimetal",
+   "Blog",
+   "Careers",
+   "Sign In",
+   "Book a Demo",
+   "Blog",
+   "Careers",
+   "Sign In",
+   "Book a Demo",
+   "Today’s issues\n3",
+   "Today’s improvements\n2"
+  ]
+ },
+ "fontsLoaded": [
+  "signifier 100 900",
+  "signifier Fallback normal",
+  "GeistSans 100 900",
+  "GeistSans Fallback normal",
+  "GeistMono 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 97,
+  "canvas": 2,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 9801,
+ "mobilePageHeight": 12244,
+ "mobileOverflowX": false
+}

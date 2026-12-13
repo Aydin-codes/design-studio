@@ -1,0 +1,224 @@
+{
+ "id": "s0863",
+ "url": "https://cursor.com/compile",
+ "capturedAt": "2026-12-11T05:46:18.245Z",
+ "finalUrl": "https://cursor.com/compile",
+ "tokens": {
+  "title": "Cursor · Compile",
+  "body": "rgb(247, 247, 244)",
+  "cssVars": {
+   "--insights-prose-max-width": "560px"
+  },
+  "textColors": [
+   [
+    "rgb(38, 37, 30)",
+    126
+   ],
+   [
+    "oklab(0.263084 -0.00230259 0.0124794 / 0.4)",
+    27
+   ],
+   [
+    "rgb(255, 255, 255)",
+    23
+   ],
+   [
+    "oklab(0.263084 -0.00230259 0.0124794 / 0.6)",
+    22
+   ],
+   [
+    "rgb(247, 247, 244)",
+    8
+   ],
+   [
+    "rgb(120, 120, 120)",
+    3
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(85, 85, 85)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "oklab(0.936422 -0.000823379 0.00672752 / 0.5)",
+    25
+   ],
+   [
+    "oklab(0.936422 -0.000823379 0.00672752 / 0.4)",
+    17
+   ],
+   [
+    "rgb(230, 229, 224)",
+    12
+   ],
+   [
+    "oklab(0.9753 -0.00107932 0.00382024 / 0.9)",
+    10
+   ],
+   [
+    "rgb(39, 69, 92)",
+    8
+   ],
+   [
+    "rgb(38, 37, 30)",
+    7
+   ],
+   [
+    "rgb(38, 38, 38)",
+    5
+   ],
+   [
+    "rgb(0, 0, 0)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "CursorGothic 400",
+    197
+   ],
+   [
+    "CursorGothic 700",
+    14
+   ],
+   [
+    "CursorGothic 600",
+    6
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    155
+   ],
+   [
+    "16px",
+    21
+   ],
+   [
+    "36px",
+    8
+   ],
+   [
+    "13.008px",
+    8
+   ],
+   [
+    "12.992px",
+    8
+   ],
+   [
+    "12px",
+    6
+   ],
+   [
+    "14.4px",
+    5
+   ],
+   [
+    "18px",
+    4
+   ],
+   [
+    "26px",
+    1
+   ],
+   [
+    "13.6px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    24
+   ],
+   [
+    "2px",
+    19
+   ],
+   [
+    "1px",
+    8
+   ],
+   [
+    "",
+    3
+   ],
+   [
+    "20px",
+    3
+   ],
+   [
+    "2.5px",
+    1
+   ],
+   [
+    "50px",
+    1
+   ],
+   [
+    "17px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.2) 0px 0px 18px 0px",
+    1
+   ],
+   [
+    "rgb(199, 197, 199) 0px 0px 12px 2px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.1) 0px 4px 6px -4px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Cursor · Compile",
+  "lang": "en-US",
+  "description": "Compile, presented by SpaceX — a day of talks, demos, and conversation about the future of software.",
+  "h1": [],
+  "nav": [
+   "Skip to content",
+   "Cursor",
+   "Models",
+   "Grok",
+   "Evals",
+   "Product",
+   "Agents",
+   "Cloud",
+   "Grok Bot ↗",
+   "Mobile",
+   "Automations",
+   "CLI",
+   "Marketplace ↗",
+   "Review"
+  ]
+ },
+ "fontsLoaded": [
+  "CursorGothic 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 4,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 7925,
+ "mobilePageHeight": 6375,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,175 @@
+{
+ "id": "s1000",
+ "url": "https://www.anuchome.com",
+ "capturedAt": "2026-12-11T05:49:20.999Z",
+ "finalUrl": "https://www.anuchome.com/",
+ "tokens": {
+  "title": "Anuc Home | Anuc Home",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--header-height": "3.3rem",
+   "--color-base-white": "255 255 255",
+   "--color-base-black": "26 26 30",
+   "--color-base-white-off": "251 251 251",
+   "--color-base-stone-20": "240 240 239",
+   "--color-base-stone-50": "231 230 228",
+   "--color-base-stone-100": "208 206 202",
+   "--color-base-brown": "77 73 66",
+   "--color-accent-metal": "193 194 189",
+   "--color-accent-earth": "154 104 44",
+   "--color-accent-water": "74 98 111",
+   "--color-accent-fire": "151 103 81",
+   "--color-accent-wood": "112 116 85",
+   "--color-error": "230 44 23"
+  },
+  "textColors": [
+   [
+    "rgb(26, 26, 30)",
+    70
+   ],
+   [
+    "rgb(255, 255, 255)",
+    11
+   ],
+   [
+    "rgb(208, 206, 202)",
+    10
+   ],
+   [
+    "rgb(151, 103, 81)",
+    8
+   ],
+   [
+    "rgb(77, 73, 66)",
+    5
+   ],
+   [
+    "rgb(112, 116, 85)",
+    3
+   ],
+   [
+    "rgba(26, 26, 30, 0.5)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    19
+   ],
+   [
+    "rgba(151, 103, 81, 0.2)",
+    8
+   ],
+   [
+    "rgb(240, 240, 239)",
+    6
+   ],
+   [
+    "rgba(26, 26, 30, 0.2)",
+    5
+   ],
+   [
+    "rgba(193, 194, 189, 0.2)",
+    4
+   ],
+   [
+    "rgb(154, 104, 44)",
+    4
+   ],
+   [
+    "rgb(112, 116, 85)",
+    4
+   ],
+   [
+    "rgb(74, 98, 111)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "Instrument Serif 400",
+    56
+   ],
+   [
+    "Instrument Sans 400",
+    38
+   ],
+   [
+    "Instrument Sans 500",
+    14
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15.4776px",
+    34
+   ],
+   [
+    "16px",
+    32
+   ],
+   [
+    "17.7388px",
+    11
+   ],
+   [
+    "51.8204px",
+    10
+   ],
+   [
+    "31.7388px",
+    8
+   ],
+   [
+    "15.7388px",
+    8
+   ],
+   [
+    "74.2531px",
+    5
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    4
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Anuc Home | Anuc Home",
+  "lang": "es",
+  "description": "En ANUC fusionamos el interiorismo con la inteligencia emocional para crear espacios únicos que inspiran bienestar y equilibrio.",
+  "h1": [
+   "Transformamos\nespacios, conectamos\nemociones"
+  ],
+  "nav": [
+   "ANUC HOME\n(CHI)",
+   "NOSOTROS\nNOSOTROS",
+   "SERVICIOS\nSERVICIOS",
+   "CONTACTO\nCONTACTO",
+   "Anuc Home(CHI)",
+   "HomeHome",
+   "NosotrosNosotros",
+   "ServiciosServicios",
+   "ContactoContacto"
+  ]
+ },
+ "fontsLoaded": [
+  "Instrument Serif 400",
+  "Instrument Sans 400",
+  "Instrument Sans 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 23,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 9047,
+ "mobilePageHeight": 7317,
+ "mobileOverflowX": false
+}

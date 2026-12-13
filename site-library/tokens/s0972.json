@@ -1,0 +1,100 @@
+{
+ "id": "s0972",
+ "url": "https://riadmammadov.com",
+ "capturedAt": "2026-12-11T05:48:41.013Z",
+ "finalUrl": "https://riadmammadov.com/",
+ "tokens": {
+  "title": "Riad Mammadov",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(69, 69, 69)",
+    688
+   ],
+   [
+    "rgb(17, 12, 19)",
+    431
+   ],
+   [
+    "rgb(236, 234, 233)",
+    257
+   ],
+   [
+    "rgb(255, 255, 255)",
+    230
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(17, 12, 19)",
+    7
+   ]
+  ],
+  "fonts": [
+   [
+    "PPAgrandir 400",
+    1606
+   ]
+  ],
+  "fontSizes": [
+   [
+    "60px",
+    1106
+   ],
+   [
+    "18px",
+    276
+   ],
+   [
+    "28px",
+    135
+   ],
+   [
+    "70.317px",
+    43
+   ],
+   [
+    "500px",
+    39
+   ],
+   [
+    "16px",
+    6
+   ],
+   [
+    "220px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Riad Mammadov",
+  "lang": "en",
+  "description": "Riad Mammadov: a concert pianist who combines different styles and genres of music",
+  "h1": [
+   "Riad\nMammadov"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "PPAgrandir 400",
+  "PPAgrandir normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": [
+   "gsap",
+   "Lenis",
+   "ScrollTrigger"
+  ]
+ },
+ "pageHeight": 35271,
+ "mobilePageHeight": 27204,
+ "mobileOverflowX": false
+}

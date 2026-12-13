@@ -1,0 +1,179 @@
+{
+ "id": "s1214",
+ "url": "https://kriss.ai",
+ "capturedAt": "2026-12-11T05:54:40.291Z",
+ "finalUrl": "https://kriss.ai/",
+ "tokens": {
+  "title": "Kriss.ai",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--picker-width": "300px",
+   "--picker-height": "200px",
+   "--slider-width": "12px",
+   "--checker-color-1": "#1b1b1b",
+   "--checker-color-2": "#333",
+   "--white": "#fff",
+   "--glass-color": "rgba(255, 255, 255, .2)",
+   "--glass-stroke-color": "rgba(255, 255, 255, .3)",
+   "--blue-text": "rgb(15, 15, 15)",
+   "--blue-cta": "rgb(15, 15, 15)",
+   "--blue-cta-hover": "rgb(51, 51, 51)",
+   "--blue-cta-text": "rgb(255, 255, 255)",
+   "--front-desk-text": "rgb(108, 0, 0)",
+   "--front-desk-cta": "rgba(196, 45, 45, .35)",
+   "--front-desk-cta-hover": "rgba(196, 45, 45, .5)",
+   "--front-desk-cta-text": "rgb(108, 0, 0)",
+   "--consultation-room-text": "rgb(26, 61, 28)",
+   "--consultation-room-cta": "rgba(25, 147, 23, .35)",
+   "--consultation-room-cta-hover": "rgba(25, 147, 23, .6)",
+   "--consultation-room-cta-text": "rgb(26, 61, 28)",
+   "--surgery-room-text": "rgb(41, 26, 61)",
+   "--surgery-room-cta": "rgba(107, 23, 147, .35)",
+   "--surgery-room-cta-hover": "rgba(107, 23, 147, .6)",
+   "--surgery-room-cta-text": "rgb(41, 26, 61)",
+   "--doctors-office-text": "rgb(54, 39, 16)",
+   "--doctors-office-cta": "rgba(229, 174, 32, .35)",
+   "--doctors-office-cta-hover": "rgba(229, 174, 32, .6)",
+   "--doctors-office-cta-text": "rgb(54, 39, 16)",
+   "--server-room-text": "rgb(86, 52, 2)",
+   "--server-room-cta": "rgba(216, 94, 6, .35)",
+   "--server-room-cta-hover": "linear-gradient(0deg, rgba(0, 0, 0, .05) 0%, rgba(0, 0, 0, .05) 100%), rgba(216, 94, 6, .6)",
+   "--server-room-cta-text": "rgb(86, 52, 2)",
+   "--administration-room-text": "rgb(24, 26, 90)",
+   "--administration-room-cta": "rgba(23, 124, 147, .35)",
+   "--administration-room-cta-hover": "rgba(23, 124, 147, .6)",
+   "--administration-room-cta-text": "rgb(24, 26, 90)",
+   "--aftercare-text": "rgb(15, 56, 34)",
+   "--aftercare-cta": "rgba(23, 147, 72, .35)",
+   "--aftercare-cta-hover": "rgba(23, 147, 72, .6)",
+   "--aftercare-cta-text": "rgb(15, 56, 34)",
+   "--pad": "30px",
+   "--info-blue": "#0f0f0f",
+   "--info-blue-50": "color-mix(in lch, var(--info-blue) 50%, transparent)",
+   "--info-blue-15": "color-mix(in lch, var(--info-blue) 15%, transparent)",
+   "--info-red": "rgba(15, 15, 15, .6)",
+   "--bg-color": "#fff",
+   "--body-font": "normal 400 16px/1.2em \"Krissai\", sans-serif",
+   "--body-color": "#000",
+   "--ui-color": "#000",
+   "--ui-hover-color": "#fff",
+   "--text-color": "var(--blue-text)",
+   "--cta-color": "var(--blue-cta)",
+   "--cta-hover-color": "var(--blue-cta-hover)",
+   "--cta-text-color": "var(--blue-cta-text)",
+   "--text-color-50": "color-mix(in lch, var(--text-color) 50%, transparent)",
+   "--text-color-20": "color-mix(in lch, var(--text-color) 20%, transparent)",
+   "--cgpt-chat-box-container-height": "704px",
+   "--cgpt-chat-box-header-height": "52px"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    14
+   ],
+   [
+    "rgb(15, 15, 15)",
+    6
+   ],
+   [
+    "rgb(255, 255, 255)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    3
+   ],
+   [
+    "rgba(255, 255, 255, 0.2)",
+    3
+   ],
+   [
+    "rgb(15, 15, 15)",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.11)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Krissai 600",
+    12
+   ],
+   [
+    "Krissai 400",
+    11
+   ]
+  ],
+  "fontSizes": [
+   [
+    "60px",
+    12
+   ],
+   [
+    "14px",
+    7
+   ],
+   [
+    "24px",
+    2
+   ],
+   [
+    "12px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "3px",
+    4
+   ],
+   [
+    "50%",
+    2
+   ],
+   [
+    "100px",
+    1
+   ],
+   [
+    "0px 3px 3px 0px",
+    1
+   ],
+   [
+    "6px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(65, 179, 165, 0.08) 10px 10px 40px 0px, rgba(65, 179, 165, 0.12) 5px 14px 80px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Kriss.ai",
+  "lang": "en",
+  "description": "An AI chatbot for healthcare professionals.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Krissai 400",
+  "Krissai 600"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

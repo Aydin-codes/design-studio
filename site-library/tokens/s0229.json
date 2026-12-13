@@ -1,0 +1,156 @@
+{
+ "id": "s0229",
+ "url": "https://dunderville.se",
+ "capturedAt": "2026-12-11T05:31:31.134Z",
+ "finalUrl": "https://dunderville.se/",
+ "tokens": {
+  "title": "Dunderville",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(48, 48, 48)",
+    37
+   ],
+   [
+    "rgb(230, 226, 221)",
+    7
+   ],
+   [
+    "rgba(0, 0, 0, 0)",
+    4
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgb(248, 190, 190)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(48, 48, 48)",
+    15
+   ],
+   [
+    "rgb(230, 226, 221)",
+    4
+   ],
+   [
+    "rgb(248, 190, 190)",
+    1
+   ],
+   [
+    "rgb(40, 40, 40)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Plaak-SemicondensedRegular 400",
+    15
+   ],
+   [
+    "Plaak-CondensedBold 400",
+    13
+   ],
+   [
+    "GTPressuraMono-Light 400",
+    9
+   ],
+   [
+    "GTPressuraMono 400",
+    9
+   ],
+   [
+    "a 400",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "10.3884px",
+    9
+   ],
+   [
+    "14.3839px",
+    9
+   ],
+   [
+    "123.063px",
+    5
+   ],
+   [
+    "11.1875px",
+    5
+   ],
+   [
+    "0px",
+    4
+   ],
+   [
+    "7.99107px",
+    4
+   ],
+   [
+    "9.58929px",
+    3
+   ],
+   [
+    "79.9107px",
+    3
+   ],
+   [
+    "22.375px",
+    3
+   ],
+   [
+    "139.844px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://dunderville.se/assets/fonts/GTPressuraMono.woff",
+   "https://dunderville.se/assets/fonts/GTPressuraMono-Light.woff",
+   "https://dunderville.se/assets/fonts/Plaak-SemicondensedRegular.woff",
+   "https://dunderville.se/assets/fonts/Plaak-CondensedBold.woff",
+   "https://dunderville.se/assets/fonts/GTPressuraMono.woff2",
+   "https://dunderville.se/assets/fonts/GTPressuraMono-Light.woff2",
+   "https://dunderville.se/assets/fonts/Plaak-SemicondensedRegular.woff2",
+   "https://dunderville.se/assets/fonts/Plaak-CondensedBold.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Dunderville",
+  "lang": "en",
+  "description": "We offer brands and agencies concept-to-completion moving content for any channel. With focus on the anatomy of story we build tailor made teams for any type of production. As a knowledgeable partner we help you flesh out ideas or just navigate through the production process, so you don't have to bare-knuckle it. Success is measured in joy, attention and goosebumps!",
+  "h1": [
+   "A creative motion studio in Malmö, Sweden."
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "GTPressuraMono 400",
+  "GTPressuraMono-Light 400",
+  "Plaak-SemicondensedRegular 400",
+  "Plaak-CondensedBold 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 3,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 3947,
+ "mobilePageHeight": 3052,
+ "mobileOverflowX": false
+}

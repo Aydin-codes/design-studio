@@ -1,0 +1,173 @@
+{
+ "id": "s1142",
+ "url": "https://mayprosperi.com",
+ "capturedAt": "2026-12-11T05:52:57.052Z",
+ "finalUrl": "https://mayprosperi.com/",
+ "tokens": {
+  "title": "Ceramista en México y Latinoamérica | May Prósperi",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--font-palma": "\"PP Palma-074d3a8df60d9896\",\"PP Palma-074d3a8df60d9896 fallback: Arial\",\"PP Palma-074d3a8df60d9896 fallback: Arial Bold\",sans-serif"
+  },
+  "textColors": [
+   [
+    "rgb(249, 240, 225)",
+    157
+   ],
+   [
+    "rgba(30, 33, 30, 0.2)",
+    43
+   ],
+   [
+    "rgb(30, 33, 30)",
+    42
+   ],
+   [
+    "color(srgb 0.533333 0.461176 0.235294)",
+    16
+   ],
+   [
+    "rgb(170, 147, 75)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "lab(95.2055 1.29357 8.40914 / 0.6)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "lab(12.3372 -2.00148 1.5374 / 0.1)",
+    9
+   ],
+   [
+    "color(srgb 0.533333 0.461176 0.235294)",
+    7
+   ],
+   [
+    "rgb(249, 240, 225)",
+    7
+   ],
+   [
+    "rgb(170, 147, 75)",
+    4
+   ],
+   [
+    "rgb(30, 33, 30)",
+    4
+   ],
+   [
+    "lab(89.8575 1.81971 12.0923)",
+    2
+   ],
+   [
+    "color(srgb 0.117647 0.129412 0.117647 / 0.3)",
+    2
+   ],
+   [
+    "rgb(244, 231, 209)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "PP Palma-074d3a8df60d9896 300",
+    261
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16.1px",
+    107
+   ],
+   [
+    "29.98px",
+    81
+   ],
+   [
+    "45.39px",
+    50
+   ],
+   [
+    "16px",
+    11
+   ],
+   [
+    "13.7px",
+    4
+   ],
+   [
+    "22.97px",
+    4
+   ],
+   [
+    "138.715px",
+    2
+   ],
+   [
+    "123.97px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    11
+   ],
+   [
+    "8px",
+    4
+   ],
+   [
+    "50%",
+    2
+   ],
+   [
+    "12px",
+    1
+   ],
+   [
+    "1440px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://mayprosperi.com/_astro/fonts/4e6bcd41bd945620.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Ceramista en México y Latinoamérica | May Prósperi",
+  "lang": "es-MX",
+  "description": "Talleres de cerámica y formulación de esmaltes con May Prósperi, artista ceramista.",
+  "h1": [
+   "MAY\nPRÓSPERI"
+  ],
+  "nav": [
+   "MAY PRÓSPERI",
+   "Inicio",
+   "Talleres",
+   "Sobre mí",
+   "Organiza un taller",
+   "Reflexiones",
+   "Contacto",
+   "Descubrir"
+  ]
+ },
+ "fontsLoaded": [
+  "PP Palma-074d3a8df60d9896 300"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 13579,
+ "mobilePageHeight": 12291,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,183 @@
+{
+ "id": "s0685",
+ "url": "http://klammerth.at",
+ "capturedAt": "2026-12-11T05:41:57.624Z",
+ "finalUrl": "https://klammerth.at/",
+ "tokens": {
+  "title": "Exklusive Tischkultur & Wohnaccessoires",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--bs-breakpoint-xs": "0",
+   "--bs-breakpoint-sm": "576px",
+   "--bs-breakpoint-md": "768px",
+   "--bs-breakpoint-lg": "992px",
+   "--bs-breakpoint-xl": "1200px",
+   "--bs-breakpoint-xxl": "1400px",
+   "--ts-pr-clear-button": "0",
+   "--ts-pr-caret": "0",
+   "--ts-pr-min": ".75rem",
+   "--moorl-background-color": "#fff",
+   "--moorl-text-color": "#535D62",
+   "--moorl-headline-color": "#535D62",
+   "--moorl-border-color": "#535D62",
+   "--moorl-advanced-search-width": "600px"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    113
+   ],
+   [
+    "rgb(83, 93, 98)",
+    34
+   ],
+   [
+    "rgb(134, 175, 159)",
+    12
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    11
+   ],
+   [
+    "rgb(134, 175, 159)",
+    2
+   ],
+   [
+    "rgb(248, 244, 240)",
+    2
+   ],
+   [
+    "rgb(249, 249, 247)",
+    1
+   ],
+   [
+    "rgb(233, 218, 206)",
+    1
+   ],
+   [
+    "rgb(239, 239, 239)",
+    1
+   ],
+   [
+    "rgb(83, 93, 98)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Noto Serif 400",
+    86
+   ],
+   [
+    "Open Sans 400",
+    49
+   ],
+   [
+    "Open Sans 700",
+    13
+   ],
+   [
+    "Noto Serif 700",
+    7
+   ],
+   [
+    "Open Sans 600",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    120
+   ],
+   [
+    "14.4px",
+    12
+   ],
+   [
+    "17.6px",
+    10
+   ],
+   [
+    "20.8px",
+    9
+   ],
+   [
+    "15.2px",
+    5
+   ],
+   [
+    "27.2px",
+    2
+   ],
+   [
+    "18px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    9
+   ],
+   [
+    "32px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.2) 0px 43px 43px -6px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Exklusive Tischkultur & Wohnaccessoires",
+  "lang": "de-AT",
+  "description": "Entdecken Sie hochwertige Tischkultur, Dekoration und Wohnaccessoires bei Klammerth. Stilvolle Produkte und exzellenter Kundenservice – jetzt online shoppen!",
+  "h1": [
+   "ALLES FÜR EIN STILVOLLES WEIHNACHTEN"
+  ],
+  "nav": [
+   "Shop the Look",
+   "Gedeckter Tisch",
+   "Geschirr",
+   "Sets & Serien",
+   "Teller",
+   "Tassen & Becher",
+   "Schalen & Schüsseln",
+   "Servieren & Zubehör",
+   "Besteck",
+   "Besteck-Sets",
+   "Einzelteile",
+   "Gläser",
+   "Wassergläser",
+   "Weingläser"
+  ]
+ },
+ "fontsLoaded": [
+  "Open Sans 400",
+  "Open Sans 600",
+  "Open Sans 700",
+  "Noto Serif 400",
+  "Noto Serif 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 5312,
+ "mobilePageHeight": 5745,
+ "mobileOverflowX": false
+}

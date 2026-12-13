@@ -1,0 +1,263 @@
+{
+ "id": "s0260",
+ "url": "https://www.dateofbirth.com.au",
+ "capturedAt": "2026-12-11T05:32:15.168Z",
+ "finalUrl": "https://www.dateofbirth.com.au/",
+ "tokens": {
+  "title": "Branding & Design Agency Melbourne | Date Of Birth",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--color-scheme-1--background": "var(--_primitives---colors--white)",
+   "--_typography---font-styles--body": "\"Nb Akademie\",Arial,sans-serif",
+   "--color-scheme-1--text": "var(--_primitives---colors--neutral-darkest)",
+   "--_typography---font-styles--heading": "\"Founders Grotesk Condensed\",Arial,sans-serif",
+   "--_ui-styles---radius--small": ".25rem",
+   "--_primitives---colors--background-grey": "#f5f5f7",
+   "--_typography---font-styles--heading-condensed": "\"Founders Grotesk X Condensed\",Impact,sans-serif",
+   "--_primitives---colors--white": "#fff",
+   "--_primitives---colors--neutral-darkest": "black",
+   "--text-color--text-alternate<deleted|relume-variable-text-color-3>": "var(--base-color-neutral--white\\<deleted\\|relume-variable-color-neutral-2\\>)",
+   "--_primitives---opacity--neutral-darkest-30": "#0000004d",
+   "--_primitives---opacity--transparent": "transparent",
+   "--_primitives---colors--neutral-lightest": "#eee",
+   "--_primitives---opacity--neutral-darkest-60": "#0009",
+   "--_primitives---opacity--white-60": "#fff9",
+   "--_ui-styles---stroke--border-width": "1px",
+   "--color-scheme-1--border": "var(--_primitives---opacity--neutral-darkest-30)",
+   "--_ui-styles---radius--medium": "1.5rem",
+   "--color-scheme-1--foreground": "var(--_primitives---colors--neutral-lightest)",
+   "--background-color--background-secondary<deleted|relume-variable-background-color-2>": "var(--base-color-neutral--neutral-lightest\\<deleted\\|relume-variable-color-neutral-3\\>)",
+   "--border-color--border-primary<deleted|relume-variable-border-color-1>": "var(--base-color-neutral--black\\<deleted\\|relume-variable-color-neutral-1\\>)",
+   "--_primitives---colors--neutral-light": "#aaa",
+   "--_ui-styles---radius--large": "3rem",
+   "--color-scheme-1--accent": "var(--_primitives---colors--neutral-darkest)",
+   "--_primitives---colors--neutral-lighter": "#ccc",
+   "--_primitives---colors--neutral-darker": "#222",
+   "--_primitives---colors--neutral-dark": "#444",
+   "--_ui-styles---stroke--divider-width": "1px",
+   "--_primitives---opacity--neutral-darkest-25": "#00000040",
+   "--_primitives---opacity--neutral-darkest-50": "#00000080",
+   "--_primitives---colors--translucent-grey": "#d7d7d799",
+   "--_primitives---opacity--neutral-darkest-40": "#0006",
+   "--homepage": "var(--_typography---font-styles--body)",
+   "--_primitives---colors--neutral": "#666",
+   "--_typography---test": "var(--_typography---font-styles--body)",
+   "--_primitives---opacity--white-5": "#ffffff0d",
+   "--_primitives---opacity--white-10": "#ffffff1a",
+   "--_primitives---opacity--white-15": "#ffffff26",
+   "--_primitives---opacity--white-20": "#fff3",
+   "--_primitives---opacity--white-30": "#ffffff4d",
+   "--_primitives---opacity--white-40": "#fff6",
+   "--_primitives---opacity--white-50": "#ffffff80",
+   "--_primitives---opacity--neutral-darkest-5": "#0000000d",
+   "--_primitives---opacity--neutral-darkest-10": "#0000001a",
+   "--_primitives---opacity--neutral-darkest-15": "#00000026",
+   "--_primitives---opacity--neutral-darkest-20": "#0003",
+   "--base-color-neutral--white<deleted|relume-variable-color-neutral-2>": "white",
+   "--base-color-neutral--neutral-lightest<deleted|relume-variable-color-neutral-3>": "#eee",
+   "--base-color-neutral--black<deleted|relume-variable-color-neutral-1>": "black"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    142
+   ],
+   [
+    "rgba(0, 0, 0, 0.5)",
+    8
+   ],
+   [
+    "rgb(34, 34, 34)",
+    1
+   ],
+   [
+    "rgb(180, 35, 24)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(255, 255, 255, 0.6)",
+    12
+   ],
+   [
+    "",
+    11
+   ],
+   [
+    "rgba(215, 215, 215, 0.6)",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0.25)",
+    5
+   ],
+   [
+    "rgb(245, 245, 247)",
+    4
+   ],
+   [
+    "rgb(255, 255, 255)",
+    3
+   ],
+   [
+    "rgb(0, 0, 0)",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "Nb Akademie 600",
+    69
+   ],
+   [
+    "Nb Akademie 400",
+    52
+   ],
+   [
+    "Nb Akademie 700",
+    12
+   ],
+   [
+    "Nb Akademie 500",
+    11
+   ],
+   [
+    "Founders Grotesk Condensed 400",
+    5
+   ],
+   [
+    "Founders Grotesk X Condensed 600",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    56
+   ],
+   [
+    "18px",
+    31
+   ],
+   [
+    "20px",
+    28
+   ],
+   [
+    "30px",
+    13
+   ],
+   [
+    "16px",
+    13
+   ],
+   [
+    "90px",
+    5
+   ],
+   [
+    "70px",
+    2
+   ],
+   [
+    "36px",
+    2
+   ],
+   [
+    "128px",
+    1
+   ],
+   [
+    "54px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    48
+   ],
+   [
+    "16px",
+    12
+   ],
+   [
+    "99990px",
+    12
+   ],
+   [
+    "",
+    11
+   ],
+   [
+    "999px",
+    7
+   ],
+   [
+    "99px",
+    4
+   ],
+   [
+    "1440px",
+    3
+   ],
+   [
+    "20px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    11
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Branding & Design Agency Melbourne | Date Of Birth",
+  "lang": "en",
+  "description": "From brand creation to brand evolution we create the next generation of brands for today – let's start something new",
+  "h1": [
+   "Date of Birth — Branding & Design Agency in Melbourne"
+  ],
+  "nav": [
+   "Menu",
+   "Work",
+   "Agency",
+   "Services",
+   "News",
+   "Insights",
+   "Contact",
+   "Work",
+   "About",
+   "News",
+   "Contact",
+   "Instagram",
+   "LinkedIn",
+   "Behance"
+  ]
+ },
+ "fontsLoaded": [
+  "Founders Grotesk Condensed 500",
+  "Nb Akademie 500",
+  "Founders Grotesk X Condensed 600",
+  "Nb Akademie 600",
+  "Nb Akademie 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 11,
+  "libs": [
+   "gsap",
+   "Lenis",
+   "ScrollTrigger",
+   "Swiper"
+  ]
+ },
+ "pageHeight": 7447,
+ "mobilePageHeight": 4857,
+ "mobileOverflowX": false
+}

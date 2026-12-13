@@ -1,0 +1,229 @@
+{
+ "id": "s0640",
+ "url": "https://www.genesis.live",
+ "capturedAt": "2026-12-11T05:40:57.813Z",
+ "finalUrl": "https://www.genesis.live/",
+ "tokens": {
+  "title": "Genesis Soil Intelligence",
+  "body": "rgb(14, 18, 11)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(55, 65, 81)",
+    73
+   ],
+   [
+    "rgb(17, 24, 39)",
+    59
+   ],
+   [
+    "rgb(255, 255, 255)",
+    33
+   ],
+   [
+    "rgba(255, 255, 255, 0.98)",
+    22
+   ],
+   [
+    "rgb(0, 0, 0)",
+    20
+   ],
+   [
+    "rgba(249, 251, 255, 0.67)",
+    18
+   ],
+   [
+    "rgb(107, 114, 128)",
+    13
+   ],
+   [
+    "rgba(17, 24, 39, 0.98)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    34
+   ],
+   [
+    "rgba(14, 28, 56, 0.41)",
+    17
+   ],
+   [
+    "rgba(17, 24, 39, 0.02)",
+    10
+   ],
+   [
+    "rgba(5, 19, 50, 0.18)",
+    9
+   ],
+   [
+    "rgba(255, 255, 255, 0.1)",
+    7
+   ],
+   [
+    "rgb(17, 24, 39)",
+    4
+   ],
+   [
+    "rgba(255, 255, 255, 0.4)",
+    3
+   ],
+   [
+    "rgba(255, 255, 255, 0.98)",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "IBM Plex Sans 400",
+    192
+   ],
+   [
+    "IBM Plex Sans 500",
+    60
+   ],
+   [
+    "IBM Plex Sans 300",
+    6
+   ],
+   [
+    "sans-serif 400",
+    3
+   ],
+   [
+    "IBM Plex Mono 400",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18px",
+    84
+   ],
+   [
+    "16px",
+    56
+   ],
+   [
+    "14px",
+    47
+   ],
+   [
+    "48px",
+    31
+   ],
+   [
+    "20px",
+    18
+   ],
+   [
+    "24px",
+    8
+   ],
+   [
+    "12px",
+    6
+   ],
+   [
+    "32px",
+    5
+   ],
+   [
+    "64px",
+    2
+   ],
+   [
+    "56px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "10px",
+    34
+   ],
+   [
+    "4px",
+    32
+   ],
+   [
+    "99px",
+    32
+   ],
+   [
+    "32px",
+    31
+   ],
+   [
+    "16px",
+    22
+   ],
+   [
+    "12px",
+    22
+   ],
+   [
+    "999px",
+    20
+   ],
+   [
+    "8px",
+    12
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.18) 0px 0.602187px 0.602187px -1.25px, rgba(0, 0, 0, 0.16) 0px 2.28853px 2.28853px -2.5px, rgba(0, 0, 0, 0.06) 0px 10px 10px -3.75px",
+    19
+   ],
+   [
+    "rgba(37, 14, 14, 0.03) 0px 3px 6px 0px, rgba(37, 14, 14, 0.03) 0px 12px 12px 0px, rgba(37, 14, 14, 0.02) 0px 26px 16px 0px, rgba(37, 14, 14, 0) 0px 46px 18px 0px, rgba(37, 14, 14, 0) 0px 72px 20px 0px",
+    17
+   ],
+   [
+    "rgba(17, 24, 39, 0.35) 0px 0.602187px 0.602187px -1.25px, rgba(17, 24, 39, 0.31) 0px 2.28853px 2.28853px -2.5px, rgba(17, 24, 39, 0.12) 0px 10px 10px -3.75px",
+    14
+   ],
+   [
+    "rgba(0, 0, 0, 0.18) 0px 0.602187px 0.602187px -1.25px, rgba(0, 0, 0, 0.16) 0px 2.28853px 2.28853px -2.5px, rgba(0, 0, 0, 0.06) 0px 10px 10px -3.75px, rgba(0, 0, 0, 0.04) 0px 0px 0px 1px",
+    10
+   ],
+   [
+    "rgba(0, 0, 0, 0.04) 0px 0px 0px 1px",
+    7
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.gstatic.com/",
+   "https://fonts.gstatic.com/"
+  ]
+ },
+ "meta": {
+  "title": "Genesis Soil Intelligence",
+  "lang": "en",
+  "description": "Business sustainability powered by Soil Intelligence",
+  "h1": [
+   "Business Sustainability",
+   "powered by Soil Intelligence"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "IBM Plex Sans 300",
+  "IBM Plex Mono 400",
+  "IBM Plex Sans 400",
+  "IBM Plex Sans 500",
+  "IBM Plex Sans Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 25,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 9055,
+ "mobilePageHeight": 11379,
+ "mobileOverflowX": false
+}

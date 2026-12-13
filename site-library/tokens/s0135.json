@@ -1,0 +1,192 @@
+{
+ "id": "s0135",
+ "url": "https://dropli.st",
+ "capturedAt": "2026-12-11T05:28:25.956Z",
+ "finalUrl": "https://trydroplist.com/",
+ "tokens": {
+  "title": "Droplist — Calm Daily Planner, Notes & Checklist App",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--bg": "#FFFFFF",
+   "--ink": "#000",
+   "--muted": "rgba(0,0,0,0.40)",
+   "--panel": "#F4F6FA",
+   "--orange": "#FF5800"
+  },
+  "textColors": [
+   [
+    "rgba(0, 0, 0, 0.4)",
+    27
+   ],
+   [
+    "rgb(0, 0, 0)",
+    23
+   ],
+   [
+    "rgb(255, 255, 255)",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.32)",
+    3
+   ],
+   [
+    "rgb(255, 88, 0)",
+    2
+   ],
+   [
+    "rgb(58, 109, 200)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 88, 0)",
+    3
+   ],
+   [
+    "rgb(249, 250, 251)",
+    3
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgb(230, 238, 255)",
+    1
+   ],
+   [
+    "rgb(255, 224, 204)",
+    1
+   ],
+   [
+    "rgb(253, 236, 227)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Funnel Sans 400",
+    30
+   ],
+   [
+    "DL-Bold 700",
+    25
+   ],
+   [
+    "Funnel Sans 600",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    17
+   ],
+   [
+    "20px",
+    8
+   ],
+   [
+    "18px",
+    7
+   ],
+   [
+    "48px",
+    6
+   ],
+   [
+    "32px",
+    5
+   ],
+   [
+    "15px",
+    5
+   ],
+   [
+    "13px",
+    4
+   ],
+   [
+    "30px",
+    3
+   ],
+   [
+    "28px",
+    2
+   ],
+   [
+    "14px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "28px",
+    3
+   ],
+   [
+    "20px",
+    3
+   ],
+   [
+    "12px",
+    2
+   ],
+   [
+    "14px",
+    2
+   ],
+   [
+    "10px",
+    2
+   ],
+   [
+    "24px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.04) 0px 1px 2px 0px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.05) 0px 3px 0px 0px",
+    2
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Funnel+Sans:wght@400;500;600;700&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Droplist — Calm Daily Planner, Notes & Checklist App",
+  "lang": "en",
+  "description": "A calm daily planner and notes app. Track tasks, journal, and plan goals, designed for people who always go back to pen and paper.",
+  "h1": [
+   "droplist is the notes app for\npeople who love pen\n & paper"
+  ],
+  "nav": [
+   "sign in"
+  ]
+ },
+ "fontsLoaded": [
+  "Funnel Sans 400",
+  "Funnel Sans 600",
+  "DL-Bold 700",
+  "Phosphor-Bold normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 3,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 7177,
+ "mobilePageHeight": 4902,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,181 @@
+{
+ "id": "s0205",
+ "url": "https://letude.group",
+ "capturedAt": "2026-12-11T05:30:46.038Z",
+ "finalUrl": "https://letude.group/",
+ "tokens": {
+  "title": "L'Étude — Modular Creative Studio",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--screen": "var(--vh)",
+   "--container-width": "1800px",
+   "--margin-side": "16px",
+   "--inset": "16px",
+   "--inset-top": "clamp(64px, 13vw, 88px)",
+   "--inset-sticky": "min(10vw, 120px)",
+   "--columns": "10",
+   "--cols": "var(--columns)",
+   "--column": "calc(min(var(--container-width), 100vw) / var(--cols))",
+   "--color-primary": "#012094",
+   "--color-secondary": "#ee382b",
+   "--color-gray": "#9597a7",
+   "--color-bg": "var(--color-gray)",
+   "--color-graydark": "#151515",
+   "--color-graydark-rgb": "21, 21, 21",
+   "--color-beige": "#f6e9d9",
+   "--color-text": "var(--color-graydark)",
+   "--color-white": "#fff",
+   "--color-error": "#ee382b",
+   "--font-sans": "\"Indivisible\", helvetica, arial, sans-serif",
+   "--space-md": "clamp(48px, 3.5vw, 72px)",
+   "--space-lg": "clamp(96px, 7vw, 120px)",
+   "--space-xl": "clamp(144px, 10vw, 160px)",
+   "--ease-quart": "cubic-bezier(.165, .84, .44, 1)",
+   "--ease-quart-inout": "cubic-bezier(.76, 0, .24, 1)",
+   "--ease-cubic": "cubic-bezier(.33, 1, .68, 1)",
+   "--ease-cubic-inout": "cubic-bezier(.785, .135, .15, .86)"
+  },
+  "textColors": [
+   [
+    "rgb(21, 21, 21)",
+    39
+   ],
+   [
+    "rgb(1, 32, 148)",
+    34
+   ],
+   [
+    "rgb(238, 56, 43)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "",
+    7
+   ],
+   [
+    "rgb(238, 56, 43)",
+    5
+   ],
+   [
+    "rgb(149, 151, 167)",
+    2
+   ],
+   [
+    "rgb(1, 32, 148)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Indivisible 550",
+    29
+   ],
+   [
+    "Indivisible 700",
+    19
+   ],
+   [
+    "Indivisible 650",
+    12
+   ],
+   [
+    "Indivisible 600",
+    9
+   ],
+   [
+    "Indivisible 500",
+    7
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13.008px",
+    43
+   ],
+   [
+    "32px",
+    18
+   ],
+   [
+    "24px",
+    4
+   ],
+   [
+    "16px",
+    4
+   ],
+   [
+    "56px",
+    3
+   ],
+   [
+    "19.152px",
+    1
+   ],
+   [
+    "72px",
+    1
+   ],
+   [
+    "100.8px",
+    1
+   ],
+   [
+    "14px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    12
+   ],
+   [
+    "",
+    7
+   ],
+   [
+    "900px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    7
+   ]
+  ],
+  "fontLinks": [
+   "https://letude.group/fonts/IndivisibleVariable.woff2",
+   "https://letude.group/fonts/IndivisibleVariableItalic.woff2"
+  ]
+ },
+ "meta": {
+  "title": "L'Étude — Modular Creative Studio",
+  "lang": "en",
+  "description": "We are an international boutique studio, blending design cultures and technology to craft brand universes and multi-sensory experiences.",
+  "h1": [
+   "We\nare\nan\ninternational\nboutique\nstudio,\nblending\ndesign\ncultures\nand\ntechnology\nto\ncraft\nbrand\nuniverses\nand\nmulti-sensory\nexperiences."
+  ],
+  "nav": [
+   "W\nork",
+   "INFO",
+   "C\nontact"
+  ]
+ },
+ "fontsLoaded": [
+  "Indivisible 1 999",
+  "Indivisible 1 999 italic"
+ ],
+ "motionHints": {
+  "runningAnimations": 4,
+  "canvas": 0,
+  "video": 7,
+  "libs": []
+ },
+ "pageHeight": 8285,
+ "mobilePageHeight": 7542,
+ "mobileOverflowX": false
+}

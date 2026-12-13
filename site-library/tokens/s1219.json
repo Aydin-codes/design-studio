@@ -1,0 +1,198 @@
+{
+ "id": "s1219",
+ "url": "https://www.leandra-isler.ch/en",
+ "capturedAt": "2026-12-11T05:54:48.346Z",
+ "finalUrl": "https://www.leandra-isler.ch/en",
+ "tokens": {
+  "title": "Naturopathy & Atlasology near Zurich – Leandra Isler",
+  "body": "rgb(143, 119, 75)",
+  "cssVars": {
+   "--white": "#f4e6cd",
+   "--black": "#1e211e",
+   "--spacing--letter-spacing-h1": "-.045em",
+   "--spacing--line-height-h2": "1em",
+   "--primary": "#888151",
+   "--primary-hover": "#a29a65",
+   "--border": "#1e211e33",
+   "--box": "#a58f6417",
+   "--text-medium": "#1e211e",
+   "--spacing--letter-spacing-h2": "-.03em",
+   "--spacing--line-height-h1": ".9em",
+   "--text-light": "#b4b4b4",
+   "--box-full-color": "#edddc3",
+   "--transparent": "transparent",
+   "--spacing--margin-desktop": "120px",
+   "--border-radius": "4px",
+   "--red": "#8c3b28",
+   "--primary-dark": "#7b7447"
+  },
+  "textColors": [
+   [
+    "rgb(162, 154, 101)",
+    171
+   ],
+   [
+    "rgb(30, 33, 30)",
+    110
+   ],
+   [
+    "rgb(244, 230, 205)",
+    9
+   ],
+   [
+    "rgb(0, 0, 0)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(237, 221, 195)",
+    34
+   ],
+   [
+    "rgb(30, 33, 30)",
+    22
+   ],
+   [
+    "rgba(126, 79, 0, 0.08)",
+    8
+   ],
+   [
+    "rgb(31, 31, 31)",
+    4
+   ],
+   [
+    "rgba(255, 255, 255, 0.12)",
+    4
+   ],
+   [
+    "rgb(136, 129, 81)",
+    3
+   ],
+   [
+    "rgba(165, 143, 100, 0.09)",
+    3
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "PP Neue Montreal 400",
+    243
+   ],
+   [
+    "PP Neue Montreal 500",
+    50
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18px",
+    115
+   ],
+   [
+    "14px",
+    55
+   ],
+   [
+    "57.6px",
+    39
+   ],
+   [
+    "16px",
+    19
+   ],
+   [
+    "43.2px",
+    19
+   ],
+   [
+    "172.8px",
+    18
+   ],
+   [
+    "24px",
+    9
+   ],
+   [
+    "187.2px",
+    6
+   ],
+   [
+    "40px",
+    4
+   ],
+   [
+    "20px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    89
+   ],
+   [
+    "50px",
+    32
+   ],
+   [
+    "50%",
+    2
+   ],
+   [
+    "8px",
+    2
+   ],
+   [
+    "100px",
+    1
+   ],
+   [
+    "4px 4px 0px 0px",
+    1
+   ],
+   [
+    "8.29364px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.07) 0px 0px 10px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Naturopathy & Atlasology near Zurich – Leandra Isler",
+  "lang": "en",
+  "description": "Naturopathic practice in Volketswil near Zurich: Traditional European Naturopathy, Atlasology, gut health and massage. Consultations in English.",
+  "h1": [
+   "Practice for\nAtlasology\nand\nNaturopathy\nin Zurich Volketswil"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "PP Neue Montreal 500",
+  "PP Neue Montreal 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 50,
+  "canvas": 2,
+  "video": 0,
+  "libs": [
+   "gsap",
+   "Lenis",
+   "barba",
+   "Swiper"
+  ]
+ },
+ "pageHeight": 1800,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

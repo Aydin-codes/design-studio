@@ -1,0 +1,160 @@
+{
+ "id": "s0344",
+ "url": "https://www.hamolin.com",
+ "capturedAt": "2026-12-11T05:34:14.174Z",
+ "finalUrl": "https://hamolin.com/",
+ "tokens": {
+  "title": "Hamolin",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    6
+   ],
+   [
+    "rgb(150, 150, 150)",
+    6
+   ],
+   [
+    "rgb(0, 0, 0)",
+    5
+   ],
+   [
+    "rgb(171, 171, 171)",
+    2
+   ],
+   [
+    "rgb(226, 226, 226)",
+    1
+   ],
+   [
+    "rgb(145, 145, 145)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    7
+   ],
+   [
+    "rgb(0, 0, 0)",
+    6
+   ],
+   [
+    "rgb(22, 22, 22)",
+    1
+   ],
+   [
+    "rgb(137, 137, 137)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Source Sans Pro 400",
+    11
+   ],
+   [
+    "Playfair Display 400",
+    3
+   ],
+   [
+    "Source Sans Pro 700",
+    3
+   ],
+   [
+    "GD Sherpa 400",
+    2
+   ],
+   [
+    "Montserrat 700",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    5
+   ],
+   [
+    "12px",
+    5
+   ],
+   [
+    "16px",
+    4
+   ],
+   [
+    "26px",
+    2
+   ],
+   [
+    "62px",
+    2
+   ],
+   [
+    "22px",
+    2
+   ],
+   [
+    "44px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    7
+   ],
+   [
+    "2px",
+    1
+   ],
+   [
+    "7px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(150, 150, 150) 0px 1px 3px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.3) 0px 2px 6px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Hamolin",
+  "lang": "en-US",
+  "description": "Hamolin.com: Launching Soon! Stay tuned for updates. Contact us for inquiries and newsletter subscriptions.",
+  "h1": [
+   "Designing Tomorrow's Spaces",
+   "Designing Tomorrow's Spaces"
+  ],
+  "nav": [
+   "HAMOLIN"
+  ]
+ },
+ "fontsLoaded": [
+  "Playfair Display 400",
+  "Source Sans Pro 400",
+  "Source Sans Pro 700",
+  "Montserrat 700",
+  "GD Sherpa normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 1634,
+ "mobilePageHeight": 1410,
+ "mobileOverflowX": false
+}

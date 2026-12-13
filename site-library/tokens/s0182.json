@@ -1,0 +1,229 @@
+{
+ "id": "s0182",
+ "url": "https://neuemontreal.com",
+ "capturedAt": "2026-12-11T05:29:56.882Z",
+ "finalUrl": "https://neuemontreal.com/",
+ "tokens": {
+  "title": "PP Neue Montreal – Grotesque Font by Pangram Pangram",
+  "body": "rgb(26, 26, 26)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(26, 26, 26)",
+    332
+   ],
+   [
+    "rgb(240, 231, 212)",
+    324
+   ],
+   [
+    "rgb(0, 0, 0)",
+    101
+   ],
+   [
+    "rgb(235, 235, 235)",
+    81
+   ],
+   [
+    "rgb(255, 64, 0)",
+    23
+   ],
+   [
+    "rgb(37, 37, 37)",
+    22
+   ],
+   [
+    "rgb(0, 255, 64)",
+    3
+   ],
+   [
+    "rgb(67, 101, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(26, 26, 26)",
+    23
+   ],
+   [
+    "rgb(0, 0, 0)",
+    14
+   ],
+   [
+    "rgb(240, 231, 212)",
+    9
+   ],
+   [
+    "rgb(255, 110, 62)",
+    5
+   ],
+   [
+    "rgb(24, 188, 66)",
+    5
+   ],
+   [
+    "rgb(97, 87, 189)",
+    4
+   ],
+   [
+    "rgb(235, 235, 235)",
+    4
+   ],
+   [
+    "rgb(216, 47, 47)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "PP Neue Montreal Text Regular 400",
+    379
+   ],
+   [
+    "PP Neue Montreal Text Variable Variable Regular 400",
+    260
+   ],
+   [
+    "PP Neue Montreal Regular 400",
+    83
+   ],
+   [
+    "PP Neue Montreal Bold 700",
+    65
+   ],
+   [
+    "PP Neue Montreal Extrabold Italic 800",
+    23
+   ],
+   [
+    "PP Neue Montreal Text Light Italic 300",
+    19
+   ],
+   [
+    "PP Neue Montreal Text Italic 400",
+    17
+   ],
+   [
+    "PP Neue Montreal Text Semibold 600",
+    13
+   ]
+  ],
+  "fontSizes": [
+   [
+    "24px",
+    406
+   ],
+   [
+    "16px",
+    246
+   ],
+   [
+    "74.08px",
+    56
+   ],
+   [
+    "19.2px",
+    43
+   ],
+   [
+    "14px",
+    34
+   ],
+   [
+    "199px",
+    23
+   ],
+   [
+    "80px",
+    19
+   ],
+   [
+    "40px",
+    15
+   ],
+   [
+    "48px",
+    11
+   ],
+   [
+    "144px",
+    9
+   ]
+  ],
+  "radii": [
+   [
+    "1000px",
+    9
+   ],
+   [
+    "10px",
+    3
+   ],
+   [
+    "6px",
+    2
+   ],
+   [
+    "999px",
+    2
+   ],
+   [
+    "100px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "PP Neue Montreal – Grotesque Font by Pangram Pangram",
+  "lang": "en-CA",
+  "description": "Discover PP Neue Montreal, the timeless grotesque sans serif by Pangram Pangram. Built for branding, UI & editorial design with multiple weights.",
+  "h1": [
+   "Everything you need to know to experience PP Neue Montreal to its fullest."
+  ],
+  "nav": [
+   "S\nt\no\nr\ny",
+   "I\nn\n \nu\ns\ne",
+   "W\ne\ni\ng\nh\nt\ns",
+   "L\ni\ng\na\nt\nu\nr\ne\ns",
+   "L\na\nn\ng\nu\na\ng\ne\ns",
+   "A\nc\nc\ne\nn\nt\ns",
+   "V\na\nr\ni\na\nn\nt\ns"
+  ]
+ },
+ "fontsLoaded": [
+  "PP Neue Montreal Text Medium 500",
+  "PP Neue Montreal Text Regular 400",
+  "PP Neue Montreal Hairline 100",
+  "PP Neue Montreal Extralight 150",
+  "PP Neue Montreal Thin 250",
+  "PP Neue Montreal Light 300",
+  "PP Neue Montreal Book 350",
+  "PP Neue Montreal Regular 400",
+  "PP Neue Montreal Medium 500",
+  "PP Neue Montreal Semibold 600",
+  "PP Neue Montreal Bold 700",
+  "PP Neue Montreal Extrabold 800",
+  "PP Neue Montreal Black 900",
+  "PP Neue Montreal Extrabold Italic 800 italic",
+  "PP Neue Montreal Text Thin 250",
+  "PP Neue Montreal Text Light Italic 300 italic",
+  "PP Neue Montreal Text Italic 400 italic",
+  "PP Neue Montreal Text Semibold 600",
+  "PP Neue Montreal Variable Variable Regular 400",
+  "PP Neue Montreal Text Variable Variable Regular 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 56,
+  "canvas": 0,
+  "video": 1,
+  "libs": [
+   "lottie"
+  ]
+ },
+ "pageHeight": 22708,
+ "mobilePageHeight": 16989,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,176 @@
+{
+ "id": "s1260",
+ "url": "https://sinceyouarrived.world",
+ "capturedAt": "2026-12-11T05:56:23.146Z",
+ "finalUrl": "https://sinceyouarrived.world/",
+ "tokens": {
+  "title": "Since You Arrived — A Series",
+  "body": "rgb(6, 6, 6)",
+  "cssVars": {
+   "--cream": "#f2ead8",
+   "--bg": "#060606"
+  },
+  "textColors": [
+   [
+    "rgba(242, 234, 216, 0.55)",
+    10
+   ],
+   [
+    "rgba(242, 234, 216, 0.4)",
+    5
+   ],
+   [
+    "rgba(242, 234, 216, 0.95)",
+    5
+   ],
+   [
+    "rgba(242, 234, 216, 0.2)",
+    3
+   ],
+   [
+    "rgba(242, 234, 216, 0.85)",
+    1
+   ],
+   [
+    "rgba(242, 234, 216, 0.28)",
+    1
+   ],
+   [
+    "rgba(242, 234, 216, 0.18)",
+    1
+   ],
+   [
+    "rgba(242, 234, 216, 0.62)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(242, 234, 216)",
+    10
+   ],
+   [
+    "rgba(242, 234, 216, 0.2)",
+    5
+   ],
+   [
+    "rgba(246, 195, 114, 0.5)",
+    5
+   ],
+   [
+    "rgb(12, 9, 7)",
+    1
+   ],
+   [
+    "rgb(7, 11, 18)",
+    1
+   ],
+   [
+    "rgb(10, 10, 10)",
+    1
+   ],
+   [
+    "rgb(7, 10, 16)",
+    1
+   ],
+   [
+    "rgb(6, 6, 6)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "JetBrains Mono 300",
+    15
+   ],
+   [
+    "Fraunces 300",
+    11
+   ],
+   [
+    "JetBrains Mono 400",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "20px",
+    6
+   ],
+   [
+    "9px",
+    6
+   ],
+   [
+    "11px",
+    5
+   ],
+   [
+    "10px",
+    5
+   ],
+   [
+    "8px",
+    4
+   ],
+   [
+    "54px",
+    1
+   ],
+   [
+    "22px",
+    1
+   ],
+   [
+    "13px",
+    1
+   ],
+   [
+    "18px",
+    1
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    7
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(246, 195, 114, 0.32) 0px 0px 5px 1px",
+    5
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;1,9..144,300;1,9..144,400&family=JetBrains+Mono:wght@300&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Since You Arrived — A Series",
+  "lang": "en",
+  "description": "Five volumes. Five kinds of presence. One series.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Fraunces 300 italic",
+  "Fraunces 300",
+  "JetBrains Mono 300"
+ ],
+ "motionHints": {
+  "runningAnimations": 12,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,161 @@
+{
+ "id": "s0538",
+ "url": "https://www.title.org.uk",
+ "capturedAt": "2026-12-11T05:39:04.480Z",
+ "finalUrl": "https://www.title.org.uk/",
+ "tokens": {
+  "title": "Title Pages | The Investigative Topics on Life on Earth 🌍",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    50
+   ],
+   [
+    "rgb(255, 255, 255)",
+    26
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(240, 239, 237)",
+    18
+   ],
+   [
+    "rgba(255, 255, 255, 0.3)",
+    8
+   ],
+   [
+    "rgb(192, 191, 190)",
+    8
+   ],
+   [
+    "rgb(255, 255, 255)",
+    5
+   ],
+   [
+    "rgb(0, 0, 0)",
+    3
+   ],
+   [
+    "rgba(255, 255, 255, 0.2)",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.3)",
+    2
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "neue-haas-grotesk-display 500",
+    54
+   ],
+   [
+    "p22-mackinac-pro 400",
+    14
+   ],
+   [
+    "p22-mackinac-pro 500",
+    6
+   ],
+   [
+    "neue-haas-grotesk-display 600",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "19.1219px",
+    21
+   ],
+   [
+    "27.9463px",
+    18
+   ],
+   [
+    "14px",
+    12
+   ],
+   [
+    "57.3512px",
+    6
+   ],
+   [
+    "23.8244px",
+    6
+   ],
+   [
+    "13.1756px",
+    5
+   ],
+   [
+    "12.595px",
+    4
+   ],
+   [
+    "85px",
+    2
+   ],
+   [
+    "61.4731px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "30px",
+    9
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.gstatic.com/",
+   "https://fonts.gstatic.com/"
+  ]
+ },
+ "meta": {
+  "title": "Title Pages | The Investigative Topics on Life on Earth 🌍",
+  "lang": "",
+  "description": "",
+  "h1": [],
+  "nav": [
+   "STORIES",
+   "DIRECTORY",
+   "SUBMIT A STORY",
+   "About",
+   "Contact",
+   "Instagram",
+   "Legal"
+  ]
+ },
+ "fontsLoaded": [
+  "p22-mackinac-pro 400",
+  "neue-haas-grotesk-display 400",
+  "neue-haas-grotesk-display 500",
+  "neue-haas-grotesk-display 600"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 6689,
+ "mobilePageHeight": 4618,
+ "mobileOverflowX": false
+}

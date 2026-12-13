@@ -1,0 +1,402 @@
+{
+ "id": "s1221",
+ "url": "https://www.hevahealth.com",
+ "capturedAt": "2026-12-11T05:54:51.475Z",
+ "finalUrl": "https://www.hevahealth.com/",
+ "tokens": {
+  "title": "Modern Functional Medicine | Heva Health",
+  "body": "rgb(247, 245, 236)",
+  "cssVars": {
+   "--heva-color-green-10": "#e3e8d8",
+   "--heva-color-green-20": "#cdcec4",
+   "--heva-color-green-30": "#c7ccbe",
+   "--heva-color-green-70": "#6f7f5c",
+   "--heva-color-green-80": "#646b5a",
+   "--heva-color-green-100": "#343f2a",
+   "--heva-color-yellow-10": "#ffebcd",
+   "--heva-color-yellow-100": "#fafe86",
+   "--heva-color-blue-10": "#e3eef7",
+   "--heva-color-blue-100": "#2983ed",
+   "--heva-color-red-10": "#ffdbd8",
+   "--heva-color-red-100": "red",
+   "--heva-color-heva-white": "#f7f5ec",
+   "--heva-color-green-deep": "var(--heva-color-green-100)",
+   "--heva-color-cream-warm": "#f6f1e7",
+   "--heva-color-star-fill": "var(--heva-color-yellow-100)",
+   "--heva-color-dashboard-canvas": "#f0f2e4",
+   "--heva-color-error-ink": "#b42318",
+   "--heva-color-info-ink": "#175cd3",
+   "--heva-color-text-primary": "var(--heva-color-green-100)",
+   "--heva-color-text-secondary": "var(--heva-color-green-80)",
+   "--heva-color-text-inverse": "var(--heva-color-heva-white)",
+   "--heva-color-text-error": "var(--heva-color-error-ink)",
+   "--heva-color-text-info": "var(--heva-color-info-ink)",
+   "--heva-color-surface-canvas": "var(--heva-color-heva-white)",
+   "--heva-color-surface-subtle": "var(--heva-color-green-10)",
+   "--heva-color-surface-dark": "var(--heva-color-green-100)",
+   "--heva-color-surface-highlight": "var(--heva-color-yellow-100)",
+   "--heva-color-surface-dashboard": "var(--heva-color-dashboard-canvas)",
+   "--heva-color-surface-error": "var(--heva-color-red-10)",
+   "--heva-color-surface-info": "var(--heva-color-blue-10)",
+   "--heva-color-border-subtle": "var(--heva-color-green-30)",
+   "--heva-color-border-control": "var(--heva-color-green-80)",
+   "--heva-color-border-focus": "var(--heva-color-green-100)",
+   "--heva-color-border-error": "var(--heva-color-error-ink)",
+   "--heva-color-action-primary": "var(--heva-color-green-100)",
+   "--heva-color-action-hover": "var(--heva-color-green-80)",
+   "--heva-color-action-pressed": "var(--heva-color-green-100)",
+   "--heva-color-action-disabled": "var(--heva-color-green-20)",
+   "--heva-font-family-sans": "\"Inter\"",
+   "--heva-font-family-serif": "\"Instrument Serif\"",
+   "--heva-font-h1-size": "60px",
+   "--heva-font-h1-line-height": "60px",
+   "--heva-font-h1-letter-spacing": "-1.2px",
+   "--heva-font-h1-weight": "200",
+   "--heva-font-h1-mobile-size": "50px",
+   "--heva-font-h1-mobile-line-height": "50px",
+   "--heva-font-h1-mobile-letter-spacing": "-1px",
+   "--heva-font-h1-mobile-weight": "200",
+   "--heva-font-h2-size": "34px",
+   "--heva-font-h2-line-height": "38px",
+   "--heva-font-h2-letter-spacing": "-1.36px",
+   "--heva-font-h2-weight": "200",
+   "--heva-font-h3-size": "24px",
+   "--heva-font-h3-line-height": "32px",
+   "--heva-font-h3-letter-spacing": "-.96px",
+   "--heva-font-h3-weight": "200",
+   "--heva-font-h4-size": "20px",
+   "--heva-font-h4-line-height": "28px",
+   "--heva-font-h4-letter-spacing": "-.4px",
+   "--heva-font-h4-weight": "500",
+   "--heva-font-body-size": "16px",
+   "--heva-font-body-line-height": "26px",
+   "--heva-font-body-letter-spacing": "-.32px",
+   "--heva-font-body-weight": "400",
+   "--heva-font-body-medium-size": "16px",
+   "--heva-font-body-medium-line-height": "24px",
+   "--heva-font-body-medium-letter-spacing": "-.32px",
+   "--heva-font-body-medium-weight": "500",
+   "--heva-font-body-semi-size": "16px",
+   "--heva-font-body-semi-line-height": "24px",
+   "--heva-font-body-semi-letter-spacing": "-.32px",
+   "--heva-font-body-semi-weight": "600",
+   "--heva-font-body-small-size": "14px",
+   "--heva-font-body-small-line-height": "26px",
+   "--heva-font-body-small-letter-spacing": "-.28px",
+   "--heva-font-body-small-weight": "400",
+   "--heva-font-body-small-medium-size": "14px",
+   "--heva-font-body-small-medium-line-height": "26px",
+   "--heva-font-body-small-medium-letter-spacing": "-.28px",
+   "--heva-font-body-small-medium-weight": "500",
+   "--heva-font-detail-size": "12px",
+   "--heva-font-detail-line-height": "20px",
+   "--heva-font-detail-letter-spacing": "-.24px",
+   "--heva-font-detail-weight": "400",
+   "--heva-font-detail-medium-size": "12px",
+   "--heva-font-detail-medium-line-height": "20px",
+   "--heva-font-detail-medium-letter-spacing": "-.24px",
+   "--heva-font-detail-medium-weight": "500",
+   "--heva-font-detail-semi-size": "12px",
+   "--heva-font-detail-semi-line-height": "20px",
+   "--heva-font-detail-semi-letter-spacing": "-.24px",
+   "--heva-font-detail-semi-weight": "600",
+   "--heva-font-small-button-size": "14px",
+   "--heva-font-small-button-line-height": "14px",
+   "--heva-font-small-button-letter-spacing": "-.28px",
+   "--heva-font-small-button-weight": "500",
+   "--heva-font-normal-button-size": "16px",
+   "--heva-font-normal-button-line-height": "16px",
+   "--heva-font-normal-button-letter-spacing": "-.32px",
+   "--heva-font-normal-button-weight": "500",
+   "--heva-space-0": "0px",
+   "--heva-space-0_5": "2px",
+   "--heva-space-1": "4px",
+   "--heva-space-1_5": "6px",
+   "--heva-space-2": "8px",
+   "--heva-space-3": "12px",
+   "--heva-space-4": "16px",
+   "--heva-space-5": "20px",
+   "--heva-space-6": "24px",
+   "--heva-space-7": "28px",
+   "--heva-space-8": "32px",
+   "--heva-space-10": "40px",
+   "--heva-space-12": "48px",
+   "--heva-space-16": "64px",
+   "--heva-space-20": "80px",
+   "--heva-space-24": "96px",
+   "--heva-space-32": "128px",
+   "--heva-radius-control": "12px",
+   "--heva-radius-card": "16px",
+   "--heva-radius-dialog": "24px",
+   "--heva-radius-button": "30px",
+   "--heva-radius-pill": "9999px",
+   "--heva-radius-checkbox": "4px",
+   "--heva-size-control": "48px",
+   "--heva-size-control-large": "56px",
+   "--heva-size-icon": "20px",
+   "--heva-size-touch": "44px",
+   "--heva-size-thumbnail": "64px",
+   "--heva-border-width": "1px",
+   "--heva-border-selected": "2px",
+   "--heva-layout-panel-max": "448px",
+   "--heva-layout-content-max": "1280px",
+   "--heva-layout-section-mobile": "80px",
+   "--heva-layout-section-desktop": "128px",
+   "--heva-breakpoint-sm": "640px",
+   "--heva-breakpoint-md": "768px",
+   "--heva-breakpoint-lg": "1024px",
+   "--heva-breakpoint-xl": "1280px",
+   "--heva-breakpoint-2xl": "1536px",
+   "--heva-motion-duration-fast": ".15s",
+   "--heva-motion-duration-normal": ".2s",
+   "--heva-motion-duration-exit": ".25s",
+   "--heva-motion-easing-standard": "cubic-bezier(.25, .1, .25, 1)",
+   "--heva-opacity-disabled": ".5",
+   "--heva-opacity-backdrop": ".4",
+   "--heva-layer-sticky": "30",
+   "--heva-layer-toast": "60",
+   "--heva-layer-drawer-backdrop": "70",
+   "--heva-layer-drawer": "71",
+   "--heva-layer-dialog-backdrop": "80",
+   "--heva-layer-dialog": "81",
+   "--heva-layer-takeover": "100",
+   "--heva-shadow-main": "0px 2px 6px 0px #39442b12",
+   "--heva-shadow-toast": "0px 8px 24px 0px #39442b1f",
+   "--heva-shadow-dialog": "0px 16px 48px 0px #39442b2e",
+   "--heva-shadow-drawer": "-8px 0px 40px 0px #39442b1a",
+   "--heva-gradient-brand": "linear-gradient(180deg, #f6f1e7 0%, #39442b 100%)",
+   "--heva-font-sans": "var(--heva-font-family-sans), Arial, sans-serif",
+   "--heva-font-serif": "var(--heva-font-family-serif), Georgia, serif"
+  },
+  "textColors": [
+   [
+    "rgb(52, 63, 42)",
+    70
+   ],
+   [
+    "rgb(82, 99, 67)",
+    67
+   ],
+   [
+    "rgb(31, 36, 25)",
+    46
+   ],
+   [
+    "rgb(247, 245, 236)",
+    38
+   ],
+   [
+    "rgb(91, 97, 80)",
+    16
+   ],
+   [
+    "oklab(0.969218 -0.00130755 0.0120298 / 0.9)",
+    12
+   ],
+   [
+    "rgb(74, 81, 64)",
+    7
+   ],
+   [
+    "rgb(227, 232, 216)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(227, 232, 216)",
+    42
+   ],
+   [
+    "rgb(247, 245, 236)",
+    29
+   ],
+   [
+    "oklab(0.351189 -0.0246665 0.02879 / 0.85)",
+    24
+   ],
+   [
+    "rgb(255, 255, 255)",
+    10
+   ],
+   [
+    "rgb(52, 63, 42)",
+    8
+   ],
+   [
+    "rgb(100, 107, 90)",
+    4
+   ],
+   [
+    "oklab(0.922802 -0.0112682 0.0188558 / 0.5)",
+    3
+   ],
+   [
+    "rgb(251, 235, 216)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 400",
+    110
+   ],
+   [
+    "Inter 500",
+    64
+   ],
+   [
+    "Inter 600",
+    56
+   ],
+   [
+    "Instrument Serif 400",
+    22
+   ],
+   [
+    "Instrument Serif 500",
+    7
+   ],
+   [
+    "Instrument Serif 200",
+    5
+   ],
+   [
+    "Inter 700",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    87
+   ],
+   [
+    "11px",
+    38
+   ],
+   [
+    "16px",
+    34
+   ],
+   [
+    "12px",
+    32
+   ],
+   [
+    "13px",
+    17
+   ],
+   [
+    "15px",
+    15
+   ],
+   [
+    "18px",
+    14
+   ],
+   [
+    "24px",
+    8
+   ],
+   [
+    "48px",
+    5
+   ],
+   [
+    "28px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    74
+   ],
+   [
+    "16px",
+    26
+   ],
+   [
+    "18px",
+    8
+   ],
+   [
+    "12px",
+    6
+   ],
+   [
+    "24px",
+    4
+   ],
+   [
+    "14px",
+    4
+   ],
+   [
+    "30px",
+    2
+   ],
+   [
+    "999px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(57, 68, 43, 0.07) 0px 2px 6px 0px",
+    27
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(31, 36, 25, 0.16) 0px 12px 32px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(31, 36, 25, 0.12) 0px 14px 36px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.06) 0px 1px 6px 0px, rgba(0, 0, 0, 0.16) 0px 2px 32px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Modern Functional Medicine | Heva Health",
+  "lang": "en",
+  "description": "",
+  "h1": [
+   "Hormone & longevity care, built on your labs."
+  ],
+  "nav": [
+   "Weight Loss",
+   "Lab Testing",
+   "All Treatments",
+   "Our Clinics",
+   "Member Login",
+   "Book a Free Consult"
+  ]
+ },
+ "fontsLoaded": [
+  "Instrument Serif 400 italic",
+  "Instrument Serif 400",
+  "Inter 400",
+  "Inter 500",
+  "Inter 600",
+  "Inter 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 6545,
+ "mobilePageHeight": 9970,
+ "mobileOverflowX": false
+}

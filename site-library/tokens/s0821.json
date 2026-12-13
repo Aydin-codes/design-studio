@@ -1,0 +1,177 @@
+{
+ "id": "s0821",
+ "url": "https://www.readvisions.com/marvin",
+ "capturedAt": "2026-12-11T05:45:16.076Z",
+ "finalUrl": "https://www.readvisions.com/marvin",
+ "tokens": {
+  "title": "Marvin Visions — An Expressive Variable Font",
+  "body": "rgb(20, 20, 20)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(20, 20, 20)",
+    121
+   ],
+   [
+    "rgb(248, 248, 248)",
+    44
+   ],
+   [
+    "rgb(30, 30, 30)",
+    39
+   ],
+   [
+    "rgb(231, 71, 105)",
+    36
+   ],
+   [
+    "rgb(231, 70, 28)",
+    23
+   ],
+   [
+    "rgb(230, 95, 29)",
+    15
+   ],
+   [
+    "rgba(0, 0, 0, 0)",
+    10
+   ],
+   [
+    "rgb(240, 127, 35)",
+    7
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(248, 248, 248)",
+    23
+   ],
+   [
+    "rgb(20, 20, 20)",
+    6
+   ],
+   [
+    "rgb(255, 255, 255)",
+    3
+   ],
+   [
+    "rgb(255, 196, 0)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Bricolage Grotesque 400",
+    187
+   ],
+   [
+    "Marvin Visions Variable 20",
+    32
+   ],
+   [
+    "Marvin Visions Variable 170",
+    30
+   ],
+   [
+    "monospace 400",
+    17
+   ],
+   [
+    "Marvin Visions Variable 140",
+    8
+   ],
+   [
+    "IBM Plex Mono 400",
+    7
+   ],
+   [
+    "Marvin Visions Variable 100",
+    5
+   ],
+   [
+    "Marvin Visions Variable 50",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "21.6px",
+    136
+   ],
+   [
+    "17.28px",
+    44
+   ],
+   [
+    "167.4px",
+    21
+   ],
+   [
+    "19.44px",
+    17
+   ],
+   [
+    "18px",
+    12
+   ],
+   [
+    "388.8px",
+    10
+   ],
+   [
+    "28.8px",
+    10
+   ],
+   [
+    "189px",
+    8
+   ],
+   [
+    "54px",
+    7
+   ],
+   [
+    "126px",
+    7
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    20
+   ],
+   [
+    "3px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=IBM+Plex+Mono:ital,wght@0,400;0,500;1,400&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Marvin Visions — An Expressive Variable Font",
+  "lang": "en",
+  "description": "Marvin Visions is a modern and consistent reinterpretation of Marvin, a typeface originally designed by Michael Chave. It has been revived and expanded by Mathieu Triay for the identity of Visions, a new science fiction magazine.",
+  "h1": [
+   "Marvin\nVisions\nEXPANDS\n& BECOMES\nA VARIABLE\nFONT WITH\n2 OPTICAL\nSIZES & A\nRANGE OF\nWEIGHTS"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Bricolage Grotesque 200 800",
+  "Marvin Visions Variable 20 170"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 41191,
+ "mobilePageHeight": 44761,
+ "mobileOverflowX": false
+}

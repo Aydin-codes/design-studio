@@ -1,0 +1,65 @@
+{
+ "id": "s0675",
+ "url": "https://minamishima.com.au",
+ "capturedAt": "2026-12-11T05:41:45.693Z",
+ "finalUrl": "https://minamishima.com.au/",
+ "tokens": {
+  "title": "Minamishima | Japanese Edomae Sushi",
+  "body": "rgb(238, 238, 238)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    12
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(238, 238, 238)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Canela 100",
+    12
+   ]
+  ],
+  "fontSizes": [
+   [
+    "29.9981px",
+    6
+   ],
+   [
+    "18px",
+    6
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Minamishima | Japanese Edomae Sushi",
+  "lang": "en-AU",
+  "description": "A refined omakase sushi restaurant by Koichi Minamishima in Melbourne.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Canela 100"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,225 @@
+{
+ "id": "s0212",
+ "url": "https://poch.studio",
+ "capturedAt": "2026-12-11T05:30:55.075Z",
+ "finalUrl": "https://poch.studio/",
+ "tokens": {
+  "title": "Poch Studio",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    282
+   ],
+   [
+    "rgb(0, 0, 0)",
+    45
+   ],
+   [
+    "rgba(255, 255, 255, 0.5)",
+    21
+   ],
+   [
+    "rgba(0, 0, 0, 0.5)",
+    4
+   ],
+   [
+    "rgb(255, 165, 198)",
+    1
+   ],
+   [
+    "rgb(27, 27, 27)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.4)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    29
+   ],
+   [
+    "rgba(255, 255, 255, 0.2)",
+    12
+   ],
+   [
+    "rgb(255, 165, 198)",
+    9
+   ],
+   [
+    "rgb(0, 0, 0)",
+    8
+   ],
+   [
+    "rgb(255, 253, 253)",
+    4
+   ],
+   [
+    "rgba(79, 79, 79, 0.3)",
+    2
+   ],
+   [
+    "rgb(255, 246, 198)",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.01)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Season Sans SemiBold 650",
+    111
+   ],
+   [
+    "Season Sans SemiBold 400",
+    86
+   ],
+   [
+    "Season Mix Regular 420",
+    82
+   ],
+   [
+    "Lacquer 400",
+    46
+   ],
+   [
+    "Season Mix Regular 400",
+    22
+   ],
+   [
+    "Season Sans SemiBold 600",
+    3
+   ],
+   [
+    "Season Sans SemiBold 900",
+    2
+   ],
+   [
+    "Fontdiner Swanky 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "50px",
+    190
+   ],
+   [
+    "12px",
+    51
+   ],
+   [
+    "20px",
+    43
+   ],
+   [
+    "17px",
+    43
+   ],
+   [
+    "25px",
+    26
+   ],
+   [
+    "14px",
+    1
+   ],
+   [
+    "150px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "10px",
+    241
+   ],
+   [
+    "3.125%",
+    27
+   ],
+   [
+    "100px",
+    25
+   ],
+   [
+    "100%",
+    14
+   ],
+   [
+    "20px",
+    10
+   ],
+   [
+    "5px",
+    4
+   ],
+   [
+    "50%",
+    3
+   ],
+   [
+    "0%",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(255, 255, 255, 0.35) 0px 0px 6px 0px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 1px 15px 0px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.08) 0px 2px 8px 0px",
+    2
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.gstatic.com/",
+   "https://fonts.gstatic.com/"
+  ]
+ },
+ "meta": {
+  "title": "Poch Studio",
+  "lang": "en",
+  "description": "A design studio of skilled, passionate and talented friends who came together to help brands bloom through conscious, smart, and fresh design.",
+  "h1": [
+   "We are Poch, a design studio\nof few friends with endless (        )\nskills and ideas.",
+   "We do everything you need to make your brand bloom.",
+   "Branding"
+  ],
+  "nav": [
+   "Work",
+   "Services",
+   "Pricing"
+  ]
+ },
+ "fontsLoaded": [
+  "Fontdiner Swanky 400",
+  "Lacquer 400",
+  "Season Mix Regular 420",
+  "Season Sans SemiBold 650",
+  "Season Sans SemiBold normal",
+  "Season Mix Regular normal",
+  "Season Sans SemiBold Placeholder normal",
+  "Season Mix Regular Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 5,
+  "canvas": 0,
+  "video": 9,
+  "libs": []
+ },
+ "pageHeight": 7654,
+ "mobilePageHeight": 9979,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,188 @@
+{
+ "id": "s1250",
+ "url": "https://www.parablevc.com",
+ "capturedAt": "2026-12-11T05:56:11.131Z",
+ "finalUrl": "https://www.parablevc.com/",
+ "tokens": {
+  "title": "Parable - To miracles shaping humanity.",
+  "body": "rgb(246, 245, 255)",
+  "cssVars": {
+   "--secondary": "#f6f5ff",
+   "--primary-70": "#2448bfb3",
+   "--primary": "#2448bf",
+   "--text-size-xlarge": "6rem",
+   "--text-size-large": "5rem",
+   "--font-headline": "\"PP Eiko\", \"Times New Roman\", sans-serif",
+   "--primary-15": "#2448bf26",
+   "--primary-50": "#2448bf80",
+   "--font-text": "Geist, Arial, sans-serif",
+   "--text-size-big": "3rem",
+   "--text-size-medium": "1.5rem",
+   "--text-size-regular": "1.125rem",
+   "--header-primary": "var(--primary)",
+   "--header-secondary": "var(--secondary)"
+  },
+  "textColors": [
+   [
+    "rgba(36, 72, 191, 0.7)",
+    192
+   ],
+   [
+    "rgb(36, 72, 191)",
+    145
+   ],
+   [
+    "rgb(246, 245, 255)",
+    8
+   ],
+   [
+    "rgb(137, 155, 222)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(246, 245, 255)",
+    41
+   ],
+   [
+    "rgba(36, 72, 191, 0.15)",
+    39
+   ],
+   [
+    "",
+    14
+   ],
+   [
+    "rgb(36, 72, 191)",
+    8
+   ],
+   [
+    "rgb(255, 255, 255)",
+    7
+   ],
+   [
+    "rgba(36, 72, 191, 0.7)",
+    2
+   ],
+   [
+    "rgba(246, 245, 255, 0.52)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Geist 400",
+    231
+   ],
+   [
+    "PP Eiko 500",
+    58
+   ],
+   [
+    "Geist 700",
+    29
+   ],
+   [
+    "PP Eiko 400",
+    17
+   ],
+   [
+    "Geist 500",
+    10
+   ],
+   [
+    "Geist 600",
+    6
+   ]
+  ],
+  "fontSizes": [
+   [
+    "19.44px",
+    196
+   ],
+   [
+    "14.58px",
+    81
+   ],
+   [
+    "24px",
+    26
+   ],
+   [
+    "64.8px",
+    17
+   ],
+   [
+    "38.88px",
+    13
+   ],
+   [
+    "9.72px",
+    6
+   ],
+   [
+    "12.96px",
+    6
+   ],
+   [
+    "77.76px",
+    6
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    14
+   ],
+   [
+    "3.24px",
+    5
+   ],
+   [
+    "0%",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    14
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Parable - To miracles shaping humanity.",
+  "lang": "en",
+  "description": "Parable is a venture capital firm that partners with technology founders building generational companies: parables-in-the-making.",
+  "h1": [
+   "To miracles shaping humanity."
+  ],
+  "nav": [
+   "ABOUT",
+   "PORTFOLIO",
+   "TEAM",
+   "PHILOSOPHY",
+   "ESSAYS",
+   "PROJECTS"
+  ]
+ },
+ "fontsLoaded": [
+  "PP Eiko 500",
+  "Geist 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 8,
+  "canvas": 0,
+  "video": 7,
+  "libs": [
+   "gsap",
+   "Lenis",
+   "ScrollTrigger"
+  ]
+ },
+ "pageHeight": 12244,
+ "mobilePageHeight": 19426,
+ "mobileOverflowX": false
+}

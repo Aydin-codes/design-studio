@@ -1,0 +1,196 @@
+{
+ "id": "s0676",
+ "url": "https://www.eathungrytiger.com",
+ "capturedAt": "2026-12-11T05:41:46.826Z",
+ "finalUrl": "https://www.eathungrytiger.com/",
+ "tokens": {
+  "title": "Hungry Tiger — Bold Indian Sauces Made for Real Life",
+  "body": "rgb(130, 53, 19)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(64, 32, 17)",
+    300
+   ],
+   [
+    "rgb(250, 174, 51)",
+    185
+   ],
+   [
+    "rgba(247, 172, 50, 0.25)",
+    18
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(64, 32, 17)",
+    65
+   ],
+   [
+    "rgb(250, 174, 51)",
+    24
+   ],
+   [
+    "rgb(130, 53, 19)",
+    12
+   ],
+   [
+    "rgba(64, 32, 17, 0.15)",
+    6
+   ],
+   [
+    "rgba(64, 32, 17, 0)",
+    4
+   ],
+   [
+    "rgb(40, 16, 6)",
+    3
+   ],
+   [
+    "rgb(209, 37, 92)",
+    3
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Salmond 500",
+    291
+   ],
+   [
+    "Salmond 700",
+    191
+   ],
+   [
+    "Graphikx 500",
+    21
+   ],
+   [
+    "Salmond 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "11.52px",
+    121
+   ],
+   [
+    "129.6px",
+    80
+   ],
+   [
+    "9.216px",
+    52
+   ],
+   [
+    "14.4px",
+    47
+   ],
+   [
+    "100.8px",
+    34
+   ],
+   [
+    "67.68px",
+    23
+   ],
+   [
+    "43.2px",
+    22
+   ],
+   [
+    "12.96px",
+    21
+   ],
+   [
+    "12.24px",
+    19
+   ],
+   [
+    "13.68px",
+    19
+   ]
+  ],
+  "radii": [
+   [
+    "100%",
+    94
+   ],
+   [
+    "6px",
+    9
+   ],
+   [
+    "1080px",
+    9
+   ],
+   [
+    "1152px",
+    8
+   ],
+   [
+    "1296px",
+    7
+   ],
+   [
+    "1224px",
+    6
+   ],
+   [
+    "10px",
+    4
+   ],
+   [
+    "8px",
+    3
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Hungry Tiger — Bold Indian Sauces Made for Real Life",
+  "lang": "en",
+  "description": "Bold Indian-inspired sauces made for real life. No shortcuts, no fillers — just deep flavor crafted with heart. Discover the taste of Hungry Tiger.",
+  "h1": [
+   "BOLD FLAVOR"
+  ],
+  "nav": [
+   "menuclose",
+   "SAUCE",
+   "ABOUT",
+   "RECIPES",
+   "GAME",
+   "CONTACT",
+   "BUY NOW",
+   "Pay with browser.",
+   "Continue to Checkout"
+  ]
+ },
+ "fontsLoaded": [
+  "Salmond 700",
+  "Salmond 500",
+  "Graphikx 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 1,
+  "video": 0,
+  "libs": [
+   "gsap",
+   "Lenis",
+   "ScrollTrigger"
+  ]
+ },
+ "pageHeight": 16866,
+ "mobilePageHeight": 16488,
+ "mobileOverflowX": false
+}

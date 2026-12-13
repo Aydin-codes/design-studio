@@ -1,0 +1,208 @@
+{
+ "id": "s0647",
+ "url": "https://www.kr8bureau.at",
+ "capturedAt": "2026-12-11T05:41:07.551Z",
+ "finalUrl": "https://www.kr8bureau.at/",
+ "tokens": {
+  "title": "KR8 Bureau – Branding, Markenstrategie & Design in Wien",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--spacing-XXS": "1rem",
+   "--spacing-XS": "2rem",
+   "--spacing-S": "3rem",
+   "--spacing-M": "5rem",
+   "--spacing-L": "8rem",
+   "--spacing-XL": "13rem",
+   "--spacing-XXL": "21rem",
+   "--font-1": "\"NON Natural Regular\",sans-serif",
+   "--font-2": "\"NON Natural Bold\",sans-serif",
+   "--font-3": "\"Hiragino Sans GB\"",
+   "--fontsize-1": "calc(35px + (5500vw - 20625px)/2185)",
+   "--fontsize-2": "calc(16px + (900vw - 3375px)/2185)",
+   "--font-weight": "300",
+   "--line-height-1": "1.3",
+   "--line-height-2": "1.25",
+   "--line-height-3": "1",
+   "--letter-spacing": "0.5px",
+   "--border-width": "1px",
+   "--border": "var(--border-width) solid var(--text-color)",
+   "--grid-cols": "12",
+   "--grid-gap": "var(--spacing-XS)",
+   "--scrollbarBG": "#cfd8dc",
+   "--thumbBG": "#90a4ae",
+   "--text-color": "#000000",
+   "--bg-color": "#ffffff"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    85
+   ],
+   [
+    "rgb(255, 255, 255)",
+    65
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    12
+   ],
+   [
+    "rgb(0, 0, 0)",
+    9
+   ],
+   [
+    "rgb(35, 78, 48)",
+    2
+   ],
+   [
+    "rgb(0, 0, 146)",
+    2
+   ],
+   [
+    "rgb(102, 69, 129)",
+    2
+   ],
+   [
+    "rgb(170, 69, 52)",
+    2
+   ],
+   [
+    "rgb(175, 166, 147)",
+    2
+   ],
+   [
+    "rgb(226, 167, 46)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "NON Natural Regular 400",
+    121
+   ],
+   [
+    "Space Mono 400",
+    18
+   ],
+   [
+    "Space Mono 700",
+    9
+   ],
+   [
+    "Hiragino Sans GB 400",
+    1
+   ],
+   [
+    "Noto Sans JP 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "20.3867px",
+    66
+   ],
+   [
+    "14.112px",
+    26
+   ],
+   [
+    "61.8078px",
+    23
+   ],
+   [
+    "12px",
+    18
+   ],
+   [
+    "13px",
+    9
+   ],
+   [
+    "26.4384px",
+    6
+   ],
+   [
+    "48.24px",
+    1
+   ],
+   [
+    "19.008px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    10
+   ],
+   [
+    "999px",
+    6
+   ],
+   [
+    "24px",
+    2
+   ],
+   [
+    "99px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.18) 0px 10px 30px 0px",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.7) 0px 0px 0px 1px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Noto+Sans+JP:wght@700&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "KR8 Bureau – Branding, Markenstrategie & Design in Wien",
+  "lang": "de",
+  "description": "KR8 ist ein Bureau für Brand Identity, Strategie und Design in Wien und Tokyo. Markenberatung, Corporate Design, Kampagnen und Web – aus einer Hand.",
+  "h1": [
+   "BUREAU FÜR\nBRAND IDENTITY\nSTRATEGIE + DESIGN"
+  ],
+  "nav": [
+   "KR888888",
+   "INSTA",
+   "FB",
+   "BHNC",
+   "TWTR",
+   "DE",
+   "EN",
+   "STUDIO",
+   "BRANDING",
+   "PROJEKTE",
+   "JOBS",
+   "BLOG",
+   "CONTACT",
+   "STUDIO"
+  ]
+ },
+ "fontsLoaded": [
+  "NON Natural Regular normal",
+  "Hiragino Sans GB normal",
+  "Noto Sans JP 700",
+  "Space Mono 400",
+  "Space Mono 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 7,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 4836,
+ "mobilePageHeight": 6564,
+ "mobileOverflowX": false
+}

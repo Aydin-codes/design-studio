@@ -1,0 +1,393 @@
+{
+ "id": "s1169",
+ "url": "https://www.tibicohealth.com",
+ "capturedAt": "2026-12-11T05:53:37.086Z",
+ "finalUrl": "https://www.tibicohealth.com/",
+ "tokens": {
+  "title": "Tibico Fermentary Craft Fermented Water Kefirs",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--color-base-background-accent-1": "221, 233, 174",
+   "--color-base-accent-1": "29, 29, 29",
+   "--color-base-accent-2": "242, 242, 242",
+   "--color-base-text-accent-2": "29, 29, 29",
+   "--color-base-border-1": "209, 209, 209",
+   "--color-base-opacity": "29, 29, 29",
+   "--color-button-shadow-opacity": "0, 0, 0",
+   "--color-base-quick-add-button-labels": "29, 29, 29",
+   "--color-base-quick-add-button": "255, 255, 255",
+   "--color-base-quick-add-button-hover-background": "225, 225, 225",
+   "--color-base-quick-add-button-hover-color": "29, 29, 29",
+   "--color-countdown-background-top": "242, 242, 242",
+   "--color-countdown-text-top": "29, 29, 29",
+   "--color-countdown-background-bottom": "212, 196, 217",
+   "--color-countdown-text-bottom": "29, 29, 29",
+   "--payment-terms-background-color": "#ffffff",
+   "--font-body-family": "neulis-neue",
+   "--font-body-style": "normal",
+   "--font-body-weight": "400",
+   "--font-body-weight-bold": "700",
+   "--font-heading-family": "neulis-neue",
+   "--font-heading-style": "normal",
+   "--font-heading-weight": "700",
+   "--font-heading-weight-bold": "bold",
+   "--font-body-scale": "0.9",
+   "--font-heading-scale": "1.1111111111111112",
+   "--font-navigation-scale": "1.1111111111111112",
+   "--font-subnavigation-scale": "1.1111111111111112",
+   "--text-transform": "none",
+   "--media-padding": "px",
+   "--media-border-opacity": "0.0",
+   "--media-border-width": "0px",
+   "--media-radius": "18px",
+   "--media-shadow-opacity": "0.0",
+   "--media-shadow-horizontal-offset": "4px",
+   "--media-shadow-vertical-offset": "4px",
+   "--media-shadow-blur-radius": "10px",
+   "--media-shadow-visible": "0",
+   "--page-width": "1920px",
+   "--page-width-margin": "0rem",
+   "--product-card-image-padding": "0.0rem",
+   "--product-card-corner-radius": "1.8rem",
+   "--product-card-text-alignment": "center",
+   "--product-card-border-width": "0.0rem",
+   "--product-card-border-opacity": "0.0",
+   "--product-card-shadow-opacity": "0.0",
+   "--product-card-shadow-visible": "0",
+   "--product-card-shadow-horizontal-offset": "0.4rem",
+   "--product-card-shadow-vertical-offset": "0.4rem",
+   "--product-card-shadow-blur-radius": "1.0rem",
+   "--collection-card-image-padding": "0.0rem",
+   "--collection-card-text-alignment": "left",
+   "--blog-card-image-padding": "0.0rem",
+   "--blog-card-corner-radius": "1.8rem",
+   "--blog-card-text-alignment": "left",
+   "--blog-card-border-width": "0.0rem",
+   "--blog-card-border-opacity": "0.0",
+   "--blog-card-shadow-opacity": "0.0",
+   "--blog-card-shadow-visible": "0",
+   "--blog-card-shadow-horizontal-offset": "0.4rem",
+   "--blog-card-shadow-vertical-offset": "0.4rem",
+   "--blog-card-shadow-blur-radius": "1.0rem",
+   "--badge-corner-radius": "0.6rem",
+   "--custom-badge-color": "29,29,29",
+   "--custom-badge-background": "255,166,128",
+   "--popup-border-width": "0px",
+   "--popup-border-opacity": "0.0",
+   "--popup-corner-radius": "18px",
+   "--popup-shadow-opacity": "0.0",
+   "--popup-shadow-horizontal-offset": "4px",
+   "--popup-shadow-vertical-offset": "4px",
+   "--popup-shadow-blur-radius": "10px",
+   "--drawer-border-width": "0px",
+   "--drawer-border-opacity": "0",
+   "--drawer-shadow-opacity": "0",
+   "--drawer-shadow-horizontal-offset": "0px",
+   "--drawer-shadow-vertical-offset": "0px",
+   "--drawer-shadow-blur-radius": "0px",
+   "--spacing-sections-desktop": "0px",
+   "--spacing-sections-mobile": "0px",
+   "--grid-desktop-vertical-spacing": "20px",
+   "--grid-desktop-horizontal-spacing": "20px",
+   "--grid-mobile-vertical-spacing": "10px",
+   "--grid-mobile-horizontal-spacing": "10px",
+   "--buttons-radius": "10px",
+   "--buttons-radius-outset": "15px",
+   "--buttons-border-width": "5px",
+   "--buttons-border-opacity": "0.0",
+   "--buttons-shadow-opacity": "0.0",
+   "--buttons-shadow-visible": "0",
+   "--buttons-shadow-horizontal-offset": "px",
+   "--buttons-shadow-vertical-offset": "px",
+   "--buttons-shadow-blur-radius": "px",
+   "--buttons-border-offset": "0.3px",
+   "--inputs-radius": "18px",
+   "--inputs-border-width": "0px",
+   "--inputs-border-opacity": "0.0",
+   "--inputs-shadow-opacity": "0.0",
+   "--inputs-shadow-horizontal-offset": "4px",
+   "--inputs-shadow-vertical-offset": "4px",
+   "--inputs-shadow-blur-radius": "10px",
+   "--inputs-radius-outset": "18px",
+   "--variant-pills-radius": "18px",
+   "--variant-pills-border-width": "0px",
+   "--variant-pills-border-opacity": "0.0",
+   "--variant-pills-shadow-opacity": "0.0",
+   "--variant-pills-shadow-horizontal-offset": "4px",
+   "--variant-pills-shadow-vertical-offset": "4px",
+   "--variant-pills-shadow-blur-radius": "10px",
+   "--scroll-indicator-color": "212,196,217",
+   "--duration-short": ".1s",
+   "--duration-default": ".2s",
+   "--duration-long": ".5s",
+   "--bloy-cart-background-color": "#ffffff",
+   "--bloy-cart-button-background-color": "#000000",
+   "--bloy-cart-text-color": "#303030",
+   "--bloy-button-cart-text-color": "#FFFFFF",
+   "--bloy-cart-disabled-color-1": "#B0B0B0",
+   "--bloy-cart-disabled-color-2": "#D3D3D3",
+   "--bloy-primary-color": "#000000",
+   "--bloy-subdued-color": "#F5F2FD",
+   "--bloy-text-color": "#717171",
+   "--bloy-secondary-color": "#616161",
+   "--bloy-bg-body-color": "#D6D6D6",
+   "--bloy-bg-header-color": "#010249",
+   "--bloy-disabled-color": "#807D87",
+   "--bloy-popup-header-color": "#222222",
+   "--bloy-popup-background-color": "#FFFFFF",
+   "--bloy-header-image": "url(\"https://cdn.shopify.com/s/files/1/1007/2214/7666/files/Loyalty-1766144288411-244617917.jpg?v=1766144292\")",
+   "--bloy-popup-image": "url(\"https://cdn.shopify.com/s/files/1/0814/3742/5912/files/popup_background.png?v=1782897382\")",
+   "--bloy-popup-border-radius": "0px",
+   "--bloy-popup-btn-border-radius": "0px",
+   "--bloy-header-text-color": "#FFFFFFFF",
+   "--bloy-btn-text-color": "#FFFFFF",
+   "--bloy-icon-color": "#303030",
+   "--bloy-widget-color": "#000000",
+   "--bloy-widget-text-color": "#FFFFFF",
+   "--kl-reviews-color-light-gray": "#e9e9eb"
+  },
+  "textColors": [
+   [
+    "rgb(29, 29, 29)",
+    150
+   ],
+   [
+    "rgb(0, 0, 0)",
+    131
+   ],
+   [
+    "rgb(97, 97, 97)",
+    20
+   ],
+   [
+    "rgba(29, 29, 29, 0.75)",
+    20
+   ],
+   [
+    "rgb(255, 255, 255)",
+    18
+   ],
+   [
+    "rgb(28, 27, 25)",
+    2
+   ],
+   [
+    "rgb(65, 110, 47)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    33
+   ],
+   [
+    "rgb(0, 0, 0)",
+    17
+   ],
+   [
+    "rgb(241, 229, 244)",
+    15
+   ],
+   [
+    "rgb(221, 233, 174)",
+    12
+   ],
+   [
+    "",
+    8
+   ],
+   [
+    "rgb(242, 242, 242)",
+    8
+   ],
+   [
+    "rgb(29, 29, 29)",
+    6
+   ],
+   [
+    "rgba(29, 29, 29, 0.1)",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "neulis-neue 400",
+    174
+   ],
+   [
+    "neulis-neue 700",
+    43
+   ],
+   [
+    "neulis-neue 500",
+    26
+   ],
+   [
+    "neulis-neue 900",
+    26
+   ],
+   [
+    "Jost 400",
+    16
+   ],
+   [
+    "neulis-neue 600",
+    13
+   ],
+   [
+    "Jost 600",
+    13
+   ],
+   [
+    "Jost 700",
+    12
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16.2px",
+    47
+   ],
+   [
+    "15px",
+    45
+   ],
+   [
+    "12.96px",
+    37
+   ],
+   [
+    "12px",
+    31
+   ],
+   [
+    "16px",
+    25
+   ],
+   [
+    "14px",
+    20
+   ],
+   [
+    "18px",
+    19
+   ],
+   [
+    "17px",
+    18
+   ],
+   [
+    "27px",
+    14
+   ],
+   [
+    "20px",
+    12
+   ]
+  ],
+  "radii": [
+   [
+    "18px",
+    39
+   ],
+   [
+    "15px",
+    18
+   ],
+   [
+    "20px",
+    11
+   ],
+   [
+    "50%",
+    10
+   ],
+   [
+    "999px",
+    9
+   ],
+   [
+    "",
+    8
+   ],
+   [
+    "8px",
+    8
+   ],
+   [
+    "18px 0px 0px",
+    6
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(0, 0, 0) 0px 4px 14px -10px",
+    11
+   ],
+   [
+    "",
+    8
+   ],
+   [
+    "rgba(29, 29, 29, 0) 3.6px 3.6px 9px 0px",
+    5
+   ],
+   [
+    "rgba(140, 80, 165, 0.196) 0px 0px 5.73281px 1.4332px",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0.18) 0px 2px 10px 0px",
+    2
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.shopifycdn.com/",
+   "https://www.tibicohealth.com/cdn/fonts/jost/jost_n4.d47a1b6347ce4a4c9f437608011273009d91f2b7.woff2",
+   "https://www.tibicohealth.com/cdn/fonts/josefin_sans/josefinsans_n7.4edc746dce14b53e39df223fba72d5f37c3d525d.woff2",
+   "https://code.tidio.co/widget-v4/fonts/inter_UcCo3FwrK3iLTcviYwYZ8UA3.woff2",
+   "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  ]
+ },
+ "meta": {
+  "title": "Tibico Fermentary Craft Fermented Water Kefirs",
+  "lang": "en",
+  "description": "Tibico Fermentary Craft Fermented Water Kefirs",
+  "h1": [],
+  "nav": [
+   "Home",
+   "FAQs",
+   "Tibico Blogs",
+   "Discover",
+   "Discover",
+   "Discover",
+   "Discover",
+   "Loyalty Points",
+   "Subscriptions",
+   "The Gut School",
+   "Home",
+   "FAQs",
+   "Tibico Blogs",
+   "Loyalty Points"
+  ]
+ },
+ "fontsLoaded": [
+  "Jost 400",
+  "Jost 700",
+  "neulis-neue 600",
+  "neulis-neue 900",
+  "neulis-neue 500",
+  "neulis-neue 700",
+  "neulis-neue 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 7,
+  "canvas": 0,
+  "video": 4,
+  "libs": []
+ },
+ "pageHeight": 8928,
+ "mobilePageHeight": 15201,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,56 @@
+{
+ "id": "s0478",
+ "url": "https://agrshch.com",
+ "capturedAt": "2026-12-11T05:37:44.841Z",
+ "finalUrl": "https://agrshch.com/",
+ "tokens": {
+  "title": "Anatolii Grashchenko",
+  "body": "rgb(10, 10, 10)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(208, 208, 208)",
+    11
+   ],
+   [
+    "rgba(255, 255, 255, 0.2)",
+    1
+   ]
+  ],
+  "backgrounds": [],
+  "fonts": [
+   [
+    "Graphik 400",
+    12
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    12
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Anatolii Grashchenko",
+  "lang": "en",
+  "description": "Creative Technology Director",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Graphik 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

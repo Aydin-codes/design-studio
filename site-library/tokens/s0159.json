@@ -1,0 +1,221 @@
+{
+ "id": "s0159",
+ "url": "https://supaste.com",
+ "capturedAt": "2026-12-11T05:28:56.827Z",
+ "finalUrl": "https://www.supaste.com/",
+ "tokens": {
+  "title": "Supaste — Clipboard History Manager for Mac",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    327
+   ],
+   [
+    "rgb(255, 255, 255)",
+    141
+   ],
+   [
+    "rgb(0, 0, 238)",
+    2
+   ],
+   [
+    "rgb(18, 18, 18)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(247, 247, 247)",
+    53
+   ],
+   [
+    "rgb(0, 0, 0)",
+    41
+   ],
+   [
+    "rgb(255, 255, 255)",
+    15
+   ],
+   [
+    "rgba(255, 255, 255, 0.15)",
+    13
+   ],
+   [
+    "rgb(227, 227, 227)",
+    11
+   ],
+   [
+    "rgba(255, 255, 255, 0.1)",
+    10
+   ],
+   [
+    "rgb(0, 128, 255)",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.2)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter Display 600",
+    243
+   ],
+   [
+    "Inter Display 500",
+    89
+   ],
+   [
+    "Inter Display 400",
+    59
+   ],
+   [
+    "Inter Display 700",
+    44
+   ],
+   [
+    "Inter 400",
+    17
+   ],
+   [
+    "Instrument Serif 400",
+    14
+   ],
+   [
+    "Inter 500",
+    3
+   ],
+   [
+    "system-ui 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    115
+   ],
+   [
+    "20px",
+    105
+   ],
+   [
+    "14px",
+    54
+   ],
+   [
+    "8px",
+    52
+   ],
+   [
+    "12px",
+    46
+   ],
+   [
+    "9px",
+    30
+   ],
+   [
+    "80px",
+    25
+   ],
+   [
+    "50px",
+    14
+   ],
+   [
+    "10px",
+    12
+   ],
+   [
+    "30px",
+    11
+   ]
+  ],
+  "radii": [
+   [
+    "30px",
+    87
+   ],
+   [
+    "4px",
+    45
+   ],
+   [
+    "20px",
+    35
+   ],
+   [
+    "10px",
+    35
+   ],
+   [
+    "12px",
+    31
+   ],
+   [
+    "8px",
+    20
+   ],
+   [
+    "100px",
+    8
+   ],
+   [
+    "16px",
+    5
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(255, 255, 255, 0.2) 0px 2px 4px 0px inset, rgba(255, 255, 255, 0.25) 0px 4px 8px 0px inset, rgba(255, 255, 255, 0.25) 0px -20px 20px 0px inset, rgba(255, 255, 255, 0.4) 0px -1px 0px 0px inset",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.gstatic.com/"
+  ]
+ },
+ "meta": {
+  "title": "Supaste — Clipboard History Manager for Mac",
+  "lang": "en",
+  "description": "Supaste is a local-first clipboard and screenshot history app for Mac. Save copied text, links, images, files, code, colors, and screenshots in a beautiful searchable timeline.",
+  "h1": [
+   "Clipboard history",
+   "Copy once.",
+   "Reuse anytime."
+  ],
+  "nav": [
+   "Supaste",
+   "Features",
+   "FAQ",
+   "Updates",
+   "Cooldock",
+   "Screen Movie",
+   "Pricing",
+   "Download"
+  ]
+ },
+ "fontsLoaded": [
+  "Instrument Serif 400 italic",
+  "Inter Display 600",
+  "Inter Display 700",
+  "Inter 400",
+  "Inter Display 400",
+  "Inter 500",
+  "Inter Display 500",
+  "Inter Display Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 10,
+  "libs": []
+ },
+ "pageHeight": 19686,
+ "mobilePageHeight": 17404,
+ "mobileOverflowX": false
+}

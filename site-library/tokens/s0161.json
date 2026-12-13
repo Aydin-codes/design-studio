@@ -1,0 +1,122 @@
+{
+ "id": "s0161",
+ "url": "https://trylumnea.com",
+ "capturedAt": "2026-12-11T05:29:04.812Z",
+ "finalUrl": "https://trylumnea.com/",
+ "tokens": {
+  "title": "trylumnea.com is registered at Namecheap",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    23
+   ],
+   [
+    "rgb(53, 53, 53)",
+    12
+   ],
+   [
+    "rgb(134, 134, 134)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    16
+   ],
+   [
+    "rgb(211, 50, 31)",
+    6
+   ],
+   [
+    "oklab(0.239291 0.0000108778 0.00000478327 / 0.6)",
+    1
+   ],
+   [
+    "oklab(0.280938 0.000012815 0.00000563264 / 0.2)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "ui-sans-serif 700",
+    28
+   ],
+   [
+    "ui-sans-serif 400",
+    11
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    14
+   ],
+   [
+    "18px",
+    12
+   ],
+   [
+    "14px",
+    8
+   ],
+   [
+    "24px",
+    2
+   ],
+   [
+    "72px",
+    1
+   ],
+   [
+    "36px",
+    1
+   ],
+   [
+    "30px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    7
+   ],
+   [
+    "8px 0px 0px 8px",
+    4
+   ],
+   [
+    "0px 8px 8px 0px",
+    4
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "trylumnea.com is registered at Namecheap",
+  "lang": "en",
+  "description": "",
+  "h1": [
+   "trylumnea.com"
+  ],
+  "nav": [
+   "Sign in",
+   "Renewal help",
+   "Renew this domain"
+  ]
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 1256,
+ "mobilePageHeight": 1576,
+ "mobileOverflowX": false
+}

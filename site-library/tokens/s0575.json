@@ -1,0 +1,126 @@
+{
+ "id": "s0575",
+ "url": "https://www.doc.cc",
+ "capturedAt": "2026-12-11T05:39:46.063Z",
+ "finalUrl": "https://www.doc.cc/",
+ "tokens": {
+  "title": "DOC",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--spin-color": "#000",
+   "--hasColorBg": "red",
+   "--hasColorText": "#fff",
+   "--squareColor": "#fff",
+   "--losangoColor": "#000",
+   "--circColor": "#fff",
+   "--seriesCoverBackground": "#000",
+   "--dividerHugeWidth": "675px",
+   "--dividerLargeWidth": "575px",
+   "--heroCBgColor": "#000"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    63
+   ],
+   [
+    "rgb(0, 0, 0)",
+    43
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    18
+   ],
+   [
+    "rgb(235, 235, 235)",
+    8
+   ],
+   [
+    "rgb(255, 255, 255)",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "NeueHaasGroteskText 400",
+    45
+   ],
+   [
+    "NeueHaasGroteskText 700",
+    44
+   ],
+   [
+    "Times NR MT W01 Regular 400",
+    15
+   ],
+   [
+    "NeueHaasGroteskDisp 400",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    67
+   ],
+   [
+    "24px",
+    19
+   ],
+   [
+    "20px",
+    18
+   ],
+   [
+    "120px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "100px",
+    21
+   ],
+   [
+    "4px",
+    8
+   ],
+   [
+    "8px",
+    4
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.5) 0px 0px 40px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "DOC",
+  "lang": "en",
+  "description": "For makers of products and seekers of meaning.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "NeueHaasGroteskDisp 400",
+  "NeueHaasGroteskDisp 700",
+  "NeueHaasGroteskText 400",
+  "NeueHaasGroteskText 700",
+  "Times NR MT W01 Regular normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 10323,
+ "mobilePageHeight": 11943,
+ "mobileOverflowX": false
+}

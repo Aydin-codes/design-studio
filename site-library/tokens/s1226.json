@@ -1,0 +1,319 @@
+{
+ "id": "s1226",
+ "url": "https://deonlibra.com",
+ "capturedAt": "2026-12-11T05:55:03.294Z",
+ "finalUrl": "https://deonlibra.com/",
+ "tokens": {
+  "title": "DEON LIBRA",
+  "body": "rgb(255, 248, 231)",
+  "cssVars": {
+   "--animation-nav": ".5s cubic-bezier(.6, 0, .4, 1)",
+   "--animation-default": ".5s cubic-bezier(.3, 1, .3, 1)",
+   "--animation-fast": ".3s cubic-bezier(.7, 0, .3, 1)",
+   "--transform-origin-start": "left",
+   "--transform-origin-end": "right",
+   "--duration-default": "200ms",
+   "--duration-image": "1000ms",
+   "--font-body-family": "Inter, sans-serif",
+   "--font-body-style": "normal",
+   "--font-body-weight": "400",
+   "--font-body-weight-bolder": "800",
+   "--font-body-weight-bold": "700",
+   "--font-body-size": "1.6rem",
+   "--font-body-line-height": "1.625",
+   "--font-heading-family": "Anton, sans-serif",
+   "--font-heading-style": "normal",
+   "--font-heading-weight": "400",
+   "--font-heading-letter-spacing": "-0.04em",
+   "--font-heading-transform": "uppercase",
+   "--font-heading-scale": "1.0",
+   "--font-heading-mobile-scale": "0.8",
+   "--font-hd1-transform": "uppercase",
+   "--font-subheading-family": "Inter, sans-serif",
+   "--font-subheading-weight": "700",
+   "--font-subheading-scale": "1.12",
+   "--font-subheading-transform": "capitalize",
+   "--font-subheading-letter-spacing": "0.0em",
+   "--font-navigation-family": "Anton, sans-serif",
+   "--font-navigation-weight": "900",
+   "--navigation-transform": "uppercase",
+   "--font-button-family": "Inter, sans-serif",
+   "--font-button-weight": "800",
+   "--buttons-letter-spacing": "0.0em",
+   "--buttons-transform": "capitalize",
+   "--buttons-height": "4.8rem",
+   "--buttons-border-width": "1px",
+   "--inputs-border-width": "1px",
+   "--font-pcard-title-family": "Anton, sans-serif",
+   "--font-pcard-title-style": "normal",
+   "--font-pcard-title-weight": "700",
+   "--font-pcard-title-scale": "1.12",
+   "--font-pcard-title-transform": "uppercase",
+   "--font-h1-size": "clamp(\n      3.2rem,\n      calc(1.559454vw + 2.003899rem),\n      4.0rem\n    )",
+   "--font-h2-size": "clamp(\n      2.56rem,\n      calc(1.247563vw + 1.603119rem),\n      3.2rem\n    )",
+   "--font-h3-size": "clamp(\n      2.24rem,\n      calc(1.091618vw + 1.402729rem),\n      2.8rem\n    )",
+   "--font-h4-size": "clamp(\n      1.76rem,\n      calc(0.8577vw + 1.102144rem),\n      2.2rem\n    )",
+   "--font-hd1-size": "clamp(\n      4.8rem,\n      calc(2.339181vw + 3.005848rem),\n      6.0rem\n    )",
+   "--font-hd2-size": "clamp(\n      3.84rem,\n      calc(1.871345vw + 2.404678rem),\n      4.8rem\n    )",
+   "--font-hd3-size": "clamp(\n      2.88rem,\n      calc(1.403509vw + 1.803509rem),\n      3.6rem\n    )",
+   "--font-h5-size": "calc(var(--font-heading-scale) * 1.8rem)",
+   "--font-h6-size": "calc(var(--font-heading-scale) * 1.6rem)",
+   "--font-subheading-size": "calc(var(--font-subheading-scale) * var(--font-body-size))",
+   "--font-pcard-title-size": "calc(var(--font-pcard-title-scale) * var(--font-body-size))",
+   "--color-badge-sale": "#c00121",
+   "--color-badge-sale-text": "#fff8e7",
+   "--color-badge-soldout": "#c00121",
+   "--color-badge-soldout-text": "#fff8e7",
+   "--color-badge-hot": "#c00121",
+   "--color-badge-hot-text": "#fff8e7",
+   "--color-badge-new": "#c00121",
+   "--color-badge-new-text": "#fff8e7",
+   "--color-cart-bubble": "#c00121",
+   "--color-keyboard-focus": "255 248 231",
+   "--buttons-radius": "2.4rem",
+   "--inputs-radius": "2.4rem",
+   "--textareas-radius": "1.6rem",
+   "--blocks-radius": "2.0rem",
+   "--blocks-radius-mobile": "1.6rem",
+   "--small-blocks-radius": "0.6rem",
+   "--medium-blocks-radius": "1.0rem",
+   "--pcard-radius": "2.0rem",
+   "--pcard-inner-radius": "1.0rem",
+   "--badges-radius": "0.5rem",
+   "--page-width": "1410px",
+   "--page-width-margin": "0rem",
+   "--header-padding-bottom": "4rem",
+   "--header-padding-bottom-mobile": "3.2rem",
+   "--header-padding-bottom-large": "6rem",
+   "--header-padding-bottom-large-lg": "4rem",
+   "--swiper-theme-color": "#007aff",
+   "--swiper-navigation-size": "4.8rem",
+   "--page-padding": "1.5rem",
+   "--color-swiper-controls": "var(--color-foreground)",
+   "--swiper-navigation-icon-size": "2rem",
+   "--swiper-navigation-offset-x": "2.4rem",
+   "--swiper-pagination-bullet-size": "1rem",
+   "--swiper-pagination-bullet-horizontal-gap": ".6rem",
+   "--swiper-pagination-bullet-vertical-gap": ".6rem",
+   "--junipOutlineColor": "#637381",
+   "--junipPrimaryColor": "#000000",
+   "--junipButtonColor": "#c00121",
+   "--junipButtonOutlineColor": "#c0012180",
+   "--junipStarColor": "#c00121",
+   "--junipButtonTextColor": "#000",
+   "--junipBorderColor": "rgba(0, 0, 0, 0.08)",
+   "--junipSurfaceColor": "rgba(0, 0, 0, 0.03)"
+  },
+  "textColors": [
+   [
+    "rgb(255, 248, 231)",
+    303
+   ],
+   [
+    "rgb(0, 0, 0)",
+    77
+   ],
+   [
+    "rgba(0, 0, 0, 0.75)",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0.6)",
+    3
+   ],
+   [
+    "rgba(255, 248, 231, 0.33)",
+    2
+   ],
+   [
+    "rgba(255, 248, 231, 0.8)",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.69)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    27
+   ],
+   [
+    "rgb(192, 1, 33)",
+    21
+   ],
+   [
+    "rgb(255, 248, 231)",
+    18
+   ],
+   [
+    "rgba(255, 248, 231, 0.03)",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.1)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.5)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 400",
+    264
+   ],
+   [
+    "Anton 400",
+    43
+   ],
+   [
+    "Inter 600",
+    32
+   ],
+   [
+    "Inter 700",
+    27
+   ],
+   [
+    "Inter 800",
+    17
+   ],
+   [
+    "Anton 900",
+    7
+   ],
+   [
+    "Anton 700",
+    2
+   ],
+   [
+    "Inter 500",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    269
+   ],
+   [
+    "14px",
+    34
+   ],
+   [
+    "32px",
+    18
+   ],
+   [
+    "22px",
+    16
+   ],
+   [
+    "19.2px",
+    16
+   ],
+   [
+    "28px",
+    8
+   ],
+   [
+    "18px",
+    7
+   ],
+   [
+    "14.4px",
+    7
+   ],
+   [
+    "13.6px",
+    6
+   ],
+   [
+    "60px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "20px",
+    41
+   ],
+   [
+    "24px",
+    37
+   ],
+   [
+    "50%",
+    19
+   ],
+   [
+    "8px",
+    16
+   ],
+   [
+    "20px 20px 0px 0px",
+    2
+   ],
+   [
+    "30px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(17, 17, 17, 0.25) 0px 1px 2px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://deonlibra.com/cdn/fonts/inter/inter_n4.b2a3f24c19b4de56e8871f609e73ca7f6d2e2bb9.woff2",
+   "https://deonlibra.com/cdn/fonts/anton/anton_n4.2ba6159dc1abf4f060e423ec24adc22041130b7f.woff2"
+  ]
+ },
+ "meta": {
+  "title": "DEON LIBRA",
+  "lang": "en",
+  "description": "WELLNESS ROOTED IN RITUAL, ART, & SCENT.",
+  "h1": [],
+  "nav": [
+   "ABOUT",
+   "THE PLAYGROUND",
+   "FIELD NOTES",
+   "ACCOUNT",
+   "SEARCH",
+   "Cart",
+   "SHOP ALL",
+   "CANDLES",
+   "EXPERIMENTS",
+   "UNBOTHERED ELIXIR",
+   "THE ARCHIVE",
+   "ABOUT",
+   "THE PLAYGROUND",
+   "FIELD NOTES"
+  ]
+ },
+ "fontsLoaded": [
+  "Inter 400",
+  "Inter 800",
+  "Inter 700",
+  "Inter 500",
+  "Anton 400",
+  "GTStandard-M 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 13,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 5899,
+ "mobilePageHeight": 5059,
+ "mobileOverflowX": false
+}

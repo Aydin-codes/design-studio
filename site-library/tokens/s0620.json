@@ -1,0 +1,169 @@
+{
+ "id": "s0620",
+ "url": "https://855-how-to-quit.org",
+ "capturedAt": "2026-12-11T05:40:32.677Z",
+ "finalUrl": "https://855-how-to-quit.org/",
+ "tokens": {
+  "title": "855-HOW-TO-QUIT | Turning the object of addiction into a way out",
+  "body": "rgb(17, 17, 17)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(17, 17, 17)",
+    78
+   ],
+   [
+    "rgb(123, 123, 123)",
+    26
+   ],
+   [
+    "rgba(0, 0, 0, 0)",
+    25
+   ],
+   [
+    "rgb(207, 201, 201)",
+    12
+   ],
+   [
+    "rgb(236, 236, 236)",
+    11
+   ],
+   [
+    "rgb(228, 211, 205)",
+    2
+   ],
+   [
+    "rgb(220, 223, 211)",
+    2
+   ],
+   [
+    "rgb(205, 216, 228)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(236, 236, 236)",
+    8
+   ],
+   [
+    "rgb(92, 158, 7)",
+    5
+   ],
+   [
+    "rgb(240, 240, 240)",
+    5
+   ],
+   [
+    "rgb(41, 144, 241)",
+    4
+   ],
+   [
+    "rgb(222, 157, 179)",
+    2
+   ],
+   [
+    "rgb(236, 131, 26)",
+    2
+   ],
+   [
+    "rgb(165, 17, 92)",
+    2
+   ],
+   [
+    "rgb(219, 220, 213)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "GTPressuraLCGVMono-Regular 400",
+    117
+   ],
+   [
+    "HTQ-Waldenburg-Halbschmal 400",
+    55
+   ],
+   [
+    "HTQ-Waldenburg-FettSchmal 700",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "11.9952px",
+    63
+   ],
+   [
+    "63.36px",
+    50
+   ],
+   [
+    "19.9872px",
+    25
+   ],
+   [
+    "15.984px",
+    10
+   ],
+   [
+    "16px",
+    7
+   ],
+   [
+    "15.9984px",
+    7
+   ],
+   [
+    "13.3333px",
+    5
+   ],
+   [
+    "11.9995px",
+    4
+   ],
+   [
+    "79.2px",
+    3
+   ],
+   [
+    "131.99px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "39.888px",
+    50
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "855-HOW-TO-QUIT | Turning the object of addiction into a way out",
+  "lang": "en",
+  "description": "The helpline that uses opioid pill imprint codes as phone extensions, to connect those who struggle with those who managed to quit.",
+  "h1": [
+   "855-HOW-TO-QUIT- (           )",
+   "855How-ToQuit(          )"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "HTQ-Waldenburg-FettSchmal 700",
+  "HTQ-Waldenburg-Halbschmal 400",
+  "GTPressuraLCGVMono-Regular 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 0,
+  "libs": [
+   "lottie"
+  ]
+ },
+ "pageHeight": 5797,
+ "mobilePageHeight": 4529,
+ "mobileOverflowX": false
+}

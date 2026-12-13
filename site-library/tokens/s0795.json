@@ -1,0 +1,433 @@
+{
+ "id": "s0795",
+ "url": "https://uk.organicbasics.com",
+ "capturedAt": "2026-12-11T05:44:33.733Z",
+ "finalUrl": "https://uk.organicbasics.com/",
+ "tokens": {
+  "title": "Cotton Underwear & Everyday Essentials – Organic Basics UK",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--font-body-family": "\"TexGyreHerosCN\"",
+   "--font-body-style": "normal",
+   "--font-body-weight": "normal",
+   "--font-body-weight-bold": "700",
+   "--font-heading-family": "Cabin, sans-serif",
+   "--font-heading-style": "normal",
+   "--font-heading-weight": "400",
+   "--font-body-scale": "1.0",
+   "--font-heading-scale": "1.0",
+   "--color-base-text": "0, 0, 0",
+   "--color-shadow": "0, 0, 0",
+   "--color-base-background-1": "255, 255, 255",
+   "--color-base-background-2": "241, 241, 239",
+   "--color-base-solid-button-labels": "229, 234, 222",
+   "--color-base-outline-button-labels": "18, 18, 18",
+   "--color-base-accent-1": "135, 255, 162",
+   "--color-base-accent-2": "84, 57, 45",
+   "--color-base-accent-3": "229, 254, 234",
+   "--payment-terms-background-color": "#ffffff",
+   "--gradient-base-background-1": "#ffffff",
+   "--gradient-base-background-2": "#f1f1ef",
+   "--gradient-base-accent-1": "#87ffa2",
+   "--gradient-base-accent-2": "#54392d",
+   "--gradient-base-accent-3": "#e5feea",
+   "--media-padding": "px",
+   "--media-border-opacity": "0.05",
+   "--media-border-width": "0px",
+   "--media-radius": "0px",
+   "--media-shadow-opacity": "0.0",
+   "--media-shadow-horizontal-offset": "0px",
+   "--media-shadow-vertical-offset": "4px",
+   "--media-shadow-blur-radius": "5px",
+   "--page-width": "250rem",
+   "--page-width-margin": "0rem",
+   "--card-image-padding": "0.0rem",
+   "--card-corner-radius": "0.0rem",
+   "--card-text-alignment": "left",
+   "--card-border-width": "0.0rem",
+   "--card-border-opacity": "0.1",
+   "--card-shadow-opacity": "0.0",
+   "--card-shadow-horizontal-offset": "0.0rem",
+   "--card-shadow-vertical-offset": "0.4rem",
+   "--card-shadow-blur-radius": "0.5rem",
+   "--badge-corner-radius": "4.0rem",
+   "--badge-color-custom": "#ffffff",
+   "--popup-border-width": "1px",
+   "--popup-border-opacity": "1.0",
+   "--popup-corner-radius": "10px",
+   "--popup-shadow-opacity": "0.0",
+   "--popup-shadow-horizontal-offset": "0px",
+   "--popup-shadow-vertical-offset": "4px",
+   "--popup-shadow-blur-radius": "5px",
+   "--drawer-border-width": "1px",
+   "--drawer-border-opacity": "0.1",
+   "--drawer-shadow-opacity": "0.0",
+   "--drawer-shadow-horizontal-offset": "0px",
+   "--drawer-shadow-vertical-offset": "4px",
+   "--drawer-shadow-blur-radius": "5px",
+   "--spacing-sections-desktop": "0px",
+   "--spacing-sections-mobile": "0px",
+   "--padding-page-horizontal-mobile": "1rem",
+   "--grid-desktop-vertical-spacing": "5px",
+   "--grid-desktop-horizontal-spacing": "5px",
+   "--grid-mobile-vertical-spacing": "12px",
+   "--grid-mobile-horizontal-spacing": "5px",
+   "--text-boxes-border-opacity": "0.1",
+   "--text-boxes-border-width": "0px",
+   "--text-boxes-radius": "0px",
+   "--text-boxes-shadow-opacity": "0.0",
+   "--text-boxes-shadow-horizontal-offset": "0px",
+   "--text-boxes-shadow-vertical-offset": "4px",
+   "--text-boxes-shadow-blur-radius": "5px",
+   "--buttons-color-default": "135, 255, 162",
+   "--buttons-color-primary": "255, 255, 255",
+   "--buttons-color-secondary": "18, 18, 18",
+   "--buttons-color-default-hover": "84, 255, 122",
+   "--buttons-color-primary-hover": "230, 230, 230",
+   "--buttons-text-color-default": "255, 255, 255",
+   "--buttons-text-color-primary": "0, 0, 0",
+   "--buttons-text-color-secondary": "255, 255, 255",
+   "--quick-links-select": "#0C9170",
+   "--quick-links-text-color": "#fff",
+   "--quick-links-item-link-color": "var(--color-spring-black)",
+   "--buttons-radius": "22px",
+   "--buttons-radius-outset": "23px",
+   "--buttons-border-width": "1px",
+   "--buttons-border-opacity": "1.0",
+   "--buttons-shadow-opacity": "0.0",
+   "--buttons-shadow-horizontal-offset": "0px",
+   "--buttons-shadow-vertical-offset": "4px",
+   "--buttons-shadow-blur-radius": "5px",
+   "--buttons-border-offset": "0.3px",
+   "--inputs-radius": "22px",
+   "--inputs-border-width": "1px",
+   "--inputs-border-opacity": "0.55",
+   "--inputs-shadow-opacity": "0.0",
+   "--inputs-shadow-horizontal-offset": "0px",
+   "--inputs-margin-offset": "0px",
+   "--inputs-shadow-vertical-offset": "4px",
+   "--inputs-shadow-blur-radius": "5px",
+   "--inputs-radius-outset": "23px",
+   "--variant-pills-radius": "6px",
+   "--variant-pills-radius-card": "3px",
+   "--variant-pills-border-width": "1px",
+   "--variant-pills-border-opacity": "0.55",
+   "--variant-pills-shadow-opacity": "0.0",
+   "--variant-pills-shadow-horizontal-offset": "0px",
+   "--variant-pills-shadow-vertical-offset": "4px",
+   "--variant-pills-shadow-blur-radius": "5px",
+   "--color-swatch-size": "1.4rem",
+   "--color-swatch-size-small": ".85rem",
+   "--color-swatch-size-extra-small": ".6rem",
+   "--color-spring-green": "#87FFA2",
+   "--color-spring-black": "#000000",
+   "--color-light-spring-green": "#DFFFE8",
+   "--color-dark-spring-green": "#68FF89",
+   "--color-greige": "#EEEEEE",
+   "--color-mid-grey": "#D5D5D5",
+   "--color-dark-grey": "#AAAAAA",
+   "--color-light-grey": "#F5F5F5",
+   "--color-black": "#000000",
+   "--color-white": "#FFFFFF",
+   "--color-light-gray": "#D4D4D4",
+   "--duration-short": ".1s",
+   "--duration-default": ".2s",
+   "--duration-long": ".5s",
+   "--announcement-bg-color": "inherit",
+   "--announcement-text-color": "inherit",
+   "--transition-speed": ".3s",
+   "--bf26-ink": "#000",
+   "--bf26-paper": "#fff",
+   "--bf26-bg-d": "url(\"//uk.organicbasics.com/cdn/shop/files/bf26_lp_bg_uk_d_2880x.jpg?v=15853421396898656699\")",
+   "--bf26-bg-m": "url(\"//uk.organicbasics.com/cdn/shop/files/bf26_lp_bg_uk_m_751x.jpg?v=8935806625679124430\")",
+   "--main-color": "#87ffa2",
+   "--link-color": "#87ffa2",
+   "--text-color": "#000000",
+   "--hover-color": "#000000",
+   "--decline-color": "#f6f6f6",
+   "--decline-text": "#87ffa2",
+   "--decline-hover": "#dddddd",
+   "--footer-background": "#ffffff",
+   "--rivo-aw-background-color": "#ffffff",
+   "--rivo-aw-desktop-sidebar-left": "0px",
+   "--rivo-aw-desktop-sidebar-right": "auto",
+   "--rivo-aw-desktop-slidein-translate-x": "-100%",
+   "--rivo-aw-desktop-slideout-translate-x": "-100%",
+   "--rivo-aw-heading-font-color": "#000000",
+   "--rivo-aw-body-primary-font-color": "#000000",
+   "--rivo-aw-body-secondary-font-color": "#000000",
+   "--rivo-aw-border-color": "#efefeb",
+   "--rivo-aw-subdued-color": "#dfffe8",
+   "--rivo-aw-icon-color": "#000000",
+   "--rivo-aw-primary-color": "#87ffa2",
+   "--rivo-aw-favorite-button-active-color": "#68ff89",
+   "--rivo-aw-toast-offset-left": "15px",
+   "--rivo-aw-toast-offset-right": "auto",
+   "--rivo-aw-default-font-size": "16px",
+   "--rivo-aw-input-font-size": "16px",
+   "--rivo-aw-section-title-font-size": "24px",
+   "--rivo-aw-logged-out-title-font-size": "32px",
+   "--rivo-aw-mini-block-title-font-size": "14px",
+   "--rivo-aw-mini-block-subtitle-font-size": "14px",
+   "--rivo-aw-login-footer-font-size": "12px",
+   "--rivo-aw-footer-font-size": "14px",
+   "--rivo-aw-toast-background-color": "#000000",
+   "--rivo-aw-toast-font-color": "#ffffff",
+   "--rivo-aw-home-featured-content-image-position": "center center",
+   "--rivo-aw-compare-at-price-color": "#c70000",
+   "--rivo-aw-border-radius": "10px",
+   "--rivo-aw-light-spring-green": "#DFFFE8",
+   "--rivo-aw-dark-spring-green": "#68FF89",
+   "--rivo-aw-greige": "#EEEEEE",
+   "--rivo-aw-mid-grey": "#D4D4D4",
+   "--rivo-aw-dark-grey": "#AAAAAA",
+   "--rivo-aw-darker-grey": "#F5F5F5"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    2527
+   ],
+   [
+    "rgb(135, 255, 162)",
+    73
+   ],
+   [
+    "rgba(0, 0, 0, 0.7)",
+    48
+   ],
+   [
+    "rgb(106, 108, 119)",
+    29
+   ],
+   [
+    "rgb(255, 255, 255)",
+    16
+   ],
+   [
+    "rgb(170, 170, 170)",
+    8
+   ],
+   [
+    "rgb(85, 83, 78)",
+    8
+   ],
+   [
+    "rgba(0, 0, 0, 0.75)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    274
+   ],
+   [
+    "rgb(238, 238, 238)",
+    89
+   ],
+   [
+    "rgba(255, 255, 255, 0.5)",
+    50
+   ],
+   [
+    "rgb(135, 255, 162)",
+    41
+   ],
+   [
+    "rgb(0, 0, 0)",
+    36
+   ],
+   [
+    "rgba(255, 255, 255, 0.94)",
+    32
+   ],
+   [
+    "rgba(255, 255, 255, 0.92)",
+    30
+   ],
+   [
+    "rgb(129, 111, 102)",
+    18
+   ]
+  ],
+  "fonts": [
+   [
+    "TexGyreHerosCN 400",
+    1664
+   ],
+   [
+    "TexGyreHerosCN 700",
+    747
+   ],
+   [
+    "TexGyreHerosCN 600",
+    80
+   ],
+   [
+    "FeatureDisplay 300",
+    79
+   ],
+   [
+    "TexGyreHerosNormal 700",
+    36
+   ],
+   [
+    "Arial 400",
+    35
+   ],
+   [
+    "Open Sans 400",
+    34
+   ],
+   [
+    "TexGyreHerosCN 500",
+    23
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    1111
+   ],
+   [
+    "13.5px",
+    988
+   ],
+   [
+    "15px",
+    234
+   ],
+   [
+    "11px",
+    91
+   ],
+   [
+    "12.15px",
+    56
+   ],
+   [
+    "24px",
+    38
+   ],
+   [
+    "12px",
+    28
+   ],
+   [
+    "48px",
+    25
+   ],
+   [
+    "10px",
+    22
+   ],
+   [
+    "18px",
+    21
+   ]
+  ],
+  "radii": [
+   [
+    "10px",
+    283
+   ],
+   [
+    "6px",
+    214
+   ],
+   [
+    "50%",
+    140
+   ],
+   [
+    "4px",
+    39
+   ],
+   [
+    "100%",
+    12
+   ],
+   [
+    "3px",
+    11
+   ],
+   [
+    "50px",
+    5
+   ],
+   [
+    "0px 0px 10px 10px",
+    4
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.08) 0px 0px 0px 1px inset",
+    37
+   ],
+   [
+    "rgb(0, 0, 0) 0px 0px 0px 1px",
+    32
+   ],
+   [
+    "rgba(0, 0, 0, 0.08) 0px 1px 6px 0px",
+    30
+   ],
+   [
+    "rgb(106, 108, 119) 0px 0px 0px 0px",
+    11
+   ],
+   [
+    "rgba(0, 0, 0, 0.13) 0px 0px 10px 0px",
+    5
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Cotton Underwear & Everyday Essentials – Organic Basics UK",
+  "lang": "en",
+  "description": "Certified B Corp™ from Copenhagen. Underwear, activewear and everyday essentials, made with organic cotton, TENCEL™ Lyocell and other fibers.",
+  "h1": [
+   "Organic Basics"
+  ],
+  "nav": [
+   "Sale",
+   "All Women's",
+   "New Arrivals",
+   "Gift Guide+25% off",
+   "Most Popular",
+   "Back in Stock",
+   "Save on Bundles",
+   "Buy 5 for £40",
+   "Last Chance Sale",
+   "All Underwear",
+   "Briefs",
+   "Hipsters",
+   "Shorties",
+   "Thongs"
+  ]
+ },
+ "fontsLoaded": [
+  "TexGyreHerosNormal 400",
+  "TexGyreHerosNormal 700",
+  "TexGyreHerosCN 400",
+  "TexGyreHerosCN 700",
+  "FeatureDisplay 300",
+  "Open Sans 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 6496,
+ "mobilePageHeight": 6468,
+ "mobileOverflowX": false
+}

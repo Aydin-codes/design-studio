@@ -1,0 +1,197 @@
+{
+ "id": "s0741",
+ "url": "https://www.philsfinest.com",
+ "capturedAt": "2026-12-11T05:43:20.685Z",
+ "finalUrl": "https://www.philsfinest.com/",
+ "tokens": {
+  "title": "Phil's Finest - As Seen on Shark Tank!",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    65
+   ],
+   [
+    "rgb(255, 233, 222)",
+    13
+   ],
+   [
+    "rgb(172, 255, 147)",
+    2
+   ],
+   [
+    "rgb(156, 194, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 233, 222)",
+    13
+   ],
+   [
+    "rgb(156, 194, 255)",
+    9
+   ],
+   [
+    "rgb(0, 0, 0)",
+    9
+   ],
+   [
+    "rgb(172, 255, 147)",
+    6
+   ],
+   [
+    "rgb(255, 176, 64)",
+    3
+   ],
+   [
+    "rgb(255, 128, 128)",
+    2
+   ],
+   [
+    "rgb(255, 147, 136)",
+    1
+   ],
+   [
+    "rgb(253, 216, 94)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Relative 300",
+    32
+   ],
+   [
+    "Hammer 300",
+    22
+   ],
+   [
+    "Plinc Cooper Nouveau 300",
+    16
+   ],
+   [
+    "Relative Pitch 300",
+    8
+   ],
+   [
+    "Relative Pitch 400",
+    1
+   ],
+   [
+    "Hammer 400",
+    1
+   ],
+   [
+    "Relative 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "32px",
+    15
+   ],
+   [
+    "40px",
+    11
+   ],
+   [
+    "30px",
+    10
+   ],
+   [
+    "19px",
+    7
+   ],
+   [
+    "72px",
+    5
+   ],
+   [
+    "50px",
+    4
+   ],
+   [
+    "25px",
+    4
+   ],
+   [
+    "180px",
+    3
+   ],
+   [
+    "23px",
+    3
+   ],
+   [
+    "60px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "9999px",
+    6
+   ],
+   [
+    "24px 24px 0px 0px",
+    6
+   ],
+   [
+    "10px",
+    4
+   ],
+   [
+    "49px",
+    3
+   ],
+   [
+    "30px",
+    3
+   ],
+   [
+    "60px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Phil's Finest - As Seen on Shark Tank!",
+  "lang": "en",
+  "description": "Calling all omnivores.",
+  "h1": [
+   "CALLING ALL OMNIVORES."
+  ],
+  "nav": [
+   "Shop All",
+   "OUR STORY",
+   "RECIPES",
+   "FIND PHIL'S",
+   "Products",
+   "Our Story",
+   "Recipes",
+   "Find Phil's",
+   "Shop All →"
+  ]
+ },
+ "fontsLoaded": [
+  "Hammer 700",
+  "Relative 300",
+  "Relative Pitch 500",
+  "Plinc Cooper Nouveau 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 4,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 7724,
+ "mobilePageHeight": 7283,
+ "mobileOverflowX": false
+}

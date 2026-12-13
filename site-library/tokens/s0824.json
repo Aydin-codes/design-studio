@@ -1,0 +1,79 @@
+{
+ "id": "s0824",
+ "url": "https://atoms.com",
+ "capturedAt": "2026-12-11T05:45:23.987Z",
+ "finalUrl": "https://atoms.com/challenge?next=%2F&r=ch&c=US",
+ "tokens": {
+  "title": "Checking your browser — Atoms",
+  "body": "rgb(244, 244, 244)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(17, 17, 17)",
+    1
+   ],
+   [
+    "rgb(136, 136, 136)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "-apple-system 500",
+    1
+   ],
+   [
+    "-apple-system 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "17px",
+    1
+   ],
+   [
+    "13px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.1) 0px 1px 4px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Checking your browser — Atoms",
+  "lang": "en",
+  "description": "",
+  "h1": [
+   "Checking your browser"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 8917,
+ "mobileOverflowX": false
+}

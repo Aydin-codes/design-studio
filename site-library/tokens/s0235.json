@@ -1,0 +1,157 @@
+{
+ "id": "s0235",
+ "url": "https://www.lovably.com",
+ "capturedAt": "2026-12-11T05:31:38.819Z",
+ "finalUrl": "https://www.lovably.com/",
+ "tokens": {
+  "title": "Lovably: Brand Strategy & Design, New York",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--color--white": "white",
+   "--color--black": "black",
+   "--typography--type": "15px",
+   "--typography--leading": "22px",
+   "--typography--kerning": ".01em",
+   "--typography--big-type": "25px",
+   "--typography--big-leading": "35px",
+   "--spacing--gutter": "var(--typography--leading)",
+   "--typography--all-caps-kerning": ".2em",
+   "--typography--small-type": "11px",
+   "--typography--small-leading": "21px",
+   "--color--grey": "#aaa",
+   "--color--orange-021-c": "#fe5000",
+   "--more--standard-line": ".8px",
+   "--color--transparent": "#fff0",
+   "--spacing--margin": "50px",
+   "--spacing--nav-height": "50px",
+   "--spacing--mini-gutter": "10px",
+   "--shape--infinite-radius": "100px",
+   "--color--translucent-medium-grey": "#89898933",
+   "--gutter-tablet<deleted|variable-38286cbd-44a8-3143-2204-54a8e720b7f7>": "16px",
+   "--shape--standard-radius": "8px",
+   "--spacing--micro-gutter": "3px",
+   "--spacing--sticky-margin": "80px",
+   "--spacing--double-gutter": "calc(var(--spacing--gutter) * 2)",
+   "--color--light-grey": "#f2f2f2",
+   "--typography--all-caps-type": "calc(var(--typography--type) - 3px)",
+   "--spacing--logo-bleed": "12%",
+   "--typography--fancy-type": "calc(var(--typography--type) + 5px)",
+   "--spacing--maximum-width": "2000px",
+   "--shape--small-radius": "4px",
+   "--shape--big-radius": "16px",
+   "--color--transparent-grey": "#00000045",
+   "--color--highlight": "#ed8008",
+   "--color--translucence": "#ffffffe6",
+   "--color--translucent-grey": "#89898994",
+   "--color--translucent-light-grey": "#f2f2f2f2",
+   "--color--yellow": "#d3a052",
+   "--color--green": "#8ea74c",
+   "--color--blue": "#6f9995",
+   "--color--purple": "#8d64be"
+  },
+  "textColors": [
+   [
+    "rgb(170, 170, 170)",
+    280
+   ],
+   [
+    "rgb(0, 0, 0)",
+    155
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(254, 80, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    1
+   ],
+   [
+    "rgba(137, 137, 137, 0.2)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Scto Grotesk A 400",
+    368
+   ],
+   [
+    "Scto Grotesk A 700",
+    70
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15px",
+    429
+   ],
+   [
+    "11px",
+    6
+   ],
+   [
+    "12px",
+    1
+   ],
+   [
+    "7px",
+    1
+   ],
+   [
+    "25px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "60px",
+    1
+   ],
+   [
+    "100px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Lovably: Brand Strategy & Design, New York",
+  "lang": "en",
+  "description": "Lovably makes brands easy to understand. Established in 2014, we integrate strategy, identity, and communications.",
+  "h1": [
+   "Lovably makes brands easy to understand."
+  ],
+  "nav": [
+   "Lovably",
+   "Information",
+   "↑",
+   "↓"
+  ]
+ },
+ "fontsLoaded": [
+  "Scto Grotesk A 400 italic",
+  "Scto Grotesk A 700",
+  "Scto Grotesk A 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 14060,
+ "mobilePageHeight": 26985,
+ "mobileOverflowX": false
+}

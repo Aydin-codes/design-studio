@@ -1,0 +1,136 @@
+{
+ "id": "s0885",
+ "url": "https://cssconf.com",
+ "capturedAt": "2026-12-11T05:46:44.548Z",
+ "finalUrl": "https://2016.cssconf.com/",
+ "tokens": {
+  "title": "Home | CSSConf US 2016",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(87, 51, 95)",
+    60
+   ],
+   [
+    "rgb(80, 62, 239)",
+    58
+   ],
+   [
+    "rgb(255, 255, 255)",
+    32
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(219, 31, 220)",
+    33
+   ],
+   [
+    "rgb(253, 220, 236)",
+    8
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(239, 195, 216)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Teko 100",
+    92
+   ],
+   [
+    "PT Sans 400",
+    50
+   ],
+   [
+    "PT Sans 700",
+    7
+   ],
+   [
+    "Teko 200",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "35.2px",
+    32
+   ],
+   [
+    "19.2px",
+    30
+   ],
+   [
+    "16px",
+    27
+   ],
+   [
+    "64px",
+    21
+   ],
+   [
+    "40px",
+    16
+   ],
+   [
+    "80px",
+    12
+   ],
+   [
+    "32px",
+    9
+   ],
+   [
+    "28.8px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "3px",
+    1
+   ],
+   [
+    "4px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/css?family=Teko:300"
+  ]
+ },
+ "meta": {
+  "title": "Home | CSSConf US 2016",
+  "lang": "en",
+  "description": "CSS Conf 2016",
+  "h1": [
+   "The Conference",
+   "Talk Videos",
+   "Program Committee"
+  ],
+  "nav": [
+   "About",
+   "Videos & Slides",
+   "Sponsors"
+  ]
+ },
+ "fontsLoaded": [
+  "Teko 300"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 17608,
+ "mobilePageHeight": 17945,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,184 @@
+{
+ "id": "s0911",
+ "url": "https://www.icebergdoc.org",
+ "capturedAt": "2026-12-11T05:47:17.644Z",
+ "finalUrl": "https://www.icebergdoc.org/",
+ "tokens": {
+  "title": "Iceberg. A transmedia documentary. — Iceberg. A transmedia documentary.",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {
+   "--color-white": "#fff",
+   "--color-black": "#000",
+   "--color-yellow": "#ffd34f",
+   "--color-orange": "#ff6a41",
+   "--color-orange-hover": "#fa5325",
+   "--color-gray": "#a6a6a6",
+   "--color-gray-dark": "#9a9a9a",
+   "--font-primary": "\"Neue Montreal\",Arial,sans-serif",
+   "--figma-breakpoint-2xl": "2024",
+   "--figma-breakpoint-xl": "1440",
+   "--figma-breakpoint-lg": "1280",
+   "--figma-breakpoint-md": "1024",
+   "--figma-breakpoint-sm": "768",
+   "--figma-breakpoint-xs": "393"
+  },
+  "textColors": [
+   [
+    "rgb(39, 39, 39)",
+    207
+   ],
+   [
+    "rgb(255, 255, 255)",
+    183
+   ],
+   [
+    "rgb(255, 140, 108)",
+    141
+   ],
+   [
+    "rgb(0, 0, 0)",
+    37
+   ],
+   [
+    "rgb(166, 166, 166)",
+    13
+   ],
+   [
+    "rgb(154, 154, 154)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    28
+   ],
+   [
+    "rgb(0, 0, 0)",
+    18
+   ],
+   [
+    "rgb(255, 106, 65)",
+    5
+   ],
+   [
+    "rgb(255, 211, 79)",
+    2
+   ],
+   [
+    "rgb(196, 196, 196)",
+    2
+   ],
+   [
+    "",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.02)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Neue Montreal 650",
+    358
+   ],
+   [
+    "Neue Montreal 600",
+    199
+   ],
+   [
+    "Neue Montreal 400",
+    26
+   ],
+   [
+    "Neue Montreal 500",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "51.2253px",
+    351
+   ],
+   [
+    "206.324px",
+    66
+   ],
+   [
+    "249.012px",
+    30
+   ],
+   [
+    "12.8063px",
+    28
+   ],
+   [
+    "14.2292px",
+    25
+   ],
+   [
+    "231.225px",
+    21
+   ],
+   [
+    "11.3834px",
+    20
+   ],
+   [
+    "9.96047px",
+    17
+   ],
+   [
+    "25.6126px",
+    9
+   ],
+   [
+    "22.7668px",
+    6
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    1
+   ],
+   [
+    "2.84585px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Iceberg. A transmedia documentary. — Iceberg. A transmedia documentary.",
+  "lang": "en-US",
+  "description": "Activist and filmmaker Amanda de Luis goes on a quest for hope in a society headed towards self-destruction.",
+  "h1": [],
+  "nav": [
+   "THE PROJECT",
+   "IMPACT IN ACTION",
+   "JOIN THE JOURNEY"
+  ]
+ },
+ "fontsLoaded": [
+  "Neue Montreal 650",
+  "Neue Montreal 600",
+  "Neue Montreal 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 18202,
+ "mobilePageHeight": 10961,
+ "mobileOverflowX": false
+}

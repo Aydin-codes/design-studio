@@ -1,0 +1,243 @@
+{
+ "id": "s0725",
+ "url": "https://www.blanchettesoho.co.uk",
+ "capturedAt": "2026-12-11T05:42:54.665Z",
+ "finalUrl": "https://blanchettesoho.co.uk/",
+ "tokens": {
+  "title": "Blanchette Soho | French Bistro & Restaurant in Soho, London",
+  "body": "rgb(245, 243, 231)",
+  "cssVars": {
+   "--_colors---main-green": "#1a2e18",
+   "--_colors---secondary-green": "#b3b57a",
+   "--_colors---alt-background": "#e6ebe3",
+   "--relume-library-lite--rl-white": "white",
+   "--darker-green": "#252b22",
+   "--_colors---bg-colour": "#f5f3e7",
+   "--green-bg": "#2e3b2a",
+   "--relume-library-lite--rl-black": "black"
+  },
+  "textColors": [
+   [
+    "rgb(51, 51, 51)",
+    59
+   ],
+   [
+    "rgb(255, 255, 255)",
+    28
+   ],
+   [
+    "rgb(26, 46, 24)",
+    18
+   ],
+   [
+    "rgb(37, 43, 34)",
+    9
+   ],
+   [
+    "rgb(34, 34, 34)",
+    7
+   ],
+   [
+    "rgb(245, 243, 231)",
+    6
+   ],
+   [
+    "rgb(179, 181, 122)",
+    2
+   ],
+   [
+    "rgb(46, 74, 42)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    23
+   ],
+   [
+    "rgb(26, 46, 24)",
+    14
+   ],
+   [
+    "rgba(221, 221, 221, 0)",
+    10
+   ],
+   [
+    "rgba(255, 255, 255, 0.4)",
+    6
+   ],
+   [
+    "rgba(56, 152, 236, 0)",
+    4
+   ],
+   [
+    "rgb(70, 89, 65)",
+    3
+   ],
+   [
+    "rgb(245, 243, 231)",
+    1
+   ],
+   [
+    "rgb(230, 235, 227)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Montserrat 400",
+    29
+   ],
+   [
+    "Montserrat 500",
+    29
+   ],
+   [
+    "Cormorant Garamond Normal 300",
+    17
+   ],
+   [
+    "Cormorant Garamond 400",
+    16
+   ],
+   [
+    "Montserrat 600",
+    13
+   ],
+   [
+    "Cormorant Garamond 500",
+    9
+   ],
+   [
+    "Cormorant Garamond Italic 400",
+    9
+   ],
+   [
+    "Arial 400",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    42
+   ],
+   [
+    "13px",
+    20
+   ],
+   [
+    "22px",
+    14
+   ],
+   [
+    "15px",
+    13
+   ],
+   [
+    "37px",
+    9
+   ],
+   [
+    "55px",
+    8
+   ],
+   [
+    "30px",
+    7
+   ],
+   [
+    "17px",
+    3
+   ],
+   [
+    "26px",
+    3
+   ],
+   [
+    "35px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "5px",
+    191
+   ],
+   [
+    "7px",
+    15
+   ],
+   [
+    "100%",
+    14
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css?family=Montserrat:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic%7CCormorant+Garamond:400,500,600"
+  ]
+ },
+ "meta": {
+  "title": "Blanchette Soho | French Bistro & Restaurant in Soho, London",
+  "lang": "en",
+  "description": "French bistro in the heart of Soho serving seasonal classics, exceptional wines and warm Parisian hospitality since 2013. Reserve your table today.",
+  "h1": [
+   "A Parisian Bistro & French Restaurant in Soho"
+  ],
+  "nav": [
+   "Button",
+   "OUR MENUS",
+   "PRE-THEATRE MENU",
+   "EVENTS",
+   "Our menus",
+   "pre-theatre menu",
+   "private dining",
+   "events",
+   "GALLERY",
+   "THE STORY",
+   "CONTACT",
+   "RESERVE",
+   "reserve",
+   "events"
+  ]
+ },
+ "fontsLoaded": [
+  "Cormorant Garamond Normal 300 700",
+  "Cormorant Garamond Italic 300 700 italic",
+  "Cormorant Garamond 400",
+  "Cormorant Garamond 500",
+  "Cormorant Garamond 600",
+  "Montserrat 100 italic",
+  "Montserrat 200 italic",
+  "Montserrat 300 italic",
+  "Montserrat 400 italic",
+  "Montserrat 500 italic",
+  "Montserrat 600 italic",
+  "Montserrat 700 italic",
+  "Montserrat 800 italic",
+  "Montserrat 900 italic",
+  "Montserrat 100",
+  "Montserrat 200",
+  "Montserrat 300",
+  "Montserrat 400",
+  "Montserrat 500",
+  "Montserrat 600"
+ ],
+ "motionHints": {
+  "runningAnimations": 3,
+  "canvas": 0,
+  "video": 0,
+  "libs": [
+   "gsap",
+   "ScrollTrigger",
+   "Swiper"
+  ]
+ },
+ "pageHeight": 7751,
+ "mobilePageHeight": 11374,
+ "mobileOverflowX": false
+}

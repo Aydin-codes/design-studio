@@ -1,0 +1,71 @@
+{
+ "id": "s1126",
+ "url": "https://new.computer",
+ "capturedAt": "2026-12-11T05:52:27.988Z",
+ "finalUrl": "https://new.computer/",
+ "tokens": {
+  "title": "New Computer",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    9
+   ],
+   [
+    "rgba(0, 0, 0, 0.44)",
+    4
+   ]
+  ],
+  "backgrounds": [],
+  "fonts": [
+   [
+    "__dieGroteskA_568871 400",
+    12
+   ],
+   [
+    "__dieGroteskB_9157e4 500",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    6
+   ],
+   [
+    "13px",
+    6
+   ],
+   [
+    "24px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "New Computer",
+  "lang": "",
+  "description": "Winding Down",
+  "h1": [
+   "An update on New Computer and Dot"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "__dieGroteskA_568871 400",
+  "__dieGroteskB_9157e4 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 969,
+ "mobilePageHeight": 1532,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,217 @@
+{
+ "id": "s1277",
+ "url": "https://www.designfly.io",
+ "capturedAt": "2026-12-11T05:56:43.440Z",
+ "finalUrl": "https://designfly.io/",
+ "tokens": {
+  "title": "Designfly™ — Design Studio",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--_typescale---13-base--base": "13px",
+   "--_typescale---13-base--large": "16px",
+   "--_typescale---13-base--h3": "27px",
+   "--_typescale---13-base--h4": "22px",
+   "--_typescale---13-base--small": "11px",
+   "--_theme---bg--page": "#fdfdfd",
+   "--_theme---text--body": "#00000073",
+   "--_theme---text--muted": "#9aa0ab",
+   "--_theme---text--strong": "#000",
+   "--_theme---link--hover": "#0000008c",
+   "--_theme---link--underline-hover": "#0006",
+   "--_theme---button--primary-bg": "#282828",
+   "--_theme---button--primary-text": "#fafafa",
+   "--_theme---button--primary-bg-hover": "#444",
+   "--_theme---border--default": "#e8e8e8",
+   "--_theme---bg--surface": "#fff",
+   "--_theme---button--secondary-text": "#51565a",
+   "--_theme---border--hover": "#dcdcdc",
+   "--_theme---bg--surface-hover": "#f4f4f4",
+   "--_theme---button--secondary-text-hover": "#282828",
+   "--_theme---border--subtle": "#0000001a",
+   "--_theme---text--icon": "#000000b3",
+   "--_theme---switch--border": "#0000000f",
+   "--_theme---switch--track": "#f4f4f4",
+   "--_theme---switch--knob": "#fff",
+   "--_theme---button--float-bg": "#fff",
+   "--_theme---button--float-bg-hover": "#f4f4f4",
+   "--_colors---alpha--white--90": "#ffffffe6",
+   "--_❖-tokens---text--sub": "var(--_colors---alpha--white--70)",
+   "--_typescale---13-base--h1": "39px",
+   "--_typescale---13-base--x-large": "19px",
+   "--_colors---alpha--white--70": "#ffffffb3",
+   "--_typescale---13-base--x-small": "0px",
+   "--_colors---alpha--white--80": "#fffc",
+   "--_colors---alpha--white--5-2": "#fff",
+   "--_❖-tokens---text--soft": "var(--_colors---alpha--white--50)",
+   "--_❖-tokens---text--disabled": "var(--_colors---alpha--white--30)",
+   "--_colors---alpha--white--10": "#ffffff1a",
+   "--_colors---alpha--white--40": "#fff6",
+   "--_❖-tokens---stroke--10": "#ffffff1a",
+   "--_❖-tokens---text--strong": "#fff",
+   "--_colors---alpha--white--20": "#fff3",
+   "--_colors---alpha--white--60": "#fff9",
+   "--_colors---alpha--white--30": "#ffffff4d",
+   "--_colors---alpha--white--50": "#ffffff80",
+   "--_typescale---13-base--h2": "32px"
+  },
+  "textColors": [
+   [
+    "rgba(0, 0, 0, 0.45)",
+    15
+   ],
+   [
+    "rgb(0, 0, 0)",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.7)",
+    2
+   ],
+   [
+    "rgb(154, 160, 171)",
+    1
+   ],
+   [
+    "rgb(250, 250, 250)",
+    1
+   ],
+   [
+    "rgb(81, 86, 90)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    37
+   ],
+   [
+    "rgba(255, 255, 255, 0.4)",
+    8
+   ],
+   [
+    "rgb(253, 253, 253)",
+    1
+   ],
+   [
+    "rgb(40, 40, 40)",
+    1
+   ],
+   [
+    "rgb(244, 244, 244)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 400",
+    18
+   ],
+   [
+    "Inter 500",
+    3
+   ],
+   [
+    "Inter 800",
+    1
+   ],
+   [
+    "Inter 300",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    13
+   ],
+   [
+    "15px",
+    7
+   ],
+   [
+    "13px",
+    2
+   ],
+   [
+    "6px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    31
+   ],
+   [
+    "100%",
+    9
+   ],
+   [
+    "6px",
+    2
+   ],
+   [
+    "999px",
+    2
+   ],
+   [
+    "4px",
+    2
+   ],
+   [
+    "10px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.15) 0px 1px 2px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.05) 0px 4px 16px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css?family=Courier+Prime:300,400,500,600,700%7CInter:300,400,500,600,700%7CLa+Belle+Aurore:300,400,500,600,700%7CSpecial+Elite:300,400,500,600,700",
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Special+Elite&family=Inter:wght@400;700;900&family=La+Belle+Aurore&display=swap",
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Special+Elite&family=Inter:wght@400;700;900&family=La+Belle+Aurore&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Designfly™ — Design Studio",
+  "lang": "",
+  "description": "We help early-stage startups craft premium, investor-ready product experiences.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Courier Prime 400",
+  "Courier Prime 700",
+  "Inter 300",
+  "Inter 400",
+  "Inter 500",
+  "Inter 600",
+  "Inter 700",
+  "La Belle Aurore 400",
+  "Special Elite 400",
+  "Inter 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 13120,
+ "mobilePageHeight": 9828,
+ "mobileOverflowX": false
+}

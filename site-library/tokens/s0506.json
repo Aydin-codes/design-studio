@@ -1,0 +1,227 @@
+{
+ "id": "s0506",
+ "url": "https://www.michael.fm",
+ "capturedAt": "2026-12-11T05:38:26.068Z",
+ "finalUrl": "https://www.michael.fm/",
+ "tokens": {
+  "title": "Michael Sommer » Product Designer",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--foreground-rgb": "0,0,0",
+   "--background-start-rgb": "214,219,220",
+   "--background-end-rgb": "255,255,255",
+   "--sh-class": "#2d5e9d",
+   "--sh-identifier": "#354150",
+   "--sh-sign": "#8996a3",
+   "--sh-string": "#007f7a",
+   "--sh-keyword": "#e02518",
+   "--sh-comment": "#a19595",
+   "--sh-jsxliterals": "#6266d1",
+   "--sh-property": "#e25a1c",
+   "--sh-entity": "#e25a1c",
+   "--background": "#f2f2f2",
+   "--red-500": "#ef4444",
+   "--zinc-100": "#f4f4f5",
+   "--zinc-200": "#e4e4e7",
+   "--zinc-300": "#d4d4d8",
+   "--zinc-400": "#a1a1aa",
+   "--zinc-500": "#71717a",
+   "--zinc-600": "#52525b",
+   "--zinc-700": "#3f3f46",
+   "--zinc-800": "#27272a",
+   "--zinc-900": "#09090b",
+   "--zinc-900-8": "#09090b08",
+   "--zinc-900-10": "#09090b10",
+   "--zinc-900-16": "#09090b16",
+   "--zinc-900-20": "#09090b20",
+   "--white": "#fff",
+   "--radius": "24",
+   "--border": "1",
+   "--alpha": "0",
+   "--gradient": "linear-gradient(0deg,hsla(0,0%,100%,.2),hsla(0,0%,100%,0) 50%,hsla(0,0%,100%,.3))",
+   "--x": "0,--y:0,",
+   "--scale-1": "1",
+   "--scale-2": "0.65",
+   "--scale-3": "2",
+   "--scale-4": "0.5",
+   "--scale-5": "1.5",
+   "--scale-6": "0.35"
+  },
+  "textColors": [
+   [
+    "rgba(39, 39, 42, 0.5)",
+    51
+   ],
+   [
+    "rgb(255, 255, 255)",
+    51
+   ],
+   [
+    "rgb(113, 113, 122)",
+    20
+   ],
+   [
+    "rgb(161, 161, 170)",
+    17
+   ],
+   [
+    "rgb(212, 212, 216)",
+    5
+   ],
+   [
+    "rgb(0, 0, 0)",
+    5
+   ],
+   [
+    "rgb(39, 39, 42)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    338
+   ],
+   [
+    "rgb(107, 114, 128)",
+    96
+   ],
+   [
+    "rgb(161, 161, 170)",
+    25
+   ],
+   [
+    "rgb(242, 242, 243)",
+    20
+   ],
+   [
+    "rgb(239, 68, 68)",
+    9
+   ],
+   [
+    "rgb(244, 244, 245)",
+    5
+   ],
+   [
+    "rgb(255, 255, 255)",
+    4
+   ],
+   [
+    "rgba(228, 228, 231, 0.2)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "GeistSans 600",
+    102
+   ],
+   [
+    "GeistSans 400",
+    23
+   ],
+   [
+    "__GeistMono_8a4d12 400",
+    21
+   ],
+   [
+    "__GeistMono_8a4d12 600",
+    3
+   ],
+   [
+    "__GeistMono_8a4d12 100",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    107
+   ],
+   [
+    "10.4px",
+    25
+   ],
+   [
+    "12px",
+    17
+   ],
+   [
+    "30px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "9999px",
+    360
+   ],
+   [
+    "12px",
+    42
+   ],
+   [
+    "6px",
+    40
+   ],
+   [
+    "5px",
+    20
+   ],
+   [
+    "8px",
+    11
+   ],
+   [
+    "2px",
+    2
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.1) 0px 4px 6px 0px, rgba(224, 224, 224, 0.5) 0px 0px 1px 0px, rgba(133, 125, 122, 0.1) 4px 4px 5px 0px, rgba(129, 123, 121, 0.1) 1px 6px 8px 0px, rgb(255, 255, 255) -4px -4px 4px 0px, rgb(255, 255, 255) 4px -4px 4px 0px",
+    20
+   ],
+   [
+    "rgba(9, 9, 11, 0.03) 0px 0px 0px 1px, rgba(9, 9, 11, 0.03) 0px 1px 1px -0.5px, rgba(9, 9, 11, 0.03) 0px 1px 1px -1px, rgba(9, 9, 11, 0.03) 0px 2px 2px -1px, rgba(9, 9, 11, 0.03) 0px 4px 4px -2px, rgba(9, 9, 11, 0.063) 0px 8px 8px -4px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 2px 4px 0px inset",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.01) 0px 108px 30px 0px, rgba(0, 0, 0, 0.06) 0px 69px 28px 0px, rgba(0, 0, 0, 0.2) 0px 39px 23px 0px, rgba(0, 0, 0, 0.34) 0px 17px 17px 0px, rgba(0, 0, 0, 0.39) 0px 4px 9px 0px",
+    1
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 0px, rgb(228, 228, 231) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Michael Sommer » Product Designer",
+  "lang": "en",
+  "description": "Michael Sommer is an independant product designer from Graz, Austria.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "__GeistMono_8a4d12 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 22,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

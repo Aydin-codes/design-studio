@@ -1,0 +1,177 @@
+{
+ "id": "s0152",
+ "url": "https://beigeforce.com",
+ "capturedAt": "2026-12-11T05:28:52.451Z",
+ "finalUrl": "https://beigeforce.com/",
+ "tokens": {
+  "title": "BEIGE FORCE!!",
+  "body": "rgb(77, 161, 230)",
+  "cssVars": {
+   "--color-light": "#fffc",
+   "--color-dark": "#000c",
+   "--depth": "var(--spacing-4)",
+   "--landing-header-height": "46px",
+   "--grain": ".1",
+   "--grid": "repeat(3, 1fr)",
+   "--spacing-1": ".5rem",
+   "--spacing-2": "1rem",
+   "--spacing-3": "1.5rem",
+   "--spacing-4": "2rem",
+   "--spacing-5": "2.5rem",
+   "--spacing-6": "3rem",
+   "--spacing-7": "3.5rem",
+   "--spacing-8": "4rem",
+   "--z-layer-1": "0",
+   "--z-layer-2": "20",
+   "--z-layer-3": "40",
+   "--z-layer-4": "60",
+   "--z-layer-5": "80",
+   "--z-layer-6": "100",
+   "--z-layer-7": "120",
+   "--z-layer-8": "140",
+   "--z-layer-9": "160",
+   "--z-layer-10": "180",
+   "--game-gutter": "calc(var(--depth) * 2.5)",
+   "--info-drawer-width": "min(100vw, max(390px, 30vw))",
+   "--stage-width": "min(calc(100vw - var(--game-gutter) * 2), calc((100vh - var(--game-gutter) * 2) * 5 / 4))",
+   "--bevel-size": "11px",
+   "--bevel-width": "var(--bevel-size)",
+   "--bevel-depth": "calc(var(--bevel-size) * .54)",
+   "--bevel-refract": "calc(var(--bevel-size) * 10)",
+   "--bevel-light-x": "-.45",
+   "--bevel-light-y": "-.75",
+   "--bevel-light-z": ".55",
+   "--bevel-highlight": ".42",
+   "--bevel-shadow": "1",
+   "--screen-radius": "40px"
+  },
+  "textColors": [
+   [
+    "rgba(0, 0, 0, 0.8)",
+    37
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(77, 161, 230)",
+    21
+   ],
+   [
+    "rgb(0, 0, 0)",
+    16
+   ],
+   [
+    "oklch(0.594304 0.211275 246.01)",
+    2
+   ],
+   [
+    "oklch(0.534304 0.211275 246.01)",
+    1
+   ],
+   [
+    "oklch(0.624304 0.211275 246.01)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.2)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Monaspace Neon 400",
+    26
+   ],
+   [
+    "Monaspace Neon 500",
+    5
+   ],
+   [
+    "Monaspace Neon 600",
+    2
+   ],
+   [
+    "Kongtext 900",
+    2
+   ],
+   [
+    "Kongtext 600",
+    2
+   ],
+   [
+    "Kongtext 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    33
+   ],
+   [
+    "36px",
+    3
+   ],
+   [
+    "21px",
+    2
+   ]
+  ],
+  "radii": [],
+  "shadows": [
+   [
+    "rgb(0, 0, 0) -3px 0px 0px 0px, rgb(0, 0, 0) 3px 0px 0px 0px, rgb(0, 0, 0) 0px -3px 0px 0px, rgb(0, 0, 0) 0px 3px 0px 0px",
+    2
+   ],
+   [
+    "rgb(77, 161, 230) 28px 0px 0px 0px inset, rgb(77, 161, 230) -28px 0px 0px 0px inset",
+    1
+   ],
+   [
+    "rgb(77, 161, 230) -1px 0px 0px 0px, rgb(77, 161, 230) 1px 0px 0px 0px",
+    1
+   ],
+   [
+    "rgb(255, 255, 255) -3px 0px 0px 0px, rgb(255, 255, 255) 3px 0px 0px 0px, rgb(255, 255, 255) 0px -3px 0px 0px, rgb(255, 255, 255) 0px 3px 0px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.8) 0.5px 0px 0px 0px inset, rgba(0, 0, 0, 0.8) -0.5px 0px 0px 0px inset, rgba(0, 0, 0, 0.8) 0px 0.5px 0px 0px inset",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "BEIGE FORCE!!",
+  "lang": "en",
+  "description": "Beige is winning. Entire neighborhoods are now described as “timeless.” A game about mediocrity, by a hospitality design studio that refuses it.",
+  "h1": [],
+  "nav": [
+   "Andrew Alford Creative"
+  ]
+ },
+ "fontsLoaded": [
+  "Monaspace Neon 200 800",
+  "Kongtext 400",
+  "Monaspace Fallback normal",
+  "Monaspace Fallback Windows normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

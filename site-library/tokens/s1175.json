@@ -1,0 +1,236 @@
+{
+ "id": "s1175",
+ "url": "https://www.roveia.com",
+ "capturedAt": "2026-12-11T05:53:42.688Z",
+ "finalUrl": "https://www.roveia.com/",
+ "tokens": {
+  "title": "Roveia Health – Growth Marketing for Health, Wellness & Telehealth Brands",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--text-dark": "#101010",
+   "--white-smoke": "#f2f2f2",
+   "--black-15": "#10101026",
+   "--black-40": "#10101066",
+   "--primary-blue": "#218aff",
+   "--white-10": "#ffffff1a",
+   "--black-64": "#000000a3",
+   "--gray": "#222"
+  },
+  "textColors": [
+   [
+    "rgb(16, 16, 16)",
+    126
+   ],
+   [
+    "rgba(255, 255, 255, 0.64)",
+    32
+   ],
+   [
+    "rgb(242, 242, 242)",
+    24
+   ],
+   [
+    "rgb(255, 255, 255)",
+    10
+   ],
+   [
+    "rgb(33, 138, 255)",
+    7
+   ],
+   [
+    "rgba(16, 16, 16, 0.6)",
+    7
+   ],
+   [
+    "rgba(0, 0, 0, 0.64)",
+    6
+   ],
+   [
+    "rgba(255, 255, 255, 0.7)",
+    5
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(16, 16, 16, 0.05)",
+    24
+   ],
+   [
+    "",
+    18
+   ],
+   [
+    "rgb(238, 238, 238)",
+    15
+   ],
+   [
+    "rgb(255, 255, 255)",
+    9
+   ],
+   [
+    "rgb(16, 16, 16)",
+    7
+   ],
+   [
+    "rgb(33, 138, 255)",
+    6
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    3
+   ],
+   [
+    "rgb(242, 242, 242)",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "Manrope 400",
+    199
+   ],
+   [
+    "Manrope 300",
+    17
+   ],
+   [
+    "Manrope 700",
+    3
+   ],
+   [
+    "Manrope 500",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    132
+   ],
+   [
+    "70px",
+    17
+   ],
+   [
+    "21px",
+    15
+   ],
+   [
+    "64px",
+    15
+   ],
+   [
+    "32px",
+    10
+   ],
+   [
+    "40px",
+    8
+   ],
+   [
+    "14px",
+    7
+   ],
+   [
+    "20px",
+    6
+   ],
+   [
+    "12px",
+    5
+   ],
+   [
+    "80px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    29
+   ],
+   [
+    "",
+    18
+   ],
+   [
+    "24px",
+    17
+   ],
+   [
+    "16px",
+    11
+   ],
+   [
+    "100px",
+    9
+   ],
+   [
+    "999px",
+    7
+   ],
+   [
+    "40px",
+    3
+   ],
+   [
+    "50%",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    18
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 8px 30px 0px",
+    7
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css?family=Manrope:300,400,500,600,700"
+  ]
+ },
+ "meta": {
+  "title": "Roveia Health – Growth Marketing for Health, Wellness & Telehealth Brands",
+  "lang": "en",
+  "description": "We help health, wellness, and telehealth companies scale with compliant creative, high-performance paid media, and conversion-optimized funnels. Let’s grow together.",
+  "h1": [
+   "Where Health Brands\nCome to Scale Faster and Smarter",
+   "Hear from founders\n‍we've scaled"
+  ],
+  "nav": [
+   "Telehealth",
+   "Health CPG",
+   "Health Tech",
+   "Research Peptides",
+   "Our work",
+   "Blog",
+   "About Us",
+   "LegitScript"
+  ]
+ },
+ "fontsLoaded": [
+  "Manrope 300",
+  "Manrope 400",
+  "Manrope 500",
+  "Manrope 600",
+  "Manrope 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 12,
+  "libs": [
+   "gsap",
+   "Lenis",
+   "ScrollTrigger"
+  ]
+ },
+ "pageHeight": 23389,
+ "mobilePageHeight": 13808,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,219 @@
+{
+ "id": "s0644",
+ "url": "https://www.wediscover.com.au",
+ "capturedAt": "2026-12-11T05:41:02.023Z",
+ "finalUrl": "https://www.wediscover.com.au/",
+ "tokens": {
+  "title": "WE DISCOVER® - A CREATIVE & EXPERIENCE DESIGN STUDIO",
+  "body": "rgb(23, 23, 22)",
+  "cssVars": {
+   "--nightshade-grey": "#171716",
+   "--future-white--200": "#eae5e1",
+   "--black": "black",
+   "--space-suit-orange--600": "#d48849",
+   "--light-grey": "#f4f4f4",
+   "--future-white--600": "#bdb6b2",
+   "--space-suit-orange--500": "#dc9c5b",
+   "--space-suit-orange--400": "#e5af71",
+   "--future-white--500": "#c4beba",
+   "--white": "white",
+   "--future-white--100": "#f1ede9",
+   "--space-suit-orange--100": "#ffe5b3",
+   "--unexpected-green--600": "#49593b",
+   "--candid-lilac--600": "#c5b4be",
+   "--future-white--300": "#ded8d3",
+   "--unexpected-green--100": "#daffb8",
+   "--future-white--400": "#d2cbc6",
+   "--unexpected-green--500-501": "#7e9867",
+   "--candid-lilac--100": "#ffdbff",
+   "--space-suit-orange--300": "#edc182",
+   "--bg": "#d3ccc6",
+   "--classic-white": "white",
+   "--candid-lilac--500": "#d2bcca",
+   "--candid-lilac--400": "#dec4d7",
+   "--candid-lilac--300": "#eacde4",
+   "--candid-lilac--200": "#f3d2f0",
+   "--space-suit-orange--200": "#f6d298",
+   "--unexpected-green--500": "#647953",
+   "--unexpected-green--300": "#9cb983",
+   "--unexpected-green--200": "#bcdc9e",
+   "--swiper-theme-color": "#007aff",
+   "--swiper-navigation-size": "44px"
+  },
+  "textColors": [
+   [
+    "rgb(23, 23, 22)",
+    103
+   ],
+   [
+    "rgb(234, 229, 225)",
+    13
+   ],
+   [
+    "rgb(212, 136, 73)",
+    11
+   ],
+   [
+    "rgb(197, 180, 190)",
+    10
+   ],
+   [
+    "rgb(73, 89, 59)",
+    5
+   ],
+   [
+    "rgb(255, 255, 255)",
+    5
+   ],
+   [
+    "rgb(227, 222, 217)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "",
+    2
+   ],
+   [
+    "rgb(212, 136, 73)",
+    2
+   ],
+   [
+    "rgb(23, 23, 22)",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.05)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.2)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgb(241, 237, 233)",
+    1
+   ],
+   [
+    "rgba(23, 23, 22, 0.35)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Non natural grotesk plain 400",
+    111
+   ],
+   [
+    "Non natural grotesk plain 700",
+    39
+   ]
+  ],
+  "fontSizes": [
+   [
+    "24px",
+    79
+   ],
+   [
+    "13px",
+    45
+   ],
+   [
+    "150px",
+    5
+   ],
+   [
+    "151.2px",
+    4
+   ],
+   [
+    "16px",
+    3
+   ],
+   [
+    "270px",
+    3
+   ],
+   [
+    "48px",
+    3
+   ],
+   [
+    "518.4px",
+    2
+   ],
+   [
+    "96px",
+    2
+   ],
+   [
+    "36px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    29
+   ],
+   [
+    "12px",
+    24
+   ],
+   [
+    "16px",
+    3
+   ],
+   [
+    "1600px",
+    2
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "100%",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    2
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "WE DISCOVER® - A CREATIVE & EXPERIENCE DESIGN STUDIO",
+  "lang": "en",
+  "description": "WE UNLOCK THE BOUNDLESS POSSIBILITIES FOR BRANDS AND THEIR AUDIENCES BY FUSING CREATIVITY, TECHNOLOGY, AND EXPERIENCE DESIGN TO CRAFT UNPARALLELED, IMMERSIVE EXPERIENCES THAT SPARK WONDER AND IGNITE INSPIRATION.",
+  "h1": [
+   "CRAFTING THE",
+   "EXPERIENCES",
+   "OF TOMORROW."
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Non natural grotesk plain 400",
+  "Non natural grotesk plain 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 1,
+  "libs": [
+   "Swiper"
+  ]
+ },
+ "pageHeight": 11954,
+ "mobilePageHeight": 8072,
+ "mobileOverflowX": false
+}

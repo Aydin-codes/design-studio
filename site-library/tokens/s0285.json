@@ -1,0 +1,132 @@
+{
+ "id": "s0285",
+ "url": "http://this.design",
+ "capturedAt": "2026-12-11T05:32:50.598Z",
+ "finalUrl": "https://this.design/",
+ "tokens": {
+  "title": "Home | This Design",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {
+   "--swiper-theme-color": "#007aff"
+  },
+  "textColors": [
+   [
+    "rgb(242, 242, 240)",
+    214
+   ],
+   [
+    "oklab(0.8853 0.0000404119 0.0000177026 / 0.4)",
+    86
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(43, 43, 43)",
+    157
+   ],
+   [
+    "rgb(0, 0, 0)",
+    45
+   ],
+   [
+    "rgba(100, 100, 100, 0.5)",
+    12
+   ],
+   [
+    "rgb(255, 255, 255)",
+    6
+   ],
+   [
+    "rgb(30, 30, 30)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Suisse Intl 600",
+    170
+   ],
+   [
+    "Suisse Intl 400",
+    44
+   ],
+   [
+    "Suisse Intl 500",
+    43
+   ],
+   [
+    "Suisse Intl 300",
+    43
+   ],
+   [
+    "Suisse Intl 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    169
+   ],
+   [
+    "21.6px",
+    86
+   ],
+   [
+    "19.44px",
+    43
+   ],
+   [
+    "16px",
+    2
+   ],
+   [
+    "14px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    169
+   ],
+   [
+    "10px",
+    43
+   ],
+   [
+    "3.35544e+07px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Home | This Design",
+  "lang": "en",
+  "description": "",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Suisse Intl 300",
+  "Suisse Intl 700",
+  "Suisse Intl 600",
+  "Suisse Intl 500",
+  "Suisse Intl 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 13,
+  "libs": []
+ },
+ "pageHeight": 5213,
+ "mobilePageHeight": 1138,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,178 @@
+{
+ "id": "s0173",
+ "url": "https://glass-abstract-animated-shapes.wannathis.one",
+ "capturedAt": "2026-12-11T05:29:23.856Z",
+ "finalUrl": "https://glass-abstract-animated-shapes.wannathis.one/",
+ "tokens": {
+  "title": "Glass abstract animated shapes vol.2",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(185, 93, 19)",
+    31
+   ],
+   [
+    "rgb(255, 255, 255)",
+    29
+   ],
+   [
+    "rgb(238, 238, 238)",
+    17
+   ],
+   [
+    "rgb(0, 0, 0)",
+    4
+   ],
+   [
+    "rgb(198, 207, 230)",
+    2
+   ],
+   [
+    "rgb(51, 51, 51)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "",
+    31
+   ],
+   [
+    "rgb(255, 255, 255)",
+    5
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgb(242, 244, 245)",
+    1
+   ],
+   [
+    "rgb(72, 11, 203)",
+    1
+   ],
+   [
+    "rgb(185, 93, 19)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Monumentgrotesk Semi Mono 400",
+    63
+   ],
+   [
+    "Suisseintl 700",
+    17
+   ],
+   [
+    "Euclidcircularb 400",
+    2
+   ],
+   [
+    "Arial 400",
+    1
+   ],
+   [
+    "Arial 500",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    43
+   ],
+   [
+    "13px",
+    15
+   ],
+   [
+    "90px",
+    6
+   ],
+   [
+    "20px",
+    5
+   ],
+   [
+    "12px",
+    4
+   ],
+   [
+    "18px",
+    2
+   ],
+   [
+    "150px",
+    2
+   ],
+   [
+    "156.96px",
+    2
+   ],
+   [
+    "16px",
+    1
+   ],
+   [
+    "151.2px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "20px",
+    34
+   ],
+   [
+    "",
+    31
+   ],
+   [
+    "100px",
+    9
+   ],
+   [
+    "10px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    31
+   ]
+  ],
+  "fontLinks": [
+   "https://d2pas86kykpvmq.cloudfront.net/fonts/MonumentGrotesk-Semi-Mono.ttf",
+   "https://d2pas86kykpvmq.cloudfront.net/fonts/SuisseIntl-Bold.otf"
+  ]
+ },
+ "meta": {
+  "title": "Glass abstract animated shapes vol.2",
+  "lang": "en",
+  "description": "Stunning liquid glass animations with smooth motion and prism effect. Perfect for modern and futuristic UI. Includes MP4 and PNG files for easy use.",
+  "h1": [
+   "GLASS ABSTRACT"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Monumentgrotesk Semi Mono 400",
+  "Suisseintl 700",
+  "Euclidcircularb 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 31,
+  "libs": []
+ },
+ "pageHeight": 19210,
+ "mobilePageHeight": 15281,
+ "mobileOverflowX": false
+}

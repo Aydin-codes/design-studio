@@ -1,0 +1,86 @@
+{
+ "id": "s1233",
+ "url": "https://www.valar.com",
+ "capturedAt": "2026-12-11T05:55:18.601Z",
+ "finalUrl": "https://www.valar.com/",
+ "tokens": {
+  "title": "Valar",
+  "body": "rgb(251, 251, 251)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    255
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(251, 251, 251)",
+    85
+   ],
+   [
+    "rgba(130, 130, 130, 0.2)",
+    28
+   ],
+   [
+    "rgb(239, 239, 239)",
+    16
+   ],
+   [
+    "rgb(18, 31, 75)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "HelveticaNeue LT 55 Roman 400",
+    170
+   ],
+   [
+    "Canela 400",
+    85
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    169
+   ],
+   [
+    "36px",
+    84
+   ],
+   [
+    "50px",
+    1
+   ],
+   [
+    "24px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Valar",
+  "lang": "en",
+  "description": "Valar Ventures",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "HelveticaNeue LT 55 Roman 400",
+  "Canela 100"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 3,
+  "libs": []
+ },
+ "pageHeight": 8885,
+ "mobilePageHeight": 6022,
+ "mobileOverflowX": false
+}

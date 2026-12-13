@@ -1,0 +1,223 @@
+{
+ "id": "s0641",
+ "url": "https://www.techleap.nl",
+ "capturedAt": "2026-12-11T05:40:59.390Z",
+ "finalUrl": "https://techleap.nl/",
+ "tokens": {
+  "title": "Techleap",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    18
+   ],
+   [
+    "rgb(246, 246, 243)",
+    18
+   ],
+   [
+    "rgb(36, 36, 36)",
+    7
+   ],
+   [
+    "rgba(255, 255, 255, 0.78)",
+    5
+   ],
+   [
+    "rgba(255, 255, 255, 0.92)",
+    3
+   ],
+   [
+    "rgb(253, 89, 36)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.82)",
+    2
+   ],
+   [
+    "rgb(150, 150, 150)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(36, 36, 36)",
+    6
+   ],
+   [
+    "rgb(246, 246, 243)",
+    6
+   ],
+   [
+    "rgb(253, 89, 36)",
+    5
+   ],
+   [
+    "rgb(255, 255, 255)",
+    4
+   ],
+   [
+    "rgba(255, 255, 255, 0.1)",
+    4
+   ],
+   [
+    "rgb(28, 28, 30)",
+    3
+   ],
+   [
+    "rgba(246, 246, 243, 0.47)",
+    1
+   ],
+   [
+    "rgba(36, 36, 36, 0.3)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Fira Sans 500",
+    20
+   ],
+   [
+    "Bebas Neue Bold 700",
+    14
+   ],
+   [
+    "Fira Sans 400",
+    7
+   ],
+   [
+    "Bebas Neue Bold 400",
+    7
+   ],
+   [
+    "Fira Sans 700",
+    6
+   ],
+   [
+    "Bebas Neue 400",
+    5
+   ],
+   [
+    "sans-serif 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    23
+   ],
+   [
+    "20px",
+    11
+   ],
+   [
+    "80px",
+    4
+   ],
+   [
+    "18px",
+    4
+   ],
+   [
+    "24px",
+    4
+   ],
+   [
+    "104px",
+    3
+   ],
+   [
+    "72px",
+    3
+   ],
+   [
+    "14px",
+    3
+   ],
+   [
+    "26px",
+    2
+   ],
+   [
+    "12px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    8
+   ],
+   [
+    "16px",
+    5
+   ],
+   [
+    "7px",
+    3
+   ],
+   [
+    "24px 24px 0px 0px",
+    1
+   ],
+   [
+    "0px 0px 24px 24px",
+    1
+   ],
+   [
+    "14px",
+    1
+   ],
+   [
+    "8px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.25) 0px 10px 20px 0px, rgba(0, 0, 0, 0.05) 0px 0px 0px 1px inset",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.gstatic.com/",
+   "https://fonts.gstatic.com/"
+  ]
+ },
+ "meta": {
+  "title": "Techleap",
+  "lang": "en",
+  "description": "Techleap helps Dutch tech founders scale through programmes, community, insights, events, and ecosystem support.",
+  "h1": [],
+  "nav": [
+   "Deep Tech & Ecosystem",
+   "Community",
+   "The Stack",
+   "State of Dutch Tech",
+   "Reports",
+   "About Us"
+  ]
+ },
+ "fontsLoaded": [
+  "Bebas Neue Bold 700",
+  "Fira Sans 500",
+  "Fira Sans 400",
+  "Bebas Neue 400",
+  "Fira Sans 700",
+  "Bebas Neue Bold normal",
+  "Fira Sans Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 3,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 5095,
+ "mobilePageHeight": 5967,
+ "mobileOverflowX": false
+}

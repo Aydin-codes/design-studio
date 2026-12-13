@@ -1,0 +1,187 @@
+{
+ "id": "s0078",
+ "url": "http://linkletter.press",
+ "capturedAt": "2026-12-11T05:26:58.196Z",
+ "finalUrl": "https://linkletter.press/",
+ "tokens": {
+  "title": "LinkLetter — save articles, read on paper",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(26, 26, 26)",
+    38
+   ],
+   [
+    "rgb(59, 44, 32)",
+    15
+   ],
+   [
+    "rgb(83, 74, 57)",
+    15
+   ],
+   [
+    "rgb(255, 255, 255)",
+    4
+   ],
+   [
+    "rgb(183, 81, 49)",
+    1
+   ],
+   [
+    "rgb(106, 117, 66)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    19
+   ],
+   [
+    "rgb(246, 245, 245)",
+    16
+   ],
+   [
+    "rgb(59, 44, 32)",
+    4
+   ],
+   [
+    "rgba(255, 255, 255, 0.58)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Instrument Sans 400",
+    31
+   ],
+   [
+    "New Spirit 400",
+    14
+   ],
+   [
+    "New Spirit 500",
+    14
+   ],
+   [
+    "Instrument Sans 600",
+    13
+   ],
+   [
+    "Instrument Sans 500",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    37
+   ],
+   [
+    "18px",
+    11
+   ],
+   [
+    "20px",
+    10
+   ],
+   [
+    "14px",
+    9
+   ],
+   [
+    "40px",
+    5
+   ],
+   [
+    "60px",
+    1
+   ],
+   [
+    "24px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    21
+   ],
+   [
+    "8px",
+    12
+   ],
+   [
+    "3.35544e+07px",
+    4
+   ],
+   [
+    "10px",
+    1
+   ],
+   [
+    "0px 0px 8px 8px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(26, 26, 26, 0.12) 0px 8px 18px 0px",
+    16
+   ],
+   [
+    "rgba(0, 0, 0, 0.22) 0px 1px 4px 0px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.28) 0px 1px 4px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(26, 26, 26, 0.1) 0px 8px 18px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(26, 26, 26, 0.04) 0px 8px 18px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://linkletter.press/fonts/new-spirit-regular.woff2",
+   "https://linkletter.press/fonts/instrument-sans-400.woff2",
+   "https://linkletter.press/fonts/instrument-sans-600.woff2"
+  ]
+ },
+ "meta": {
+  "title": "LinkLetter — save articles, read on paper",
+  "lang": "en",
+  "description": "Save articles as you read. LinkLetter typesets them into one issue. $9 for a 50-page emailed PDF.",
+  "h1": [
+   "For the reading you’ve been meaning to do."
+  ],
+  "nav": [
+   "On paper",
+   "How it works",
+   "About",
+   "FAQs",
+   "Add to Chrome"
+  ]
+ },
+ "fontsLoaded": [
+  "New Spirit 400",
+  "New Spirit 500",
+  "Instrument Sans 400",
+  "Instrument Sans 500",
+  "Instrument Sans 600"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 6905,
+ "mobilePageHeight": 7420,
+ "mobileOverflowX": false
+}

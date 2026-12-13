@@ -1,0 +1,192 @@
+{
+ "id": "s0378",
+ "url": "https://www.anopenunderstanding.com",
+ "capturedAt": "2026-12-11T05:35:22.088Z",
+ "finalUrl": "https://www.anopenunderstanding.com/",
+ "tokens": {
+  "title": "A Visual Identity Studio for any stage of your journey.",
+  "body": "rgb(35, 35, 35)",
+  "cssVars": {
+   "--white": "white",
+   "--black": "black",
+   "--light-grey": "#f4f4f4",
+   "--nav-bg": "rgba(0,0,0,.6)",
+   "--grey": "#2b2b2b",
+   "--yellow-hover": "#ebf87a",
+   "--hover-state": "#2b2b2b",
+   "--orange-red": "#f24a20",
+   "--white-transparent": "rgba(255,255,255,.05)",
+   "--yellow-normal": "#ebf87a",
+   "--main-dark": "black",
+   "--main-light": "white"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    180
+   ],
+   [
+    "rgb(122, 122, 122)",
+    129
+   ],
+   [
+    "rgb(0, 0, 0)",
+    70
+   ],
+   [
+    "rgb(81, 81, 81)",
+    35
+   ]
+  ],
+  "backgrounds": [
+   [
+    "",
+    71
+   ],
+   [
+    "rgb(255, 255, 255)",
+    69
+   ],
+   [
+    "rgb(62, 49, 216)",
+    18
+   ],
+   [
+    "rgb(235, 248, 122)",
+    17
+   ],
+   [
+    "rgba(56, 152, 236, 0)",
+    12
+   ],
+   [
+    "rgb(47, 47, 47)",
+    6
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.6)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Aeonik 400",
+    146
+   ],
+   [
+    "Aeonik 500",
+    146
+   ],
+   [
+    "Aeonik 300",
+    87
+   ],
+   [
+    "Cooper 300",
+    34
+   ],
+   [
+    "Aeonik 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    308
+   ],
+   [
+    "16px",
+    70
+   ],
+   [
+    "28px",
+    34
+   ],
+   [
+    "18px",
+    1
+   ],
+   [
+    "40px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "500px",
+    136
+   ],
+   [
+    "4px",
+    71
+   ],
+   [
+    "",
+    71
+   ],
+   [
+    "12px",
+    17
+   ],
+   [
+    "50px",
+    5
+   ],
+   [
+    "1440px",
+    4
+   ],
+   [
+    "20px",
+    1
+   ],
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    71
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 7px 7px 12px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "A Visual Identity Studio for any stage of your journey.",
+  "lang": "",
+  "description": "A Visual Identity Studio for any stage of your journey. Founded on the belief that good, open conversations create great, meaningful work.",
+  "h1": [],
+  "nav": [
+   "Our Work",
+   "Case Studies",
+   "Profile",
+   "Menu"
+  ]
+ },
+ "fontsLoaded": [
+  "Aeonik 500",
+  "Aeonik 300",
+  "Aeonik 400",
+  "Cooper 300"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 71,
+  "libs": []
+ },
+ "pageHeight": 3158,
+ "mobilePageHeight": 3824,
+ "mobileOverflowX": false
+}

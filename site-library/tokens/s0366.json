@@ -1,0 +1,90 @@
+{
+ "id": "s0366",
+ "url": "https://www.gtheimagineers.com",
+ "capturedAt": "2026-12-11T05:35:08.319Z",
+ "finalUrl": "https://www.gtheimagineers.com/en.html",
+ "tokens": {
+  "title": "G!theimagineers",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    77
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    11
+   ],
+   [
+    "rgb(255, 255, 255)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "GT Cinetype 300",
+    61
+   ],
+   [
+    "GT Cinetype 400",
+    11
+   ],
+   [
+    "GT Cinetype 700",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    52
+   ],
+   [
+    "14px",
+    10
+   ],
+   [
+    "20px",
+    5
+   ],
+   [
+    "24px",
+    5
+   ],
+   [
+    "12px",
+    3
+   ],
+   [
+    "28px",
+    2
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "G!theimagineers",
+  "lang": "en",
+  "description": "G!theimagineers is a hybrid creative, agile, daring, sassy production studio that embraces architecture, scenography, light, image, sound and all the techniques of the performing arts.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "GT Cinetype 600",
+  "GT Cinetype 300"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

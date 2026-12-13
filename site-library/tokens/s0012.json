@@ -1,0 +1,253 @@
+{
+ "id": "s0012",
+ "url": "https://findyourbeacon.app",
+ "capturedAt": "2026-12-11T05:23:51.364Z",
+ "finalUrl": "https://findyourbeacon.app/",
+ "tokens": {
+  "title": "Beacon | Net Worth Tracker & Financial Independence Dashboard",
+  "body": "rgb(13, 27, 46)",
+  "cssVars": {
+   "--navy": "#0D1B2E",
+   "--navy-mid": "#152436",
+   "--navy-light": "#1E3250",
+   "--white": "#FFFFFF",
+   "--off-white": "#F4F6F8",
+   "--muted": "rgba(255, 255, 255, 0.45)",
+   "--accent": "#FFFFFF",
+   "--border": "rgba(255, 255, 255, 0.1)",
+   "--blue-100": "#E8EEFB",
+   "--blue-700": "#223556",
+   "--bc-blue-900": "#12172f",
+   "--bc-blue-800": "#1e264c",
+   "--bc-blue-700": "#2a3366",
+   "--bc-blue-100": "#edeef4",
+   "--bc-blue-050": "#f6f7fa",
+   "--bc-paper": "#fbfbfd",
+   "--bc-text": "#1e264c",
+   "--bc-text-2": "#3f476a",
+   "--bc-text-3": "#6b7394",
+   "--bc-text-4": "#9aa0ba",
+   "--bc-border": "#e4e6ef",
+   "--bc-border-2": "#ced2e0",
+   "--bc-positive": "#0e9f5e",
+   "--heading-font": "'Playfair Display', serif",
+   "--body-font": "'Inter', sans-serif"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    29
+   ],
+   [
+    "rgb(107, 115, 148)",
+    26
+   ],
+   [
+    "rgb(13, 27, 46)",
+    25
+   ],
+   [
+    "rgb(30, 38, 76)",
+    18
+   ],
+   [
+    "rgba(255, 255, 255, 0.45)",
+    9
+   ],
+   [
+    "rgba(255, 255, 255, 0.7)",
+    8
+   ],
+   [
+    "rgb(63, 71, 106)",
+    6
+   ],
+   [
+    "rgba(255, 255, 255, 0.65)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    18
+   ],
+   [
+    "rgb(30, 38, 76)",
+    7
+   ],
+   [
+    "rgb(248, 249, 253)",
+    4
+   ],
+   [
+    "rgb(244, 246, 248)",
+    3
+   ],
+   [
+    "rgba(9, 15, 40, 0.2)",
+    3
+   ],
+   [
+    "rgb(232, 238, 251)",
+    3
+   ],
+   [
+    "rgba(255, 255, 255, 0.1)",
+    2
+   ],
+   [
+    "rgb(78, 96, 189)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 400",
+    57
+   ],
+   [
+    "Inter 600",
+    41
+   ],
+   [
+    "Playfair Display 400",
+    23
+   ],
+   [
+    "Inter 700",
+    15
+   ],
+   [
+    "Inter 500",
+    13
+   ],
+   [
+    "ui-monospace 400",
+    2
+   ],
+   [
+    "Inter 300",
+    1
+   ],
+   [
+    "Inter 900",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "10px",
+    35
+   ],
+   [
+    "11px",
+    14
+   ],
+   [
+    "12px",
+    14
+   ],
+   [
+    "16px",
+    11
+   ],
+   [
+    "14px",
+    10
+   ],
+   [
+    "9px",
+    9
+   ],
+   [
+    "48px",
+    7
+   ],
+   [
+    "17px",
+    7
+   ],
+   [
+    "13px",
+    6
+   ],
+   [
+    "28px",
+    5
+   ]
+  ],
+  "radii": [
+   [
+    "16px",
+    15
+   ],
+   [
+    "10px",
+    11
+   ],
+   [
+    "999px",
+    7
+   ],
+   [
+    "4px",
+    5
+   ],
+   [
+    "50%",
+    5
+   ],
+   [
+    "9px",
+    3
+   ],
+   [
+    "6px",
+    2
+   ],
+   [
+    "8px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(3, 8, 29, 0.24) 0px 22px 50px 0px",
+    4
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Beacon | Net Worth Tracker & Financial Independence Dashboard",
+  "lang": "en",
+  "description": "Beacon is a private financial dashboard for exploring a transparent FI date based on the assumptions you choose.",
+  "h1": [
+   "Find your financial independence date."
+  ],
+  "nav": [
+   "How it works",
+   "Dashboard",
+   "Features",
+   "Log in",
+   "Get your date"
+  ]
+ },
+ "fontsLoaded": [
+  "Inter 400",
+  "Inter 500",
+  "Inter 600",
+  "Inter 700",
+  "Playfair Display 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 9,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 5674,
+ "mobilePageHeight": 7324,
+ "mobileOverflowX": false
+}

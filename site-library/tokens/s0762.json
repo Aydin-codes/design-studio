@@ -1,0 +1,131 @@
+{
+ "id": "s0762",
+ "url": "http://olderbrother.us",
+ "capturedAt": "2026-12-11T05:43:43.812Z",
+ "finalUrl": "https://olderbrother.us/",
+ "tokens": {
+  "title": "Olderbrother",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--kl-reviews-color-light-gray": "#e9e9eb"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    25
+   ],
+   [
+    "rgb(3, 3, 3)",
+    2
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    4
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    2
+   ],
+   [
+    "rgb(205, 232, 220)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "europa 700",
+    16
+   ],
+   [
+    "europa 400",
+    11
+   ],
+   [
+    "europa 500",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    9
+   ],
+   [
+    "30px",
+    9
+   ],
+   [
+    "12px",
+    6
+   ],
+   [
+    "48px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    2
+   ],
+   [
+    "1px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Olderbrother",
+  "lang": "",
+  "description": "Olderbrother is a playful, eco-sustainable, naturally dyed, gender-neutral contemporary collection from Portland for the slow fashion revolution.",
+  "h1": [
+   "Olderbrother"
+  ],
+  "nav": [
+   "Olderbrother",
+   "Shop",
+   "New Arrivals",
+   "Archive",
+   "All",
+   "Lookbooks",
+   "Process",
+   "Journal",
+   "Flagship Store",
+   "Search",
+   "FAQ",
+   "Login",
+   "Cart",
+   "View Cart"
+  ]
+ },
+ "fontsLoaded": [
+  "Genericons 400",
+  "tk-europa-n7 700",
+  "tk-europa-n3 300",
+  "tk-europa-n4 400",
+  "tk-europa-i4 400 italic",
+  "europa 700",
+  "europa 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 3333,
+ "mobilePageHeight": 1625,
+ "mobileOverflowX": false
+}

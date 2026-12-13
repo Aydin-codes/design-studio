@@ -1,0 +1,244 @@
+{
+ "id": "s0475",
+ "url": "https://diecarz.com",
+ "capturedAt": "2026-12-11T05:37:41.740Z",
+ "finalUrl": "https://diecarz.com/",
+ "tokens": {
+  "title": "Die Carz – Diecast Car Collection Platform",
+  "body": "lab(100 0 0)",
+  "cssVars": {
+   "--10": "#f2f1ef",
+   "--20": "#e7e5e1",
+   "--30": "#d0ceca",
+   "--40": "#a8a5a1",
+   "--50": "#8a8885",
+   "--white-1": "#efeff0",
+   "--white-2": "#f9f9fa",
+   "--white-3": "#fff",
+   "--orange": "#fe4a01",
+   "--green": "#076842",
+   "--growth": "#67cf3a",
+   "--loss": "#eb5040",
+   "--background": "#fff",
+   "--foreground": "#0a0a0a",
+   "--card": "#fff",
+   "--card-foreground": "#0a0a0a",
+   "--popover": "#fff",
+   "--popover-foreground": "#0a0a0a",
+   "--primary": "#171717",
+   "--primary-foreground": "#fafafa",
+   "--secondary": "#f5f5f5",
+   "--secondary-foreground": "#171717",
+   "--muted": "#f5f5f5",
+   "--muted-foreground": "#737373",
+   "--accent": "#f5f5f5",
+   "--accent-foreground": "#171717",
+   "--destructive": "#e40014",
+   "--border": "#e5e5e5",
+   "--input": "#e5e5e5",
+   "--ring": "#a1a1a1",
+   "--chart-1": "#d4d4d4",
+   "--chart-2": "#737373",
+   "--chart-3": "#525252",
+   "--chart-4": "#404040",
+   "--chart-5": "#262626",
+   "--radius": ".625rem",
+   "--sidebar": "#fafafa",
+   "--sidebar-foreground": "#0a0a0a",
+   "--sidebar-primary": "#171717",
+   "--sidebar-primary-foreground": "#fafafa",
+   "--sidebar-accent": "#f5f5f5",
+   "--sidebar-accent-foreground": "#171717",
+   "--sidebar-border": "#e5e5e5",
+   "--sidebar-ring": "#a1a1a1"
+  },
+  "textColors": [
+   [
+    "lab(67.9033 0.565141 2.4841)",
+    675
+   ],
+   [
+    "lab(56.8025 0.336319 1.87384)",
+    593
+   ],
+   [
+    "rgb(23, 23, 23)",
+    365
+   ],
+   [
+    "rgb(255, 255, 255)",
+    76
+   ],
+   [
+    "rgb(160, 116, 82)",
+    8
+   ],
+   [
+    "lab(95.1861 0.0844598 1.10117)",
+    1
+   ],
+   [
+    "rgb(130, 205, 83)",
+    1
+   ],
+   [
+    "rgb(174, 107, 245)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "lab(91.0099 0.174254 2.20588)",
+    320
+   ],
+   [
+    "rgb(255, 255, 255)",
+    21
+   ],
+   [
+    "lab(59.064 67.2998 70.8937)",
+    5
+   ],
+   [
+    "lab(95.1861 0.0844598 1.10117)",
+    3
+   ],
+   [
+    "rgb(23, 23, 23)",
+    3
+   ],
+   [
+    "oklab(0.204625 0.00000931323 0.00000409782 / 0.2)",
+    1
+   ],
+   [
+    "rgb(45, 102, 69)",
+    1
+   ],
+   [
+    "rgb(87, 36, 140)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Geist Mono 500",
+    670
+   ],
+   [
+    "inter 500",
+    612
+   ],
+   [
+    "inter 600",
+    379
+   ],
+   [
+    "inter 800",
+    33
+   ],
+   [
+    "inter 400",
+    22
+   ],
+   [
+    "inter 700",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "10px",
+    673
+   ],
+   [
+    "12px",
+    593
+   ],
+   [
+    "16px",
+    367
+   ],
+   [
+    "46px",
+    28
+   ],
+   [
+    "64px",
+    20
+   ],
+   [
+    "14px",
+    16
+   ],
+   [
+    "30px",
+    7
+   ],
+   [
+    "36px",
+    6
+   ],
+   [
+    "20px",
+    5
+   ],
+   [
+    "24px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    24
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.25) 0px 25px 50px -12px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://diecarz.com/_next/static/immutable/media/inter_variable_font-s.p.1ci5nhn25kwyu.ttf"
+  ]
+ },
+ "meta": {
+  "title": "Die Carz – Diecast Car Collection Platform",
+  "lang": "en",
+  "description": "Die Carz is the diecast car collection platform for Hot Wheels, Matchbox, MINI GT and Kaido House collectors — add cars, organize your collection, follow friends, and connect with fellow enthusiasts.",
+  "h1": [
+   "All your die-cast\ncars. In one place."
+  ],
+  "nav": [
+   "Get the App",
+   "iOS",
+   "Android",
+   "Blog",
+   "Log in",
+   "Start your collection",
+   "Get App",
+   "Blog",
+   "Reddit",
+   "Facebook",
+   "Instagram",
+   "YouTube",
+   "TikTok"
+  ]
+ },
+ "fontsLoaded": [
+  "Geist Mono 100 900",
+  "inter normal",
+  "inter Fallback normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 18154,
+ "mobilePageHeight": 9900,
+ "mobileOverflowX": false
+}

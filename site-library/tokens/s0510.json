@@ -1,0 +1,78 @@
+{
+ "id": "s0510",
+ "url": "http://www.nguyentin.com",
+ "capturedAt": "2026-12-11T05:38:34.187Z",
+ "finalUrl": "https://nguyentin.com/",
+ "tokens": {
+  "title": "Tin Nguyen",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--following-width": "-400px",
+   "--following-animation-duration": "450ms"
+  },
+  "textColors": [
+   [
+    "rgba(0, 0, 0, 0.85)",
+    12
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(215, 215, 213)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Times New Roman 400",
+    7
+   ],
+   [
+    "Helvetica Neue 400",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "34.992px",
+    7
+   ],
+   [
+    "15.552px",
+    4
+   ],
+   [
+    "20.736px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "100%",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Tin Nguyen",
+  "lang": "en",
+  "description": "Tin Nguyen is a senior product designer based in NYC with over 9+ years of design experience. He's currently at Valon, a fintech series B startup. Previously at Artsy, Datadog, VTS, Capsule. .",
+  "h1": [
+   "Tin Nguyen is a Product Designer 🖥️ & Painter 👨🏻‍🎨 based in New York City. He studied Graphic Design at Parsons, The New School for Design. With over a decade of tech experience, he specializes in software design for high-growth B2B and consumer-centric tech startups, including Valon (2022–2025), Artsy, Capsule, and Datadog. 🚀",
+   "Note: On a creative sabbatical from full-time design while completing my MFA in Painting (Expected 2027) 🖤"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,248 @@
+{
+ "id": "s0655",
+ "url": "https://ahadi-foundation.org",
+ "capturedAt": "2026-12-11T05:41:12.995Z",
+ "finalUrl": "https://ahadi-foundation.org/en/",
+ "tokens": {
+  "title": "AHADI Foundation: unleashing disabled women’s leadership",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--wp--preset--font-size--normal": "16px",
+   "--wp--preset--font-size--huge": "42px",
+   "--scrollbar-width": "0px",
+   "--wrapper-padding": "2rem",
+   "--wrapper-big-padding": "10.8rem",
+   "--space-text": "5rem",
+   "--space-block": "10rem",
+   "--grid-col-number": "8",
+   "--grid-gap": "4rem",
+   "--vh": "1vh",
+   "--width-grid": "min(calc(100vw - var(--wrapper-padding) * 2 - var(--scrollbar-width)), 104rem)",
+   "--width-grid-col": "calc((var(--width-grid) - (var(--grid-col-number) - 1 ) * var(--grid-gap)) / var(--grid-col-number))",
+   "--width-wrapper-large": "min(calc(100vw - var(--wrapper-padding) * 2 - var(--scrollbar-width)), 125rem)",
+   "--swiper-theme-color": "#007aff",
+   "--nav-header-height": "clamp(12rem, 13vh, 20vh)"
+  },
+  "textColors": [
+   [
+    "rgb(12, 87, 82)",
+    57
+   ],
+   [
+    "rgb(255, 255, 255)",
+    52
+   ],
+   [
+    "rgb(12, 70, 66)",
+    52
+   ],
+   [
+    "rgb(32, 42, 43)",
+    45
+   ],
+   [
+    "rgb(255, 196, 192)",
+    27
+   ],
+   [
+    "rgb(51, 51, 51)",
+    18
+   ],
+   [
+    "rgb(94, 76, 1)",
+    13
+   ],
+   [
+    "rgb(34, 34, 34)",
+    12
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(32, 42, 43)",
+    39
+   ],
+   [
+    "rgb(255, 241, 235)",
+    33
+   ],
+   [
+    "rgb(255, 255, 255)",
+    27
+   ],
+   [
+    "rgb(255, 196, 192)",
+    13
+   ],
+   [
+    "rgb(12, 87, 82)",
+    10
+   ],
+   [
+    "rgb(187, 152, 242)",
+    7
+   ],
+   [
+    "rgb(157, 136, 47)",
+    5
+   ],
+   [
+    "rgb(12, 70, 66)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "Poppins 400",
+    62
+   ],
+   [
+    "Poppins 500",
+    58
+   ],
+   [
+    "pp 400",
+    49
+   ],
+   [
+    "pp 700",
+    29
+   ],
+   [
+    "Poppins 700",
+    27
+   ],
+   [
+    "pp 600",
+    24
+   ],
+   [
+    "Cormorant Garamond 500",
+    23
+   ],
+   [
+    "Arial 700",
+    10
+   ]
+  ],
+  "fontSizes": [
+   [
+    "110px",
+    49
+   ],
+   [
+    "14px",
+    42
+   ],
+   [
+    "24px",
+    31
+   ],
+   [
+    "13px",
+    29
+   ],
+   [
+    "18px",
+    28
+   ],
+   [
+    "40px",
+    26
+   ],
+   [
+    "30px",
+    19
+   ],
+   [
+    "16px",
+    18
+   ],
+   [
+    "60px",
+    14
+   ],
+   [
+    "34px",
+    10
+   ]
+  ],
+  "radii": [
+   [
+    "1440px",
+    54
+   ],
+   [
+    "50%",
+    31
+   ],
+   [
+    "10px",
+    9
+   ],
+   [
+    "38px",
+    7
+   ],
+   [
+    "15px",
+    7
+   ],
+   [
+    "3px",
+    6
+   ],
+   [
+    "8px",
+    5
+   ],
+   [
+    "5px",
+    5
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.25) 0px 4px 4px 0px",
+    7
+   ],
+   [
+    "rgba(32, 42, 43, 0.18) 0px 12px 40px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500&family=Poppins:wght@400;500;600;700&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "AHADI Foundation: unleashing disabled women’s leadership",
+  "lang": "en",
+  "description": "AHADI supports women with disabilities through leadership programs to strengthen their role in decision-making spheres.",
+  "h1": [
+   "BOUND BY\nDISABILITY\nEMPOWERED THROUGH OUR\nLEADERSHIP\n!"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Cormorant Garamond 500 italic",
+  "Poppins 400",
+  "Poppins 500",
+  "Poppins 600",
+  "Poppins 700",
+  "pp 600",
+  "pp 400",
+  "pp 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 11,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 34940,
+ "mobilePageHeight": 13733,
+ "mobileOverflowX": false
+}

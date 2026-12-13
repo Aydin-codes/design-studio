@@ -1,0 +1,242 @@
+{
+ "id": "s0447",
+ "url": "https://www.relogate.me",
+ "capturedAt": "2026-12-11T05:36:58.586Z",
+ "finalUrl": "https://www.relogate.me/",
+ "tokens": {
+  "title": "Relogate® - Relocation to the UK, USA, and France for talents and highly-qualified specialists",
+  "body": "rgb(233, 255, 250)",
+  "cssVars": {
+   "--sea-green": "#007156",
+   "--dark-slate-grey": "#005541",
+   "--dark-slate-grey-2": "#004938",
+   "--pale-turquoise": "#b4e4d9",
+   "--light-cyan": "#e9fffa",
+   "--new-green": "#004938",
+   "--green-yellow": "#bf0",
+   "--light-cyan-2": "#d3f3ec",
+   "--light-cyan-3": "#e9fffae6"
+  },
+  "textColors": [
+   [
+    "rgb(0, 113, 86)",
+    284
+   ],
+   [
+    "rgb(233, 255, 250)",
+    42
+   ],
+   [
+    "rgb(0, 73, 56)",
+    25
+   ],
+   [
+    "rgb(0, 126, 96)",
+    20
+   ],
+   [
+    "rgb(211, 243, 236)",
+    6
+   ],
+   [
+    "rgb(51, 51, 51)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 182, 141)",
+    100
+   ],
+   [
+    "rgb(233, 255, 250)",
+    67
+   ],
+   [
+    "rgb(255, 255, 255)",
+    32
+   ],
+   [
+    "rgb(0, 113, 86)",
+    25
+   ],
+   [
+    "rgb(211, 243, 236)",
+    11
+   ],
+   [
+    "rgb(0, 73, 56)",
+    10
+   ],
+   [
+    "rgba(211, 243, 236, 0)",
+    10
+   ],
+   [
+    "rgba(0, 113, 86, 0)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 400",
+    283
+   ],
+   [
+    "Inter 600",
+    32
+   ],
+   [
+    "Arial 400",
+    28
+   ],
+   [
+    "Arial 600",
+    23
+   ],
+   [
+    "Inter 700",
+    14
+   ]
+  ],
+  "fontSizes": [
+   [
+    "28.8px",
+    171
+   ],
+   [
+    "21.6px",
+    64
+   ],
+   [
+    "24px",
+    40
+   ],
+   [
+    "57.6px",
+    31
+   ],
+   [
+    "20.16px",
+    27
+   ],
+   [
+    "36px",
+    20
+   ],
+   [
+    "86.4px",
+    10
+   ],
+   [
+    "14px",
+    9
+   ],
+   [
+    "23.04px",
+    6
+   ],
+   [
+    "64.8px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "32px",
+    70
+   ],
+   [
+    "1000px",
+    37
+   ],
+   [
+    "50%",
+    30
+   ],
+   [
+    "30px",
+    20
+   ],
+   [
+    "100px",
+    20
+   ],
+   [
+    "100%",
+    9
+   ],
+   [
+    "0px 0px 32px 32px",
+    3
+   ],
+   [
+    "15px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css?family=Merriweather:300,300italic,400,400italic,700,700italic,900,900italic%7COswald:200,300,400,500,600,700%7CInter:300,400,500,600,700"
+  ]
+ },
+ "meta": {
+  "title": "Relogate® - Relocation to the UK, USA, and France for talents and highly-qualified specialists",
+  "lang": "en",
+  "description": "We help IT specialists, start-up founders, talented artists and students from across the globe relocate to the UK, USA, and France. Global Talent Visa UK / Passeport Talent Visa France / Student Visa / O-1 / EB-1, EB-2 NIW",
+  "h1": [
+   "Relogate\nto the Future"
+  ],
+  "nav": [
+   "Where to go?",
+   "France: Projet Innovant",
+   "Startup Lab",
+   "USA: O-1, EB-1, EB-2",
+   "How to – O-1 Visa Guide",
+   "UK Global Talent Visa",
+   "Talent Artistique",
+   "Talent Renommée",
+   "Projet Innovant Visa",
+   "Création d’Entreprise",
+   "Profession Libérale",
+   "Visiteur Visa",
+   "Referral Program",
+   "Consultations"
+  ]
+ },
+ "fontsLoaded": [
+  "webflow-icons normal",
+  "Inter 300",
+  "Inter 400",
+  "Inter 500",
+  "Inter 600",
+  "Inter 700",
+  "Merriweather 300 italic",
+  "Merriweather 400 italic",
+  "Merriweather 700 italic",
+  "Merriweather 900 italic",
+  "Merriweather 300",
+  "Merriweather 400",
+  "Merriweather 700",
+  "Merriweather 900",
+  "Oswald 200",
+  "Oswald 300",
+  "Oswald 400",
+  "Oswald 500",
+  "Oswald 600",
+  "Oswald 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": [
+   "Swiper"
+  ]
+ },
+ "pageHeight": 11732,
+ "mobilePageHeight": 10290,
+ "mobileOverflowX": false
+}

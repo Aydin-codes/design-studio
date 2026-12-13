@@ -1,0 +1,69 @@
+{
+ "id": "s1191",
+ "url": "https://astrodither.robertborghesi.is",
+ "capturedAt": "2026-12-11T05:54:06.002Z",
+ "finalUrl": "https://astrodither.robertborghesi.is/",
+ "tokens": {
+  "title": "ASTRODITHER — Robert Borghesi LAB — [SIGNAL. LOST. BEAUTY. FOUND. DIGITAL. CHAOS.]",
+  "body": "rgb(8, 8, 8)",
+  "cssVars": {
+   "--size": "390",
+   "--containerPadding": "2rem",
+   "--gridGutter": "2rem",
+   "--bodyFontSize": "1.2rem",
+   "--font-main": "\"Azeret Mono\",monospace"
+  },
+  "textColors": [
+   [
+    "rgb(247, 248, 249)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "oklab(0 0 0 / 0.5)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Azeret Mono 400",
+    2
+   ],
+   [
+    "Azeret Mono 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13.44px",
+    3
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "ASTRODITHER — Robert Borghesi LAB — [SIGNAL. LOST. BEAUTY. FOUND. DIGITAL. CHAOS.]",
+  "lang": "en",
+  "description": "[SIGNAL. LOST. BEAUTY. FOUND. DIGITAL. CHAOS.] — AstroDither, an audio reactive Threejs /WebGPU experiment by Robert Borghesi on dithering and fluid simulation with TSL.",
+  "h1": [
+   "AstroDither — Robert Borghesi LAB"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Azeret Mono 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

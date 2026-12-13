@@ -1,0 +1,256 @@
+{
+ "id": "s0907",
+ "url": "https://colorslagarriga.com",
+ "capturedAt": "2026-12-11T05:47:13.391Z",
+ "finalUrl": "https://colorslagarriga.com/",
+ "tokens": {
+  "title": "Colors La Garriga – Discoteca a La Garriga, Barcelona",
+  "body": "rgb(10, 7, 16)",
+  "cssVars": {
+   "--clg-bg": "#0a0710",
+   "--clg-bg-2": "#120d18",
+   "--clg-surface": "#1a1322",
+   "--clg-line": "rgba(255,255,255,.1)",
+   "--clg-text": "#f5f4ef",
+   "--clg-muted": "#bbb",
+   "--clg-green": "#5dff4f",
+   "--clg-amber": "#ffc53a",
+   "--clg-magenta": "#ff3ccf",
+   "--clg-violet": "#8b5bff",
+   "--clg-cyan": "#2de2ff",
+   "--clg-led": "#ff1f6d",
+   "--clg-font-display": "Menda,MendaFallback,sans-serif",
+   "--clg-font-body": "\"Montserrat\",sans-serif",
+   "--clg-gutter": "clamp(16px,4vw,56px)",
+   "--clg-max": "1320px",
+   "--clg-radius": "18px",
+   "--clg-section-y": "clamp(88px,12vw,180px)",
+   "--clg-g1": "#ff7a3d",
+   "--clg-g2": "#ff1f6d",
+   "--clg-g3": "#6d2c8a",
+   "--clg-gradient": "linear-gradient(125deg,var(--clg-g1) 0%,var(--clg-g2) 52%,var(--clg-g3) 100%)",
+   "--clg-font-sub": "\"Montserrat\",sans-serif",
+   "--clg-footer-w": "100cqi"
+  },
+  "textColors": [
+   [
+    "rgb(245, 244, 239)",
+    66
+   ],
+   [
+    "rgb(255, 255, 255)",
+    20
+   ],
+   [
+    "rgb(187, 187, 187)",
+    13
+   ],
+   [
+    "rgba(255, 255, 255, 0.5)",
+    10
+   ],
+   [
+    "color(srgb 0.960784 0.956863 0.937255 / 0.82)",
+    8
+   ],
+   [
+    "rgb(0, 0, 238)",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0)",
+    6
+   ],
+   [
+    "color(srgb 1 1 1 / 0.141176)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(10, 7, 16)",
+    9
+   ],
+   [
+    "rgb(255, 255, 255)",
+    4
+   ],
+   [
+    "rgb(245, 244, 239)",
+    2
+   ],
+   [
+    "rgba(13, 9, 20, 0.88)",
+    1
+   ],
+   [
+    "rgb(26, 19, 34)",
+    1
+   ],
+   [
+    "rgba(10, 7, 16, 0.55)",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.06)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Montserrat 700",
+    65
+   ],
+   [
+    "Montserrat 300",
+    54
+   ],
+   [
+    "Menda 900",
+    23
+   ],
+   [
+    "Montserrat 400",
+    2
+   ],
+   [
+    "Montserrat 500",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    23
+   ],
+   [
+    "11px",
+    22
+   ],
+   [
+    "13px",
+    21
+   ],
+   [
+    "14px",
+    17
+   ],
+   [
+    "20px",
+    17
+   ],
+   [
+    "12px",
+    10
+   ],
+   [
+    "89.28px",
+    7
+   ],
+   [
+    "17px",
+    6
+   ],
+   [
+    "120px",
+    4
+   ],
+   [
+    "63.36px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    27
+   ],
+   [
+    "999px",
+    22
+   ],
+   [
+    "6px",
+    12
+   ],
+   [
+    "18px",
+    2
+   ],
+   [
+    "2px",
+    2
+   ],
+   [
+    "24px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(255, 255, 255, 0.2) 0px 0px 0px 1px inset",
+    7
+   ],
+   [
+    "rgba(255, 255, 255, 0.35) 0px 0px 0px 1.5px inset",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0.85) 0px 18px 40px -18px",
+    3
+   ],
+   [
+    "rgb(10, 7, 16) 0px 0px 0px 2px, rgb(255, 255, 255) 0px 0px 0px 3.5px",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.13) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.85) 0px 18px 40px -18px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://colorslagarriga.com/wp-content/uploads/oxygen/fonts/menda_black.woff2",
+   "https://colorslagarriga.com/wp-content/uploads/clg/fonts/montserrat-var-normal-latin.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Colors La Garriga – Discoteca a La Garriga, Barcelona",
+  "lang": "ca",
+  "description": "Discoteca a La Garriga. Obrim divendres i dissabtes de 23h a 6h, amb entrada gratuïta fins a les 2:30h. Hits, reggaeton i bon rotllo. Majors de 18.",
+  "h1": [
+   "LA DISCO DE\nLA GARRIGA"
+  ],
+  "nav": [
+   "AGENDA\nAGENDA",
+   "ESPAIS\nESPAIS",
+   "FAQS\nFAQS",
+   "CONTACTE\nCONTACTE",
+   "Inici",
+   "La nit",
+   "L'ambient",
+   "Celebra-ho",
+   "On som",
+   "Avís legal\nAvís legal",
+   "Privacitat\nPrivacitat",
+   "Cookies\nCookies"
+  ]
+ },
+ "fontsLoaded": [
+  "Montserrat 100 900 italic",
+  "Montserrat 100 900",
+  "Menda 900",
+  "MendaFallback 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 32,
+  "canvas": 12,
+  "video": 1,
+  "libs": [
+   "gsap",
+   "ScrollTrigger"
+  ]
+ },
+ "pageHeight": 13338,
+ "mobilePageHeight": 13471,
+ "mobileOverflowX": false
+}

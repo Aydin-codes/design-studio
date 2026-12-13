@@ -1,0 +1,119 @@
+{
+ "id": "s1215",
+ "url": "https://www.ottografie.nl",
+ "capturedAt": "2026-12-11T05:54:41.333Z",
+ "finalUrl": "https://www.ottografie.nl/",
+ "tokens": {
+  "title": "Otto van den Toorn — Home",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--color-white": "#fff",
+   "--color-pampas": "#f5f0eb",
+   "--color-cod-gray": "#181716",
+   "--color-dark-gray": "#656565",
+   "--color-black": "#000",
+   "--ease-in-out-quart": "cubic-bezier(0.77,0,0.175,1)",
+   "--ease-in-out-cubic": "cubic-bezier(0.645,0.045,0.355,1)",
+   "--ease-in-out-quad": "cubic-bezier(0.455,0.03,0.515,0.955)",
+   "--ease-out-quart": "cubic-bezier(0.165,0.84,0.44,1)",
+   "--ease-out-cubic": "cubic-bezier(0.215,0.61,0.355,1)",
+   "--ease-out-quad": "cubic-bezier(0.25,0.46,0.45,0.94)",
+   "--font-f-big-caslon": "\"Big Caslon\"",
+   "--font-f-suisse": "\"Suisse Int'l\""
+  },
+  "textColors": [
+   [
+    "rgb(24, 23, 22)",
+    52
+   ],
+   [
+    "rgb(255, 255, 255)",
+    19
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    4
+   ],
+   [
+    "rgb(245, 240, 235)",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.8)",
+    1
+   ],
+   [
+    "rgba(23, 23, 23, 0.8)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Big Caslon 400",
+    53
+   ],
+   [
+    "Suisse Intl 400",
+    17
+   ],
+   [
+    "Suisse Intl 500",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "180px",
+    39
+   ],
+   [
+    "14px",
+    18
+   ],
+   [
+    "150px",
+    10
+   ],
+   [
+    "20px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "100%",
+    1
+   ],
+   [
+    "53px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Otto van den Toorn — Home",
+  "lang": "en",
+  "description": "Otto van den Toorn is an acclaimed beauty and fashion photographer from the Netherlands.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Big Caslon 400",
+  "Big Caslon 400 italic",
+  "Suisse Intl 500",
+  "Suisse Intl 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,278 @@
+{
+ "id": "s1292",
+ "url": "https://altergresources.com",
+ "capturedAt": "2026-12-11T05:57:07.114Z",
+ "finalUrl": "https://www.altergresources.com/",
+ "tokens": {
+  "title": "AlterG Resources | Utility-Scale Geothermal Energy",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--brand--base-white": "white",
+   "--font-family--body": "Inter, Arial, sans-serif",
+   "--_theme---text-color--primary": "var(--brand--charcoal)",
+   "--_typography---body--body-font-size": "1rem",
+   "--_typography---body--body-line-height": "1.5",
+   "--font-weight--normal": "400",
+   "--_typography---body--body-letter-spacing": "-.02em",
+   "--font-family--heading": "\"Sequel Sans\", Arial, sans-serif",
+   "--_typography---h1--h1-font-size": "clamp(2 * 1rem, ((2 - ((4 - 2) / (var(--viewport-max)  - var(--viewport-min)) * var(--viewport-min))) * 1rem + ((4 - 2) / (var(--viewport-max)  - var(--viewport-min))) * 100vw), 4 * 1rem)",
+   "--_typography---h1--h1-line-height": "1.1",
+   "--_typography---h1--h1-font-weight": "var(--font-weight--normal)",
+   "--_typography---h2--h2-font-size": "clamp(2 * 1rem, ((2 - ((2.5 - 2) / (var(--viewport-max)  - var(--viewport-min)) * var(--viewport-min))) * 1rem + ((2.5 - 2) / (var(--viewport-max)  - var(--viewport-min))) * 100vw), 2.5 * 1rem)",
+   "--_typography---h2--h2-line-height": "1.1",
+   "--_typography---h2--h2-font-weight": "var(--font-weight--normal)",
+   "--_typography---h3--h3-font-size": "clamp(1.125 * 1rem, ((1.125 - ((1.5 - 1.125) / (var(--viewport-max)  - var(--viewport-min)) * var(--viewport-min))) * 1rem + ((1.5 - 1.125) / (var(--viewport-max)  - var(--viewport-min))) * 100vw), 1.5 * 1rem)",
+   "--_typography---h3--h3-line-height": "1.1",
+   "--_typography---h3--h3-font-weight": "var(--font-weight--normal)",
+   "--_typography---h4--h4-font-size": "1.25rem",
+   "--_typography---h5--h5-font-size": "1.125rem",
+   "--_typography---h6--h6-font-size": "1rem",
+   "--brand--deep-evergreen": "#1b370e",
+   "--_layout---spacing--xxsmall": ".25rem",
+   "--_layout---spacing--xlarge": "4rem",
+   "--_layout---spacing--xsmall": ".5rem",
+   "--_layout---spacing--huge": "6rem",
+   "--_layout---spacing--large": "3rem",
+   "--_layout---spacing--xxlarge": "5rem",
+   "--_layout---spacing--tiny": ".125rem",
+   "--_layout---spacing--small": "1rem",
+   "--_layout---spacing--medium": "2rem",
+   "--font-weight--semi-bold": "600",
+   "--_theme---background--primary": "var(--brand--base-white)",
+   "--_theme---text-color--alternate<deleted|variable-2688eaeb-df93-32fe-efb9-d54fbd7bd424>": "var(--neutral--white\\<deleted\\|variable-248be024-93cf-6ec4-8eec-0e9f047a83ae\\>)",
+   "--_theme---text-color--secondary": "var(--brand--base-white)",
+   "--_theme---background--success<deleted|variable-879e2a57-3170-38fd-0ae7-d0e890873ab2>": "var(--_theme---system--success-background\\<deleted\\|variable-8fc09a81-a1c7-3c5b-2cf2-835ad5d96212\\>)",
+   "--_theme---text-color--success<deleted|variable-17518f72-fb93-45b5-ad9e-fdd3f2b1833a>": "var(--_theme---system--success-text\\<deleted\\|variable-70ae3530-1c64-4d15-f2af-205678316683\\>)",
+   "--_sizes---container--small": "48rem",
+   "--_layout---spacing--global-padding": "2rem",
+   "--_layout---section-padding--small": "2rem",
+   "--_sizes---max-width--small<deleted|variable-34979423-b639-c6bd-22df-afe9142b9deb>": "20rem",
+   "--font-weight--medium": "500",
+   "--_theme---border-color--primary<deleted|variable-d4c54ba4-ee41-67ce-58a5-5216ca039f83>": "var(--neutral--neutral-lightest\\<deleted\\|variable-eede0174-1898-a99e-0c79-395339ec1911\\>)",
+   "--_typography---font-size--tiny": ".75rem",
+   "--_sizes---max-width--xxlarge<deleted|variable-d21777b4-1e97-8ca0-8c09-0d367f0c5e91>": "80rem",
+   "--font-weight--light<deleted|variable-e0aaf096-b47f-3923-a227-a1577d8a4421>": "300",
+   "--_sizes---max-width--xsmall<deleted|variable-79f7b965-d0d5-88b2-3719-2382f0fe4e4a>": "16rem",
+   "--_typography---font-size--regular": "1rem",
+   "--font-weight--xbold<deleted|variable-a2576349-e17b-4331-a20a-d77db605ba2b>": "800",
+   "--font-weight--bold<deleted|variable-4f9ac57c-c26d-c3a6-1839-9885729b8ef5>": "700",
+   "--_sizes---max-width--medium<deleted|variable-acb61e9a-6853-899f-1ec6-36168ab2a68a>": "32rem",
+   "--_sizes---max-width--large<deleted|variable-354daa29-94ef-16a2-fe2b-152d2eab2a68>": "48rem",
+   "--_theme---background--alternate": "var(--brand--deep-evergreen)",
+   "--_typography---font-size--small": ".875rem",
+   "--_sizes---max-width--xlarge<deleted|variable-bb098011-1624-3360-fe49-adc387defa95>": "64rem",
+   "--_theme---background--secondary": "var(--brand--charcoal)",
+   "--_layout---section-padding--large": "7.5rem",
+   "--_theme---link-color--primary<deleted|variable-ad940cb5-1815-151e-2cbc-4f27dec2b1e5>": "var(--brand--deep-evergreen)",
+   "--_typography---font-size--large": "1.125rem",
+   "--_theme---background--tertiary<deleted|variable-6632d948-2d2d-2556-731d-05a71c92f234>": "var(--brand--lava-orange)",
+   "--_sizes---container--large": "120rem",
+   "--_theme---background--error<deleted|variable-89aecd3e-2fe8-312c-65a2-e3e7c57d326c>": "var(--_theme---system--error-background\\<deleted\\|variable-ad7a5e8d-bd95-fba4-5110-cbccfa2520c4\\>)",
+   "--_theme---text-color--error<deleted|variable-4a51c5d2-820c-a0d9-b49e-0e5d273c964f>": "var(--_theme---system--error-text\\<deleted\\|variable-f7a8b234-8033-a5d6-4d85-0326277c2bf8\\>)",
+   "--_sizes---max-width--xxsmall<deleted|variable-46d3ca26-7ff7-29c8-8eaa-3acef5921485>": "12rem",
+   "--_sizes---border-radius--small": ".25rem",
+   "--_theme---border-color--alternate<deleted|variable-551aa6d2-4bf8-6036-137a-78e1c71841a4>": "var(--neutral--neutral-darker\\<deleted\\|variable-dda6ad91-259a-0202-f70f-965feb273058\\>)",
+   "--_typography---font-size--medium<deleted|variable-b2d338ef-1590-4f51-7997-48ed10cfc074>": "1.125rem",
+   "--_layout---section-padding--medium": "4rem",
+   "--_sizes---container--medium": "64rem",
+   "--_theme---background--warning<deleted|variable-0aa1a7ce-e851-b6b5-66db-1a1a96e8e04b>": "var(--_theme---system--warning-background\\<deleted\\|variable-b0ee00e7-091a-a3f5-1619-b09d07f4475a\\>)",
+   "--_theme---text-color--warning<deleted|variable-825aa1d8-b093-0b89-37c5-87d980df10f5>": "var(--_theme---system--warning-text\\<deleted\\|variable-296491a7-483e-1229-36b5-e13808cc9004\\>)",
+   "--brand--steel-sky": "#bfd1e1",
+   "--brand--lava-orange": "#fb4a00",
+   "--_layout---spacing--xxhuge": "12rem",
+   "--_layout---spacing--xhuge": "8rem",
+   "--brand--kelly-green": "#15b757",
+   "--_layout---spacing--xsmedium": "1.5rem",
+   "--brand--muted-heading": "grey",
+   "--_typography---font-size--subhead": "1.125rem",
+   "--brand--dark-border": "#61686e",
+   "--brand--charcoal": "#222",
+   "--brand--mineral-blue": "#3a668f",
+   "--brand--button-hover-blue": "#f1f5f8",
+   "--brand--button-hover-green": "#d1fae2",
+   "--brand--button-hover-grey": "#3b3b3b",
+   "--brand--warm-stone": "#e8e3dc",
+   "--_layout---spacing--none": "0rem",
+   "--_layout---spacing--xslarge": "2.5rem",
+   "--_typography---body--body-font-weight": "var(--font-weight--normal)",
+   "--brand--basalt-cacao": "#4a3325",
+   "--focus--width": ".125rem",
+   "--focus--offset": ".125rem",
+   "--_sizes---border-width--thin": "1px",
+   "--_sizes---border-width--normal": ".125rem",
+   "--_sizes---border-width--bold": ".25rem",
+   "--_sizes---border-radius--medium": ".5rem",
+   "--_sizes---border-radius--large": "1rem",
+   "--viewport-max": "90",
+   "--viewport-min": "20",
+   "--_theme---system--focus-state": "var(--brand--kelly-green)",
+   "--_theme---system--selection-text": "var(--brand--base-white)",
+   "--_theme---system--selection-background": "var(--brand--kelly-green)",
+   "--neutral--white<deleted|variable-248be024-93cf-6ec4-8eec-0e9f047a83ae>": "#fff",
+   "--_theme---system--success-background<deleted|variable-8fc09a81-a1c7-3c5b-2cf2-835ad5d96212>": "var(--brand--charcoal)",
+   "--_theme---system--success-text<deleted|variable-70ae3530-1c64-4d15-f2af-205678316683>": "var(--brand--warm-stone)",
+   "--neutral--neutral-lightest<deleted|variable-eede0174-1898-a99e-0c79-395339ec1911>": "#eee",
+   "--_theme---system--error-background<deleted|variable-ad7a5e8d-bd95-fba4-5110-cbccfa2520c4>": "var(--brand--red\\<deleted\\|variable-15c39f21-4118-4533-342f-c29e9852fd79\\>)",
+   "--_theme---system--error-text<deleted|variable-f7a8b234-8033-a5d6-4d85-0326277c2bf8>": "var(--brand--red-darker\\<deleted\\|variable-0e7bdc29-3f49-d18d-fc12-7f927e485f61\\>)",
+   "--neutral--neutral-darker<deleted|variable-dda6ad91-259a-0202-f70f-965feb273058>": "#222",
+   "--_theme---system--warning-background<deleted|variable-b0ee00e7-091a-a3f5-1619-b09d07f4475a>": "var(--brand--yellow\\<deleted\\|variable-32cfb3c9-dd46-3c5b-bfbe-c5b8defe4663\\>)",
+   "--_theme---system--warning-text<deleted|variable-296491a7-483e-1229-36b5-e13808cc9004>": "var(--brand--yellow-darker\\<deleted\\|variable-e2069969-82a7-5819-d260-1d46a98a5b09\\>)",
+   "--brand--red<deleted|variable-15c39f21-4118-4533-342f-c29e9852fd79>": "#f8e4e4",
+   "--brand--red-darker<deleted|variable-0e7bdc29-3f49-d18d-fc12-7f927e485f61>": "#3b0b0b",
+   "--brand--yellow<deleted|variable-32cfb3c9-dd46-3c5b-bfbe-c5b8defe4663>": "#fcf8d8",
+   "--brand--yellow-darker<deleted|variable-e2069969-82a7-5819-d260-1d46a98a5b09>": "#5e5515",
+   "--font-from": "17",
+   "--font-to": "17",
+   "--vw-from": "calc(1920 / 100)",
+   "--vw-to": "calc(2400 / 100)",
+   "--coefficient": "calc((var(--font-to) - var(--font-from)) / (var(--vw-to) - var(--vw-from)))",
+   "--base": "calc((var(--font-from) - var(--vw-from) * var(--coefficient)) / 16)"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    125
+   ],
+   [
+    "rgb(191, 209, 225)",
+    85
+   ],
+   [
+    "rgb(34, 34, 34)",
+    38
+   ],
+   [
+    "rgba(255, 255, 255, 0.6)",
+    34
+   ],
+   [
+    "rgb(128, 128, 128)",
+    18
+   ],
+   [
+    "rgb(27, 55, 14)",
+    9
+   ],
+   [
+    "rgba(255, 255, 255, 0.5)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(58, 102, 143)",
+    74
+   ],
+   [
+    "rgb(191, 209, 225)",
+    40
+   ],
+   [
+    "rgb(255, 255, 255)",
+    24
+   ],
+   [
+    "rgb(79, 123, 163)",
+    18
+   ],
+   [
+    "rgba(34, 34, 34, 0.4)",
+    17
+   ],
+   [
+    "rgb(21, 183, 87)",
+    6
+   ],
+   [
+    "rgba(255, 255, 255, 0.4)",
+    4
+   ],
+   [
+    "rgb(251, 74, 0)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 400",
+    237
+   ],
+   [
+    "Sequel Sans 400",
+    52
+   ],
+   [
+    "Inter 600",
+    23
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13.125px",
+    113
+   ],
+   [
+    "15px",
+    99
+   ],
+   [
+    "18.75px",
+    51
+   ],
+   [
+    "60px",
+    38
+   ],
+   [
+    "37.5px",
+    6
+   ],
+   [
+    "16.875px",
+    3
+   ],
+   [
+    "22.5px",
+    2
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "AlterG Resources | Utility-Scale Geothermal Energy",
+  "lang": "en",
+  "description": "AlterG develops utility-scale geothermal projects delivering clean, firm, 24/7 baseload power with no CO2 emissions. Experienced team in EGS deployment.",
+  "h1": [
+   "Baseload Energy. Designed for the Future."
+  ],
+  "nav": [
+   "What we do",
+   "Team",
+   "Contact",
+   "Home[ 01 ]",
+   "What we do[ 02 ]",
+   "Team[ 03]",
+   "Contact"
+  ]
+ },
+ "fontsLoaded": [
+  "Inter 400",
+  "Inter 600",
+  "Sequel Sans 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 0,
+  "libs": [
+   "gsap",
+   "Lenis",
+   "ScrollTrigger"
+  ]
+ },
+ "pageHeight": 7182,
+ "mobilePageHeight": 6552,
+ "mobileOverflowX": false
+}

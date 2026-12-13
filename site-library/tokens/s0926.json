@@ -1,0 +1,87 @@
+{
+ "id": "s0926",
+ "url": "https://gridsgallery.com",
+ "capturedAt": "2026-12-11T05:47:48.617Z",
+ "finalUrl": "https://gridsgallery.com/",
+ "tokens": {
+  "title": "Grids Gallery",
+  "body": "rgb(251, 250, 249)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    26
+   ],
+   [
+    "rgba(0, 0, 0, 0.5)",
+    23
+   ],
+   [
+    "rgb(136, 136, 136)",
+    21
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(244, 243, 241)",
+    45
+   ],
+   [
+    "rgb(251, 250, 249)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 400",
+    49
+   ],
+   [
+    "Inter Display 500",
+    21
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    49
+   ],
+   [
+    "16px",
+    21
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    23
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Grids Gallery",
+  "lang": "",
+  "description": "A curated collection of restaurant feeds.",
+  "h1": [],
+  "nav": [
+   "Submit a grid"
+  ]
+ },
+ "fontsLoaded": [
+  "Inter 400",
+  "Inter Display 500",
+  "Inter Placeholder normal",
+  "Inter Display Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 9169,
+ "mobilePageHeight": 13926,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,122 @@
+{
+ "id": "s0298",
+ "url": "https://derolez.dev",
+ "capturedAt": "2026-12-11T05:33:09.615Z",
+ "finalUrl": "https://derolez.dev/",
+ "tokens": {
+  "title": "Rafael Derolez - Software Engineer",
+  "body": "lab(98.26 0 0)",
+  "cssVars": {
+   "--background": "var(--color-zinc-50)",
+   "--foreground": "var(--color-zinc-950)",
+   "--card": "#e8e8e8",
+   "--card-foreground": "var(--color-zinc-950)",
+   "--popover": "var(--color-zinc-50)",
+   "--popover-foreground": "var(--color-zinc-950)",
+   "--primary": "var(--color-zinc-900)",
+   "--primary-foreground": "var(--color-zinc-50)",
+   "--secondary": "#e8e8e8",
+   "--secondary-foreground": "var(--color-zinc-900)",
+   "--muted": "var(--color-zinc-300)",
+   "--muted-foreground": "var(--color-zinc-500)",
+   "--accent": "#e8e8e8",
+   "--accent-foreground": "#002cea",
+   "--destructive": "var(--color-red-500)",
+   "--destructive-foreground": "var(--color-zinc-50)",
+   "--border": "#dadadc",
+   "--input": "#dadadc",
+   "--ring": "#002cea",
+   "--radius": ".5rem"
+  },
+  "textColors": [
+   [
+    "lab(47.8878 1.65477 -5.77283)",
+    7
+   ],
+   [
+    "lab(2.51107 0.242703 -0.886115)",
+    5
+   ],
+   [
+    "oklab(0.551998 0.00438744 -0.0153712 / 0.5)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "lab(84.9837 0.601262 -2.17986)",
+    5
+   ],
+   [
+    "",
+    4
+   ],
+   [
+    "oklab(0 0 0 / 0.55)",
+    1
+   ],
+   [
+    "lab(98.26 0 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "suisse 400",
+    13
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    13
+   ]
+  ],
+  "radii": [
+   [
+    "16px",
+    16
+   ],
+   [
+    "36.5538px",
+    10
+   ],
+   [
+    "4px",
+    5
+   ],
+   [
+    "",
+    4
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    4
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Rafael Derolez - Software Engineer",
+  "lang": "en",
+  "description": "Software engineer at ElevenLabs with a strong focus on interfaces and experiences, working remotely from Ghent, Belgium.",
+  "h1": [
+   "About"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "suisse 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 2,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

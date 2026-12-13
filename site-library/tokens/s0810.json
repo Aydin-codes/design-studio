@@ -1,0 +1,110 @@
+{
+ "id": "s0810",
+ "url": "https://cphfw25.samsoe.com",
+ "capturedAt": "2026-12-11T05:44:56.616Z",
+ "finalUrl": "https://cphfw25.samsoe.com/",
+ "tokens": {
+  "title": "CPHFW AW25: Radiant Connection",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--lightningcss-light": "initial",
+   "--lightningcss-dark": "",
+   "--n": "1",
+   "--white-rgb": "255,255,255",
+   "--black-rgb": "0,0,0",
+   "--lime-rgb": "193,220,67",
+   "--lime": "rgb(var(--lime-rgb))",
+   "--black": "rgb(var(--black-rgb))",
+   "--white": "rgb(var(--white-rgb))",
+   "--easeInOut": "cubic-bezier(.76,0,.24,1)"
+  },
+  "textColors": [
+   [
+    "rgb(193, 220, 67)",
+    30
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(0, 0, 0, 0.1)",
+    54
+   ],
+   [
+    "rgba(33, 33, 32, 0.7)",
+    6
+   ],
+   [
+    "rgb(17, 17, 17)",
+    2
+   ],
+   [
+    "",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgb(193, 220, 67)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.663)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "NHaasGrotesk 500",
+    29
+   ],
+   [
+    "NHaasGrotesk 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "11.1571px",
+    30
+   ]
+  ],
+  "radii": [
+   [
+    "4.05714px",
+    6
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "CPHFW AW25: Radiant Connection",
+  "lang": "en",
+  "description": "",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "NHaasGrotesk 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 12,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 12120,
+ "mobilePageHeight": 14730,
+ "mobileOverflowX": false
+}

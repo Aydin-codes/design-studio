@@ -1,0 +1,103 @@
+{
+ "id": "s0946",
+ "url": "https://pixelpoetry.heredesign.com",
+ "capturedAt": "2026-12-11T05:48:12.484Z",
+ "finalUrl": "https://pixelpoetry.heredesign.com/",
+ "tokens": {
+  "title": "Pixel Poetry by Here.",
+  "body": "rgb(243, 237, 234)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    294
+   ],
+   [
+    "rgb(243, 237, 234)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(243, 237, 234)",
+    5
+   ],
+   [
+    "rgb(0, 0, 0)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "Px-Regular 400",
+    289
+   ],
+   [
+    "Px-Screen 400",
+    7
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    287
+   ],
+   [
+    "24px",
+    4
+   ],
+   [
+    "18px",
+    2
+   ],
+   [
+    "48px",
+    1
+   ],
+   [
+    "20px",
+    1
+   ],
+   [
+    "14px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "9999px",
+    6
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://pixelpoetry.heredesign.com/fonts/Px-Grotesk-Regular.woff2",
+   "https://pixelpoetry.heredesign.com/fonts/Px-Grotesk-Screen.woff2",
+   "https://pixelpoetry.heredesign.com/fonts/ITCNewBaskervilleRoman_normal_normal.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Pixel Poetry by Here.",
+  "lang": "en",
+  "description": "With the right tool any person can become a poet.",
+  "h1": [
+   "PIXEL POETRY"
+  ],
+  "nav": [
+   "PIXEL POETRY"
+  ]
+ },
+ "fontsLoaded": [
+  "Px-Regular 400",
+  "Px-Screen 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 922,
+ "mobilePageHeight": 1394,
+ "mobileOverflowX": false
+}

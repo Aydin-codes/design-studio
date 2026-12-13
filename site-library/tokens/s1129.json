@@ -1,0 +1,286 @@
+{
+ "id": "s1129",
+ "url": "https://aiproofme.ai",
+ "capturedAt": "2026-12-11T05:52:31.468Z",
+ "finalUrl": "https://aiproofme.ai/",
+ "tokens": {
+  "title": "Will AI Take My Job? AI Risk Scores for 1,000+ Jobs | AIProofMe",
+  "body": "rgb(245, 245, 247)",
+  "cssVars": {
+   "--ap-white": "#fff",
+   "--ap-page": "#f5f5f7",
+   "--ap-surface": "#fff",
+   "--ap-surface-2": "#f0f0f5",
+   "--ap-line": "#e2e2ea",
+   "--ap-line-strong": "#d0d0de",
+   "--ap-ink": "#0d0d14",
+   "--ap-ink-2": "#4a4a64",
+   "--ap-ink-3": "#6b6b82",
+   "--ap-danger": "#d62b3b",
+   "--ap-danger-hover": "#b8222f",
+   "--ap-danger-ink": "#c42433",
+   "--ap-danger-tint": "#fff0f1",
+   "--ap-danger-line": "#ffd0d4",
+   "--ap-warning": "#c47a00",
+   "--ap-warning-ink": "#9a5c00",
+   "--ap-warning-tint": "#fff8e6",
+   "--ap-warning-line": "#ffe0a0",
+   "--ap-safe": "#0e7c5c",
+   "--ap-safe-ink": "#0e7c5c",
+   "--ap-safe-tint": "#e6f7f2",
+   "--ap-safe-line": "#a8e6d4",
+   "--ap-accent": "#3b4cca",
+   "--ap-accent-hover": "#2f3eb0",
+   "--ap-accent-ink": "#3b4cca",
+   "--ap-accent-tint": "#eef0fd",
+   "--ap-accent-line": "#c8cef5",
+   "--ap-scrim": "#0d0d1480",
+   "--ap-text-display": "clamp(44px,calc(3vw + 26px),88px)",
+   "--ap-text-hero": "clamp(36px,3.6vw,80px)",
+   "--ap-text-h1": "clamp(28px,calc(2.4vw + 10px),56px)",
+   "--ap-text-h2": "clamp(22px,calc(1.6vw + 8px),36px)",
+   "--ap-text-h3": "18px",
+   "--ap-text-lead": "18px",
+   "--ap-text-body": "16px",
+   "--ap-text-sm": "14px",
+   "--ap-text-xs": "12px",
+   "--ap-sp-half": "2px",
+   "--ap-sp-1": "4px",
+   "--ap-sp-2": "8px",
+   "--ap-sp-3": "12px",
+   "--ap-sp-4": "16px",
+   "--ap-sp-5": "20px",
+   "--ap-sp-6": "24px",
+   "--ap-sp-8": "32px",
+   "--ap-sp-10": "40px",
+   "--ap-sp-12": "48px",
+   "--ap-sp-16": "64px",
+   "--ap-sp-20": "80px",
+   "--ap-gap-tight": "var(--ap-sp-1)",
+   "--ap-gap-item": "var(--ap-sp-2)",
+   "--ap-gap-block": "var(--ap-sp-4)",
+   "--ap-gap-group": "var(--ap-sp-8)",
+   "--ap-section-x": "clamp(16px,5vw,100px)",
+   "--ap-section-y": "clamp(48px,7vw,80px)",
+   "--ap-section-y-s": "clamp(32px,4vw,48px)",
+   "--ap-navbar-h": "60px",
+   "--ap-page-max": "clamp(1080px,70vw,1760px)",
+   "--ap-hero-max": "clamp(820px,56vw,1280px)",
+   "--ap-prose-max": "720px",
+   "--ap-blog-col": "860px",
+   "--ap-blog-aside": "300px",
+   "--ap-blog-group": "1200px",
+   "--ap-text-blog-h1": "36px",
+   "--ap-text-blog-sub": "17px",
+   "--ap-text-blog-body": "17px",
+   "--ap-text-blog-h2": "24px",
+   "--ap-text-blog-h3": "19px",
+   "--ap-text-blog-meta": "13px",
+   "--ap-text-blog-card-title": "17px",
+   "--ap-ad-box-w": "300px",
+   "--ap-ad-box-h": "250px",
+   "--ap-ad-rail-w": "160px",
+   "--ap-ad-rail-h": "600px",
+   "--ap-ad-rail-gap": "var(--ap-sp-8)",
+   "--ap-narrow-max": "clamp(560px,32vw,760px)",
+   "--ap-radius-s": "6px",
+   "--ap-radius-m": "10px",
+   "--ap-radius-l": "16px",
+   "--ap-radius-pill": "999px",
+   "--ap-shadow-soft": "0 1px 3px #0000000f,0 4px 12px #0000000a",
+   "--ap-shadow-float": "0 4px 12px #0d0d141a,0 16px 40px #0d0d141f",
+   "--ap-dur": ".15s",
+   "--ap-ease": "cubic-bezier(.2,0,0,1)",
+   "--ap-z-sticky": "40",
+   "--ap-z-nav": "50",
+   "--ap-z-drawer": "60",
+   "--ap-z-modal": "70",
+   "--ap-z-toast": "80",
+   "--ap-font-sans": "var(--font-inter),-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,sans-serif",
+   "--ap-font-zh": "var(--font-inter),\"PingFang SC\",\"Hiragino Sans GB\",\"Microsoft YaHei\",\"Noto Sans SC\",sans-serif",
+   "--ap-font-ja": "var(--font-inter),\"Hiragino Sans\",\"Hiragino Kaku Gothic ProN\",\"Yu Gothic UI\",\"Yu Gothic\",Meiryo,\"Noto Sans JP\",sans-serif"
+  },
+  "textColors": [
+   [
+    "rgb(107, 107, 130)",
+    119
+   ],
+   [
+    "rgb(13, 13, 20)",
+    65
+   ],
+   [
+    "rgb(74, 74, 100)",
+    57
+   ],
+   [
+    "rgb(208, 208, 222)",
+    24
+   ],
+   [
+    "rgb(196, 36, 51)",
+    19
+   ],
+   [
+    "rgb(59, 76, 202)",
+    15
+   ],
+   [
+    "rgb(14, 124, 92)",
+    10
+   ],
+   [
+    "rgb(154, 92, 0)",
+    5
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    53
+   ],
+   [
+    "rgb(214, 43, 59)",
+    7
+   ],
+   [
+    "rgb(245, 245, 247)",
+    5
+   ],
+   [
+    "rgb(238, 240, 253)",
+    3
+   ],
+   [
+    "rgb(255, 240, 241)",
+    2
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.85)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "inter 400",
+    169
+   ],
+   [
+    "inter 700",
+    56
+   ],
+   [
+    "inter 800",
+    39
+   ],
+   [
+    "inter 600",
+    36
+   ],
+   [
+    "inter 500",
+    20
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    160
+   ],
+   [
+    "12px",
+    106
+   ],
+   [
+    "18px",
+    30
+   ],
+   [
+    "16px",
+    12
+   ],
+   [
+    "31.04px",
+    9
+   ],
+   [
+    "51.84px",
+    2
+   ],
+   [
+    "69.2px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "10px",
+    39
+   ],
+   [
+    "999px",
+    21
+   ],
+   [
+    "16px",
+    6
+   ],
+   [
+    "3.35544e+07px",
+    4
+   ],
+   [
+    "6px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.06) 0px 1px 3px 0px, rgba(0, 0, 0, 0.04) 0px 4px 12px 0px",
+    25
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(13, 13, 20, 0.1) 0px 4px 12px 0px, rgba(13, 13, 20, 0.12) 0px 16px 40px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Will AI Take My Job? AI Risk Scores for 1,000+ Jobs | AIProofMe",
+  "lang": "en",
+  "description": "Will AI take your job? See the AI risk score for 1,000+ occupations, based on the official U.S. BLS rating and research by OpenAI, Anthropic and Microsoft, then get a personal score in 2 minutes.",
+  "h1": [
+   "Will AI Take Your Job?"
+  ],
+  "nav": [
+   "AIProofMe.ai",
+   "Home",
+   "By major",
+   "Blog",
+   "Start assessment",
+   "Assess my job",
+   "Free assessment",
+   "Occupations",
+   "AI risk by industry",
+   "Browse by tag",
+   "Low AI risk jobs",
+   "High AI risk jobs",
+   "Computer & IT",
+   "Healthcare"
+  ]
+ },
+ "fontsLoaded": [
+  "inter 400 800",
+  "inter Fallback normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 14,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 4561,
+ "mobilePageHeight": 8172,
+ "mobileOverflowX": false
+}

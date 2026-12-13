@@ -1,0 +1,146 @@
+{
+ "id": "s0330",
+ "url": "https://www.yzavoku.com",
+ "capturedAt": "2026-12-11T05:33:58.327Z",
+ "finalUrl": "https://www.yzavoku.com/",
+ "tokens": {
+  "title": "YZA Voku: AI Visual Artist and Director - YZA Voku",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {
+   "--white": "#fff",
+   "--black": "#000",
+   "--red": "red --grey:#666",
+   "--primary": "var(--black)",
+   "--secondary": "var(--white)",
+   "--assertive": "red",
+   "--focus": "red",
+   "--color-error": "red",
+   "--color-sucess": "#4dc247",
+   "--font-sans": "\"Neue Haas Grotesk Display Pro\",sans-serif",
+   "--font-sans-bold": "\"Neue Haas Grotesk Display Pro\",sans-serif",
+   "--font-size-xl": "3rem",
+   "--font-size-l": "2.25rem",
+   "--font-size-m": "0.875rem",
+   "--font-size-base": "0.75rem",
+   "--font-size-s": "0.625rem",
+   "--zoom": "1",
+   "--line-height-sans": "1.05",
+   "--letter-spacing": "0.01em",
+   "--min-font-size": "14px",
+   "--max-font-size": "48px",
+   "--font-size": "clamp(var(--min-font-size),1.1111vw * var(--zoom),var(--max-font-size))",
+   "--ease-in-quad": "cubic-bezier(0.55,0.085,0.68,0.53)",
+   "--ease-in-cubic": "cubic-bezier(0.55,0.055,0.675,0.19)",
+   "--ease-in-quart": "cubic-bezier(0.895,0.03,0.685,0.22)",
+   "--ease-in-quint": "cubic-bezier(0.755,0.05,0.855,0.06)",
+   "--ease-in-expo": "cubic-bezier(0.95,0.05,0.795,0.035)",
+   "--ease-in-circ": "cubic-bezier(0.6,0.04,0.98,0.335)",
+   "--ease-out-quad": "cubic-bezier(0.25,0.46,0.45,0.94)",
+   "--ease-out-cubic": "cubic-bezier(0.215,0.61,0.355,1)",
+   "--ease-out-quart": "cubic-bezier(0.165,0.84,0.44,1)",
+   "--ease-out-quint": "cubic-bezier(0.23,1,0.32,1)",
+   "--ease-out-expo": "cubic-bezier(0.19,1,0.22,1)",
+   "--ease-out-circ": "cubic-bezier(0.075,0.82,0.165,1)",
+   "--ease-in-out-quad": "cubic-bezier(0.455,0.03,0.515,0.955)",
+   "--ease-in-out-cubic": "cubic-bezier(0.645,0.045,0.355,1)",
+   "--ease-in-out-quart": "cubic-bezier(0.77,0,0.175,1)",
+   "--ease-in-out-quint": "cubic-bezier(0.86,0,0.07,1)",
+   "--ease-in-out-expo": "cubic-bezier(1,0,0,1)",
+   "--ease-in-out-circ": "cubic-bezier(0.785,0.135,0.15,0.86)",
+   "--y-header": "0",
+   "--padding-xl": "6.25rem",
+   "--padding-l": "2.5rem",
+   "--padding-m": "1.25rem",
+   "--padding-s": "0.625rem",
+   "--padding-xs": "0.3125rem"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    37
+   ]
+  ],
+  "backgrounds": [],
+  "fonts": [
+   [
+    "Neue Haas Grotesk Display Pro 600",
+    33
+   ],
+   [
+    "Neue Haas Grotesk Display Pro 700",
+    2
+   ],
+   [
+    "Times New Roman 400",
+    1
+   ],
+   [
+    "Neue Haas Grotesk Display Mono 600",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "11.9999px",
+    33
+   ],
+   [
+    "35.9996px",
+    2
+   ],
+   [
+    "15.9998px",
+    1
+   ],
+   [
+    "734.4px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": [
+   "https://www.yzavoku.com/assets/fonts/NeueHaasDisplayBold.woff",
+   "https://www.yzavoku.com/assets/fonts/NeueHaasDisplayMedium.woff",
+   "https://www.yzavoku.com/assets/fonts/NeueHaasDisplayMediumMono.woff"
+  ]
+ },
+ "meta": {
+  "title": "YZA Voku: AI Visual Artist and Director - YZA Voku",
+  "lang": "en",
+  "description": "AI visual artist and director based in Madrid, Spain. YZA is exploring new ways of expression through ai generated art: art direction, photography and filmmaking",
+  "h1": [
+   "YZA Voku™"
+  ],
+  "nav": [
+   "YZA Voku™",
+   "Voku.Studio™",
+   "Voku.Design™",
+   "XG.AWE.",
+   "Open details",
+   "Prev",
+   "Next",
+   "Close",
+   "Archive",
+   "Film",
+   "Image",
+   "Video-Loop",
+   "Info & Contact",
+   "IG"
+  ]
+ },
+ "fontsLoaded": [
+  "Neue Haas Grotesk Display Pro 600",
+  "Neue Haas Grotesk Display Mono 600",
+  "Neue Haas Grotesk Display Pro 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 2,
+  "video": 9,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

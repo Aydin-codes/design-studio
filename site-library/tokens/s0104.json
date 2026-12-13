@@ -1,0 +1,533 @@
+{
+ "id": "s0104",
+ "url": "https://colorscales.io",
+ "capturedAt": "2026-12-11T05:27:36.128Z",
+ "finalUrl": "https://colorscales.io/",
+ "tokens": {
+  "title": "Color Scales I/O — Accessible Color Scales for Figma",
+  "body": "rgb(254, 254, 254)",
+  "cssVars": {
+   "--black": "#000",
+   "--white": "#fff",
+   "--bg-dark": "#0f0d16",
+   "--bg-light": "#f5f4f5",
+   "--base-black": "#3c3a43",
+   "--base-red": "#ff6038",
+   "--base-orange": "#ffa411",
+   "--base-blue": "#2e8cff",
+   "--color-focus": "var(--color-light-blue-700)",
+   "--shadow-color": "var(--bg-dark)",
+   "--ratio-1": "1",
+   "--ratio-2": "1.11",
+   "--ratio-3": "1.21",
+   "--ratio-4": "1.67",
+   "--ratio-5": "3.12",
+   "--ratio-6": "4.57",
+   "--ratio-7": "5.4",
+   "--ratio-8": "10.69",
+   "--ratio-9": "16.48",
+   "--ratio-10": "18.75",
+   "--colorspace": "\"OKLCH\"",
+   "--smooth": "false",
+   "--scrollbar-width": "0px",
+   "--window-width": "calc(100vw - var(--scrollbar-width))",
+   "--viewport-width-small": "480",
+   "--viewport-width-medium": "768",
+   "--viewport-width-large": "1024",
+   "--viewport-width-xlarge": "1280",
+   "--viewport-scale": "calc(var(--window-width) / (var(--viewport-width-large) * 1px))",
+   "--gutter-width": "clamp(1rem, 4vw, 2rem)",
+   "--layout-width": "calc(var(--window-width) - var(--gutter-width) * 2)",
+   "--layout-width-max": "1120px",
+   "--section-padding-xs": "clamp(var(--size-8), 2vw, var(--size-24))",
+   "--section-padding-sm": "clamp(var(--size-16), 2vw, var(--size-32))",
+   "--section-padding-md": "clamp(var(--size-24), 2vw, var(--size-40))",
+   "--section-padding-lg": "clamp(var(--size-32), 2vw, var(--size-40))",
+   "--section-padding-xl": "clamp(var(--size-40), 2vw, var(--size-48))",
+   "--column-width": "calc(var(--layout-width) / var(--column-count))",
+   "--column-max-width": "calc(var(--layout-width-max) / var(--column-count))",
+   "--column-gap-none": "0",
+   "--column-gap-sm": "clamp(.5rem, 1vw, 1rem)",
+   "--column-gap-md": "clamp(1rem, 2vw, 1.5rem)",
+   "--column-gap-lg": "clamp(1.5rem, 2.5vw, 2rem)",
+   "--column-gap-xl": "clamp(2rem, 3vw, 3rem)",
+   "--column-gap": "var(--column-gap-md)",
+   "--row-gap-none": "0",
+   "--row-gap-sm": "clamp(1rem, 2vw, 1.5rem)",
+   "--row-gap-md": "clamp(1.5rem, 3vw, 2rem)",
+   "--row-gap-lg": "clamp(2rem, 4vw, 3rem)",
+   "--row-gap-xl": "clamp(3rem, 5vw, 4rem)",
+   "--row-gap-xxl": "clamp(4rem, 6vw, 6rem)",
+   "--row-gap": "var(--row-gap-md)",
+   "--content-width-narrow": "clamp(20rem, 90%, 40rem)",
+   "--content-width-medium": "clamp(20rem, 90%, 48rem)",
+   "--content-width-wide": "clamp(20rem, 90%, 64rem)",
+   "--content-width-full": "var(--layout-width-max)",
+   "--container-sm": "320",
+   "--container-md": "480",
+   "--container-lg": "768",
+   "--container-xl": "1024",
+   "--column-count": "1",
+   "--column-count-max": "1",
+   "--font-body": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", sans-serif",
+   "--font-heading": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", sans-serif",
+   "--font-display": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", sans-serif",
+   "--font-code": "\"SF Mono\", \"Monaco\", \"Inconsolata\", \"Consolas\", \"Courier New\", monospace",
+   "--color-light-white-100": "#fefefe",
+   "--color-light-white-200": "#f2f2f2",
+   "--color-light-white-300": "#e9e9e9",
+   "--color-light-white-400": "#c8c8c8",
+   "--color-light-white-500": "#929292",
+   "--color-light-white-600": "#6f6f6f",
+   "--color-light-white-700": "#585858",
+   "--color-light-white-800": "#3e3e3e",
+   "--color-light-white-900": "#1f1f1f",
+   "--color-light-white-1000": "#111",
+   "--color-light-black-100": "#fefefe",
+   "--color-light-black-200": "#f3f3f3",
+   "--color-light-black-300": "#e8e8ea",
+   "--color-light-black-400": "#c9c8cb",
+   "--color-light-black-500": "#929196",
+   "--color-light-black-600": "#706f76",
+   "--color-light-black-700": "#59575f",
+   "--color-light-black-800": "#3f3d45",
+   "--color-light-black-900": "#1f1e26",
+   "--color-light-black-1000": "#121118",
+   "--color-light-red-100": "#fffefd",
+   "--color-light-red-200": "#fff0eb",
+   "--color-light-red-300": "#ffe3da",
+   "--color-light-red-400": "#ffb7a2",
+   "--color-light-red-500": "#fb5d35",
+   "--color-light-red-600": "#d23400",
+   "--color-light-red-700": "#b40400",
+   "--color-light-red-800": "#830000",
+   "--color-light-red-900": "#470000",
+   "--color-light-red-1000": "#2e0000",
+   "--color-light-orange-100": "#fffefd",
+   "--color-light-orange-200": "#fff0de",
+   "--color-light-orange-300": "#ffe5c6",
+   "--color-light-orange-400": "#fb6",
+   "--color-light-orange-500": "#d47d00",
+   "--color-light-orange-600": "#ae5900",
+   "--color-light-orange-700": "#934000",
+   "--color-light-orange-800": "#742100",
+   "--color-light-orange-900": "#470000",
+   "--color-light-orange-1000": "#2e0000",
+   "--color-light-blue-100": "#fefeff",
+   "--color-light-blue-200": "#ebf4ff",
+   "--color-light-blue-300": "#d9eaff",
+   "--color-light-blue-400": "#a1cbff",
+   "--color-light-blue-500": "#3b92ff",
+   "--color-light-blue-600": "#006ddd",
+   "--color-light-blue-700": "#0052c1",
+   "--color-light-blue-800": "#0032a0",
+   "--color-light-blue-900": "#000078",
+   "--color-light-blue-1000": "#0e004b",
+   "--color-light-background": "#fff",
+   "--color-dark-background-100": "#010101",
+   "--color-dark-background-200": "#111",
+   "--color-dark-background-300": "#1a1a1a",
+   "--color-dark-background-400": "#343334",
+   "--color-dark-background-500": "#5b5b5b",
+   "--color-dark-background-600": "#7b7b7b",
+   "--color-dark-background-700": "#959596",
+   "--color-dark-background-800": "#b9b9b9",
+   "--color-dark-background-900": "#e4e3e4",
+   "--color-dark-background-1000": "#f2f2f2",
+   "--color-dark-black-100": "#010102",
+   "--color-dark-black-200": "#131119",
+   "--color-dark-black-300": "#1c1a22",
+   "--color-dark-black-400": "#34323b",
+   "--color-dark-black-500": "#5c5b62",
+   "--color-dark-black-600": "#7c7a81",
+   "--color-dark-black-700": "#96959a",
+   "--color-dark-black-800": "#b9b8bc",
+   "--color-dark-black-900": "#e4e3e5",
+   "--color-dark-black-1000": "#f2f2f2",
+   "--color-dark-red-100": "#0b0000",
+   "--color-dark-red-200": "#2d0000",
+   "--color-dark-red-300": "#410000",
+   "--color-dark-red-400": "#6f0000",
+   "--color-dark-red-500": "#b90f00",
+   "--color-dark-red-600": "#e04215",
+   "--color-dark-red-700": "#ff623a",
+   "--color-dark-red-800": "#ffa187",
+   "--color-dark-red-900": "#ffdcd2",
+   "--color-dark-red-1000": "#ffeee9",
+   "--color-dark-orange-100": "#000",
+   "--color-dark-orange-200": "#2d0000",
+   "--color-dark-orange-300": "#410000",
+   "--color-dark-orange-400": "#681300",
+   "--color-dark-orange-500": "#974300",
+   "--color-dark-orange-600": "#bb6500",
+   "--color-dark-orange-700": "#d98100",
+   "--color-dark-orange-800": "#ffa51d",
+   "--color-dark-orange-900": "#ffdeb8",
+   "--color-dark-orange-1000": "#fff0dd",
+   "--color-dark-blue-100": "#000",
+   "--color-dark-blue-200": "#0f0046",
+   "--color-dark-blue-300": "#00006b",
+   "--color-dark-blue-400": "#002492",
+   "--color-dark-blue-500": "#0056c4",
+   "--color-dark-blue-600": "#1579eb",
+   "--color-dark-blue-700": "#4396ff",
+   "--color-dark-blue-800": "#88bcff",
+   "--color-dark-blue-900": "#d1e6ff",
+   "--color-dark-blue-1000": "#eaf3ff",
+   "--color-dark-background": "#000",
+   "--font-family-sans": "Bricolage Grotesque, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif",
+   "--font-family-display": "BioRhyme, Space Grotesk, sans-serif",
+   "--font-family-mono": "Space Mono, SF Mono, Monaco, Courier New, monospace",
+   "--font-family-bricolage": "Bricolage Grotesque, Space Grotesk, sans-serif",
+   "--font-size-2xs": ".7861875rem",
+   "--font-size-xs": ".8866875rem",
+   "--font-size-base": "1rem",
+   "--font-size-sm": "1.1278125rem",
+   "--font-size-md": "1.1278125rem",
+   "--font-size-lg": "1.618rem",
+   "--font-size-xl": "1.618rem",
+   "--font-size-2xl": "2.3211875rem",
+   "--font-size-3xl": "2.9525625rem",
+   "--font-size-4xl": "3.33rem",
+   "--font-weight-thin": "300",
+   "--font-weight-normal": "400",
+   "--font-weight-medium": "500",
+   "--font-weight-semibold": "600",
+   "--font-weight-bold": "700",
+   "--font-weight-extra-bold": "800",
+   "--line-height-vw": "5vw",
+   "--line-height-min": "1",
+   "--line-height-max": "1.5",
+   "--line-height-factor": "clamp(var(--line-height-max), var(--line-height-max) + var(--line-height-vw), var(--line-height-min))",
+   "--line-height-tight": "1",
+   "--line-height-medium": "1.3333",
+   "--line-height-base": "1.5",
+   "--size-0": "0",
+   "--size-full": "100%",
+   "--size-2": ".125rem",
+   "--size-4": ".25rem",
+   "--size-8": ".5rem",
+   "--size-12": ".75rem",
+   "--size-16": "1rem",
+   "--size-24": "1.5rem",
+   "--size-32": "2rem",
+   "--size-40": "2.5rem",
+   "--size-48": "3rem",
+   "--size-64": "4rem",
+   "--size-80": "5rem",
+   "--size-96": "6rem",
+   "--size-128": "8rem",
+   "--size-160": "10rem",
+   "--radius-0": "0",
+   "--radius-full": "9999px",
+   "--radius-4": ".25rem",
+   "--radius-5": ".3125rem",
+   "--radius-6": ".375rem",
+   "--radius-8": ".5rem",
+   "--radius-12": ".75rem",
+   "--radius-13": ".8125rem",
+   "--radius-16": "1rem",
+   "--radius-24": "1.5rem",
+   "--width-thin": "1px",
+   "--width-medium": "2px",
+   "--width-thick": "4px",
+   "--shadow-none": "none",
+   "--shadow-xs": "0px 1px 2px color-mix(in srgb, var(--shadow-color) 10%, #0000)",
+   "--shadow-sm": "0px 1px 2px color-mix(in srgb, var(--shadow-color) 8%, #0000), 0px 2px 4px color-mix(in srgb, var(--shadow-color) 8%, #0000)",
+   "--shadow-md": "0px 1px 2px color-mix(in srgb, var(--shadow-color) 6%, #0000), 0px 2px 4px color-mix(in srgb, var(--shadow-color) 5%, #0000), 0px 4px 8px color-mix(in srgb, var(--shadow-color) 4%, #0000)",
+   "--shadow-lg": "0px 2px 4px color-mix(in srgb, var(--shadow-color) 5%, #0000), 0px 4px 8px color-mix(in srgb, var(--shadow-color) 6%, #0000), 0px 8px 16px color-mix(in srgb, var(--shadow-color) 8%, #0000), 0px 16px 32px color-mix(in srgb, var(--shadow-color) 10%, #0000)",
+   "--shadow-xl": "0px 2px 4px color-mix(in srgb, var(--shadow-color) 4%, #0000), 0px 4px 8px color-mix(in srgb, var(--shadow-color) 5%, #0000), 0px 8px 16px color-mix(in srgb, var(--shadow-color) 7%, #0000), 0px 20px 32px color-mix(in srgb, var(--shadow-color) 9%, #0000), 0px 28px 64px color-mix(in srgb, var(--shadow-color) 11%, #0000)",
+   "--shadow-2xl": "0px 1px 2px color-mix(in srgb, var(--shadow-color) 3%, #0000), 0px 2px 4px color-mix(in srgb, var(--shadow-color) 5%, #0000), 0px 4px 8px color-mix(in srgb, var(--shadow-color) 7%, #0000), 0px 10px 16px color-mix(in srgb, var(--shadow-color) 9%, #0000), 0px 18px 32px color-mix(in srgb, var(--shadow-color) 11%, #0000), 0px 30px 64px color-mix(in srgb, var(--shadow-color) 13%, #0000)",
+   "--shadow-3xl": "0px 1px 1px color-mix(in srgb, var(--shadow-color) 2%, #0000), 0px 2px 2px color-mix(in srgb, var(--shadow-color) 4%, #0000), 0px 4px 4px color-mix(in srgb, var(--shadow-color) 6%, #0000), 0px 6px 8px color-mix(in srgb, var(--shadow-color) 8%, #0000), 0px 10px 16px color-mix(in srgb, var(--shadow-color) 10%, #0000), 0px 18px 32px color-mix(in srgb, var(--shadow-color) 12%, #0000), 0px 32px 64px color-mix(in srgb, var(--shadow-color) 14%, #0000)",
+   "--shadow-soft": "color-mix(in srgb, var(--shadow-color) .4%, #0000) 0px .5px .5px, color-mix(in srgb, var(--shadow-color) .8%, #0000) 0px 1px 1px, color-mix(in srgb, var(--shadow-color) 1.6%, #0000) 0px 2px 2px, color-mix(in srgb, var(--shadow-color) 3%, #0000) 0px 4px 4px, color-mix(in srgb, var(--shadow-color) 6%, #0000) 0px 8px 8px, color-mix(in srgb, var(--shadow-color) 12%, #0000) 0px 16px 16px, color-mix(in srgb, var(--shadow-color) 20%, #0000) 0px 32px 32px",
+   "--duration-instant": "80ms",
+   "--duration-fast": ".12s",
+   "--duration-base": ".24s",
+   "--duration-moderate": ".36s",
+   "--duration-slow": ".48s",
+   "--duration-slower": ".64s",
+   "--duration-blues": ".8s",
+   "--easing-linear": "linear",
+   "--easing-ease": "ease",
+   "--easing-ease-in": "ease-in",
+   "--easing-ease-out": "ease-out",
+   "--easing-ease-in-out": "ease-in-out",
+   "--easing-smooth": "cubic-bezier(.4, 0, .2, 1)",
+   "--easing-emphasized": "cubic-bezier(.87, 0, .13, 1)",
+   "--easing-elastic": "cubic-bezier(.68, -.55, .265, 1.55)",
+   "--easing-enter": "cubic-bezier(.2, -.1, .1, 1.075)",
+   "--easing-exit": "cubic-bezier(.4, 0, 1, 1)",
+   "--easing-spring": "cubic-bezier(.34, 1.56, .64, 1)",
+   "--easing-snappy": "cubic-bezier(.65, 0, .35, 1)",
+   "--transition-fast": ".15s cubic-bezier(.4, 0, .2, 1)",
+   "--transition-base": ".25s cubic-bezier(.4, 0, .2, 1)",
+   "--transition-moderate": ".35s cubic-bezier(.87, 0, .13, 1)",
+   "--transition-slow": ".5s cubic-bezier(.87, 0, .13, 1)",
+   "--transition-emphasized": ".4s cubic-bezier(.87, 0, .13, 1)",
+   "--transition-exit": ".25s cubic-bezier(.4, 0, 1, 1)",
+   "--transition-enter": ".3s cubic-bezier(0, 0, .2, 1)",
+   "--max-width-sm": "640px",
+   "--max-width-md": "768px",
+   "--max-width-lg": "1024px",
+   "--max-width-xl": "1280px",
+   "--z-index-dropdown": "1000",
+   "--z-index-sticky": "1020",
+   "--z-index-fixed": "1030",
+   "--z-index-modal-backdrop": "1040",
+   "--z-index-modal": "1050",
+   "--z-index-popover": "1060",
+   "--z-index-tooltip": "1070",
+   "--opacity-disabled": ".5",
+   "--opacity-hover": ".8",
+   "--card-padding": "var(--size-48)",
+   "--card-padding-sm": "var(--size-24)",
+   "--card-radius": "var(--radius-16)",
+   "--card-shadow": "var(--shadow-md)",
+   "--card-shadow-hover": "var(--shadow-lg)",
+   "--button-padding-x": "var(--size-32)",
+   "--button-padding-y": "var(--size-16)",
+   "--button-padding-x-sm": "var(--size-24)",
+   "--button-padding-y-sm": "var(--size-12)",
+   "--button-radius": "var(--radius-8)",
+   "--button-shadow": "var(--shadow-sm)",
+   "--button-shadow-hover": "var(--shadow-md)",
+   "--badge-padding-x": "var(--size-12)",
+   "--badge-padding-y": "var(--size-4)",
+   "--badge-radius": "var(--radius-full)",
+   "--badge-shadow": "var(--shadow-xs)",
+   "--modal-shadow": "var(--shadow-2xl)",
+   "--modal-backdrop": "color-mix(in srgb, var(--shadow-color) 40%, #0000)",
+   "--dropdown-shadow": "var(--shadow-xl)",
+   "--dropdown-radius": "var(--radius-8)",
+   "--tooltip-shadow": "var(--shadow-lg)",
+   "--tooltip-radius": "var(--radius-5)",
+   "--content-prose": "40rem",
+   "--content-form": "30rem",
+   "--content-article": "48rem",
+   "--content-wide": "64rem"
+  },
+  "textColors": [
+   [
+    "rgb(68, 67, 68)",
+    113
+   ],
+   [
+    "rgb(0, 109, 221)",
+    10
+   ],
+   [
+    "rgb(0, 82, 193)",
+    10
+   ],
+   [
+    "rgb(146, 146, 146)",
+    8
+   ],
+   [
+    "rgb(31, 31, 31)",
+    7
+   ],
+   [
+    "rgb(31, 30, 38)",
+    3
+   ],
+   [
+    "oklch(1 0 0)",
+    3
+   ],
+   [
+    "rgb(88, 88, 88)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "",
+    10
+   ],
+   [
+    "rgb(239, 239, 239)",
+    4
+   ],
+   [
+    "rgb(63, 61, 69)",
+    3
+   ],
+   [
+    "rgb(18, 17, 24)",
+    3
+   ],
+   [
+    "rgb(254, 254, 254)",
+    3
+   ],
+   [
+    "rgb(0, 109, 221)",
+    2
+   ],
+   [
+    "color(srgb 1 1 1 / 0.35)",
+    1
+   ],
+   [
+    "oklch(0.997019 0.0000495596 none / 0.6)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Bricolage Grotesque 400",
+    105
+   ],
+   [
+    "BioRhyme 400",
+    16
+   ],
+   [
+    "Bricolage Grotesque 500",
+    10
+   ],
+   [
+    "Bricolage Grotesque 800",
+    10
+   ],
+   [
+    "Space Mono 450",
+    8
+   ],
+   [
+    "Bricolage Grotesque 600",
+    7
+   ],
+   [
+    "BioRhyme 800",
+    3
+   ],
+   [
+    "Bricolage Grotesque 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    72
+   ],
+   [
+    "18.045px",
+    62
+   ],
+   [
+    "14.187px",
+    8
+   ],
+   [
+    "47.241px",
+    6
+   ],
+   [
+    "37.139px",
+    6
+   ],
+   [
+    "25.888px",
+    4
+   ],
+   [
+    "40px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    17
+   ],
+   [
+    "4px",
+    15
+   ],
+   [
+    "",
+    10
+   ],
+   [
+    "16px",
+    6
+   ],
+   [
+    "24px",
+    4
+   ],
+   [
+    "3px 0px 0px 3px",
+    4
+   ],
+   [
+    "0px 3px 3px 0px",
+    4
+   ],
+   [
+    "32px",
+    4
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    10
+   ],
+   [
+    "color(srgb 0.0588235 0.0509804 0.0862745 / 0.08) 0px 1px 2px 0px, color(srgb 0.0588235 0.0509804 0.0862745 / 0.08) 0px 2px 4px 0px",
+    6
+   ],
+   [
+    "rgb(254, 186, 83) 0px 0px 0px 1px inset",
+    5
+   ],
+   [
+    "color(srgb 0.0588235 0.0509804 0.0862745 / 0.00400001) 0px 0.5px 0.5px 0px, color(srgb 0.0588235 0.0509804 0.0862745 / 0.00800002) 0px 1px 1px 0px, color(srgb 0.0588235 0.0509804 0.0862745 / 0.016) 0px 2px 2px 0px, color(srgb 0.0588235 0.0509804 0.0862745 / 0.03) 0px 4px 4px 0px, color(srgb 0.0588235 0.0509804 0.0862745 / 0.06) 0px 8px 8px 0px, color(srgb 0.0588235 0.0509804 0.0862745 / 0.12) 0px 16px 16px 0px, color(srgb 0.0588235 0.0509804 0.0862745 / 0.2) 0px 32px 32px 0px",
+    1
+   ],
+   [
+    "color(srgb 0.960784 0.956863 0.960784 / 0.18) 0px 0px 0px 1px inset, color(srgb 0.0588235 0.0509804 0.0862745 / 0.06) 0px 1px 2px 0px, color(srgb 0.0588235 0.0509804 0.0862745 / 0.05) 0px 2px 4px 0px, color(srgb 0.0588235 0.0509804 0.0862745 / 0.04) 0px 4px 8px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/"
+  ]
+ },
+ "meta": {
+  "title": "Color Scales I/O — Accessible Color Scales for Figma",
+  "lang": "en",
+  "description": "Color Scales I/O is a free Figma plugin powered by Adobe Leonardo to generate WCAG and APCA-ready color scales and export them as variables or design tokens.",
+  "h1": [
+   "Meet Color Scales I/O:\nAccessible color scales in seconds, not hours. All in Figma."
+  ],
+  "nav": [
+   "Features",
+   "Pricing",
+   "Install",
+   "Try for free",
+   "Open plugin in Figma",
+   "info@colorscales.io"
+  ]
+ },
+ "fontsLoaded": [
+  "BioRhyme 200 800",
+  "Bricolage Grotesque 200 800",
+  "Space Mono 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 8,
+  "libs": []
+ },
+ "pageHeight": 9047,
+ "mobilePageHeight": 12128,
+ "mobileOverflowX": false
+}

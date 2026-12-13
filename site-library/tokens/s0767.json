@@ -1,0 +1,374 @@
+{
+ "id": "s0767",
+ "url": "https://oddritualgolf.com",
+ "capturedAt": "2026-12-11T05:43:55.242Z",
+ "finalUrl": "https://oddritualgolf.com/",
+ "tokens": {
+  "title": "Odd Ritual • A Modern Expression of Heritage – oddritual",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {
+   "--_theme---background": "var(--swatch--light)",
+   "--_text-style---font-family": "var(--_typography---font--primary-family)",
+   "--_theme---text": "var(--swatch--dark)",
+   "--_text-style---font-size": "var(--_typography---font-size--text-main)",
+   "--_text-style---line-height": "var(--_typography---line-height--1)",
+   "--_text-style---font-weight": "var(--_typography---font--primary-regular)",
+   "--_text-style---letter-spacing": "var(--_typography---letter-spacing--0em)",
+   "--_text-style---secondary-family": "var(--_typography---font--secondary-family)",
+   "--size--8rem": "clamp(3.125rem, 3.661310259579728rem + 4.8207663782447465vw, 8rem)",
+   "--size--2-625rem": "clamp(1.75rem, 1.5rem + 1.25vw, 2.625rem)",
+   "--swatch--light-faded": "#818181",
+   "--swatch--light": "white",
+   "--size--2rem": "clamp(1.75rem, 1.6785714285714286rem + 0.35714285714285715vw, 2rem)",
+   "--size--1-125rem": "1.125rem",
+   "--_typography---font--primary-bold": "600",
+   "--_text-style---margin-top": "var(--_spacing---space--4)",
+   "--_text-style---margin-bottom": "var(--_spacing---space--4)",
+   "--_spacing---space--6": "var(--size--2rem)",
+   "--size--0-5rem": ".5rem",
+   "--size--1rem": "1rem",
+   "--_spacing---space--2": "var(--size--0-5rem)",
+   "--_spacing---space--1": "var(--size--0-25rem)",
+   "--_spacing---space--4": "var(--size--1rem)",
+   "--_spacing---space--7": "var(--size--3rem)",
+   "--container--main": "calc(var(--site--max-width) - var(--site--margin) * 2)",
+   "--container--small": "calc(var(--column-width--plus-gutter) * (var(--site--column-count) - 4) - var(--site--gutter))",
+   "--container--full": "calc(var(--site--max-width) - var(--site--margin))",
+   "--_spacing---content-space--button-margin": "var(--_spacing---space--6)",
+   "--_spacing---content-space--button-group-gap": "var(--_spacing---space--2)",
+   "--site--gutter": "clamp(0.625rem, 0.625rem + 0vw, 0.625rem)",
+   "--size--0rem": "0rem",
+   "--_spacing---space--3": "var(--size--0-75rem)",
+   "--_spacing---space--5": "var(--size--1-5rem)",
+   "--_spacing---space--8": "var(--size--4rem)",
+   "--_typography---font--primary-family": "Ppneuemontrealvariable, Arial, sans-serif",
+   "--_typography---font--primary-regular": "400",
+   "--_typography---font--primary-medium": "500",
+   "--column-width--2": "calc(var(--column-width--plus-gutter) * 2 - var(--site--gutter))",
+   "--column-width--3": "calc(var(--column-width--plus-gutter) * 3 - var(--site--gutter))",
+   "--column-width--4": "calc(var(--column-width--plus-gutter) * 4 - var(--site--gutter))",
+   "--radius--small": ".5rem",
+   "--radius--main": "1rem",
+   "--radius--round": "100vw",
+   "--border-width--main": ".094rem",
+   "--_theme---border": "var(--swatch--dark-faded)",
+   "--size--0-75rem": ".75rem",
+   "--_typography---line-height--1": "1",
+   "--swatch--transparent": "transparent",
+   "--size--1-5rem": "1.5rem",
+   "--swatch--brand": "#050fff",
+   "--size--3rem": "clamp(2.625rem, 2.517857142857143rem + 0.5357142857142857vw, 3rem)",
+   "--_button-style---border": "var(--_theme---button-primary--border)",
+   "--_button-style---background": "var(--_theme---button-primary--background)",
+   "--_button-style---text": "var(--_theme---button-primary--text)",
+   "--_button-style---border-hover": "var(--_theme---button-primary--border-hover)",
+   "--_button-style---background-hover": "var(--_theme---button-primary--background-hover)",
+   "--_button-style---text-hover": "var(--_theme---button-primary--text-hover)",
+   "--_theme---button-secondary--text-hover": "var(--swatch--light)",
+   "--_spacing---section-space--small": "var(--size--5rem)",
+   "--_spacing---content-space--eyebrow-margin": "var(--_spacing---space--5)",
+   "--site--margin": "clamp(1rem, 0.9285714285714286rem + 0.35714285714285715vw, 1.25rem)",
+   "--size--0-125rem": ".125rem",
+   "--_spacing---section-space--none": "var(--size--0rem)",
+   "--_spacing---section-space--main": "var(--size--7rem)",
+   "--_spacing---section-space--large": "var(--size--10rem)",
+   "--swatch--dark": "black",
+   "--size--9rem": "9rem",
+   "--size--1-25rem": "1.25rem",
+   "--size--7rem": "7rem",
+   "--size--0-25rem": ".25rem",
+   "--_typography---font--secondary-family": "\"Instrument Serif\", sans-serif",
+   "--size--0-875rem": ".875rem",
+   "--column-width--1": "calc((var(--container--main) - var(--site--gutter-total)) / var(--site--column-count))",
+   "--size--15rem": "clamp(12.5rem, 11.785714285714286rem + 3.571428571428571vw, 15rem)",
+   "--size--6rem": "clamp(5rem, 4.714285714285714rem + 1.4285714285714286vw, 6rem)",
+   "--size--10rem": "clamp(8.75rem, 8.392857142857142rem + 1.7857142857142856vw, 10rem)",
+   "--column-width--6": "calc(var(--column-width--plus-gutter) * 6 - var(--site--gutter))",
+   "--size--5-5rem": "5.5rem",
+   "--column-width--8": "calc(var(--column-width--plus-gutter) * 8 - var(--site--gutter))",
+   "--size--2-5rem": "2.5rem",
+   "--size--3-5rem": "clamp(3rem, 2.857142857142857rem + 0.7142857142857143vw, 3.5rem)",
+   "--_typography---font-size--h5": "var(--size--1-5rem)",
+   "--swatch--light-grey": "#f4f4f4",
+   "--size--0-375rem": ".375rem",
+   "--size--6-5rem": "clamp(6rem, 5.857142857142857rem + 0.7142857142857143vw, 6.5rem)",
+   "--size--4-5rem": "clamp(4rem, 3.857142857142857rem + 0.7142857142857143vw, 4.5rem)",
+   "--size--28rem": "clamp(12.5rem, 8.071428571428571rem + 22.142857142857142vw, 28rem)",
+   "--column-width--12": "calc(var(--column-width--plus-gutter) * 12 - var(--site--gutter))",
+   "--size--4rem": "clamp(3.5rem, 3.357142857142857rem + 0.7142857142857143vw, 4rem)",
+   "--size--12rem": "12rem",
+   "--column-width--5": "calc(var(--column-width--plus-gutter) * 5 - var(--site--gutter))",
+   "--column-width--7": "calc(var(--column-width--plus-gutter) * 7 - var(--site--gutter))",
+   "--size--16rem": "16rem",
+   "--column-width--11": "calc(var(--column-width--plus-gutter) * 11 - var(--site--gutter))",
+   "--size--5rem": "clamp(4.5rem, 4.357142857142857rem + 0.7142857142857143vw, 5rem)",
+   "--size--9-5rem": "9.5rem",
+   "--column-margin--2": "calc(var(--column-width--plus-gutter) * 2)",
+   "--size--1-375rem": "clamp(1.125rem, 1.0535714285714286rem + 0.35714285714285715vw, 1.375rem)",
+   "--column-margin--3": "calc(var(--column-width--plus-gutter) * 3)",
+   "--column-margin--4": "calc(var(--column-width--plus-gutter) * 4)",
+   "--_typography---font-size--h6": "var(--size--1rem)",
+   "--column-margin--6": "calc(var(--column-width--plus-gutter) * 6)",
+   "--_text-style---text-transform": "var(--_typography---text-transform--none)",
+   "--_text-style---trim-top": "var(--_typography---font--primary-trim-top)",
+   "--_text-style---trim-bottom": "var(--_typography---font--primary-trim-bottom)",
+   "--_alignment---flex": "var(--align--flex-start)",
+   "--_alignment---text": "var(--align--text-left)",
+   "--_text-style---secondary-trim-top": "var(--_typography---font--secondary-trim-top)",
+   "--_text-style---secondary-trim-bottom": "var(--_typography---font--secondary-trim-bottom)",
+   "--site--width": "150rem",
+   "--site--column-count": "12",
+   "--focus--width": ".125rem",
+   "--focus--offset-inner": "-.125rem",
+   "--focus--offset-outer": ".1875rem",
+   "--swatch--dark-faded": "#020202",
+   "--swatch--dark-faded-1": "#0202021a",
+   "--swatch--dark-faded-2": "#02020233",
+   "--swatch--dark-faded-3": "#0202024d",
+   "--swatch--dark-faded-4": "#02020266",
+   "--swatch--dark-faded-8": "#020202cc",
+   "--swatch--brand-text": "var(--swatch--dark)",
+   "--swatch--faded-text": "#ccc",
+   "--_theme---button-primary--background": "var(--swatch--brand)",
+   "--_theme---button-primary--border": "var(--swatch--brand)",
+   "--_theme---button-primary--text": "var(--swatch--brand-text)",
+   "--_theme---button-primary--background-hover": "var(--swatch--dark)",
+   "--_theme---button-primary--border-hover": "var(--swatch--dark)",
+   "--_theme---button-primary--text-hover": "var(--swatch--light)",
+   "--_theme---button-secondary--background": "var(--swatch--transparent)",
+   "--_theme---button-secondary--border": "var(--swatch--dark-faded)",
+   "--_theme---button-secondary--text": "var(--swatch--dark)",
+   "--_theme---button-secondary--background-hover": "var(--swatch--dark)",
+   "--_theme---button-secondary--border-hover": "var(--swatch--dark)",
+   "--size--7-5rem": "clamp(5rem, 4.285714285714286rem + 3.571428571428571vw, 7.5rem)",
+   "--size--8-5rem": "8.5rem",
+   "--size--11rem": "11rem",
+   "--size--13rem": "13rem",
+   "--size--14rem": "14rem",
+   "--size--24rem": "clamp(17.5rem, 15.642857142857142rem + 9.285714285714286vw, 24rem)",
+   "--_typography---font--primary-trim-top": ".37em",
+   "--_typography---font--primary-trim-bottom": ".38em",
+   "--_typography---font--secondary-trim-top": ".55em",
+   "--_typography---font--secondary-trim-bottom": ".31em",
+   "--_typography---letter-spacing--0-03em": "-.03em",
+   "--_typography---letter-spacing--0em": "0em",
+   "--_typography---line-height--1-1": "1.1",
+   "--_typography---line-height--1-3": "1.3",
+   "--_typography---line-height--1-5": "1.5",
+   "--_typography---font-size--text-small": ".875rem",
+   "--_typography---font-size--text-main": "var(--size--1rem)",
+   "--_typography---font-size--text-large": "var(--size--1-25rem)",
+   "--_typography---font-size--h4": "var(--size--1-375rem)",
+   "--_typography---font-size--h3": "var(--size--2-625rem)",
+   "--_typography---font-size--h2": "var(--size--2-625rem)",
+   "--_typography---font-size--h1": "var(--size--2-625rem)",
+   "--_typography---font-size--display": "var(--size--7rem)",
+   "--column-width--9": "calc(var(--column-width--plus-gutter) * 9 - var(--site--gutter))",
+   "--column-width--10": "calc(var(--column-width--plus-gutter) * 10 - var(--site--gutter))",
+   "--column-margin--0": "0px",
+   "--column-margin--1": "calc(var(--column-width--plus-gutter) * 1)",
+   "--column-margin--5": "calc(var(--column-width--plus-gutter) * 5)",
+   "--column-margin--7": "calc(var(--column-width--plus-gutter) * 7)",
+   "--column-margin--8": "calc(var(--column-width--plus-gutter) * 8)",
+   "--column-margin--9": "calc(var(--column-width--plus-gutter) * 9)",
+   "--column-margin--10": "calc(var(--column-width--plus-gutter) * 10)",
+   "--column-margin--11": "calc(var(--column-width--plus-gutter) * 11)",
+   "--column-margin--12": "calc(var(--column-width--plus-gutter) * 12)",
+   "--align--flex-start": "flex-start",
+   "--align--flex-center": "center",
+   "--align--flex-end": "flex-end",
+   "--align--text-left": "left",
+   "--align--text-center": "center",
+   "--align--text-right": "right",
+   "--_typography---text-transform--none": "none",
+   "--_typography---text-transform--uppercase": "uppercase",
+   "--_typography---text-transform--capitalize": "0px",
+   "--_typography---text-transform--lowercase": "lowercase",
+   "--kl-reviews-color-light-gray": "#e9e9eb",
+   "--site--max-width": "min(var(--site--width), 100vw)",
+   "--site--gutter-total": "calc(var(--site--gutter) * (var(--site--column-count) - 1))",
+   "--column-width--plus-gutter": "calc(var(--column-width--1) + var(--site--gutter))",
+   "--breakout-start": "[full-start] minmax(0, 1fr) [content-start]",
+   "--breakout-end": "[content-end] minmax(0, 1fr) [full-end]",
+   "--grid-breakout-single": "var(--breakout-start) minmax(0, var(--container--main)) var(--breakout-end)",
+   "--grid-breakout": "var(--breakout-start) repeat(var(--site--column-count), minmax(0, var(--column-width--1))) var(--breakout-end)",
+   "--grid-main": "repeat(var(--site--column-count), minmax(0, 1fr))",
+   "--grid-1": "repeat(1, minmax(0, 1fr))",
+   "--grid-2": "repeat(2, minmax(0, 1fr))",
+   "--grid-3": "repeat(3, minmax(0, 1fr))",
+   "--grid-4": "repeat(4, minmax(0, 1fr))",
+   "--grid-5": "repeat(5, minmax(0, 1fr))",
+   "--grid-6": "repeat(6, minmax(0, 1fr))",
+   "--grid-7": "repeat(7, minmax(0, 1fr))",
+   "--grid-8": "repeat(8, minmax(0, 1fr))",
+   "--grid-9": "repeat(9, minmax(0, 1fr))",
+   "--grid-10": "repeat(10, minmax(0, 1fr))",
+   "--grid-11": "repeat(11, minmax(0, 1fr))",
+   "--grid-12": "repeat(12, minmax(0, 1fr))",
+   "--_typography---text-transform--captialize": "capitalize",
+   "--size--2625rem": "clamp(1rem, 1.1785714285714286rem + 1.607142857142857vw, 2.625rem)"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    213
+   ],
+   [
+    "rgb(129, 129, 129)",
+    63
+   ],
+   [
+    "rgb(255, 255, 255)",
+    54
+   ],
+   [
+    "rgb(5, 15, 255)",
+    42
+   ],
+   [
+    "rgb(104, 96, 96)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    93
+   ],
+   [
+    "rgb(244, 244, 244)",
+    85
+   ],
+   [
+    "rgb(5, 15, 255)",
+    24
+   ],
+   [
+    "rgb(0, 0, 0)",
+    20
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    10
+   ],
+   [
+    "rgba(0, 0, 0, 0.2)",
+    3
+   ],
+   [
+    "rgba(19, 19, 19, 0.4)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Ppneuemontrealvariable 600",
+    345
+   ],
+   [
+    "Instrument Serif 400",
+    12
+   ],
+   [
+    "Ppneuemontrealvariable 400",
+    10
+   ],
+   [
+    "PP 700",
+    6
+   ],
+   [
+    "Ppneuemontrealvariable 500",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    350
+   ],
+   [
+    "42px",
+    11
+   ],
+   [
+    "16px",
+    7
+   ],
+   [
+    "12px",
+    2
+   ],
+   [
+    "22px",
+    2
+   ],
+   [
+    "32px",
+    1
+   ],
+   [
+    "18px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    80
+   ],
+   [
+    "4px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css?family=Instrument+Serif:regular,italic"
+  ]
+ },
+ "meta": {
+  "title": "Odd Ritual • A Modern Expression of Heritage – oddritual",
+  "lang": "en",
+  "description": "Informed by tradition, within the context of today’s culture, we want to help push the game of golf into new era of creativity. A brand for people who love the game but want to feel like themselves on the course. Less rigid, more real.",
+  "h1": [],
+  "nav": [
+   "Our Shop",
+   "Home",
+   "About us",
+   "Contact",
+   "close",
+   "Checkout",
+   "Shop now",
+   "Instagram",
+   "SHOP NOW",
+   "CART",
+   "close",
+   "Checkout",
+   "Shop now"
+  ]
+ },
+ "fontsLoaded": [
+  "Ppneuemontrealvariable 100 700",
+  "Instrument Serif 400 italic",
+  "Instrument Serif 400",
+  "PP 600"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": [
+   "gsap",
+   "lottie",
+   "Lenis",
+   "ScrollTrigger",
+   "barba"
+  ]
+ },
+ "pageHeight": 8481,
+ "mobilePageHeight": 8390,
+ "mobileOverflowX": false
+}

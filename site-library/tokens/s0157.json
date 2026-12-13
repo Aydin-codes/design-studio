@@ -1,0 +1,146 @@
+{
+ "id": "s0157",
+ "url": "https://joi.software",
+ "capturedAt": "2026-12-11T05:28:56.010Z",
+ "finalUrl": "https://joi.software/",
+ "tokens": {
+  "title": "Joi Planner",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    15
+   ],
+   [
+    "rgb(255, 255, 255)",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0.3)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    4
+   ],
+   [
+    "rgb(0, 0, 0)",
+    4
+   ],
+   [
+    "rgb(8, 111, 255)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.8)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.02)",
+    1
+   ],
+   [
+    "rgb(51, 136, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    ".SFNSDisplay-Semibold 599",
+    17
+   ],
+   [
+    "SF Pro Display Bold 400",
+    6
+   ]
+  ],
+  "fontSizes": [
+   [
+    "20px",
+    7
+   ],
+   [
+    "96px",
+    5
+   ],
+   [
+    "16px",
+    3
+   ],
+   [
+    "78px",
+    3
+   ],
+   [
+    "18px",
+    2
+   ],
+   [
+    "22px",
+    2
+   ],
+   [
+    "27px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "999px",
+    4
+   ],
+   [
+    "1px",
+    3
+   ],
+   [
+    "20px",
+    2
+   ],
+   [
+    "60px",
+    1
+   ],
+   [
+    "64px",
+    1
+   ],
+   [
+    "50px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.03) 0px 0px 0px 0px, rgba(0, 0, 0, 0.25) 0px 0px 0px 0px",
+    2
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.gstatic.com/"
+  ]
+ },
+ "meta": {
+  "title": "Joi Planner",
+  "lang": "en",
+  "description": "Minimalistic daily planner",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "SF Pro Display Bold normal",
+  "SF Pro Display Bold Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 4276,
+ "mobilePageHeight": 3271,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,144 @@
+{
+ "id": "s0700",
+ "url": "http://boundarybreaks.com",
+ "capturedAt": "2026-12-11T05:42:22.566Z",
+ "finalUrl": "https://boundarybreaks.com/",
+ "tokens": {
+  "title": "Boundary Breaks Wine",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    110
+   ],
+   [
+    "rgb(255, 255, 255)",
+    15
+   ]
+  ],
+  "backgrounds": [
+   [
+    "",
+    7
+   ],
+   [
+    "rgb(40, 40, 40)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "gt-walsheim-web 400",
+    100
+   ],
+   [
+    "gt-walsheim-web 500",
+    16
+   ],
+   [
+    "nsw-web 400",
+    9
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    76
+   ],
+   [
+    "16px",
+    17
+   ],
+   [
+    "18.9px",
+    8
+   ],
+   [
+    "17px",
+    6
+   ],
+   [
+    "22px",
+    5
+   ],
+   [
+    "512.64px",
+    3
+   ],
+   [
+    "20px",
+    2
+   ],
+   [
+    "315.36px",
+    2
+   ],
+   [
+    "308.16px",
+    2
+   ],
+   [
+    "501.12px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    7
+   ],
+   [
+    "50%",
+    6
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    7
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Boundary Breaks Wine",
+  "lang": "en",
+  "description": "\n\t\t\t\n\t\t\t\tWe focus on producing the finest Rieslings and Cab Franc in the Finger Lakes. Our tasting room is open seven days per week from 11 AM to 5 PM.\n\t\t\t\n\t\t",
+  "h1": [
+   "SENECA\nLAkE",
+   "RIESLING &\nCABERNET FRANC",
+   "wITHOUT PEOPLE"
+  ],
+  "nav": [
+   "Boundary Breaks",
+   "Log In / Sign Up",
+   "Visit Us/Events",
+   "Buy Wine",
+   "Wine Sold Near You",
+   "Trade",
+   "About Us",
+   "Journal",
+   "Careers",
+   "FAQ",
+   "Contact",
+   "Join the mailing list",
+   "Home"
+  ]
+ },
+ "fontsLoaded": [
+  "gt-walsheim-web 500",
+  "gt-walsheim-web 400",
+  "gt-walsheim-web 400 italic",
+  "nsw-web 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 7,
+  "libs": []
+ },
+ "pageHeight": 14124,
+ "mobilePageHeight": 8787,
+ "mobileOverflowX": false
+}

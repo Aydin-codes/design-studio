@@ -1,0 +1,321 @@
+{
+ "id": "s0099",
+ "url": "https://vessa.design",
+ "capturedAt": "2026-12-11T05:27:31.037Z",
+ "finalUrl": "https://vessa.design/",
+ "tokens": {
+  "title": "Vessa · the only brand guidelines that move",
+  "body": "rgb(238, 240, 243)",
+  "cssVars": {
+   "--vessa-paper": "#eef0f3",
+   "--vessa-paper-2": "#e5e8ec",
+   "--vessa-surface": "#f5f6f8",
+   "--vessa-surface-bright": "#fcfdfe",
+   "--vessa-ink": "#101216",
+   "--vessa-ink-soft": "#3f434b",
+   "--vessa-ink-faint": "#626873",
+   "--vessa-hairline": "#d3d7de",
+   "--vessa-accent": "#1f2de6",
+   "--vessa-accent-ink": "#fff",
+   "--vessa-danger": "#b42318",
+   "--vessa-danger-on-dark": "#e96359",
+   "--vessa-success": "#15803d",
+   "--vessa-success-soft": "#e3f1e9",
+   "--vessa-font": "\"Switzer\", ui-sans-serif, system-ui, sans-serif",
+   "--m-border": "#a2a3a5",
+   "--m-dash-on": "9px",
+   "--m-dash-off": "6px",
+   "--m-dash-h": "repeating-linear-gradient(to right, var(--m-border) 0 var(--m-dash-on), transparent var(--m-dash-on) calc(var(--m-dash-on) + var(--m-dash-off)))",
+   "--m-dash-v": "repeating-linear-gradient(to bottom, var(--m-border) 0 var(--m-dash-on), transparent var(--m-dash-on) calc(var(--m-dash-on) + var(--m-dash-off)))",
+   "--vessa-well": "var(--vessa-surface-bright)",
+   "--vessa-field-border": "#b2b8c2",
+   "--vessa-ease-drift": "cubic-bezier(.3, .9, .1, 1)",
+   "--vessa-ease-expand": "var(--vessa-ease-drift)",
+   "--vessa-ease-collapse": "var(--vessa-ease-drift)",
+   "--vessa-ease-ui": "var(--vessa-ease-drift)",
+   "--vessa-ease-micro": "var(--vessa-ease-drift)",
+   "--vessa-ease-punch": "cubic-bezier(.7, 0, .16, 1)",
+   "--vessa-dur-micro": ".13s",
+   "--vessa-dur-ui": ".19s",
+   "--vessa-dur-expand": ".2s",
+   "--vessa-dur-collapse": ".16s",
+   "--vessa-dur-push-in": ".22s",
+   "--vessa-dur-push-out": ".17s",
+   "--vessa-gap-label": "8px",
+   "--vessa-gap-field": "16px",
+   "--vessa-gap-group": "24px",
+   "--vessa-gap-row": "8px",
+   "--vessa-field-gap": "var(--vessa-gap-field)",
+   "--vessa-row-gap": "var(--vessa-gap-row)",
+   "--vessa-row-pad": "12px",
+   "--vessa-text-title": "30px",
+   "--vessa-lh-title": "36px",
+   "--vessa-text-section": "24px",
+   "--vessa-lh-section": "32px",
+   "--vessa-text-module": "16px",
+   "--vessa-lh-module": "24px",
+   "--vessa-text-body": "14px",
+   "--vessa-lh-body": "21px",
+   "--vessa-text-detail": "13px",
+   "--vessa-lh-detail": "15.5px",
+   "--vessa-text-caption": "12px",
+   "--vessa-lh-caption": "16px",
+   "--vessa-weight-body": "400",
+   "--vessa-weight-medium": "500",
+   "--vessa-weight-semibold": "600",
+   "--vessa-ctrl-h": "36px",
+   "--vessa-ctrl-pad-x": "12px",
+   "--vessa-ctrl-radius": "8px",
+   "--vessa-ctrl-gap": "6px",
+   "--vessa-ctrl-h-lg": "40px",
+   "--vessa-ctrl-pad-x-lg": "16px",
+   "--vessa-ctrl-gap-lg": "8px",
+   "--vessa-ctrl-h-sm": "26px",
+   "--vessa-ctrl-pad-x-sm": "8px",
+   "--vessa-ctrl-radius-sm": "6px",
+   "--vessa-ctrl-gap-sm": "4px",
+   "--vessa-ctrl-h-xs": "20px",
+   "--vessa-ctrl-pad-x-xs": "6px",
+   "--vessa-ctrl-radius-xs": "4px",
+   "--vessa-radius-control": "8px",
+   "--vessa-radius-card": "8px",
+   "--vessa-radius-dialog": "12px",
+   "--vessa-radius-small": "6px",
+   "--vessa-radius-tiny": "4px",
+   "--vessa-mod-body-pad": "24px",
+   "--vessa-mod-strip-pad-x": "24px",
+   "--vessa-mod-strip-pad-y": "16px",
+   "--vessa-mod-card-pad": "16px",
+   "--vessa-mod-cell-pad": "12px",
+   "--vessa-mod-max": "1400px",
+   "--v-bg": "#f6f7f9",
+   "--v-surface": "#eef0f3",
+   "--v-surface-2": "#e5e8ec",
+   "--v-ink": "#101216",
+   "--v-ink-soft": "#3f434b",
+   "--v-ink-faint": "#626873",
+   "--v-hairline": "#d3d7de",
+   "--v-accent": "#1f2de6",
+   "--v-on-accent": "#fff",
+   "--v-stage-light": "#f6f7f9",
+   "--v-stage-dark": "#101216",
+   "--v-font-display": "\"Switzer\", ui-sans-serif, system-ui, sans-serif",
+   "--v-font-text": "\"Switzer\", ui-sans-serif, system-ui, sans-serif",
+   "--radius": ".5rem",
+   "--background": "var(--vessa-paper)",
+   "--foreground": "var(--vessa-ink)",
+   "--card": "var(--vessa-surface)",
+   "--card-foreground": "var(--vessa-ink)",
+   "--popover": "var(--vessa-surface)",
+   "--popover-foreground": "var(--vessa-ink)",
+   "--primary": "var(--vessa-accent)",
+   "--primary-foreground": "var(--vessa-accent-ink)",
+   "--secondary": "var(--vessa-paper-2)",
+   "--secondary-foreground": "var(--vessa-ink)",
+   "--muted": "var(--vessa-paper-2)",
+   "--muted-foreground": "var(--vessa-ink-faint)",
+   "--accent": "var(--vessa-paper-2)",
+   "--accent-foreground": "var(--vessa-ink)",
+   "--destructive": "var(--vessa-danger)",
+   "--destructive-foreground": "#fff",
+   "--border": "var(--vessa-hairline)",
+   "--input": "var(--vessa-field-border)",
+   "--ring": "var(--vessa-accent)"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    107
+   ],
+   [
+    "rgb(63, 67, 75)",
+    67
+   ],
+   [
+    "rgb(16, 18, 22)",
+    59
+   ],
+   [
+    "rgb(31, 45, 230)",
+    46
+   ],
+   [
+    "rgb(98, 104, 115)",
+    41
+   ],
+   [
+    "rgb(238, 240, 243)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(31, 45, 230)",
+    42
+   ],
+   [
+    "rgb(229, 232, 236)",
+    26
+   ],
+   [
+    "rgb(238, 240, 243)",
+    15
+   ],
+   [
+    "color(srgb 0.764392 0.775529 0.791216)",
+    11
+   ],
+   [
+    "rgb(245, 246, 248)",
+    8
+   ],
+   [
+    "rgb(252, 253, 254)",
+    5
+   ],
+   [
+    "oklab(0.454607 -0.0129127 -0.264535 / 0.1)",
+    2
+   ],
+   [
+    "rgb(16, 18, 22)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Switzer 500",
+    197
+   ],
+   [
+    "Switzer 400",
+    122
+   ],
+   [
+    "Switzer 600",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    208
+   ],
+   [
+    "13px",
+    28
+   ],
+   [
+    "15px",
+    17
+   ],
+   [
+    "28px",
+    9
+   ],
+   [
+    "12px",
+    8
+   ],
+   [
+    "13.44px",
+    6
+   ],
+   [
+    "19px",
+    5
+   ],
+   [
+    "56px",
+    4
+   ],
+   [
+    "32px",
+    4
+   ],
+   [
+    "12.48px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    38
+   ],
+   [
+    "999px",
+    16
+   ],
+   [
+    "3px",
+    16
+   ],
+   [
+    "24%",
+    12
+   ],
+   [
+    "10px",
+    9
+   ],
+   [
+    "5px",
+    9
+   ],
+   [
+    "4px",
+    7
+   ],
+   [
+    "12px",
+    5
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 1px 2px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://vessa.design/fonts/switzer/Switzer-Variable.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Vessa · the only brand guidelines that move",
+  "lang": "en",
+  "description": "Nobody opens the PDF. Vessa puts your brand guidelines at a link where colors copy when you click them and the motion plays in the page.",
+  "h1": [
+   "Animated brand guidelines your clients actually use."
+  ],
+  "nav": [
+   "Examples",
+   "How it works",
+   "Pricing",
+   "FAQ",
+   "Sign in",
+   "Gallery",
+   "See VANTA live",
+   "Changelog",
+   "Vessa vs Brandpad",
+   "Vessa vs Corebook",
+   "Vessa vs Standards",
+   "Vessa vs Visualbook",
+   "Documenting motion",
+   "Publishing"
+  ]
+ },
+ "fontsLoaded": [
+  "Switzer 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 6,
+  "video": 2,
+  "libs": []
+ },
+ "pageHeight": 11383,
+ "mobilePageHeight": 11799,
+ "mobileOverflowX": false
+}

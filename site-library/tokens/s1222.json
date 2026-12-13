@@ -1,0 +1,237 @@
+{
+ "id": "s1222",
+ "url": "https://two26.studio",
+ "capturedAt": "2026-12-11T05:54:51.753Z",
+ "finalUrl": "https://two26.studio/",
+ "tokens": {
+  "title": "Two26 Studio | Boutique Design Studio",
+  "body": "rgb(248, 238, 232)",
+  "cssVars": {
+   "--brand-secondary": "#f8eee8",
+   "--brand-black": "#000",
+   "--brand-white": "#fdf8f5",
+   "--font-secondary": "Neuemontreal, Arial, sans-serif",
+   "--brand-primary": "#ff5400",
+   "--font-primary": "Mdnichrometest, Arial, sans-serif",
+   "--brand-accent": "#f9e2e1",
+   "--font-primary-dark": "\"Mdnichrometest Dark\", Arial, sans-serif",
+   "--brand-purple": "#000",
+   "--size-unit": "16",
+   "--size-container-ideal": "1440",
+   "--size-container-min": "992px",
+   "--size-container-max": "1920px",
+   "--size-container": "clamp(var(--size-container-min), 100vw, var(--size-container-max))",
+   "--size-font": "calc(var(--size-container) / (var(--size-container-ideal) / var(--size-unit)))"
+  },
+  "textColors": [
+   [
+    "rgba(255, 84, 0, 0.45)",
+    157
+   ],
+   [
+    "rgb(253, 248, 245)",
+    95
+   ],
+   [
+    "rgb(255, 84, 0)",
+    54
+   ],
+   [
+    "rgb(51, 51, 51)",
+    20
+   ],
+   [
+    "rgb(0, 0, 0)",
+    18
+   ],
+   [
+    "rgb(249, 226, 225)",
+    9
+   ],
+   [
+    "rgb(248, 238, 232)",
+    8
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 84, 0)",
+    27
+   ],
+   [
+    "rgb(253, 248, 245)",
+    14
+   ],
+   [
+    "",
+    14
+   ],
+   [
+    "rgb(0, 0, 0)",
+    10
+   ],
+   [
+    "rgb(242, 227, 218)",
+    10
+   ],
+   [
+    "rgb(248, 238, 232)",
+    10
+   ],
+   [
+    "rgba(190, 32, 38, 0)",
+    6
+   ],
+   [
+    "rgb(255, 255, 255)",
+    5
+   ]
+  ],
+  "fonts": [
+   [
+    "Mdnichrometest Dark 400",
+    192
+   ],
+   [
+    "Neuemontreal 500",
+    134
+   ],
+   [
+    "Neuemontreal 400",
+    18
+   ],
+   [
+    "Mdnichrometest Dark 800",
+    8
+   ],
+   [
+    "Mdnichrometest Dark 500",
+    6
+   ],
+   [
+    "Mdnichrometest 700",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "80px",
+    170
+   ],
+   [
+    "18px",
+    113
+   ],
+   [
+    "24px",
+    16
+   ],
+   [
+    "16px",
+    14
+   ],
+   [
+    "68px",
+    13
+   ],
+   [
+    "14px",
+    9
+   ],
+   [
+    "11.9px",
+    7
+   ],
+   [
+    "54px",
+    5
+   ],
+   [
+    "12px",
+    4
+   ],
+   [
+    "100px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "100px",
+    43
+   ],
+   [
+    "12px",
+    18
+   ],
+   [
+    "16px",
+    18
+   ],
+   [
+    "",
+    14
+   ],
+   [
+    "80px 80px 80px 0px",
+    10
+   ],
+   [
+    "32px 32px 0px",
+    10
+   ],
+   [
+    "100%",
+    6
+   ],
+   [
+    "36px",
+    6
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    14
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Two26 Studio | Boutique Design Studio",
+  "lang": "en",
+  "description": "Two26 is a boutique design studio in Bucharest creating brands with strategy, personality and a healthy obsession for the details.",
+  "h1": [
+   "LOOKING\nSUSPICIOUSLY\nGOOD"
+  ],
+  "nav": [
+   "Work",
+   "About us",
+   "Let's Talk",
+   "Close",
+   "bogdan@two26.studio",
+   "diana@two26.studio",
+   "Linkedin",
+   "Instagram"
+  ]
+ },
+ "fontsLoaded": [
+  "Mdnichrometest 700",
+  "Mdnichrometest Dark 400",
+  "Neuemontreal 500",
+  "Neuemontreal 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 7,
+  "libs": [
+   "gsap",
+   "Lenis",
+   "ScrollTrigger"
+  ]
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

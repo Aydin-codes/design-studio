@@ -1,0 +1,103 @@
+{
+ "id": "s0833",
+ "url": "http://dice.berlin",
+ "capturedAt": "2026-12-11T05:45:37.989Z",
+ "finalUrl": "http://dice.berlin/",
+ "tokens": {
+  "title": "DICE Conference + Festival",
+  "body": "rgb(238, 235, 220)",
+  "cssVars": {
+   "--cream": "#EEEBDC",
+   "--mint": "#5DD4AC",
+   "--deep": "#3A9E7C",
+   "--ink": "#1F3D33"
+  },
+  "textColors": [
+   [
+    "rgb(31, 61, 51)",
+    87
+   ],
+   [
+    "rgb(238, 235, 220)",
+    3
+   ],
+   [
+    "rgb(58, 158, 124)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(93, 212, 172)",
+    10
+   ]
+  ],
+  "fonts": [
+   [
+    "Jost 500",
+    83
+   ],
+   [
+    "Jost 400",
+    9
+   ]
+  ],
+  "fontSizes": [
+   [
+    "20.8px",
+    82
+   ],
+   [
+    "32px",
+    3
+   ],
+   [
+    "28px",
+    2
+   ],
+   [
+    "16.8px",
+    2
+   ],
+   [
+    "13.6px",
+    1
+   ],
+   [
+    "16px",
+    1
+   ],
+   [
+    "14.4px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Jost:wght@400;500&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "DICE Conference + Festival",
+  "lang": "en",
+  "description": "DICE Conference + Festival, Berlin, 2017–2022.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Jost 400",
+  "Jost 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 2205,
+ "mobilePageHeight": 2322,
+ "mobileOverflowX": false
+}

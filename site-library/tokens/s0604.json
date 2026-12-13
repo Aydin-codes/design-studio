@@ -1,0 +1,117 @@
+{
+ "id": "s0604",
+ "url": "https://3oo.store",
+ "capturedAt": "2026-12-11T05:40:13.369Z",
+ "finalUrl": "https://lottorich28.shop/",
+ "tokens": {
+  "title": "SYAIR HK: FORUM SYAIR HONGKONG, KODE SYAIR TOGEL HK TERAKURAT HARI INI",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    33
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(24, 24, 24)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.75)",
+    1
+   ],
+   [
+    "rgb(214, 8, 13)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Roboto Condensed 700",
+    20
+   ],
+   [
+    "Roboto Condensed 400",
+    14
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    22
+   ],
+   [
+    "25px",
+    3
+   ],
+   [
+    "18px",
+    3
+   ],
+   [
+    "28px",
+    3
+   ],
+   [
+    "24px",
+    2
+   ],
+   [
+    "22.4px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    5
+   ],
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.8) 0px 10px 30px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 10px 20px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/css?family=Lora:400,700,400italic|Oswald:400,700"
+  ]
+ },
+ "meta": {
+  "title": "SYAIR HK: FORUM SYAIR HONGKONG, KODE SYAIR TOGEL HK TERAKURAT HARI INI",
+  "lang": "id-ID",
+  "description": "Syair HK adalah kumpulan angka yang berasal dari penafsiran simbol, kiasan, atau petunjuk yang terdapat dalam sebuah syair.",
+  "h1": [
+   "SYAIR HK"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 39048,
+ "mobilePageHeight": 34715,
+ "mobileOverflowX": false
+}

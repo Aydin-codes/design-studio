@@ -1,0 +1,188 @@
+{
+ "id": "s1151",
+ "url": "https://www.instituteofhealth.com",
+ "capturedAt": "2026-12-11T05:53:08.379Z",
+ "finalUrl": "https://www.instituteofhealth.com/",
+ "tokens": {
+  "title": "Institute of Health",
+  "body": "rgb(230, 230, 230)",
+  "cssVars": {
+   "--gray": "#e6e6e6",
+   "--black": "#242424",
+   "--white": "#f1f1f1",
+   "--plyr-color-main": "var(--colors--player-color)"
+  },
+  "textColors": [
+   [
+    "rgb(36, 36, 36)",
+    226
+   ],
+   [
+    "rgb(241, 241, 241)",
+    52
+   ],
+   [
+    "rgb(255, 255, 255)",
+    11
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(241, 241, 241)",
+    89
+   ],
+   [
+    "rgb(255, 255, 255)",
+    74
+   ],
+   [
+    "rgb(0, 0, 0)",
+    22
+   ],
+   [
+    "rgb(240, 240, 240)",
+    22
+   ],
+   [
+    "rgb(36, 36, 36)",
+    10
+   ],
+   [
+    "rgb(217, 217, 217)",
+    9
+   ],
+   [
+    "rgba(255, 255, 255, 0.15)",
+    3
+   ],
+   [
+    "rgba(241, 241, 241, 0)",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "Lay Grotesk 500",
+    250
+   ],
+   [
+    "Lay Grotesk 400",
+    39
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12.24px",
+    100
+   ],
+   [
+    "15.12px",
+    49
+   ],
+   [
+    "12.96px",
+    40
+   ],
+   [
+    "11.52px",
+    32
+   ],
+   [
+    "10.8px",
+    22
+   ],
+   [
+    "14.4px",
+    10
+   ],
+   [
+    "48.96px",
+    8
+   ],
+   [
+    "24.48px",
+    6
+   ],
+   [
+    "16.56px",
+    5
+   ],
+   [
+    "50.4px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "100%",
+    68
+   ],
+   [
+    "5px",
+    45
+   ],
+   [
+    "6px",
+    38
+   ],
+   [
+    "16px",
+    31
+   ],
+   [
+    "12px",
+    31
+   ],
+   [
+    "8px",
+    27
+   ],
+   [
+    "10px",
+    22
+   ],
+   [
+    "4px",
+    18
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Institute of Health",
+  "lang": "en-AU",
+  "description": "Master functional blood work, advanced lab testing, and business mentorship. Join health leaders in functional medicine and nutrition education.",
+  "h1": [
+   "Global leaders in functional medicine and nutrition"
+  ],
+  "nav": [
+   "Courses",
+   "Events",
+   "Testimonials",
+   "Articles",
+   "FAQ",
+   "About",
+   "Contact",
+   "Student Login",
+   "MenuClose"
+  ]
+ },
+ "fontsLoaded": [
+  "Lay Grotesk 500",
+  "Lay Grotesk 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 2,
+  "libs": [
+   "gsap",
+   "Lenis",
+   "ScrollTrigger"
+  ]
+ },
+ "pageHeight": 11987,
+ "mobilePageHeight": 11131,
+ "mobileOverflowX": false
+}

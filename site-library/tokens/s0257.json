@@ -1,0 +1,137 @@
+{
+ "id": "s0257",
+ "url": "https://www.portorocha.com",
+ "capturedAt": "2026-12-11T05:32:11.191Z",
+ "finalUrl": "https://www.portorocha.com/",
+ "tokens": {
+  "title": "PORTO ROCHA",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--br": "16px",
+   "--br2": "8px",
+   "--pd": "16px",
+   "--pd2": "8px",
+   "--pd3": "4px",
+   "--color-black": "#000",
+   "--color-white": "#e2e6e3",
+   "--color-blue": "#007aff",
+   "--color-gray10": "hsla(135,7%,89%,.1)",
+   "--color-gray20": "hsla(135,7%,89%,.2)",
+   "--color-gray30": "hsla(135,7%,89%,.3)",
+   "--color-gray50": "hsla(135,7%,89%,.5)",
+   "--color-white-hover": "hsla(135,7%,89%,.5)",
+   "--color-gray10-hover": "hsla(135,7%,89%,.2)",
+   "--color-gray50-hover": "#e2e6e3",
+   "--swiper-theme-color": "#007aff"
+  },
+  "textColors": [
+   [
+    "rgba(0, 0, 0, 0.5)",
+    576
+   ],
+   [
+    "rgb(0, 0, 0)",
+    320
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(0, 0, 0, 0.04)",
+    318
+   ],
+   [
+    "rgb(245, 245, 245)",
+    57
+   ],
+   [
+    "rgba(0, 0, 0, 0.08)",
+    2
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgb(0, 122, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "sf-pro-text 400",
+    635
+   ],
+   [
+    "sf-pro-display 400",
+    258
+   ],
+   [
+    "sf-pro-text 700",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    638
+   ],
+   [
+    "23px",
+    258
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    515
+   ],
+   [
+    "10px",
+    115
+   ],
+   [
+    "50%",
+    3
+   ],
+   [
+    "40px",
+    2
+   ],
+   [
+    "38px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://www.portorocha.com/font/fonts.css"
+  ]
+ },
+ "meta": {
+  "title": "PORTO ROCHA",
+  "lang": "en",
+  "description": "PORTO ROCHA is a global strategy and design agency with offices in New York and London. We help brands navigate complex challenges through work that is strategically rigorous, emotionally resonant, and beautifully designed. From large-scale rebrands to independent initiatives, our hard-working systems prove that craft and scale can coexist.",
+  "h1": [
+   "PORTO ROCHA"
+  ],
+  "nav": [
+   "Show all projects",
+   "Show Less",
+   "About us"
+  ]
+ },
+ "fontsLoaded": [
+  "sf-pro-text 400",
+  "sf-pro-text 600",
+  "sf-pro-display 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 50030,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

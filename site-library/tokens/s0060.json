@@ -1,0 +1,249 @@
+{
+ "id": "s0060",
+ "url": "http://perspective.co",
+ "capturedAt": "2026-12-11T05:26:33.136Z",
+ "finalUrl": "https://www.perspective.co/",
+ "tokens": {
+  "title": "Perspective Funnels - Build breathtaking Funnels easily",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--steel-blue": "#0071eb",
+   "--hover-blue": "#0062cc",
+   "--dark-grey": "#333",
+   "--border-primary": "var(--gray-200)",
+   "--gray-200": "#e5e7eb"
+  },
+  "textColors": [
+   [
+    "rgb(74, 74, 74)",
+    347
+   ],
+   [
+    "rgb(20, 20, 20)",
+    130
+   ],
+   [
+    "rgb(79, 79, 79)",
+    38
+   ],
+   [
+    "rgba(79, 79, 79, 0.8)",
+    35
+   ],
+   [
+    "rgb(156, 163, 175)",
+    30
+   ],
+   [
+    "rgb(255, 255, 255)",
+    28
+   ],
+   [
+    "rgb(107, 114, 128)",
+    13
+   ],
+   [
+    "rgb(0, 113, 235)",
+    12
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    35
+   ],
+   [
+    "",
+    18
+   ],
+   [
+    "rgb(0, 113, 235)",
+    15
+   ],
+   [
+    "rgb(0, 0, 0)",
+    12
+   ],
+   [
+    "rgba(0, 0, 0, 0.85)",
+    12
+   ],
+   [
+    "rgb(215, 215, 215)",
+    7
+   ],
+   [
+    "rgba(0, 0, 0, 0.8)",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0.6)",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter F 400",
+    491
+   ],
+   [
+    "Inter F 600",
+    94
+   ],
+   [
+    "Inter F 700",
+    56
+   ],
+   [
+    "Inter F 500",
+    16
+   ],
+   [
+    "Arial 400",
+    12
+   ],
+   [
+    "WistiaPlayerInter 500",
+    6
+   ]
+  ],
+  "fontSizes": [
+   [
+    "11px",
+    335
+   ],
+   [
+    "14px",
+    122
+   ],
+   [
+    "16px",
+    110
+   ],
+   [
+    "20px",
+    30
+   ],
+   [
+    "48px",
+    13
+   ],
+   [
+    "12px",
+    11
+   ],
+   [
+    "32px",
+    11
+   ],
+   [
+    "24px",
+    10
+   ],
+   [
+    "56px",
+    7
+   ],
+   [
+    "72px",
+    6
+   ]
+  ],
+  "radii": [
+   [
+    "8.55px",
+    30
+   ],
+   [
+    "16px",
+    19
+   ],
+   [
+    "",
+    18
+   ],
+   [
+    "24px",
+    16
+   ],
+   [
+    "8px",
+    14
+   ],
+   [
+    "11.4px",
+    12
+   ],
+   [
+    "100px",
+    9
+   ],
+   [
+    "12px",
+    8
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    18
+   ],
+   [
+    "rgba(0, 0, 0, 0.08) 0px 0px 1px 0px, rgba(0, 0, 0, 0.12) 0px 1px 4px 0px",
+    13
+   ],
+   [
+    "rgba(0, 0, 0, 0.08) 0px 1px 20px 0px, rgba(0, 0, 0, 0.08) 0px 1px 1px 0px",
+    7
+   ],
+   [
+    "rgba(0, 0, 0, 0.26) 0px 0px 4px 0px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.15) 0px 0.3px 0.8px -1.3px, rgba(0, 0, 0, 0.13) 0px 1.1px 3px -2.7px, rgba(0, 0, 0, 0.06) 0px 5px 13px -4px",
+    2
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Perspective Funnels - Build breathtaking Funnels easily",
+  "lang": "en",
+  "description": "Perspective is the funnel builder for paid ads. Marketers and their AI agents build funnels that turn ad clicks into leads and booked calls.",
+  "h1": [
+   "Double Your Business with Perspective Funnels™"
+  ],
+  "nav": [
+   "Why Perspective",
+   "Templates",
+   "Reviews",
+   "Pricing",
+   "Case-Studies",
+   "Help center",
+   "What's new",
+   "Blog",
+   "Careers",
+   "Login",
+   "Talk to sales",
+   "Try for free",
+   "Try for free",
+   "Build with Perspective"
+  ]
+ },
+ "fontsLoaded": [
+  "Inter F 500",
+  "Inter F 600",
+  "Inter F 700",
+  "Inter F 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 17,
+  "canvas": 0,
+  "video": 11,
+  "libs": []
+ },
+ "pageHeight": 10593,
+ "mobilePageHeight": 10603,
+ "mobileOverflowX": false
+}

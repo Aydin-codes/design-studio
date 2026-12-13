@@ -1,0 +1,163 @@
+{
+ "id": "s0115",
+ "url": "https://openable.dev",
+ "capturedAt": "2026-12-11T05:27:54.968Z",
+ "finalUrl": "https://openable.dev/",
+ "tokens": {
+  "title": "Openable - Run AI-generated apps without hassle",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    37
+   ],
+   [
+    "rgb(128, 128, 128)",
+    17
+   ],
+   [
+    "rgba(0, 0, 0, 0)",
+    5
+   ],
+   [
+    "oklab(0.7731 0.0000351667 0.0000154972 / 0.9)",
+    3
+   ],
+   [
+    "rgb(193, 120, 18)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "oklab(0.7731 0.0000351667 0.0000154972 / 0.1)",
+    5
+   ],
+   [
+    "rgb(193, 120, 18)",
+    2
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "oklab(0.636387 0.05358 0.125141 / 0.2)",
+    1
+   ],
+   [
+    "oklab(0.213421 0.00000970811 0.00000427663 / 0.6)",
+    1
+   ],
+   [
+    "rgb(25, 25, 25)",
+    1
+   ],
+   [
+    "oklab(0.7731 0.0000351667 0.0000154972 / 0.3)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Host Grotesk Variable 600",
+    28
+   ],
+   [
+    "Host Grotesk Variable 400",
+    27
+   ],
+   [
+    "Host Grotesk Variable 800",
+    8
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    36
+   ],
+   [
+    "48px",
+    8
+   ],
+   [
+    "20px",
+    7
+   ],
+   [
+    "36px",
+    5
+   ],
+   [
+    "30px",
+    4
+   ],
+   [
+    "14px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    13
+   ],
+   [
+    "24px",
+    6
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "12px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.1) -1px -1px 0px 0px inset, rgba(255, 255, 255, 0.2) 1px 1px 0px 0px inset",
+    2
+   ],
+   [
+    "",
+    2
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Openable - Run AI-generated apps without hassle",
+  "lang": "en",
+  "description": "Run AI-generated apps without hassle. Import, run, and edit AI-generated projects in Cursor. No Node.js, no terminal, no configuration.",
+  "h1": [
+   "Run AI-generated apps without hassle"
+  ],
+  "nav": [
+   "Overview",
+   "Features",
+   "How it works",
+   "Join waiting list",
+   "GitHub",
+   "𝕏 @vtemian",
+   "𝕏 @balajmarius",
+   "Overview",
+   "Contact"
+  ]
+ },
+ "fontsLoaded": [
+  "Host Grotesk Variable 300 800"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 6688,
+ "mobilePageHeight": 5816,
+ "mobileOverflowX": false
+}

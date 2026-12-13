@@ -1,0 +1,218 @@
+{
+ "id": "s0944",
+ "url": "https://2022.madebynull.com",
+ "capturedAt": "2026-12-11T05:48:10.806Z",
+ "finalUrl": "https://2022.madebynull.com/",
+ "tokens": {
+  "title": "Radio Null Rewind 2022",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--topColor": "#f1f1f2",
+   "--bottomColor": "#f1f1f2"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 16)",
+    150
+   ],
+   [
+    "rgb(116, 116, 124)",
+    66
+   ],
+   [
+    "rgb(255, 255, 255)",
+    50
+   ],
+   [
+    "rgba(0, 0, 16, 0.35)",
+    8
+   ],
+   [
+    "rgba(255, 255, 255, 0.75)",
+    4
+   ],
+   [
+    "rgba(0, 0, 16, 0.65)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(241, 241, 242)",
+    60
+   ],
+   [
+    "rgb(255, 255, 255)",
+    41
+   ],
+   [
+    "rgba(0, 0, 0, 0.05)",
+    30
+   ],
+   [
+    "rgb(0, 0, 16)",
+    10
+   ],
+   [
+    "rgba(255, 255, 255, 0.35)",
+    7
+   ],
+   [
+    "rgb(0, 0, 159)",
+    3
+   ],
+   [
+    "rgb(0, 0, 0)",
+    3
+   ],
+   [
+    "rgb(159, 159, 159)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Suisse 600",
+    112
+   ],
+   [
+    "Suisse 500",
+    83
+   ],
+   [
+    "PP Neue 500",
+    39
+   ],
+   [
+    "Fraunces 600",
+    28
+   ],
+   [
+    "Suisse 700",
+    10
+   ],
+   [
+    "Suisse 400",
+    6
+   ],
+   [
+    "Fraunces 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    87
+   ],
+   [
+    "24px",
+    73
+   ],
+   [
+    "16px",
+    58
+   ],
+   [
+    "96px",
+    30
+   ],
+   [
+    "12px",
+    10
+   ],
+   [
+    "120px",
+    7
+   ],
+   [
+    "32px",
+    4
+   ],
+   [
+    "172px",
+    3
+   ],
+   [
+    "13.3333px",
+    2
+   ],
+   [
+    "64px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    70
+   ],
+   [
+    "50%",
+    47
+   ],
+   [
+    "8px",
+    46
+   ],
+   [
+    "12px",
+    40
+   ],
+   [
+    "6px",
+    14
+   ],
+   [
+    "40px",
+    1
+   ],
+   [
+    "48px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 16, 0.063) 1px 4px 8px 0px, rgba(0, 0, 16, 0.063) 2px 16px 24px 0px",
+    39
+   ],
+   [
+    "rgba(0, 0, 16, 0.25) 0px 0px 8px 0px inset",
+    6
+   ],
+   [
+    "rgba(0, 0, 16, 0.125) 0px 0px 8px 0px inset",
+    2
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Radio Null Rewind 2022",
+  "lang": "en",
+  "description": "It has been an exciting year for us, and we want to take a moment to celebrate our projects, achievements, collaborators, friends and the tunes that kept us going.",
+  "h1": [
+   "YEAR IN REVIEW ♬ SONIC ROUNDUP ♬",
+   "YEAR IN REVIEW ♬ SONIC ROUNDUP ♬",
+   "Year in Review ♬ Sonic Roundup ♬"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Suisse 500",
+  "Suisse 700",
+  "PP Neue 700",
+  "Fraunces 100 1000",
+  "Adjusted Arial Fallback normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 33,
+  "canvas": 1,
+  "video": 19,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 9785,
+ "mobileOverflowX": false
+}

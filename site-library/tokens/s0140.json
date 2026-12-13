@@ -1,0 +1,196 @@
+{
+ "id": "s0140",
+ "url": "https://www.eatsorrel.com",
+ "capturedAt": "2026-12-11T05:28:31.514Z",
+ "finalUrl": "https://www.eatsorrel.com/",
+ "tokens": {
+  "title": "Sorrel — Cooking Inspiration",
+  "body": "rgb(241, 241, 241)",
+  "cssVars": {
+   "--background": "var(--color-zinc-50)",
+   "--foreground": "var(--color-zinc-900)",
+   "--card": "var(--color-white)",
+   "--card-foreground": "var(--color-zinc-900)",
+   "--popover": "var(--color-white)",
+   "--popover-foreground": "var(--color-zinc-900)",
+   "--border": "var(--color-zinc-200)",
+   "--input": "var(--color-zinc-200)",
+   "--ring": "var(--color-zinc-400)",
+   "--primary": "var(--color-zinc-950)",
+   "--primary-foreground": "var(--color-white)",
+   "--secondary": "var(--color-zinc-100)",
+   "--secondary-foreground": "var(--color-zinc-900)",
+   "--muted": "var(--color-zinc-100)",
+   "--muted-foreground": "var(--color-zinc-500)",
+   "--accent": "var(--color-zinc-100)",
+   "--accent-foreground": "var(--color-zinc-900)",
+   "--destructive": "var(--color-red-600)",
+   "--destructive-foreground": "1 0 0",
+   "--field": "var(--color-white)",
+   "--field-foreground": "var(--color-zinc-900)",
+   "--success": "var(--color-emerald-600)",
+   "--success-foreground": "var(--color-white)",
+   "--warning": "var(--color-amber-500)",
+   "--warning-foreground": "var(--color-zinc-950)",
+   "--info": "var(--color-sky-600)",
+   "--info-foreground": "var(--color-white)",
+   "--inverse-ghost": "var(--color-white)",
+   "--inverse-foreground": "var(--color-zinc-900)",
+   "--type-display": "400 clamp(34px, 3vw, 48px) / 1.08 var(--font-novarese), serif",
+   "--type-name": "400 clamp(26px, 2.5vw, 40px) / 1.1 var(--font-novarese), serif",
+   "--type-lead": "400 20px / 1.35 var(--font-sohne), sans-serif",
+   "--type-body": "400 17px / 1.5 var(--font-sohne), sans-serif",
+   "--type-label": "400 14px / 1.4 var(--font-sohne), sans-serif",
+   "--type-numeral": "300 26px / 1 var(--font-sohne), sans-serif",
+   "--type-timer": "300 clamp(64px, 6vw, 88px) / 1 var(--font-sohne), sans-serif"
+  },
+  "textColors": [
+   [
+    "rgb(17, 17, 17)",
+    16
+   ],
+   [
+    "rgb(106, 106, 106)",
+    14
+   ],
+   [
+    "rgb(68, 97, 58)",
+    3
+   ],
+   [
+    "lab(8.30603 0.618205 -2.16572)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(68, 97, 58)",
+    30
+   ],
+   [
+    "rgb(255, 255, 255)",
+    4
+   ],
+   [
+    "rgb(17, 17, 17)",
+    3
+   ],
+   [
+    "rgb(244, 244, 242)",
+    2
+   ],
+   [
+    "rgb(241, 241, 241)",
+    1
+   ],
+   [
+    "rgb(239, 243, 236)",
+    1
+   ],
+   [
+    "rgb(232, 232, 230)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "sohne 400",
+    21
+   ],
+   [
+    "sohne 500",
+    10
+   ],
+   [
+    "novarese 400",
+    3
+   ],
+   [
+    "novarese 300",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    24
+   ],
+   [
+    "17px",
+    6
+   ],
+   [
+    "43.2px",
+    3
+   ],
+   [
+    "16px",
+    1
+   ],
+   [
+    "28px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    44
+   ],
+   [
+    "16px",
+    5
+   ],
+   [
+    "999px",
+    4
+   ],
+   [
+    "24px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(181, 181, 176) 0px 0px 0px 1.25px inset",
+    10
+   ],
+   [
+    "rgba(0, 0, 0, 0.016) 0px 1px 2px 0px",
+    1
+   ],
+   [
+    "rgb(225, 225, 225) 0px 0px 0px 1px inset, rgba(24, 24, 23, 0.05) 0px 4px 16px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Sorrel — Cooking Inspiration",
+  "lang": "en",
+  "description": "AI-powered recipe discovery and generation",
+  "h1": [
+   "For tonight"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "sohne 400",
+  "sohne 500",
+  "novarese 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 851,
+ "mobileOverflowX": false
+}

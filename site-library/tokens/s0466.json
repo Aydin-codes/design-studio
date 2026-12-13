@@ -1,0 +1,160 @@
+{
+ "id": "s0466",
+ "url": "https://davidsizemoredesign.com",
+ "capturedAt": "2026-12-11T05:37:24.358Z",
+ "finalUrl": "https://davidsizemoredesign.com/",
+ "tokens": {
+  "title": "David Sizemore — Creative Director",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--bg": "#fff",
+   "--fg": "#000",
+   "--accent": "#b5ff3e",
+   "--placeholder": "#d9d9d9",
+   "--display": "\"neue-haas-grotesk-display\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+   "--text": "\"neue-haas-grotesk-text\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+   "--ease": "cubic-bezier(.65, 0, .35, 1)",
+   "--pad": "12px",
+   "--pad-y": "120px",
+   "--section-gap": "120px",
+   "--media-h": "280px",
+   "--modal-media-h": "70svh",
+   "--modal-pad": "12px",
+   "--icon": "14px",
+   "--caption": "10px",
+   "--radius": "6px"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    119
+   ],
+   [
+    "rgb(255, 255, 255)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "color(srgb 0 0 0 / 0.04)",
+    262
+   ],
+   [
+    "rgb(181, 255, 62)",
+    70
+   ],
+   [
+    "rgb(217, 217, 217)",
+    59
+   ],
+   [
+    "rgb(0, 0, 0)",
+    25
+   ],
+   [
+    "rgb(134, 212, 26)",
+    22
+   ],
+   [
+    "rgb(88, 160, 14)",
+    13
+   ],
+   [
+    "rgb(45, 100, 2)",
+    5
+   ],
+   [
+    "rgb(42, 72, 228)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "neue-haas-grotesk-text 500",
+    103
+   ],
+   [
+    "neue-haas-grotesk-display 700",
+    14
+   ],
+   [
+    "neue-haas-grotesk-text 700",
+    8
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    75
+   ],
+   [
+    "16px",
+    17
+   ],
+   [
+    "14px",
+    15
+   ],
+   [
+    "28px",
+    7
+   ],
+   [
+    "31.998px",
+    3
+   ],
+   [
+    "28.002px",
+    3
+   ],
+   [
+    "13.998px",
+    3
+   ],
+   [
+    "36px",
+    1
+   ],
+   [
+    "18px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    85
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "David Sizemore — Creative Director",
+  "lang": "en",
+  "description": "David Sizemore is a design-focused creative director working at the intersection of brand and technology.",
+  "h1": [
+   "David Sizemore is a design-focused creative director working at the intersection of brand and technology."
+  ],
+  "nav": [
+   "LinkedIn",
+   "GitHub",
+   "Instagram",
+   "X"
+  ]
+ },
+ "fontsLoaded": [
+  "neue-haas-grotesk-display 700",
+  "neue-haas-grotesk-text 500",
+  "neue-haas-grotesk-text 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 6231,
+ "mobilePageHeight": 4745,
+ "mobileOverflowX": false
+}

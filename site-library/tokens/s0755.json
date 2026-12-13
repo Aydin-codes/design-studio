@@ -1,0 +1,201 @@
+{
+ "id": "s0755",
+ "url": "https://wearewoodid.com",
+ "capturedAt": "2026-12-11T05:43:39.266Z",
+ "finalUrl": "https://wearewoodid.com/",
+ "tokens": {
+  "title": "Trophée en bois personnalisé — Woodid",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "oklch(0.194 0.0416 71.87)",
+    245
+   ],
+   [
+    "rgb(255, 255, 255)",
+    150
+   ],
+   [
+    "oklch(0.6945 0.205 43.18)",
+    9
+   ],
+   [
+    "rgb(43, 26, 14)",
+    2
+   ],
+   [
+    "oklab(0.999994 0.0000455677 0.0000200868 / 0.8)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    74
+   ],
+   [
+    "oklch(0.6945 0.205 43.18)",
+    40
+   ],
+   [
+    "oklch(0.194 0.0416 71.87)",
+    29
+   ],
+   [
+    "oklch(0.8853 0 0)",
+    23
+   ],
+   [
+    "rgb(255, 101, 0)",
+    12
+   ],
+   [
+    "rgb(0, 0, 0)",
+    12
+   ],
+   [
+    "rgb(255, 154, 235)",
+    12
+   ],
+   [
+    "rgb(255, 188, 71)",
+    12
+   ]
+  ],
+  "fonts": [
+   [
+    "General Sans 700",
+    187
+   ],
+   [
+    "General Sans 500",
+    86
+   ],
+   [
+    "General Sans 400",
+    78
+   ],
+   [
+    "Melun High 700",
+    56
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    158
+   ],
+   [
+    "12px",
+    85
+   ],
+   [
+    "0px",
+    50
+   ],
+   [
+    "20px",
+    41
+   ],
+   [
+    "24px",
+    19
+   ],
+   [
+    "10px",
+    16
+   ],
+   [
+    "18px",
+    16
+   ],
+   [
+    "30px",
+    15
+   ],
+   [
+    "13.5px",
+    4
+   ],
+   [
+    "10.5px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    93
+   ],
+   [
+    "10px",
+    77
+   ],
+   [
+    "5px",
+    51
+   ],
+   [
+    "2px",
+    33
+   ],
+   [
+    "60px",
+    32
+   ],
+   [
+    "99px",
+    2
+   ],
+   [
+    "12px",
+    1
+   ],
+   [
+    "12px 0px 0px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Trophée en bois personnalisé — Woodid",
+  "lang": "fr-FR",
+  "description": "Créer un trophée personnalisé avec Woodid : gravez votre tracé, votre chrono et vos émotions dans un objet design unique, fait en France.",
+  "h1": [
+   "Offrez-lui sa course,\ngravée dans le bois"
+  ],
+  "nav": [
+   "Woodid",
+   "(0)\nPanier",
+   "Créer un trophée",
+   "Choisir une course",
+   "Trophées",
+   "Magnets",
+   "Une question ?",
+   "Rechercher",
+   "Créer son magnet",
+   "Trophée personnalisé",
+   "Magnet personnalisé",
+   "Trophée marathon Paris",
+   "Carte cadeau",
+   "Tous nos trophées"
+  ]
+ },
+ "fontsLoaded": [
+  "General Sans 700",
+  "General Sans 500",
+  "Melun High 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 10314,
+ "mobilePageHeight": 18578,
+ "mobileOverflowX": false
+}

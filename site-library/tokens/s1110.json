@@ -1,0 +1,221 @@
+{
+ "id": "s1110",
+ "url": "https://www.milkhoneyla.com",
+ "capturedAt": "2026-12-11T05:52:03.712Z",
+ "finalUrl": "https://www.milkhoneyla.com/",
+ "tokens": {
+  "title": "Milk & Honey | Music, Sports & Ventures Management",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--black": "#04080a",
+   "--_accent---mint": "#6cc998",
+   "--white": "white",
+   "--_stroke---tint-grey-12": "#f1efed1f",
+   "--_alpha-white---12": "#ffffff1f",
+   "--_bg---tint-grey": "#f1efed",
+   "--_alpha-white---50": "#ffffff80",
+   "--_alpha-black---4": "#0000000a",
+   "--_alpha-black---40": "#04080a66",
+   "--_stroke---tint-grey-100": "#e8e6e4",
+   "--_alpha-black---6": "#0000000f",
+   "--_alpha-white---90": "#ffffffe6",
+   "--_alpha-white---70": "#ffffffb3",
+   "--_alpha-black---60": "#0009",
+   "--_accent---mint-dark": "#289a5e",
+   "--_stroke---tint-grey-20": "#f1efed33",
+   "--_alpha-white---30": "#ffffff4d",
+   "--_alpha-black---16": "#00000029",
+   "--_alpha-black---70": "#000000b3",
+   "--_system---error": "#ef474a",
+   "--_system---info": "#3e59f3",
+   "--_stroke---black-4": "#04080a0a",
+   "--_alpha-white---8": "#ffffff14",
+   "--_alpha-white---4": "#ffffff0a",
+   "--_alpha-black---90": "#000000e6"
+  },
+  "textColors": [
+   [
+    "rgba(4, 8, 10, 0.16)",
+    780
+   ],
+   [
+    "rgba(255, 255, 255, 0.12)",
+    463
+   ],
+   [
+    "rgb(4, 8, 10)",
+    224
+   ],
+   [
+    "rgba(255, 255, 255, 0.16)",
+    213
+   ],
+   [
+    "rgb(255, 255, 255)",
+    119
+   ],
+   [
+    "rgba(255, 255, 255, 0.7)",
+    42
+   ],
+   [
+    "rgba(4, 8, 10, 0.4)",
+    41
+   ],
+   [
+    "rgba(255, 255, 255, 0.5)",
+    21
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(4, 8, 10)",
+    76
+   ],
+   [
+    "rgba(241, 239, 237, 0.12)",
+    26
+   ],
+   [
+    "rgb(232, 230, 228)",
+    19
+   ],
+   [
+    "rgb(255, 255, 255)",
+    12
+   ],
+   [
+    "rgb(241, 239, 237)",
+    11
+   ],
+   [
+    "rgba(0, 0, 0, 0.16)",
+    6
+   ],
+   [
+    "rgb(56, 152, 236)",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0.04)",
+    5
+   ]
+  ],
+  "fonts": [
+   [
+    "Playfair Display 400",
+    1528
+   ],
+   [
+    "Inter 400",
+    389
+   ],
+   [
+    "Inter 600",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "32px",
+    1404
+   ],
+   [
+    "16px",
+    198
+   ],
+   [
+    "14px",
+    141
+   ],
+   [
+    "72px",
+    82
+   ],
+   [
+    "52px",
+    35
+   ],
+   [
+    "23px",
+    25
+   ],
+   [
+    "18px",
+    18
+   ],
+   [
+    "112px",
+    11
+   ],
+   [
+    "20px",
+    3
+   ],
+   [
+    "284px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "3.6px",
+    72
+   ],
+   [
+    "6px",
+    10
+   ],
+   [
+    "8px",
+    5
+   ],
+   [
+    "4px",
+    4
+   ],
+   [
+    "",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    2
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css?family=Inter:400,600%7CPlayfair+Display:400"
+  ]
+ },
+ "meta": {
+  "title": "Milk & Honey | Music, Sports & Ventures Management",
+  "lang": "en",
+  "description": "Global entertainment company representing 200+ songwriters, producers, DJs, and NFL athletes. $300M+ in catalog sales. Offices in LA, NYC, Nashville & London.",
+  "h1": [
+   "BUILT\nFOR\nLEGENDS"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Inter 400",
+  "Inter 600",
+  "Playfair Display 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 11,
+  "canvas": 0,
+  "video": 1,
+  "libs": [
+   "gsap",
+   "Lenis",
+   "ScrollTrigger"
+  ]
+ },
+ "pageHeight": 21052,
+ "mobilePageHeight": 24953,
+ "mobileOverflowX": false
+}

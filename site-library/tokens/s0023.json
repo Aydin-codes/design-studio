@@ -1,0 +1,225 @@
+{
+ "id": "s0023",
+ "url": "https://withbobbin.com",
+ "capturedAt": "2026-12-11T05:24:32.112Z",
+ "finalUrl": "https://withbobbin.com/",
+ "tokens": {
+  "title": "Bobbin - AI lesson planning for tutors | TutorCruncher",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    102
+   ],
+   [
+    "rgb(112, 104, 92)",
+    53
+   ],
+   [
+    "rgb(255, 255, 255)",
+    49
+   ],
+   [
+    "rgb(84, 78, 69)",
+    42
+   ],
+   [
+    "rgb(140, 130, 115)",
+    32
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.9)",
+    7
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.3)",
+    7
+   ],
+   [
+    "rgb(163, 155, 143)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(251, 242, 126)",
+    30
+   ],
+   [
+    "rgb(255, 255, 255)",
+    30
+   ],
+   [
+    "rgb(247, 244, 240)",
+    22
+   ],
+   [
+    "rgb(0, 0, 0)",
+    19
+   ],
+   [
+    "rgb(205, 198, 188)",
+    15
+   ],
+   [
+    "rgb(65, 60, 51)",
+    4
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.3)",
+    2
+   ],
+   [
+    "rgb(232, 228, 222)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "GT Standard 400",
+    210
+   ],
+   [
+    "GT Standard 500",
+    61
+   ],
+   [
+    "GT Alpina 400",
+    21
+   ],
+   [
+    "GT Alpina 500",
+    8
+   ],
+   [
+    "GT Standard 300",
+    1
+   ],
+   [
+    "GT Standard 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    94
+   ],
+   [
+    "14px",
+    68
+   ],
+   [
+    "20px",
+    66
+   ],
+   [
+    "12px",
+    37
+   ],
+   [
+    "48px",
+    13
+   ],
+   [
+    "24px",
+    7
+   ],
+   [
+    "60px",
+    6
+   ],
+   [
+    "32px",
+    4
+   ],
+   [
+    "34px",
+    4
+   ],
+   [
+    "15px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    72
+   ],
+   [
+    "20px",
+    35
+   ],
+   [
+    "36px",
+    17
+   ],
+   [
+    "16px",
+    14
+   ],
+   [
+    "12px",
+    13
+   ],
+   [
+    "24px",
+    12
+   ],
+   [
+    "9999px",
+    8
+   ],
+   [
+    "14px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 1px 2px 0px",
+    2
+   ],
+   [
+    "rgba(250, 177, 47, 0.15) 0px 7px 15px 0px, rgba(250, 177, 47, 0.13) 0px 27px 27px 0px, rgba(250, 177, 47, 0.08) 0px 61px 37px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://withbobbin.com/fonts/GT-Standard-L-Standard-Regular.woff2",
+   "https://withbobbin.com/fonts/GT-Alpina-Standard-Regular.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Bobbin - AI lesson planning for tutors | TutorCruncher",
+  "lang": "en",
+  "description": "Bobbin is an AI tutoring platform from TutorCruncher that plans lessons, captures live notes, and writes parent reports — so tutors spend more time teaching.",
+  "h1": [
+   "The AI-powered lesson delivery platform for tutoring"
+  ],
+  "nav": [
+   "By TutorCruncher",
+   "Testimonials",
+   "Pricing",
+   "Blog",
+   "Log in"
+  ]
+ },
+ "fontsLoaded": [
+  "GT Alpina 400",
+  "GT Standard 300",
+  "GT Standard 400",
+  "GT Standard 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 4,
+  "canvas": 0,
+  "video": 2,
+  "libs": []
+ },
+ "pageHeight": 13165,
+ "mobilePageHeight": 18552,
+ "mobileOverflowX": false
+}

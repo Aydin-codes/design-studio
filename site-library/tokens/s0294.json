@@ -1,0 +1,207 @@
+{
+ "id": "s0294",
+ "url": "https://www.muradov.design",
+ "capturedAt": "2026-12-11T05:33:04.526Z",
+ "finalUrl": "https://www.muradov.design/",
+ "tokens": {
+  "title": "Muradov – Web Developer and Visual Designer",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {
+   "--main--black": "#000",
+   "--main--transparent": "#f8f7f400",
+   "--secondary--white-15": "#f8f7f426",
+   "--secondary--black-50": "#00000080",
+   "--main--eerie-black": "#1c1c1c",
+   "--secondary--white-60": "#f8f7f499",
+   "--main--white": "#f8f7f4",
+   "--main--palatinate-blue": "#582fcd",
+   "--secondary--white-75": "#f8f7f4bf",
+   "--secondary--white-10": "#f8f7f41a",
+   "--secondary--white-5": "#f8f7f40d"
+  },
+  "textColors": [
+   [
+    "rgba(248, 247, 244, 0.6)",
+    102
+   ],
+   [
+    "rgb(248, 247, 244)",
+    78
+   ],
+   [
+    "rgba(248, 247, 244, 0.75)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(248, 247, 244, 0.6)",
+    32
+   ],
+   [
+    "rgba(255, 0, 0, 0.1)",
+    12
+   ],
+   [
+    "",
+    9
+   ],
+   [
+    "rgb(0, 0, 0)",
+    7
+   ],
+   [
+    "rgb(248, 247, 244)",
+    6
+   ],
+   [
+    "rgba(248, 247, 244, 0.05)",
+    6
+   ],
+   [
+    "rgb(88, 47, 205)",
+    5
+   ],
+   [
+    "rgba(248, 247, 244, 0.15)",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "Fraktion Mono 400",
+    100
+   ],
+   [
+    "Telegraf 400",
+    77
+   ],
+   [
+    "Fraktion Mono 700",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14.0625px",
+    60
+   ],
+   [
+    "21.0938px",
+    48
+   ],
+   [
+    "15.8203px",
+    32
+   ],
+   [
+    "70.3125px",
+    13
+   ],
+   [
+    "99.89px",
+    9
+   ],
+   [
+    "17.5781px",
+    9
+   ],
+   [
+    "140.625px",
+    7
+   ],
+   [
+    "42.1875px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "14.0625px",
+    20
+   ],
+   [
+    "17.5781px",
+    14
+   ],
+   [
+    "",
+    9
+   ],
+   [
+    "480px",
+    6
+   ],
+   [
+    "100%",
+    5
+   ],
+   [
+    "7.03125px",
+    4
+   ],
+   [
+    "50%",
+    4
+   ],
+   [
+    "3.51562px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    9
+   ],
+   [
+    "rgba(0, 0, 0, 0.2) 0px 2px 5px 0px inset, rgba(0, 0, 0, 0.15) 0px -14.0625px 42.1875px 0px",
+    6
+   ],
+   [
+    "rgb(248, 247, 244) 0px -21.0938px 84.375px 0px",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0.2) 0px 2px 5px 0px",
+    1
+   ],
+   [
+    "rgb(88, 47, 205) 0px 0px 0px 42.1875px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://www.muradov.design/fonts/PPTelegraf-Regular.woff2",
+   "https://www.muradov.design/fonts/PPFraktionMono-Regular.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Muradov – Web Developer and Visual Designer",
+  "lang": "en",
+  "description": "My name is Russ Muradov, and I'm a web developer and creative visual designer who tailors an engaging digital experience for your brand and customers.",
+  "h1": [
+   "VISUAL\nDESIGNER"
+  ],
+  "nav": [
+   "WORK",
+   "ABOUT",
+   "SERVICES",
+   "CONTACT"
+  ]
+ },
+ "fontsLoaded": [
+  "Telegraf 400",
+  "Fraktion Mono 700",
+  "Fraktion Mono 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 2,
+  "video": 5,
+  "libs": []
+ },
+ "pageHeight": 9351,
+ "mobilePageHeight": 9588,
+ "mobileOverflowX": false
+}

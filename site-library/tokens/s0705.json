@@ -1,0 +1,184 @@
+{
+ "id": "s0705",
+ "url": "https://www.puzzle-inn.fr",
+ "capturedAt": "2026-12-11T05:42:25.602Z",
+ "finalUrl": "https://www.puzzle-inn.fr/",
+ "tokens": {
+  "title": "Puzzle Inn, le bar le plus retro gaming de Lyon !",
+  "body": "rgb(16, 35, 54)",
+  "cssVars": {
+   "--wp-block-synced-color": "#7a00df",
+   "--wp-block-synced-color--rgb": "122,0,223",
+   "--wp-bound-block-color": "var(--wp-block-synced-color)",
+   "--wp-editor-canvas-background": "#ddd",
+   "--wp-admin-theme-color": "#007cba",
+   "--wp-admin-theme-color--rgb": "0,124,186",
+   "--wp-admin-theme-color-darker-10": "#006ba1",
+   "--wp-admin-theme-color-darker-10--rgb": "0,107,160.5",
+   "--wp-admin-theme-color-darker-20": "#005a87",
+   "--wp-admin-theme-color-darker-20--rgb": "0,90,135",
+   "--wp-admin-border-width-focus": "2px",
+   "--wp--preset--font-size--normal": "16px",
+   "--wp--preset--font-size--huge": "42px",
+   "--wp-internal-comment": "\"Placeholder for wp_hoist_late_printed_styles() to replace with the global-styles printed at wp_footer.\""
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    74
+   ],
+   [
+    "rgb(250, 233, 0)",
+    17
+   ],
+   [
+    "rgb(153, 222, 244)",
+    14
+   ],
+   [
+    "rgb(38, 79, 120)",
+    10
+   ],
+   [
+    "rgb(38, 185, 231)",
+    8
+   ],
+   [
+    "rgb(17, 118, 150)",
+    2
+   ],
+   [
+    "rgb(16, 35, 54)",
+    1
+   ],
+   [
+    "rgb(127, 137, 147)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    24
+   ],
+   [
+    "rgb(250, 233, 0)",
+    17
+   ],
+   [
+    "rgb(38, 185, 231)",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "Ubuntu 400",
+    66
+   ],
+   [
+    "NeoNeon 700",
+    35
+   ],
+   [
+    "Invasion2000 400",
+    20
+   ],
+   [
+    "Invasion2000 700",
+    5
+   ],
+   [
+    "Ubuntu 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15px",
+    62
+   ],
+   [
+    "55px",
+    40
+   ],
+   [
+    "200px",
+    10
+   ],
+   [
+    "20px",
+    5
+   ],
+   [
+    "22.5px",
+    4
+   ],
+   [
+    "24px",
+    4
+   ],
+   [
+    "16px",
+    1
+   ],
+   [
+    "30px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "5px",
+    13
+   ],
+   [
+    "50%",
+    4
+   ],
+   [
+    "10px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 3.75px, rgb(255, 255, 255) 0px 3.75px 0px 3.75px, rgb(255, 255, 255) -9.375px 5.625px 0px 1.875px, rgb(255, 255, 255) 9.375px 5.625px 0px 1.875px, rgb(255, 255, 255) -11.25px -11.25px 0px 0px, rgb(255, 255, 255) 11.25px -11.25px 0px 0px, rgb(255, 255, 255) -7.5px -7.5px 0px 0px, rgb(255, 255, 255) 7.5px -7.5px 0px 0px, rgb(255, 255, 255) -11.25px -3.75px 0px 0px, rgb(255, 255, 255) -7.5px -3.75px 0px 0px, rgb(255, 255, 255) 7.5px -3.75px 0px 0px, rgb(255, 255, 255) 11.25px -3.75px 0px 0px, rgb(255, 255, 255) -15px 0px 0px 0px, rgb(255, 255, 255) -11.25px 0px 0px 0px, rgb(255, 255, 255) 11.25px 0px 0px 0px, rgb(255, 255, 255) 15px 0px 0px 0px, rgb(255, 255, 255) -15px 3.75px 0px 0px, rgb(255, 255, 255) 15px 3.75px 0px 0px, rgb(255, 255, 255) -11.25px 11.25px 0px 0px, rgb(255, 255, 255) 11.25px 11.25px 0px 0px, rgb(255, 255, 255) 18.75px 0.874306px 0px 0px, rgb(255, 255, 255) 18.75px -1.12708px 0px 0px, rgb(255, 255, 255) 18.75px -3.12847px 0px 0px, rgb(255, 255, 255) -18.75px 0.874306px 0px 0px, rgb(255, 255, 255) -18.75px -1.12708px 0px 0px, rgb(255, 255, 255) -18.75px -3.12847px 0px 0px, rgb(255, 255, 255) -12.3771px 15px 0px 0px, rgb(255, 255, 255) -13.2514px 15px 0px 0px, rgb(255, 255, 255) 12.3771px 15px 0px 0px, rgb(255, 255, 255) 13.2514px 15px 0px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Puzzle Inn, le bar le plus retro gaming de Lyon !",
+  "lang": "fr-FR",
+  "description": "Retrouvez les meilleures consoles et jeux vidéos de votre enfance et partagez un verre de bière artisanale dans une ambiance comme à la maison.",
+  "h1": [
+   "Bons copains\n& jeux anciens"
+  ],
+  "nav": [
+   "Le bar",
+   "Les jeux",
+   "La carte",
+   "La team",
+   "Contact",
+   "Puzzle Inn sur Facebook",
+   "Puzzle Inn par mail"
+  ]
+ },
+ "fontsLoaded": [
+  "icomoon 400",
+  "Invasion2000 400",
+  "Neoneon 400",
+  "Ubuntu 400",
+  "Ubuntu 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 7950,
+ "mobilePageHeight": 7524,
+ "mobileOverflowX": false
+}

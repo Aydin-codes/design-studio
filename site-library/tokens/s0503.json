@@ -1,0 +1,92 @@
+{
+ "id": "s0503",
+ "url": "https://www.alexalspaugh.com",
+ "capturedAt": "2026-12-11T05:38:24.764Z",
+ "finalUrl": "https://www.alexalspaugh.com/",
+ "tokens": {
+  "title": "Alex Alspaugh",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(77, 77, 77)",
+    24
+   ],
+   [
+    "rgb(0, 0, 0)",
+    9
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(242, 242, 242)",
+    4
+   ],
+   [
+    "",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "ABCMarist 400",
+    23
+   ],
+   [
+    "SimplonMono 400",
+    10
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18px",
+    23
+   ],
+   [
+    "13px",
+    10
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    4
+   ],
+   [
+    "12.6667%",
+    3
+   ],
+   [
+    "11.13%",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    4
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Alex Alspaugh",
+  "lang": "en",
+  "description": "Alex Alspaugh is a designer based in NYC",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "ABCMarist normal",
+  "SimplonMono normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 4,
+  "libs": []
+ },
+ "pageHeight": 3966,
+ "mobilePageHeight": 3806,
+ "mobileOverflowX": false
+}

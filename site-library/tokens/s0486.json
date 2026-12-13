@@ -1,0 +1,126 @@
+{
+ "id": "s0486",
+ "url": "https://dzrgo.com",
+ "capturedAt": "2026-12-11T05:37:57.587Z",
+ "finalUrl": "https://www.dzrgo.com/",
+ "tokens": {
+  "title": "Dul Zorigoo",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--lightningcss-light": "initial",
+   "--lightningcss-dark": "",
+   "--radius": ".625rem",
+   "--background": "#fff",
+   "--foreground": "#252525",
+   "--card": "#fff",
+   "--card-foreground": "#252525",
+   "--primary": "#000",
+   "--primary-foreground": "#fbfbfb",
+   "--secondary": "#f7f7f7",
+   "--secondary-foreground": "#353535",
+   "--muted": "#f7f7f7",
+   "--muted-foreground": "#8e8e8e",
+   "--accent": "#f7f7f7",
+   "--accent-foreground": "#353535",
+   "--destructive": "#dc2626",
+   "--destructive-foreground": "#fff",
+   "--border": "#ebebeb",
+   "--input": "#ebebeb",
+   "--ring": "#b5b5b5",
+   "--radial-fill": "#0000004d",
+   "--radial-hover": "#00000080",
+   "--radial-label": "#ffffff80",
+   "--radial-label-hover": "#fff",
+   "--radial-border": "#00000014",
+   "--radial-border-hover": "#0000001f"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    41
+   ],
+   [
+    "rgb(37, 37, 37)",
+    14
+   ],
+   [
+    "rgb(142, 142, 142)",
+    2
+   ],
+   [
+    "rgb(251, 251, 251)",
+    1
+   ],
+   [
+    "oklab(0.264478 0.0000120252 0.00000530481 / 0.4)",
+    1
+   ],
+   [
+    "oklab(0.264478 0.0000120252 0.00000530481 / 0.7)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "oklab(0 0 0 / 0.3)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 500",
+    60
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13px",
+    60
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    11
+   ],
+   [
+    "3.35544e+07px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Dul Zorigoo",
+  "lang": "en-GB",
+  "description": "Software Designer",
+  "h1": [],
+  "nav": [
+   "Log",
+   "X",
+   "Cosmos"
+  ]
+ },
+ "fontsLoaded": [
+  "Inter 100 900",
+  "Inter Fallback normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 3,
+  "libs": []
+ },
+ "pageHeight": 6554,
+ "mobilePageHeight": 19670,
+ "mobileOverflowX": false
+}

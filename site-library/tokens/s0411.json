@@ -1,0 +1,60 @@
+{
+ "id": "s0411",
+ "url": "http://jordansowers.com",
+ "capturedAt": "2026-12-11T05:36:14.428Z",
+ "finalUrl": "https://jordansowers.com/",
+ "tokens": {
+  "title": "Jordan Sowers — Design & Direction",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    360
+   ]
+  ],
+  "backgrounds": [],
+  "fonts": [
+   [
+    "Lausanne-300 400",
+    360
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    360
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Jordan Sowers — Design & Direction",
+  "lang": "en",
+  "description": "Digital product designer & partner at TEACHER in Portland, Oregon.",
+  "h1": [],
+  "nav": [
+   "Teacher",
+   "Editions",
+   "Work & Co",
+   "Post Familiar",
+   "Instrument",
+   "hello",
+   "@jordansowers"
+  ]
+ },
+ "fontsLoaded": [
+  "Lausanne-300 normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

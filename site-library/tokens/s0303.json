@@ -1,0 +1,139 @@
+{
+ "id": "s0303",
+ "url": "https://jacobmckee.com",
+ "capturedAt": "2026-12-11T05:33:15.406Z",
+ "finalUrl": "https://jacobmckee.com/",
+ "tokens": {
+  "title": "Jacob McKee — Home",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--columns": "12",
+   "--margin": "16rem",
+   "--gutter": "12rem",
+   "--max-width": "100%",
+   "--context": "1280",
+   "--h1": "82rem",
+   "--h2": "20px",
+   "--h3": "62rem",
+   "--h4": "50rem",
+   "--h5": "44rem",
+   "--h6": "30rem",
+   "--body": "24px",
+   "--paragraph": "16px",
+   "--span": "13px",
+   "--up-next": "82rem",
+   "--h1-line-height": "1",
+   "--h2-line-height": "1.08",
+   "--h3-line-height": "1",
+   "--h4-line-height": "1",
+   "--h5-line-height": "1.09",
+   "--h6-line-height": "1",
+   "--body-line-height": "1.4",
+   "--paragraph-line-height": "1.4",
+   "--span-line-height": "1",
+   "--up-next-line-height": "1",
+   "--h1-letter-spacing": "-2.4rem",
+   "--h2-letter-spacing": "normal",
+   "--h3-letter-spacing": "normal",
+   "--h4-letter-spacing": "normal",
+   "--h5-letter-spacing": "normal",
+   "--h6-letter-spacing": "normal",
+   "--body-letter-spacing": "normal",
+   "--paragraph-letter-spacing": "normal",
+   "--span-letter-spacing": "-0.43px",
+   "--up-next-letter-spacing": "-3.2rem"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    36
+   ],
+   [
+    "rgb(255, 255, 255)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    10
+   ],
+   [
+    "",
+    6
+   ],
+   [
+    "rgb(255, 255, 255)",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "Theinhardt-Reg 100",
+    42
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13px",
+    24
+   ],
+   [
+    "20px",
+    12
+   ],
+   [
+    "24px",
+    3
+   ],
+   [
+    "92.25px",
+    2
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    6
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    6
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Jacob McKee — Home",
+  "lang": "en",
+  "description": "Home Home",
+  "h1": [
+   "Jacob McKee",
+   "Colorist"
+  ],
+  "nav": [
+   "Jacob McKee\nColorist",
+   "Index,",
+   "Colors,",
+   "Information"
+  ]
+ },
+ "fontsLoaded": [
+  "Theinhardt-Reg 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 6,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

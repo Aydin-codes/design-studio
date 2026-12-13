@@ -1,0 +1,189 @@
+{
+ "id": "s0949",
+ "url": "https://www.chew.productions",
+ "capturedAt": "2026-12-11T05:48:15.944Z",
+ "finalUrl": "https://www.chew.productions/",
+ "tokens": {
+  "title": "CHEW // A Creative Studio Built for Gaming & Esports",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {
+   "--black": "black",
+   "--font--fs--80": "5rem",
+   "--font--ls--m3": "-.03em",
+   "--font--fs--24": "1.5rem",
+   "--dark": "#171616",
+   "--spacing--small": "1.5rem",
+   "--font--fs--140": "8.75rem",
+   "--font--ls--m5": "-.05em",
+   "--spacing--smallest": ".75rem",
+   "--white": "white",
+   "--font--fs--14": ".875rem",
+   "--font--ls--m2": "-.02em",
+   "--spacing--medium": "3rem",
+   "--grey-line": "#5b5b5b",
+   "--spacing--big": "6rem",
+   "--grey-text": "#c1c1c1",
+   "--font--fs--15": ".938rem",
+   "--light": "#f8eee4",
+   "--font--main": "\"Messina Sans\",Arial,sans-serif"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    454
+   ],
+   [
+    "rgb(43, 51, 63)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    18
+   ],
+   [
+    "rgb(0, 0, 0)",
+    10
+   ],
+   [
+    "rgba(0, 0, 0, 0.12)",
+    9
+   ],
+   [
+    "rgba(43, 51, 63, 0.7)",
+    5
+   ],
+   [
+    "rgb(23, 22, 22)",
+    2
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "rgb(17, 17, 17)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.9)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Messina Sans 400",
+    268
+   ],
+   [
+    "Messina Sans 700",
+    179
+   ],
+   [
+    "Arial 400",
+    10
+   ],
+   [
+    "Arial 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    213
+   ],
+   [
+    "122.4px",
+    131
+   ],
+   [
+    "16.8px",
+    70
+   ],
+   [
+    "86.4px",
+    41
+   ],
+   [
+    "195.84px",
+    1
+   ],
+   [
+    "21px",
+    1
+   ],
+   [
+    "140px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    2
+   ],
+   [
+    "2px",
+    2
+   ],
+   [
+    "12.6px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    2
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css?family=Merriweather:300,300italic,400,400italic,700,700italic,900,900italic"
+  ]
+ },
+ "meta": {
+  "title": "CHEW // A Creative Studio Built for Gaming & Esports",
+  "lang": "en",
+  "description": "Founded in 2023 by Creative Director Tom Newman, a former Call of Duty World Champion, and Executive Producer Becky Williams, a documentary and advertising veteran, CHEW was built with one clear ambition: to make the best gaming content in the world.",
+  "h1": [
+   "HeadingIS HERE"
+  ],
+  "nav": [
+   "DOCUMENTARY",
+   "COMMERCIAL",
+   "ABOUT",
+   "CONTACT",
+   "SHOWREEL"
+  ]
+ },
+ "fontsLoaded": [
+  "Messina Sans 1 1000",
+  "Merriweather 300 italic",
+  "Merriweather 400 italic",
+  "Merriweather 700 italic",
+  "Merriweather 900 italic",
+  "Merriweather 300",
+  "Merriweather 400",
+  "Merriweather 700",
+  "Merriweather 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 10,
+  "libs": [
+   "gsap",
+   "Lenis",
+   "ScrollTrigger",
+   "barba",
+   "Swiper"
+  ]
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

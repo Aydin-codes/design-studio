@@ -1,0 +1,211 @@
+{
+ "id": "s0144",
+ "url": "https://www.hexful.com",
+ "capturedAt": "2026-12-11T05:28:38.257Z",
+ "finalUrl": "https://hexful.com/",
+ "tokens": {
+  "title": "Color Palettes & Color Picker — Hexful",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(98, 98, 98)",
+    385
+   ],
+   [
+    "rgb(18, 18, 18)",
+    197
+   ],
+   [
+    "rgb(0, 0, 0)",
+    35
+   ],
+   [
+    "rgb(255, 255, 255)",
+    12
+   ],
+   [
+    "color(srgb 0.0705882 0.0705882 0.0705882 / 0.55)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    501
+   ],
+   [
+    "rgb(242, 242, 242)",
+    84
+   ],
+   [
+    "rgb(240, 240, 240)",
+    29
+   ],
+   [
+    "rgb(18, 18, 18)",
+    11
+   ],
+   [
+    "rgb(0, 0, 0)",
+    3
+   ],
+   [
+    "rgb(130, 107, 18)",
+    2
+   ],
+   [
+    "rgb(223, 197, 97)",
+    2
+   ],
+   [
+    "rgb(13, 30, 100)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 400",
+    555
+   ],
+   [
+    "Arial 400",
+    42
+   ],
+   [
+    "Inter 600",
+    18
+   ],
+   [
+    "Inter 500",
+    11
+   ],
+   [
+    "Inter 700",
+    9
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    412
+   ],
+   [
+    "16px",
+    117
+   ],
+   [
+    "13px",
+    45
+   ],
+   [
+    "13.3333px",
+    28
+   ],
+   [
+    "24px",
+    10
+   ],
+   [
+    "11px",
+    6
+   ],
+   [
+    "12.8px",
+    6
+   ],
+   [
+    "22px",
+    5
+   ],
+   [
+    "20.8px",
+    2
+   ],
+   [
+    "32px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    437
+   ],
+   [
+    "16px",
+    289
+   ],
+   [
+    "12px",
+    153
+   ],
+   [
+    "999px",
+    111
+   ],
+   [
+    "8px",
+    55
+   ],
+   [
+    "50px",
+    30
+   ],
+   [
+    "10px",
+    3
+   ],
+   [
+    "4px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.4) 0px 0px 3px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://hexful.com/fonts/inter-latin.woff2",
+   "https://hexful.com/fonts/figtree-600-latin.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Color Palettes & Color Picker — Hexful",
+  "lang": "en",
+  "description": "Search and generate millions of color palettes in your browser. Free color picker, color wheel, and image color picker — all in one tool to collaborate and share.",
+  "h1": [
+   "Color Palettes"
+  ],
+  "nav": [
+   "Color Palettes",
+   "Gradients",
+   "Shades",
+   "Combinations",
+   "Palette Maker",
+   "Gradient Maker",
+   "Image Picker",
+   "Contrast Checker",
+   "Startup Fame",
+   "Nick Launches",
+   "One Page Love",
+   "Super Sitehunt",
+   "UI UX Showcase",
+   "Minimal Gallery"
+  ]
+ },
+ "fontsLoaded": [
+  "Inter 400 600"
+ ],
+ "motionHints": {
+  "runningAnimations": 19,
+  "canvas": 3,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 12232,
+ "mobilePageHeight": 12701,
+ "mobileOverflowX": false
+}

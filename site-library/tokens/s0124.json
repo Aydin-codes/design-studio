@@ -1,0 +1,246 @@
+{
+ "id": "s0124",
+ "url": "https://www.heyclicky.com",
+ "capturedAt": "2026-12-11T05:28:09.243Z",
+ "finalUrl": "https://www.heyclicky.com/",
+ "tokens": {
+  "title": "heyclicky · an ai buddy for mac and windows",
+  "body": "rgb(245, 245, 245)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    109
+   ],
+   [
+    "rgba(0, 0, 0, 0.5)",
+    37
+   ],
+   [
+    "rgba(0, 0, 0, 0.3)",
+    23
+   ],
+   [
+    "rgba(0, 0, 0, 0.4)",
+    18
+   ],
+   [
+    "rgba(0, 0, 0, 0.6)",
+    16
+   ],
+   [
+    "rgb(255, 255, 255)",
+    10
+   ],
+   [
+    "rgba(0, 0, 0, 0.55)",
+    5
+   ],
+   [
+    "rgb(15, 157, 58)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    46
+   ],
+   [
+    "rgb(0, 0, 0)",
+    41
+   ],
+   [
+    "rgba(255, 255, 255, 0.2)",
+    9
+   ],
+   [
+    "rgb(233, 232, 234)",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0.2)",
+    5
+   ],
+   [
+    "rgb(26, 26, 26)",
+    3
+   ],
+   [
+    "rgb(245, 245, 245)",
+    2
+   ],
+   [
+    "rgb(237, 27, 38)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 400",
+    139
+   ],
+   [
+    "Inter 500",
+    72
+   ],
+   [
+    "Inter 300",
+    10
+   ],
+   [
+    "Inter 800",
+    3
+   ],
+   [
+    "Geist Mono 500",
+    2
+   ],
+   [
+    "Inter 700",
+    1
+   ],
+   [
+    "Geist Mono 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    79
+   ],
+   [
+    "12px",
+    45
+   ],
+   [
+    "14px",
+    33
+   ],
+   [
+    "20px",
+    29
+   ],
+   [
+    "56px",
+    15
+   ],
+   [
+    "18px",
+    9
+   ],
+   [
+    "24px",
+    5
+   ],
+   [
+    "13px",
+    4
+   ],
+   [
+    "28px",
+    3
+   ],
+   [
+    "5.25px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "999px",
+    62
+   ],
+   [
+    "8px",
+    42
+   ],
+   [
+    "24px",
+    37
+   ],
+   [
+    "4px",
+    17
+   ],
+   [
+    "16px",
+    6
+   ],
+   [
+    "2px",
+    3
+   ],
+   [
+    "4.49px",
+    3
+   ],
+   [
+    "3px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.12) 0px 10px 24px 0px",
+    10
+   ],
+   [
+    "rgba(0, 0, 0, 0.08) 0px 4px 12px 0px",
+    9
+   ],
+   [
+    "rgba(0, 0, 0, 0.12) 0px 10px 24px 0px, rgba(255, 255, 255, 0.8) 0px 1px 1px 0px inset, rgba(255, 255, 255, 0.25) 0px 0px 0px 1px inset",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0.12) 0px 8px 20px 0px, rgba(255, 255, 255, 0.35) 0px -11px 5px -9px inset, rgba(0, 0, 0, 0.18) 0px -8px 7px -6px inset",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.12) 0px 8px 19.2px 0px",
+    3
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "heyclicky · an ai buddy for mac and windows",
+  "lang": "en",
+  "description": "heyclicky is an ai buddy for your mac or windows pc. ask out loud and it sees your screen, teaches you any app and runs agents for you. free to try.",
+  "h1": [
+   "heyclicky"
+  ],
+  "nav": [
+   "trust",
+   "changelog",
+   "careers",
+   "get heyclicky",
+   "features",
+   "pricing",
+   "for mac",
+   "for windows",
+   "privacy",
+   "terms",
+   "referrals",
+   "support",
+   "instagram",
+   "x (twitter)"
+  ]
+ },
+ "fontsLoaded": [
+  "Inter 100 900",
+  "Inter Fallback normal",
+  "Geist Mono 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 10,
+  "canvas": 2,
+  "video": 16,
+  "libs": []
+ },
+ "pageHeight": 7831,
+ "mobilePageHeight": 9058,
+ "mobileOverflowX": false
+}

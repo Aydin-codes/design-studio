@@ -1,0 +1,481 @@
+{
+ "id": "s0048",
+ "url": "https://www.melius.com",
+ "capturedAt": "2026-12-11T05:25:41.421Z",
+ "finalUrl": "https://www.melius.com/",
+ "tokens": {
+  "title": "Melius – the AI-native operating system for creatives",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--accordion-padding": "var(--c15t-space-md)",
+   "--accordion-radius": "var(--c15t-radius-md)",
+   "--accordion-duration": "var(--c15t-duration-normal)",
+   "--accordion-ease": "var(--c15t-easing)",
+   "--accordion-icon-size": "1.25rem",
+   "--accordion-background-color": "var(--c15t-surface)",
+   "--accordion-background-color-dark": "var(--c15t-surface)",
+   "--accordion-background-hover": "var(--c15t-surface-hover)",
+   "--accordion-background-hover-dark": "var(--c15t-surface-hover)",
+   "--accordion-border-color": "var(--c15t-border)",
+   "--accordion-border-color-dark": "var(--c15t-border)",
+   "--accordion-text-color": "var(--c15t-text)",
+   "--accordion-text-color-dark": "var(--c15t-text)",
+   "--accordion-icon-color": "var(--c15t-text-muted)",
+   "--accordion-icon-color-dark": "var(--c15t-text-muted)",
+   "--accordion-arrow-color": "var(--c15t-text-muted)",
+   "--accordion-arrow-color-dark": "var(--c15t-text-muted)",
+   "--accordion-content-color": "var(--c15t-text-muted)",
+   "--accordion-content-color-dark": "var(--c15t-text-muted)",
+   "--accordion-focus-ring": "var(--c15t-primary)",
+   "--accordion-focus-ring-dark": "var(--c15t-primary)",
+   "--accordion-focus-shadow": "0 0 0 2px var(--accordion-focus-ring)",
+   "--accordion-focus-shadow-dark": "0 0 0 2px var(--accordion-focus-ring-dark)",
+   "--button-primary": "var(--c15t-primary)",
+   "--button-primary-dark": "var(--c15t-primary)",
+   "--button-primary-hover": "var(--c15t-primary-hover)",
+   "--button-primary-hover-dark": "var(--c15t-primary-hover)",
+   "--button-neutral": "var(--c15t-text-muted)",
+   "--button-neutral-dark": "var(--c15t-text-muted)",
+   "--button-neutral-hover": "var(--c15t-text)",
+   "--button-neutral-hover-dark": "var(--c15t-text)",
+   "--button-neutral-soft": "var(--c15t-surface-hover)",
+   "--button-neutral-soft-dark": "var(--c15t-surface-hover)",
+   "--button-focus-ring": "var(--c15t-primary)",
+   "--button-focus-ring-dark": "var(--c15t-primary)",
+   "--button-text": "var(--c15t-text)",
+   "--button-text-dark": "var(--c15t-text)",
+   "--button-text-hover": "var(--c15t-text)",
+   "--button-text-hover-dark": "var(--c15t-text)",
+   "--button-background-color": "var(--c15t-surface)",
+   "--button-background-color-dark": "var(--c15t-surface)",
+   "--button-border": "var(--c15t-border)",
+   "--button-border-dark": "var(--c15t-border)",
+   "--button-hover-overlay": "var(--c15t-surface-hover)",
+   "--button-hover-overlay-dark": "var(--c15t-surface-hover)",
+   "--button-primary-hover-tint": "var(--c15t-primary)",
+   "--button-neutral-hover-tint": "var(--c15t-text)",
+   "--button-font": "var(--c15t-font-family)",
+   "--button-border-width": "1px",
+   "--button-border-style": "solid",
+   "--button-border-color": "var(--c15t-border)",
+   "--button-border-radius": "var(--c15t-radius-md)",
+   "--button-font-weight": "var(--c15t-font-weight-medium)",
+   "--button-font-size": "var(--c15t-font-size-sm)",
+   "--button-line-height": "var(--c15t-line-height-tight)",
+   "--button-transition": "opacity var(--c15t-duration-fast) var(--c15t-easing), transform var(--c15t-duration-fast) var(--c15t-easing)",
+   "--button-hover-transition-color": "background-color var(--c15t-duration-fast) var(--c15t-easing)",
+   "--button-hover-transition-full": "background-color var(--c15t-duration-fast) var(--c15t-easing), box-shadow var(--c15t-duration-fast) var(--c15t-easing), color var(--c15t-duration-fast) var(--c15t-easing)",
+   "--button-cursor": "pointer",
+   "--button-shadow": "var(--c15t-shadow-sm)",
+   "--button-shadow-dark": "var(--c15t-shadow-sm)",
+   "--button-shadow-primary-focus": "0 0 0 2px var(--button-focus-ring)",
+   "--button-shadow-neutral-focus": "0 0 0 2px var(--button-focus-ring)",
+   "--button-shadow-primary-focus-dark": "0 0 0 2px var(--button-focus-ring-dark)",
+   "--button-shadow-neutral-focus-dark": "0 0 0 2px var(--button-focus-ring-dark)",
+   "--button-shadow-primary": "var(--button-shadow), inset 0 0 0 1px var(--button-primary)",
+   "--button-shadow-primary-dark": "var(--button-shadow-dark), inset 0 0 0 1px var(--button-primary-dark)",
+   "--button-shadow-primary-hover": "none",
+   "--button-shadow-primary-hover-dark": "none",
+   "--button-shadow-neutral": "var(--button-shadow), inset 0 0 0 1px var(--button-neutral-soft)",
+   "--button-shadow-neutral-dark": "var(--button-shadow-dark), inset 0 0 0 1px var(--button-neutral-soft-dark)",
+   "--button-shadow-neutral-hover": "none",
+   "--button-shadow-neutral-hover-dark": "none",
+   "--collapsible-duration": "var(--c15t-duration-normal)",
+   "--collapsible-ease": "var(--c15t-easing)",
+   "--collapsible-content-color": "var(--c15t-text-muted)",
+   "--collapsible-gap": "0",
+   "--legal-links-gap": ".75rem",
+   "--legal-links-font-size": ".875rem",
+   "--legal-links-transition": "text-decoration .2s ease",
+   "--legal-links-text-decoration": "none",
+   "--legal-links-text-decoration-hover": "underline",
+   "--legal-links-outline": "2px solid currentColor",
+   "--legal-links-outline-offset": "2px",
+   "--legal-links-color": "#476cff",
+   "--legal-links-focus-color": "#476cff",
+   "--legal-links-focus-color-dark": "#2547d0",
+   "--preference-item-gap": ".75rem",
+   "--preference-item-leading-gap": ".5rem",
+   "--preference-item-content-color": "var(--c15t-text-muted)",
+   "--preference-item-duration": "var(--c15t-duration-normal)",
+   "--preference-item-ease": "var(--c15t-easing)",
+   "--preference-item-focus-ring": "var(--c15t-primary)",
+   "--tabs-list-background": "var(--c15t-surface)",
+   "--tabs-list-border": "var(--c15t-border)",
+   "--tabs-trigger-color": "var(--c15t-text-muted)",
+   "--tabs-trigger-active-color": "var(--c15t-text)",
+   "--tabs-trigger-active-background": "var(--c15t-surface-hover)",
+   "--tabs-focus-ring": "var(--c15t-primary)",
+   "--consent-banner-font-family": "var(--c15t-font-family)",
+   "--consent-banner-line-height": "var(--c15t-line-height-normal)",
+   "--consent-banner-text-size-adjust": "100%",
+   "--consent-banner-tab-size": "4",
+   "--consent-banner-border-radius-sm": "var(--c15t-radius-sm)",
+   "--consent-banner-border-radius": "var(--c15t-radius-lg)",
+   "--consent-banner-max-width": "440px",
+   "--consent-banner-branding-tag-offset": "2rem",
+   "--consent-banner-animation-duration": "var(--c15t-duration-fast)",
+   "--consent-banner-animation-timing": "var(--c15t-easing)",
+   "--consent-banner-entry-animation": "c15t-ui-enter-EoZFn var(--c15t-duration-fast) var(--c15t-easing)",
+   "--consent-banner-exit-animation": "c15t-ui-exit-Z4gI_ var(--c15t-duration-fast) var(--c15t-easing)",
+   "--consent-banner-border-width": "1px",
+   "--consent-banner-border-width-hairline": ".5px",
+   "--consent-banner-shadow": "var(--c15t-shadow-lg)",
+   "--consent-banner-shadow-dark": "var(--c15t-shadow-lg)",
+   "--consent-banner-background-color": "var(--c15t-surface)",
+   "--consent-banner-background-color-dark": "var(--c15t-surface)",
+   "--consent-banner-footer-background-color": "var(--c15t-surface-hover)",
+   "--consent-banner-footer-background-color-dark": "var(--c15t-surface-hover)",
+   "--consent-banner-text-color": "var(--c15t-text)",
+   "--consent-banner-text-color-dark": "var(--c15t-text)",
+   "--consent-banner-border-color": "var(--c15t-border)",
+   "--consent-banner-border-color-dark": "var(--c15t-border)",
+   "--consent-banner-title-color": "var(--c15t-text)",
+   "--consent-banner-title-color-dark": "var(--c15t-text)",
+   "--consent-banner-description-color": "var(--c15t-text-muted)",
+   "--consent-banner-description-color-dark": "var(--c15t-text-muted)",
+   "--consent-banner-overlay-background-color": "var(--c15t-overlay)",
+   "--consent-banner-overlay-background-color-dark": "var(--c15t-overlay)",
+   "--consent-dialog-font-family": "var(--c15t-font-family)",
+   "--consent-dialog-line-height": "var(--c15t-line-height-tight)",
+   "--consent-dialog-title-font-size": "var(--c15t-font-size-lg)",
+   "--consent-dialog-title-font-weight": "var(--c15t-font-weight-semibold)",
+   "--consent-dialog-title-letter-spacing": "-.025em",
+   "--consent-dialog-description-font-size": "var(--c15t-font-size-sm)",
+   "--consent-dialog-description-font-weight": "var(--c15t-font-weight-normal)",
+   "--consent-dialog-description-line-height": "var(--c15t-line-height-normal)",
+   "--consent-dialog-footer-gap": "var(--c15t-space-sm)",
+   "--consent-dialog-footer-font-size": "14px",
+   "--consent-dialog-branding-font-size": "var(--c15t-font-size-base)",
+   "--consent-dialog-branding-font-weight": "var(--c15t-font-weight-medium)",
+   "--consent-dialog-branding-line-height": "var(--c15t-line-height-relaxed)",
+   "--consent-dialog-branding-letter-spacing": "-.01em",
+   "--consent-dialog-stroke-color": "var(--c15t-border)",
+   "--consent-dialog-stroke-color-dark": "var(--c15t-border)",
+   "--consent-dialog-branding-focus-color": "var(--c15t-primary)",
+   "--consent-dialog-branding-focus-color-dark": "var(--c15t-primary)",
+   "--consent-dialog-link-text-color": "var(--c15t-text)",
+   "--consent-dialog-link-text-color-dark": "var(--c15t-text)",
+   "--consent-dialog-border-color": "var(--c15t-border)",
+   "--consent-dialog-border-color-dark": "var(--c15t-border)",
+   "--consent-dialog-background-color": "var(--c15t-surface)",
+   "--consent-dialog-background-color-dark": "var(--c15t-surface)",
+   "--consent-dialog-foreground-color": "var(--c15t-text)",
+   "--consent-dialog-foreground-color-dark": "var(--c15t-text)",
+   "--consent-dialog-muted-color": "var(--c15t-text-muted)",
+   "--consent-dialog-muted-color-dark": "var(--c15t-text-muted)",
+   "--consent-dialog-overlay-background-color": "var(--c15t-overlay)",
+   "--consent-dialog-overlay-background-color-dark": "var(--c15t-overlay)",
+   "--consent-dialog-card-padding": "var(--c15t-space-lg)",
+   "--consent-dialog-card-padding-mobile": "var(--c15t-space-md)",
+   "--consent-dialog-card-gap": "var(--c15t-space-xs)",
+   "--consent-dialog-header-gap": "var(--c15t-space-xs)",
+   "--consent-dialog-content-gap": "var(--c15t-space-md)",
+   "--consent-dialog-footer-padding-y": "var(--c15t-space-md)",
+   "--consent-dialog-card-radius": "var(--c15t-radius-lg)",
+   "--consent-dialog-max-width": "28rem",
+   "--consent-dialog-height": "100%",
+   "--consent-dialog-z-index": "1000000000",
+   "--consent-dialog-overlay-z-index": "1000000000",
+   "--consent-dialog-card-shadow": "0 1px 2px 0 #0000000d",
+   "--consent-dialog-border-width": "1px",
+   "--consent-dialog-border-width-hairline": ".5px",
+   "--consent-dialog-border-style": "solid",
+   "--consent-dialog-animation-duration": "var(--c15t-duration-normal)",
+   "--consent-dialog-animation-timing": "ease-out",
+   "--consent-dialog-branding-gap": ".5rem",
+   "--consent-dialog-branding-icon-height": "1.25rem",
+   "--consent-dialog-branding-icon-width": "auto",
+   "--consent-dialog-branding-label-size": ".6875rem",
+   "--consent-widget-background-color": "var(--c15t-surface)",
+   "--consent-widget-background-color-dark": "var(--c15t-surface)",
+   "--consent-widget-border-color": "var(--c15t-border)",
+   "--consent-widget-border-color-dark": "var(--c15t-border)",
+   "--consent-widget-text-color": "var(--c15t-text)",
+   "--consent-widget-text-color-dark": "var(--c15t-text)",
+   "--consent-widget-text-muted-color": "var(--c15t-text-muted)",
+   "--consent-widget-text-muted-color-dark": "var(--c15t-text-muted)",
+   "--consent-widget-footer-background-color": "transparent",
+   "--consent-widget-footer-background-color-dark": "transparent",
+   "--consent-widget-link-text-color": "var(--c15t-text)",
+   "--consent-widget-link-text-color-dark": "var(--c15t-text)",
+   "--consent-widget-branding-link-color": "var(--c15t-primary)",
+   "--consent-widget-padding": "0",
+   "--consent-widget-radius": "0",
+   "--consent-widget-gap": "var(--c15t-space-xs)",
+   "--consent-widget-border-width": "0",
+   "--consent-widget-max-width": "32rem",
+   "--consent-widget-z-index": "50",
+   "--consent-widget-footer-padding": "var(--c15t-space-lg) 0 0 0",
+   "--consent-widget-title-size": "var(--c15t-font-size-sm)",
+   "--consent-widget-title-line-height": "var(--c15t-line-height-tight)",
+   "--consent-widget-title-tracking": "-.006em",
+   "--consent-widget-title-weight": "var(--c15t-font-weight-semibold)",
+   "--consent-widget-entry-animation": "c15t-ui-enter-oqaf_ var(--c15t-duration-fast) var(--c15t-easing)",
+   "--consent-widget-exit-animation": "c15t-ui-exit-Yh5ig var(--c15t-duration-fast) var(--c15t-easing)",
+   "--consent-widget-accordion-padding": "var(--c15t-space-sm)",
+   "--consent-widget-accordion-stack-gap": ".75rem",
+   "--consent-widget-accordion-radius": "var(--c15t-radius-md)",
+   "--consent-widget-accordion-duration": "var(--c15t-duration-normal)",
+   "--consent-widget-accordion-ease": "var(--c15t-easing)",
+   "--consent-widget-accordion-icon-size": "1.25rem",
+   "--consent-widget-accordion-background-color": "var(--c15t-surface)",
+   "--consent-widget-accordion-background-color-dark": "var(--c15t-surface)",
+   "--consent-widget-accordion-background-hover": "var(--c15t-surface-hover)",
+   "--consent-widget-accordion-background-hover-dark": "var(--c15t-surface-hover)",
+   "--consent-widget-accordion-border-color": "var(--c15t-border)",
+   "--consent-widget-accordion-border-color-dark": "var(--c15t-border)",
+   "--consent-widget-accordion-text-color": "var(--c15t-text)",
+   "--consent-widget-accordion-text-color-dark": "var(--c15t-text)",
+   "--consent-widget-accordion-icon-color": "var(--c15t-text-muted)",
+   "--consent-widget-accordion-icon-color-dark": "var(--c15t-text-muted)",
+   "--consent-widget-accordion-arrow-color": "#a3a3a3",
+   "--consent-widget-accordion-arrow-color-dark": "#ccc",
+   "--consent-widget-accordion-content-color": "#5c5c5c",
+   "--consent-widget-accordion-content-color-dark": "#999",
+   "--consent-widget-accordion-focus-ring": "#476cff",
+   "--consent-widget-accordion-focus-ring-dark": "#2547d0",
+   "--consent-widget-accordion-focus-shadow": "0 0 0 2px #476cff",
+   "--consent-widget-accordion-focus-shadow-dark": "0 0 0 2px #2547d0",
+   "--consent-widget-font-family": "var(--c15t-font-family)",
+   "--consent-widget-line-height": "1.15",
+   "--frame-font-family": "system-ui, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\"",
+   "--frame-line-height": "1.5",
+   "--frame-placeholder-gap": "1rem",
+   "--frame-placeholder-border-radius": "1.25rem",
+   "--frame-placeholder-border-width": "1px",
+   "--frame-placeholder-border-color": "#ebebeb",
+   "--frame-placeholder-border-color-dark": "#333",
+   "--frame-placeholder-background-color": "#fff",
+   "--frame-placeholder-background-color-dark": "#171717",
+   "--frame-placeholder-text-color": "#171717",
+   "--frame-placeholder-text-color-dark": "#e6e6e6",
+   "--frame-placeholder-title-color": "#171717",
+   "--frame-placeholder-title-color-dark": "#e6e6e6",
+   "--frame-placeholder-shadow": "0 16px 32px -12px #0e121b1a",
+   "--frame-placeholder-shadow-dark": "0 16px 32px -12px #0e121b1a",
+   "--frame-placeholder-opacity": "0",
+   "--frame-placeholder-animation": "c15t-ui-fadeIn-moBzd .15s cubic-bezier(.165, .84, .44, 1) forwards"
+  },
+  "textColors": [
+   [
+    "rgb(14, 14, 14)",
+    119
+   ],
+   [
+    "rgb(250, 250, 250)",
+    64
+   ],
+   [
+    "rgb(103, 103, 103)",
+    63
+   ],
+   [
+    "rgb(217, 217, 217)",
+    48
+   ],
+   [
+    "rgb(16, 14, 13)",
+    22
+   ],
+   [
+    "",
+    16
+   ],
+   [
+    "rgb(255, 255, 255)",
+    8
+   ],
+   [
+    "rgb(227, 227, 227)",
+    8
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(240, 78, 35)",
+    34
+   ],
+   [
+    "rgb(26, 22, 22)",
+    33
+   ],
+   [
+    "rgb(217, 217, 217)",
+    26
+   ],
+   [
+    "rgb(255, 247, 139)",
+    25
+   ],
+   [
+    "rgb(0, 0, 0)",
+    22
+   ],
+   [
+    "rgb(14, 14, 14)",
+    18
+   ],
+   [
+    "",
+    16
+   ],
+   [
+    "rgb(250, 250, 250)",
+    15
+   ]
+  ],
+  "fonts": [
+   [
+    "easeStandard 400",
+    233
+   ],
+   [
+    "futurist 400",
+    52
+   ],
+   [
+    "ui-sans-serif 400",
+    41
+   ],
+   [
+    " ",
+    16
+   ],
+   [
+    "recklessStandard 400",
+    12
+   ]
+  ],
+  "fontSizes": [
+   [
+    "10px",
+    103
+   ],
+   [
+    "12.8px",
+    62
+   ],
+   [
+    "13.6px",
+    49
+   ],
+   [
+    "16px",
+    47
+   ],
+   [
+    "12px",
+    24
+   ],
+   [
+    "19px",
+    19
+   ],
+   [
+    "",
+    16
+   ],
+   [
+    "50px",
+    13
+   ],
+   [
+    "27.2px",
+    10
+   ],
+   [
+    "36px",
+    5
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    73
+   ],
+   [
+    "8px",
+    71
+   ],
+   [
+    "6px",
+    59
+   ],
+   [
+    "4px",
+    30
+   ],
+   [
+    "3.35544e+07px",
+    30
+   ],
+   [
+    "",
+    16
+   ],
+   [
+    "12px",
+    6
+   ],
+   [
+    "15.9474px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(26, 22, 22, 0.14) 0px 14px 34px 0px",
+    17
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(26, 22, 22, 0.2) 0px 6px 16px 0px",
+    17
+   ],
+   [
+    "",
+    16
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.1) 0px 1px 2px -1px",
+    2
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Melius – the AI-native operating system for creatives",
+  "lang": "en",
+  "description": "The AI-native operating system for creatives. Describe what you want; Mel routes the right model, runs the workflow, and shows you every prompt — so you can steer until it lands.",
+  "h1": [
+   "Create anything you imagine"
+  ],
+  "nav": [
+   "Try Ditto",
+   "Creator Program",
+   "Enterprise",
+   "Pricing",
+   "Sign In",
+   "Start for Free",
+   "Start for Free"
+  ]
+ },
+ "fontsLoaded": [
+  "easeStandard 400",
+  "recklessStandard 400",
+  "futurist 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 17,
+  "canvas": 9,
+  "video": 21,
+  "libs": []
+ },
+ "pageHeight": 8576,
+ "mobilePageHeight": 8584,
+ "mobileOverflowX": false
+}

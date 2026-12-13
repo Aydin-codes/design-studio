@@ -1,0 +1,169 @@
+{
+ "id": "s0482",
+ "url": "https://journal.loupbrun.ca",
+ "capturedAt": "2026-12-11T05:37:48.670Z",
+ "finalUrl": "https://journal.loupbrun.ca/",
+ "tokens": {
+  "title": "Le journal de Louis-Olivier Brassard",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--measure": "34em",
+   "--container-width": "80rem",
+   "--container-gutter": "1.5rem",
+   "--screen-xs": "36rem",
+   "--screen-sm": "48rem",
+   "--screen-md": "60rem",
+   "--screen-lg": "80rem",
+   "--screen-xl": "100rem",
+   "--forest-50": "#EBF3E9",
+   "--forest-100": "#DEEADA",
+   "--forest-200": "#C3DABD",
+   "--forest-300": "#A8C99F",
+   "--forest-400": "#8EB982",
+   "--forest-500": "#73A864",
+   "--forest-600": "#5E8F50",
+   "--forest-700": "#4A713F",
+   "--forest-800": "#37542F",
+   "--forest-900": "#1F301B",
+   "--mosses-50": "#CFF2A8",
+   "--mosses-100": "#C3EF94",
+   "--mosses-200": "#ACEA6C",
+   "--mosses-300": "#94E444",
+   "--mosses-400": "#7CDA20",
+   "--mosses-500": "#64B21A",
+   "--mosses-600": "#4F8E15",
+   "--mosses-700": "#3B6B10",
+   "--mosses-800": "#27470A",
+   "--mosses-900": "#132405",
+   "--gray-50": "#EBEFE9",
+   "--gray-100": "#E0E6DD",
+   "--gray-200": "#C5D0C0",
+   "--gray-300": "#AABBA2",
+   "--gray-400": "#90A585",
+   "--gray-500": "#758E69",
+   "--gray-600": "#5D7153",
+   "--gray-700": "#45543D",
+   "--gray-800": "#2D3628",
+   "--gray-900": "#141912",
+   "--black": "#000000",
+   "--white": "#ffffff",
+   "--selection-background-color": "var(--mosses-400)",
+   "--selection-text-color": "var(--text-color-base)",
+   "--text-color-base": "var(--black)",
+   "--background-color-base": "var(--gray-100)",
+   "--link-color": "var(--forest-800)",
+   "--blockquote-text-color": "var(--forest-800)",
+   "--mark-background-color": "var(--mosses-400)",
+   "--mark-text-color": "var(--text-color-base)",
+   "--footnotes-text-color": "var(--gray-900)",
+   "--footnotes-hr-border-color": "var(--gray-500)",
+   "--ins-highlight-color": "var(--mosses-500)",
+   "--ins-text-color": "inherit",
+   "--font-size-xsmall": ".875rem",
+   "--font-size-small": ".9375rem",
+   "--font-size-medium": "1.125rem",
+   "--font-size-large": "1.25rem",
+   "--font-size-xl": "1.75rem",
+   "--font-size-4xl": "2.5rem",
+   "--font-size-5xl": "3.3rem",
+   "--font-size-6xl": "4rem",
+   "--body-copy-size": "1.25rem",
+   "--title-font-size": "var(--font-size-xl)",
+   "--font-weight-base": "400",
+   "--font-weight-semibold": "600",
+   "--font-weight-bold": "700",
+   "--line-height-none": "1",
+   "--line-height-tight": ".875",
+   "--line-height-base": "1.12",
+   "--line-height-snug": "1.375",
+   "--font-family-serif": "'Georgia', serif",
+   "--font-family-mono": "'SFMono-Regular', 'Menlo', monospace",
+   "--font-family-sans": "'soehne-web', 'Univers', 'Helvetica', '-apple-system', 'BlinkMacSystemFont', sans-serif",
+   "--font-family-base": "var(--font-family-sans)",
+   "--letter-spacing-tight": "-.015em",
+   "--letter-spacing-wider": ".05em",
+   "--border-radius": ".25rem",
+   "--border-width": "2px",
+   "--border-width-thick": "4px"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    25
+   ],
+   [
+    "rgb(55, 84, 47)",
+    11
+   ],
+   [
+    "rgb(117, 142, 105)",
+    4
+   ]
+  ],
+  "backgrounds": [],
+  "fonts": [
+   [
+    "soehne-web 400",
+    37
+   ],
+   [
+    "soehne-web 600",
+    2
+   ],
+   [
+    "soehne-web 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "26.4px",
+    27
+   ],
+   [
+    "14px",
+    8
+   ],
+   [
+    "16px",
+    2
+   ],
+   [
+    "18px",
+    2
+   ],
+   [
+    "40px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Le journal de Louis-Olivier Brassard",
+  "lang": "fr",
+  "description": "Idées, notes, réactions d’un jeune artisan-penseur du numérique.",
+  "h1": [],
+  "nav": [
+   "Journal",
+   "Notes",
+   "fr",
+   "en"
+  ]
+ },
+ "fontsLoaded": [
+  "soehne-web 400",
+  "soehne-web 600"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 1263,
+ "mobilePageHeight": 1489,
+ "mobileOverflowX": false
+}

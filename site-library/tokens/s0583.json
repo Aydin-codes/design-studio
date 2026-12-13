@@ -1,0 +1,91 @@
+{
+ "id": "s0583",
+ "url": "https://letterclub.org",
+ "capturedAt": "2026-12-11T05:39:54.071Z",
+ "finalUrl": "https://letterclub.org/",
+ "tokens": {
+  "title": "Letter Club",
+  "body": "rgb(247, 243, 236)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(36, 61, 232)",
+    27
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgb(36, 61, 232)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Instrument Sans 400",
+    19
+   ],
+   [
+    "Instrument Sans 700",
+    8
+   ],
+   [
+    "Instrument Sans 900",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    20
+   ],
+   [
+    "14px",
+    8
+   ]
+  ],
+  "radii": [
+   [
+    "10px",
+    1
+   ],
+   [
+    "4px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Letter Club",
+  "lang": "",
+  "description": "Create a private group newsletter, where the email recipients are not only the readers — they're the ones writing the content too.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Instrument Sans 400 700 italic",
+  "Instrument Sans 400 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 1068,
+ "mobilePageHeight": 2657,
+ "mobileOverflowX": false
+}

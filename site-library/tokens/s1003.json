@@ -1,0 +1,126 @@
+{
+ "id": "s1003",
+ "url": "https://studiobrophy.com",
+ "capturedAt": "2026-12-11T05:49:27.514Z",
+ "finalUrl": "https://studiobrophy.com/",
+ "tokens": {
+  "title": "Studio Brophy",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {
+   "--colour-black": "#000",
+   "--colour-alto": "#dfdfdf",
+   "--colour-alto-dark": "#d8d8d8",
+   "--colour-white": "#fff",
+   "--type-body-lh": "1.375",
+   "--type-h1-lh": "1.2692307692",
+   "--type-h2-lh": "1.375",
+   "--type-h3-lh": "0.8",
+   "--type-body-size": "0.8rem",
+   "--type-h1-size": "1.2rem",
+   "--type-h2-size": "0.8rem",
+   "--type-h3-size": "0.6rem",
+   "--type-sm-body-lh": "1.3333333333",
+   "--type-sm-h1-lh": "1.2307692308",
+   "--type-sm-h2-lh": "1.3333333333",
+   "--type-sm-h3-lh": "0.875",
+   "--type-sm-body-size": "1.2rem",
+   "--type-sm-h1-size": "2.6rem",
+   "--type-sm-h2-size": "1.2rem",
+   "--type-sm-h3-size": "0.8rem",
+   "--type-md-body-lh": "1.3333333333",
+   "--type-md-h1-lh": "1.3181818182",
+   "--type-md-h2-lh": "1.3333333333",
+   "--type-md-h3-lh": "1",
+   "--type-md-body-size": "1.2rem",
+   "--type-md-h1-size": "2.2rem",
+   "--type-md-h2-size": "1.2rem",
+   "--type-md-h3-size": "0.7rem",
+   "--type-lg-body-lh": "1.3333333333",
+   "--type-lg-h1-lh": "1.2307692308",
+   "--type-lg-h2-lh": "1.3333333333",
+   "--type-lg-h3-lh": "0.875",
+   "--type-lg-body-size": "1.2rem",
+   "--type-lg-h1-size": "2.6rem",
+   "--type-lg-h2-size": "1.2rem",
+   "--type-lg-h3-size": "0.8rem",
+   "--type-xl-body-lh": "1.3333333333",
+   "--type-xl-h1-lh": "1.2",
+   "--type-xl-h2-lh": "1.3333333333",
+   "--type-xl-h3-lh": "0.875",
+   "--type-xl-body-size": "1.2rem",
+   "--type-xl-h1-size": "3rem",
+   "--type-xl-h2-size": "1.2rem",
+   "--type-xl-h3-size": "0.8rem"
+  },
+  "textColors": [
+   [
+    "rgb(223, 223, 223)",
+    48
+   ],
+   [
+    "rgba(0, 0, 0, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(223, 223, 223)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "MessinaSans-Book 400",
+    49
+   ]
+  ],
+  "fontSizes": [
+   [
+    "21.6px",
+    31
+   ],
+   [
+    "14.4px",
+    8
+   ],
+   [
+    "0px",
+    7
+   ],
+   [
+    "54px",
+    3
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": [
+   "https://studiobrophy.com/asset/font/MessinaSansWeb-Book.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Studio Brophy",
+  "lang": "en",
+  "description": "Studio Brophy",
+  "h1": [
+   "Studio Brophy"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "MessinaSans-Book 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

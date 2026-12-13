@@ -1,0 +1,77 @@
+{
+ "id": "s0817",
+ "url": "https://goldsworthystudio.com",
+ "capturedAt": "2026-12-11T05:45:12.827Z",
+ "finalUrl": "https://goldsworthystudio.com/",
+ "tokens": {
+  "title": "Home",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(206, 206, 205)",
+    8
+   ],
+   [
+    "rgb(172, 174, 172)",
+    5
+   ],
+   [
+    "rgb(230, 231, 230)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(139, 142, 138)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgb(90, 93, 89)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "nb-international 400",
+    16
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18px",
+    13
+   ],
+   [
+    "60px",
+    3
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Home",
+  "lang": "en-US",
+  "description": "Goldsworthy is a furniture and design studio based in Auckland, New Zealand.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "nb-international 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

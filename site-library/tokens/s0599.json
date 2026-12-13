@@ -1,0 +1,133 @@
+{
+ "id": "s0599",
+ "url": "https://willpatersondesign.myflodesk.com",
+ "capturedAt": "2026-12-11T05:40:08.388Z",
+ "finalUrl": "https://willpatersondesign.myflodesk.com/",
+ "tokens": {
+  "title": "A guide to the professional world of brand identity",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(56, 56, 56)",
+    44
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgb(247, 244, 237)",
+    1
+   ],
+   [
+    "rgb(244, 96, 54)",
+    1
+   ],
+   [
+    "rgb(36, 26, 23)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "pp-editorial-new 200",
+    36
+   ],
+   [
+    "pp-editorial-new 400",
+    4
+   ],
+   [
+    "acumin-pro 500",
+    4
+   ],
+   [
+    "sebastian-bobby-slanted 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18px",
+    30
+   ],
+   [
+    "12px",
+    4
+   ],
+   [
+    "16px",
+    4
+   ],
+   [
+    "36px",
+    3
+   ],
+   [
+    "20px",
+    2
+   ],
+   [
+    "22px",
+    1
+   ],
+   [
+    "88px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "100%",
+    14
+   ],
+   [
+    "29px",
+    9
+   ],
+   [
+    "24px",
+    4
+   ],
+   [
+    "16px",
+    4
+   ],
+   [
+    "8px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "A guide to the professional world of brand identity",
+  "lang": "en",
+  "description": "From beginner designers, to seasoned vets, I love to share my brand identity process and the behind-the-scenes of my creative agency.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "acumin-pro 500",
+  "sebastian-bobby-slanted 400",
+  "pp-editorial-new 200",
+  "pp-editorial-new 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 2548,
+ "mobilePageHeight": 2202,
+ "mobileOverflowX": false
+}

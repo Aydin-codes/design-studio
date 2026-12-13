@@ -1,0 +1,243 @@
+{
+ "id": "s1220",
+ "url": "https://phive.pt/en",
+ "capturedAt": "2026-12-11T05:54:49.346Z",
+ "finalUrl": "https://phive.pt/en",
+ "tokens": {
+  "title": "Phive — It's not just fitness. It's living fully",
+  "body": "rgb(255, 217, 4)",
+  "cssVars": {
+   "--lvh": "1lvh",
+   "--dvh": "1dvh",
+   "--svh": "1svh",
+   "--grid-num-cols": "16",
+   "--grid-max-width": "106.25rem",
+   "--grid-col-width": "6.25%",
+   "--grid-padding": "clamp(8px,3.242px + 100vw * .0122,24px)",
+   "--grid-gutter": "clamp(2px,-.964px + 100vw * .0076,12px)",
+   "--grid-inset": "calc(var(--grid-padding) + var(--grid-gutter))",
+   "--modal-width": "calc(var(--grid-padding) + var(--grid-gutter) + (var(--computed-100vw) - 2*var(--grid-padding))/var(--grid-num-cols)*26 - var(--grid-gutter)*2)",
+   "--menu-gap": "calc(clamp(48px, 46.206px + 100vw * .0046, 54px) + 32px)",
+   "--menu-width": "326px",
+   "--xxlarge": "2000px",
+   "--xlarge": "1700px",
+   "--large": "1440px",
+   "--medium": "1290px",
+   "--small": "1023px",
+   "--xsmall": "743px",
+   "--xxsmall": "410px",
+   "--initial-100vh": "100svh",
+   "--native-scrollbar-width": "calc(100vw - 100%)",
+   "--computed-100vh": "100vh",
+   "--computed-100vw": "calc(100vw - var(--native-scrollbar-width))",
+   "--iti-hover-color": "rgba(0,0,0,.05)",
+   "--iti-border-color": "#ccc",
+   "--iti-dialcode-color": "#999",
+   "--iti-dropdown-bg": "#fff",
+   "--iti-spacer-horizontal": "8px",
+   "--iti-flag-height": "12px",
+   "--iti-flag-width": "16px",
+   "--iti-border-width": "1px",
+   "--iti-arrow-height": "4px",
+   "--iti-arrow-width": "6px",
+   "--iti-triangle-border": "calc(var(--iti-arrow-width)/2)",
+   "--iti-arrow-padding": "6px",
+   "--iti-arrow-color": "#555",
+   "--iti-path-flags-1x": "url(./flags.a2kmUSbF.webp)",
+   "--iti-path-flags-2x": "url(./flags_2x.gR6KPp3x.webp)",
+   "--iti-path-globe-1x": "url(data:image/webp;base64,UklGRvoBAABXRUJQVlA4TO4BAAAvE8AEENXIkiRZtZu7H33ql07cqTlilvbz9i4tosSMZma27zWzHRGyIEk2bcu2bdvGn23btm3btm3btm0/m5PqAEkLTYYwxTPAW84Tl6wNgmvIqptKKH9nYAr4xle+TML/BDI2LSg6QHKT/nngE4+ZMIUePUGeTvly+YoV8F1DtkGUzlfst2LUKTX6PaWZeMWiDqN6PgcciGa2boYPmxlR5bIIL5l6RVyDYMXmY1f10pGb7PmAN6sRTBTN3N9C9Zi/LbVhlL+Oo2M7RxoE/a4+/nDjeBrSVwtGYXGGMIrUbJzCU1LgFftP9K1hkpOXmBim30cIJ1hgOkSwMhYCMgmaw7rXcfT5/wQcFhrcuaOEBuq5ytYblLPBEhV0Aq/ZqcDn/6RUDgrUL0/0UZgK/p+rR8/4nZAqFfuXA6TbtFQyJSe4gpj6T19a5q+HLEkox0mlWXvbIGbuJw28fkozjybhT5oXHNY4py5rH1CflcyeB1fId9wXDAvFmz/8m6AE/8TgYzEVGoRMCKUhND7PQho7jGo1utkdV559cm3llGFs3sxBZrmGbEExop91jyfg5G7BmCCi6evNaSDFBrG3vyaRNzt+HJ9kQpVbgj+xFUoNgr3abxqGfH3WfQq9lp5UZPRW74ZbFgpq+EGo67dUAQ==)",
+   "--iti-path-globe-2x": "url(data:image/webp;base64,UklGRlwFAABXRUJQVlA4TE8FAAAvJ8AJEEfHKJIkKdmcgvjj3wwill7QwKhtJEnOnIDmv/zJLAdGbSNJcuYENP/lT2Y5OGwjSZHmtL3wTFl9tp8SM/9xz47Ctm2b7mnwDggKFNd77jgHyxhIYVvLQBDEHEBKRQBIOXzQpAhiBQCIAMaIAACHhAQHIMFhhRkSRt1hlRIYDAZDhiE3CVrBS2gFkZGRYdA6mjQQBYAv6yOZSVAQCoPWMCWBIBQKwtCCUBANFARBlChBfPCG/dZUjxJECYJQECU+KGFQEC1YdN/NSUNRTDm4osQBGUwFjDFCBOYRo9QWxAmPlKQECRERMbVLCZapZ0owSrnz3hb6/P8auL9vAwr7/xeS5EV9q2sWU2vbtjla27Zt28akprq6a3bPtm2np87eJIvePUzd9fvoXkT0fwK4Vwdo8t6qyQW+O7Tn4k7NAdvi/jMR0fGpwhglhZBKm3B0pzvg3JcDrUuMEn7SDaUIRTLhhqb/AbDvw+bbJToMEq5QflFfv+QhJVPxcmkm/Ih9TzZfFxk/CJUnP7zMykJqnhsqQ51M6tTv2Pdgc/GKCuKmaI96HlhVAJy4vWVWWgRSfYJ9l4jv+4aB0F15Td3kH1YW4DiMnEJHGSaFOoOdw4LxOhCqPTf0JvLys6I8Wv/9BeeuhEkZfE+UZfNSOumqT+CArgHwbBHZw+ZB00AGeiYxIKKudH2zDxg97VK7FxdO6+9Pmt3l4J/bZR58rtyEOY6dtdhcMbPh2jsyNKr3mNnDy+c8Pig0od5wGXakg7DYgYgfU5648s0fC0Ljv9SigQVrHwUafXVgmNE92zBBBeYjsHn5L6Emz/6776EnxwJUsqKADMDmq8fG/T16fujr7lhknhheLG4PPwFD15IXs2xWFWBZVj4ndDW+fDItPRncssi75Fxv/iHQQL2PDbkg4k/zP/BfgfR1axxy59PM/IYdsypZWUCUiTlck2/zTz4fm3LzqkNlxxnzW+A4fK4vkbNrIbn7bgVoKn3djQu90krrllynQ1g7v2rpjUYsfeR6tdLSaqV5w5fR6E5+k8BVT/0aqqSXDAdV4wvpCplTCJnbFTLb9dTEHjoQQiTMC7Ah3PPuwbffOfD+xP4d3s7uMGDC+wcOvrs7kVKTZ6m4EMIVfn1O61JyrnuU3EM3A3znefrp142f5cnmnDXNyXecPFYUYNt2pVUlvot//qWFDszz9aTrCuGpQVX4Wn+KAw6rCrAgw/eqLZXQVQfmXZ5QnnCF2wrwdlJ5F8DhC1MP/itRnhv+wmHji7hpT+x0tekziRw7jxUF2LZznX3xOydH3e5fVhYWO5QOlClPzYFX9EMD65P9bBHZ16fLq7dHfrlal5vO2LxuKkTcfABvjZDxwsWvf9hs7pCv2ry5cowvB2/8iosq5YraWHw7JCxLyaAWZPoUrilMaRMKo8WwpQv0z2AXqnLzLA42H5gKEVcTuM76RfDtpVrzh9b5oTp0e5SI+Topy78hAzFm6QqRMN2gugNYLH0EoHF6Pyw3vm+OYQMRlwPpCd+sAep/WQ1OPGZZ13lO0ugpE0+m1xGRbdNKe67wzTN3Nouw3yfw03WH+nrnqUAnEul5YOXA5o20L4SnAiXjoX6f7Pm6RIeBl14EGe4a8VLad4UnvZTwysxR2DtOumEiUOpliLi7FWNb2vOEK4QQnnyoIav+Ko9XhGbUF1gZ7tWKcVBLX+T05HkOGmn0iA4WjsW9Ww6ny3WiTAjhyd41WWfGrv4sAof7t/l+ppGJlFeR7oBVr4kF2BYP0oYjDxsZpjuTsQDHsXjAUYxrrwwe9gGWRRRZ3CcA)",
+   "--iti-flag-sprite-width": "3904px",
+   "--iti-flag-sprite-height": "12px",
+   "--iti-mobile-popup-margin": "30px"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    266
+   ],
+   [
+    "rgb(22, 16, 3)",
+    166
+   ],
+   [
+    "rgb(255, 224, 0)",
+    41
+   ],
+   [
+    "rgb(255, 229, 0)",
+    11
+   ],
+   [
+    "rgb(255, 244, 166)",
+    7
+   ],
+   [
+    "rgb(0, 0, 0)",
+    5
+   ],
+   [
+    "rgb(20, 20, 20)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(0, 0, 0, 0.05)",
+    26
+   ],
+   [
+    "rgb(255, 251, 209)",
+    19
+   ],
+   [
+    "rgb(22, 16, 3)",
+    16
+   ],
+   [
+    "rgb(255, 224, 0)",
+    13
+   ],
+   [
+    "rgb(255, 255, 255)",
+    10
+   ],
+   [
+    "rgb(255, 229, 0)",
+    3
+   ],
+   [
+    "color(srgb 1 0.878431 0 / 0.1)",
+    2
+   ],
+   [
+    "color(srgb 1 1 1 / 0.4)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "PPFormula 400",
+    221
+   ],
+   [
+    "sans-serif 400",
+    164
+   ],
+   [
+    "sans-serif 700",
+    64
+   ],
+   [
+    "sans-serif 600",
+    22
+   ],
+   [
+    "PureHeart 400",
+    16
+   ],
+   [
+    "AcidGrotesk 400",
+    11
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15px",
+    227
+   ],
+   [
+    "295.125px",
+    180
+   ],
+   [
+    "12px",
+    19
+   ],
+   [
+    "72.025px",
+    14
+   ],
+   [
+    "27.255px",
+    7
+   ],
+   [
+    "28.632px",
+    6
+   ],
+   [
+    "11.575px",
+    6
+   ],
+   [
+    "9.575px",
+    6
+   ],
+   [
+    "27.98px",
+    5
+   ],
+   [
+    "125.75px",
+    5
+   ]
+  ],
+  "radii": [
+   [
+    "15px",
+    26
+   ],
+   [
+    "60px",
+    19
+   ],
+   [
+    "100%",
+    14
+   ],
+   [
+    "7.5px",
+    13
+   ],
+   [
+    "32px",
+    9
+   ],
+   [
+    "30.416px",
+    4
+   ],
+   [
+    "3.75px",
+    3
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://phive.pt/fonts/AcidGroteskVF.woff2",
+   "https://phive.pt/fonts/PPFormula.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Phive — It's not just fitness. It's living fully",
+  "lang": "en",
+  "description": "It's not just fitness. It's living fully\n",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "AcidGrotesk normal",
+  "PPFormula normal",
+  "PureHeart normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 8,
+  "video": 6,
+  "libs": []
+ },
+ "pageHeight": 15555,
+ "mobilePageHeight": 7000,
+ "mobileOverflowX": false
+}

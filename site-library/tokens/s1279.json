@@ -1,0 +1,100 @@
+{
+ "id": "s1279",
+ "url": "https://whatbars.com",
+ "capturedAt": "2026-12-11T05:56:44.986Z",
+ "finalUrl": "https://whatbars.com/",
+ "tokens": {
+  "title": "WhatBars — The Bicycle Handlebar Database",
+  "body": "rgb(229, 229, 229)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(165, 165, 165)",
+    914
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(0, 0, 0, 0.05)",
+    65
+   ],
+   [
+    "rgb(40, 40, 40)",
+    4
+   ],
+   [
+    "rgb(229, 229, 229)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Lato 400",
+    775
+   ],
+   [
+    "Lato 700",
+    136
+   ],
+   [
+    "Lato 500",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    904
+   ],
+   [
+    "6px",
+    7
+   ],
+   [
+    "13.8px",
+    3
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/css2?family=Lekton:ital,wght@0,400;0,700;1,400&display=swap",
+   "https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "WhatBars — The Bicycle Handlebar Database",
+  "lang": "",
+  "description": "The internets guide to help you compare comfort / alt bicycle handlebars online.",
+  "h1": [],
+  "nav": [
+   "Blog",
+   "About",
+   "Donate",
+   "View",
+   "View",
+   "View",
+   "View",
+   "View",
+   "View",
+   "View",
+   "View",
+   "View",
+   "View",
+   "View"
+  ]
+ },
+ "fontsLoaded": [
+  "Lato 400",
+  "Lato 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 4961,
+ "mobilePageHeight": 7266,
+ "mobileOverflowX": false
+}

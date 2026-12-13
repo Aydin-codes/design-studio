@@ -1,0 +1,141 @@
+{
+ "id": "s0681",
+ "url": "https://madremezcal.com",
+ "capturedAt": "2026-12-11T05:41:52.988Z",
+ "finalUrl": "https://madremezcal.com/",
+ "tokens": {
+  "title": "Madre Mezcal",
+  "body": "rgb(183, 65, 42)",
+  "cssVars": {
+   "--color-black": "255 255 255"
+  },
+  "textColors": [
+   [
+    "rgb(235, 222, 199)",
+    131
+   ],
+   [
+    "rgb(4, 5, 3)",
+    15
+   ],
+   [
+    "rgb(183, 65, 42)",
+    11
+   ],
+   [
+    "rgb(0, 0, 0)",
+    8
+   ],
+   [
+    "rgb(242, 108, 50)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(252, 240, 237)",
+    4
+   ],
+   [
+    "rgb(4, 5, 3)",
+    1
+   ],
+   [
+    "rgba(4, 5, 3, 0.8)",
+    1
+   ],
+   [
+    "",
+    1
+   ],
+   [
+    "rgb(235, 222, 199)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Highway Gothic Wide 400",
+    103
+   ],
+   [
+    "Nouveau Hippie JNL 400",
+    34
+   ],
+   [
+    "Highway Gothic Expanded 400",
+    20
+   ],
+   [
+    "Letter Gothic Std 400",
+    7
+   ],
+   [
+    "Highway Gothic 400",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    65
+   ],
+   [
+    "16px",
+    58
+   ],
+   [
+    "48px",
+    18
+   ],
+   [
+    "64px",
+    16
+   ],
+   [
+    "24px",
+    8
+   ],
+   [
+    "14px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Madre Mezcal",
+  "lang": "en",
+  "description": "Artisanal goods made by Madre Mezcal.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Highway Gothic 400",
+  "Highway Gothic Wide 400",
+  "Highway Gothic Expanded 200",
+  "Letter Gothic Std 200",
+  "Nouveau Hippie JNL 200"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 846,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,225 @@
+{
+ "id": "s0129",
+ "url": "https://aaavatar.nl",
+ "capturedAt": "2026-12-11T05:28:18.150Z",
+ "finalUrl": "https://aaavatar.nl/",
+ "tokens": {
+  "title": "Aaavatar – One consistent profile photo for everyone on your team",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    17
+   ],
+   [
+    "rgb(110, 110, 110)",
+    11
+   ],
+   [
+    "rgb(255, 255, 255)",
+    9
+   ],
+   [
+    "rgba(28, 25, 23, 0.7)",
+    4
+   ],
+   [
+    "rgb(28, 25, 23)",
+    4
+   ],
+   [
+    "rgba(255, 255, 255, 0.5)",
+    4
+   ],
+   [
+    "rgb(255, 0, 0)",
+    2
+   ],
+   [
+    "rgb(7, 60, 49)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    12
+   ],
+   [
+    "rgb(0, 0, 0)",
+    7
+   ],
+   [
+    "rgb(240, 240, 240)",
+    6
+   ],
+   [
+    "rgb(235, 235, 235)",
+    3
+   ],
+   [
+    "rgb(213, 244, 102)",
+    1
+   ],
+   [
+    "rgb(255, 0, 0)",
+    1
+   ],
+   [
+    "rgb(16, 9, 5)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Gilroy Bold 700",
+    23
+   ],
+   [
+    "Inter 400",
+    12
+   ],
+   [
+    "Bitcount Single 500",
+    9
+   ],
+   [
+    "Gilroy Medium 500",
+    8
+   ]
+  ],
+  "fontSizes": [
+   [
+    "24px",
+    13
+   ],
+   [
+    "16px",
+    12
+   ],
+   [
+    "14px",
+    7
+   ],
+   [
+    "26px",
+    6
+   ],
+   [
+    "40px",
+    4
+   ],
+   [
+    "13px",
+    4
+   ],
+   [
+    "96px",
+    2
+   ],
+   [
+    "22px",
+    1
+   ],
+   [
+    "170px",
+    1
+   ],
+   [
+    "72px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "20px",
+    32
+   ],
+   [
+    "4px",
+    25
+   ],
+   [
+    "50%",
+    18
+   ],
+   [
+    "100px",
+    10
+   ],
+   [
+    "1000px",
+    9
+   ],
+   [
+    "8px",
+    9
+   ],
+   [
+    "14px",
+    4
+   ],
+   [
+    "500px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.45) 0px 10px 24px 0px",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0.5) 0px 12px 28px 0px",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0.25) 0px 6px 16px 0px",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0.12) 0px 4px 12px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.35) 0px 8px 20px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.gstatic.com/"
+  ]
+ },
+ "meta": {
+  "title": "Aaavatar – One consistent profile photo for everyone on your team",
+  "lang": "",
+  "description": "Give your whole team matching, on-brand profile pictures from their own photos. Automatic background removal, brand backgrounds and one-click retouching for organisations, photographers and individuals.",
+  "h1": [
+   "One consistent look for your whole team’s profile photos"
+  ],
+  "nav": [
+   "aaavatar",
+   "Use cases",
+   "Blog",
+   "Pricing",
+   "Download for Mac",
+   "Download for Mac"
+  ]
+ },
+ "fontsLoaded": [
+  "Bitcount Single 500",
+  "Gilroy Bold 700",
+  "Gilroy Medium 500",
+  "Inter 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 10,
+  "video": 4,
+  "libs": []
+ },
+ "pageHeight": 7836,
+ "mobilePageHeight": 7736,
+ "mobileOverflowX": false
+}

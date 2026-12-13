@@ -1,0 +1,258 @@
+{
+ "id": "s0177",
+ "url": "https://www.printablemockups.com",
+ "capturedAt": "2026-12-11T05:29:33.737Z",
+ "finalUrl": "https://www.printablemockups.com/",
+ "tokens": {
+  "title": "Printable Mockups — Build your own wireframe templates with drag & drop",
+  "body": "rgb(251, 250, 247)",
+  "cssVars": {
+   "--bg": "#FBFAF7",
+   "--ink": "#0A0A0A",
+   "--accent": "#E85D1F",
+   "--line": "#ECEAE3"
+  },
+  "textColors": [
+   [
+    "rgb(10, 10, 10)",
+    41
+   ],
+   [
+    "rgb(107, 107, 107)",
+    41
+   ],
+   [
+    "rgb(31, 31, 31)",
+    20
+   ],
+   [
+    "rgb(232, 93, 31)",
+    18
+   ],
+   [
+    "rgb(154, 154, 154)",
+    17
+   ],
+   [
+    "rgb(85, 85, 85)",
+    10
+   ],
+   [
+    "rgb(255, 255, 255)",
+    8
+   ],
+   [
+    "rgb(82, 82, 82)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    42
+   ],
+   [
+    "rgb(255, 232, 219)",
+    15
+   ],
+   [
+    "rgb(251, 250, 247)",
+    6
+   ],
+   [
+    "rgb(10, 10, 10)",
+    4
+   ],
+   [
+    "rgb(232, 93, 31)",
+    3
+   ],
+   [
+    "rgba(251, 191, 36, 0.9)",
+    3
+   ],
+   [
+    "rgb(226, 223, 214)",
+    2
+   ],
+   [
+    "rgba(251, 250, 247, 0.75)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Onest 500",
+    57
+   ],
+   [
+    "Onest 400",
+    54
+   ],
+   [
+    "JetBrains Mono 400",
+    44
+   ],
+   [
+    "JetBrains Mono 500",
+    13
+   ],
+   [
+    "Onest 450",
+    6
+   ],
+   [
+    "Onest 600",
+    3
+   ],
+   [
+    "Onest 800",
+    1
+   ],
+   [
+    "Onest 650",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13.5px",
+    30
+   ],
+   [
+    "14px",
+    19
+   ],
+   [
+    "13px",
+    16
+   ],
+   [
+    "11px",
+    13
+   ],
+   [
+    "14.5px",
+    12
+   ],
+   [
+    "17px",
+    12
+   ],
+   [
+    "16px",
+    12
+   ],
+   [
+    "10px",
+    12
+   ],
+   [
+    "10.5px",
+    8
+   ],
+   [
+    "64px",
+    7
+   ]
+  ],
+  "radii": [
+   [
+    "999px",
+    21
+   ],
+   [
+    "8px",
+    15
+   ],
+   [
+    "9999px",
+    12
+   ],
+   [
+    "20px",
+    12
+   ],
+   [
+    "10px",
+    8
+   ],
+   [
+    "16px",
+    7
+   ],
+   [
+    "14px",
+    5
+   ],
+   [
+    "4px",
+    5
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.02) 0px 1px 0px 0px, rgba(255, 255, 255, 0.6) 0px 0px 0px 1px inset",
+    6
+   ],
+   [
+    "rgba(255, 255, 255, 0.6) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0.04) 0px 2px 4px 0px, rgba(0, 0, 0, 0.15) 0px 24px 60px -16px",
+    5
+   ],
+   [
+    "rgba(255, 255, 255, 0.18) 0px 1px 0px 0px inset, rgba(232, 93, 31, 0.25) 0px 2px 4px 0px, rgba(232, 93, 31, 0.4) 0px 8px 24px -6px",
+    4
+   ],
+   [
+    "rgba(255, 255, 255, 0.6) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0.04) 0px 1px 2px 0px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.2) 0px 2px 12px 0px",
+    3
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Onest:wght@300;400;450;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Printable Mockups — Build your own wireframe templates with drag & drop",
+  "lang": "en",
+  "description": "Design your own printable UI mockups and wireframes with the drag-and-drop builder. Pick device frames, arrange your layout, export and print. Free and open source.",
+  "h1": [
+   "Create mockups\nyou can actually hold."
+  ],
+  "nav": [
+   "Printable Mockups",
+   "Features",
+   "Templates",
+   "Builder",
+   "How it works",
+   "Open source",
+   "FAQ",
+   "Open the builder"
+  ]
+ },
+ "fontsLoaded": [
+  "JetBrains Mono 400",
+  "JetBrains Mono 500",
+  "Onest 400",
+  "Onest 450",
+  "Onest 500",
+  "Onest 600",
+  "Onest 700",
+  "Onest 800"
+ ],
+ "motionHints": {
+  "runningAnimations": 9,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 9427,
+ "mobilePageHeight": 12604,
+ "mobileOverflowX": false
+}

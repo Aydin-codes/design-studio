@@ -1,0 +1,37 @@
+{
+ "id": "s0913",
+ "url": "https://renecoignard.com",
+ "capturedAt": "2026-12-11T05:47:22.540Z",
+ "finalUrl": "https://renecoignard.com/",
+ "tokens": {
+  "title": "René Coignard",
+  "body": "rgb(249, 249, 249)",
+  "cssVars": {
+   "--framed": "0"
+  },
+  "textColors": [],
+  "backgrounds": [],
+  "fonts": [],
+  "fontSizes": [],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "René Coignard",
+  "lang": "en",
+  "description": "René Coignard is a German electronic music composer based in Wolfen-Nord.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 6,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

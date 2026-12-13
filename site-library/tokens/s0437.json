@@ -1,0 +1,68 @@
+{
+ "id": "s0437",
+ "url": "http://dennisadelmann.de",
+ "capturedAt": "2026-12-11T05:36:42.160Z",
+ "finalUrl": "https://dennisadelmann.com/",
+ "tokens": {
+  "title": "Dennis Adelmann",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--text": "#999999",
+   "--text-hover": "rgba(153,153,153,.56)",
+   "--bg": "#ffffff",
+   "--vh": "1vh"
+  },
+  "textColors": [
+   [
+    "rgb(153, 153, 153)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter Display 500",
+    6
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    6
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": [
+   "https://dennisadelmann.com/assets/fonts/inter-display-500-latin.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Dennis Adelmann",
+  "lang": "de",
+  "description": "Dennis Adelmann – Digital Designer",
+  "h1": [],
+  "nav": [
+   "x.com",
+   "Instagram"
+  ]
+ },
+ "fontsLoaded": [
+  "Inter Display 500",
+  "Inter Display Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,176 @@
+{
+ "id": "s0517",
+ "url": "https://www.madebyporter.com",
+ "capturedAt": "2026-12-11T05:38:42.415Z",
+ "finalUrl": "https://madebyporter.com/",
+ "tokens": {
+  "title": "Made by Porter | Custom Websites and Apps for Founders and Service Businesses",
+  "body": "rgb(26, 26, 26)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    100
+   ],
+   [
+    "oklch(0.556 0 0)",
+    64
+   ],
+   [
+    "oklab(0.999994 0.0000455677 0.0000200868 / 0.7)",
+    32
+   ],
+   [
+    "oklch(0.708 0 0)",
+    25
+   ],
+   [
+    "oklab(0.999994 0.0000455677 0.0000200868 / 0.8)",
+    10
+   ],
+   [
+    "oklch(0.922 0 0)",
+    10
+   ],
+   [
+    "oklch(0.87 0 0)",
+    9
+   ],
+   [
+    "oklab(0.999994 0.0000455677 0.0000200868 / 0.6)",
+    5
+   ]
+  ],
+  "backgrounds": [
+   [
+    "oklab(0.269 0 0 / 0.2)",
+    30
+   ],
+   [
+    "oklab(0.269 0 0 / 0.3)",
+    25
+   ],
+   [
+    "rgb(26, 26, 26)",
+    12
+   ],
+   [
+    "oklch(0.269 0 0)",
+    3
+   ],
+   [
+    "oklch(0.205 0 0)",
+    2
+   ],
+   [
+    "rgb(255, 44, 90)",
+    1
+   ],
+   [
+    "oklab(0.205 0 0 / 0.8)",
+    1
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.1)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Helvetica Neue 400",
+    191
+   ],
+   [
+    "Helvetica Neue 500",
+    69
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    88
+   ],
+   [
+    "16px",
+    55
+   ],
+   [
+    "12px",
+    47
+   ],
+   [
+    "20px",
+    25
+   ],
+   [
+    "18px",
+    22
+   ],
+   [
+    "24px",
+    20
+   ],
+   [
+    "30px",
+    2
+   ],
+   [
+    "48px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    30
+   ],
+   [
+    "8px",
+    11
+   ],
+   [
+    "3.35544e+07px",
+    5
+   ],
+   [
+    "2px",
+    1
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Made by Porter | Custom Websites and Apps for Founders and Service Businesses",
+  "lang": "en",
+  "description": "I design and build custom websites, online stores, and apps for founders and service businesses. You own everything. 5.0 on Clutch.",
+  "h1": [
+   "Made by Porter"
+  ],
+  "nav": [
+   "View all posts",
+   "Design Engineering",
+   "AI Agent Setup",
+   "Blog",
+   "Stack",
+   "Plan your budget",
+   "Linkedin",
+   "Twitter X",
+   "Instagram"
+  ]
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 15072,
+ "mobilePageHeight": 20976,
+ "mobileOverflowX": false
+}

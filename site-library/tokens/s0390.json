@@ -1,0 +1,111 @@
+{
+ "id": "s0390",
+ "url": "https://danny-garcia.com",
+ "capturedAt": "2026-12-11T05:35:44.936Z",
+ "finalUrl": "https://danny-garcia.com/",
+ "tokens": {
+  "title": "Danny Garcia | Engineer",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--c-primary": "rgb(209, 197, 173)",
+   "--c-secondary": "rgba(200, 200, 200, .85)",
+   "--c-tertiary": "hsl(88, 25%, 11%, .5)",
+   "--c-fourth": "hsl(88, 28%, 6%, .65)",
+   "--v-space": "6rem",
+   "--canvas-height": "80vh",
+   "--f-weight": "600",
+   "--border-radius": "min(10vw, var(--v-space))"
+  },
+  "textColors": [
+   [
+    "rgba(200, 200, 200, 0.85)",
+    28
+   ],
+   [
+    "rgb(209, 197, 173)",
+    13
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(29, 35, 21, 0.5)",
+    6
+   ],
+   [
+    "rgba(16, 20, 11, 0.65)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Avenir Next 600",
+    22
+   ],
+   [
+    "Avenir Next 400",
+    16
+   ],
+   [
+    "Avenir Next 700",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "24px",
+    27
+   ],
+   [
+    "48px",
+    6
+   ],
+   [
+    "22.4px",
+    5
+   ],
+   [
+    "32px",
+    2
+   ],
+   [
+    "104px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "96px",
+    1
+   ],
+   [
+    "96px 96px 0px 0px",
+    1
+   ],
+   [
+    "0px 0px 96px 96px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Danny Garcia | Engineer",
+  "lang": "en-US",
+  "description": "Danny Garcia, senior product software engineer at Shopify. Building useful software through systems design, thoughtful interfaces, and AI-assisted development.",
+  "h1": [
+   "Danny\nGarcia"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 5838,
+ "mobilePageHeight": 5037,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,176 @@
+{
+ "id": "s0030",
+ "url": "https://frames.so",
+ "capturedAt": "2026-12-11T05:24:54.997Z",
+ "finalUrl": "https://frames.so/",
+ "tokens": {
+  "title": "FRAMES | Media generation platform",
+  "body": "oklch(0.141 0.005 285.823)",
+  "cssVars": {
+   "--radius": ".625rem",
+   "--background": "oklch(100% 0 0)",
+   "--foreground": "oklch(14.1% .005 285.823)",
+   "--card": "oklch(100% 0 0)",
+   "--card-foreground": "oklch(14.1% .005 285.823)",
+   "--popover": "oklch(100% 0 0)",
+   "--popover-foreground": "oklch(14.1% .005 285.823)",
+   "--primary": "oklch(21% .006 285.885)",
+   "--primary-foreground": "oklch(98.5% 0 0)",
+   "--secondary": "oklch(96.7% .001 286.375)",
+   "--secondary-foreground": "oklch(21% .006 285.885)",
+   "--muted": "oklch(96.7% .001 286.375)",
+   "--muted-foreground": "oklch(55.2% .016 285.938)",
+   "--accent": "oklch(96.7% .001 286.375)",
+   "--accent-foreground": "oklch(21% .006 285.885)",
+   "--destructive": "oklch(57.7% .245 27.325)",
+   "--border": "oklch(92% .004 286.32)",
+   "--input": "oklch(92% .004 286.32)",
+   "--ring": "oklch(70.5% .015 286.067)",
+   "--chart-1": "oklch(64.6% .222 41.116)",
+   "--chart-2": "oklch(60% .118 184.704)",
+   "--chart-3": "oklch(39.8% .07 227.392)",
+   "--chart-4": "oklch(82.8% .189 84.429)",
+   "--chart-5": "oklch(76.9% .188 70.08)",
+   "--sidebar": "oklch(98.5% 0 0)",
+   "--sidebar-foreground": "oklch(14.1% .005 285.823)",
+   "--sidebar-primary": "oklch(21% .006 285.885)",
+   "--sidebar-primary-foreground": "oklch(98.5% 0 0)",
+   "--sidebar-accent": "oklch(96.7% .001 286.375)",
+   "--sidebar-accent-foreground": "oklch(21% .006 285.885)",
+   "--sidebar-border": "oklch(92% .004 286.32)",
+   "--sidebar-ring": "oklch(70.5% .015 286.067)",
+   "--marquee-vertical": "marquee-vertical var(--duration,45s)linear infinite",
+   "--marquee": "marquee var(--duration,30s)linear infinite"
+  },
+  "textColors": [
+   [
+    "oklch(0.985 0 0)",
+    25
+   ],
+   [
+    "oklch(0.21 0.006 285.885)",
+    5
+   ],
+   [
+    "oklch(0.705 0.015 286.067)",
+    5
+   ]
+  ],
+  "backgrounds": [
+   [
+    "oklch(0.92 0.004 286.32)",
+    5
+   ],
+   [
+    "oklch(0.274 0.006 286.033)",
+    5
+   ],
+   [
+    "oklch(1 0 0 / 0.1)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "Manrope 400",
+    28
+   ],
+   [
+    "Manrope 700",
+    4
+   ],
+   [
+    "Manrope 500",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    8
+   ],
+   [
+    "18px",
+    8
+   ],
+   [
+    "24px",
+    6
+   ],
+   [
+    "20px",
+    6
+   ],
+   [
+    "48px",
+    3
+   ],
+   [
+    "12px",
+    2
+   ],
+   [
+    "14px",
+    1
+   ],
+   [
+    "72px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "10px",
+    58
+   ],
+   [
+    "8px",
+    5
+   ],
+   [
+    "3.35544e+07px",
+    2
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 1px 2px 0px",
+    5
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Manrope:wght@200..800&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "FRAMES | Media generation platform",
+  "lang": "en",
+  "description": "Collect, validate, organize, and analyze product feedback in one place to make better product decisions, helping you build features your users will love.",
+  "h1": [
+   "FRAMES",
+   "Supercharge your design\nworkflow with AI",
+   "$14.99/mo"
+  ],
+  "nav": [
+   "Get started"
+  ]
+ },
+ "fontsLoaded": [
+  "Manrope 200 800"
+ ],
+ "motionHints": {
+  "runningAnimations": 16,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 4373,
+ "mobilePageHeight": 4737,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,275 @@
+{
+ "id": "s0131",
+ "url": "https://superwhisper.com",
+ "capturedAt": "2026-12-11T05:28:20.169Z",
+ "finalUrl": "https://superwhisper.com/",
+ "tokens": {
+  "title": "Superwhisper — AI Voice to Text for macOS, Windows, iOS & Android",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {
+   "--foreground-rgb": "255,255,255",
+   "--background-start-rgb": "0,0,0",
+   "--background-end-rgb": "0,0,0",
+   "--wave-delay-unit": "0.05s",
+   "--border-width": "1px",
+   "--default-width": "45px",
+   "--default-height": "10px",
+   "--hover-small-width": "60px",
+   "--hover-small-height": "16px",
+   "--active-width": "60px",
+   "--active-height": "34px",
+   "--hovered-width": "145px",
+   "--hovered-height": "42px",
+   "--window-margin": "10px",
+   "--tooltip-margin": "8px",
+   "--mode-select-width": "194px",
+   "--backdrop-color": "hsla(0,0%,100%,.3)",
+   "--pill-color": "#000",
+   "--pill-color-active": "rgba(0,0,0,.9)",
+   "--pill-color-muted": "rgba(0,0,0,.5)",
+   "--text-color": "#fff",
+   "--text-colour-muted": "hsla(0,0%,100%,.7)",
+   "--pure-black": "#000",
+   "--primary-foreground": "#fafafa"
+  },
+  "textColors": [
+   [
+    "rgb(250, 250, 250)",
+    2074
+   ],
+   [
+    "rgb(255, 255, 255)",
+    79
+   ],
+   [
+    "rgba(255, 255, 255, 0.6)",
+    47
+   ],
+   [
+    "rgb(112, 117, 124)",
+    47
+   ],
+   [
+    "rgb(136, 139, 145)",
+    41
+   ],
+   [
+    "rgb(0, 0, 0)",
+    35
+   ],
+   [
+    "rgba(255, 255, 255, 0.5)",
+    28
+   ],
+   [
+    "rgba(255, 255, 255, 0.7)",
+    27
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    15
+   ],
+   [
+    "rgb(0, 0, 0)",
+    14
+   ],
+   [
+    "rgba(255, 255, 255, 0.1)",
+    10
+   ],
+   [
+    "rgb(85, 85, 85)",
+    9
+   ],
+   [
+    "rgb(28, 29, 31)",
+    8
+   ],
+   [
+    "rgb(0, 136, 255)",
+    7
+   ],
+   [
+    "rgba(228, 232, 239, 0.1)",
+    6
+   ],
+   [
+    "rgb(26, 26, 26)",
+    5
+   ]
+  ],
+  "fonts": [
+   [
+    "ui-monospace 300",
+    2028
+   ],
+   [
+    "__Inter_d8ebd1 400",
+    276
+   ],
+   [
+    "__Inter_d8ebd1 500",
+    72
+   ],
+   [
+    "ui-monospace 400",
+    66
+   ],
+   [
+    "Flow Circular 400",
+    65
+   ],
+   [
+    "__Inter_d8ebd1 600",
+    42
+   ],
+   [
+    "__Inter_d8ebd1 700",
+    12
+   ],
+   [
+    "Inter 400",
+    6
+   ]
+  ],
+  "fontSizes": [
+   [
+    "6px",
+    2028
+   ],
+   [
+    "14px",
+    132
+   ],
+   [
+    "16px",
+    121
+   ],
+   [
+    "8px",
+    101
+   ],
+   [
+    "11px",
+    46
+   ],
+   [
+    "10px",
+    35
+   ],
+   [
+    "12px",
+    32
+   ],
+   [
+    "15px",
+    23
+   ],
+   [
+    "9px",
+    17
+   ],
+   [
+    "48px",
+    8
+   ]
+  ],
+  "radii": [
+   [
+    "9999px",
+    87
+   ],
+   [
+    "8px",
+    81
+   ],
+   [
+    "9px",
+    66
+   ],
+   [
+    "8.6px",
+    35
+   ],
+   [
+    "4px",
+    29
+   ],
+   [
+    "24px",
+    18
+   ],
+   [
+    "6px",
+    10
+   ],
+   [
+    "24px 24px 10px",
+    8
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(255, 255, 255, 0.2) 0px 1.56px 1.56px 0px inset",
+    65
+   ],
+   [
+    "rgba(0, 0, 0, 0.45) 0px 0px 1.5px 0px, rgba(0, 0, 0, 0.15) 0.39px 0.78px 2.34px 0px",
+    64
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 0px inset, rgba(255, 255, 255, 0.2) 0px 0px 0px 2px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    8
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 0px inset, rgba(255, 255, 255, 0.2) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    8
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 0px, rgba(255, 255, 255, 0.15) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    4
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Superwhisper — AI Voice to Text for macOS, Windows, iOS & Android",
+  "lang": "en",
+  "description": "AI voice to text for macOS, Windows, iOS and Android. Dictate in any app, offline or in the cloud, in 100+ languages. SOC 2 Type II certified, HIPAA compliant.",
+  "h1": [
+   "Just speak.\nWrite faster."
+  ],
+  "nav": [
+   "Home",
+   "Meetings",
+   "Blog",
+   "Docs",
+   "Pricing",
+   "Download",
+   "Windows",
+   "iOS",
+   "Android",
+   "Linux",
+   "Mac",
+   "Enterprise",
+   "Customers",
+   "Use cases"
+  ]
+ },
+ "fontsLoaded": [
+  "__Inter_d8ebd1 100 900",
+  "__Inter_Fallback_d8ebd1 normal",
+  "Flow Circular 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 10,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 11743,
+ "mobilePageHeight": 12929,
+ "mobileOverflowX": false
+}

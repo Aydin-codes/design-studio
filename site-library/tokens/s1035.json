@@ -1,0 +1,190 @@
+{
+ "id": "s1035",
+ "url": "https://www.the-cradle.de",
+ "capturedAt": "2026-12-11T05:50:10.156Z",
+ "finalUrl": "https://www.the-cradle.de/",
+ "tokens": {
+  "title": "The Cradle | Nachhaltiges Bürogebäude in Düsseldorf",
+  "body": "rgb(227, 221, 202)",
+  "cssVars": {
+   "--blue": "#007bff",
+   "--indigo": "#6610f2",
+   "--purple": "#6f42c1",
+   "--pink": "#e83e8c",
+   "--red": "#dc3545",
+   "--orange": "#fd7e14",
+   "--yellow": "#ffc107",
+   "--green": "#28a745",
+   "--teal": "#20c997",
+   "--cyan": "#17a2b8",
+   "--white": "#fff",
+   "--gray": "#6c757d",
+   "--gray-dark": "#343a40",
+   "--primary": "#2a5349",
+   "--secondary": "#e3ddca",
+   "--success": "#28a745",
+   "--info": "#17a2b8",
+   "--warning": "#ffc107",
+   "--danger": "#dc3545",
+   "--light": "#f8f9fa",
+   "--dark": "#343a40",
+   "--breakpoint-xs": "0",
+   "--breakpoint-sm": "576px",
+   "--breakpoint-md": "768px",
+   "--breakpoint-lg": "992px",
+   "--breakpoint-xl": "1200px",
+   "--font-family-sans-serif": "\"Chromatica\",sans-serif",
+   "--font-family-monospace": "SFMono-Regular,Menlo,Monaco,Consolas,\"Liberation Mono\",\"Courier New\",monospace"
+  },
+  "textColors": [
+   [
+    "rgb(227, 221, 202)",
+    58
+   ],
+   [
+    "rgb(42, 83, 73)",
+    20
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(227, 221, 202)",
+    6
+   ],
+   [
+    "rgb(42, 83, 73)",
+    2
+   ],
+   [
+    "rgb(62, 100, 92)",
+    1
+   ],
+   [
+    "rgb(214, 207, 185)",
+    1
+   ],
+   [
+    "",
+    1
+   ],
+   [
+    "rgb(23, 64, 77)",
+    1
+   ],
+   [
+    "rgb(17, 39, 34)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Chromatica 500",
+    76
+   ],
+   [
+    "Chromatica 700",
+    1
+   ],
+   [
+    "Chromatica 300",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16.2px",
+    27
+   ],
+   [
+    "29.16px",
+    14
+   ],
+   [
+    "18.72px",
+    8
+   ],
+   [
+    "12.15px",
+    7
+   ],
+   [
+    "21.87px",
+    4
+   ],
+   [
+    "19.0512px",
+    4
+   ],
+   [
+    "13.3358px",
+    3
+   ],
+   [
+    "12.96px",
+    2
+   ],
+   [
+    "14.175px",
+    2
+   ],
+   [
+    "11.664px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    2
+   ],
+   [
+    "50px",
+    2
+   ],
+   [
+    "",
+    1
+   ],
+   [
+    "25px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "The Cradle | Nachhaltiges Bürogebäude in Düsseldorf",
+  "lang": "de",
+  "description": "The Cradle ist das erste Holzhybrid-Bürogebäude der Landeshauptstadt Düsseldorf – konzipiert in nachhaltiger Cradle-to-Cradle®-Bauweise.",
+  "h1": [
+   "Für die Zukunft unserer Kinder:\nEin Bürogebäude aus Holz"
+  ],
+  "nav": [
+   "1 The Cradle",
+   "2 Cradle to Cradle®",
+   "3 The Cradle im Detail",
+   "4 Kontakt",
+   "Impressum",
+   "Datenschutz"
+  ]
+ },
+ "fontsLoaded": [
+  "Chromatica 500",
+  "Chromatica 600"
+ ],
+ "motionHints": {
+  "runningAnimations": 4,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 24870,
+ "mobilePageHeight": 18747,
+ "mobileOverflowX": false
+}

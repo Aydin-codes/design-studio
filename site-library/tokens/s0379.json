@@ -1,0 +1,87 @@
+{
+ "id": "s0379",
+ "url": "http://brunoarizio.com",
+ "capturedAt": "2026-12-11T05:35:22.391Z",
+ "finalUrl": "https://brunoarizio.com/",
+ "tokens": {
+  "title": "Bruno Arizio",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--columns": "5",
+   "--margin": "20rem",
+   "--gutter": "20rem",
+   "--max-width": "1920px",
+   "--context": "1600",
+   "--context-height": "1000",
+   "--context-max": "1920px",
+   "--context-min": "375px",
+   "--bleed": "true",
+   "--scale": "calc(min(100vw / var(--context), 100vh / var(--context-height)))",
+   "--viewWidth": "100vw",
+   "--l": "39rem",
+   "--p-m": "11px",
+   "--p-xs": "10px",
+   "--l-line_height": "1.04878em",
+   "--p-m-line_height": "1.3em",
+   "--p-xs-line_height": "1.3em",
+   "--l-letter_spacing": "-.01em",
+   "--p-m-letter_spacing": "-.02em",
+   "--p-xs-letter_spacing": "-.02em"
+  },
+  "textColors": [
+   [
+    "rgb(166, 166, 166)",
+    74
+   ],
+   [
+    "rgb(0, 0, 0)",
+    73
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "HelveticaNowText 400",
+    147
+   ]
+  ],
+  "fontSizes": [
+   [
+    "11px",
+    147
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Bruno Arizio",
+  "lang": "en",
+  "description": "Globally recognized and awarded Creative Director based in the Netherlands. Working at the intersection of design, art, and photography with a host of international clients that includes Getty Institute, Adobe, Meta, Adidas, Bill Gates Ventures, VanMoof, Lexus, Toyota, Samsung, ECCO, and more.",
+  "h1": [],
+  "nav": [
+   "Bruno Arizio",
+   "Selected Works",
+   "General Info"
+  ]
+ },
+ "fontsLoaded": [
+  "eb-garamond 400",
+  "HelveticaNowText 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 29,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

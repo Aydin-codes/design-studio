@@ -1,0 +1,161 @@
+{
+ "id": "s0961",
+ "url": "https://thebreedling.com",
+ "capturedAt": "2026-12-11T05:48:28.641Z",
+ "finalUrl": "https://thebreedling.bandcamp.com/",
+ "tokens": {
+  "title": "Music | The Breedling",
+  "body": "rgb(20, 20, 20)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 51, 151)",
+    18
+   ],
+   [
+    "rgb(255, 255, 255)",
+    15
+   ],
+   [
+    "rgb(250, 250, 250)",
+    9
+   ],
+   [
+    "rgb(0, 0, 0)",
+    8
+   ],
+   [
+    "rgb(51, 51, 51)",
+    4
+   ],
+   [
+    "rgb(6, 135, 245)",
+    2
+   ],
+   [
+    "rgb(34, 34, 34)",
+    1
+   ],
+   [
+    "rgb(240, 0, 95)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    11
+   ],
+   [
+    "rgb(51, 51, 51)",
+    4
+   ],
+   [
+    "rgb(33, 33, 33)",
+    3
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.1)",
+    1
+   ],
+   [
+    "rgb(247, 166, 100)",
+    1
+   ],
+   [
+    "rgb(245, 115, 86)",
+    1
+   ],
+   [
+    "rgb(223, 38, 53)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Helvetica Neue 400",
+    29
+   ],
+   [
+    "Helvetica Neue 700",
+    15
+   ],
+   [
+    "Helvetica Neue 500",
+    12
+   ],
+   [
+    "Helvetica Neue 600",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    21
+   ],
+   [
+    "12px",
+    18
+   ],
+   [
+    "13px",
+    8
+   ],
+   [
+    "12.96px",
+    5
+   ],
+   [
+    "10px",
+    3
+   ],
+   [
+    "9px",
+    2
+   ],
+   [
+    "13.2px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "3px",
+    2
+   ],
+   [
+    "4px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(18, 18, 18) 0px 1px 0px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Music | The Breedling",
+  "lang": "en",
+  "description": "\nThe Breedling.\nNorwich, UK.\nFendustrial folklore from East Anglia.\n“Takes mythology seriously without taking himself too seriously.” — The Wire\n“It feels as though the album has been dredged up out of some Fenland bog.” — The Quietus\n“For an instrumental album, it sure tells one hell of a story.” — NARC\n“A Straunge and Terrible Wunder is an album that sinks its teeth in and doesn’t let go.” — Louder Than War\n",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 1473,
+ "mobilePageHeight": 2811,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,155 @@
+{
+ "id": "s1122",
+ "url": "https://zirconia.mesenka.com",
+ "capturedAt": "2026-12-11T05:52:21.590Z",
+ "finalUrl": "https://zirconia.mesenka.com/",
+ "tokens": {
+  "title": "Zirconia — A look behind the white gleam",
+  "body": "rgb(247, 243, 236)",
+  "cssVars": {
+   "--color-navy": "#1d2b40",
+   "--color-ink": "#2b3340",
+   "--color-ivory": "#f7f3ec",
+   "--color-gold": "#b6975a",
+   "--color-border": "#e6ddcd",
+   "--color-navy-light": "#2c3e5c",
+   "--color-gold-soft": "#e9dfca",
+   "--color-gold-deep": "#96793f",
+   "--font-sans": "\"Noto Sans JP\",\"Hiragino Sans\",\"Hiragino Kaku Gothic ProN\",\"Yu Gothic\",\"YuGothic\",\"Meiryo\",\"Noto Sans CJK JP\",sans-serif",
+   "--font-mincho": "\"Shippori Mincho B1\",\"Hiragino Mincho ProN\",\"Yu Mincho\",\"YuMincho\",\"Noto Serif JP\",\"Noto Serif CJK JP\",serif",
+   "--sp-1": "4px",
+   "--sp-2": "8px",
+   "--sp-3": "12px",
+   "--sp-4": "16px",
+   "--sp-6": "24px",
+   "--sp-8": "32px",
+   "--sp-12": "48px",
+   "--sp-16": "64px"
+  },
+  "textColors": [
+   [
+    "rgb(43, 51, 64)",
+    32
+   ],
+   [
+    "rgb(29, 43, 64)",
+    25
+   ],
+   [
+    "rgb(247, 243, 236)",
+    2
+   ],
+   [
+    "rgb(150, 121, 63)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(247, 243, 236)",
+    14
+   ],
+   [
+    "rgb(29, 43, 64)",
+    9
+   ],
+   [
+    "rgb(182, 151, 90)",
+    4
+   ],
+   [
+    "rgba(247, 243, 236, 0.9)",
+    3
+   ],
+   [
+    "rgba(247, 243, 236, 0.95)",
+    1
+   ],
+   [
+    "rgb(230, 221, 205)",
+    1
+   ],
+   [
+    "rgba(247, 243, 236, 0.86)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Noto Sans JP 400",
+    42
+   ],
+   [
+    "Arial 400",
+    10
+   ],
+   [
+    "Georgia 500",
+    4
+   ],
+   [
+    "Noto Sans JP 500",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "11px",
+    40
+   ],
+   [
+    "12px",
+    6
+   ],
+   [
+    "10px",
+    4
+   ],
+   [
+    "10.2px",
+    4
+   ],
+   [
+    "40px",
+    3
+   ],
+   [
+    "14px",
+    2
+   ],
+   [
+    "17px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    10
+   ],
+   [
+    "2px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Zirconia — A look behind the white gleam",
+  "lang": "en",
+  "description": "Zirconia: A look behind the white gleam. Born from sand, with strength and translucency chosen through the arrangement of its atoms, and finished by human hands: a thin ceramic. That is what supports this smile.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 5,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 38880,
+ "mobilePageHeight": 36461,
+ "mobileOverflowX": false
+}

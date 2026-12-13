@@ -1,0 +1,302 @@
+{
+ "id": "s0783",
+ "url": "https://www.getproper.com",
+ "capturedAt": "2026-12-11T05:44:16.031Z",
+ "finalUrl": "https://takesonnet.com/",
+ "tokens": {
+  "title": "Sonnet",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--text-align-default": "left",
+   "--font-body--family": "\"TT-Commons-Regular\", sans-serif",
+   "--font-paragraph--family": "\"TT-Commons-Regular\", sans-serif",
+   "--font-h1--family": "\"TT-Commons-Semibold\", sans-serif",
+   "--font-h2--family": "\"TT-Commons-Semibold\", sans-serif",
+   "--font-h3--family": "\"TT-Commons-Semibold\", sans-serif",
+   "--font-h4--family": "\"TT-Commons-Semibold\", sans-serif",
+   "--font-h5--family": "\"TT-Commons-Semibold\", sans-serif",
+   "--font-h6--family": "\"TT-Commons-Semibold\", sans-serif",
+   "--hover-lift-amount": "4px",
+   "--hover-scale-amount": "1.03",
+   "--hover-subtle-zoom-amount": "1.015",
+   "--hover-shadow-color": "var(--color-shadow)",
+   "--hover-transition-duration": ".25s",
+   "--hover-transition-timing": "ease-out",
+   "--surface-transition-duration": ".3s",
+   "--surface-transition-timing": "var(--ease-out-quad)",
+   "--sidebar-width": "25rem",
+   "--narrow-content-width": "36rem",
+   "--normal-content-width": "42rem",
+   "--wide-content-width": "46rem",
+   "--narrow-page-width": "90rem",
+   "--normal-page-width": "120rem",
+   "--wide-page-width": "150rem",
+   "--section-height-small": "15rem",
+   "--section-height-medium": "25rem",
+   "--section-height-large": "35rem",
+   "--font-sans": "'Inter',sans-serif",
+   "--brand-navy": "#221D35",
+   "--brand-blue": "#345E9E",
+   "--bg-alt": "#F5F5F7",
+   "--bg-mid": "#E5E5EA",
+   "--text": "#221D35",
+   "--text2": "#6B6678",
+   "--text3": "#9898A8",
+   "--border": "#E5E5EA",
+   "--border2": "#BBBBC8",
+   "--radius-card": "0.6rem",
+   "--radius-btn": "4px"
+  },
+  "textColors": [
+   [
+    "rgb(34, 29, 53)",
+    125
+   ],
+   [
+    "rgb(106, 108, 119)",
+    95
+   ],
+   [
+    "rgb(255, 255, 255)",
+    57
+   ],
+   [
+    "rgb(107, 102, 120)",
+    30
+   ],
+   [
+    "rgb(198, 198, 198)",
+    30
+   ],
+   [
+    "rgb(79, 79, 79)",
+    30
+   ],
+   [
+    "rgb(115, 115, 115)",
+    30
+   ],
+   [
+    "rgb(10, 83, 66)",
+    26
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    37
+   ],
+   [
+    "rgb(226, 245, 239)",
+    33
+   ],
+   [
+    "rgb(34, 29, 53)",
+    21
+   ],
+   [
+    "rgb(245, 245, 247)",
+    9
+   ],
+   [
+    "rgb(231, 158, 109)",
+    8
+   ],
+   [
+    "rgb(13, 138, 107)",
+    8
+   ],
+   [
+    "rgb(141, 158, 189)",
+    7
+   ],
+   [
+    "rgb(52, 94, 158)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "Open Sans 400",
+    148
+   ],
+   [
+    "TT-Commons-Regular 400",
+    100
+   ],
+   [
+    "Inter 400",
+    85
+   ],
+   [
+    "Open Sans 700",
+    62
+   ],
+   [
+    "TT-Commons-Regular 600",
+    42
+   ],
+   [
+    "Inter 500",
+    25
+   ],
+   [
+    "TT-Commons-Semibold 700",
+    15
+   ],
+   [
+    "TT-Commons-Semibold 500",
+    13
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    116
+   ],
+   [
+    "16px",
+    93
+   ],
+   [
+    "12px",
+    90
+   ],
+   [
+    "11px",
+    57
+   ],
+   [
+    "10px",
+    40
+   ],
+   [
+    "18px",
+    34
+   ],
+   [
+    "18.2px",
+    30
+   ],
+   [
+    "13px",
+    17
+   ],
+   [
+    "10.5px",
+    12
+   ],
+   [
+    "20px",
+    8
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    78
+   ],
+   [
+    "99px",
+    38
+   ],
+   [
+    "50%",
+    22
+   ],
+   [
+    "9.6px",
+    18
+   ],
+   [
+    "6px",
+    3
+   ],
+   [
+    "16px",
+    1
+   ],
+   [
+    "0px 0px 9.6px 9.6px",
+    1
+   ],
+   [
+    "8px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(106, 108, 119) 0px 0px 0px 0px",
+    30
+   ],
+   [
+    "rgb(0, 0, 0) 0px 0px 0px 0px inset",
+    25
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 2px 14px 0px",
+    1
+   ],
+   [
+    "rgb(141, 158, 189) 0px 1px 0px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://takesonnet.com/cdn/fonts/inter/inter_n4.b2a3f24c19b4de56e8871f609e73ca7f6d2e2bb9.woff2",
+   "https://takesonnet.com/cdn/fonts/inter/inter_n5.d7101d5e168594dd06f56f290dd759fba5431d97.woff2",
+   "https://takesonnet.com/cdn/fonts/inter/inter_n7.02711e6b374660cfc7915d1afc1c204e633421e4.woff2",
+   "https://takesonnet.com/cdn/fonts/inter/inter_n7.02711e6b374660cfc7915d1afc1c204e633421e4.woff2",
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Sonnet",
+  "lang": "en",
+  "description": "Evidence-backed supplements for holistic, long-term sleep health, starting tonight.",
+  "h1": [
+   "Sonnet",
+   "Sleep, Perfected.",
+   "Sleep, Perfected."
+  ],
+  "nav": [
+   "Core Sleep",
+   "Sleep + Calm",
+   "Sleep + Restore",
+   "FAQs",
+   "Research",
+   "Manage my subscription",
+   "Orders",
+   "Profile",
+   "Manage my subscription",
+   "Orders",
+   "Profile",
+   "Log in",
+   "Continue shopping",
+   "Core Sleep >"
+  ]
+ },
+ "fontsLoaded": [
+  "TT-Commons-Regular normal",
+  "TT-Commons-Semibold normal",
+  "Poppins 500",
+  "Inter 400",
+  "Inter 700",
+  "Inter 400 italic",
+  "Inter 500",
+  "Open Sans 400",
+  "yotpo-widget-font normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 6038,
+ "mobilePageHeight": 9092,
+ "mobileOverflowX": false
+}

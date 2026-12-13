@@ -1,0 +1,338 @@
+{
+ "id": "s0859",
+ "url": "http://globalwaveconference.org",
+ "capturedAt": "2026-12-11T05:46:12.520Z",
+ "finalUrl": "https://www.explorationjunkie.com/global-wave-conference/",
+ "tokens": {
+  "title": "What is the Global Wave Conference?",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--wp-block-synced-color": "#7a00df",
+   "--wp-block-synced-color--rgb": "122,0,223",
+   "--wp-bound-block-color": "var(--wp-block-synced-color)",
+   "--wp-editor-canvas-background": "#ddd",
+   "--wp-admin-theme-color": "#007cba",
+   "--wp-admin-theme-color--rgb": "0,124,186",
+   "--wp-admin-theme-color-darker-10": "#006ba1",
+   "--wp-admin-theme-color-darker-10--rgb": "0,107,160.5",
+   "--wp-admin-theme-color-darker-20": "#005a87",
+   "--wp-admin-theme-color-darker-20--rgb": "0,90,135",
+   "--wp-admin-border-width-focus": "2px",
+   "--wp--preset--font-size--normal": "16px",
+   "--wp--preset--font-size--huge": "42px",
+   "--wp--preset--aspect-ratio--square": "1",
+   "--wp--preset--aspect-ratio--4-3": "4/3",
+   "--wp--preset--aspect-ratio--3-4": "3/4",
+   "--wp--preset--aspect-ratio--3-2": "3/2",
+   "--wp--preset--aspect-ratio--2-3": "2/3",
+   "--wp--preset--aspect-ratio--16-9": "16/9",
+   "--wp--preset--aspect-ratio--9-16": "9/16",
+   "--wp--preset--color--black": "#000000",
+   "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+   "--wp--preset--color--white": "#ffffff",
+   "--wp--preset--color--pale-pink": "#f78da7",
+   "--wp--preset--color--vivid-red": "#cf2e2e",
+   "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+   "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+   "--wp--preset--color--light-green-cyan": "#7bdcb5",
+   "--wp--preset--color--vivid-green-cyan": "#00d084",
+   "--wp--preset--color--pale-cyan-blue": "#8ed1fc",
+   "--wp--preset--color--vivid-cyan-blue": "#0693e3",
+   "--wp--preset--color--vivid-purple": "#9b51e0",
+   "--wp--preset--color--bg-color": "#ffffff",
+   "--wp--preset--color--bd-color": "#cee2e5",
+   "--wp--preset--color--text-dark": "#111111",
+   "--wp--preset--color--text-light": "#999999",
+   "--wp--preset--color--text-link": "#158e9a",
+   "--wp--preset--color--text-hover": "#117c87",
+   "--wp--preset--color--text-link-2": "#aacbd2",
+   "--wp--preset--color--text-hover-2": "#1c3e5e",
+   "--wp--preset--color--text-link-3": "#ddb837",
+   "--wp--preset--color--text-hover-3": "#eec432",
+   "--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple": "linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%)",
+   "--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan": "linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%)",
+   "--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange": "linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%)",
+   "--wp--preset--gradient--luminous-vivid-orange-to-vivid-red": "linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%)",
+   "--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray": "linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%)",
+   "--wp--preset--gradient--cool-to-warm-spectrum": "linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%)",
+   "--wp--preset--gradient--blush-light-purple": "linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%)",
+   "--wp--preset--gradient--blush-bordeaux": "linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%)",
+   "--wp--preset--gradient--luminous-dusk": "linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%)",
+   "--wp--preset--gradient--pale-ocean": "linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%)",
+   "--wp--preset--gradient--electric-grass": "linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%)",
+   "--wp--preset--gradient--midnight": "linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%)",
+   "--wp--preset--font-size--small": "13px",
+   "--wp--preset--font-size--medium": "20px",
+   "--wp--preset--font-size--large": "36px",
+   "--wp--preset--font-size--x-large": "42px",
+   "--wp--preset--spacing--20": "0.44rem",
+   "--wp--preset--spacing--30": "0.67rem",
+   "--wp--preset--spacing--40": "1rem",
+   "--wp--preset--spacing--50": "1.5rem",
+   "--wp--preset--spacing--60": "2.25rem",
+   "--wp--preset--spacing--70": "3.38rem",
+   "--wp--preset--spacing--80": "5.06rem",
+   "--wp--preset--shadow--natural": "6px 6px 9px rgba(0, 0, 0, 0.2)",
+   "--wp--preset--shadow--deep": "12px 12px 50px rgba(0, 0, 0, 0.4)",
+   "--wp--preset--shadow--sharp": "6px 6px 0px rgba(0, 0, 0, 0.2)",
+   "--wp--preset--shadow--outlined": "6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0)",
+   "--wp--preset--shadow--crisp": "6px 6px 0px rgb(0, 0, 0)",
+   "--fixed-rows-height": "0px",
+   "--trx-addons-tooltip-padding-top": "6px",
+   "--trx-addons-tooltip-padding-bottom": "6px",
+   "--trx-addons-tooltip-padding-left": "10px",
+   "--trx-addons-tooltip-padding-right": "10px",
+   "--trx-addons-reviews-block-mark-border": "6px",
+   "--sc-space-tiny": "1rem",
+   "--sc-space-small": "2rem",
+   "--sc-space-medium": "3.3333rem",
+   "--sc-space-large": "6.6667rem",
+   "--sc-space-big": "var(--sc-space-large)",
+   "--sc-space-huge": "8.6667rem",
+   "--sc-shift-tiny": "2em",
+   "--sc-shift-small": "4em",
+   "--sc-shift-medium": "6em",
+   "--sc-shift-large": "8em",
+   "--trx-addons-fixed-rows-duration": "0.3s",
+   "--trx-addons-sc-layouts-panel-transform-duration": "0.5s",
+   "--sc-slider-controller-height": "100px"
+  },
+  "textColors": [
+   [
+    "rgb(17, 17, 17)",
+    83
+   ],
+   [
+    "rgb(21, 142, 154)",
+    28
+   ],
+   [
+    "rgb(0, 0, 0)",
+    25
+   ],
+   [
+    "rgb(255, 255, 255)",
+    22
+   ],
+   [
+    "rgb(153, 153, 153)",
+    11
+   ],
+   [
+    "rgb(18, 41, 71)",
+    5
+   ],
+   [
+    "rgb(140, 137, 135)",
+    2
+   ],
+   [
+    "rgb(51, 51, 51)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    14
+   ],
+   [
+    "rgb(0, 0, 0)",
+    13
+   ],
+   [
+    "rgb(21, 142, 154)",
+    10
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    6
+   ],
+   [
+    "rgb(30, 29, 29)",
+    2
+   ],
+   [
+    "rgb(170, 203, 210)",
+    2
+   ],
+   [
+    "rgb(242, 242, 242)",
+    2
+   ],
+   [
+    "rgb(97, 162, 41)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Arial 400",
+    83
+   ],
+   [
+    "Trebuchet MS 700",
+    41
+   ],
+   [
+    "Trebuchet MS 400",
+    27
+   ],
+   [
+    "Trebuchet MS 600",
+    10
+   ],
+   [
+    "Arial 700",
+    10
+   ],
+   [
+    "Helvetica Neue 400",
+    5
+   ],
+   [
+    "Trebuchet MS 500",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18px",
+    82
+   ],
+   [
+    "16.2px",
+    16
+   ],
+   [
+    "16px",
+    15
+   ],
+   [
+    "13px",
+    14
+   ],
+   [
+    "27px",
+    11
+   ],
+   [
+    "17px",
+    9
+   ],
+   [
+    "34.2px",
+    7
+   ],
+   [
+    "14px",
+    6
+   ],
+   [
+    "34px",
+    4
+   ],
+   [
+    "20px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "5px",
+    41
+   ],
+   [
+    "50%",
+    6
+   ],
+   [
+    "4px",
+    5
+   ],
+   [
+    "2px",
+    3
+   ],
+   [
+    "3px",
+    2
+   ],
+   [
+    "3.6px",
+    1
+   ],
+   [
+    "34px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(70, 70, 70, 0.1) 0px 3px 5px 0px",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0.2) 2px 2px 2px 0px inset",
+    3
+   ],
+   [
+    "rgb(0, 0, 0) 0px 0px 4px 0px",
+    3
+   ],
+   [
+    "rgb(22, 22, 22) 2px 2px 5px 2px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 2px 2px 2px 0px inset",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://kit.fontawesome.com/",
+   "https://fonts.googleapis.com/",
+   "https://fonts.googleapis.com/",
+   "https://www.explorationjunkie.com/wp-content/plugins/trx_addons/css/font-icons/css/trx_addons_icons.css",
+   "https://fonts.googleapis.com/css?family=Arial,+Helvetica:400,400italic,700,700italic|%27Trebuchet+MS%27,+Helvetica:400,400italic,700,700italic&subset=",
+   "https://www.explorationjunkie.com/wp-content/themes/tripster/skins/default/css/font-icons/css/fontello.css"
+  ]
+ },
+ "meta": {
+  "title": "What is the Global Wave Conference?",
+  "lang": "en-US",
+  "description": "The Global Wave Conference (GWC) is a biennial event that unites surfers, environmental advocates, scientists, policymakers, and ocean lovers from around the",
+  "h1": [
+   "What is the Global Wave Conference?"
+  ],
+  "nav": [
+   "Travel Blog",
+   "Americas",
+   "Asia",
+   "Europe",
+   "Travel Blogging",
+   "Travel Planning",
+   "Animals",
+   "Photography",
+   "Travel Blog",
+   "Americas",
+   "Asia",
+   "Europe",
+   "Travel Blogging",
+   "Travel Planning"
+  ]
+ },
+ "fontsLoaded": [
+  "trx_addons_icons normal",
+  "fontello normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 8748,
+ "mobilePageHeight": 10776,
+ "mobileOverflowX": false
+}

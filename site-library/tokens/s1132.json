@@ -1,0 +1,128 @@
+{
+ "id": "s1132",
+ "url": "https://www.earlystudies.com",
+ "capturedAt": "2026-12-11T05:52:40.941Z",
+ "finalUrl": "https://www.earlystudies.com/",
+ "tokens": {
+  "title": "Early Studies",
+  "body": "rgb(36, 36, 36)",
+  "cssVars": {
+   "--black": "#242424",
+   "--grey": "#f2f2f2",
+   "--darkGrey": "#b0b0b0",
+   "--xxxl": "clamp(5.8333rem,0.5886vw,11.6667rem)",
+   "--xxl": "clamp(4.0000rem,0.3532vw,7.5000rem)",
+   "--xl": "clamp(3.1667rem,0.2691vw,5.8333rem)",
+   "--l": "clamp(2.5000rem,0.0841vw,3.3333rem)",
+   "--m": "clamp(1.8333rem,0.1345vw,3.1667rem)",
+   "--s": "clamp(1.8333rem,0.0673vw,2.5000rem)",
+   "--b": "clamp(1rem,1rem,1rem)",
+   "--std-desk-pad": "20px",
+   "--lg-desk-pad": "40px",
+   "--desktop-border": "5px"
+  },
+  "textColors": [
+   [
+    "rgb(176, 176, 176)",
+    196
+   ],
+   [
+    "rgb(242, 242, 242)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(36, 36, 36)",
+    112
+   ],
+   [
+    "",
+    5
+   ]
+  ],
+  "fonts": [
+   [
+    "ABC Diatype Black 700",
+    87
+   ],
+   [
+    "Boogy Brut Light 300",
+    87
+   ],
+   [
+    "ABC Diatype Bold 300",
+    9
+   ],
+   [
+    "ABC Diatype Black 400",
+    9
+   ],
+   [
+    "Boogy Brut Light Italic 400",
+    4
+   ],
+   [
+    "ABC Diatype Bold 400",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    105
+   ],
+   [
+    "91.8px",
+    89
+   ],
+   [
+    "42.3px",
+    3
+   ],
+   [
+    "28.8px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    5
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    5
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Early Studies",
+  "lang": "en",
+  "description": "A creative research studio in London making quant haute again by asking better questions to the right people.",
+  "h1": [
+   "DO PEOPLE'S VALUES EVER CHANGE?",
+   "WOULD PEOPLE RATHER HAVE COMPLETE PRIVACY OR SEAMLESS LIVES?",
+   "DO PEOPLE FEEL THAT THEY CAN BE REPLACED BY TECHNOLOGY?"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Boogy Brut Light 400",
+  "Boogy Brut Light Italic 400",
+  "ABC Diatype Black 400",
+  "ABC Diatype Bold 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 5,
+  "libs": []
+ },
+ "pageHeight": 4500,
+ "mobilePageHeight": 4220,
+ "mobileOverflowX": false
+}

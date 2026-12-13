@@ -1,0 +1,72 @@
+{
+ "id": "s0498",
+ "url": "https://jenniferheintz.com",
+ "capturedAt": "2026-12-11T05:38:16.049Z",
+ "finalUrl": "https://jenniferheintz.com/",
+ "tokens": {
+  "title": "Jennifer Heintz — Internet Designer",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    53
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Editorial New 200",
+    47
+   ],
+   [
+    "Neue Haas Grotesk Display Pro 300",
+    5
+   ],
+   [
+    "Savate 200",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "108.999px",
+    53
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Jennifer Heintz — Internet Designer",
+  "lang": "en",
+  "description": "Jennifer Heintz is a Philadelphia-based designer who makes things for the World Wide Web.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Neue Haas Grotesk Display Pro 300",
+  "Savate 400 italic",
+  "Editorial New 200"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 2,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 4084,
+ "mobilePageHeight": 1011,
+ "mobileOverflowX": false
+}

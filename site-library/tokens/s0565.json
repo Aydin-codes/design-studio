@@ -1,0 +1,224 @@
+{
+ "id": "s0565",
+ "url": "https://www.freelancethings.co",
+ "capturedAt": "2026-12-11T05:39:33.194Z",
+ "finalUrl": "https://www.freelancethings.co/",
+ "tokens": {
+  "title": "Freelance Things · 407 Hand-Picked Resources for Freelancers",
+  "body": "rgb(255, 255, 252)",
+  "cssVars": {
+   "--0": "#fffffc",
+   "--black": "black",
+   "--600": "#475569",
+   "--500": "#617187",
+   "--50": "#fafaf7",
+   "--200": "#e2e8f0",
+   "--300": "#cbd5e1",
+   "--100": "#f7f7f1",
+   "--primary": "#fde89e",
+   "--950": "#020617",
+   "--700": "#334155",
+   "--400": "#94a3b8",
+   "--800": "#1e293b",
+   "--900": "#0f172a"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    160
+   ],
+   [
+    "rgb(97, 113, 135)",
+    55
+   ],
+   [
+    "rgb(51, 65, 85)",
+    39
+   ],
+   [
+    "rgb(71, 85, 105)",
+    19
+   ],
+   [
+    "rgb(2, 6, 23)",
+    18
+   ],
+   [
+    "rgb(30, 41, 59)",
+    18
+   ],
+   [
+    "rgba(15, 23, 42, 0.59)",
+    10
+   ],
+   [
+    "rgba(0, 20, 51, 0.6)",
+    8
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 252)",
+    118
+   ],
+   [
+    "rgb(247, 247, 241)",
+    22
+   ],
+   [
+    "rgb(0, 0, 0)",
+    5
+   ],
+   [
+    "rgb(255, 255, 255)",
+    5
+   ],
+   [
+    "rgb(250, 250, 247)",
+    4
+   ],
+   [
+    "rgb(253, 232, 158)",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.16)",
+    2
+   ],
+   [
+    "rgb(221, 221, 221)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Uncut Sans 400",
+    204
+   ],
+   [
+    "Uncut Sans 500",
+    121
+   ],
+   [
+    "Uncut Sans 600",
+    8
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    195
+   ],
+   [
+    "14px",
+    77
+   ],
+   [
+    "16px",
+    40
+   ],
+   [
+    "10px",
+    10
+   ],
+   [
+    "60px",
+    8
+   ],
+   [
+    "40px",
+    1
+   ],
+   [
+    "18px",
+    1
+   ],
+   [
+    "24px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    66
+   ],
+   [
+    "24px",
+    38
+   ],
+   [
+    "1600px",
+    37
+   ],
+   [
+    "12px",
+    35
+   ],
+   [
+    "8px",
+    34
+   ],
+   [
+    "6px",
+    34
+   ],
+   [
+    "32%",
+    32
+   ],
+   [
+    "12%",
+    16
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.02) 0px 2px 12px 0px, rgba(0, 0, 0, 0.03) 0px 4px 8px 0px, rgba(0, 0, 0, 0.04) 0px 2px 4px 0px, rgba(0, 0, 0, 0.05) 0px 1px 2px 0px, rgba(0, 0, 0, 0.06) 0px 1px 0px 0px, rgba(0, 0, 0, 0.02) 0px 0px 0px 7px, rgba(0, 0, 0, 0.08) 0px 24px 48px 0px",
+    66
+   ],
+   [
+    "rgba(51, 65, 85, 0.06) 0px 0px 0px 1px",
+    19
+   ],
+   [
+    "rgb(226, 232, 240) 0px 0px 0px 1px inset",
+    9
+   ],
+   [
+    "rgba(51, 65, 85, 0.1) 0px 0px 0px 1px",
+    6
+   ],
+   [
+    "rgba(51, 65, 85, 0.12) 0px 0px 0px 0px, rgb(0, 0, 0) 0px 0px 0px 1.5px inset, rgba(0, 0, 0, 0.06) 0px 1px 0px 0px, rgba(0, 0, 0, 0.05) 0px 1px 2px 0px, rgba(0, 0, 0, 0.04) 0px 2px 4px 0px, rgba(0, 0, 0, 0.03) 0px 4px 8px 0px, rgba(0, 0, 0, 0.02) 0px 2px 12px 0px",
+    5
+   ]
+  ],
+  "fontLinks": [
+   "https://www.freelancethings.co/fonts/UncutSans-Variable.woff2",
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/"
+  ]
+ },
+ "meta": {
+  "title": "Freelance Things · 407 Hand-Picked Resources for Freelancers",
+  "lang": "en",
+  "description": "Discover the best communities, tools, articles, books, podcasts, and videos to help you on your freelance journey. Sent straight to your inbox, updated weekly.",
+  "h1": [
+   "Things for freelancers sent to your inbox weekly"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Uncut Sans 300 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 4982,
+ "mobilePageHeight": 5080,
+ "mobileOverflowX": false
+}

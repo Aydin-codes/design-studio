@@ -1,0 +1,65 @@
+{
+ "id": "s0426",
+ "url": "http://www.saramarandi.com",
+ "capturedAt": "2026-12-11T05:36:30.796Z",
+ "finalUrl": "http://www.saramarandi.com/",
+ "tokens": {
+  "title": "Sara Marandi",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    12
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(195, 195, 195)",
+    8
+   ]
+  ],
+  "fonts": [
+   [
+    "Canela 300",
+    12
+   ]
+  ],
+  "fontSizes": [
+   [
+    "113.76px",
+    8
+   ],
+   [
+    "20px",
+    4
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Sara Marandi",
+  "lang": "en-US",
+  "description": "Director & Photographer based in New-York",
+  "h1": [],
+  "nav": [
+   "Photography",
+   "Films",
+   "About Me"
+  ]
+ },
+ "fontsLoaded": [
+  "Canela 300"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 1541,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

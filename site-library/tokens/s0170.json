@@ -1,0 +1,265 @@
+{
+ "id": "s0170",
+ "url": "https://vanta.supply",
+ "capturedAt": "2026-12-11T05:29:17.663Z",
+ "finalUrl": "https://vanta.supply/",
+ "tokens": {
+  "title": "Vanta Supply · Animated visuals and website backgrounds",
+  "body": "rgb(12, 10, 9)",
+  "cssVars": {
+   "--bg": "#0c0a09",
+   "--raise": "#141110",
+   "--raise-2": "#1b1816",
+   "--panel": "#161311",
+   "--ink": "#f3eee7",
+   "--mute": "#a59c91",
+   "--faint": "#7d756c",
+   "--line": "rgba(243, 238, 231, 0.08)",
+   "--fill": "rgba(243, 238, 231, 0.06)",
+   "--fill-hover": "rgba(243, 238, 231, 0.11)",
+   "--accent": "#f0733a",
+   "--sans": "\"Instrument Sans\", \"Helvetica Neue\", Arial, sans-serif",
+   "--font-head": "\"Space Grotesk\", \"Instrument Sans\", \"Helvetica Neue\", Arial, sans-serif",
+   "--head-w": "500",
+   "--head-t": "-0.035em",
+   "--head-s": "1",
+   "--ease": "cubic-bezier(0.165, 0.84, 0.44, 1)",
+   "--gutter": "48px",
+   "--max": "1320px",
+   "--gap": "12px",
+   "--r": "12px",
+   "--grain": "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E\")",
+   "--menu-max": "664px",
+   "--spring": "cubic-bezier(0.3, 1.36, 0.5, 1)",
+   "--band-top-rgb": "249, 115, 22",
+   "--band-top": "0.14",
+   "--band-top-depth": "240px",
+   "--band-top-width": "60%",
+   "--band-top-line": "0.35",
+   "--band-top-edge": "0"
+  },
+  "textColors": [
+   [
+    "rgb(165, 156, 145)",
+    47
+   ],
+   [
+    "rgba(243, 238, 231, 0.78)",
+    47
+   ],
+   [
+    "rgba(243, 238, 231, 0.5)",
+    47
+   ],
+   [
+    "rgb(243, 238, 231)",
+    36
+   ],
+   [
+    "rgb(12, 10, 9)",
+    16
+   ],
+   [
+    "rgb(125, 117, 108)",
+    7
+   ],
+   [
+    "rgb(248, 195, 164)",
+    2
+   ],
+   [
+    "rgb(23, 21, 28)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(20, 17, 16)",
+    307
+   ],
+   [
+    "rgb(243, 238, 231)",
+    16
+   ],
+   [
+    "rgb(0, 0, 0)",
+    7
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "rgb(42, 26, 18)",
+    2
+   ],
+   [
+    "rgba(12, 10, 9, 0.6)",
+    2
+   ],
+   [
+    "rgba(243, 238, 231, 0.08)",
+    2
+   ],
+   [
+    "rgba(12, 10, 9, 0.62)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Instrument Sans 500",
+    186
+   ],
+   [
+    "Space Grotesk 500",
+    16
+   ],
+   [
+    "Instrument Sans 600",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13px",
+    100
+   ],
+   [
+    "12px",
+    25
+   ],
+   [
+    "16px",
+    22
+   ],
+   [
+    "14.5px",
+    16
+   ],
+   [
+    "56px",
+    12
+   ],
+   [
+    "15px",
+    10
+   ],
+   [
+    "17px",
+    8
+   ],
+   [
+    "14px",
+    5
+   ],
+   [
+    "11.5px",
+    2
+   ],
+   [
+    "11px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "9.76px",
+    260
+   ],
+   [
+    "12px",
+    82
+   ],
+   [
+    "999px",
+    42
+   ],
+   [
+    "50%",
+    6
+   ],
+   [
+    "16px",
+    5
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "28px",
+    1
+   ],
+   [
+    "24px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(243, 238, 231, 0.08) 0px 0px 0px 1px inset",
+    17
+   ],
+   [
+    "rgba(0, 0, 0, 0.9) 0px 40px 80px -30px",
+    5
+   ],
+   [
+    "rgba(243, 238, 231, 0.16) 0px 0px 0px 1px inset",
+    3
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "rgba(23, 21, 28, 0.14) 0px 0px 0px 1px inset, rgba(215, 200, 255, 0.45) 0px 0px 14px -4px",
+    2
+   ]
+  ],
+  "fontLinks": [
+   "https://vanta.supply/site/fonts/space-grotesk-latin-wght.woff2",
+   "https://vanta.supply/site/fonts/instrument-sans-latin-wght.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Vanta Supply · Animated visuals and website backgrounds",
+  "lang": "en",
+  "description": "A library of animated visuals for your next project: video loops, live code and stills in chrome, glass, line art, shaders and particles.",
+  "h1": [
+   "A library of \nanimated\n visuals\nfor your next project",
+   "Welcome back.",
+   "Welcome back."
+  ],
+  "nav": [
+   "Vault",
+   "Tools",
+   "Sign in",
+   "Join for free",
+   "Get access Pro",
+   "Saved 0",
+   "Tools",
+   "Pricing",
+   "Sign in",
+   "Account",
+   "Join for free",
+   "Get access Pro",
+   "Materials",
+   "Filament"
+  ]
+ },
+ "fontsLoaded": [
+  "Space Grotesk 400 600",
+  "Instrument Sans 400 600"
+ ],
+ "motionHints": {
+  "runningAnimations": 65,
+  "canvas": 0,
+  "video": 23,
+  "libs": []
+ },
+ "pageHeight": 4549,
+ "mobilePageHeight": 4753,
+ "mobileOverflowX": false
+}

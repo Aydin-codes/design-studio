@@ -1,0 +1,205 @@
+{
+ "id": "s0921",
+ "url": "https://layer.com",
+ "capturedAt": "2026-12-11T05:47:36.885Z",
+ "finalUrl": "https://layer.com/",
+ "tokens": {
+  "title": "Layer | Living Digital Art, Curated for Life",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {
+   "--toastify-color-light": "#fff",
+   "--toastify-color-dark": "#121212",
+   "--toastify-color-info": "#3498db",
+   "--toastify-color-success": "#07bc0c",
+   "--toastify-color-warning": "#f1c40f",
+   "--toastify-color-error": "#e74d3c",
+   "--toastify-color-transparent": "#ffffffb3",
+   "--toastify-icon-color-info": "var(--toastify-color-info)",
+   "--toastify-icon-color-success": "var(--toastify-color-success)",
+   "--toastify-icon-color-warning": "var(--toastify-color-warning)",
+   "--toastify-icon-color-error": "var(--toastify-color-error)",
+   "--toastify-container-width": "fit-content",
+   "--toastify-toast-width": "320px",
+   "--toastify-toast-offset": "16px",
+   "--toastify-toast-top": "max(var(--toastify-toast-offset), env(safe-area-inset-top))",
+   "--toastify-toast-right": "max(var(--toastify-toast-offset), env(safe-area-inset-right))",
+   "--toastify-toast-left": "max(var(--toastify-toast-offset), env(safe-area-inset-left))",
+   "--toastify-toast-bottom": "max(var(--toastify-toast-offset), env(safe-area-inset-bottom))",
+   "--toastify-toast-background": "#fff",
+   "--toastify-toast-padding": "14px",
+   "--toastify-toast-min-height": "64px",
+   "--toastify-toast-max-height": "800px",
+   "--toastify-toast-bd-radius": "6px",
+   "--toastify-toast-shadow": "0px 4px 12px #0000001a",
+   "--toastify-font-family": "sans-serif",
+   "--toastify-z-index": "9999",
+   "--toastify-text-color-light": "#757575",
+   "--toastify-text-color-dark": "#fff",
+   "--toastify-text-color-info": "#fff",
+   "--toastify-text-color-success": "#fff",
+   "--toastify-text-color-warning": "#fff",
+   "--toastify-text-color-error": "#fff",
+   "--toastify-spinner-color": "#616161",
+   "--toastify-spinner-color-empty-area": "#e0e0e0",
+   "--toastify-color-progress-light": "linear-gradient(to right, #4cd964, #5ac8fa, #007aff, #34aadc, #5856d6, #ff2d55)",
+   "--toastify-color-progress-dark": "#bb86fc",
+   "--toastify-color-progress-info": "var(--toastify-color-info)",
+   "--toastify-color-progress-success": "var(--toastify-color-success)",
+   "--toastify-color-progress-warning": "var(--toastify-color-warning)",
+   "--toastify-color-progress-error": "var(--toastify-color-error)",
+   "--toastify-color-progress-bgo": ".2",
+   "--signifier": "\"Signifier\", serif",
+   "--at-hauss-mono": "\"AtHaussMono\", monospace",
+   "--_COLORS-242424": "#242424",
+   "--_COLORS-272727": "#272727",
+   "--_COLORS-3c3c3c": "#3c3c3c",
+   "--_COLORS-808080": "gray",
+   "--_COLORS-707070": "#707070",
+   "--_COLORS-a8a8a8": "#a8a8a8",
+   "--_COLORS-e4e4e4": "#e4e4e4",
+   "--_COLORS-63c549": "#63c549",
+   "--_COLORS-c3a5f9": "#c3a5f9",
+   "--_COLORS-f9dca5": "#f9dca5",
+   "--_COLORS-d63232": "#d63232",
+   "--_COLORS-d67732": "#d67732",
+   "--_COLORS-3e3e40": "#3e3e40",
+   "--_COLORS-b4b4b4": "#b4b4b4",
+   "--_COLORS-white": "#fff",
+   "--_COLORS-black": "#000",
+   "--_COLORS-red": "var(--_COLORS-d63232)",
+   "--Yellow": "#fbff4f",
+   "--Guidelines-Yellow": "#fbff4f",
+   "--Guidelines-Yellow-Medium": "#343509",
+   "--Guidelines-Yellow-Dark": "#1c1c01",
+   "--Guidelines-Charcoal": "#29282b",
+   "--Guidelines-Concrete": "#898989",
+   "--Guidelines-Smoke": "#f2f2f2",
+   "--prose-text": "#d5d5d5",
+   "--hairline": "#ffffff1f",
+   "--prose-link-underline": "#ffffff50",
+   "--ease-expo-out": "cubic-bezier(.19, 1, .22, 1)",
+   "--page-padding": "2rem"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    57
+   ],
+   [
+    "rgb(180, 180, 180)",
+    30
+   ],
+   [
+    "rgb(0, 0, 0)",
+    7
+   ],
+   [
+    "rgb(137, 137, 137)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    19
+   ],
+   [
+    "",
+    15
+   ],
+   [
+    "rgb(41, 40, 43)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "AtHaussMono 400",
+    47
+   ],
+   [
+    "Signifier 400",
+    41
+   ],
+   [
+    "Signifier 500",
+    7
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    47
+   ],
+   [
+    "19px",
+    28
+   ],
+   [
+    "34px",
+    14
+   ],
+   [
+    "16px",
+    6
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    15
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    15
+   ]
+  ],
+  "fontLinks": [
+   "https://layer-website-assets.b-cdn.net/fonts/signifier-regular.woff2",
+   "https://layer-website-assets.b-cdn.net/fonts/AtHaussMono-Regular.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Layer | Living Digital Art, Curated for Life",
+  "lang": "en",
+  "description": "Layer delivers curated digital fine art from leading artists, presented on the museum-grade Layer Canvas, and tracked with ViewTime to reward artistic reach.",
+  "h1": [
+   "Modern Art"
+  ],
+  "nav": [
+   "HOME",
+   "CURATION",
+   "CANVAS",
+   "BUSINESS",
+   "RESERVE YOURS\n$99",
+   "Home",
+   "Reserve Yours $99",
+   "Pre-order",
+   "About",
+   "Articles",
+   "Press",
+   "Submissions",
+   "Contact",
+   "FAQ"
+  ]
+ },
+ "fontsLoaded": [
+  "Signifier 400",
+  "AtHaussMono 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 11,
+  "canvas": 0,
+  "video": 5,
+  "libs": []
+ },
+ "pageHeight": 6196,
+ "mobilePageHeight": 9091,
+ "mobileOverflowX": false
+}

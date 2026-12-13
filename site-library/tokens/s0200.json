@@ -1,0 +1,126 @@
+{
+ "id": "s0200",
+ "url": "https://www.polecat.agency",
+ "capturedAt": "2026-12-11T05:30:38.388Z",
+ "finalUrl": "https://www.polecat.agency/",
+ "tokens": {
+  "title": "Mobile Apps Design and Development for Startups | Polecat Agency",
+  "body": "rgb(238, 238, 238)",
+  "cssVars": {
+   "--font-xxs": "1.6rem",
+   "--font-xs": "2rem",
+   "--font-s": "2.4rem",
+   "--font-m": "3.2rem",
+   "--font-l": "3.6rem",
+   "--font-xl": "4rem",
+   "--font-xxl": "7rem",
+   "--minus-space-3xs": "-0.4rem",
+   "--minus-space-xxs": "-0.8rem",
+   "--space-3xs": "0.4rem",
+   "--space-xxs": "0.8rem",
+   "--space-xs": "1.6rem",
+   "--space-s": "2rem",
+   "--space-m": "3rem",
+   "--space-l": "4rem",
+   "--space-xl": "6rem",
+   "--space-xxl": "9rem",
+   "--space-3xl": "12rem",
+   "--space-4xl": "16rem",
+   "--mobile-breakpoint": "760px",
+   "--font-family-primary": "\"ABC Camera Plain\",sans-serif",
+   "--font-family-secondary": "\"ABC Camera Variable\",sans-serif"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    17
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    13
+   ],
+   [
+    "rgb(0, 0, 0)",
+    5
+   ],
+   [
+    "rgb(0, 171, 220)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "ABC Camera Plain 400",
+    13
+   ],
+   [
+    "ABC Camera Variable 400",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "24px",
+    6
+   ],
+   [
+    "140px",
+    4
+   ],
+   [
+    "20px",
+    4
+   ],
+   [
+    "32px",
+    3
+   ],
+   [
+    "110px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "16px",
+    12
+   ],
+   [
+    "12px",
+    4
+   ],
+   [
+    "20px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Mobile Apps Design and Development for Startups | Polecat Agency",
+  "lang": "en",
+  "description": "Polecat Agency provides design and development services for startups. We build mobile and web applications.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "ABC Camera Plain 400",
+  "ABC Camera Variable normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 10,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,110 @@
+{
+ "id": "s0150",
+ "url": "https://braindrop.app",
+ "capturedAt": "2026-12-11T05:28:47.976Z",
+ "finalUrl": "https://braindrop.app/",
+ "tokens": {
+  "title": "Braindrop, a Better Than Good app for Mac.",
+  "body": "rgb(249, 245, 241)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    7
+   ],
+   [
+    "rgb(0, 6, 41)",
+    2
+   ],
+   [
+    "rgb(60, 64, 89)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgb(80, 77, 232)",
+    1
+   ],
+   [
+    "rgb(54, 23, 167)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "figtree 400",
+    10
+   ],
+   [
+    "new-spirit 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "18.9px",
+    7
+   ],
+   [
+    "25.2px",
+    3
+   ],
+   [
+    "75.6px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "899999px",
+    2
+   ],
+   [
+    "10.8px",
+    1
+   ],
+   [
+    "5.4px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(226, 217, 206, 0.23) 0px 8px 9px 0px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Braindrop, a Better Than Good app for Mac.",
+  "lang": "en",
+  "description": "Now in public beta. Offload thoughts and stay present. Don’t let a great idea get lost in the chaos.",
+  "h1": [
+   "Clear your head."
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "new-spirit 400",
+  "Figtree 300 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 1439,
+ "mobilePageHeight": 958,
+ "mobileOverflowX": false
+}

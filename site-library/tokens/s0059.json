@@ -1,0 +1,450 @@
+{
+ "id": "s0059",
+ "url": "https://www.unifygtm.com",
+ "capturedAt": "2026-12-11T05:26:33.136Z",
+ "finalUrl": "https://www.unifygtm.com/",
+ "tokens": {
+  "title": "Unify | Outbound agents for every rep",
+  "body": "rgb(255, 255, 249)",
+  "cssVars": {
+   "--_typography---body-small-b3--font": "var(--_typography---fonts--primary-font)",
+   "--primary--text": "var(--_color---neutral--black)",
+   "--_typography---body-small-b3--font-size": "clamp(var(--_typography---body-small-b3--font-size-min-rem) * 1rem, ((var(--_typography---body-small-b3--font-size-min-rem) - ((var(--_typography---body-small-b3--font-size-max-rem) - var(--_typography---body-small-b3--font-size-min-rem)) / (var(--_layout---fluid--max) - var(--_layout---fluid--min)) * var(--_layout---fluid--min))) * 1rem + ((var(--_typography---body-small-b3--font-size-max-rem) - var(--_typography---body-small-b3--font-size-min-rem)) / (var(--_layout---fluid--max) - var(--_layout---fluid--min))) * 100vw), var(--_typography---body-small-b3--font-size-max-rem) * 1rem)",
+   "--_typography---body-small-b3--line-height": "1.4",
+   "--_typography---body-small-b3--font-weight": "400",
+   "--_typography---body-small-b3--letter-spacing": "-.01em",
+   "--_typography---h1--font": "var(--_typography---fonts--heading-font)",
+   "--_typography---h1--font-size": "clamp(var(--_typography---h1--font-size-min-rem) * 1rem, ((var(--_typography---h1--font-size-min-rem) - ((var(--_typography---h1--font-size-max-rem) - var(--_typography---h1--font-size-min-rem)) / (var(--_layout---fluid--max) - var(--_layout---fluid--min)) * var(--_layout---fluid--min))) * 1rem + ((var(--_typography---h1--font-size-max-rem) - var(--_typography---h1--font-size-min-rem)) / (var(--_layout---fluid--max) - var(--_layout---fluid--min))) * 100vw), var(--_typography---h1--font-size-max-rem) * 1rem)",
+   "--_typography---h1--line-height": "1",
+   "--_typography---h1--font-weight": "700",
+   "--_typography---h1--letter-spacing": "-.04em",
+   "--_typography---h2--font": "var(--_typography---fonts--heading-font)",
+   "--_typography---h2--font-size": "clamp(var(--_typography---h2--font-size-min-rem) * 1rem, ((var(--_typography---h2--font-size-min-rem) - ((var(--_typography---h2--font-size-max-rem) - var(--_typography---h2--font-size-min-rem)) / (var(--_layout---fluid--max) - var(--_layout---fluid--min)) * var(--_layout---fluid--min))) * 1rem + ((var(--_typography---h2--font-size-max-rem) - var(--_typography---h2--font-size-min-rem)) / (var(--_layout---fluid--max) - var(--_layout---fluid--min))) * 100vw), var(--_typography---h2--font-size-max-rem) * 1rem)",
+   "--_typography---h2--line-height": "1",
+   "--_typography---h2--font-weight": "700",
+   "--_typography---h2--letter-spacing": "-.04em",
+   "--_typography---h3--font": "var(--_typography---fonts--heading-font)",
+   "--_typography---h3--font-size": "clamp(var(--_typography---h3--font-size-min-rem) * 1rem, ((var(--_typography---h3--font-size-min-rem) - ((var(--_typography---h3--font-size-max-rem) - var(--_typography---h3--font-size-min-rem)) / (var(--_layout---fluid--max) - var(--_layout---fluid--min)) * var(--_layout---fluid--min))) * 1rem + ((var(--_typography---h3--font-size-max-rem) - var(--_typography---h3--font-size-min-rem)) / (var(--_layout---fluid--max) - var(--_layout---fluid--min))) * 100vw), var(--_typography---h3--font-size-max-rem) * 1rem)",
+   "--_typography---h3--line-height": "1",
+   "--_typography---h3--font-weight": "700",
+   "--_typography---h3--letter-spacing": "-.04em",
+   "--_typography---h4--font": "var(--_typography---fonts--heading-font)",
+   "--_typography---h4--font-size": "clamp(var(--_typography---h4--font-size-min-rem) * 1rem, ((var(--_typography---h4--font-size-min-rem) - ((var(--_typography---h4--font-size-max-rem) - var(--_typography---h4--font-size-min-rem)) / (var(--_layout---fluid--max) - var(--_layout---fluid--min)) * var(--_layout---fluid--min))) * 1rem + ((var(--_typography---h4--font-size-max-rem) - var(--_typography---h4--font-size-min-rem)) / (var(--_layout---fluid--max) - var(--_layout---fluid--min))) * 100vw), var(--_typography---h4--font-size-max-rem) * 1rem)",
+   "--_typography---h4--line-height": "1.05",
+   "--_typography---h4--font-weight": "700",
+   "--_typography---h4--letter-spacing": "-.04em",
+   "--_typography---h5--font": "var(--_typography---fonts--heading-font)",
+   "--_typography---h5--font-size": "clamp(var(--_typography---h5--font-size-min-rem) * 1rem, ((var(--_typography---h5--font-size-min-rem) - ((var(--_typography---h5--font-size-max-rem) - var(--_typography---h5--font-size-min-rem)) / (var(--_layout---fluid--max) - var(--_layout---fluid--min)) * var(--_layout---fluid--min))) * 1rem + ((var(--_typography---h5--font-size-max-rem) - var(--_typography---h5--font-size-min-rem)) / (var(--_layout---fluid--max) - var(--_layout---fluid--min))) * 100vw), var(--_typography---h5--font-size-max-rem) * 1rem)",
+   "--_typography---h5--line-height": "1.05",
+   "--_typography---h5--font-weight": "400",
+   "--_typography---h5--letter-spacing": "-1.72px",
+   "--_typography---h6--font": "var(--_typography---fonts--heading-font)",
+   "--_typography---h6--font-size": "clamp(var(--_typography---h6--font-size-min-rem) * 1rem, ((var(--_typography---h6--font-size-min-rem) - ((var(--_typography---h6--font-size-max-rem) - var(--_typography---h6--font-size-min-rem)) / (var(--_layout---fluid--max) - var(--_layout---fluid--min)) * var(--_layout---fluid--min))) * 1rem + ((var(--_typography---h6--font-size-max-rem) - var(--_typography---h6--font-size-min-rem)) / (var(--_layout---fluid--max) - var(--_layout---fluid--min))) * 100vw), var(--_typography---h6--font-size-max-rem) * 1rem)",
+   "--_typography---h6--line-height": "1.1",
+   "--_typography---h6--font-weight": "400",
+   "--_typography---h6--letter-spacing": "-.04em",
+   "--primary--accent": "var(--_color---accents--red-100)",
+   "--_typography---h1--bottom-margin": "24px",
+   "--_typography---h2--bottom-margin": "24px",
+   "--_typography---h3--bottom-margin": "20px",
+   "--_typography---h4--bottom-margin": "20px",
+   "--_typography---h5--bottom-margin": "20px",
+   "--_typography---h7--font-size": "clamp(var(--_typography---h7--font-size-min-rem) * 1rem, ((var(--_typography---h7--font-size-min-rem) - ((var(--_typography---h7--font-size-max-rem) - var(--_typography---h7--font-size-min-rem)) / (var(--_layout---fluid--max) - var(--_layout---fluid--min)) * var(--_layout---fluid--min))) * 1rem + ((var(--_typography---h7--font-size-max-rem) - var(--_typography---h7--font-size-min-rem)) / (var(--_layout---fluid--max) - var(--_layout---fluid--min))) * 100vw), var(--_typography---h7--font-size-max-rem) * 1rem)",
+   "--_typography---h7--line-height": "1.25",
+   "--_typography---h7--letter-spacing": "-.02em",
+   "--_typography---h6--bottom-margin": "20px",
+   "--primary--background": "var(--_color---neutral--white)",
+   "--secondary--background<deleted|variable-0d90bc91-0206-40c3-0b10-43fb7fc287be>": "var(--_color---neutral--black)",
+   "--secondary--text<deleted|variable-7fef0754-8af4-2a7a-9355-0cb6d75475cc>": "var(--_color---neutral--white)",
+   "--_components---section--padding": "clamp(var(--_components---section--padding-min-rem) * 1rem, ((var(--_components---section--padding-min-rem) - ((var(--_components---section--padding-max-rem) - var(--_components---section--padding-min-rem)) / (var(--_layout---fluid--max) - var(--_layout---fluid--min)) * var(--_layout---fluid--min))) * 1rem + ((var(--_components---section--padding-max-rem) - var(--_components---section--padding-min-rem)) / (var(--_layout---fluid--max) - var(--_layout---fluid--min))) * 100vw), var(--_components---section--padding-max-rem) * 1rem)",
+   "--_components---section--padding-max": "clamp(var(--_components---section--padding-full-min-rem) * 1rem, ((var(--_components---section--padding-full-min-rem) - ((var(--_components---section--padding-full-max-rem) - var(--_components---section--padding-full-min-rem)) / (var(--_layout---fluid--max) - var(--_layout---fluid--min)) * var(--_layout---fluid--min))) * 1rem + ((var(--_components---section--padding-full-max-rem) - var(--_components---section--padding-full-min-rem)) / (var(--_layout---fluid--max) - var(--_layout---fluid--min))) * 100vw), var(--_components---section--padding-full-max-rem) * 1rem)",
+   "--_color---neutral--white": "#fffff9",
+   "--_components---container--gutter": "20px",
+   "--_components---container--max-width": "calc(var(--_layout---fluid--max)*1rem)",
+   "--_color---neutral--black": "#241e20",
+   "--_layout---grid--gap-main": "40px",
+   "--_layout---grid--gap-md": "24px",
+   "--_layout---grid--gap-sm": "8px",
+   "--_layout---grid--gap-button": "16px",
+   "--_layout---grid--columns": "12",
+   "--_color---neutral--gray": "#a3a3a3",
+   "--_components---input--font-size": "var(--_typography---body-small-b3--font-size)",
+   "--_components---button--vertical-padding": ".975rem",
+   "--_components---button--horizontal-padding": ".875rem",
+   "--_components---button--border-radius": ".3125rem",
+   "--_components---button--font": "var(--_typography---fonts--primary-font)",
+   "--_components---button--font-size": "var(--_typography---body-small-b3--font-size)",
+   "--_components---button--line-height": "100%",
+   "--_components---button--font-weight": "var(--_typography---body-small-b3--font-weight-medium)",
+   "--_components---button--letter-spacing": "0em",
+   "--_color---neutral--gray-20": "#a3a3a333",
+   "--_color---neutral--black-80": "#241e20cc",
+   "--_color---neutral--white-80": "#fffff9cc",
+   "--_color---neutral--light-gray": "#ededed",
+   "--_components---card--border-radius": ".5rem",
+   "--primary--border": "var(--_color---neutral--gray-50)",
+   "--_components---card--padding": "clamp(var(--_components---card--padding-min-rem) * 1rem, ((var(--_components---card--padding-min-rem) - ((var(--_components---card--padding-max-rem) - var(--_components---card--padding-min-rem)) / (var(--_layout---fluid--max) - var(--_layout---fluid--min)) * var(--_layout---fluid--min))) * 1rem + ((var(--_components---card--padding-max-rem) - var(--_components---card--padding-min-rem)) / (var(--_layout---fluid--max) - var(--_layout---fluid--min))) * 100vw), var(--_components---card--padding-max-rem) * 1rem)",
+   "--_color---neutral--light-gray-20": "#ededed33",
+   "--_components---input--bottom-margin": "1rem",
+   "--_size---0-5rem<deleted|variable-70a8c3ac-c656-f79e-479c-716ec38165c2>": ".5rem",
+   "--_color---neutral--light-gray-40": "#ededed66",
+   "--_components---input--border-radius": ".3125rem",
+   "--_components---input--font": "var(--_typography---fonts--primary-font)",
+   "--_components---input--line-height": "1em",
+   "--_components---input--font-weight": "var(--_typography---body-small-b3--font-weight)",
+   "--_components---input--letter-spacing": "0em",
+   "--_color---accents--red-100": "#fe3c01",
+   "--_components---input-label--font": "var(--_typography---fonts--primary-font)",
+   "--_components---input-label--font-size": ".9rem",
+   "--_components---input-label--line-height": "1em",
+   "--_components---input-label--font-weight": "var(--_typography---body-small-b3--font-weight)",
+   "--_components---input-label--letter-spacing": "0em",
+   "--primary--accent-dark<deleted|variable-a961bcf0-49c2-f8dd-291d-886c4a2afb3c>": "var(--_color---accents--red-80)",
+   "--_color---neutral--dark-gray<deleted|variable-8b5806af>": "#292825",
+   "--_typography---eyebrow--font": "var(--_typography---fonts--primary-font)",
+   "--_typography---eyebrow--font-size": "clamp(var(--_typography---eyebrow--font-size-min-rem) * 1rem, ((var(--_typography---eyebrow--font-size-min-rem) - ((var(--_typography---eyebrow--font-size-max-rem) - var(--_typography---eyebrow--font-size-min-rem)) / (var(--_layout---fluid--max) - var(--_layout---fluid--min)) * var(--_layout---fluid--min))) * 1rem + ((var(--_typography---eyebrow--font-size-max-rem) - var(--_typography---eyebrow--font-size-min-rem)) / (var(--_layout---fluid--max) - var(--_layout---fluid--min))) * 100vw), var(--_typography---eyebrow--font-size-max-rem) * 1rem)",
+   "--_typography---eyebrow--line-height": "1.25",
+   "--_typography---eyebrow--font-weight": "600",
+   "--_typography---eyebrow--letter-spacing": ".1em",
+   "--_color---accents--red-90": "#fe531e",
+   "--_typography---paragraph-sm--bottom-margin<deleted|variable-6dd305d2-7f41-d2e7-9aa3-158122ce2f56>": "1em",
+   "--_typography---paragraph-sm--font<deleted|variable-5bf6683b-e0f8-71df-8d95-74ee010621a2>": "var(--_typography---fonts--primary-font)",
+   "--_typography---paragraph-sm--font-size<deleted|variable-97f12be8-2f41-6baf-0042-388522b26ee5>": "clamp(var(--_typography---paragraph-sm--font-size-min-rem\\<deleted\\|variable-6f2382a9-1646-1ca1-a69b-481a75267f59\\>) * 1rem, ((var(--_typography---paragraph-sm--font-size-min-rem\\<deleted\\|variable-6f2382a9-1646-1ca1-a69b-481a75267f59\\>) - ((var(--_typography---paragraph-sm--font-size-max-rem\\<deleted\\|variable-2ed4620f-ef08-402e-2628-1517d688c610\\>) - var(--_typography---paragraph-sm--font-size-min-rem\\<deleted\\|variable-6f2382a9-1646-1ca1-a69b-481a75267f59\\>)) / (var(--_layout---fluid--max) - var(--_layout---fluid--min)) * var(--_layout---fluid--min))) * 1rem + ((var(--_typography---paragraph-sm--font-size-max-rem\\<deleted\\|variable-2ed4620f-ef08-402e-2628-1517d688c610\\>) - var(--_typography---paragraph-sm--font-size-min-rem\\<deleted\\|variable-6f2382a9-1646-1ca1-a69b-481a75267f59\\>)) / (var(--_layout---fluid--max) - var(--_layout---fluid--min))) * 100vw), var(--_typography---paragraph-sm--font-size-max-rem\\<deleted\\|variable-2ed4620f-ef08-402e-2628-1517d688c610\\>) * 1rem)",
+   "--_typography---paragraph-sm--line-height<deleted|variable-640b0413-d73a-0a35-42f5-28af4926c61d>": "1.5",
+   "--_typography---paragraph-sm--font-weight<deleted|variable-f72e582f-eae5-da75-c6b6-be7f6ed9a318>": "400",
+   "--_typography---paragraph-sm--letter-spacing<deleted|variable-5f5bb2bc-01a1-d59f-4238-bf16e3d2e26f>": "0em",
+   "--_typography---body-medium-b2--font": "var(--_typography---fonts--primary-font)",
+   "--_typography---body-medium-b2--font-size": "clamp(var(--_typography---body-medium-b2--font-size-min-rem) * 1rem, ((var(--_typography---body-medium-b2--font-size-min-rem) - ((var(--_typography---body-medium-b2--font-size-max-rem) - var(--_typography---body-medium-b2--font-size-min-rem)) / (var(--_layout---fluid--max) - var(--_layout---fluid--min)) * var(--_layout---fluid--min))) * 1rem + ((var(--_typography---body-medium-b2--font-size-max-rem) - var(--_typography---body-medium-b2--font-size-min-rem)) / (var(--_layout---fluid--max) - var(--_layout---fluid--min))) * 100vw), var(--_typography---body-medium-b2--font-size-max-rem) * 1rem)",
+   "--_typography---body-medium-b2--line-height": "1.3",
+   "--_typography---body-medium-b2--font-weight": "450",
+   "--_typography---body-medium-b2--letter-spacing": "-.01em",
+   "--_typography---body-large-b1--font": "var(--_typography---fonts--primary-font)",
+   "--_typography---body-large-b1--font-size": "clamp(var(--_typography---body-large-b1--font-size-min-rem) * 1rem, ((var(--_typography---body-large-b1--font-size-min-rem) - ((var(--_typography---body-large-b1--font-size-max-rem) - var(--_typography---body-large-b1--font-size-min-rem)) / (var(--_layout---fluid--max) - var(--_layout---fluid--min)) * var(--_layout---fluid--min))) * 1rem + ((var(--_typography---body-large-b1--font-size-max-rem) - var(--_typography---body-large-b1--font-size-min-rem)) / (var(--_layout---fluid--max) - var(--_layout---fluid--min))) * 100vw), var(--_typography---body-large-b1--font-size-max-rem) * 1rem)",
+   "--_typography---body-large-b1--line-height": "1.3",
+   "--_typography---body-large-b1--font-weight": "450",
+   "--_typography---body-large-b1--letter-spacing": "-.02em",
+   "--_color---neutral--black-30": "#241e204d",
+   "--_layout---spacing--margin-md": "2em",
+   "--_layout---spacing--margin-lg": "3em",
+   "--_layout---spacing--margin-sm": "1em",
+   "--_color---neutral--black-50": "#241e2080",
+   "--_color---neutral--black-15": "#241e2026",
+   "--_typography---h7-5--font-size": "clamp(var(--_typography---h7-5--font-size-min-rem) * 1rem, ((var(--_typography---h7-5--font-size-min-rem) - ((var(--_typography---h7-5--font-size-max-rem) - var(--_typography---h7-5--font-size-min-rem)) / (var(--_layout---fluid--max) - var(--_layout---fluid--min)) * var(--_layout---fluid--min))) * 1rem + ((var(--_typography---h7-5--font-size-max-rem) - var(--_typography---h7-5--font-size-min-rem)) / (var(--_layout---fluid--max) - var(--_layout---fluid--min))) * 100vw), var(--_typography---h7-5--font-size-max-rem) * 1rem)",
+   "--_typography---fonts--heading-font": "\"Feature Text\", \"Trebuchet MS\", sans-serif",
+   "--_typography---type-paragraph-lg--font-size-md<deleted|variable-cdbe9950-9272-2284-ccf6-60cab96acd5f>": "1.25rem",
+   "--_typography---type-paragraph-lg--font-size-sm<deleted|variable-841c9cf1-74b8-7850-db1d-b82cdc8d3013>": "1.1rem",
+   "--_typography---type-paragraph-sm--font-size-md<deleted|variable-94c5336e-6e13-9026-329b-a7b4ba64e183>": ".9rem",
+   "--_typography---type-paragraph-sm--font-size-sm<deleted|variable-dce65071-f183-75c5-98aa-d8afc83560a0>": ".9rem",
+   "--_typography---type-paragraph-sm--font-size-xs<deleted|variable-5ffbcc90-83d8-60d2-b7ba-601684d03f16>": ".9rem",
+   "--_typography---fonts--primary-font": "Saans, Verdana, sans-serif",
+   "--_typography---h3--font-weight-thin": "400",
+   "--_layout---spacing--margin-xs": ".5em",
+   "--_components---card--card-body-padding-sm<deleted|variable-886aa6f6-843b-26b9-170b-96cc08ca36e2>": "20px",
+   "--_typography---body-small-b3--font-weight-medium": "500",
+   "--_responsive---padding--card<deleted|variable-5fcf010a-6fe9-5ba2-24fb-53a12ac0d5b0>": "1.5rem",
+   "--_size---1-5rem<deleted|variable-f3ca9317-f658-e5ae-7950-f14c04b8bdeb>": "1.5rem",
+   "--_color---secondary--yellow<deleted|variable-e3f6a24a-a456-c884-8f09-40b5b0ea5a7f>": "#f8d47a",
+   "--_color---secondary--blue<deleted|variable-70116a13-0c5a-a435-ab37-f8d37a5b189b>": "#0073e6",
+   "--_size---2rem<deleted|variable-703e76dd-22c1-0e62-be30-102e06bdb527>": "2rem",
+   "--_size---3rem<deleted|variable-69c16ee0-18a3-4590-ef2c-d3d00d2064c9>": "3rem",
+   "--_size---0-75rem<deleted|variable-51df6ead-a71c-263d-332f-348c569f6d5f>": ".75rem",
+   "--_typography---eyebrow--bottom-margin": "1rem",
+   "--_typography---h8--bottom-margin": "24px",
+   "--_typography---h7--bottom-margin": "24px",
+   "--_components---spacer--spacer-xsmall-24px": "24px",
+   "--_components---spacer--spacer-small-40px": "40px",
+   "--_components---spacer--spacer-medium-60px": "60px",
+   "--_components---spacer--spacer-large-80px": "80px",
+   "--_typography---h7--font": "var(--_typography---fonts--heading-font)",
+   "--_typography---h7--font-weight": "400",
+   "--_typography---h8--font": "var(--_typography---fonts--heading-font)",
+   "--_typography---h8--font-size": "clamp(var(--_typography---h8--font-size-min-rem) * 1rem, ((var(--_typography---h8--font-size-min-rem) - ((var(--_typography---h8--font-size-max-rem) - var(--_typography---h8--font-size-min-rem)) / (var(--_layout---fluid--max) - var(--_layout---fluid--min)) * var(--_layout---fluid--min))) * 1rem + ((var(--_typography---h8--font-size-max-rem) - var(--_typography---h8--font-size-min-rem)) / (var(--_layout---fluid--max) - var(--_layout---fluid--min))) * 100vw), var(--_typography---h8--font-size-max-rem) * 1rem)",
+   "--_typography---h8--line-height": "1.4",
+   "--_typography---h8--font-weight": "400",
+   "--_typography---h8--letter-spacing": "0px",
+   "--_typography---h1--font-weight-thin": "400",
+   "--_typography---h2--font-weight-thin": "400",
+   "--_typography---h4--font-weight-thin": "400",
+   "--_typography---h5--font-weight-bold": "700",
+   "--_typography---h7--font-weight-bold": "700",
+   "--_typography---h8--font-weight-bold": "700",
+   "--_typography---h7-5--line-height": "1.38",
+   "--_typography---h7-5--font-weight": "400",
+   "--_typography---h7-5--letter-spacing": "-.01em",
+   "--_typography---h7-5--font-weight-bold": "700",
+   "--_color---neutral--gray-50": "#a3a3a380",
+   "--_color---neutral--white-15": "#fffff926",
+   "--_color---accents--red-80": "#ffeae3",
+   "--_color---accents--red-10": "#fe3c011a",
+   "--_color---accents--red-5": "#fe3c010d",
+   "--_color---neutral--white-50": "#fffff980",
+   "--_color---neutral--light-gray-60": "#ededed99",
+   "--red-30": "#ff3b004d",
+   "--_typography---body-small-b3--font-size-min-rem": "1",
+   "--_typography---body-small-b3--font-size-max-rem": "1",
+   "--_layout---fluid--max": "77.5",
+   "--_layout---fluid--min": "20",
+   "--_components---section--padding-min-rem": "2.25",
+   "--_components---section--padding-max-rem": "5",
+   "--_components---section--padding-full-min-rem": "5",
+   "--_components---section--padding-full-max-rem": "7.5",
+   "--_components---card--padding-min-rem": "1.5",
+   "--_components---card--padding-max-rem": "2",
+   "--_typography---h1--font-size-min-rem": "4",
+   "--_typography---h1--font-size-max-rem": "7.375",
+   "--_typography---h2--font-size-min-rem": "2.875",
+   "--_typography---h2--font-size-max-rem": "6.25",
+   "--_typography---h3--font-size-min-rem": "2.5",
+   "--_typography---h3--font-size-max-rem": "4.5",
+   "--_typography---h4--font-size-min-rem": "2",
+   "--_typography---h4--font-size-max-rem": "3.5",
+   "--_typography---h5--font-size-min-rem": "2.25",
+   "--_typography---h5--font-size-max-rem": "2.75",
+   "--_typography---h6--font-size-min-rem": "2",
+   "--_typography---h6--font-size-max-rem": "2.25",
+   "--_typography---h6--font-weight-bold": "700",
+   "--_typography---h7--font-size-min-rem": "1.25",
+   "--_typography---h7--font-size-max-rem": "1.875",
+   "--_typography---h7-5--font": "\"Feature Text\", \"Trebuchet MS\", sans-serif",
+   "--_typography---h7-5--font-size-min-rem": "1",
+   "--_typography---h7-5--font-size-max-rem": "1.3",
+   "--_typography---h7-5--bottom-margin": "24px",
+   "--_typography---h8--font-size-min-rem": "1",
+   "--_typography---h8--font-size-max-rem": "1.25",
+   "--_typography---body-large-b1--font-size-min-rem": "1.2",
+   "--_typography---body-large-b1--font-size-max-rem": "1.5",
+   "--_typography---body-large-b1--bottom-margin": "0em",
+   "--_typography---body-medium-b2--font-size-min-rem": "1",
+   "--_typography---body-medium-b2--font-size-max-rem": "1.25",
+   "--_typography---body-medium-b2--bottom-margin": "0em",
+   "--_typography---body-small-b3--bottom-margin": "0em",
+   "--_typography---eyebrow--font-size-min-rem": ".75",
+   "--_typography---eyebrow--font-size-max-rem": ".75",
+   "--_typography---paragraph-sm--font-size-min-rem<deleted|variable-6f2382a9-1646-1ca1-a69b-481a75267f59>": ".8",
+   "--_typography---paragraph-sm--font-size-max-rem<deleted|variable-2ed4620f-ef08-402e-2628-1517d688c610>": ".9"
+  },
+  "textColors": [
+   [
+    "rgb(36, 30, 32)",
+    233
+   ],
+   [
+    "rgba(36, 30, 32, 0.8)",
+    41
+   ],
+   [
+    "rgb(255, 255, 249)",
+    19
+   ],
+   [
+    "rgb(136, 44, 18)",
+    18
+   ],
+   [
+    "rgb(140, 44, 17)",
+    18
+   ],
+   [
+    "rgb(163, 163, 163)",
+    16
+   ],
+   [
+    "rgb(134, 43, 18)",
+    13
+   ],
+   [
+    "rgba(36, 30, 32, 0.5)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 249)",
+    14
+   ],
+   [
+    "",
+    12
+   ],
+   [
+    "rgb(248, 247, 243)",
+    10
+   ],
+   [
+    "rgb(36, 30, 32)",
+    8
+   ],
+   [
+    "rgb(254, 60, 1)",
+    4
+   ],
+   [
+    "rgb(89, 89, 84)",
+    3
+   ],
+   [
+    "rgb(237, 237, 237)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.24)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Feature Text 700",
+    165
+   ],
+   [
+    "Saans 500",
+    72
+   ],
+   [
+    "Saans 400",
+    60
+   ],
+   [
+    "Feature Text 400",
+    47
+   ],
+   [
+    "Saans 600",
+    12
+   ],
+   [
+    "Saans 450",
+    6
+   ],
+   [
+    "Feature Text 450",
+    6
+   ]
+  ],
+  "fontSizes": [
+   [
+    "72px",
+    148
+   ],
+   [
+    "16px",
+    132
+   ],
+   [
+    "18px",
+    24
+   ],
+   [
+    "90px",
+    15
+   ],
+   [
+    "30px",
+    10
+   ],
+   [
+    "32px",
+    10
+   ],
+   [
+    "12px",
+    7
+   ],
+   [
+    "24px",
+    6
+   ],
+   [
+    "10px",
+    5
+   ],
+   [
+    "14px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "400px",
+    21
+   ],
+   [
+    "3px",
+    13
+   ],
+   [
+    "",
+    12
+   ],
+   [
+    "5px",
+    6
+   ],
+   [
+    "0px 8px 8px",
+    5
+   ],
+   [
+    "4px",
+    4
+   ],
+   [
+    "2px",
+    4
+   ],
+   [
+    "50%",
+    4
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    12
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Unify | Outbound agents for every rep",
+  "lang": "en",
+  "description": "AI-powered sales platform with agents, B2B data, signals, and sequencing. Research and prospect in 90% less time from a single chat interface.",
+  "h1": [
+   "O\nu\nt\nb\no\nu\nn\nd\na\ng\ne\nn\nt\ns\n for every rep"
+  ],
+  "nav": [
+   "Agents",
+   "B2B Data",
+   "Signals & Intent",
+   "Sequencing",
+   "Deliverability",
+   "Dialer",
+   "Plays",
+   "Reporting",
+   "BDRs",
+   "Account Executives",
+   "Sales Leaders",
+   "RevOps",
+   "Marketing",
+   "Sales-led"
+  ]
+ },
+ "fontsLoaded": [
+  "Saans 400",
+  "Saans 500",
+  "Feature Text 700",
+  "Feature Text 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 12,
+  "libs": [
+   "gsap",
+   "ScrollTrigger"
+  ]
+ },
+ "pageHeight": 7841,
+ "mobilePageHeight": 9643,
+ "mobileOverflowX": false
+}

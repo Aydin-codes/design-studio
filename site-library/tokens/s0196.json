@@ -1,0 +1,128 @@
+{
+ "id": "s0196",
+ "url": "https://adcker.com",
+ "capturedAt": "2026-12-11T05:30:29.738Z",
+ "finalUrl": "https://adcker.com/",
+ "tokens": {
+  "title": "Index — Adcker",
+  "body": "rgb(239, 237, 234)",
+  "cssVars": {
+   "--swiper-theme-color": "#007aff",
+   "--swiper-navigation-size": "44px",
+   "--wp-internal-comment": "\"Placeholder for wp_hoist_late_printed_styles() to replace with the global-styles printed at wp_footer.\""
+  },
+  "textColors": [
+   [
+    "rgb(25, 25, 25)",
+    52
+   ],
+   [
+    "rgb(239, 237, 234)",
+    21
+   ],
+   [
+    "rgba(0, 0, 0, 0)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(227, 225, 222)",
+    9
+   ],
+   [
+    "rgb(239, 237, 234)",
+    6
+   ],
+   [
+    "rgb(25, 25, 25)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "nhm 400",
+    47
+   ],
+   [
+    "nhm 700",
+    10
+   ],
+   [
+    "Kumbh Sans 400",
+    9
+   ],
+   [
+    "psr 400",
+    6
+   ],
+   [
+    "psl 400",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    44
+   ],
+   [
+    "172.8px",
+    11
+   ],
+   [
+    "21px",
+    9
+   ],
+   [
+    "184.8px",
+    6
+   ],
+   [
+    "34.4px",
+    3
+   ],
+   [
+    "90px",
+    2
+   ],
+   [
+    "68.8px",
+    2
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Index — Adcker",
+  "lang": "en-US",
+  "description": "",
+  "h1": [
+   "The Art     )   )  Showreel of Hacking We’re built for Social"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Kumbh Sans 700",
+  "psl 300",
+  "psr 400",
+  "nhm 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 3,
+  "libs": [
+   "gsap",
+   "Lenis",
+   "barba",
+   "Swiper",
+   "anime"
+  ]
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

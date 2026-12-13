@@ -1,0 +1,224 @@
+{
+ "id": "s0960",
+ "url": "https://giolabs.lu",
+ "capturedAt": "2026-12-11T05:48:28.380Z",
+ "finalUrl": "https://giolabs.lu/en",
+ "tokens": {
+  "title": "GIOLABS / Immersive Experiences",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--font-heading": "var(--font-body)",
+   "--background": "var(--color-light)",
+   "--foreground": "var(--color-dark)",
+   "--card": "var(--color-light)",
+   "--card-foreground": "var(--color-dark)",
+   "--popover": "var(--color-light)",
+   "--popover-foreground": "var(--color-dark)",
+   "--primary": "var(--color-primary-300)",
+   "--primary-foreground": "var(--color-light)",
+   "--secondary": "var(--color-base-100)",
+   "--secondary-foreground": "var(--color-dark)",
+   "--muted": "var(--color-base-200)",
+   "--muted-foreground": "var(--color-base-600)",
+   "--accent": "var(--color-primary-50)",
+   "--accent-foreground": "var(--color-dark)",
+   "--destructive": "#dc2626",
+   "--destructive-foreground": "var(--color-light)",
+   "--border": "var(--color-base-300)",
+   "--input": "var(--color-base-300)",
+   "--ring": "var(--color-primary-300)"
+  },
+  "textColors": [
+   [
+    "rgb(20, 20, 20)",
+    29700
+   ],
+   [
+    "rgb(16, 50, 207)",
+    3079
+   ],
+   [
+    "rgb(255, 255, 255)",
+    69
+   ],
+   [
+    "rgb(55, 55, 245)",
+    50
+   ],
+   [
+    "rgb(0, 0, 0)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(0, 0, 0, 0.05)",
+    1125
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1034
+   ],
+   [
+    "rgb(16, 50, 207)",
+    388
+   ],
+   [
+    "rgb(214, 214, 214)",
+    31
+   ],
+   [
+    "rgb(55, 55, 245)",
+    15
+   ],
+   [
+    "rgb(224, 224, 224)",
+    6
+   ],
+   [
+    "rgb(20, 20, 20)",
+    1
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.3)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "sans-serif 400",
+    20044
+   ],
+   [
+    "sans-serif 700",
+    8431
+   ],
+   [
+    "sans-serif 600",
+    4217
+   ],
+   [
+    "sans-serif 500",
+    91
+   ],
+   [
+    "fontBody 500",
+    91
+   ],
+   [
+    "fontMono 400",
+    27
+   ]
+  ],
+  "fontSizes": [
+   [
+    "15px",
+    32376
+   ],
+   [
+    "13.125px",
+    376
+   ],
+   [
+    "16px",
+    51
+   ],
+   [
+    "12px",
+    32
+   ],
+   [
+    "45px",
+    24
+   ],
+   [
+    "19px",
+    19
+   ],
+   [
+    "21px",
+    12
+   ],
+   [
+    "23px",
+    4
+   ],
+   [
+    "119.952px",
+    2
+   ],
+   [
+    "27px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    1420
+   ],
+   [
+    "15px",
+    1131
+   ],
+   [
+    "60px",
+    31
+   ],
+   [
+    "32px",
+    9
+   ],
+   [
+    "3.75px",
+    8
+   ],
+   [
+    "7.5px",
+    7
+   ],
+   [
+    "3.35544e+07px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(255, 255, 255) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    2
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "GIOLABS / Immersive Experiences",
+  "lang": "en",
+  "description": "First Digital Art Center in Luxembourg GIOLABS is a creative space where immersive experiences and art collide. Based in Luxembourg, this digital art center will give the country's cultural and digital industry a place to live, explore and experiment.",
+  "h1": [
+   "The Lost Package\nThe Lost Package"
+  ],
+  "nav": [
+   "Instagram",
+   "Linkedin",
+   "Facebook",
+   "YouTube",
+   "X",
+   "Contact",
+   "Legal Terms",
+   "Privacy Policy"
+  ]
+ },
+ "fontsLoaded": [
+  "fontBody 500",
+  "fontMono 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 6305,
+ "mobilePageHeight": 8627,
+ "mobileOverflowX": false
+}

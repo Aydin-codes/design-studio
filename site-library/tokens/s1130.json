@@ -1,0 +1,94 @@
+{
+ "id": "s1130",
+ "url": "https://andrewtrousdale.com",
+ "capturedAt": "2026-12-11T05:52:35.309Z",
+ "finalUrl": "https://andrewtrousdale.com/",
+ "tokens": {
+  "title": "Andrew Trousdale",
+  "body": "rgb(245, 246, 242)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(17, 17, 17)",
+    69
+   ],
+   [
+    "rgb(136, 136, 136)",
+    43
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(17, 17, 17)",
+    27
+   ],
+   [
+    "rgb(245, 246, 242)",
+    24
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(255, 95, 31)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Brunswick Grotesque 400",
+    112
+   ]
+  ],
+  "fontSizes": [
+   [
+    "11px",
+    68
+   ],
+   [
+    "13px",
+    44
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    29
+   ],
+   [
+    "5px",
+    12
+   ],
+   [
+    "3px",
+    12
+   ],
+   [
+    "7px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Andrew Trousdale",
+  "lang": "en",
+  "description": "Andrew Trousdale is a researcher and designer. His initiatives and projects bridge positive psychology, human-computer interaction, and the creative arts.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Brunswick Grotesque normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 7,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

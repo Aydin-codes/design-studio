@@ -1,0 +1,223 @@
+{
+ "id": "s0636",
+ "url": "https://www.nccer.org",
+ "capturedAt": "2026-12-11T05:40:51.014Z",
+ "finalUrl": "https://www.nccer.org/",
+ "tokens": {
+  "title": "National Center for Construction Education & Research - NCCER",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--wp-block-synced-color": "#7a00df",
+   "--wp-block-synced-color--rgb": "122,0,223",
+   "--wp-bound-block-color": "var(--wp-block-synced-color)",
+   "--wp-editor-canvas-background": "#ddd",
+   "--wp-admin-theme-color": "#3858e9",
+   "--wp-admin-theme-color--rgb": "56,88,233",
+   "--wp-admin-theme-color-darker-10": "#2145e6",
+   "--wp-admin-theme-color-darker-10--rgb": "33.0384615385,68.7307692308,230.4615384615",
+   "--wp-admin-theme-color-darker-20": "#183ad6",
+   "--wp-admin-theme-color-darker-20--rgb": "23.6923076923,58.1538461538,214.3076923077",
+   "--wp-admin-border-width-focus": "2px",
+   "--wp--preset--font-size--normal": "16px",
+   "--wp--preset--font-size--huge": "42px",
+   "--scroll-width": "0px"
+  },
+  "textColors": [
+   [
+    "rgb(23, 37, 53)",
+    140
+   ],
+   [
+    "rgb(0, 0, 238)",
+    86
+   ],
+   [
+    "rgb(255, 255, 255)",
+    44
+   ],
+   [
+    "rgb(161, 197, 211)",
+    18
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(63, 94, 157)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(23, 37, 53)",
+    51
+   ],
+   [
+    "rgb(255, 255, 255)",
+    20
+   ],
+   [
+    "rgb(253, 106, 60)",
+    8
+   ],
+   [
+    "",
+    4
+   ],
+   [
+    "rgba(63, 94, 157, 0.3)",
+    3
+   ],
+   [
+    "rgb(161, 197, 211)",
+    2
+   ],
+   [
+    "rgba(63, 94, 157, 0.7)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Poppins 400",
+    157
+   ],
+   [
+    "Poppins 600",
+    64
+   ],
+   [
+    "Poppins 500",
+    50
+   ],
+   [
+    "Poppins 300",
+    19
+   ],
+   [
+    "Poppins 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    104
+   ],
+   [
+    "14px",
+    93
+   ],
+   [
+    "17px",
+    22
+   ],
+   [
+    "11px",
+    14
+   ],
+   [
+    "13px",
+    9
+   ],
+   [
+    "56px",
+    7
+   ],
+   [
+    "25px",
+    7
+   ],
+   [
+    "15px",
+    6
+   ],
+   [
+    "10px",
+    6
+   ],
+   [
+    "12px",
+    5
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    9
+   ],
+   [
+    "2px",
+    6
+   ],
+   [
+    "20px",
+    6
+   ],
+   [
+    "",
+    4
+   ],
+   [
+    "10px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    4
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.gstatic.com/",
+   "https://www.nccer.org/wp-content/themes/nccer/assets/css/font-awesome.min.css?ver=7.2"
+  ]
+ },
+ "meta": {
+  "title": "National Center for Construction Education & Research - NCCER",
+  "lang": "en-US",
+  "description": "The leader in construction education, training, workforce development and accreditation.",
+  "h1": [
+   "Building\n \nthe\n \nSkilled\n \nWorkforce\n \nof\n \nTomorrow"
+  ],
+  "nav": [
+   "NCCER",
+   "Find My NCCER Number",
+   "Take Module Test",
+   "Take Assessment",
+   "Donate",
+   "Support",
+   "Sign In",
+   "Search",
+   "×",
+   "Menu icon",
+   "NCCER",
+   "CraftPro",
+   "Explore",
+   "Crafts"
+  ]
+ },
+ "fontsLoaded": [
+  "Poppins 300",
+  "Poppins 400",
+  "Poppins 500",
+  "Poppins 600",
+  "Poppins 800",
+  "icomoon normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 4,
+  "libs": []
+ },
+ "pageHeight": 6793,
+ "mobilePageHeight": 6846,
+ "mobileOverflowX": false
+}

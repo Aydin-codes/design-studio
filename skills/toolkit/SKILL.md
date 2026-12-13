@@ -41,7 +41,7 @@ Each branch file has three tiers: **Default** (one pick), **Strong alternatives*
 ## Operating rules
 
 1. **Plan in plain English first.** Before writing code, state the plan: stack, why each piece, data flow, what the user must supply. Name the concepts ("this is the back end", "this is an MCP tool") so the user learns the vocabulary. Wait for a go-ahead on anything expensive to redo.
-2. **Real material beats generated.** Ask for a Figma file, screenshots of reference sites (Mobbin if connected), brand colours, logos, real copy, real data. If none exist, propose specific sources from this skill. Never ship placeholder images (`placehold.co`, lorem ipsum, fake screenshots, fake testimonials, invented numbers) as final.
+2. **Real material beats generated, and you plan it first.** Before building a scene, write the asset plan in `reference/asset-first.md` (source, rights, quality, purpose per essential asset). Ask for a Figma file, screenshots of reference sites (Mobbin if connected), brand colours, logos, real copy, real data. If none exist, propose specific sources from this skill. Never ship placeholder images (`placehold.co`, lorem ipsum, fake screenshots, fake testimonials, invented numbers) as final.
 3. **Use current docs.** Libraries change fast (Tailwind v4, Next.js, Three.js). If the Context7 connector is available, use it; otherwise check official docs before writing setup code. Don't guess APIs.
 4. **Check licenses** for every asset you add. Record it in `CREDITS.md` or `ASSETS.md`: name, source URL, license, where used.
 5. **Prefer boring, popular defaults** (below) unless the project needs otherwise. Fewer services = fewer failure points.
@@ -80,6 +80,7 @@ Open only the file the task needs. Only the fonts page is written so far; the ot
 | Components (base and animated kits, blocks), icons, colour | *coming soon* |
 | Real-app references, flows, forms, accessibility, copy | *coming soon* |
 | Fonts by style, type scale, overused AI fonts | `reference/frontend/type.md` |
+| Planning the assets of a scene or hero before building (scans, science archives, models, PBR, HDRI, volumetrics, shaders, footage) | `reference/asset-first.md` |
 | Animation libraries, effects, shaders, smooth scroll, Lottie, Rive | *coming soon* |
 | 3D engines, helpers, performance rules | *coming soon* |
 | Charts and maps | *coming soon* |

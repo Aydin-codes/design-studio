@@ -1,0 +1,130 @@
+{
+ "id": "s1173",
+ "url": "https://o-p-e-n.com",
+ "capturedAt": "2026-12-11T05:53:41.366Z",
+ "finalUrl": "https://o-p-e-n.com/",
+ "tokens": {
+  "title": "Guided Meditation | Mindfulness | Breathwork | Open Breathwork & Meditation",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--newsBannerHeight": "0px"
+  },
+  "textColors": [
+   [
+    "rgb(238, 236, 231)",
+    45
+   ],
+   [
+    "rgb(143, 142, 139)",
+    11
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(162, 184, 51)",
+    1
+   ],
+   [
+    "rgb(218, 47, 47)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    5
+   ],
+   [
+    "rgb(238, 236, 231)",
+    4
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    1
+   ],
+   [
+    "rgba(238, 236, 231, 0.2)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Monument Grotesk Regular 400",
+    35
+   ],
+   [
+    "Monument Grotesk Semi-Mono 400",
+    25
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    32
+   ],
+   [
+    "14px",
+    14
+   ],
+   [
+    "60px",
+    5
+   ],
+   [
+    "18px",
+    4
+   ],
+   [
+    "36px",
+    4
+   ],
+   [
+    "24px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "40px",
+    4
+   ],
+   [
+    "10px",
+    3
+   ],
+   [
+    "24px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Guided Meditation | Mindfulness | Breathwork | Open Breathwork & Meditation",
+  "lang": "",
+  "description": "Open is a mindfulness studio for everyone. A place to come to your senses — meditation, music, breathwork and movement awaken your body and mind.",
+  "h1": [],
+  "nav": [
+   "DIGITAL",
+   "IN PERSON",
+   "App →",
+   "IRL →"
+  ]
+ },
+ "fontsLoaded": [
+  "Monument Grotesk Semi-Mono normal",
+  "Monument Grotesk Regular normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 3699,
+ "mobilePageHeight": 3517,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,165 @@
+{
+ "id": "s0597",
+ "url": "https://rectangles.fm",
+ "capturedAt": "2026-12-11T05:40:07.253Z",
+ "finalUrl": "https://rectangles.fm/",
+ "tokens": {
+  "title": "Design's Group Chat",
+  "body": "rgb(18, 18, 18)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgba(255, 255, 255, 0.5)",
+    17
+   ],
+   [
+    "rgba(255, 255, 255, 0.8)",
+    16
+   ],
+   [
+    "rgb(255, 255, 255)",
+    15
+   ],
+   [
+    "rgb(0, 0, 0)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(18, 18, 18)",
+    3
+   ],
+   [
+    "rgb(68, 204, 255)",
+    3
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgb(245, 243, 212)",
+    1
+   ],
+   [
+    "rgb(28, 28, 28)",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    1
+   ],
+   [
+    "rgb(153, 238, 255)",
+    1
+   ],
+   [
+    "rgb(0, 128, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Perfume Sans 1 600",
+    37
+   ],
+   [
+    "Forma DJR Display Regular 400",
+    11
+   ],
+   [
+    "Forma DJR Display Bold 700",
+    2
+   ],
+   [
+    "sans-serif 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "20px",
+    23
+   ],
+   [
+    "16px",
+    18
+   ],
+   [
+    "40px",
+    5
+   ],
+   [
+    "30px",
+    2
+   ],
+   [
+    "64px",
+    1
+   ],
+   [
+    "12px",
+    1
+   ],
+   [
+    "234.31px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.1) -2px -2px 2px 0px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.15) 1.70614px 0.853068px 3.41227px 0px, rgba(0, 0, 0, 0.13) 5.11841px 3.41227px 5.97148px 0px, rgba(0, 0, 0, 0.08) 11.943px 6.82455px 8.53068px 0px, rgba(0, 0, 0, 0.02) 21.3267px 11.943px 10.2368px 0px, rgba(0, 0, 0, 0) 33.2697px 19.6206px 11.0899px 0px",
+    1
+   ],
+   [
+    "rgb(0, 0, 0) 0px 0px 0px 0px inset, rgba(0, 0, 0, 0.3) 0px 0px 0px 1px inset",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.gstatic.com/",
+   "https://fonts.gstatic.com/"
+  ]
+ },
+ "meta": {
+  "title": "Design's Group Chat",
+  "lang": "en-US",
+  "description": "rectangles.fm is design conversations live, distilled, and in your inbox, weekly.",
+  "h1": [
+   "Where \ndesigners\nget unstuck"
+  ],
+  "nav": [
+   "Livestream",
+   "Newsletter",
+   "Takeaways",
+   "Community",
+   "From Chris"
+  ]
+ },
+ "fontsLoaded": [
+  "Forma DJR Display Regular 400",
+  "Forma DJR Display Bold 700",
+  "Perfume Sans 1 600",
+  "Forma DJR Display Regular Placeholder normal",
+  "Forma DJR Display Bold Placeholder normal",
+  "Perfume Sans 1 Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 2,
+  "video": 0,
+  "libs": [
+   "gsap",
+   "ScrollTrigger"
+  ]
+ },
+ "pageHeight": 13208,
+ "mobilePageHeight": 10229,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,201 @@
+{
+ "id": "s1069",
+ "url": "https://monument.tv",
+ "capturedAt": "2026-12-11T05:50:57.809Z",
+ "finalUrl": "https://monument.tv/",
+ "tokens": {
+  "title": "Homepage - Monument",
+  "body": "rgb(118, 0, 0)",
+  "cssVars": {
+   "--japanese-maple": "#760000",
+   "--aths-special": "#eee3d1",
+   "--flamingo": "#f85e34",
+   "--black": "#020202",
+   "--thunderbird": "#ce1f1a",
+   "--ming": "#3b758b",
+   "--tan-hide": "#f8a351",
+   "--piper": "#bd6623"
+  },
+  "textColors": [
+   [
+    "rgb(238, 227, 209)",
+    165
+   ],
+   [
+    "rgb(248, 94, 52)",
+    77
+   ],
+   [
+    "rgb(2, 2, 2)",
+    45
+   ],
+   [
+    "rgb(30, 30, 30)",
+    15
+   ],
+   [
+    "rgb(118, 0, 0)",
+    2
+   ],
+   [
+    "rgb(189, 102, 35)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(238, 227, 209)",
+    18
+   ],
+   [
+    "rgb(2, 2, 2)",
+    12
+   ],
+   [
+    "rgb(248, 94, 52)",
+    4
+   ],
+   [
+    "rgb(59, 117, 139)",
+    4
+   ],
+   [
+    "rgb(248, 163, 81)",
+    4
+   ],
+   [
+    "rgb(118, 0, 0)",
+    4
+   ],
+   [
+    "rgba(28, 28, 28, 0.1)",
+    3
+   ],
+   [
+    "rgb(72, 180, 105)",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "neue-haas-grotesk-text 400",
+    141
+   ],
+   [
+    "obviously-narrow 470",
+    94
+   ],
+   [
+    "larken 500",
+    63
+   ],
+   [
+    "obviously-narrow 400",
+    6
+   ],
+   [
+    "neue-haas-grotesk-text 500",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16.5px",
+    126
+   ],
+   [
+    "39px",
+    37
+   ],
+   [
+    "24px",
+    36
+   ],
+   [
+    "180px",
+    26
+   ],
+   [
+    "10.5px",
+    17
+   ],
+   [
+    "18px",
+    16
+   ],
+   [
+    "27px",
+    15
+   ],
+   [
+    "13.5px",
+    9
+   ],
+   [
+    "12px",
+    7
+   ],
+   [
+    "105px",
+    5
+   ]
+  ],
+  "radii": [
+   [
+    "1440px",
+    3
+   ],
+   [
+    "50%",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 2px inset",
+    15
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Homepage - Monument",
+  "lang": "en-US",
+  "description": "Monument is an independent creative production company specializing in unscripted television, documentary, and reality tv. We deliver innovative and impactful experiences that connect audiences to purpose and storytelling.",
+  "h1": [
+   "READY\n \nFOR\n\n\nMONUMENTAL\n \nTV?",
+   "READY\n \nFOR\n\n\nMONUMENTAL\n \nTV?",
+   "READY\n \nFOR\n\n\nMONUMENTAL\n \nTV?"
+  ],
+  "nav": [
+   "Work",
+   "About",
+   "Team",
+   "Casting",
+   "Press",
+   "instagram",
+   "vimeo",
+   "linkedin",
+   "WORK",
+   "ABOUT",
+   "TEAM",
+   "CASTING",
+   "PRESS",
+   "INSTAGRAM"
+  ]
+ },
+ "fontsLoaded": [
+  "neue-haas-grotesk-text 400",
+  "obviously-narrow 700",
+  "larken 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 3,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 17145,
+ "mobilePageHeight": 8489,
+ "mobileOverflowX": false
+}

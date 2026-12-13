@@ -1,0 +1,87 @@
+{
+ "id": "s0425",
+ "url": "http://www.stephen-wells.com",
+ "capturedAt": "2026-12-11T05:36:28.945Z",
+ "finalUrl": "https://www.stephen-wells.com/",
+ "tokens": {
+  "title": "Stephen Wells",
+  "body": "rgb(252, 252, 252)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    21
+   ],
+   [
+    "rgb(255, 0, 0)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(242, 242, 242)",
+    10
+   ],
+   [
+    "rgb(252, 247, 247)",
+    10
+   ],
+   [
+    "rgb(252, 252, 252)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Moderat Light 400",
+    23
+   ]
+  ],
+  "fontSizes": [
+   [
+    "115.2px",
+    18
+   ],
+   [
+    "18px",
+    5
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Stephen Wells",
+  "lang": "en",
+  "description": "Photographic artist across still & moving imagery. NZ based, working globally.",
+  "h1": [
+   "Stephen Wells Incomplete works:\n1981—present",
+   "Stephen Wells\n\t\t\tIncomplete works:\n\t\t\t1981—present",
+   "Stephen Wells\nIncomplete works:\n1981—present"
+  ],
+  "nav": [
+   "Projects",
+   "Biography",
+   "Index",
+   "Contact",
+   "Home",
+   "Projects",
+   "Biography",
+   "Index",
+   "Contact"
+  ]
+ },
+ "fontsLoaded": [
+  "Moderat Light normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 15755,
+ "mobilePageHeight": 5529,
+ "mobileOverflowX": false
+}

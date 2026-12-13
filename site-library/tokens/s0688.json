@@ -1,0 +1,208 @@
+{
+ "id": "s0688",
+ "url": "https://westcoasttas.com.au",
+ "capturedAt": "2026-12-11T05:42:05.877Z",
+ "finalUrl": "https://westcoasttas.com.au/",
+ "tokens": {
+  "title": "West Coast Tasmania",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(240, 88, 43)",
+    16
+   ],
+   [
+    "rgb(245, 244, 237)",
+    10
+   ],
+   [
+    "rgb(240, 238, 225)",
+    6
+   ],
+   [
+    "rgb(26, 26, 26)",
+    6
+   ],
+   [
+    "rgb(248, 249, 231)",
+    4
+   ],
+   [
+    "rgb(239, 88, 43)",
+    2
+   ],
+   [
+    "rgb(159, 145, 123)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "",
+    3
+   ],
+   [
+    "rgb(43, 51, 123)",
+    2
+   ],
+   [
+    "rgb(26, 26, 26)",
+    2
+   ],
+   [
+    "rgb(239, 88, 43)",
+    1
+   ],
+   [
+    "rgb(233, 184, 83)",
+    1
+   ],
+   [
+    "rgb(240, 238, 225)",
+    1
+   ],
+   [
+    "rgb(240, 88, 43)",
+    1
+   ],
+   [
+    "rgb(245, 244, 237)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Sidetrack1 400",
+    35
+   ],
+   [
+    "SohneRegular 400",
+    5
+   ],
+   [
+    "Sidetrack2A 400",
+    2
+   ],
+   [
+    "SohneMedium 400",
+    2
+   ],
+   [
+    "sans-serif 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "22px",
+    7
+   ],
+   [
+    "16px",
+    7
+   ],
+   [
+    "10px",
+    5
+   ],
+   [
+    "19px",
+    5
+   ],
+   [
+    "24px",
+    4
+   ],
+   [
+    "12px",
+    4
+   ],
+   [
+    "18px",
+    3
+   ],
+   [
+    "50px",
+    3
+   ],
+   [
+    "90px",
+    2
+   ],
+   [
+    "25px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    3
+   ],
+   [
+    "rgba(35, 35, 35, 0.4) 3px 0px 3px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "West Coast Tasmania",
+  "lang": "en",
+  "description": "Your official guide to the West Coast of Tasmania, Australia - just outside of your comfort zone.",
+  "h1": [
+   "WELCOME TO THE WEST COAST"
+  ],
+  "nav": [
+   "MENU",
+   "BOOK NOW",
+   "MERCH STORE",
+   "Your trip",
+   "Logout",
+   "WALKS\nVIEW",
+   "ADVENTURE\nVIEW",
+   "HERITAGE & ARTS\nVIEW",
+   "SCENIC SPOTS\nVIEW",
+   "QUEENSTOWN",
+   "ROSEBERY",
+   "STRAHAN",
+   "TULLAH",
+   "ZEEHAN"
+  ]
+ },
+ "fontsLoaded": [
+  "SohneMedium normal",
+  "SohneRegular normal",
+  "Sidetrack1 normal",
+  "Sidetrack2A normal",
+  "Sidetrack2B normal",
+  "Sidetrack2C normal",
+  "Sidetrack3A normal",
+  "Sidetrack3B normal",
+  "Sidetrack3C normal",
+  "Sidetrack4 normal",
+  "Sidetrack5A normal",
+  "Sidetrack5B normal",
+  "Sidetrack5C normal",
+  "Sidetrack6A normal",
+  "Sidetrack7 normal",
+  "WorkSansLight normal",
+  "WorkSansRegular normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 3,
+  "libs": []
+ },
+ "pageHeight": 4677,
+ "mobilePageHeight": 4548,
+ "mobileOverflowX": false
+}

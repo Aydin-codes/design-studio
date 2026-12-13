@@ -1,0 +1,83 @@
+{
+ "id": "s0162",
+ "url": "https://softle.app",
+ "capturedAt": "2026-12-11T05:29:05.723Z",
+ "finalUrl": "https://softle.app/",
+ "tokens": {
+  "title": "Softle - Physics native design tool",
+  "body": "oklch(1 0 0)",
+  "cssVars": {
+   "--font-geist-sans": "\"Geist Variable\"",
+   "--font-geist-mono": "\"Geist Mono Variable\""
+  },
+  "textColors": [
+   [
+    "rgb(26, 26, 26)",
+    4
+   ],
+   [
+    "rgb(255, 255, 255)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    4
+   ],
+   [
+    "rgb(13, 153, 255)",
+    3
+   ],
+   [
+    "rgb(115, 115, 115)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Geist Variable 400",
+    7
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    6
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "4px",
+    4
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Softle - Physics native design tool",
+  "lang": "en",
+  "description": "Bend, squish and collide organic shapes for real, instead of faking it by hand with the pen tool. A design tool that does the physics. Coming soon.",
+  "h1": [
+   "What if design could become more physical?"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Geist Variable 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

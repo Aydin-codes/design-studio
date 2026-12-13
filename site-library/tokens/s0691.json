@@ -1,0 +1,161 @@
+{
+ "id": "s0691",
+ "url": "https://www.hyllhotel.com",
+ "capturedAt": "2026-12-11T05:42:07.713Z",
+ "finalUrl": "https://hyllhotel.com/",
+ "tokens": {
+  "title": "Hyll Hotel - Boutique Country House Hotel in The Cotswolds",
+  "body": "rgb(247, 242, 236)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(23, 23, 23)",
+    101
+   ],
+   [
+    "rgb(247, 242, 236)",
+    65
+   ],
+   [
+    "rgb(0, 0, 0)",
+    39
+   ],
+   [
+    "rgba(23, 23, 23, 0.72)",
+    16
+   ],
+   [
+    "rgb(255, 255, 255)",
+    5
+   ],
+   [
+    "rgb(163, 163, 163)",
+    4
+   ],
+   [
+    "rgb(108, 106, 104)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(23, 23, 23)",
+    20
+   ],
+   [
+    "rgb(239, 234, 228)",
+    11
+   ],
+   [
+    "rgba(0, 0, 0, 0.2)",
+    6
+   ],
+   [
+    "rgb(247, 242, 236)",
+    3
+   ],
+   [
+    "rgba(247, 242, 236, 0.7)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Hyll Serif 400",
+    111
+   ],
+   [
+    "Hyll Sans 400",
+    109
+   ],
+   [
+    "Hyll Sans 500",
+    9
+   ],
+   [
+    "Hyll Sans 700",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    106
+   ],
+   [
+    "24px",
+    105
+   ],
+   [
+    "15px",
+    7
+   ],
+   [
+    "16px",
+    4
+   ],
+   [
+    "25px",
+    4
+   ],
+   [
+    "20px",
+    3
+   ],
+   [
+    "17px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    44
+   ],
+   [
+    "4px",
+    16
+   ],
+   [
+    "12px",
+    2
+   ],
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Hyll Hotel - Boutique Country House Hotel in The Cotswolds",
+  "lang": "en",
+  "description": "Discover our 14th-century country house hotel. We have 26 rooms with character and charm, incredible dining, and unrivalled views of the Cotswolds. Book online.",
+  "h1": [
+   "HYLL IS A HOTEL IN THE COTSWOLDS"
+  ],
+  "nav": [
+   "BOWER",
+   "PRESS",
+   "FAQS",
+   "CONTACT",
+   "PRIVACY POLICY",
+   "TERMS & CONDITIONS"
+  ]
+ },
+ "fontsLoaded": [
+  "Hyll Serif 400",
+  "Hyll Sans 400",
+  "Hyll Sans 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 8999,
+ "mobilePageHeight": 7800,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,62 @@
+{
+ "id": "s0951",
+ "url": "https://waste.space",
+ "capturedAt": "2026-12-11T05:48:17.531Z",
+ "finalUrl": "https://waste.space/",
+ "tokens": {
+  "title": "waste.space",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "SuisseIntlMono 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "16px",
+    864
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "waste.space",
+  "lang": "en",
+  "description": "waste.space",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "SuisseIntlMono 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 5799,
+ "mobilePageHeight": 6204,
+ "mobileOverflowX": false
+}

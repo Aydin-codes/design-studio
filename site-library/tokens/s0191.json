@@ -1,0 +1,93 @@
+{
+ "id": "s0191",
+ "url": "https://michaelgatt.com",
+ "capturedAt": "2026-12-11T05:30:17.549Z",
+ "finalUrl": "https://michaelgatt.com/",
+ "tokens": {
+  "title": "Michael Gatt | Music Composer for Film and Television",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {
+   "--zapf-bumanist-font": "\"Zapf-Humanist-Demi\",sans-serif"
+  },
+  "textColors": [
+   [
+    "rgba(255, 255, 255, 0.8)",
+    12
+   ],
+   [
+    "rgb(150, 157, 160)",
+    9
+   ],
+   [
+    "rgba(255, 255, 255, 0.6)",
+    7
+   ],
+   [
+    "rgb(197, 197, 197)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "Zapf-Humanist-Demi 400",
+    30
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13.5px",
+    12
+   ],
+   [
+    "14.9999px",
+    9
+   ],
+   [
+    "10.4895px",
+    5
+   ],
+   [
+    "17.9995px",
+    3
+   ],
+   [
+    "11.988px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": [
+   "https://michaelgatt.com/fonts/ZapfHumanist601BT-Demi.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Michael Gatt | Music Composer for Film and Television",
+  "lang": "en",
+  "description": "Welcome to Michael Gatt’s universe of Film + TV shows and games music composing",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Zapf-Humanist-Demi 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

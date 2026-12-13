@@ -1,0 +1,107 @@
+{
+ "id": "s0923",
+ "url": "https://ellaethomas.com",
+ "capturedAt": "2026-12-11T05:47:42.258Z",
+ "finalUrl": "https://ellaethomas.com/",
+ "tokens": {
+  "title": "Ella Thomas — Painter",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--background": "#fff",
+   "--foreground": "#1a1a1a",
+   "--muted": "#737373"
+  },
+  "textColors": [
+   [
+    "rgb(26, 26, 26)",
+    26
+   ],
+   [
+    "rgb(115, 115, 115)",
+    9
+   ]
+  ],
+  "backgrounds": [
+   [
+    "oklab(0.921998 -0.00000908971 0.0000215769 / 0.75)",
+    21
+   ],
+   [
+    "oklab(0 0 0 / 0.3)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "timesNewerRoman 400",
+    33
+   ],
+   [
+    "timesNewerRoman 300",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    30
+   ],
+   [
+    "18px",
+    2
+   ],
+   [
+    "16px",
+    1
+   ],
+   [
+    "20px",
+    1
+   ],
+   [
+    "14px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 20px 25px -5px, rgba(0, 0, 0, 0.1) 0px 8px 10px -6px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Ella Thomas — Painter",
+  "lang": "en",
+  "description": "Original paintings and archival prints by Ella Thomas. Browse available works, upcoming shows, and prints.",
+  "h1": [
+   "Works"
+  ],
+  "nav": [
+   "Ella Thomas",
+   "WORKS",
+   "SHOWS",
+   "PRINTS",
+   "ABOUT",
+   "CONTACT"
+  ]
+ },
+ "fontsLoaded": [
+  "timesNewerRoman 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 1736,
+ "mobilePageHeight": 2619,
+ "mobileOverflowX": false
+}

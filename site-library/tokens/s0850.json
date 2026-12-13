@@ -1,0 +1,212 @@
+{
+ "id": "s0850",
+ "url": "http://forward-festival.com",
+ "capturedAt": "2026-12-11T05:46:01.711Z",
+ "finalUrl": "https://www.forward-festival.com/",
+ "tokens": {
+  "title": "Forward Festival for Creativity",
+  "body": "rgb(241, 241, 241)",
+  "cssVars": {
+   "--fc-small-font-size": ".85em",
+   "--fc-page-bg-color": "#fff",
+   "--fc-neutral-bg-color": "hsla(0,0%,82%,.3)",
+   "--fc-neutral-text-color": "grey",
+   "--fc-border-color": "#ddd",
+   "--fc-button-text-color": "#fff",
+   "--fc-button-bg-color": "#2c3e50",
+   "--fc-button-border-color": "#2c3e50",
+   "--fc-button-hover-bg-color": "#1e2b37",
+   "--fc-button-hover-border-color": "#1a252f",
+   "--fc-button-active-bg-color": "#1a252f",
+   "--fc-button-active-border-color": "#151e27",
+   "--fc-event-bg-color": "#3788d8",
+   "--fc-event-border-color": "#3788d8",
+   "--fc-event-text-color": "#fff",
+   "--fc-event-selected-overlay-color": "rgba(0,0,0,.25)",
+   "--fc-more-link-bg-color": "#d0d0d0",
+   "--fc-more-link-text-color": "inherit",
+   "--fc-event-resizer-thickness": "8px",
+   "--fc-event-resizer-dot-total-width": "8px",
+   "--fc-event-resizer-dot-border-width": "1px",
+   "--fc-non-business-color": "hsla(0,0%,84%,.3)",
+   "--fc-bg-event-color": "#8fdf82",
+   "--fc-bg-event-opacity": "0.3",
+   "--fc-highlight-color": "rgba(188,232,241,.3)",
+   "--fc-today-bg-color": "rgba(255,220,40,.15)",
+   "--fc-now-indicator-color": "red",
+   "--fc-daygrid-event-dot-width": "8px",
+   "--black": "#292929",
+   "--gray": "#8e8e8e",
+   "--lightgray": "#e8e8e8",
+   "--red": "red",
+   "--orange": "#f60",
+   "--blue": "#0073ff",
+   "--yellow": "#ecff33",
+   "--headerHeight": "60px",
+   "--gap": "10px",
+   "--gapMobile": "8px",
+   "--swiper-theme-color": "#007aff"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    61
+   ],
+   [
+    "rgb(255, 255, 255)",
+    18
+   ],
+   [
+    "rgb(41, 41, 41)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    13
+   ],
+   [
+    "rgba(0, 0, 0, 0.2)",
+    12
+   ],
+   [
+    "rgba(199, 199, 199, 0.2)",
+    6
+   ],
+   [
+    "rgb(0, 0, 0)",
+    3
+   ],
+   [
+    "rgb(236, 255, 51)",
+    2
+   ],
+   [
+    "rgb(255, 102, 0)",
+    2
+   ],
+   [
+    "rgb(255, 0, 0)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.4)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "planar-light 400",
+    39
+   ],
+   [
+    "planar-v 600",
+    24
+   ],
+   [
+    "planar-v 340",
+    9
+   ],
+   [
+    "planar-light 300",
+    5
+   ],
+   [
+    "planar-light 800",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    33
+   ],
+   [
+    "19.2px",
+    20
+   ],
+   [
+    "34px",
+    11
+   ],
+   [
+    "14px",
+    10
+   ],
+   [
+    "43.2px",
+    6
+   ],
+   [
+    "187.2px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "40px",
+    28
+   ],
+   [
+    "25px",
+    26
+   ],
+   [
+    "10px",
+    12
+   ],
+   [
+    "60px",
+    4
+   ],
+   [
+    "999px",
+    3
+   ],
+   [
+    "20px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Forward Festival for Creativity",
+  "lang": "en",
+  "description": "Forward Festival is Europe’s leading creativity conference for designers, artists, and digital professionals shaping the future of design and culture.",
+  "h1": [
+   "FORWARD"
+  ],
+  "nav": [
+   "FORWARD",
+   "TICKETS",
+   "MUNICH",
+   "BERLIN",
+   "VIENNA",
+   "SPEAKER",
+   "MAGAZINE",
+   "SHOP",
+   "ABOUT",
+   "CONTACT",
+   "AGENCY",
+   "SUBMIT ART",
+   "PRESS",
+   "INSTAGRAM"
+  ]
+ },
+ "fontsLoaded": [
+  "planar-v 400",
+  "planar-light 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 20,
+  "canvas": 0,
+  "video": 2,
+  "libs": []
+ },
+ "pageHeight": 9646,
+ "mobilePageHeight": 6417,
+ "mobileOverflowX": false
+}

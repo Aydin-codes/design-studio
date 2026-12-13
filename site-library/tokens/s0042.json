@@ -1,0 +1,128 @@
+{
+ "id": "s0042",
+ "url": "https://norm.store",
+ "capturedAt": "2026-12-11T05:25:20.977Z",
+ "finalUrl": "https://norm.store/",
+ "tokens": {
+  "title": "Desk that works with you",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    35
+   ],
+   [
+    "rgb(40, 40, 40)",
+    6
+   ],
+   [
+    "rgb(255, 255, 255)",
+    4
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    18
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0.6)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "custom_50109 400",
+    34
+   ],
+   [
+    "-apple-system 400",
+    6
+   ],
+   [
+    "custom_50077 400",
+    4
+   ],
+   [
+    "custom_15787 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    18
+   ],
+   [
+    "48px",
+    15
+   ],
+   [
+    "24px",
+    11
+   ],
+   [
+    "12px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "100%",
+    20
+   ],
+   [
+    "12px",
+    6
+   ],
+   [
+    "57px",
+    2
+   ],
+   [
+    "133px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://norm.store/api/fonts/webtype/css",
+   "https://norm.store/api/fonts/typetoday/css",
+   "https://fonts.googleapis.com/css?family=Source%20Sans%20Pro:200,200italic,300,300italic,400,400italic,600,600italic,700,700italic,900,900italic%7CRoboto:100,100italic,300,300italic,400,400italic,500,500italic,700,700italic,900,900italic%7CInter:100,200,300,400,500,600,700,800,900%7CEB%20Garamond:400,500,600,700,800,400italic,500italic,600italic,700italic,800italic&subset=latin,vietnamese,khmer,cyrillic-ext,greek-ext,greek,devanagari,latin-ext,cyrillic",
+   "https://fonts.googleapis.com/css?family=Source+Sans+Pro:200,200italic,300,300italic,400,400italic,600,600italic,700,700italic,900,900italic%7CRoboto:100,100italic,300,300italic,400,400italic,500,500italic,700,700italic,900,900italic%7CInter:100,200,300,400,500,600,700,800,900%7CEB+Garamond:400,500,600,700,800,400italic,500italic,600italic,700italic,800italic&subset=latin,vietnamese,khmer,cyrillic-ext,greek-ext,greek,devanagari,latin-ext,cyrillic",
+   "https://norm.store/api/fonts/typetoday/css"
+  ]
+ },
+ "meta": {
+  "title": "Desk that works with you",
+  "lang": "",
+  "description": "A solid-stone desk with built-in power and posture tracking to get more done. Coming soon on Kickstarter",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Inter 400",
+  "custom_542 400",
+  "custom_6889 400",
+  "custom_50077 400",
+  "custom_50109 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 2,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 12308,
+ "mobilePageHeight": 10415,
+ "mobileOverflowX": false
+}

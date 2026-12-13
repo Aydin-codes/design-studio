@@ -1,0 +1,175 @@
+{
+ "id": "s0363",
+ "url": "https://www.special-offer.studio",
+ "capturedAt": "2026-12-11T05:35:04.467Z",
+ "finalUrl": "https://www.special-offer.studio/",
+ "tokens": {
+  "title": "Special Offer, Inc.",
+  "body": "rgb(15, 14, 12)",
+  "cssVars": {
+   "--primitives-core-1a": "#fff",
+   "--primitives-core-2a": "#f7f7f7",
+   "--primitives-core-3a": "#ededed",
+   "--primitives-core-4a": "#cdcdcd",
+   "--primitives-core-5a": "grey",
+   "--primitives-core-6a": "#656565",
+   "--primitives-core-7a": "#292929",
+   "--primitives-core-8a": "#000",
+   "--primitives-core-1b": "#000",
+   "--primitives-core-2b": "#202020",
+   "--primitives-core-3b": "#292929",
+   "--primitives-core-4b": "#5f5f5f",
+   "--primitives-core-5b": "grey",
+   "--primitives-core-6b": "#cecece",
+   "--primitives-core-7b": "#e8e8e8",
+   "--primitives-core-8b": "#fff",
+   "--primitives-brand-1": "#fb0",
+   "--primitives-brand-2": "#4378ff",
+   "--primitives-brand-3": "#00a726",
+   "--primitives-brand-4": "#f0f",
+   "--primitives-brand-5": "#de0000",
+   "--primitives-brand-6": "#ab0000",
+   "--primitives-brand-7": "#0500ad",
+   "--primitives-brand-8": "#7d00a4",
+   "--primitives-error-1a": "#fff2f2",
+   "--primitives-error-2a": "#f7e4e4",
+   "--primitives-error-3a": "#ff7575",
+   "--primitives-error-4a": "#e70000",
+   "--primitives-error-1b": "#351111",
+   "--primitives-error-2b": "#401b1b",
+   "--primitives-error-3b": "#ff3d3d",
+   "--primitives-error-4b": "#ff2828",
+   "--colorA": "#fb0",
+   "--colorB": "#eb0007",
+   "--colorC": "#ff4394",
+   "--header-height": "64px",
+   "--announcement-bar-height": "32px",
+   "--so-bright-red": "#de0000",
+   "--so-black": "#0f0e0c",
+   "--so-white": "#c7c1b4",
+   "--so-red": "#de0000",
+   "--so-blue": "#4378ff",
+   "--so-yellow": "#fb0",
+   "--so-green": "#0a0",
+   "--so-pink": "#f0f",
+   "--so-navy": "#17172e",
+   "--swiper-theme-color": "#007aff",
+   "--swiper-navigation-size": "44px"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    153
+   ],
+   [
+    "rgb(15, 14, 12)",
+    6
+   ],
+   [
+    "rgb(255, 187, 0)",
+    5
+   ],
+   [
+    "rgb(199, 193, 180)",
+    2
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "oklch(0.7017 0.3524 328.36)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(15, 14, 12)",
+    15
+   ],
+   [
+    "rgba(0, 0, 0, 0.4)",
+    10
+   ],
+   [
+    "oklch(0.6142 0.2154 264.71)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "HelveticaNeueBd 400",
+    163
+   ],
+   [
+    "Franklin 400",
+    6
+   ]
+  ],
+  "fontSizes": [
+   [
+    "10.5005px",
+    81
+   ],
+   [
+    "14px",
+    76
+   ],
+   [
+    "15px",
+    5
+   ],
+   [
+    "36px",
+    4
+   ],
+   [
+    "88.6637px",
+    2
+   ],
+   [
+    "20px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    11
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://www.special-offer.studio/fonts/HelveticaNeueLTStd-Md.woff2",
+   "https://www.special-offer.studio/fonts/ITCFranklinGothicStd-DmCd.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Special Offer, Inc.",
+  "lang": "en",
+  "description": "Special Offer, Inc. is a creative tech company focused on the growth of subculture through digital experience.",
+  "h1": [
+   "Special Offer, Inc.",
+   "AWARD WINNING CREATIVE TECH COMPANY",
+   "AWARD WINNING CREATIVE TECH COMPANY"
+  ],
+  "nav": [
+   "Special Offer, Inc.",
+   "Project Archive"
+  ]
+ },
+ "fontsLoaded": [
+  "Franklin 400",
+  "HelveticaNeue 500",
+  "HelveticaNeueBd 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 5,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

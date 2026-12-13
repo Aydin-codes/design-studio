@@ -1,0 +1,118 @@
+{
+ "id": "s0543",
+ "url": "http://sessionjapan.com",
+ "capturedAt": "2026-12-11T05:39:10.382Z",
+ "finalUrl": "http://sessionjapan.com/",
+ "tokens": {
+  "title": "",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(107, 114, 128)",
+    9
+   ],
+   [
+    "rgb(67, 56, 202)",
+    6
+   ],
+   [
+    "rgb(75, 85, 99)",
+    4
+   ],
+   [
+    "rgb(17, 24, 39)",
+    3
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(156, 163, 175)",
+    1
+   ],
+   [
+    "rgb(31, 41, 55)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(243, 244, 246)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Figtree 400",
+    10
+   ],
+   [
+    "Figtree 600",
+    10
+   ],
+   [
+    "Figtree 500",
+    6
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    12
+   ],
+   [
+    "18px",
+    8
+   ],
+   [
+    "16px",
+    6
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 20px 25px -5px, rgba(0, 0, 0, 0.1) 0px 8px 10px -6px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.bunny.net/css?family=figtree:400,600,700&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "",
+  "lang": "",
+  "description": "",
+  "h1": [],
+  "nav": [
+   "Servers",
+   "CLIENTS-2.1",
+   "SESSIONJAPAN.COM"
+  ]
+ },
+ "fontsLoaded": [
+  "Figtree 400",
+  "Figtree 600"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 1548,
+ "mobileOverflowX": false
+}

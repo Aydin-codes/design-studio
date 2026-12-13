@@ -1,0 +1,96 @@
+{
+ "id": "s0338",
+ "url": "https://mattiasaggiomo.com",
+ "capturedAt": "2026-12-11T05:34:07.983Z",
+ "finalUrl": "https://mattiasaggiomo.com/",
+ "tokens": {
+  "title": "Mattia Saggiomo — Colorist & DOP",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.3)",
+    12
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.4)",
+    12
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.35)",
+    10
+   ],
+   [
+    "rgb(255, 255, 255)",
+    6
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.5)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "oklab(0 0 0 / 0.45)",
+    5
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Source Code Pro 400",
+    43
+   ]
+  ],
+  "fontSizes": [
+   [
+    "10px",
+    34
+   ],
+   [
+    "12px",
+    9
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Mattia Saggiomo — Colorist & DOP",
+  "lang": "en",
+  "description": "Mattia Saggiomo is a freelance Colorist and Director of Photography based in Milan, working internationally. Clients include Central Cee, Geolier, Sfera Ebbasta, Giorgio Armani, Puma, Nike.",
+  "h1": [],
+  "nav": [
+   "MATTIA SAGGIOMO",
+   "WORK",
+   "ABOUT",
+   "CONTACT"
+  ]
+ },
+ "fontsLoaded": [
+  "Source Code Pro 400",
+  "Source Code Pro Fallback normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 975,
+ "mobilePageHeight": 942,
+ "mobileOverflowX": false
+}

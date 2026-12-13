@@ -1,0 +1,87 @@
+{
+ "id": "s0216",
+ "url": "https://www.madebynull.com",
+ "capturedAt": "2026-12-11T05:31:09.072Z",
+ "finalUrl": "https://www.madebynull.com/",
+ "tokens": {
+  "title": "Studio Null — Design and engineering for standout brands",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--color-bg": "#ffffff",
+   "--color-fg": "#000000",
+   "--color-blue": "#0000ff",
+   "--color-pill-secondary": "rgba(0, 0, 0, 0.06)",
+   "--color-pill-secondary-hover": "rgba(0, 0, 0, 0.1)",
+   "--color-muted": "rgba(0, 0, 0, 0.5)",
+   "--color-line": "rgba(0, 0, 0, 0.1)",
+   "--inset": "24px",
+   "--nav-height": "50px",
+   "--font-size-ui": "14px",
+   "--tracking-ui": "-0.07px",
+   "--font-sans": "\"ABC Areal\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    61
+   ],
+   [
+    "rgba(0, 0, 0, 0.5)",
+    12
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(0, 0, 0, 0.06)",
+    1
+   ],
+   [
+    "rgb(0, 0, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "ABC Areal 400",
+    74
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    74
+   ]
+  ],
+  "radii": [
+   [
+    "32px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Studio Null — Design and engineering for standout brands",
+  "lang": "en",
+  "description": "Studio Null. Design and engineering for standout brands.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "ABC Areal 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 2,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

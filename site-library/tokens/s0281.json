@@ -1,0 +1,127 @@
+{
+ "id": "s0281",
+ "url": "https://www.maximiliankaspar.com",
+ "capturedAt": "2026-12-11T05:32:46.153Z",
+ "finalUrl": "https://www.maximiliankaspar.com/",
+ "tokens": {
+  "title": "maximilian kaspar – web and brand designer",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--transparent": "#fff0",
+   "--white": "white",
+   "--grey": "grey",
+   "--black": "#000",
+   "--light-grey": "#fff"
+  },
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    79
+   ],
+   [
+    "rgb(255, 255, 255)",
+    17
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(128, 128, 128)",
+    238
+   ],
+   [
+    "",
+    28
+   ],
+   [
+    "rgba(0, 0, 0, 0.03)",
+    12
+   ],
+   [
+    "rgb(0, 0, 0)",
+    4
+   ],
+   [
+    "rgb(255, 255, 255)",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "Neue Montreal Mono Book 400",
+    52
+   ],
+   [
+    "Neue Montreal Book 400",
+    26
+   ],
+   [
+    "Neue Montreal Mono 400",
+    13
+   ],
+   [
+    "Neue Montreal Mono 700",
+    4
+   ],
+   [
+    "Bugrino 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    53
+   ],
+   [
+    "14px",
+    42
+   ],
+   [
+    "115px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    28
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    28
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "maximilian kaspar – web and brand designer",
+  "lang": "en",
+  "description": "a showcase of my creative work as a brand and web designer.",
+  "h1": [
+   "swiss based web and brand designer. currently working at stuiq."
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Bugrino 400",
+  "Neue Montreal Book 400",
+  "Neue Montreal Mono Book 400",
+  "Neue Montreal Mono 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 14,
+  "libs": [
+   "gsap",
+   "Lenis",
+   "ScrollTrigger",
+   "barba"
+  ]
+ },
+ "pageHeight": 9865,
+ "mobilePageHeight": 9238,
+ "mobileOverflowX": false
+}

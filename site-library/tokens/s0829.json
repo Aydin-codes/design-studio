@@ -1,0 +1,222 @@
+{
+ "id": "s0829",
+ "url": "https://superlocaldesign.com",
+ "capturedAt": "2026-12-11T05:45:32.740Z",
+ "finalUrl": "https://www.superlocaldesign.com/en",
+ "tokens": {
+  "title": "Superlocal",
+  "body": "rgb(188, 188, 188)",
+  "cssVars": {
+   "--background": "var(--silver)",
+   "--foreground": "#1a1302",
+   "--silver": "#bcbcbc",
+   "--copper": "#ff661a",
+   "--ice": "#97ebff",
+   "--patina": "#dd8dff",
+   "--bronze": "#846108",
+   "--gold": "#ffb948",
+   "--space-seam": "10rem",
+   "--space-head": "6rem",
+   "--space-block": "3rem",
+   "--spacing-global": "1.4265rem",
+   "--spacing-bar": "6rem",
+   "--text-pill": "1rem",
+   "--text-pill-hover": "1rem",
+   "--text-credit": ".8125rem",
+   "--text-hero-kicker": "min(4.5rem, calc(6.1vw - .207rem))",
+   "--text-bar": "1.25rem",
+   "--text-statement": "2rem",
+   "--text-hero-body": "1.5rem",
+   "--text-day": "3.25rem",
+   "--text-day-min": "1.375rem",
+   "--hero-baseline": ".625rem",
+   "--plata-wght": "50",
+   "--plata-wdth": "430",
+   "--plata-wdth-peak": "540",
+   "--plata-aire": ".00055em",
+   "--spacing-peek": "8rem",
+   "--spacing-collapse": "2.375rem",
+   "--spacing-cab": ".75rem",
+   "--spacing-pad-y": "1.5rem",
+   "--spacing-stack-pad": ".5rem",
+   "--spacing-medal": "9.375rem",
+   "--spacing-card": "13.125rem",
+   "--spacing-coin": "min(32.7678rem, 58vh)",
+   "--spacing-step": "3.5rem",
+   "--text-name": "2.625rem",
+   "--band-top": "4.625rem"
+  },
+  "textColors": [
+   [
+    "rgb(26, 19, 2)",
+    273
+   ],
+   [
+    "oklab(0.190625 0.000349097 0.0343262)",
+    33
+   ],
+   [
+    "rgb(151, 235, 255)",
+    16
+   ],
+   [
+    "rgb(255, 185, 72)",
+    8
+   ],
+   [
+    "rgb(221, 141, 255)",
+    8
+   ],
+   [
+    "rgb(132, 97, 8)",
+    8
+   ],
+   [
+    "rgb(255, 255, 255)",
+    3
+   ],
+   [
+    "rgb(255, 102, 26)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(26, 19, 2)",
+    504
+   ],
+   [
+    "rgb(188, 188, 188)",
+    7
+   ],
+   [
+    "rgb(255, 255, 255)",
+    4
+   ],
+   [
+    "rgb(255, 102, 26)",
+    2
+   ],
+   [
+    "rgb(221, 141, 255)",
+    1
+   ],
+   [
+    "rgb(132, 97, 8)",
+    1
+   ],
+   [
+    "rgb(255, 185, 72)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "fontSans 600",
+    158
+   ],
+   [
+    "fontSans 700",
+    108
+   ],
+   [
+    "fontDisplay 700",
+    85
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    93
+   ],
+   [
+    "14px",
+    64
+   ],
+   [
+    "120px",
+    56
+   ],
+   [
+    "24px",
+    40
+   ],
+   [
+    "56px",
+    32
+   ],
+   [
+    "32px",
+    28
+   ],
+   [
+    "42px",
+    22
+   ],
+   [
+    "13px",
+    9
+   ],
+   [
+    "72px",
+    4
+   ],
+   [
+    "36px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    351
+   ],
+   [
+    "3.35544e+07px",
+    208
+   ],
+   [
+    "999px",
+    55
+   ],
+   [
+    "32px",
+    3
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Superlocal",
+  "lang": "en",
+  "description": "Third edition of Uruguay’s international design festival. 07-12 September 2026, Montevideo.",
+  "h1": [
+   "Superlocal 2026"
+  ],
+  "nav": [
+   "Lineup",
+   "Schedule",
+   "Packs",
+   "Mint your coin"
+  ]
+ },
+ "fontsLoaded": [
+  "fontSans 600",
+  "fontSans 700",
+  "fontSans Fallback normal",
+  "fontDisplay 1 50",
+  "fontDisplay Fallback normal",
+  "PlataPin_1_0 normal",
+  "PlataPin_50_700 normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 5,
+  "canvas": 3,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 15799,
+ "mobilePageHeight": 16447,
+ "mobileOverflowX": false
+}

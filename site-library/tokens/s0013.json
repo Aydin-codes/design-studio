@@ -1,0 +1,198 @@
+{
+ "id": "s0013",
+ "url": "https://www.sunday.ai",
+ "capturedAt": "2026-12-11T05:23:51.364Z",
+ "finalUrl": "https://www.sunday.ai/",
+ "tokens": {
+  "title": "Sunday Robotics | The helpful robotics company",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(26, 26, 26)",
+    42
+   ],
+   [
+    "rgba(26, 26, 26, 0.63)",
+    34
+   ],
+   [
+    "rgb(255, 255, 255)",
+    31
+   ],
+   [
+    "rgb(0, 0, 0)",
+    9
+   ],
+   [
+    "oklch(0.556 0 0)",
+    3
+   ],
+   [
+    "rgba(255, 255, 255, 0.6)",
+    2
+   ],
+   [
+    "rgb(247, 231, 49)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "",
+    32
+   ],
+   [
+    "rgb(0, 0, 0)",
+    30
+   ],
+   [
+    "rgb(255, 255, 255)",
+    22
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.2)",
+    11
+   ],
+   [
+    "rgba(26, 26, 26, 0.63)",
+    6
+   ],
+   [
+    "rgb(26, 26, 26)",
+    5
+   ],
+   [
+    "oklab(0 0 0 / 0.03)",
+    5
+   ],
+   [
+    "rgb(247, 231, 49)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "sans 400",
+    62
+   ],
+   [
+    "mono 400",
+    60
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    50
+   ],
+   [
+    "18px",
+    32
+   ],
+   [
+    "12px",
+    12
+   ],
+   [
+    "32px",
+    6
+   ],
+   [
+    "24px",
+    5
+   ],
+   [
+    "84px",
+    4
+   ],
+   [
+    "120px",
+    3
+   ],
+   [
+    "16px",
+    3
+   ],
+   [
+    "104px",
+    3
+   ],
+   [
+    "42px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    53
+   ],
+   [
+    "",
+    32
+   ],
+   [
+    "4px",
+    22
+   ],
+   [
+    "12px",
+    21
+   ],
+   [
+    "8px",
+    1
+   ],
+   [
+    "6px",
+    1
+   ],
+   [
+    "24px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    32
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Sunday Robotics | The helpful robotics company",
+  "lang": "en",
+  "description": "Say hello to Memo. Built for busy households, Memo works 24/7 to make your life lighter. Hand off your endless to-do’s, so you can focus on what really matters.",
+  "h1": [
+   "Say hello to Memo",
+   "Say hello to Memo",
+   "From imitation to intuition"
+  ],
+  "nav": [
+   "Beta",
+   "Technology",
+   "Company",
+   "Careers",
+   "Blog",
+   "Applications open"
+  ]
+ },
+ "fontsLoaded": [
+  "sans 500",
+  "sans 500 italic",
+  "sans Fallback normal",
+  "mono 500",
+  "mono Fallback normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 0,
+  "video": 16,
+  "libs": []
+ },
+ "pageHeight": 14318,
+ "mobilePageHeight": 11661,
+ "mobileOverflowX": false
+}

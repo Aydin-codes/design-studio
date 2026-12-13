@@ -1,0 +1,448 @@
+{
+ "id": "s0021",
+ "url": "https://waabi.ai",
+ "capturedAt": "2026-12-11T05:24:23.302Z",
+ "finalUrl": "https://waabi.ai/",
+ "tokens": {
+  "title": "Waabi Self Driving Trucks and Robotaxis",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--marquee-duration": "40s",
+   "--marquee-direction": "-1",
+   "--marquee-timing-function": "linear",
+   "--marquee-iteration-count": "infinite",
+   "--motion": "1",
+   "--rounded-unit": "1.2rem",
+   "--padding-y": "6rem",
+   "--background": "#fff",
+   "--foreground": "#191818",
+   "--button-primary": "#335cff",
+   "--button-primary-dark": "#2547d0",
+   "--button-primary-hover": "#476fff1a",
+   "--button-primary-hover-dark": "#476cff1a",
+   "--button-neutral": "#5c5c5c",
+   "--button-neutral-dark": "#414958",
+   "--button-neutral-hover": "#626d84",
+   "--button-neutral-hover-dark": "#363d49",
+   "--button-neutral-soft": "#ebebeb",
+   "--button-neutral-soft-dark": "#414958",
+   "--button-focus-ring": "#476cff",
+   "--button-focus-ring-dark": "#2547d0",
+   "--button-text": "#5c5c5c",
+   "--button-text-dark": "#b3b3b3",
+   "--button-text-hover": "#171717",
+   "--button-text-hover-dark": "#e6e6e6",
+   "--button-background-color": "#fff",
+   "--button-background-color-dark": "#1a1a1a",
+   "--button-border": "#5c5c5c",
+   "--button-border-dark": "#414958",
+   "--button-hover-overlay": "#2b303b0d",
+   "--button-hover-overlay-dark": "#e2e4e91a",
+   "--button-font": "inherit",
+   "--button-border-width": "0px",
+   "--button-border-style": "solid",
+   "--button-border-color": "transparent",
+   "--button-border-radius": ".375rem",
+   "--button-font-weight": "500",
+   "--button-font-size": ".875rem",
+   "--button-line-height": "1.25rem",
+   "--button-transition": "opacity .15s ease-in-out,transform .15s ease-in-out",
+   "--button-hover-transition-color": "background-color .15s ease-in-out",
+   "--button-hover-transition-full": "background-color .15s ease-in-out,box-shadow .15s ease-in-out,color .15s ease-in-out",
+   "--button-cursor": "pointer",
+   "--button-shadow": "0px 1px 2px 0px #0e121b0f",
+   "--button-shadow-dark": "0px 1px 2px 0px #8080800f",
+   "--button-shadow-primary-focus": "0 0 0 2px var(--button-focus-ring)",
+   "--button-shadow-neutral-focus": "0 0 0 2px var(--button-focus-ring)",
+   "--button-shadow-primary-focus-dark": "0 0 0 2px var(--button-focus-ring-dark)",
+   "--button-shadow-neutral-focus-dark": "0 0 0 2px var(--button-focus-ring-dark)",
+   "--button-shadow-primary": "var(--button-shadow),inset 0 0 0 1px var(--button-primary)",
+   "--button-shadow-primary-dark": "var(--button-shadow-dark),inset 0 0 0 1px var(--button-primary-dark)",
+   "--button-shadow-primary-hover": "none",
+   "--button-shadow-primary-hover-dark": "none",
+   "--button-shadow-neutral": "var(--button-shadow),inset 0 0 0 1px var(--button-neutral-soft)",
+   "--button-shadow-neutral-dark": "var(--button-shadow-dark),inset 0 0 0 1px var(--button-neutral-soft-dark)",
+   "--button-shadow-neutral-hover": "none",
+   "--button-shadow-neutral-hover-dark": "none",
+   "--legal-links-gap": ".75rem",
+   "--legal-links-font-size": ".875rem",
+   "--legal-links-transition": "text-decoration .2s ease",
+   "--legal-links-text-decoration": "none",
+   "--legal-links-text-decoration-hover": "underline",
+   "--legal-links-outline": "2px solid currentColor",
+   "--legal-links-outline-offset": "2px",
+   "--legal-links-color": "#476cff",
+   "--legal-links-focus-color": "#476cff",
+   "--legal-links-focus-color-dark": "#2547d0",
+   "--banner-font-family": "system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"",
+   "--banner-line-height": "1.5",
+   "--banner-text-size-adjust": "100%",
+   "--banner-tab-size": "4",
+   "--banner-border-radius-sm": ".3125rem",
+   "--banner-border-radius": "1.25rem",
+   "--banner-max-width": "440px",
+   "--banner-animation-duration": ".2s",
+   "--banner-animation-timing": "ease-out",
+   "--banner-entry-animation": "c15t-enter-OSOPL .15s ease-out",
+   "--banner-exit-animation": "c15t-exit-PbMtf .15s ease-out",
+   "--banner-border-width": "1px",
+   "--banner-shadow": "0 16px 32px -12px #0e121b1a",
+   "--banner-shadow-dark": "0 16px 32px -12px #0e121b1a",
+   "--banner-background-color": "#fff",
+   "--banner-background-color-dark": "#171717",
+   "--banner-footer-background-color": "#f7f7f7",
+   "--banner-footer-background-color-dark": "#1c1c1c",
+   "--banner-text-color": "#171717",
+   "--banner-text-color-dark": "#e6e6e6",
+   "--banner-border-color": "#ebebeb",
+   "--banner-border-color-dark": "#333",
+   "--banner-title-color": "#171717",
+   "--banner-title-color-dark": "#e6e6e6",
+   "--banner-description-color": "#5c5c5c",
+   "--banner-description-color-dark": "#999",
+   "--banner-overlay-background-color": "#00000080",
+   "--banner-overlay-background-color-dark": "#00000080",
+   "--accordion-padding": ".875rem",
+   "--accordion-radius": ".625rem",
+   "--accordion-duration": ".2s",
+   "--accordion-ease": "cubic-bezier(.4,0,.2,1)",
+   "--accordion-icon-size": "1.25rem",
+   "--accordion-background-color": "#fff",
+   "--accordion-background-color-dark": "#171717",
+   "--accordion-background-hover": "#f7f7f7",
+   "--accordion-background-hover-dark": "#1c1c1c",
+   "--accordion-border-color": "#ebebeb",
+   "--accordion-border-color-dark": "#333",
+   "--accordion-text-color": "#171717",
+   "--accordion-text-color-dark": "#e6e6e6",
+   "--accordion-icon-color": "#5c5c5c",
+   "--accordion-icon-color-dark": "#999",
+   "--accordion-arrow-color": "#a3a3a3",
+   "--accordion-arrow-color-dark": "#ccc",
+   "--accordion-content-color": "#5c5c5c",
+   "--accordion-content-color-dark": "#999",
+   "--accordion-focus-ring": "#476cff",
+   "--accordion-focus-ring-dark": "#2547d0",
+   "--accordion-focus-shadow": "0 0 0 2px var(--accordion-focus-ring)",
+   "--accordion-focus-shadow-dark": "0 0 0 2px var(--accordion-focus-ring-dark)",
+   "--switch-height": "1.25rem",
+   "--switch-width": "2rem",
+   "--switch-padding": ".125rem",
+   "--switch-duration": ".2s",
+   "--switch-ease": "cubic-bezier(.4,0,.2,1)",
+   "--switch-thumb-size": ".75rem",
+   "--switch-thumb-size-disabled": ".625rem",
+   "--switch-thumb-translate": ".75rem",
+   "--switch-background-color": "#ebebeb",
+   "--switch-background-color-dark": "#333",
+   "--switch-background-color-hover": "#d1d1d1",
+   "--switch-background-color-hover-dark": "#292929",
+   "--switch-background-color-checked": "#335cff",
+   "--switch-background-color-checked-dark": "#2547d0",
+   "--switch-background-color-disabled": "#fff",
+   "--switch-background-color-disabled-dark": "#171717",
+   "--switch-thumb-background-color": "#fff",
+   "--switch-thumb-background-color-dark": "#f7f7f7",
+   "--switch-thumb-background-color-disabled": "#f7f7f7",
+   "--switch-thumb-background-color-disabled-dark": "#333",
+   "--switch-shadow-thumb": "0 0 0 1px #ebebeb",
+   "--switch-shadow-thumb-dark": "0 0 0 1px #333",
+   "--switch-focus-ring": "#335cff",
+   "--switch-focus-ring-dark": "#2547d0",
+   "--switch-focus-shadow": "0 0 0 2px var(--switch-focus-ring)",
+   "--switch-focus-shadow-dark": "0 0 0 2px var(--switch-focus-ring-dark)",
+   "--widget-background-color": "#fff",
+   "--widget-background-color-dark": "#1a1a1a",
+   "--widget-border-color": "#ebebeb",
+   "--widget-border-color-dark": "#333",
+   "--widget-text-color": "#171717",
+   "--widget-text-color-dark": "#e6e6e6",
+   "--widget-text-muted-color": "#5c5c5c",
+   "--widget-text-muted-color-dark": "#999",
+   "--widget-footer-background-color": "transparent",
+   "--widget-footer-background-color-dark": "transparent",
+   "--widget-link-text-color": "#171717",
+   "--widget-link-text-color-dark": "#e6e6e6",
+   "--widget-branding-link-color": "#47c2ff",
+   "--widget-padding": "0",
+   "--widget-radius": "0",
+   "--widget-gap": ".375rem",
+   "--widget-border-width": "0",
+   "--widget-max-width": "32rem",
+   "--widget-z-index": "50",
+   "--widget-footer-padding": "1.5rem 0 0 0",
+   "--widget-title-size": ".875rem",
+   "--widget-title-line-height": "1.25",
+   "--widget-title-tracking": "-.006em",
+   "--widget-title-weight": "600",
+   "--widget-entry-animation": "c15t-enter-rkppV .15s ease-out",
+   "--widget-exit-animation": "c15t-exit-pldK8 .15s ease-out",
+   "--widget-accordion-padding": ".875rem",
+   "--widget-accordion-radius": ".625rem",
+   "--widget-accordion-duration": ".2s",
+   "--widget-accordion-ease": "cubic-bezier(.4,0,.2,1)",
+   "--widget-accordion-icon-size": "1.25rem",
+   "--widget-accordion-background-color": "#fff",
+   "--widget-accordion-background-color-dark": "#171717",
+   "--widget-accordion-background-hover": "#f7f7f7",
+   "--widget-accordion-background-hover-dark": "#1c1c1c",
+   "--widget-accordion-border-color": "#ebebeb",
+   "--widget-accordion-border-color-dark": "#333",
+   "--widget-accordion-text-color": "#171717",
+   "--widget-accordion-text-color-dark": "#e6e6e6",
+   "--widget-accordion-icon-color": "#5c5c5c",
+   "--widget-accordion-icon-color-dark": "#999",
+   "--widget-accordion-arrow-color": "#a3a3a3",
+   "--widget-accordion-arrow-color-dark": "#ccc",
+   "--widget-accordion-content-color": "#5c5c5c",
+   "--widget-accordion-content-color-dark": "#999",
+   "--widget-accordion-focus-ring": "#476cff",
+   "--widget-accordion-focus-ring-dark": "#2547d0",
+   "--widget-accordion-focus-shadow": "0 0 0 2px #476cff",
+   "--widget-accordion-focus-shadow-dark": "0 0 0 2px #2547d0",
+   "--widget-font-family": "system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"",
+   "--widget-line-height": "1.15",
+   "--dialog-font-family": "system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"",
+   "--dialog-line-height": "1.15",
+   "--dialog-title-font-size": ".875rem",
+   "--dialog-title-font-weight": "600",
+   "--dialog-title-letter-spacing": "-.025em",
+   "--dialog-description-font-size": "1rem",
+   "--dialog-description-font-weight": "400",
+   "--dialog-description-line-height": "1.15",
+   "--dialog-footer-gap": ".75rem",
+   "--dialog-footer-font-size": "14px",
+   "--dialog-branding-font-size": "1rem",
+   "--dialog-branding-font-weight": "500",
+   "--dialog-branding-line-height": "1.5",
+   "--dialog-branding-letter-spacing": "-.01em",
+   "--dialog-stroke-color": "#ebebeb",
+   "--dialog-stroke-color-dark": "#333",
+   "--dialog-branding-focus-color": "#476cff",
+   "--dialog-branding-focus-color-dark": "#2547d0",
+   "--dialog-link-text-color": "#171717",
+   "--dialog-link-text-color-dark": "#e6e6e6",
+   "--dialog-border-color": "#ebebeb",
+   "--dialog-border-color-dark": "#333",
+   "--dialog-background-color": "white",
+   "--dialog-background-color-dark": "#1a1a1a",
+   "--dialog-foreground-color": "#171717",
+   "--dialog-foreground-color-dark": "#e6e6e6",
+   "--dialog-muted-color": "#737373",
+   "--dialog-muted-color-dark": "#a3a3a3",
+   "--dialog-overlay-background-color": "#00000080",
+   "--dialog-overlay-background-color-dark": "#00000080",
+   "--dialog-card-padding": "1.5rem",
+   "--dialog-card-padding-mobile": "1rem",
+   "--dialog-card-gap": ".375rem",
+   "--dialog-header-gap": ".375rem",
+   "--dialog-content-gap": "1rem",
+   "--dialog-footer-padding-y": "1rem",
+   "--dialog-card-radius": "1.25rem",
+   "--dialog-max-width": "28rem",
+   "--dialog-height": "80%",
+   "--dialog-z-index": "1000000000",
+   "--dialog-overlay-z-index": "1000000000",
+   "--dialog-card-shadow": "0 1px 2px 0 #0000000d",
+   "--dialog-border-width": "1px",
+   "--dialog-border-style": "solid",
+   "--dialog-animation-duration": ".2s",
+   "--dialog-animation-timing": "ease-out",
+   "--dialog-branding-gap": ".5rem",
+   "--dialog-branding-icon-height": "1.25rem",
+   "--dialog-branding-icon-width": "auto",
+   "--viewport-height": "900px"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    76
+   ],
+   [
+    "rgb(25, 24, 24)",
+    74
+   ],
+   [
+    "oklab(0.210168 0.00151306 0.000472009 / 0.5)",
+    22
+   ],
+   [
+    "oklab(0.999994 0.0000455677 0.0000200868 / 0.6)",
+    8
+   ],
+   [
+    "oklab(0 0 0 / 0.5)",
+    5
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.25)",
+    3
+   ],
+   [
+    "oklab(0 0 0 / 0.55)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(232, 230, 227)",
+    18
+   ],
+   [
+    "rgb(25, 24, 24)",
+    11
+   ],
+   [
+    "rgb(222, 220, 217)",
+    11
+   ],
+   [
+    "rgb(255, 255, 255)",
+    10
+   ],
+   [
+    "rgb(255, 44, 107)",
+    10
+   ],
+   [
+    "oklab(0 0 0 / 0.5)",
+    4
+   ],
+   [
+    "lab(85.1236 -0.612259 -3.7138)",
+    4
+   ],
+   [
+    "rgb(0, 0, 0)",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "Zagma 400",
+    143
+   ],
+   [
+    "NeueHaas 500",
+    41
+   ],
+   [
+    "NeueHaas 400",
+    5
+   ],
+   [
+    "Zagma 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "24px",
+    87
+   ],
+   [
+    "12px",
+    23
+   ],
+   [
+    "40px",
+    15
+   ],
+   [
+    "10px",
+    11
+   ],
+   [
+    "15px",
+    10
+   ],
+   [
+    "129.6px",
+    9
+   ],
+   [
+    "80px",
+    9
+   ],
+   [
+    "20px",
+    7
+   ],
+   [
+    "150px",
+    6
+   ],
+   [
+    "60px",
+    6
+   ]
+  ],
+  "radii": [
+   [
+    "12px",
+    45
+   ],
+   [
+    "3.35544e+07px",
+    14
+   ],
+   [
+    "40px",
+    11
+   ],
+   [
+    "50px",
+    6
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "11px",
+    1
+   ],
+   [
+    "63.4059px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    2
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Waabi Self Driving Trucks and Robotaxis",
+  "lang": "en",
+  "description": "Transform your supply chain with Waabi’s AI-first autonomous trucking solution. Scale freight operations, improve safety, and boost efficiency. Learn more.",
+  "h1": [
+   "Built to think.\nBorn to haul."
+  ],
+  "nav": [
+   "Home",
+   "Freight",
+   "Safety",
+   "Research",
+   "Company",
+   "Careers",
+   "Insights"
+  ]
+ },
+ "fontsLoaded": [
+  "Zagma 400",
+  "NeueHaas 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 6,
+  "canvas": 1,
+  "video": 13,
+  "libs": []
+ },
+ "pageHeight": 11274,
+ "mobilePageHeight": 9441,
+ "mobileOverflowX": false
+}

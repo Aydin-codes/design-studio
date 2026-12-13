@@ -1,0 +1,175 @@
+{
+ "id": "s0204",
+ "url": "https://shed.design",
+ "capturedAt": "2026-12-11T05:30:41.894Z",
+ "finalUrl": "https://shed.design/",
+ "tokens": {
+  "title": "Shed | Home",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    158
+   ],
+   [
+    "rgb(28, 28, 28)",
+    103
+   ],
+   [
+    "rgb(0, 0, 0)",
+    8
+   ],
+   [
+    "rgb(59, 21, 235)",
+    6
+   ],
+   [
+    "rgb(108, 202, 255)",
+    4
+   ],
+   [
+    "rgb(255, 199, 0)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    8
+   ],
+   [
+    "rgb(255, 255, 255)",
+    7
+   ],
+   [
+    "rgba(28, 28, 28, 0.1)",
+    2
+   ],
+   [
+    "rgb(15, 0, 176)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.4)",
+    1
+   ],
+   [
+    "rgb(59, 21, 235)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "RecklessWeb 400",
+    148
+   ],
+   [
+    "SequelWeb 400",
+    75
+   ],
+   [
+    "SequelWeb 500",
+    39
+   ],
+   [
+    "OwnersWeb 600",
+    16
+   ],
+   [
+    "RecklessWeb 500",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "21.6px",
+    148
+   ],
+   [
+    "10.8px",
+    56
+   ],
+   [
+    "38.7px",
+    26
+   ],
+   [
+    "12.6px",
+    11
+   ],
+   [
+    "17.1px",
+    10
+   ],
+   [
+    "144px",
+    8
+   ],
+   [
+    "153px",
+    5
+   ],
+   [
+    "16.2px",
+    3
+   ],
+   [
+    "9.9px",
+    3
+   ],
+   [
+    "25.2px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    5
+   ],
+   [
+    "11.7px",
+    3
+   ],
+   [
+    "144px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Shed | Home",
+  "lang": "en",
+  "description": "For over 25 years, Shed has shaped bold, distinctive brands—an agile team of strategists, designers & architects, creating fearless, unconventional spaces.",
+  "h1": [
+   "THIS IS SHED"
+  ],
+  "nav": [
+   "About",
+   "Services",
+   "Work",
+   "See Featured",
+   "See Index",
+   "News & Views",
+   "Contact"
+  ]
+ },
+ "fontsLoaded": [
+  "OwnersWeb 600",
+  "SequelWeb 400",
+  "SequelWeb 500",
+  "RecklessWeb 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 63,
+  "canvas": 0,
+  "video": 4,
+  "libs": []
+ },
+ "pageHeight": 5406,
+ "mobilePageHeight": 4702,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,175 @@
+{
+ "id": "s0629",
+ "url": "https://www.withsisterhood.com",
+ "capturedAt": "2026-12-11T05:40:44.948Z",
+ "finalUrl": "https://withsisterhood.com/",
+ "tokens": {
+  "title": "Sisterhood - Doula care for the modern mother",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(0, 0, 0)",
+    86
+   ],
+   [
+    "rgb(47, 0, 255)",
+    20
+   ],
+   [
+    "rgb(255, 255, 255)",
+    20
+   ],
+   [
+    "rgb(41, 3, 245)",
+    7
+   ],
+   [
+    "rgb(102, 102, 102)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    10
+   ],
+   [
+    "rgb(255, 255, 251)",
+    3
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(47, 0, 255)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.2)",
+    2
+   ],
+   [
+    "rgb(255, 255, 250)",
+    1
+   ],
+   [
+    "rgb(46, 0, 254)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "PP Neue Montreal Medium 400",
+    74
+   ],
+   [
+    "PP Neue Montreal Book 400",
+    37
+   ],
+   [
+    "PP Neue Montreal Medium 500",
+    13
+   ],
+   [
+    "PP Neue Montreal Italic 400",
+    9
+   ],
+   [
+    "joe Display Trial 400 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "24px",
+    50
+   ],
+   [
+    "20px",
+    38
+   ],
+   [
+    "18px",
+    16
+   ],
+   [
+    "40px",
+    13
+   ],
+   [
+    "23px",
+    7
+   ],
+   [
+    "15px",
+    7
+   ],
+   [
+    "90px",
+    1
+   ],
+   [
+    "34px",
+    1
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "40px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Sisterhood - Doula care for the modern mother",
+  "lang": "",
+  "description": "Nourishment, bodywork, and support designed for the modern mother.",
+  "h1": [
+   "THE STORY",
+   "When Margot Del Rey became a mother for the first time, everything shifted. Her son was born by Cesarean - an experience that left her tender and changed in ways she couldn’t yet name. In the quiet days that followed, between nursing and rebuilding, she began searching for softness. For women who spoke the same language of care, for spaces that honored the unseen work of becoming.",
+   "Out of that need, SISTERHOOD was born. It began in her living room with yoga circles and cups of tea cooling beside newborns asleep on chests. Conversations that meandered between tears and laughter. Simple, human moments that reminded every woman there that motherhood wasn’t meant to be endured, but shared."
+  ],
+  "nav": [
+   "Story",
+   "Services",
+   "Testimonials",
+   "Training",
+   "Questions",
+   "Instagram",
+   "Contact",
+   "Story",
+   "Services",
+   "Testimonials",
+   "Training",
+   "Questions",
+   "Instagram"
+  ]
+ },
+ "fontsLoaded": [
+  "PP Neue Montreal Medium 500",
+  "PP Neue Montreal Book 400",
+  "joe Display Trial 400 400",
+  "PP Neue Montreal Italic 400 italic",
+  "PP Neue Montreal Medium Placeholder normal",
+  "PP Neue Montreal Book Placeholder normal",
+  "joe Display Trial 400 Placeholder normal",
+  "PP Neue Montreal Italic Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 4,
+  "libs": []
+ },
+ "pageHeight": 9278,
+ "mobilePageHeight": 18763,
+ "mobileOverflowX": false
+}

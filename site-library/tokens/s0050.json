@@ -1,0 +1,269 @@
+{
+ "id": "s0050",
+ "url": "https://www.furnitureconnect.com",
+ "capturedAt": "2026-12-11T05:25:46.778Z",
+ "finalUrl": "https://www.furnitureconnect.com/",
+ "tokens": {
+  "title": "The Agentic Catalog for Furniture Brands | Furniture Connect",
+  "body": "lab(100 0 0)",
+  "cssVars": {
+   "--radius": ".375rem",
+   "--background": "#fff",
+   "--foreground": "#190b0c",
+   "--card": "#fff",
+   "--card-foreground": "#190b0c",
+   "--popover": "#fafafa",
+   "--popover-foreground": "#190b0c",
+   "--primary": "#7246e1",
+   "--primary-foreground": "#fdfcfc",
+   "--primary-hover": "#522bac",
+   "--primary-emphasis": "#45258d",
+   "--secondary": "#f5f5f5",
+   "--secondary-foreground": "#190b0c",
+   "--muted": "#f5f5f5",
+   "--muted-foreground": "#535353",
+   "--accent": "#eceafd",
+   "--accent-foreground": "#190b0c",
+   "--destructive": "#c53637",
+   "--destructive-foreground": "#fff",
+   "--success": "#00976b",
+   "--success-foreground": "#fff",
+   "--success-emphasis": "var(--color-brand-green-800)",
+   "--warning": "#ca9d33",
+   "--warning-foreground": "#190b0c",
+   "--warning-emphasis": "var(--color-brand-yellow-800)",
+   "--info": "#1570d1",
+   "--info-foreground": "#fff",
+   "--info-emphasis": "var(--color-brand-blue-900)",
+   "--warm": "#fdfcfc",
+   "--warm-elevated": "#fff",
+   "--warm-sunken": "#eceafd",
+   "--warm-border": "#e2d5d6",
+   "--canvas-dot": "#dedde4",
+   "--border": "#e5e5e7",
+   "--ring": "#927ff0",
+   "--chart-1": "#927ff0",
+   "--chart-2": "#04b682",
+   "--chart-3": "#f7cd1b",
+   "--chart-4": "#067ff3",
+   "--chart-5": "#ff8d6c",
+   "--sidebar": "#fafafa",
+   "--sidebar-foreground": "#190b0c",
+   "--sidebar-primary": "#927ff0",
+   "--sidebar-primary-foreground": "#fdfcfc",
+   "--sidebar-accent": "#eee",
+   "--sidebar-accent-foreground": "#190b0c",
+   "--sidebar-border": "#e5e5e7",
+   "--sidebar-ring": "#dcd9fb",
+   "--field": "#f5f5f5",
+   "--input": "#ececec",
+   "--shadow-brand-sm": "0 1px 3px #927ff00f, 0 4px 12px #927ff00a",
+   "--shadow-brand-md": "0 2px 8px #927ff00a, 0 8px 24px #927ff00f, 0 16px 48px -4px #927ff014",
+   "--shadow-brand-lg": "0 4px 12px #927ff00f, 0 16px 40px #927ff014, 0 32px 80px -8px #927ff01f",
+   "--shadow-brand-glow": "radial-gradient(ellipse at center, #927ff01f 0%, #927ff00a 50%, transparent 80%)",
+   "--shadow-grid-blur": "12px",
+   "--shadow-grid-reach": "calc(var(--shadow-grid-blur) * 1.5)",
+   "--shadow-grid-color": "#0000001a",
+   "--shadow-grid-header": "0 calc(var(--shadow-grid-blur) * -1) var(--shadow-grid-blur) var(--shadow-grid-blur) var(--shadow-grid-color)",
+   "--shadow-grid-pinned": "calc(var(--shadow-grid-blur) * -1) 0 var(--shadow-grid-blur) var(--shadow-grid-blur) var(--shadow-grid-color)",
+   "--c15t-primary": "var(--primary)",
+   "--c15t-primary-hover": "var(--primary-hover)",
+   "--c15t-text-on-primary": "var(--primary-foreground)",
+   "--c15t-text-muted": "#2a165fcc",
+   "--c15t-switch-track-active": "var(--primary)"
+  },
+  "textColors": [
+   [
+    "rgb(226, 213, 214)",
+    99
+   ],
+   [
+    "rgb(253, 252, 252)",
+    64
+   ],
+   [
+    "rgb(25, 11, 12)",
+    55
+   ],
+   [
+    "rgb(83, 83, 83)",
+    15
+   ],
+   [
+    "rgb(42, 22, 95)",
+    12
+   ],
+   [
+    "rgb(0, 46, 37)",
+    7
+   ],
+   [
+    "lab(42.3613 46.986 -73.7724)",
+    7
+   ],
+   [
+    "rgb(15, 52, 92)",
+    6
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(253, 252, 252)",
+    31
+   ],
+   [
+    "rgb(245, 244, 254)",
+    9
+   ],
+   [
+    "rgb(236, 234, 253)",
+    7
+   ],
+   [
+    "rgb(42, 22, 95)",
+    6
+   ],
+   [
+    "rgb(114, 70, 225)",
+    6
+   ],
+   [
+    "rgb(146, 127, 240)",
+    6
+   ],
+   [
+    "rgb(255, 255, 255)",
+    5
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.5)",
+    4
+   ]
+  ],
+  "fonts": [
+   [
+    "astaSans 400",
+    137
+   ],
+   [
+    "astaSans 600",
+    96
+   ],
+   [
+    "bbhHegarty 400",
+    35
+   ],
+   [
+    "astaSans 500",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    104
+   ],
+   [
+    "16px",
+    51
+   ],
+   [
+    "18px",
+    43
+   ],
+   [
+    "12px",
+    30
+   ],
+   [
+    "32px",
+    11
+   ],
+   [
+    "24px",
+    10
+   ],
+   [
+    "88px",
+    8
+   ],
+   [
+    "64px",
+    8
+   ],
+   [
+    "11px",
+    6
+   ],
+   [
+    "30px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    103
+   ],
+   [
+    "3.35544e+07px",
+    48
+   ],
+   [
+    "16px",
+    45
+   ],
+   [
+    "6px",
+    11
+   ],
+   [
+    "4px",
+    5
+   ],
+   [
+    "32px",
+    3
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "The Agentic Catalog for Furniture Brands | Furniture Connect",
+  "lang": "en",
+  "description": "Supplier files arrive as PDFs, spreadsheets and missing dimensions. Furniture Connect turns them into accurate product data, imagery and listings that sell.",
+  "h1": [
+   "SHOW & SELL MORE FURNITURE"
+  ],
+  "nav": [
+   "Skip to main content",
+   "News",
+   "Pricing",
+   "Sign in",
+   "Get started",
+   "AI Studio",
+   "Catalog",
+   "AI Visibility",
+   "DAM",
+   "In-Store",
+   "Online",
+   "Pricing",
+   "Book a demo",
+   "Studio demo"
+  ]
+ },
+ "fontsLoaded": [
+  "bbhHegarty 400",
+  "astaSans 300 800"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 8715,
+ "mobilePageHeight": 9104,
+ "mobileOverflowX": false
+}

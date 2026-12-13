@@ -1,0 +1,150 @@
+{
+ "id": "s0250",
+ "url": "http://provider.studio",
+ "capturedAt": "2026-12-11T05:31:58.740Z",
+ "finalUrl": "https://provider.studio/",
+ "tokens": {
+  "title": "Provider Studio — Brand & Scent Design for Boutique Hotels",
+  "body": "rgb(236, 232, 225)",
+  "cssVars": {
+   "--color-black": "#1f1f1f",
+   "--color-black-12": "#1f1f1f1f",
+   "--color-cream": "#ece8e1",
+   "--color-white": "#fff",
+   "--font-serif": "\"Italian Garamond\", Garamond, \"Times New Roman\", serif",
+   "--font-sans": "\"Isola\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+   "--text-serif-xl-size": "2rem",
+   "--text-serif-xl-leading": "1.1",
+   "--text-serif-xl-tracking": "-.04rem",
+   "--text-serif-lg-size": "1.5rem",
+   "--text-serif-lg-leading": "1.1",
+   "--text-serif-lg-tracking": "-.03rem",
+   "--text-serif-md-size": "1.125rem",
+   "--text-serif-md-leading": "1.1",
+   "--text-serif-md-tracking": "-.0225rem",
+   "--text-serif-sm-size": "1rem",
+   "--text-serif-sm-leading": "1.2",
+   "--text-serif-sm-tracking": "0",
+   "--text-sans-sm-size": ".875rem",
+   "--text-sans-sm-leading": "1.2",
+   "--text-sans-sm-weight": "700",
+   "--space-3xs": ".25rem",
+   "--space-2xs": ".5rem",
+   "--space-xs": "1rem",
+   "--space-sm": "1.5rem",
+   "--space-md": "2rem",
+   "--space-lg": "2.5rem",
+   "--space-xl": "5rem",
+   "--space-2xl": "7.5rem",
+   "--space-3xl": "12.5rem",
+   "--space-4xl": "15rem",
+   "--grid-columns": "4",
+   "--grid-margin": "1rem",
+   "--grid-gutter": "1rem"
+  },
+  "textColors": [
+   [
+    "rgb(31, 31, 31)",
+    100
+   ],
+   [
+    "rgb(236, 232, 225)",
+    19
+   ],
+   [
+    "rgb(255, 255, 255)",
+    9
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(31, 31, 31)",
+    3
+   ],
+   [
+    "rgb(236, 232, 225)",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.2)",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.1)",
+    2
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Italian Garamond 400",
+    80
+   ],
+   [
+    "Isola 700",
+    48
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    51
+   ],
+   [
+    "14px",
+    48
+   ],
+   [
+    "32px",
+    15
+   ],
+   [
+    "24px",
+    10
+   ],
+   [
+    "18px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "100px",
+    3
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Provider Studio — Brand & Scent Design for Boutique Hotels",
+  "lang": "en",
+  "description": "Sensory branding (visual & scent) for design-led hotels.",
+  "h1": [
+   "We craft hotel brands that build desire before guests arrive, and stay with them long after they leave."
+  ],
+  "nav": [
+   "Services",
+   "Profile",
+   "Journal",
+   "Contact"
+  ]
+ },
+ "fontsLoaded": [
+  "Italian Garamond 400",
+  "Italian Garamond 400 italic",
+  "Isola 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 13084,
+ "mobilePageHeight": 21625,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,130 @@
+{
+ "id": "s0440",
+ "url": "http://margauxgayet.com",
+ "capturedAt": "2026-12-11T05:36:47.907Z",
+ "finalUrl": "https://www.margauxgayet.com/",
+ "tokens": {
+  "title": "Margaux Gayet - Photographe",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--columns": "6",
+   "--responsive-small-text-font-size": "11px",
+   "--responsive-body-text-font-size": "14px",
+   "--responsive-heading-font-size": "32px",
+   "--responsive-large-heading-font-size": "48px",
+   "--video-base-color": "#000000",
+   "--video-accent-color": "#f1f1f1",
+   "--video-text-color": "#ffffff",
+   "--width": "100vw",
+   "--row-gap-to-cell-ratio": "0.3877551020408163",
+   "--column-gap-to-cell-ratio": "0.4393063583815029",
+   "--height-to-width-ratio": "0.532400365074536",
+   "--row-cell-to-gap-ratio": "calc(1 - var(--row-gap-to-cell-ratio))",
+   "--small-text-font-size": "12",
+   "--body-text-font-size": "12",
+   "--heading-font-size": "20",
+   "--large-heading-font-size": "44",
+   "--form-padding": "20",
+   "--label-font-size": "15",
+   "--description-font-size": "13",
+   "--placeholder-font-size": "14",
+   "--input-padding-left-and-right": "9",
+   "--input-padding-top-and-bottom": "13",
+   "--input-margin-left-and-right": "0",
+   "--input-margin-top-and-bottom": "12",
+   "--text-input-height": "48",
+   "--textarea-input-height": "144",
+   "--selection-input-option-padding-top-and-bottom": "6",
+   "--selection-input-option-padding-left-and-right": "0",
+   "--checkbox-input-height-width": "22",
+   "--radio-input-height-width": "18",
+   "--dropdown-input-padding-left": "11",
+   "--dropdown-input-padding-right": "19",
+   "--dropdown-arrow-width": "12",
+   "--dropdown-arrow-height": "7"
+  },
+  "textColors": [
+   [
+    "rgb(236, 230, 236)",
+    4
+   ],
+   [
+    "rgb(188, 138, 138)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    4
+   ],
+   [
+    "rgb(232, 213, 214)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 400",
+    4
+   ],
+   [
+    "Crimson Text 400",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "32.4812px",
+    2
+   ],
+   [
+    "50.0145px",
+    2
+   ],
+   [
+    "20.3008px",
+    1
+   ],
+   [
+    "31.259px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.creatorcdn.com/apis/css2?family=Crimson%20Text",
+   "https://www.margauxgayet.com/static/theme_api/v1/hosted_fonts-426393aeced9510bddbb9b367156e785952405f01a7eb10b1941d4380c29eceb.css",
+   "https://www.margauxgayet.com/static/theme_api/vendor/webtype_fonts.min-77a3ec47481d44106826dcab60920314e1f883e1f86bc29b6fb8673a94d2b2e7.css",
+   "https://www.margauxgayet.com/static/theme_api/v1/legacy_hosted_fonts-1196626c36bb4b50683ff94101c6cb57282c018b99c1cf7c7dbe4088b558cd71.css",
+   "https://www.margauxgayet.com/static/theme_api/vendor/font-awesome.min-3.0.2-e01ff8b7d6e85f1c3b7fa979fa629e326fc14f6a496fedd0c511470ee2f8b23d.css",
+   "https://www.margauxgayet.com/fonts/ss-standard-v2/ss-standard.css",
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Margaux Gayet - Photographe",
+  "lang": "en",
+  "description": "MARGAUX GAYET PORTFOLIO",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Freight Big Pro Light normal",
+  "Crimson Text 400",
+  "Crimson Text 700",
+  "Inter 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

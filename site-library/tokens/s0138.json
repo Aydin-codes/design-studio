@@ -1,0 +1,294 @@
+{
+ "id": "s0138",
+ "url": "https://sotto.to",
+ "capturedAt": "2026-12-11T05:28:27.600Z",
+ "finalUrl": "https://sotto.to/",
+ "tokens": {
+  "title": "Sotto - Voice-to-Text for macOS | Local AI Dictation App",
+  "body": "oklch(0.145 0 0)",
+  "cssVars": {
+   "--background": "oklch(97.2% 0 0)",
+   "--foreground": "oklch(16.5% 0 0)",
+   "--card": "oklch(99.6% 0 0)",
+   "--card-foreground": "oklch(16.5% 0 0)",
+   "--popover": "oklch(99.6% 0 0)",
+   "--popover-foreground": "oklch(16.5% 0 0)",
+   "--primary": "oklch(55.5% .205 31.5)",
+   "--primary-foreground": "oklch(100% 0 0)",
+   "--secondary": "oklch(17.5% 0 0)",
+   "--secondary-foreground": "oklch(97.2% 0 0)",
+   "--muted": "oklch(93.8% 0 0)",
+   "--muted-foreground": "oklch(45.5% 0 0)",
+   "--accent": "oklch(91.5% 0 0)",
+   "--accent-foreground": "oklch(16.5% 0 0)",
+   "--success": "oklch(32% 0 0)",
+   "--success-foreground": "oklch(98.5% 0 0)",
+   "--border": "oklch(86.5% 0 0)",
+   "--input": "oklch(86.5% 0 0)",
+   "--radius": ".25rem",
+   "--destructive": "oklch(51.5% .205 27)",
+   "--destructive-foreground": "oklch(100% 0 0)",
+   "--warning": "oklch(58% .14 68)",
+   "--warning-foreground": "oklch(100% 0 0)",
+   "--info": "oklch(51% .185 255)",
+   "--info-foreground": "oklch(100% 0 0)",
+   "--ring": "oklch(55.5% .205 31.5)",
+   "--mac-paper": "oklch(99.6% 0 0)",
+   "--mac-ink": "oklch(16.5% 0 0)",
+   "--mac-line": "oklch(86.5% 0 0)",
+   "--mac-muted": "oklch(45.5% 0 0)",
+   "--mac-red": "oklch(58% .21 30)",
+   "--mac-orange": "oklch(72% .18 58)",
+   "--mac-yellow": "oklch(81% .16 88)",
+   "--mac-green": "oklch(69% .17 152)",
+   "--mac-blue": "oklch(59% .19 255)",
+   "--mac-sky": "oklch(94% .03 245)",
+   "--mac-coral": "oklch(67% .2 15)",
+   "--mac-indigo": "oklch(25% .06 270)",
+   "--header-height": "60px",
+   "--container-max-width": "1200px",
+   "--ease-out": "cubic-bezier(.23,1,.32,1)",
+   "--ease-in-out": "cubic-bezier(.77,0,.175,1)",
+   "--ease-drawer": "cubic-bezier(.32,.72,0,1)"
+  },
+  "textColors": [
+   [
+    "oklch(0.715 0 0)",
+    298
+   ],
+   [
+    "oklch(0.962 0 0)",
+    150
+   ],
+   [
+    "oklch(0.145 0 0)",
+    19
+   ],
+   [
+    "rgb(255, 255, 255)",
+    19
+   ],
+   [
+    "oklch(0.665 0.205 32.5)",
+    18
+   ],
+   [
+    "oklab(0.962 0 0 / 0.85)",
+    17
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.55)",
+    12
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.38)",
+    12
+   ]
+  ],
+  "backgrounds": [
+   [
+    "oklch(0.195 0 0)",
+    63
+   ],
+   [
+    "oklch(0.22 0 0)",
+    33
+   ],
+   [
+    "oklch(0.665 0.205 32.5)",
+    19
+   ],
+   [
+    "rgb(30, 30, 32)",
+    11
+   ],
+   [
+    "oklch(0.145 0 0)",
+    10
+   ],
+   [
+    "oklab(0.999994 0.0000455678 0.0000200868 / 0.85)",
+    10
+   ],
+   [
+    "oklab(0.962 0 0 / 0.75)",
+    9
+   ],
+   [
+    "rgb(255, 95, 87)",
+    6
+   ]
+  ],
+  "fonts": [
+   [
+    "IBM Plex Sans 400",
+    236
+   ],
+   [
+    "IBM Plex Mono 400",
+    63
+   ],
+   [
+    "IBM Plex Mono 500",
+    56
+   ],
+   [
+    "IBM Plex Sans 600",
+    43
+   ],
+   [
+    "IBM Plex Sans 500",
+    36
+   ],
+   [
+    "-apple-system 400",
+    34
+   ],
+   [
+    "-apple-system 500",
+    28
+   ],
+   [
+    "IBM Plex Mono 600",
+    27
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    221
+   ],
+   [
+    "12px",
+    193
+   ],
+   [
+    "11px",
+    38
+   ],
+   [
+    "13px",
+    37
+   ],
+   [
+    "16px",
+    26
+   ],
+   [
+    "18px",
+    19
+   ],
+   [
+    "9.5px",
+    12
+   ],
+   [
+    "24px",
+    9
+   ],
+   [
+    "10.5px",
+    8
+   ],
+   [
+    "48px",
+    7
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    107
+   ],
+   [
+    "3.35544e+07px",
+    97
+   ],
+   [
+    "8px",
+    94
+   ],
+   [
+    "12px",
+    50
+   ],
+   [
+    "4px",
+    15
+   ],
+   [
+    "5px",
+    8
+   ],
+   [
+    "0px 11px 11px 0px",
+    4
+   ],
+   [
+    "2px 0px 0px 2px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.22) 0px 0px 0px 0.5px inset, rgba(255, 255, 255, 0.28) 0px 0.5px 0.5px 0px inset",
+    18
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.35) 0px 0.5px 1px 0px",
+    10
+   ],
+   [
+    "rgba(0, 0, 0, 0.78) 0px 32px 84px -10px, rgba(0, 0, 0, 0.45) 0px 8px 24px -4px, rgba(0, 0, 0, 0.72) 0px 0px 0px 0.5px, rgba(255, 255, 255, 0.22) 0px 0.5px 0px 0px inset",
+    5
+   ],
+   [
+    "rgba(255, 255, 255, 0.45) 1px 0px 0px 0px inset, rgba(0, 0, 0, 0.4) -1px 0px 2px 0px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 20px 25px -5px, rgba(0, 0, 0, 0.1) 0px 8px 10px -6px",
+    2
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.googleapis.com/",
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@300..700&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "Sotto - Voice-to-Text for macOS | Local AI Dictation App",
+  "lang": "en",
+  "description": "Sotto: Mac dictation, a voice assistant with 77 Mac tools and your MCP servers, and a local transcription API. On-device Whisper and Parakeet. Pay once.",
+  "h1": [
+   "Offline voice dictation & commands for Mac."
+  ],
+  "nav": [
+   "sotto",
+   "Pricing",
+   "Changelog",
+   "Buy Sotto — $49",
+   "Pricing",
+   "Changelog"
+  ]
+ },
+ "fontsLoaded": [
+  "Bricolage Grotesque Fallback normal",
+  "Bricolage Grotesque 400 800",
+  "IBM Plex Mono 400",
+  "IBM Plex Mono 500",
+  "IBM Plex Mono 600",
+  "IBM Plex Mono 700",
+  "IBM Plex Sans 300 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 23,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 13014,
+ "mobilePageHeight": 20802,
+ "mobileOverflowX": false
+}

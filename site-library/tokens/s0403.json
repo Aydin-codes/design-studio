@@ -1,0 +1,105 @@
+{
+ "id": "s0403",
+ "url": "https://madebysix.com",
+ "capturedAt": "2026-12-11T05:35:59.804Z",
+ "finalUrl": "https://www.madebysix.com/",
+ "tokens": {
+  "title": "Six",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(11, 11, 11)",
+    40
+   ],
+   [
+    "rgb(255, 255, 255)",
+    17
+   ],
+   [
+    "rgb(153, 153, 153)",
+    5
+   ]
+  ],
+  "backgrounds": [
+   [
+    "",
+    4
+   ],
+   [
+    "rgb(255, 255, 255)",
+    3
+   ],
+   [
+    "rgb(172, 172, 172)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "MessinaSansWeb 400",
+    56
+   ],
+   [
+    "Times New Roman 400",
+    6
+   ]
+  ],
+  "fontSizes": [
+   [
+    "19.519px",
+    33
+   ],
+   [
+    "27.8101px",
+    10
+   ],
+   [
+    "49.1772px",
+    8
+   ],
+   [
+    "16px",
+    6
+   ],
+   [
+    "70.1139px",
+    5
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    4
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    4
+   ]
+  ],
+  "fontLinks": [
+   "https://www.madebysix.com/static/fonts.css"
+  ]
+ },
+ "meta": {
+  "title": "Six",
+  "lang": "",
+  "description": "Six is an international creative agency working at the convergence of brand, digital and art direction.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "MessinaSansWeb 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 4,
+  "libs": []
+ },
+ "pageHeight": 6296,
+ "mobilePageHeight": 3967,
+ "mobileOverflowX": false
+}

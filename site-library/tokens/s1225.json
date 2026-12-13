@@ -1,0 +1,138 @@
+{
+ "id": "s1225",
+ "url": "https://valientebrands.com",
+ "capturedAt": "2026-12-11T05:55:03.084Z",
+ "finalUrl": "https://valientebrands.com/",
+ "tokens": {
+  "title": "VALIENTE | Brand Consultancy for Tech, Health, Sustainability, NGOs & IGOs",
+  "body": "rgb(221, 219, 214)",
+  "cssVars": {
+   "--margin": "20rem",
+   "--gap": "20rem",
+   "--column": "calc(var(--rvw)*100/12 - var(--margin)*2/12 - var(--gap)*11/12)"
+  },
+  "textColors": [
+   [
+    "rgb(255, 26, 0)",
+    930
+   ],
+   [
+    "rgb(221, 219, 214)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(0, 0, 255, 0.2)",
+    12
+   ],
+   [
+    "rgb(255, 26, 0)",
+    11
+   ],
+   [
+    "rgb(221, 219, 214)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.9)",
+    1
+   ],
+   [
+    "rgba(255, 26, 0, 0.3)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "GT Pressura 400",
+    905
+   ],
+   [
+    "Monument Grotesk 400",
+    28
+   ]
+  ],
+  "fontSizes": [
+   [
+    "20px",
+    845
+   ],
+   [
+    "48px",
+    36
+   ],
+   [
+    "95px",
+    19
+   ],
+   [
+    "190px",
+    10
+   ],
+   [
+    "14px",
+    6
+   ],
+   [
+    "12px",
+    6
+   ],
+   [
+    "16px",
+    6
+   ],
+   [
+    "245px",
+    3
+   ],
+   [
+    "24px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.googleapis.com/css2?family=Manrope:wght@400&family=Geist+Mono:wght@400&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "VALIENTE | Brand Consultancy for Tech, Health, Sustainability, NGOs & IGOs",
+  "lang": "en",
+  "description": "Brand strategy, visual identity, brand systems and web design for health tech companies, sustainability brands, NGOs and international organisations, from launch to rebrand and new funding rounds. Barcelona-based, working worldwide.",
+  "h1": [
+   "— IMPACT-LED BRAND CONSULTANCY"
+  ],
+  "nav": [
+   "ABOUT",
+   "SERVICES",
+   "WORK",
+   "VALUES",
+   "TEAM",
+   "CONTACT",
+   "GET IN\nTOUCH"
+  ]
+ },
+ "fontsLoaded": [
+  "GT Pressura 400",
+  "Monument Grotesk 400",
+  "Antartica 100 900",
+  "Geist Mono 400",
+  "Manrope 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 257,
+  "canvas": 0,
+  "video": 5,
+  "libs": []
+ },
+ "pageHeight": 11187,
+ "mobilePageHeight": 7979,
+ "mobileOverflowX": false
+}

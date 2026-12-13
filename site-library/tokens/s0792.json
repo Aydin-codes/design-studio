@@ -1,0 +1,153 @@
+{
+ "id": "s0792",
+ "url": "https://museumofpeaceandquiet.us",
+ "capturedAt": "2026-12-11T05:44:32.170Z",
+ "finalUrl": "https://museumofpeaceandquiet.us/password",
+ "tokens": {
+  "title": "Museum of Peace & Quiet",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--safe-area-inset-top": "env(safe-area-inset-top, 0px)",
+   "--safe-area-inset-right": "env(safe-area-inset-right, 0px)",
+   "--safe-area-inset-bottom": "env(safe-area-inset-bottom, 0px)",
+   "--safe-area-inset-left": "env(safe-area-inset-left, 0px)",
+   "--safe-area-inset-inline": "max(var(--safe-area-inset-left), var(--safe-area-inset-right))",
+   "--safe-area-inset-inline-start": "var(--safe-area-inset-left)",
+   "--safe-area-inset-inline-end": "var(--safe-area-inset-right)",
+   "--type-paragraph-lg-font": "var(--font-body)",
+   "--type-paragraph-lg-size": "16.52px",
+   "--type-paragraph-font": "var(--font-body)",
+   "--type-paragraph-size": "14px",
+   "--type-paragraph-sm-font": "var(--font-body)",
+   "--type-paragraph-sm-size": "11.48px",
+   "--type-heading-2xl-font": "var(--font-heading)",
+   "--type-heading-2xl-size": "62.5px",
+   "--type-heading-xl-font": "var(--font-heading)",
+   "--type-heading-xl-size": "50px",
+   "--type-heading-lg-font": "var(--font-heading)",
+   "--type-heading-lg-size": "40.0px",
+   "--type-heading-md-font": "var(--font-heading)",
+   "--type-heading-md-size": "32.5px",
+   "--type-heading-sm-font": "var(--font-heading)",
+   "--type-heading-sm-size": "25.0px",
+   "--type-subheading-font": "var(--font-body)",
+   "--type-subheading-size": "10.92px",
+   "--font-body": "\"Space Grotesk\", sans-serif",
+   "--font-heading": "Cormorant, serif",
+   "--radius-button": "0",
+   "--radius-card": "0",
+   "--radius-input": "0",
+   "--color-surface": "#FFFFFF",
+   "--color-on-surface": "#1B2C13",
+   "--color-surface-secondary": "#F3F3EF",
+   "--color-accent": "#3D5A2E",
+   "--color-interactive": "#1B2C13",
+   "--color-interactive-text": "#ffffff",
+   "--color-button-primary": "var(--color-interactive)",
+   "--color-button-primary-text": "var(--color-interactive-text)",
+   "--color-button-outline-border": "var(--color-interactive)",
+   "--color-button-outline-text": "var(--color-interactive)"
+  },
+  "textColors": [
+   [
+    "rgb(27, 44, 19)",
+    11
+   ],
+   [
+    "rgb(97, 105, 122)",
+    6
+   ],
+   [
+    "rgb(255, 255, 255)",
+    3
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(220, 38, 38)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    4
+   ],
+   [
+    "rgb(27, 44, 19)",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "Space Grotesk 400",
+    10
+   ],
+   [
+    "Space Grotesk 500",
+    9
+   ],
+   [
+    "Space Grotesk 300",
+    4
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    6
+   ],
+   [
+    "16px",
+    5
+   ],
+   [
+    "12px",
+    5
+   ],
+   [
+    "48px",
+    4
+   ],
+   [
+    "16.52px",
+    2
+   ],
+   [
+    "10.92px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "3.35544e+07px",
+    2
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Museum of Peace & Quiet",
+  "lang": "en",
+  "description": "Museum of Peace & Quiet",
+  "h1": [
+   "OPENING FRIDAY, DECEMBER 11 · 10 AM PT"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Space Grotesk 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

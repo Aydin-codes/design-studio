@@ -1,0 +1,223 @@
+{
+ "id": "s0809",
+ "url": "https://iamsuperjuice.com",
+ "capturedAt": "2026-12-11T05:44:54.817Z",
+ "finalUrl": "https://iamsuperjuice.com/",
+ "tokens": {
+  "title": "I am Superjuice | 100% natural exotic juice",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--font_primary": "\"Lobster\",sans-serif",
+   "--font_secondary": "\"Lato\",sans-serif",
+   "--color_primary_tint": "#eedb95",
+   "--color_primary_light": "#fff5e5",
+   "--color_primary": "#f29400",
+   "--color_primary_shade": "#fff5e5",
+   "--color_secondary": "#0d6230",
+   "--color_black": "#000",
+   "--color_white": "#fff",
+   "--color_dark": "#593700",
+   "--color_darkBlack": "#261700",
+   "--container_width": "100%",
+   "--container_left_space": "calc((100% - var(--container_width)) / 2)",
+   "--transition": "ease all 300ms",
+   "--swiper-theme-color": "#007aff",
+   "--swiper-navigation-size": "44px"
+  },
+  "textColors": [
+   [
+    "rgb(255, 245, 229)",
+    26
+   ],
+   [
+    "rgb(13, 98, 48)",
+    11
+   ],
+   [
+    "rgb(255, 255, 255)",
+    10
+   ],
+   [
+    "rgb(89, 55, 0)",
+    8
+   ],
+   [
+    "rgb(78, 33, 12)",
+    6
+   ],
+   [
+    "rgba(38, 23, 0, 0.5)",
+    5
+   ],
+   [
+    "rgba(0, 0, 0, 0)",
+    3
+   ],
+   [
+    "rgb(71, 181, 75)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(13, 98, 48)",
+    10
+   ],
+   [
+    "rgb(255, 245, 229)",
+    7
+   ],
+   [
+    "rgb(42, 125, 36)",
+    5
+   ],
+   [
+    "rgba(255, 255, 255, 0.1)",
+    2
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(71, 181, 75)",
+    2
+   ],
+   [
+    "rgb(214, 63, 13)",
+    1
+   ],
+   [
+    "rgb(164, 40, 47)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Lobster 400",
+    26
+   ],
+   [
+    "Lato 700",
+    19
+   ],
+   [
+    "Lato 400",
+    14
+   ],
+   [
+    "Lato 500",
+    14
+   ],
+   [
+    "Lato 800",
+    8
+   ],
+   [
+    "Lato 522",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    19
+   ],
+   [
+    "16px",
+    19
+   ],
+   [
+    "32px",
+    10
+   ],
+   [
+    "38px",
+    8
+   ],
+   [
+    "403.2px",
+    6
+   ],
+   [
+    "20px",
+    5
+   ],
+   [
+    "60.48px",
+    3
+   ],
+   [
+    "36px",
+    3
+   ],
+   [
+    "14px",
+    2
+   ],
+   [
+    "100px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "80px",
+    26
+   ],
+   [
+    "40px",
+    10
+   ],
+   [
+    "50%",
+    9
+   ],
+   [
+    "30px",
+    6
+   ],
+   [
+    "20px",
+    6
+   ],
+   [
+    "32px",
+    6
+   ],
+   [
+    "28px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(81, 184, 94, 0.7) 5.047px 6.561px 15.14px 0px inset",
+    5
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "I am Superjuice | 100% natural exotic juice",
+  "lang": "",
+  "description": "Revitalize your day with delicious, concentrate & preservative-free drinks made with exotic flavors to awaken your senses and boost your energy!",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Lobster 400",
+  "Lato 400",
+  "Lato 700",
+  "Lato 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 37,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 14864,
+ "mobilePageHeight": 10772,
+ "mobileOverflowX": false
+}

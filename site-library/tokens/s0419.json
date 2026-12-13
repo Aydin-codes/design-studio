@@ -1,0 +1,204 @@
+{
+ "id": "s0419",
+ "url": "http://wild.as",
+ "capturedAt": "2026-12-11T05:36:24.249Z",
+ "finalUrl": "https://wild.as/",
+ "tokens": {
+  "title": "wild. creating digital products for brands.",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    235
+   ],
+   [
+    "rgb(29, 29, 29)",
+    31
+   ],
+   [
+    "rgba(255, 255, 255, 0.15)",
+    24
+   ],
+   [
+    "rgb(17, 17, 17)",
+    19
+   ],
+   [
+    "rgb(156, 156, 156)",
+    12
+   ],
+   [
+    "rgb(100, 100, 100)",
+    3
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(246, 246, 246)",
+    12
+   ],
+   [
+    "rgb(17, 17, 17)",
+    5
+   ],
+   [
+    "rgb(255, 255, 255)",
+    5
+   ],
+   [
+    "rgb(212, 64, 31)",
+    1
+   ],
+   [
+    "rgb(224, 218, 213)",
+    1
+   ],
+   [
+    "rgb(247, 245, 242)",
+    1
+   ],
+   [
+    "rgb(216, 221, 252)",
+    1
+   ],
+   [
+    "rgb(254, 254, 253)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Sneak 400",
+    169
+   ],
+   [
+    "Sneak 500",
+    119
+   ],
+   [
+    "Arial 400",
+    24
+   ],
+   [
+    "Sneak 300",
+    5
+   ],
+   [
+    "-apple-system 700",
+    3
+   ],
+   [
+    "-apple-system 500",
+    1
+   ],
+   [
+    "-apple-system 400",
+    1
+   ],
+   [
+    "Jersey 10 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    138
+   ],
+   [
+    "16px",
+    97
+   ],
+   [
+    "12px",
+    36
+   ],
+   [
+    "40px",
+    21
+   ],
+   [
+    "18px",
+    10
+   ],
+   [
+    "10px",
+    9
+   ],
+   [
+    "24px",
+    8
+   ],
+   [
+    "11px",
+    2
+   ],
+   [
+    "100px",
+    1
+   ],
+   [
+    "70px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "2px",
+    51
+   ],
+   [
+    "4px",
+    12
+   ],
+   [
+    "50%",
+    1
+   ],
+   [
+    "3.35544e+07px",
+    1
+   ],
+   [
+    "3px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "wild. creating digital products for brands.",
+  "lang": "en",
+  "description": "We bring together innovation, design, technology and business strategy to build award-winning websites, apps, and digital content.",
+  "h1": [
+   "wild. creating digital products for brands."
+  ],
+  "nav": [
+   "Work\nW / 000",
+   "About\nA / 000",
+   "Labs\nL / 000",
+   "Jobs\nJ / 000",
+   "Contact\nC / 000",
+   "Privacy Policy",
+   "Imprint"
+  ]
+ },
+ "fontsLoaded": [
+  "Sneak 300",
+  "Sneak 400",
+  "Sneak 500",
+  "Jersey 10 400",
+  "Tiny5 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 2,
+  "canvas": 0,
+  "video": 7,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,243 @@
+{
+ "id": "s0696",
+ "url": "https://madie.es",
+ "capturedAt": "2026-12-11T05:42:14.684Z",
+ "finalUrl": "https://madie.es/",
+ "tokens": {
+  "title": "Madie — Pastelería de Madeleines Francesas en Chamberí, Madrid",
+  "body": "rgb(246, 239, 230)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(99, 0, 30)",
+    46
+   ],
+   [
+    "oklab(0.207435 0.0465357 0.0133201 / 0.55)",
+    29
+   ],
+   [
+    "rgb(246, 239, 230)",
+    22
+   ],
+   [
+    "oklab(0.95511 0.00384799 0.0136675 / 0.85)",
+    13
+   ],
+   [
+    "oklab(0.95511 0.00384799 0.0136675 / 0.55)",
+    12
+   ],
+   [
+    "rgb(61, 0, 18)",
+    9
+   ],
+   [
+    "oklab(0.95511 0.00384799 0.0136675 / 0.4)",
+    8
+   ],
+   [
+    "oklab(0.207435 0.0465357 0.0133201 / 0.75)",
+    8
+   ]
+  ],
+  "backgrounds": [
+   [
+    "oklab(0.999994 0.0000455677 0.0000200868 / 0.7)",
+    31
+   ],
+   [
+    "oklab(0.207435 0.0465357 0.0133201 / 0.75)",
+    10
+   ],
+   [
+    "rgb(246, 239, 230)",
+    9
+   ],
+   [
+    "rgb(61, 0, 18)",
+    7
+   ],
+   [
+    "rgb(255, 153, 211)",
+    6
+   ],
+   [
+    "oklab(0.909981 0.0078893 0.0234115 / 0.5)",
+    6
+   ],
+   [
+    "oklab(0.95511 0.00384799 0.0136675 / 0.05)",
+    2
+   ],
+   [
+    "oklab(0.318029 0.123426 0.0303794 / 0.7)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "cottorway 400",
+    80
+   ],
+   [
+    "dazzle 400",
+    50
+   ],
+   [
+    "Inter 500",
+    35
+   ],
+   [
+    "JetBrains Mono 400",
+    7
+   ],
+   [
+    "cottorway 700",
+    6
+   ],
+   [
+    "dazzle 300",
+    6
+   ],
+   [
+    "dazzle 700",
+    4
+   ],
+   [
+    "cottorway 500",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "11px",
+    35
+   ],
+   [
+    "14px",
+    34
+   ],
+   [
+    "18px",
+    34
+   ],
+   [
+    "12px",
+    13
+   ],
+   [
+    "16px",
+    11
+   ],
+   [
+    "20px",
+    11
+   ],
+   [
+    "72px",
+    9
+   ],
+   [
+    "17.28px",
+    7
+   ],
+   [
+    "12.48px",
+    6
+   ],
+   [
+    "24px",
+    6
+   ]
+  ],
+  "radii": [
+   [
+    "8px",
+    31
+   ],
+   [
+    "3.35544e+07px",
+    20
+   ],
+   [
+    "4px",
+    10
+   ],
+   [
+    "18px",
+    6
+   ],
+   [
+    "28px",
+    4
+   ],
+   [
+    "26px",
+    4
+   ],
+   [
+    "24px",
+    3
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(99, 0, 30, 0.06) 0px 0px 0px 1px inset, rgba(255, 255, 255, 0.5) 0px 1px 0px 0px inset, rgba(99, 0, 30, 0.07) 0px -10px 14px -10px inset",
+    31
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(20, 0, 8, 0.4) 0px 24px 60px 0px",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.55) 0px 30px 60px -30px",
+    2
+   ],
+   [
+    "",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(246, 239, 230) 0px 0px 0px 2px, rgba(20, 0, 8, 0.5) 0px 2px 6px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Madie — Pastelería de Madeleines Francesas en Chamberí, Madrid",
+  "lang": "es",
+  "description": "Madeleines francesas recién horneadas cada mañana, con nuevos sabores cada semana. Café de especialidad, matcha y ube lattes en Chamberí. Abierto todos los días.",
+  "h1": [
+   "MADELEINES FRANCESAS.\nMAÑANAS DE MADRID."
+  ],
+  "nav": [
+   "PRIVACIDAD",
+   "TÉRMINOS"
+  ]
+ },
+ "fontsLoaded": [
+  "cottorway 400",
+  "cottorway 700",
+  "cottorway Fallback normal",
+  "dazzle 700",
+  "dazzle Fallback normal",
+  "Inter 500",
+  "Inter Fallback normal",
+  "JetBrains Mono 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 11,
+  "canvas": 0,
+  "video": 2,
+  "libs": []
+ },
+ "pageHeight": 7758,
+ "mobilePageHeight": 8615,
+ "mobileOverflowX": false
+}

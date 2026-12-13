@@ -1,0 +1,92 @@
+{
+ "id": "s1037",
+ "url": "https://viniciussiega.com",
+ "capturedAt": "2026-12-11T05:50:14.291Z",
+ "finalUrl": "https://viniciussiega.com/",
+ "tokens": {
+  "title": "VINICIUS SIEGA",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--grid-gap": "20px",
+   "--black": "#000",
+   "--white": "#fff",
+   "--gray": "#f1f3f4",
+   "--green": "#939a91"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    11
+   ],
+   [
+    "rgb(0, 0, 0)",
+    10
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(241, 243, 244)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Gotham 500",
+    18
+   ],
+   [
+    "Gotham 400",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    10
+   ],
+   [
+    "32px",
+    8
+   ],
+   [
+    "129.33px",
+    2
+   ],
+   [
+    "16px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "VINICIUS SIEGA",
+  "lang": "pt-br",
+  "description": "Vinicius Siega é designer de produtos laureado pela Universidade de Caxias do Sul, com extensões em design de interiores e design gráfico.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Gotham 400",
+  "Gotham 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

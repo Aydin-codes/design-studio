@@ -1,0 +1,174 @@
+{
+ "id": "s1232",
+ "url": "https://patternbreak.ing",
+ "capturedAt": "2026-12-11T05:55:12.543Z",
+ "finalUrl": "https://patternbreak.ing/",
+ "tokens": {
+  "title": "Pattern Breaking - Fast Fashion's Dirty Tricks",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(3, 5, 7)",
+    139
+   ],
+   [
+    "rgb(255, 255, 255)",
+    109
+   ],
+   [
+    "rgb(217, 217, 217)",
+    5
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(253, 255, 109)",
+    29
+   ],
+   [
+    "rgb(202, 159, 255)",
+    26
+   ],
+   [
+    "rgb(248, 249, 246)",
+    13
+   ],
+   [
+    "rgb(0, 0, 0)",
+    12
+   ],
+   [
+    "rgba(255, 255, 255, 0.1)",
+    9
+   ],
+   [
+    "rgb(255, 255, 255)",
+    4
+   ],
+   [
+    "rgb(38, 41, 30)",
+    2
+   ],
+   [
+    "rgb(3, 5, 7)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "IBM Plex Mono 400",
+    179
+   ],
+   [
+    "Neue Montreal 400",
+    45
+   ],
+   [
+    "Neue Montreal 500",
+    20
+   ],
+   [
+    "Neue Montreal 700",
+    9
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    149
+   ],
+   [
+    "16px",
+    75
+   ],
+   [
+    "24px",
+    12
+   ],
+   [
+    "56px",
+    9
+   ],
+   [
+    "160px",
+    4
+   ],
+   [
+    "172.8px",
+    2
+   ],
+   [
+    "40px",
+    1
+   ],
+   [
+    "20px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "100000px",
+    44
+   ],
+   [
+    "16px",
+    18
+   ],
+   [
+    "32px",
+    9
+   ],
+   [
+    "0px 0px 24px 24px",
+    6
+   ],
+   [
+    "24px",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.3) 0px 10px 40px 0px",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0.2) 0px 2px 5px 0px",
+    3
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Pattern Breaking - Fast Fashion's Dirty Tricks",
+  "lang": "en",
+  "description": "Discover the manipulative dark patterns ultra-fast fashion brands use on their websites. From fake urgency popups to spin-the-wheel tactics - learn how you're being tricked into buying more clothes you don't need.",
+  "h1": [
+   "ONLINE",
+   "SHOPPING",
+   "ATTENTION DEFICIT"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Neue Montreal 400",
+  "Neue Montreal 700",
+  "Neue Montreal 500",
+  "IBM Plex Mono 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 6,
+  "canvas": 2,
+  "video": 0,
+  "libs": [
+   "gsap",
+   "Lenis",
+   "ScrollTrigger"
+  ]
+ },
+ "pageHeight": 18153,
+ "mobilePageHeight": 17567,
+ "mobileOverflowX": false
+}

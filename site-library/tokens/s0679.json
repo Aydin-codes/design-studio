@@ -1,0 +1,222 @@
+{
+ "id": "s0679",
+ "url": "https://unionboulangerie.com/en",
+ "capturedAt": "2026-12-11T05:41:49.326Z",
+ "finalUrl": "https://unionboulangerie.com/en",
+ "tokens": {
+  "title": "UNION",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--t-serial-wght": "80",
+   "--t-h-1": "72px/1 \"Serial Blur\", Helvetica, Arial, sans-serif",
+   "--t-h-2": "56px/1 \"Serial Blur\", Helvetica, Arial, sans-serif",
+   "--t-h-3": "40px/1 \"Serial Blur\", Helvetica, Arial, sans-serif",
+   "--t-h-4": "24px/1 \"Serial Blur\", Helvetica, Arial, sans-serif",
+   "--t-b-1": "400 16px/1.2 \"Shinka\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+   "--t-b-2": "400 14px/1 \"Shinka\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+   "--t-b-3": "400 12px/1 \"Shinka\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+   "--t-b-4": "400 16px/1.2 \"Kiddo\", \"Comic Sans MS\", \"Chalkboard SE\", \"Marker Felt\", sans-serif",
+   "--t-l-1": "32px/1 \"Serial Blur\", Helvetica, Arial, sans-serif",
+   "--t-l-2": "16px/1 \"Serial Blur\", Helvetica, Arial, sans-serif",
+   "--cr-subtle": "rgba(125, 125, 125, 0.1)",
+   "--cr-subtle-1": "rgba(125, 125, 125, 0.2)",
+   "--cr-subtle-2": "rgba(125, 125, 125, 0.4)",
+   "--cr-subtle-3": "rgba(125, 125, 125, 0.6)",
+   "--cr-subtle-4": "rgba(125, 125, 125, 0.8)",
+   "--cr-subtle-5": "rgba(125, 125, 125, 1)",
+   "--e-inOut-sin": "cubic-bezier(0.37, 0, 0.63, 1)",
+   "--e-inOut-quad": "cubic-bezier(0.45, 0, 0.55, 1)",
+   "--e-inOut-cubic": "cubic-bezier(0.65, 0, 0.35, 1)",
+   "--e-inOut-quart": "cubic-bezier(0.76, 0, 0.24, 1)",
+   "--e-inOut-quint": "cubic-bezier(0.83, 0, 0.17, 1)",
+   "--e-inOut-expo": "cubic-bezier(0.87, 0, 0.13, 1)",
+   "--e-inOut-circ": "cubic-bezier(0.85, 0, 0.15, 1)",
+   "--e-out-quart": "cubic-bezier(0.25, 1, 0.5, 1)",
+   "--e-out-back": "cubic-bezier(0.34, 1.56, 0.64, 1)",
+   "--cr-accent": "#2259ec",
+   "--cr-black": "#000000",
+   "--cr-white": "#ffffff",
+   "--cr-cream": "#f2f0ed",
+   "--cr-blue": "#2259ec",
+   "--cr-sky": "#b1cdf2",
+   "--cr-orange": "#f25a07",
+   "--cr-brown": "#55270a",
+   "--s-contain": "Min(2.5vw, 20px)",
+   "--s-sm": "900px",
+   "--s-md": "1200px",
+   "--s-lg": "1800px",
+   "--s-max": "3000px",
+   "--width-sm": "Min(100vw - calc(var(--s-contain) * 2), var(--s-sm))",
+   "--width-md": "Min(100vw - calc(var(--s-contain) * 2), var(--s-md))",
+   "--width-lg": "Min(100vw - calc(var(--s-contain) * 2), var(--s-lg))",
+   "--width-max": "Min(100vw - calc(var(--s-contain) * 2), var(--s-max))",
+   "--padding-sm": "calc((100vw - var(--width-sm)) / 2)",
+   "--padding-md": "calc((100vw - var(--width-md)) / 2)",
+   "--padding-lg": "calc((100vw - var(--width-lg)) / 2)",
+   "--padding-max": "calc((100vw - var(--width-max)) / 2)",
+   "--s-vp-height": "var( --s-vp-height-js )",
+   "--s-main-min-height": "calc( var(--s-vp-height) - var(--s-announcement, 0px) - var(--s-footer, 0px) )",
+   "--s-section": "100px",
+   "--z-header": "120",
+   "--z-footer": "115",
+   "--header-logo-color": "var(--cr-brown)"
+  },
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    182
+   ],
+   [
+    "rgb(85, 39, 10)",
+    136
+   ],
+   [
+    "rgb(34, 89, 236)",
+    41
+   ]
+  ],
+  "backgrounds": [
+   [
+    "",
+    6
+   ],
+   [
+    "rgb(34, 89, 236)",
+    5
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgb(242, 240, 237)",
+    1
+   ],
+   [
+    "rgb(242, 90, 7)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.8)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.4)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Serial Blur 80",
+    201
+   ],
+   [
+    "Kiddo 400",
+    77
+   ],
+   [
+    "Shinka 400",
+    56
+   ],
+   [
+    "Serial Blur Light 400",
+    15
+   ],
+   [
+    "Serial Blur 400",
+    10
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    147
+   ],
+   [
+    "40px",
+    77
+   ],
+   [
+    "72px",
+    51
+   ],
+   [
+    "14px",
+    39
+   ],
+   [
+    "56px",
+    31
+   ],
+   [
+    "24px",
+    7
+   ],
+   [
+    "32px",
+    4
+   ],
+   [
+    "12px",
+    3
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    6
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    6
+   ]
+  ],
+  "fontLinks": [
+   "https://unionboulangerie.com/cdn/shop/t/2/assets/font-serial-blur-variable.woff2?v=11100961559665599501775633442",
+   "https://unionboulangerie.com/cdn/shop/t/2/assets/font-serial-blur-variable-light.woff2?v=73399893339221204761776918153",
+   "https://unionboulangerie.com/cdn/shop/t/2/assets/font-shinka-mono-regular.woff2?v=146303076848071351561777011275",
+   "https://unionboulangerie.com/cdn/shop/t/2/assets/font-kiddo-regular.woff2?v=54079961204767770391775633441"
+  ]
+ },
+ "meta": {
+  "title": "UNION",
+  "lang": "en",
+  "description": "Artisan boulangerie in Paris crafting fresh breads, pastries, and seasonal creations with French tradition and modern simplicity.",
+  "h1": [
+   "A LOCAL SHOP\nFOR  A\nLOCAL COMMUNITY\nLocal Community"
+  ],
+  "nav": [
+   "ABOUT",
+   "FIND US",
+   "CONTACT US",
+   "FR",
+   "EN",
+   "Instagram",
+   "Site Credit\nView Source",
+   "PRIVACY POLICY",
+   "TERMS OF USE",
+   "YOUR PRIVACY CHOICES"
+  ]
+ },
+ "fontsLoaded": [
+  "Serial Blur 80 200",
+  "Serial Blur Light 100 200",
+  "Kiddo 400",
+  "Shinka 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 4,
+  "canvas": 0,
+  "video": 3,
+  "libs": []
+ },
+ "pageHeight": 6800,
+ "mobilePageHeight": 8440,
+ "mobileOverflowX": false
+}

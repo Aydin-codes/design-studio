@@ -1,0 +1,217 @@
+{
+ "id": "s1299",
+ "url": "https://onepageflip.com",
+ "capturedAt": "2026-12-11T05:57:14.108Z",
+ "finalUrl": "https://onepageflip.com/",
+ "tokens": {
+  "title": "High-convering landing pages delivered in Framer",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(46, 49, 56)",
+    81
+   ],
+   [
+    "rgb(254, 82, 26)",
+    12
+   ],
+   [
+    "rgb(255, 255, 255)",
+    9
+   ],
+   [
+    "rgb(112, 122, 143)",
+    8
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    8
+   ],
+   [
+    "rgb(255, 236, 229)",
+    6
+   ],
+   [
+    "rgb(31, 31, 31)",
+    5
+   ],
+   [
+    "rgb(254, 82, 26)",
+    2
+   ],
+   [
+    "rgb(249, 245, 241)",
+    1
+   ],
+   [
+    "rgb(242, 242, 242)",
+    1
+   ],
+   [
+    "rgb(222, 224, 237)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Satoshi 400",
+    60
+   ],
+   [
+    "Poppins 500",
+    15
+   ],
+   [
+    "Poppins 400",
+    13
+   ],
+   [
+    "Libre Baskerville 400",
+    12
+   ],
+   [
+    "Poppins 600",
+    5
+   ],
+   [
+    "Inter 300",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "24px",
+    66
+   ],
+   [
+    "14px",
+    8
+   ],
+   [
+    "80px",
+    6
+   ],
+   [
+    "56px",
+    6
+   ],
+   [
+    "12px",
+    5
+   ],
+   [
+    "16px",
+    5
+   ],
+   [
+    "28px",
+    4
+   ],
+   [
+    "18px",
+    4
+   ],
+   [
+    "20px",
+    3
+   ],
+   [
+    "11px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "16px",
+    34
+   ],
+   [
+    "20px",
+    17
+   ],
+   [
+    "56px",
+    7
+   ],
+   [
+    "24px",
+    5
+   ],
+   [
+    "6px",
+    5
+   ],
+   [
+    "48px",
+    3
+   ],
+   [
+    "40px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(253, 101, 51, 0.72) 0px 0.361312px 0.650362px -1.25px, rgba(253, 101, 51, 0.635) 0px 1.37312px 2.47162px -2.5px, rgba(253, 101, 51, 0.25) 0px 6px 10.8px -3.75px",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0.2) 0px 0.48175px 1.25255px -0.833333px, rgba(0, 0, 0, 0.2) 0px 1.83083px 4.76015px -1.66667px, rgba(0, 0, 0, 0.2) 0px 8px 20.8px -2.5px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.07) 0px 0.602187px 1.32481px -0.416667px, rgba(0, 0, 0, 0.09) 0px 2.28853px 5.03477px -0.833333px, rgba(0, 0, 0, 0.19) 0px 10px 22px -1.25px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.416) 0px 0.482901px 0.482901px -1.875px inset, rgba(0, 0, 0, 0.15) 0px 4px 4px -3.75px inset, rgba(248, 99, 50, 0.5) 0px 0.120725px 0.120725px -1.25px, rgba(248, 99, 50, 0.5) 0px 1px 1px -2.5px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.416) 0px 0.482901px 0.482901px -1.875px inset, rgba(0, 0, 0, 0.15) 0px 4px 4px -3.75px inset",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://fonts.gstatic.com/",
+   "https://fonts.googleapis.com/css?family=DM+Sans:400,700&display=swap"
+  ]
+ },
+ "meta": {
+  "title": "High-convering landing pages delivered in Framer",
+  "lang": "en",
+  "description": "Landing page & one page websites that actually convert. Delivered in Framer or just Figma. Good, Fast, Cheap - Pick two...",
+  "h1": [
+   "Landing page design\nthat actually converts",
+   "& One page website",
+   "Good, fast, cheap. Pick two"
+  ],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Libre Baskerville 400 italic",
+  "Poppins 400",
+  "Poppins 500",
+  "Poppins 600",
+  "Inter 300",
+  "Satoshi 400",
+  "Poppins Placeholder normal",
+  "Libre Baskerville Placeholder normal",
+  "Inter Placeholder normal",
+  "Satoshi Placeholder normal",
+  "DM Sans 400",
+  "DM Sans 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 3,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 3545,
+ "mobilePageHeight": 3783,
+ "mobileOverflowX": false
+}

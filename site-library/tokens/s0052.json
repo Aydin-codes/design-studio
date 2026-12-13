@@ -1,0 +1,272 @@
+{
+ "id": "s0052",
+ "url": "https://www.behaviorai.eu",
+ "capturedAt": "2026-12-11T05:25:55.320Z",
+ "finalUrl": "https://behaviorai.eu/",
+ "tokens": {
+  "title": "BehaviorAI – human–AI interaction patterns",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {
+   "--bg": "#FFFFFF",
+   "--surface": "#FFFFFF",
+   "--surface-2": "#F6F6F7",
+   "--line": "#E7E7EA",
+   "--line-2": "#DCDCE0",
+   "--fg": "#111112",
+   "--fg-2": "#3D3D42",
+   "--fg-3": "#6A6A70",
+   "--fg-4": "#9A9AA0",
+   "--ink": "#1A1A1C",
+   "--ink-2": "#1A1A1C",
+   "--ink-fg": "#FFFFFF",
+   "--ink-soft": "#EFEFF1",
+   "--shadow": "0 1px 2px rgba(0,0,0,.03),0 24px 48px -28px rgba(0,0,0,.16)",
+   "--shadow-sm": "0 1px 2px rgba(0,0,0,.05),0 8px 18px -10px rgba(0,0,0,.14)",
+   "--sans": "'Inter',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif",
+   "--r-lg": "20px",
+   "--r-md": "14px",
+   "--float": "0 2px 4px rgba(0,0,0,.03),0 40px 80px -30px rgba(0,0,0,.22)",
+   "--lime": "#D6EE6E",
+   "--lime-tint": "#F5FADF",
+   "--lime-ink": "#4D6B0F",
+   "--lime-edge": "rgba(17,17,18,.10)",
+   "--lime-deep": "#C6E24F",
+   "--ease": "cubic-bezier(.22,.61,.36,1)",
+   "--pad-s": "clamp(24px,2.6vw,32px)",
+   "--pad-l": "clamp(24px,4vw,48px)"
+  },
+  "textColors": [
+   [
+    "rgb(28, 28, 30)",
+    136
+   ],
+   [
+    "rgb(17, 17, 18)",
+    84
+   ],
+   [
+    "rgb(106, 106, 112)",
+    84
+   ],
+   [
+    "rgb(42, 42, 46)",
+    83
+   ],
+   [
+    "rgb(138, 138, 144)",
+    40
+   ],
+   [
+    "rgb(255, 255, 255)",
+    33
+   ],
+   [
+    "rgb(85, 85, 91)",
+    31
+   ],
+   [
+    "rgb(61, 61, 66)",
+    30
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    149
+   ],
+   [
+    "rgb(214, 238, 110)",
+    25
+   ],
+   [
+    "rgb(157, 194, 31)",
+    19
+   ],
+   [
+    "rgba(255, 255, 255, 0.86)",
+    19
+   ],
+   [
+    "rgb(247, 247, 248)",
+    18
+   ],
+   [
+    "rgb(17, 17, 19)",
+    18
+   ],
+   [
+    "rgb(241, 241, 243)",
+    13
+   ],
+   [
+    "rgb(245, 250, 223)",
+    13
+   ]
+  ],
+  "fonts": [
+   [
+    "Inter 400",
+    282
+   ],
+   [
+    "Inter 600",
+    161
+   ],
+   [
+    "Inter 500",
+    106
+   ],
+   [
+    "Inter 700",
+    47
+   ],
+   [
+    "Inter 550",
+    7
+   ],
+   [
+    "ui-monospace 400",
+    2
+   ],
+   [
+    "Inter 900",
+    1
+   ],
+   [
+    "Arial 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    117
+   ],
+   [
+    "13px",
+    107
+   ],
+   [
+    "13.5px",
+    74
+   ],
+   [
+    "11.5px",
+    58
+   ],
+   [
+    "12.5px",
+    54
+   ],
+   [
+    "11px",
+    46
+   ],
+   [
+    "14px",
+    40
+   ],
+   [
+    "15px",
+    26
+   ],
+   [
+    "15.5px",
+    20
+   ],
+   [
+    "14.5px",
+    15
+   ]
+  ],
+  "radii": [
+   [
+    "999px",
+    94
+   ],
+   [
+    "8px",
+    76
+   ],
+   [
+    "10px",
+    35
+   ],
+   [
+    "50%",
+    33
+   ],
+   [
+    "18px",
+    29
+   ],
+   [
+    "20px",
+    22
+   ],
+   [
+    "7px",
+    22
+   ],
+   [
+    "24px",
+    16
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(217, 217, 222) 0px 0px 0px 1px inset, rgba(16, 16, 18, 0.04) 0px 1px 1px 0px",
+    34
+   ],
+   [
+    "rgba(16, 16, 18, 0.08) 0px 1px 2px 0px, rgba(16, 16, 18, 0.18) 0px 4px 12px -6px",
+    24
+   ],
+   [
+    "rgba(16, 16, 18, 0.05) 0px 1px 2px 0px, rgba(16, 16, 18, 0.18) 0px 14px 34px -18px",
+    19
+   ],
+   [
+    "rgba(16, 16, 18, 0.04) 0px 1px 2px 0px, rgba(16, 16, 18, 0.16) 0px 14px 34px -18px",
+    18
+   ],
+   [
+    "rgba(17, 17, 18, 0.08) 0px 0px 0px 1px inset",
+    18
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "BehaviorAI – human–AI interaction patterns",
+  "lang": "en",
+  "description": "A platform for designing human-AI collaboration and workflows that drive real AI adoption.",
+  "h1": [
+   "Design human‑AI collaboration & workflows that drive real AI adoption"
+  ],
+  "nav": [
+   "BehaviorAI",
+   "Problems",
+   "Patterns",
+   "Knowledge",
+   "How I help",
+   "PL",
+   "Log in"
+  ]
+ },
+ "fontsLoaded": [
+  "Inter 400",
+  "Inter 500",
+  "Inter 600",
+  "Inter 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 48,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 6226,
+ "mobilePageHeight": 10310,
+ "mobileOverflowX": false
+}

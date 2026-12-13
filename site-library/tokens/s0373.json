@@ -1,0 +1,134 @@
+{
+ "id": "s0373",
+ "url": "https://unfun.de",
+ "capturedAt": "2026-12-11T05:35:17.077Z",
+ "finalUrl": "https://unfun.de/",
+ "tokens": {
+  "title": "unfun",
+  "body": "rgb(25, 25, 25)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(62, 62, 62)",
+    32
+   ],
+   [
+    "rgb(241, 241, 241)",
+    5
+   ],
+   [
+    "rgb(150, 150, 150)",
+    2
+   ],
+   [
+    "rgb(220, 220, 220)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(220, 220, 220)",
+    33
+   ],
+   [
+    "rgba(219, 219, 219, 0.75)",
+    17
+   ],
+   [
+    "rgb(241, 241, 241)",
+    13
+   ],
+   [
+    "rgba(255, 0, 0, 0.1)",
+    12
+   ],
+   [
+    "rgba(62, 62, 62, 0.75)",
+    9
+   ],
+   [
+    "",
+    6
+   ],
+   [
+    "rgb(25, 25, 25)",
+    3
+   ],
+   [
+    "rgba(25, 25, 25, 0.9)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Soehne 400",
+    24
+   ],
+   [
+    "Soehne 700",
+    17
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    34
+   ],
+   [
+    "14px",
+    5
+   ],
+   [
+    "144px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "100%",
+    33
+   ],
+   [
+    "12px",
+    26
+   ],
+   [
+    "",
+    6
+   ],
+   [
+    "6px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "",
+    6
+   ]
+  ],
+  "fontLinks": [
+   "https://fast.fonts.net/t/1.css?apiType=css&projectid=f7ef7f0b-8b70-4f4b-8f22-1c940bf15e9e"
+  ]
+ },
+ "meta": {
+  "title": "unfun",
+  "lang": "en",
+  "description": "unfun is a creative studio. We conceptualize, design and code all kinds of projects for brands, artists and ourselves.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Soehne 400",
+  "Soehne 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 14,
+  "canvas": 0,
+  "video": 6,
+  "libs": []
+ },
+ "pageHeight": 3784,
+ "mobilePageHeight": 3737,
+ "mobileOverflowX": false
+}

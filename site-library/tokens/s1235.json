@@ -1,0 +1,166 @@
+{
+ "id": "s1235",
+ "url": "https://blueyard.com",
+ "capturedAt": "2026-12-11T05:55:22.801Z",
+ "finalUrl": "https://blueyard.com/",
+ "tokens": {
+  "title": "BlueYard Capital - blueyard.com",
+  "body": "rgb(255, 246, 244)",
+  "cssVars": {
+   "--gradient-computing": "linear-gradient(90deg,#6344d5,#7ba5e6,#bab8e4)",
+   "--gradient-engineering": "linear-gradient(90deg,#279cfb,#dae6e2,#ebd7ce)",
+   "--gradient-biology": "linear-gradient(90deg,#19c9c9,#c2e7e0,#119898)",
+   "--gradient-crypto": "linear-gradient(90deg,#af7fd2,#f9aab8,#ede8e9)",
+   "--gradient-team": "linear-gradient(90deg,#f3cdff,#ff86f4,#c489fa)",
+   "--gradient-header": "linear-gradient(90deg,#d48291,#d48291,#d48291)",
+   "--flag-crypto": "#e3a2ef",
+   "--flag-engineering": "#bfe0f7",
+   "--flag-computing": "#babfff",
+   "--flag-biology": "#8ceae4",
+   "--flag-header": "#ffcf9e"
+  },
+  "textColors": [
+   [
+    "rgba(9, 11, 17, 0.8)",
+    1278
+   ],
+   [
+    "rgb(9, 11, 17)",
+    32
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    189
+   ],
+   [
+    "rgba(9, 11, 17, 0.3)",
+    95
+   ],
+   [
+    "rgb(227, 162, 239)",
+    6
+   ],
+   [
+    "rgb(255, 207, 158)",
+    5
+   ],
+   [
+    "rgb(186, 191, 255)",
+    5
+   ],
+   [
+    "rgb(255, 246, 244)",
+    1
+   ],
+   [
+    "rgb(191, 224, 247)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Geist Mono 500",
+    980
+   ],
+   [
+    "Instrument Sans 500",
+    290
+   ],
+   [
+    "Instrument Sans 400",
+    32
+   ],
+   [
+    "Geist Mono 300",
+    6
+   ],
+   [
+    "Geist Mono 400",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "9px",
+    886
+   ],
+   [
+    "24px",
+    205
+   ],
+   [
+    "10.5px",
+    122
+   ],
+   [
+    "6.75px",
+    25
+   ],
+   [
+    "54px",
+    20
+   ],
+   [
+    "13.5px",
+    19
+   ],
+   [
+    "12px",
+    17
+   ],
+   [
+    "48px",
+    10
+   ],
+   [
+    "45px",
+    6
+   ]
+  ],
+  "radii": [
+   [
+    "10px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "BlueYard Capital - blueyard.com",
+  "lang": "en",
+  "description": "BlueYard backs founders building the fabric of our future: from breakthroughs in computation & software, engineering, biology to crypto networks - and whatever is next.",
+  "h1": [
+   "Will it be Utopia, or Oblivion?"
+  ],
+  "nav": [
+   "Crypto04Crypto",
+   "Who We Are05Who We Are",
+   "Updates",
+   "Manifesto",
+   "x",
+   "Press",
+   "Legal"
+  ]
+ },
+ "fontsLoaded": [
+  "Geist Mono 500",
+  "Instrument Sans 400",
+  "Instrument Sans 500"
+ ],
+ "motionHints": {
+  "runningAnimations": 6,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

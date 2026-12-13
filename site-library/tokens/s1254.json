@@ -1,0 +1,133 @@
+{
+ "id": "s1254",
+ "url": "https://www.taintedstory.com",
+ "capturedAt": "2026-12-11T05:56:17.722Z",
+ "finalUrl": "https://www.taintedstory.com/",
+ "tokens": {
+  "title": "Tainted",
+  "body": "rgb(42, 37, 32)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(244, 236, 216)",
+    70
+   ],
+   [
+    "rgb(215, 167, 74)",
+    22
+   ],
+   [
+    "rgb(25, 23, 21)",
+    9
+   ],
+   [
+    "rgb(168, 31, 4)",
+    3
+   ],
+   [
+    "rgba(244, 236, 216, 0.9)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(42, 37, 32)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Libre Baskerville 400",
+    63
+   ],
+   [
+    "Baskervville SC 400",
+    17
+   ],
+   [
+    "Beth Ellen 400",
+    14
+   ],
+   [
+    "Libre Baskerville 700",
+    11
+   ],
+   [
+    "UnifrakturCook 700",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "20px",
+    61
+   ],
+   [
+    "120px",
+    9
+   ],
+   [
+    "30px",
+    9
+   ],
+   [
+    "24px",
+    7
+   ],
+   [
+    "23px",
+    5
+   ],
+   [
+    "32px",
+    4
+   ],
+   [
+    "42px",
+    2
+   ],
+   [
+    "90px",
+    2
+   ],
+   [
+    "100px",
+    2
+   ],
+   [
+    "35px",
+    2
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": [
+   "https://fonts.gstatic.com/"
+  ]
+ },
+ "meta": {
+  "title": "Tainted",
+  "lang": "",
+  "description": "Tainted—a graphic novel series\nBook 1—The Tainted Boy, by Riley Adkisson",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Baskervville SC 400",
+  "Libre Baskerville 400",
+  "Libre Baskerville 700",
+  "Beth Ellen 400",
+  "UnifrakturCook 700",
+  "Baskervville SC Placeholder normal",
+  "Libre Baskerville Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 21118,
+ "mobilePageHeight": 18280,
+ "mobileOverflowX": false
+}

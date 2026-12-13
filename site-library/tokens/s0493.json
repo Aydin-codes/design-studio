@@ -1,0 +1,141 @@
+{
+ "id": "s0493",
+ "url": "https://www.robbinforssell.com",
+ "capturedAt": "2026-12-11T05:38:11.075Z",
+ "finalUrl": "https://www.robbinforssell.com/",
+ "tokens": {
+  "title": "Robbin Forssell – digital designer",
+  "body": "rgb(255, 255, 255)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(60, 66, 59)",
+    367
+   ],
+   [
+    "rgba(60, 66, 59, 0.5)",
+    70
+   ],
+   [
+    "rgba(60, 66, 59, 0.6)",
+    2
+   ],
+   [
+    "rgba(60, 66, 59, 0.7)",
+    1
+   ],
+   [
+    "rgba(60, 66, 59, 0.2)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    88
+   ],
+   [
+    "rgb(33, 255, 155)",
+    5
+   ],
+   [
+    "rgb(34, 102, 255)",
+    1
+   ],
+   [
+    "rgb(255, 166, 33)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Neue Haas Grotesk Display Pro 65 Medium 500",
+    364
+   ],
+   [
+    "Neue Haas Grotesk Display Pro 65 Medium 400",
+    76
+   ],
+   [
+    "Neue Haas Grotesk Display Pro 500",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    196
+   ],
+   [
+    "32px",
+    118
+   ],
+   [
+    "14px",
+    69
+   ],
+   [
+    "12px",
+    45
+   ],
+   [
+    "20px",
+    7
+   ],
+   [
+    "60px",
+    3
+   ],
+   [
+    "50px",
+    2
+   ],
+   [
+    "10px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "16px",
+    32
+   ],
+   [
+    "8px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.05) 0px 2px 5px 2px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Robbin Forssell – digital designer",
+  "lang": "en",
+  "description": "Digital designer specializing in e-commerce. I create innovative, user-centered experiences that bridge design with business strategy. Explore my work to see how I craft impactful digital solutions.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Neue Haas Grotesk Display Pro 65 Medium 500",
+  "Neue Haas Grotesk Display Pro 65 Medium normal",
+  "Neue Haas Grotesk Display Pro 65 Medium Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 17,
+  "canvas": 0,
+  "video": 4,
+  "libs": []
+ },
+ "pageHeight": 10334,
+ "mobilePageHeight": 21691,
+ "mobileOverflowX": false
+}

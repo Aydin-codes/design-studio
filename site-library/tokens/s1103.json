@@ -1,0 +1,97 @@
+{
+ "id": "s1103",
+ "url": "https://coolstuff.app",
+ "capturedAt": "2026-12-11T05:51:56.299Z",
+ "finalUrl": "https://coolstuff.app/",
+ "tokens": {
+  "title": "Cool Stuff • Collect Your Internet",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    17
+   ],
+   [
+    "rgb(0, 145, 255)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(0, 0, 0, 0.08)",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.22)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "-apple-system 400",
+    11
+   ],
+   [
+    "-apple-system 500",
+    4
+   ],
+   [
+    "-apple-system 600",
+    3
+   ]
+  ],
+  "fontSizes": [
+   [
+    "13px",
+    9
+   ],
+   [
+    "15px",
+    5
+   ],
+   [
+    "17px",
+    4
+   ]
+  ],
+  "radii": [
+   [
+    "13px",
+    10
+   ],
+   [
+    "100px",
+    1
+   ],
+   [
+    "34px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    7
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Cool Stuff • Collect Your Internet",
+  "lang": "",
+  "description": "",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

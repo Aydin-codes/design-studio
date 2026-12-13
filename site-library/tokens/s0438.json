@@ -1,0 +1,43 @@
+{
+ "id": "s0438",
+ "url": "http://annarosa.com",
+ "capturedAt": "2026-12-11T05:36:43.321Z",
+ "finalUrl": "https://annarosa.com/",
+ "tokens": {
+  "title": "Anna Rosa Krau",
+  "body": "rgb(199, 212, 190)",
+  "cssVars": {
+   "--wp--preset--font-size--normal": "16px",
+   "--wp--preset--font-size--huge": "42px"
+  },
+  "textColors": [],
+  "backgrounds": [
+   [
+    "rgb(164, 175, 157)",
+    16
+   ]
+  ],
+  "fonts": [],
+  "fontSizes": [],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Anna Rosa Krau",
+  "lang": "",
+  "description": "Sculpting Tranquility - is a venture into nature and the body from a sculptural perspective. Using light and time to carve timeless pieces from existence.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 9639,
+ "mobileOverflowX": false
+}

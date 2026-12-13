@@ -1,0 +1,190 @@
+{
+ "id": "s0658",
+ "url": "https://burkinow.com/en#a",
+ "capturedAt": "2026-12-11T05:41:20.082Z",
+ "finalUrl": "https://burkinow.com/en#a",
+ "tokens": {
+  "title": "Burkinow: Bissiri",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    75
+   ],
+   [
+    "rgb(0, 0, 0)",
+    22
+   ],
+   [
+    "rgba(0, 0, 0, 0.7)",
+    14
+   ],
+   [
+    "rgba(0, 0, 0, 0.5)",
+    8
+   ],
+   [
+    "rgba(0, 0, 0, 0.3)",
+    3
+   ],
+   [
+    "rgba(184, 184, 184, 0.8)",
+    1
+   ],
+   [
+    "rgba(0, 138, 13, 0.8)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.6)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    5
+   ],
+   [
+    "rgba(255, 255, 255, 0)",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.1)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.3)",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.07)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.07)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.05)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Regola Pro Medium 400",
+    97
+   ],
+   [
+    "Regola Pro Regular 400",
+    33
+   ]
+  ],
+  "fontSizes": [
+   [
+    "35px",
+    64
+   ],
+   [
+    "18px",
+    26
+   ],
+   [
+    "22px",
+    10
+   ],
+   [
+    "17px",
+    9
+   ],
+   [
+    "16px",
+    8
+   ],
+   [
+    "30px",
+    6
+   ],
+   [
+    "24px",
+    2
+   ],
+   [
+    "120px",
+    2
+   ],
+   [
+    "13px",
+    1
+   ],
+   [
+    "20px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "100px",
+    14
+   ],
+   [
+    "30px",
+    9
+   ],
+   [
+    "10px",
+    3
+   ],
+   [
+    "20px",
+    3
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.345) 0px 0.48175px 1.25255px -1.33333px, rgba(0, 0, 0, 0.298) 0px 1.83083px 4.76015px -2.66667px, rgba(0, 0, 0, 0.09) 0px 8px 20.8px -4px, rgba(0, 0, 0, 0.05) 0px 0px 0px 1.5px",
+    4
+   ],
+   [
+    "rgba(255, 255, 255, 0) 0px 0px 0px 0px",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.114) 0px 0.602187px 1.80656px -0.75px, rgba(0, 0, 0, 0.118) 0px 2.28853px 6.8656px -1.5px, rgba(0, 0, 0, 0.137) 0px 10px 30px -2.25px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.05) 0px 1.34368px 2.41863px -0.3125px, rgba(0, 0, 0, 0.05) 0px 3.18477px 5.73258px -0.625px, rgba(0, 0, 0, 0.05) 0px 5.80935px 10.4568px -0.9375px, rgba(0, 0, 0, 0.05) 0px 9.65803px 17.3844px -1.25px, rgba(0, 0, 0, 0.05) 0px 15.5969px 28.0745px -1.5625px, rgba(0, 0, 0, 0.05) 0px 25.5306px 45.9551px -1.875px, rgba(0, 0, 0, 0.05) 0px 43.962px 79.1316px -2.1875px, rgba(0, 0, 0, 0.05) 0px 80px 144px -2.5px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Burkinow: Bissiri",
+  "lang": "",
+  "description": "Let’s build the Hall of Awakening together",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Regola Pro Regular normal",
+  "Regola Pro Medium normal",
+  "Regola Pro Regular Placeholder normal",
+  "Regola Pro Medium Placeholder normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 3,
+  "canvas": 3,
+  "video": 2,
+  "libs": []
+ },
+ "pageHeight": 25548,
+ "mobilePageHeight": 26357,
+ "mobileOverflowX": false
+}

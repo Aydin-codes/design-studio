@@ -1,0 +1,236 @@
+{
+ "id": "s1266",
+ "url": "https://chrome.dev/css-wrapped-2025",
+ "capturedAt": "2026-12-11T05:56:30.406Z",
+ "finalUrl": "https://chrome.dev/css-wrapped-2025/",
+ "tokens": {
+  "title": "CSS Wrapped 2025",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(3, 5, 7)",
+    847
+   ],
+   [
+    "rgb(24, 100, 171)",
+    337
+   ],
+   [
+    "rgb(214, 51, 108)",
+    175
+   ],
+   [
+    "rgb(156, 54, 181)",
+    90
+   ],
+   [
+    "rgb(73, 80, 87)",
+    83
+   ],
+   [
+    "rgb(66, 99, 235)",
+    38
+   ],
+   [
+    "rgb(111, 111, 111)",
+    27
+   ],
+   [
+    "rgb(59, 91, 219)",
+    22
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    198
+   ],
+   [
+    "rgb(233, 236, 239)",
+    12
+   ],
+   [
+    "rgb(241, 243, 245)",
+    3
+   ],
+   [
+    "rgb(248, 249, 250)",
+    3
+   ],
+   [
+    "rgb(126, 203, 213)",
+    2
+   ],
+   [
+    "rgb(229, 246, 247)",
+    1
+   ],
+   [
+    "rgb(214, 242, 255)",
+    1
+   ],
+   [
+    "rgb(255, 220, 239)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Dank Mono 300",
+    1166
+   ],
+   [
+    "DM Sans 300",
+    106
+   ],
+   [
+    "system-ui 400",
+    103
+   ],
+   [
+    "DM Sans 400",
+    59
+   ],
+   [
+    "system-ui 300",
+    58
+   ],
+   [
+    "Familjen Grotesk 450",
+    55
+   ],
+   [
+    "Familjen Grotesk 600",
+    31
+   ],
+   [
+    "Familjen Grotesk 400",
+    20
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    1030
+   ],
+   [
+    "17.6px",
+    239
+   ],
+   [
+    "14.96px",
+    171
+   ],
+   [
+    "20px",
+    76
+   ],
+   [
+    "24px",
+    36
+   ],
+   [
+    "19.795px",
+    25
+   ],
+   [
+    "48px",
+    22
+   ],
+   [
+    "13.6px",
+    21
+   ],
+   [
+    "12px",
+    10
+   ],
+   [
+    "20.4px",
+    6
+   ]
+  ],
+  "radii": [
+   [
+    "5px",
+    199
+   ],
+   [
+    "16px",
+    69
+   ],
+   [
+    "50%",
+    38
+   ],
+   [
+    "32px",
+    8
+   ],
+   [
+    "80px",
+    5
+   ],
+   [
+    "100000px",
+    4
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(37, 38, 39, 0.1) 0px 1px 2px -1px",
+    37
+   ],
+   [
+    "rgba(37, 38, 39, 0.03) 0px -1px 3px 0px, rgba(37, 38, 39, 0.03) 0px 1px 2px -5px, rgba(37, 38, 39, 0.05) 0px 2px 5px -5px, rgba(37, 38, 39, 0.06) 0px 4px 12px -5px, rgba(37, 38, 39, 0.08) 0px 12px 15px -5px",
+    36
+   ],
+   [
+    "rgba(37, 38, 39, 0.04) 0px 3px 5px -2px, rgba(37, 38, 39, 0.06) 0px 7px 14px -5px",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://chrome.dev/css-wrapped-2025/fonts/Qw3GZR9ZHiDnImG6-NEMQ41wby8WbHoEj7E49PA.woff2",
+   "https://chrome.dev/css-wrapped-2025/fonts/rP2Hp2ywxg089UriCZOIHTWEBlw.woff2",
+   "https://chrome.dev/css-wrapped-2025/fonts/fonts.css"
+  ]
+ },
+ "meta": {
+  "title": "CSS Wrapped 2025",
+  "lang": "en",
+  "description": "Sculpt dynamic interfaces, stretch your imagination, and play with these 22 powerful new CSS features that landed in Chrome this year.",
+  "h1": [],
+  "nav": [
+   "Home",
+   "Introduction",
+   "Credits",
+   "Customizable Components",
+   "Invoker Commands",
+   "Dialog Light Dismiss",
+   "popover=hint",
+   "Customizable select",
+   "scroll-target-group",
+   "Interest invokers",
+   "Next-gen Interactions",
+   "Scroll-state queries",
+   "Tree counting functions",
+   "Optimized ergonomics"
+  ]
+ },
+ "fontsLoaded": [
+  "DM Sans 100 1000 italic",
+  "DM Sans 100 1000",
+  "Familjen Grotesk 400 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 106,
+  "canvas": 0,
+  "video": 11,
+  "libs": []
+ },
+ "pageHeight": 64018,
+ "mobilePageHeight": 60245,
+ "mobileOverflowX": false
+}

@@ -21,6 +21,7 @@ This file is the core. Detail lives in branch files next to it. **Open a branch 
 6. **Ask before breaking a rule.** If you're about to skip a step, a stop, or any rule in this file, stop and ask the user first. If you notice you already did, say so and go back.
 7. **Dislikes are recorded at once.** Every like and dislike goes into the taste profile as a note with its strength, scope and reason; "never" and "always" become rules straight away. Repeated patterns become suggested rules, which the user confirms at the end. At most 15 rules, ranked (`reference/taste-rules.md`).
 8. **Start from human-made references.** Before any direction or taste choice, there's at least one reference made by people and shipped for real. Ask the user for theirs first (a link, screenshot or photo). If they have none, pull 6-9 real ones and show them as screenshots; the user keeps or skips each and taps what to take from it. Every direction and picking sheet names the reference it builds from. Your own defaults are never the starting point.
+9. **Real assets before any drawing. This holds even when the user can't be asked (one-shot, no questions).** Before you write the page, open the matching pack in `reference/themes.md` and run `scripts/assets.mjs` for the hero and section images and for the fonts, saving them into the project (`assets/`). Never draw hero art, products, people, places or scenes as SVG or canvas when a real photo exists. A page may draw only charts, diagrams and abstract motion that has no photographic subject. Say in your reply which assets you pulled and their licenses. If the download fails, say so plainly and leave a marked slot; never hide that you drew it.
 
 Priority when guidance conflicts: the user now > their taste profile > the project's existing design system > expert packs > this skill's defaults.
 
@@ -50,13 +51,13 @@ Start with one line: `design-studio · Step N of 9: name`, plus the section duri
 
 **Steps 5 to 8 run once per section,** hero first. Open `reference/sections.md`. Move to the next section only after the user locks the current one.
 
-**Step 5. References.** Every depth (rule 8). Open `reference/references.md`. Pull 6-9 real screens for the genre and this section (Mobbin if connected, else human-made galleries; never AI galleries) onto `templates/reference-board.html`. ⛔ The user keeps or skips each, and taps what to take or leave. Save `.studio/references.json`.
+**Step 5. References.** Every depth (rule 8). Open `reference/references.md` and the matching pack in `reference/themes.md` (pointers to real sites, fonts, image queries and motion for this subject). Pull 6-9 real screens for the genre and this section (Mobbin if connected, else human-made galleries; never AI galleries) onto `templates/reference-board.html`. Investigate every shortlisted site before showing it (`references.md`, "Investigate before you keep": `scripts/investigate.mjs`, filled `notes.md`). ⛔ The user keeps or skips each, with your borrow line and the frames in front of them, and taps what to take or leave. Save `.studio/references.json`.
 
 **Step 6. Directions, then moves.** Open `reference/directions.md`. First section of a new or redesign job: settle fonts and colors first (`reference/picking-sheets.md`); they then stay fixed, so directions differ only in layout. One direction per kept reference, at most three, on the review board (`templates/review-board.html`; polish: a list of fixes instead). ⛔ The user picks, mixes or rejects. Record their words. Then open `reference/moves.md`: three previewed "push further" moves and, for moving outputs, three motion presets. ⛔ for their taps; you write the art-director prompt.
 
 **Step 7. Spec.** Open `reference/spec.md`. The first section writes `DESIGN.md` (with References); later sections add their part. Light: show a 3-line summary. Moderate and Deep: show it. ⛔ for approval (Light: continue unless they object).
 
-**Step 8. Build and lock.** Only after a pick (step 6) and a spec (step 7). Open `reference/assets.md`, `reference/craft.md` and `reference/motion.md` as needed. Real images only (the user's, or free real ones with credit). Use the packs the user enabled. ⛔ "Lock this section, or change something?" On lock, go to the next section's step 5 (`reference/sections.md`), or to step 9 after the last.
+**Step 8. Build and lock.** Only after a pick (step 6) and a spec (step 7). Open `reference/assets.md`, `reference/craft.md` and `reference/motion.md` as needed. Real images only (the user's, or free real ones with credit): fetch them with `scripts/assets.mjs` (NASA, Wikimedia, Openverse; fonts from Fontsource) using the pack's queries, never draw or generate a stand-in. Build motion on the pack's named library instead of hand-writing it. Use the packs the user enabled. Before locking, run the compare step (`references.md`) against the reference you borrowed from. For essential assets follow the toolkit's `reference/asset-first.md`. ⛔ "Lock this section, or change something?" On lock, go to the next section's step 5 (`reference/sections.md`), or to step 9 after the last.
 
 **Step 9. Critique, moments and check-in.** Open `reference/critique.md` and `reference/tells.md`. Run the checks, including the moment check (empty, error and success or win states for every screen that has them), fix what fails, write `.studio/critique.md`, and show the results (Light: a short list). Then the check-in: at most three questions, and labeled suggestions (personal or skill) that the user approves or rejects. Update the taste profile (`reference/taste-rules.md`).
 
@@ -86,7 +87,7 @@ If a question goes unanswered or the session runs unattended: take the most reas
 | `reference/focus.md` | Step 3, and whenever focus is "works" |
 | `reference/interview.md`, `reference/readers.md` | Step 4 |
 | `reference/sections.md` | Steps 5 to 8, and every lock |
-| `reference/references.md`, `reference/picking-sheets.md` | Step 5, and any taste choice |
+| `reference/references.md`, `reference/themes.md`, `reference/picking-sheets.md` | Step 5, and any taste choice |
 | `reference/directions.md`, `reference/moves.md` | Step 6 |
 | `reference/spec.md` | Step 7 |
 | `reference/assets.md`, `reference/craft.md`, `reference/motion.md` | Step 8 |

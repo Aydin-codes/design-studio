@@ -1,0 +1,126 @@
+{
+ "id": "s0307",
+ "url": "https://mathiasadolfsson.dev",
+ "capturedAt": "2026-12-11T05:33:22.549Z",
+ "finalUrl": "https://mathiasadolfsson.dev/",
+ "tokens": {
+  "title": "Mathias Adolfsson - Independent Creative Engineer",
+  "body": "rgb(8, 8, 8)",
+  "cssVars": {
+   "--bc": "#080808",
+   "--tc": "#f7f7f7"
+  },
+  "textColors": [
+   [
+    "rgb(8, 8, 8)",
+    45
+   ],
+   [
+    "rgb(247, 247, 247)",
+    29
+   ]
+  ],
+  "backgrounds": [
+   [
+    "oklab(0.134408 0.00000612438 0.00000268966 / 0.1)",
+    7
+   ],
+   [
+    "rgb(8, 8, 8)",
+    4
+   ],
+   [
+    "rgb(247, 247, 247)",
+    3
+   ],
+   [
+    "oklab(0.134408 0.00000612438 0.00000268966 / 0.45)",
+    3
+   ],
+   [
+    "oklab(0.134408 0.00000612438 0.00000268966 / 0.65)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "inter 400",
+    56
+   ],
+   [
+    "inter 500",
+    12
+   ],
+   [
+    "inter 700",
+    5
+   ],
+   [
+    "inter 600",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "17.091px",
+    34
+   ],
+   [
+    "13.5px",
+    30
+   ],
+   [
+    "19.224px",
+    9
+   ],
+   [
+    "8.64px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "5.0625px",
+    5
+   ],
+   [
+    "5.0625px 0px 0px 5.0625px",
+    1
+   ],
+   [
+    "0px 5.0625px 5.0625px 0px",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Mathias Adolfsson - Independent Creative Engineer",
+  "lang": "en",
+  "description": "I'm a freelance creative engineer with a design-oriented approach, strong technical foundation and attention to detail, crafting great apps and websites.",
+  "h1": [
+   "Mathias Adolfsson"
+  ],
+  "nav": [
+   "Tentipi",
+   "Mikuta",
+   "Audio Visual",
+   "Infinite Grid",
+   "Tallink Silja",
+   "Bonza"
+  ]
+ },
+ "fontsLoaded": [
+  "inter 400 700"
+ ],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

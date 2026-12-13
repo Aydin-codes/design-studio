@@ -1,0 +1,238 @@
+{
+ "id": "s0734",
+ "url": "https://www.carbon8.org.au",
+ "capturedAt": "2026-12-11T05:43:06.499Z",
+ "finalUrl": "https://carbon8.org.au/",
+ "tokens": {
+  "title": "Home » Carbon8 Regenerative Agriculture",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--swiper-theme-color": "#007aff",
+   "--swiper-navigation-size": "44px"
+  },
+  "textColors": [
+   [
+    "rgb(183, 195, 140)",
+    55
+   ],
+   [
+    "rgb(255, 255, 255)",
+    49
+   ],
+   [
+    "rgb(79, 79, 79)",
+    42
+   ],
+   [
+    "rgb(74, 87, 100)",
+    20
+   ],
+   [
+    "rgb(0, 197, 123)",
+    9
+   ],
+   [
+    "rgb(232, 244, 239)",
+    5
+   ],
+   [
+    "rgb(233, 64, 64)",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(0, 197, 123)",
+    27
+   ],
+   [
+    "rgb(255, 255, 255)",
+    13
+   ],
+   [
+    "rgb(232, 244, 239)",
+    12
+   ],
+   [
+    "rgba(183, 195, 140, 0.2)",
+    10
+   ],
+   [
+    "rgb(0, 0, 0)",
+    6
+   ],
+   [
+    "rgb(48, 48, 40)",
+    3
+   ],
+   [
+    "rgb(57, 57, 47)",
+    3
+   ],
+   [
+    "rgba(0, 197, 123, 0.8)",
+    2
+   ]
+  ],
+  "fonts": [
+   [
+    "Montserrat 700",
+    82
+   ],
+   [
+    "Montserrat 600",
+    43
+   ],
+   [
+    "Avenir 500",
+    30
+   ],
+   [
+    "Montserrat 400",
+    20
+   ],
+   [
+    "Montserrat 300",
+    3
+   ],
+   [
+    "Montserrat 550",
+    3
+   ],
+   [
+    "Montserrat 500",
+    3
+   ],
+   [
+    "Arial 400",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    61
+   ],
+   [
+    "24px",
+    43
+   ],
+   [
+    "36px",
+    25
+   ],
+   [
+    "48px",
+    18
+   ],
+   [
+    "30px",
+    15
+   ],
+   [
+    "64px",
+    11
+   ],
+   [
+    "12px",
+    5
+   ],
+   [
+    "46px",
+    3
+   ],
+   [
+    "16px",
+    3
+   ],
+   [
+    "0px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "24px",
+    18
+   ],
+   [
+    "3px",
+    16
+   ],
+   [
+    "10px",
+    15
+   ],
+   [
+    "50%",
+    10
+   ],
+   [
+    "6px",
+    9
+   ],
+   [
+    "15px",
+    9
+   ],
+   [
+    "30px",
+    7
+   ],
+   [
+    "25px",
+    7
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.1) 0px 4px 8px 0px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.15) 0px 1px 1px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.15) 0px 1px 2px 0px",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Home » Carbon8 Regenerative Agriculture",
+  "lang": "en",
+  "description": "Supporting farmers' transition into regenerative agriculture through education and community, improving farming for farmers and food for foodies.",
+  "h1": [
+   "Australian Agriculture Leading Regeneration Through Partnership",
+   "4 KEY IMPACT AREAS\nVerified RegenGrown",
+   "Verification"
+  ],
+  "nav": [
+   "DONATE",
+   "Donate",
+   "Regen Grown",
+   "Partner With Us",
+   "About Us",
+   "NRAD"
+  ]
+ },
+ "fontsLoaded": [
+  "Montserrat 100 900",
+  "slick 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 5,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 22698,
+ "mobilePageHeight": 20017,
+ "mobileOverflowX": false
+}

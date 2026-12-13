@@ -1,0 +1,165 @@
+{
+ "id": "s0895",
+ "url": "http://www.documenta14.de",
+ "capturedAt": "2026-12-11T05:46:56.045Z",
+ "finalUrl": "https://www.documenta14.de/en/",
+ "tokens": {
+  "title": "documenta 14",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    55
+   ],
+   [
+    "rgb(0, 0, 0)",
+    45
+   ],
+   [
+    "rgb(119, 120, 124)",
+    19
+   ],
+   [
+    "rgb(200, 200, 200)",
+    3
+   ],
+   [
+    "rgb(136, 136, 136)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    6
+   ],
+   [
+    "rgb(55, 54, 54)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "rgb(41, 40, 41)",
+    1
+   ],
+   [
+    "rgb(34, 34, 34)",
+    1
+   ],
+   [
+    "rgb(200, 200, 200)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Permanent 400",
+    92
+   ],
+   [
+    "Bradford A 400",
+    23
+   ],
+   [
+    "Helvetica Neue Light 400",
+    5
+   ],
+   [
+    "MyriadPro-Regular 700",
+    2
+   ],
+   [
+    "Bradford Mono 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "14px",
+    56
+   ],
+   [
+    "19px",
+    36
+   ],
+   [
+    "26px",
+    23
+   ],
+   [
+    "13.6px",
+    5
+   ],
+   [
+    "16px",
+    2
+   ],
+   [
+    "14.49px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "",
+    2
+   ],
+   [
+    "4px",
+    2
+   ],
+   [
+    "5px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(255, 255, 255, 0.35) 0px 0px 200px 0px",
+    2
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "rgba(0, 0, 0, 0.2) 0px 0px 8px 0px inset",
+    2
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "documenta 14",
+  "lang": "en",
+  "description": "",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "Permanent normal",
+  "Permanent normal italic",
+  "Bradford A normal",
+  "Bradford B normal",
+  "Bradford A normal italic",
+  "Bradford B normal italic",
+  "Bradford Mono normal"
+ ],
+ "motionHints": {
+  "runningAnimations": 3,
+  "canvas": 0,
+  "video": 2,
+  "libs": []
+ },
+ "pageHeight": 5425,
+ "mobilePageHeight": 10653,
+ "mobileOverflowX": false
+}

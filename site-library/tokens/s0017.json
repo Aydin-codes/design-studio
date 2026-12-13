@@ -1,0 +1,243 @@
+{
+ "id": "s0017",
+ "url": "https://www.sketch.com",
+ "capturedAt": "2026-12-11T05:24:08.194Z",
+ "finalUrl": "https://www.sketch.com/",
+ "tokens": {
+  "title": "Sketch · Design, prototype, collaborate and handoff",
+  "body": "rgb(245, 245, 245)",
+  "cssVars": {
+   "--swiper-theme-color": "#007aff",
+   "--rotationAmount": "3deg"
+  },
+  "textColors": [
+   [
+    "rgb(33, 33, 35)",
+    48
+   ],
+   [
+    "rgba(0, 0, 0, 0.64)",
+    33
+   ],
+   [
+    "rgb(255, 255, 255)",
+    24
+   ],
+   [
+    "rgba(0, 0, 0, 0.7)",
+    14
+   ],
+   [
+    "rgb(0, 0, 0)",
+    8
+   ],
+   [
+    "rgb(92, 92, 92)",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0.48)",
+    3
+   ],
+   [
+    "rgb(0, 0, 238)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 255, 255)",
+    17
+   ],
+   [
+    "rgba(255, 120, 67, 0.2)",
+    12
+   ],
+   [
+    "rgb(255, 0, 0)",
+    9
+   ],
+   [
+    "rgb(21, 21, 21)",
+    7
+   ],
+   [
+    "rgb(0, 0, 0)",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0.04)",
+    4
+   ],
+   [
+    "rgb(245, 245, 245)",
+    2
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "InterVariable 400",
+    70
+   ],
+   [
+    "InterVariable 600",
+    42
+   ],
+   [
+    "InterVariable 500",
+    19
+   ],
+   [
+    "Reckless 500",
+    6
+   ],
+   [
+    "InterVariable 300",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    54
+   ],
+   [
+    "15px",
+    31
+   ],
+   [
+    "22px",
+    18
+   ],
+   [
+    "20px",
+    11
+   ],
+   [
+    "14px",
+    7
+   ],
+   [
+    "12px",
+    7
+   ],
+   [
+    "76px",
+    4
+   ],
+   [
+    "17px",
+    2
+   ],
+   [
+    "44px",
+    2
+   ],
+   [
+    "13px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "20px",
+    26
+   ],
+   [
+    "9999px",
+    10
+   ],
+   [
+    "24px",
+    7
+   ],
+   [
+    "8px",
+    6
+   ],
+   [
+    "50%",
+    4
+   ],
+   [
+    "28px",
+    2
+   ],
+   [
+    "",
+    1
+   ],
+   [
+    "26px 26px 0px 0px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0.05) 0px 1px 1px 0px inset, rgba(255, 255, 255, 0.55) 0px 1px 4px 0px inset, rgba(0, 0, 0, 0.94) 0px -2px 4px 0px inset, rgba(0, 0, 0, 0.2) 0px 1px 4px 0px",
+    7
+   ],
+   [
+    "rgba(0, 0, 0, 0.2) 0px 1px 3px 0px",
+    6
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 2px 4px 0px",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0.1) 0px 0.5px 1px 0.5px inset",
+    2
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  "fontLinks": [
+   "https://www.sketch.com/webfonts/reckless/Reckless-Medium.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Sketch · Design, prototype, collaborate and handoff",
+  "lang": "en",
+  "description": "Sketch puts the focus back on you and your work. Made by designers, for designers.",
+  "h1": [
+   "Designers, welcome home."
+  ],
+  "nav": [
+   "Sketch",
+   "Sign In",
+   "Changelog",
+   "Roadmap",
+   "Blog",
+   "Design Resources",
+   "Plugins & Integrations",
+   "Pricing",
+   "Help Center",
+   "Documentation",
+   "Request a Feature",
+   "Contact Us",
+   "Community Discord",
+   "Sign In"
+  ]
+ },
+ "fontsLoaded": [
+  "Reckless 500",
+  "InterVariable 100 900",
+  "Inter 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 14,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 8367,
+ "mobilePageHeight": 12955,
+ "mobileOverflowX": false
+}

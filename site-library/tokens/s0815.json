@@ -1,0 +1,162 @@
+{
+ "id": "s0815",
+ "url": "https://collagecrafting.com/en",
+ "capturedAt": "2026-12-11T05:45:02.621Z",
+ "finalUrl": "https://collagecrafting.com/en",
+ "tokens": {
+  "title": "Product design and online shop | Collage Studio",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--grid-columns": "4",
+   "--grid-gutter": "10px",
+   "--grid-gutter-half": "calc(0.5 * var(--grid-gutter))",
+   "--grid-margin": "var(--grid-gutter)",
+   "--header-space-y": "7.5rem",
+   "--header-top": "1.25rem",
+   "--main-space-top": "calc(20 * var(--vh, 1vh))",
+   "--font-size-h1": "clamp(34px, calc(64/1200 * 100vw), 64px)",
+   "--font-size-h2": "clamp(48px, calc(60/1200 * 100vw), 60px)",
+   "--font-size-h3": "clamp(24px, calc(40/1200 * 100vw), 40px)",
+   "--font-size-h4": "1.5rem",
+   "--font-size-body": ".75rem",
+   "--rail-height": "1.5rem",
+   "--color-primary": "#005D66",
+   "--color-secondary": "#FBCCCD"
+  },
+  "textColors": [
+   [
+    "rgb(34, 30, 29)",
+    251
+   ],
+   [
+    "rgb(251, 204, 205)",
+    12
+   ],
+   [
+    "rgb(245, 245, 245)",
+    7
+   ],
+   [
+    "rgb(196, 196, 196)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(34, 30, 29, 0.1)",
+    20
+   ],
+   [
+    "rgb(34, 30, 29)",
+    5
+   ],
+   [
+    "rgb(245, 245, 245)",
+    5
+   ],
+   [
+    "rgb(196, 196, 196)",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.85)",
+    1
+   ],
+   [
+    "rgb(255, 255, 255)",
+    1
+   ],
+   [
+    "rgb(211, 75, 59)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "Neue Montreal 600",
+    252
+   ],
+   [
+    "Editorial New 100",
+    17
+   ],
+   [
+    "Neue Montreal 700",
+    2
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    236
+   ],
+   [
+    "60px",
+    16
+   ],
+   [
+    "64px",
+    12
+   ],
+   [
+    "24px",
+    5
+   ],
+   [
+    "40px",
+    1
+   ],
+   [
+    "10px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "50%",
+    1
+   ]
+  ],
+  "shadows": [],
+  "fontLinks": [
+   "https://collagestudio.ca/assets/fonts/PPNeueMontreal-SemiBold.woff2",
+   "https://collagestudio.ca/assets/fonts/PPEditorialNew-Ultralight.woff2"
+  ]
+ },
+ "meta": {
+  "title": "Product design and online shop | Collage Studio",
+  "lang": "en",
+  "description": "Collage is a contemporary product design studio and online shop that creates original and unique objects, experimenting with different materials, shapes and colours.",
+  "h1": [
+   "PLANTERS",
+   "COASTERS",
+   "CANDLES"
+  ],
+  "nav": [
+   "Collage Studio",
+   "All",
+   "Coasters",
+   "Planters",
+   "Candles",
+   "Clocks",
+   "Jewelry",
+   "About",
+   "Facebook",
+   "Instagram",
+   "Contact",
+   "Français",
+   "ALL (25)",
+   "ALL (23)"
+  ]
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 64,
+  "canvas": 0,
+  "video": 1,
+  "libs": []
+ },
+ "pageHeight": 8122,
+ "mobilePageHeight": 5766,
+ "mobileOverflowX": false
+}

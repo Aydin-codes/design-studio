@@ -1,0 +1,70 @@
+{
+ "id": "s0852",
+ "url": "https://darkmofo.net.au",
+ "capturedAt": "2026-12-11T05:46:03.467Z",
+ "finalUrl": "https://darkmofo.net.au/",
+ "tokens": {
+  "title": "Dark Mofo",
+  "body": "rgb(0, 0, 0)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(255, 255, 255)",
+    2
+   ],
+   [
+    "rgb(0, 0, 0)",
+    2
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(0, 0, 0, 0.733)",
+    1
+   ],
+   [
+    "rgb(0, 0, 0)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "aktiv-grotesk 400",
+    3
+   ],
+   [
+    "nimbus-sans 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    4
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Dark Mofo",
+  "lang": "en",
+  "description": "June 09–22, 2027. The suspense is terrible. I hope it will last.",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [
+  "nimbus-sans 400",
+  "aktiv-grotesk 400"
+ ],
+ "motionHints": {
+  "runningAnimations": 3,
+  "canvas": 0,
+  "video": 2,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

@@ -1,0 +1,267 @@
+{
+ "id": "s1113",
+ "url": "https://www.grids.bio",
+ "capturedAt": "2026-12-11T05:52:06.157Z",
+ "finalUrl": "https://www.grids.bio/",
+ "tokens": {
+  "title": "Grids",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--font-size-extra-large-title": "2.25rem",
+   "--font-weight-extra-large-title": "600",
+   "--line-height-extra-large-title": "2.4rem",
+   "--letter-spacing-extra-large-title": "-.021875rem",
+   "--font-size-large-title": "1.875rem",
+   "--font-weight-large-title": "550",
+   "--line-height-large-title": "2.125rem",
+   "--letter-spacing-large-title": "-.02188rem",
+   "--font-size-title-1": "1.5rem",
+   "--font-weight-title": "550",
+   "--line-height-title-1": "1.625rem",
+   "--letter-spacing-title-1": "-.00938rem",
+   "--font-size-title-2": "1.25rem",
+   "--line-height-title-2": "1.5rem",
+   "--letter-spacing-title-2": "-.00625rem",
+   "--font-size-title-3": "1.125rem",
+   "--line-height-title-3": "1.375rem",
+   "--letter-spacing-title-3": "-.00625rem",
+   "--font-size-body-large": "1.125rem",
+   "--font-weight-book": "400",
+   "--line-height-body-large": "1.625rem",
+   "--font-size-body": "1rem",
+   "--font-weight-body": "400",
+   "--line-height-body": "1.5rem",
+   "--letter-spacing-body": "0rem",
+   "--font-size-caption-1": ".875rem",
+   "--line-height-caption-1": "1.3125rem",
+   "--letter-spacing-caption-1": "0rem",
+   "--font-size-caption-2": ".75rem",
+   "--line-height-caption-2": "1.125rem",
+   "--letter-spacing-caption-2": "0rem",
+   "--emphasis-low": "#757372",
+   "--emphasis-medium": "#524f4f",
+   "--emphasis-high": "#171616",
+   "--fonts": "\"Inter Variable\",\"Inter V\",\"Inter var\",\" Inter\",-apple-system,BlinkMacSystemFont,\" Helvetica Neue\",\"Helvetica\",Arial,\"Segoe UI\",Roboto,Oxygen,Ubuntu,Cantarell,\"Open Sans\",sans-serif",
+   "--ease-out": "cubic-bezier(.22,.61,.36,1)",
+   "--ease": "cubic-bezier(.65,.05,.36,1)",
+   "--ease-in": "cubic-bezier(.55,.06,.68,.19)",
+   "--ease-out-back": "cubic-bezier(.18,.89,.32,1.28)",
+   "--ease-in-back": "cubic-bezier(.6,-.3,.74,.05)",
+   "--ease-in-out-back": "cubic-bezier(.68,-.55,.27,1.55)",
+   "--airbnb-offset-y": "15vh",
+   "--airbnb-offset-x": "-250%",
+   "--anthropic-offset-y": "0vh",
+   "--anthropic-offset-x": "20vw",
+   "--apple-offset-y": "20vh",
+   "--apple-offset-x": "12vw",
+   "--apple-scale": "1.1",
+   "--perplexity-offset-y": "200%",
+   "--perplexity-offset-x": "8vw",
+   "--openai-offset-y": "-2vh",
+   "--openai-offset-x": "-35vw",
+   "--openai-scale": "1.5",
+   "--linear-offset-y": "0",
+   "--linear-offset-x": "-5vw",
+   "--linear-scale": "1.5",
+   "--notion-offset-y": "20vh",
+   "--notion-offset-x": "0vw"
+  },
+  "textColors": [
+   [
+    "rgb(117, 115, 114)",
+    8
+   ],
+   [
+    "rgb(255, 255, 255)",
+    6
+   ],
+   [
+    "rgb(82, 79, 79)",
+    6
+   ],
+   [
+    "rgb(0, 0, 0)",
+    4
+   ],
+   [
+    "rgb(23, 22, 22)",
+    2
+   ],
+   [
+    "rgba(255, 255, 255, 0.88)",
+    2
+   ],
+   [
+    "rgb(64, 61, 61)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgba(23, 22, 22, 0.15)",
+    15
+   ],
+   [
+    "rgba(23, 22, 22, 0.2)",
+    9
+   ],
+   [
+    "rgb(255, 255, 255)",
+    7
+   ],
+   [
+    "rgb(229, 227, 227)",
+    5
+   ],
+   [
+    "rgb(245, 244, 244)",
+    4
+   ],
+   [
+    "rgba(245, 244, 244, 0.9)",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.25)",
+    3
+   ],
+   [
+    "rgba(23, 22, 22, 0.25)",
+    3
+   ]
+  ],
+  "fonts": [
+   [
+    "InterVariable 550",
+    13
+   ],
+   [
+    "InterVariable 400",
+    11
+   ],
+   [
+    "InterVariable 520",
+    4
+   ],
+   [
+    "InterVariable 500",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "16px",
+    9
+   ],
+   [
+    "14px",
+    7
+   ],
+   [
+    "20px",
+    3
+   ],
+   [
+    "40px",
+    3
+   ],
+   [
+    "18px",
+    3
+   ],
+   [
+    "24px",
+    2
+   ],
+   [
+    "60px",
+    1
+   ],
+   [
+    "48px",
+    1
+   ]
+  ],
+  "radii": [
+   [
+    "6px",
+    30
+   ],
+   [
+    "9999px",
+    15
+   ],
+   [
+    "12px",
+    10
+   ],
+   [
+    "24px",
+    6
+   ],
+   [
+    "14px",
+    5
+   ],
+   [
+    "32px",
+    3
+   ],
+   [
+    "16px",
+    3
+   ],
+   [
+    "100%",
+    2
+   ]
+  ],
+  "shadows": [
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 0px inset, rgba(255, 255, 255, 0.12) 0px 0px 0px 2px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    7
+   ],
+   [
+    "rgb(255, 255, 255) 0px 0px 0px 0px, rgba(59, 130, 246, 0.5) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    4
+   ],
+   [
+    "rgba(0, 0, 0, 0.06) 0px 0.75px 3.88px 0px, rgba(0, 0, 0, 0.13) 0px 6px 31px 0px, rgb(19, 34, 20) 0px 0px 4px 0px inset",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.02) 0px 80px 287.2px 0px",
+    3
+   ],
+   [
+    "rgba(0, 0, 0, 0.02) 0px 1.49px 1.81px 0px, rgba(0, 0, 0, 0.03) 0px 4.13px 5.01px 0px, rgba(0, 0, 0, 0.03) 0px 9.95px 12.06px 0px, rgba(0, 0, 0, 0.05) 0px 33px 40px 0px",
+    2
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "Grids",
+  "lang": "en",
+  "description": "Find the design job that matches you",
+  "h1": [
+   "Find the design job\nthat matches you"
+  ],
+  "nav": [
+   "Homepage"
+  ]
+ },
+ "fontsLoaded": [
+  "InterVariable 100 900",
+  "Inter var 100 900"
+ ],
+ "motionHints": {
+  "runningAnimations": 90,
+  "canvas": 1,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 4461,
+ "mobilePageHeight": 3482,
+ "mobileOverflowX": false
+}

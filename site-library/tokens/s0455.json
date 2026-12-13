@@ -1,0 +1,50 @@
+{
+ "id": "s0455",
+ "url": "https://www.vankusik.com",
+ "capturedAt": "2026-12-11T05:37:15.728Z",
+ "finalUrl": "https://www.vankusik.com/",
+ "tokens": {
+  "title": "vankusik.com",
+  "body": "rgb(246, 245, 243)",
+  "cssVars": {},
+  "textColors": [
+   [
+    "rgb(43, 43, 43)",
+    1
+   ]
+  ],
+  "backgrounds": [],
+  "fonts": [
+   [
+    "-apple-system 400",
+    1
+   ]
+  ],
+  "fontSizes": [
+   [
+    "22px",
+    1
+   ]
+  ],
+  "radii": [],
+  "shadows": [],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "vankusik.com",
+  "lang": "en",
+  "description": "",
+  "h1": [],
+  "nav": []
+ },
+ "fontsLoaded": [],
+ "motionHints": {
+  "runningAnimations": 0,
+  "canvas": 0,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}

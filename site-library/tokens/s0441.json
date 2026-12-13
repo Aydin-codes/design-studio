@@ -1,0 +1,162 @@
+{
+ "id": "s0441",
+ "url": "https://experiencethebestyou.com",
+ "capturedAt": "2026-12-11T05:36:48.387Z",
+ "finalUrl": "https://www.experiencethebestyou.com/en/",
+ "tokens": {
+  "title": "What does The Best You look like?",
+  "body": "rgba(0, 0, 0, 0)",
+  "cssVars": {
+   "--scrollbar": "#000",
+   "--black": "#000",
+   "--white": "#fff",
+   "--mid-gray": "#555",
+   "--off-black": "#222",
+   "--yellow": "#FFD871",
+   "--orange": "#FF5B00",
+   "--orange-gradient": "linear-gradient(180deg, #FF823D 0%, #FF5B00 100%)",
+   "--blue-gradient": "linear-gradient(180deg, #00CBD0 0%, #0CA4A8 100%)",
+   "--purple-gradient": "linear-gradient(180deg, #C080F4 0%, #A059DA 100%)",
+   "--button": "linear-gradient(180deg, #FFFFFF 0%, #E7E7E7 100%)",
+   "--progress": "linear-gradient(135deg, #FF8D4E 0%, #CF22CF 50.17%, #FF5B00 100%)",
+   "--link": "#2c1d86",
+   "--bp-xsm": "(min-width: 500px)",
+   "--bp-sm": "(min-width: 768px)",
+   "--bp-md": "(min-width: 1024px)",
+   "--bp-lg": "(min-width: 1366px)",
+   "--bp-xlg": "(min-width: 1536px)",
+   "--bp-xxlg": "(min-width: 1921px)",
+   "--bp-touch": "(pointer: coarse)",
+   "--bp-nottouch": "(hover: hover) and (pointer: fine)",
+   "--bp-shortmobile": "(max-height: 700px) and (max-width: 800px)",
+   "--bp-ipadpro": "(hover: none) and (pointer: coarse) and (min-width: 1024px)",
+   "--bp-desktop": "(hover: hover) and (pointer: fine) and (min-width: 1024px)",
+   "--lvh": "1vh"
+  },
+  "textColors": [
+   [
+    "rgb(34, 34, 34)",
+    8
+   ],
+   [
+    "rgb(255, 255, 255)",
+    5
+   ],
+   [
+    "rgb(33, 33, 33)",
+    2
+   ],
+   [
+    "rgba(34, 34, 34, 0.5)",
+    1
+   ],
+   [
+    "rgb(0, 0, 238)",
+    1
+   ],
+   [
+    "rgb(74, 74, 74)",
+    1
+   ]
+  ],
+  "backgrounds": [
+   [
+    "rgb(255, 87, 34)",
+    1
+   ]
+  ],
+  "fonts": [
+   [
+    "poppins 600",
+    13
+   ],
+   [
+    "poppins 400",
+    5
+   ]
+  ],
+  "fontSizes": [
+   [
+    "12px",
+    9
+   ],
+   [
+    "14px",
+    5
+   ],
+   [
+    "16.5px",
+    2
+   ],
+   [
+    "9px",
+    2
+   ]
+  ],
+  "radii": [
+   [
+    "37.5px",
+    2
+   ],
+   [
+    "100px",
+    2
+   ],
+   [
+    "50%",
+    1
+   ],
+   [
+    "15px",
+    1
+   ]
+  ],
+  "shadows": [
+   [
+    "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.5) 2px 2px 2px 0px inset, rgba(0, 0, 0, 0.25) -2px -2px 2px 0px inset",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.5) 1px 2px 2px 0px inset, rgba(0, 0, 0, 0.25) -1px -2px 2px 0px inset, rgba(0, 0, 0, 0.25) 1px 1px 2px 0px",
+    1
+   ],
+   [
+    "rgba(255, 255, 255, 0.5) 0px 4px 4px 0px inset, rgba(0, 0, 0, 0.25) -1px -1px 2px 0px inset, rgba(0, 0, 0, 0.25) 1px 1px 2px 0px",
+    1
+   ],
+   [
+    "rgba(0, 0, 0, 0.25) -2px -2px 2px 0px inset, rgba(255, 255, 255, 0.5) 2px 2px 2px 0px inset",
+    1
+   ]
+  ],
+  "fontLinks": []
+ },
+ "meta": {
+  "title": "What does The Best You look like?",
+  "lang": "en",
+  "description": "Discover your best self with Klook’s quiz. Share with friends and see if you're a travel match!",
+  "h1": [],
+  "nav": [
+   "日本語",
+   "香港繁體",
+   "台灣繁體",
+   "Bahasa Indonesia",
+   "Bahasa Malaysia",
+   "ไทย"
+  ]
+ },
+ "fontsLoaded": [
+  "cubano 400",
+  "poppins 400",
+  "poppins 600"
+ ],
+ "motionHints": {
+  "runningAnimations": 1,
+  "canvas": 2,
+  "video": 0,
+  "libs": []
+ },
+ "pageHeight": 900,
+ "mobilePageHeight": 844,
+ "mobileOverflowX": false
+}
