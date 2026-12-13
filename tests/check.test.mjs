@@ -188,7 +188,7 @@ test("genre: required when the state has the key, except for polish and fix-a-pa
 
 test("references.json: only kept entries for the current section count", () => {
   const base = { ...READY, references: [], section: "hero" };
-  const kept = project(base, { "DESIGN.md": "# Plan", ".studio/references.json": refs([{ section: "hero", url: "https://example.com", kept: true, take: ["layout"] }]) });
+  const kept = project(base, { "DESIGN.md": "# Plan", "inv/facts.json": "{}", "inv/notes.md": "# done\n- borrow: the type", ".studio/references.json": refs([{ section: "hero", url: "https://example.com", investigation: "inv", kept: true, take: ["layout"] }]) });
   assert.equal(run("build", kept).code, 0);
   const skipped = project(base, { "DESIGN.md": "# Plan", ".studio/references.json": refs([{ section: "hero", url: "https://example.com", kept: false }]) });
   assert.match(run("build", skipped).err, /No kept reference for the "hero" section/);
@@ -197,6 +197,16 @@ test("references.json: only kept entries for the current section count", () => {
   // { references: [...] } works too, and a same-as-hero entry counts for its section
   const wrapped = project({ ...base, section: "features" }, { "DESIGN.md": "# Plan", ".studio/references.json": JSON.stringify({ references: [{ section: "features", kept: true, same_as: "hero" }] }) });
   assert.equal(run("build", wrapped).code, 0);
+});
+
+test("a kept reference with a url must be investigated, with no TODO left in its notes", () => {
+  const base = { ...READY, references: [], section: "hero" };
+  const none = project(base, { "DESIGN.md": "# Plan", ".studio/references.json": refs([{ section: "hero", url: "https://example.com", kept: true }]) });
+  assert.match(run("build", none).err, /not investigated/);
+  const todo = project(base, { "DESIGN.md": "# Plan", "inv/facts.json": "{}", "inv/notes.md": "- borrow: TODO", ".studio/references.json": refs([{ section: "hero", url: "https://example.com", investigation: "inv", kept: true }]) });
+  assert.match(run("build", todo).err, /not investigated/);
+  const user = project(base, { "DESIGN.md": "# Plan", ".studio/references.json": refs([{ section: "hero", kept: true, note: "user screenshot" }]) });
+  assert.equal(run("build", user).code, 0);
 });
 
 test("references.json replaces the old references list once it exists", () => {
